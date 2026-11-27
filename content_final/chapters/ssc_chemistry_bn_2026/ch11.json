@@ -1,0 +1,1649 @@
+{
+  "chapter_id": "ssc_chemistry_bn_2026_ch11",
+  "number": "11",
+  "title": "খনিজ সম্পদ: জীবাশ্ম",
+  "pdf_page_start": 266,
+  "pdf_page_end": 291,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_chemistry_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_11_1",
+      "chapter_id": "ssc_chemistry_bn_2026_ch11",
+      "number": "11.1",
+      "title": "জীবাশ্ম জ্বালানি",
+      "pdf_page_start": 268,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.10966,
+        0.10789,
+        0.50759,
+        0.13421
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Fossil Fuel",
+      "pdf_page_end": 271,
+      "ocr_title": "জীবাশ্ম জ্বালানি",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "জীবাশ্ম জ্বালানি প্রাচীন জৈব পদার্থের দীর্ঘ ভূতাত্ত্বিক রূপান্তরে তৈরি।",
+      "description_blocks": [
+        {
+          "text": "কয়লা, পেট্রোলিয়াম ও প্রাকৃতিক গ্যাস সীমিত মজুদ। দহনে শক্তির পাশাপাশি CO₂ ও অন্যান্য নির্গমন হতে পারে।",
+          "pdf_page": 268,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ভূতাত্ত্বিক সময়ে গঠিত, দ্রুত পুনরায় পূরণ হয় না।",
+          "pdf_page": 268,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_1_recall01",
+          "question": "পেট্রোলিয়াম এক বিশুদ্ধ যৌগ কি?",
+          "answer": "না; বিভিন্ন হাইড্রোকার্বনের মিশ্রণ।",
+          "source_pdf_page": 268,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0268.webp",
+      "source_pdf_pages": [
+        268,
+        269,
+        270
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_chemistry_bn_2026_lesson_11_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            269
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বহু প্রাচীনকালের উত্ভিদ এবং প্রাণীর মৃতদেহের যে ধ্বংসাবশেষ মাটির নিচে পাওয়া যায় তাকে জীবাশ্ম বলে।",
+            "pdf_page": 268,
+            "bbox_normalized": [
+              0.09931,
+              0.16526,
+              0.89931,
+              0.27368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই কয়লা, প্রাকৃতিক গ্যাস ও পেনট্রোলিয়ামকে জীবাশ্ম ভ্বালানি বলে।",
+            "pdf_page": 268,
+            "bbox_normalized": [
+              0.09931,
+              0.16526,
+              0.89931,
+              0.27368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ পরিবর্তন অব্যাহত থাকায় পেট্রোলিয়াম আরও পরিবর্তিত হয়ে প্রাকৃতিক গ্যাস সৃষ্টি হয়।",
+            "pdf_page": 268,
+            "bbox_normalized": [
+              0.09931,
+              0.30842,
+              0.9,
+              0.67474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে পেট্রোলিয়াম খনি থেকে সরাসরি পাওয়া যায় তাকে অপরিশোধিত তেল (Crude Oil) বা পেট্রোলিয়াম বলে।",
+            "pdf_page": 269,
+            "bbox_normalized": [
+              0.09931,
+              0.10263,
+              0.90138,
+              0.23421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই অপরিশোধিত তেল অস্বচ্ছ, এতে কখনো কখনো সালফারের কিছু কিছু যৌগ থাকার কারণে YAS হয়।",
+            "pdf_page": 269,
+            "bbox_normalized": [
+              0.09931,
+              0.10263,
+              0.90138,
+              0.23421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পেট্রোলিয়ামের এই অংশকে জেট ইঞ্জিনের জ্বালানি হিসেবে ব্যবহার করা হয়।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.09724,
+              0.55316,
+              0.89448,
+              0.62737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বহু প্রাচীনকালের উত্ভিদ এবং প্রাণীর মৃতদেহের যে ধ্বংসাবশেষ মাটির নিচে পাওয়া যায় তাকে জীবাশ্ম বলে।",
+            "pdf_page": 268,
+            "bbox_normalized": [
+              0.09931,
+              0.16526,
+              0.89931,
+              0.27368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই কয়লা, প্রাকৃতিক গ্যাস ও পেনট্রোলিয়ামকে জীবাশ্ম ভ্বালানি বলে।",
+            "pdf_page": 268,
+            "bbox_normalized": [
+              0.09931,
+              0.16526,
+              0.89931,
+              0.27368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ পরিবর্তন অব্যাহত থাকায় পেট্রোলিয়াম আরও পরিবর্তিত হয়ে প্রাকৃতিক গ্যাস সৃষ্টি হয়।",
+            "pdf_page": 268,
+            "bbox_normalized": [
+              0.09931,
+              0.30842,
+              0.9,
+              0.67474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে পেট্রোলিয়াম খনি থেকে সরাসরি পাওয়া যায় তাকে অপরিশোধিত তেল (Crude Oil) বা পেট্রোলিয়াম বলে।",
+            "pdf_page": 269,
+            "bbox_normalized": [
+              0.09931,
+              0.10263,
+              0.90138,
+              0.23421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বহু প্রাচীনকালের উত্ভিদ এবং প্রাণীর মৃতদেহের যে ধ্বংসাবশেষ মাটির নিচে পাওয়া যায় তাকে জীবাশ্ম বলে।",
+            "pdf_page": 268,
+            "bbox_normalized": [
+              0.09931,
+              0.16526,
+              0.89931,
+              0.27368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই কয়লা, প্রাকৃতিক গ্যাস ও পেনট্রোলিয়ামকে জীবাশ্ম ভ্বালানি বলে।",
+            "pdf_page": 268,
+            "bbox_normalized": [
+              0.09931,
+              0.16526,
+              0.89931,
+              0.27368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে পেট্রোলিয়াম খনি থেকে সরাসরি পাওয়া যায় তাকে অপরিশোধিত তেল (Crude Oil) বা পেট্রোলিয়াম বলে।",
+            "pdf_page": 269,
+            "bbox_normalized": [
+              0.09931,
+              0.10263,
+              0.90138,
+              0.23421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ভূতাত্ত্বিক সময়ে গঠিত, দ্রুত পুনরায় পূরণ হয় না।"
+      ],
+      "memory_cue": "ভূতাত্ত্বিক সময়ে গঠিত, দ্রুত পুনরায় পূরণ হয় না।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_11_2",
+      "chapter_id": "ssc_chemistry_bn_2026_ch11",
+      "number": "11.2",
+      "title": "হাইড্রোকার্বন",
+      "pdf_page_start": 271,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.1069,
+        0.11684,
+        0.52483,
+        0.14368
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Hydrocarbons",
+      "pdf_page_end": 274,
+      "ocr_title": "হাইড্রোকার্বন",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "হাইড্রোকার্বন শুধু কার্বন ও হাইড্রোজেন দিয়ে গঠিত যৌগ।",
+      "description_blocks": [
+        {
+          "text": "শিকল, বলয় ও বন্ধনের ধরন অনুযায়ী শ্রেণি হয়। কার্যকরী মূলকে অন্য মৌল যুক্ত থাকলে যৌগটি আর শুধু হাইড্রোকার্বন নয়।",
+          "pdf_page": 271,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শুধু C ও H থাকলেই হাইড্রোকার্বন।",
+          "pdf_page": 271,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_2_recall01",
+          "question": "ইথানল হাইড্রোকার্বন কি?",
+          "answer": "না; এতে অক্সিজেনও আছে।",
+          "source_pdf_page": 271,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0271.webp",
+      "source_pdf_pages": [
+        271,
+        272
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_chemistry_bn_2026_lesson_11_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            273
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_chemistry_bn_2026_eq_p0272_01",
+        "ssc_chemistry_bn_2026_eq_p0274_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "(৮) অসম্পৃন্ত ys শিকল হাইড্রোকার্বন (Unsaturated Open Chain Hydrocarbons): যে ys শিকল হাইড্রোকার্বনে এক বা একাধিক কার্বন-কার্বন দ্বিবন্ধন বা কার্বন-কার্বন ত্রিবন্ধন থাকে, তাকে অসম্পৃন্ত YE শিকল হাইড্রোকার্বন বলে।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.1,
+              0.78526,
+              0.89448,
+              0.85789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হাইদ্রোকার্বন হলো শুধু কার্বন ও হাইড্রোজেন এর সমন্বয়ে গঠিত যৌগ।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.1,
+              0.17263,
+              0.89448,
+              0.24684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হাইড্রোকার্বন মূলত দুই প্রকার: (i) আ্যালিফেটিক হাইড্রোকার্বন ও (ii) আারোমেটিক হাইড্রোকার্বন।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.10207,
+              0.26632,
+              0.8669,
+              0.28684
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই এ ধরনের হাইড্রোকার্বনের নাম ত্যালিফেটিক হাইড্রোকার্বন দেওয়া হয়েছে।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.09724,
+              0.35526,
+              0.89517,
+              0.45474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আ্যালিফেটিক হাইড্রোকার্বন দুই ধরনের- (i) ye শিকল হাইড্রোকার্বন এবং (ii) বদ্ধ শিকল হাইড্রোকার্বন।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.09724,
+              0.35526,
+              0.89517,
+              0.45474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাইক্লোপোপিন সাইক্লোবিউটিন বদ্ধ শিকল হাইড্রোকার্বনকে অনেক সময় আ্যালিসাইক্রিক হাইড্রোকার্বনও বলা হয়।",
+            "pdf_page": 272,
+            "bbox_normalized": [
+              0.09724,
+              0.54474,
+              0.74483,
+              0.62105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "(৮) অসম্পৃন্ত ys শিকল হাইড্রোকার্বন (Unsaturated Open Chain Hydrocarbons): যে ys শিকল হাইড্রোকার্বনে এক বা একাধিক কার্বন-কার্বন দ্বিবন্ধন বা কার্বন-কার্বন ত্রিবন্ধন থাকে, তাকে অসম্পৃন্ত YE শিকল হাইড্রোকার্বন বলে।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.1,
+              0.78526,
+              0.89448,
+              0.85789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হাইদ্রোকার্বন হলো শুধু কার্বন ও হাইড্রোজেন এর সমন্বয়ে গঠিত যৌগ।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.1,
+              0.17263,
+              0.89448,
+              0.24684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হাইড্রোকার্বন মূলত দুই প্রকার: (i) আ্যালিফেটিক হাইড্রোকার্বন ও (ii) আারোমেটিক হাইড্রোকার্বন।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.10207,
+              0.26632,
+              0.8669,
+              0.28684
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই এ ধরনের হাইড্রোকার্বনের নাম ত্যালিফেটিক হাইড্রোকার্বন দেওয়া হয়েছে।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.09724,
+              0.35526,
+              0.89517,
+              0.45474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "(৮) অসম্পৃন্ত ys শিকল হাইড্রোকার্বন (Unsaturated Open Chain Hydrocarbons): যে ys শিকল হাইড্রোকার্বনে এক বা একাধিক কার্বন-কার্বন দ্বিবন্ধন বা কার্বন-কার্বন ত্রিবন্ধন থাকে, তাকে অসম্পৃন্ত YE শিকল হাইড্রোকার্বন বলে।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.1,
+              0.78526,
+              0.89448,
+              0.85789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হাইদ্রোকার্বন হলো শুধু কার্বন ও হাইড্রোজেন এর সমন্বয়ে গঠিত যৌগ।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.1,
+              0.17263,
+              0.89448,
+              0.24684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শুধু C ও H থাকলেই হাইড্রোকার্বন।"
+      ],
+      "memory_cue": "শুধু C ও H থাকলেই হাইড্রোকার্বন।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_11_3",
+      "chapter_id": "ssc_chemistry_bn_2026_ch11",
+      "number": "11.3",
+      "title": "সম্পৃক্ত হাইড্রোকার্বন: অ্যালকেন",
+      "pdf_page_start": 274,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.10552,
+        0.10895,
+        0.50276,
+        0.13684
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 277,
+      "ocr_title": "PAS হাইড্রোকার্বন: আালকেন",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "অ্যালকেন খোলা শিকলের সম্পৃক্ত হাইড্রোকার্বন।",
+      "description_blocks": [
+        {
+          "text": "এতে কার্বন-কার্বন একক বন্ধন থাকে। সাধারণ সংকেত CₙH₂ₙ₊₂ শুধু খোলা শিকলের সম্পৃক্ত অ্যালকেনে প্রযোজ্য।",
+          "pdf_page": 274,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সাধারণ সংকেতের শর্ত মনে রাখো।",
+          "pdf_page": 274,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_3_recall01",
+          "question": "প্রোপেনের সংকেত কী?",
+          "answer": "C₃H₈।",
+          "source_pdf_page": 274,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0274.webp",
+      "source_pdf_pages": [
+        274,
+        275,
+        276,
+        277
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_chemistry_bn_2026_eq_p0274_01",
+        "ssc_chemistry_bn_2026_eq_p0276_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যে সকল হাইড্রোকার্বনের কার্বন শিকলে কার্বন-কার্বন একক বন্ধন বিদ্যমান থাকে তাকে আ্যালকেন বলে।",
+            "pdf_page": 274,
+            "bbox_normalized": [
+              0.10069,
+              0.19421,
+              0.75448,
+              0.43158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii) আ্যালকেনের ক্ষেত্রে কার্বন সংখ্যার গ্রিক সংখ্যাসুচক শব্দের শেষে এন (ane) যোগ করে নামকরণ করা হয়।",
+            "pdf_page": 274,
+            "bbox_normalized": [
+              0.10069,
+              0.67842,
+              0.89517,
+              0.72474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আযালকেন থেকে একটি হাইড্রোজেন পরমাণু অপসারণ করলে যে একযোজী মূলকের সৃষ্টি হয় তাকে আালকাইল মূলক বলে।",
+            "pdf_page": 274,
+            "bbox_normalized": [
+              0.09793,
+              0.76632,
+              0.89862,
+              0.94632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কার্বন ডাই-অক্সাইভ থেকে: নিকেল প্রভাবকের উপস্থিতিতে কার্বন ডাই-অক্সাইডের সাথে হাইড্রোজেনকে 250°C তাপমাত্রায় উত্তপ্ত করলে মিথেন এবং পানি উৎপন্ন হয়।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.10138,
+              0.9,
+              0.89655,
+              0.94474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সোডালাইম (NaOH + CaO) এর সাথে উত্তপ্ত করলে মিথেন এবং সোডিয়াম কার্বনেট উৎপন্ন হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.09862,
+              0.44263,
+              0.89241,
+              0.51263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক্লোরিনের সাথে বিক্রিয়া: অতিবেগুনি (UV) আলোর উপস্থিতিতে মিথেনের সাথে ক্লোরিন মিশ্রিত করলে টে্রাক্লোরো মিথেন উৎপন্ন হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.10207,
+              0.11526,
+              0.89103,
+              0.16684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যে সকল হাইড্রোকার্বনের কার্বন শিকলে কার্বন-কার্বন একক বন্ধন বিদ্যমান থাকে তাকে আ্যালকেন বলে।",
+            "pdf_page": 274,
+            "bbox_normalized": [
+              0.10069,
+              0.19421,
+              0.75448,
+              0.43158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii) আ্যালকেনের ক্ষেত্রে কার্বন সংখ্যার গ্রিক সংখ্যাসুচক শব্দের শেষে এন (ane) যোগ করে নামকরণ করা হয়।",
+            "pdf_page": 274,
+            "bbox_normalized": [
+              0.10069,
+              0.67842,
+              0.89517,
+              0.72474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আযালকেন থেকে একটি হাইড্রোজেন পরমাণু অপসারণ করলে যে একযোজী মূলকের সৃষ্টি হয় তাকে আালকাইল মূলক বলে।",
+            "pdf_page": 274,
+            "bbox_normalized": [
+              0.09793,
+              0.76632,
+              0.89862,
+              0.94632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কার্বন ডাই-অক্সাইভ থেকে: নিকেল প্রভাবকের উপস্থিতিতে কার্বন ডাই-অক্সাইডের সাথে হাইড্রোজেনকে 250°C তাপমাত্রায় উত্তপ্ত করলে মিথেন এবং পানি উৎপন্ন হয়।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.10138,
+              0.9,
+              0.89655,
+              0.94474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যে সকল হাইড্রোকার্বনের কার্বন শিকলে কার্বন-কার্বন একক বন্ধন বিদ্যমান থাকে তাকে আ্যালকেন বলে।",
+            "pdf_page": 274,
+            "bbox_normalized": [
+              0.10069,
+              0.19421,
+              0.75448,
+              0.43158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আযালকেন থেকে একটি হাইড্রোজেন পরমাণু অপসারণ করলে যে একযোজী মূলকের সৃষ্টি হয় তাকে আালকাইল মূলক বলে।",
+            "pdf_page": 274,
+            "bbox_normalized": [
+              0.09793,
+              0.76632,
+              0.89862,
+              0.94632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সাধারণ সংকেতের শর্ত মনে রাখো।"
+      ],
+      "memory_cue": "সাধারণ সংকেতের শর্ত মনে রাখো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_11_4",
+      "chapter_id": "ssc_chemistry_bn_2026_ch11",
+      "number": "11.4",
+      "title": "অসম্পৃক্ত হাইড্রোকার্বন: অ্যালকিন ও অ্যালকাইন",
+      "pdf_page_start": 277,
+      "heading_line": 16,
+      "heading_bbox": [
+        0.11034,
+        0.74947,
+        0.68345,
+        0.78263
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 281,
+      "ocr_title": "PIAS হাইড্রোকার্বন: আযালকিন ও আযালকাইন",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "অ্যালকিনে C=C এবং অ্যালকাইনে C≡C বন্ধন থাকে।",
+      "description_blocks": [
+        {
+          "text": "অসম্পৃক্ত বন্ধনে সংযোজন বিক্রিয়া হতে পারে। একটি দ্বিবন্ধনযুক্ত খোলা শিকলের অ্যালকিন CₙH₂ₙ এবং একটি ত্রিবন্ধনযুক্ত অ্যালকাইন CₙH₂ₙ₋₂।",
+          "pdf_page": 277,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বন্ধনের ধরন ও সংখ্যা দিয়ে শ্রেণি চিনো।",
+          "pdf_page": 277,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_4_recall01",
+          "question": "ইথিন ও ইথাইনের সংকেত কী?",
+          "answer": "C₂H₄ ও C₂H₂।",
+          "source_pdf_page": 277,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0277.webp",
+      "source_pdf_pages": [
+        277,
+        278,
+        279
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_chemistry_bn_2026_eq_p0278_01",
+        "ssc_chemistry_bn_2026_eq_p0278_02",
+        "ssc_chemistry_bn_2026_eq_p0278_03",
+        "ssc_chemistry_bn_2026_eq_p0278_04",
+        "ssc_chemistry_bn_2026_eq_p0278_05",
+        "ssc_chemistry_bn_2026_eq_p0279_01",
+        "ssc_chemistry_bn_2026_eq_p0279_02",
+        "ssc_chemistry_bn_2026_eq_p0279_03",
+        "ssc_chemistry_bn_2026_eq_p0280_01",
+        "ssc_chemistry_bn_2026_eq_p0280_02",
+        "ssc_chemistry_bn_2026_eq_p0280_03",
+        "ssc_chemistry_bn_2026_eq_p0280_04",
+        "ssc_chemistry_bn_2026_eq_p0281_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যে জৈব যৌগের কার্বন শিকলে অন্তত একটি কার্বন-কার্বন দ্বিবন্ধন থাকে তাকে ত্যালকিন বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.10414,
+              0.88368,
+              0.89724,
+              0.92947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আযালকিনের প্রস্তুতি ইথাইল ক্লোরাইড থেকে: ইথাইল ক্লোরাইড এর সাথে সোডিয়াম হাইড্রোক্সাইডের আ্যালকোহলীয় দ্রবণকে উত্তপ্ত করলে ইথিন, সোডিয়াম ক্লোরাইড এবং পানি উৎপন্ন হয়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.10138,
+              0.37421,
+              0.88621,
+              0.45579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইথানল থেকে: ইথানলের সাথে অতিরিক্ত গাঢ় সালফিউরিক এসিডকে উত্তপ্ত করলে ইথিন এবং পানি উৎপন্ন হয়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.10483,
+              0.56368,
+              0.89931,
+              0.60684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হাইড্রোজেন সংযোজন: নিকেল প্রভাবকের উপস্থিতিতে ইথিনকে হাইড্রোজেনের সাথে 180-200°C তাপমাত্রায় উত্তপ্ত করলে ইথেন উৎপন্ন হয়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.10207,
+              0.81947,
+              0.89793,
+              0.86737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আযালকোহলকে পরিবেশবান্ধব জ্বালানি হিসেবে ব্যবহার করা হয় এবং পোন্ট্রোলিয়াম শিল্পে দ্রাবক হিসেবে ব্যবহার করা হয় বলে এই বিক্রিয়া অত্যন্ত গুরুত্বপূর্ণ ।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.10138,
+              0.24789,
+              0.90069,
+              0.29947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইথিন যে অসম্পৃন্ত যৌগ তা এই বিকিয়া দ্বারা প্রমাণিত হয়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.10207,
+              0.31211,
+              0.90138,
+              0.41579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যে জৈব যৌগের কার্বন শিকলে অন্তত একটি কার্বন-কার্বন দ্বিবন্ধন থাকে তাকে ত্যালকিন বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.10414,
+              0.88368,
+              0.89724,
+              0.92947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আযালকিনের প্রস্তুতি ইথাইল ক্লোরাইড থেকে: ইথাইল ক্লোরাইড এর সাথে সোডিয়াম হাইড্রোক্সাইডের আ্যালকোহলীয় দ্রবণকে উত্তপ্ত করলে ইথিন, সোডিয়াম ক্লোরাইড এবং পানি উৎপন্ন হয়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.10138,
+              0.37421,
+              0.88621,
+              0.45579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইথানল থেকে: ইথানলের সাথে অতিরিক্ত গাঢ় সালফিউরিক এসিডকে উত্তপ্ত করলে ইথিন এবং পানি উৎপন্ন হয়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.10483,
+              0.56368,
+              0.89931,
+              0.60684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হাইড্রোজেন সংযোজন: নিকেল প্রভাবকের উপস্থিতিতে ইথিনকে হাইড্রোজেনের সাথে 180-200°C তাপমাত্রায় উত্তপ্ত করলে ইথেন উৎপন্ন হয়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.10207,
+              0.81947,
+              0.89793,
+              0.86737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যে জৈব যৌগের কার্বন শিকলে অন্তত একটি কার্বন-কার্বন দ্বিবন্ধন থাকে তাকে ত্যালকিন বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.10414,
+              0.88368,
+              0.89724,
+              0.92947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আযালকোহলকে পরিবেশবান্ধব জ্বালানি হিসেবে ব্যবহার করা হয় এবং পোন্ট্রোলিয়াম শিল্পে দ্রাবক হিসেবে ব্যবহার করা হয় বলে এই বিক্রিয়া অত্যন্ত গুরুত্বপূর্ণ ।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.10138,
+              0.24789,
+              0.90069,
+              0.29947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বন্ধনের ধরন ও সংখ্যা দিয়ে শ্রেণি চিনো।"
+      ],
+      "memory_cue": "বন্ধনের ধরন ও সংখ্যা দিয়ে শ্রেণি চিনো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_11_5",
+      "chapter_id": "ssc_chemistry_bn_2026_ch11",
+      "number": "11.5",
+      "title": "অ্যালকোহল, অ্যালডিহাইড ও ফ্যাটি এসিড",
+      "pdf_page_start": 281,
+      "heading_line": 6,
+      "heading_bbox": [
+        0.10552,
+        0.26158,
+        0.63034,
+        0.29211
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 284,
+      "ocr_title": "আালকোহল, আালডিহাইড ও ফ্যাটি এসিড",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "কার্যকরী মূলক অ্যালকোহল, অ্যালডিহাইড ও কার্বক্সিলিক এসিডকে আলাদা করে।",
+      "description_blocks": [
+        {
+          "text": "অ্যালকোহলে উপযুক্ত কার্বনে –OH, অ্যালডিহাইডে –CHO এবং কার্বক্সিলিক এসিডে –COOH থাকে। মূলক বদলালে রাসায়নিক আচরণ বদলায়।",
+          "pdf_page": 281,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কার্বন কঙ্কাল + মূলক = পরিচয়।",
+          "pdf_page": 281,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_5_recall01",
+          "question": "ইথানয়িক এসিডের কার্যকরী মূলক কী?",
+          "answer": "–COOH।",
+          "source_pdf_page": 281,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0281.webp",
+      "source_pdf_pages": [
+        281,
+        282,
+        283
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_chemistry_bn_2026_lesson_11_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            282
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_chemistry_bn_2026_eq_p0281_01",
+        "ssc_chemistry_bn_2026_eq_p0282_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পানি সংযোজন: 80°C তাপমাত্রায় ইথাইন এর মধ্যে 20% সালফিউরিক এসিড এবং 2% মারকিউরিক সালফেট দ্রবণ যোগ করলে ইথান্যাল উৎপন্ন হয়।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.10207,
+              0.23,
+              0.89793,
+              0.27737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফ্যাটি এসিডসমূহ জলীয় ভ্রবণে সামান্য পরিমাণে আয়নিত হয়।",
+            "pdf_page": 283,
+            "bbox_normalized": [
+              0.10138,
+              0.44684,
+              0.89931,
+              0.54947
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নামকরণ: মূল আ্যালকেনের ইংরেজি নামের শেষের ‘e’ বাদ দিয়ে অয়িক এসিড (০1০ acid) FW করে জৈব এসিডের নামকরণ করা হয়।",
+            "pdf_page": 283,
+            "bbox_normalized": [
+              0.10207,
+              0.12,
+              0.89586,
+              0.17
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইথান্যাল থেকে: ইথান্যালের মধ্যে লঘু সালফিউরিক এসিড ও পটাশিয়াম ডাইকোমেট যোগ করলে ইথানয়িক এসিড উৎপন্ন হয়।",
+            "pdf_page": 283,
+            "bbox_normalized": [
+              0.10483,
+              0.21053,
+              0.90207,
+              0.31158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভিনেগার: ইথানয়িক এসিডের 4% থেকে 10% জলীয় দ্রবণকে ভিনেগার (Vinegar) বলে ।",
+            "pdf_page": 283,
+            "bbox_normalized": [
+              0.10345,
+              0.61895,
+              0.90069,
+              0.69526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পেট্রোলিয়ামের প্রধান উপাদান হচ্ছে হাইড্রোকার্বন (আযালকেন, আ্যালকিন ও ত্যালকাইন) এবং এই হাইড্রোকার্বন থেকেও আযালকোহল, আ্যালডিহাইড ও জৈব এসিড প্রস্তুত করা যায়।",
+            "pdf_page": 283,
+            "bbox_normalized": [
+              0.10138,
+              0.75421,
+              0.89862,
+              0.82842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পানি সংযোজন: 80°C তাপমাত্রায় ইথাইন এর মধ্যে 20% সালফিউরিক এসিড এবং 2% মারকিউরিক সালফেট দ্রবণ যোগ করলে ইথান্যাল উৎপন্ন হয়।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.10207,
+              0.23,
+              0.89793,
+              0.27737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফ্যাটি এসিডসমূহ জলীয় ভ্রবণে সামান্য পরিমাণে আয়নিত হয়।",
+            "pdf_page": 283,
+            "bbox_normalized": [
+              0.10138,
+              0.44684,
+              0.89931,
+              0.54947
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নামকরণ: মূল আ্যালকেনের ইংরেজি নামের শেষের ‘e’ বাদ দিয়ে অয়িক এসিড (০1০ acid) FW করে জৈব এসিডের নামকরণ করা হয়।",
+            "pdf_page": 283,
+            "bbox_normalized": [
+              0.10207,
+              0.12,
+              0.89586,
+              0.17
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইথান্যাল থেকে: ইথান্যালের মধ্যে লঘু সালফিউরিক এসিড ও পটাশিয়াম ডাইকোমেট যোগ করলে ইথানয়িক এসিড উৎপন্ন হয়।",
+            "pdf_page": 283,
+            "bbox_normalized": [
+              0.10483,
+              0.21053,
+              0.90207,
+              0.31158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ভিনেগার: ইথানয়িক এসিডের 4% থেকে 10% জলীয় দ্রবণকে ভিনেগার (Vinegar) বলে ।",
+            "pdf_page": 283,
+            "bbox_normalized": [
+              0.10345,
+              0.61895,
+              0.90069,
+              0.69526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পেট্রোলিয়ামের প্রধান উপাদান হচ্ছে হাইড্রোকার্বন (আযালকেন, আ্যালকিন ও ত্যালকাইন) এবং এই হাইড্রোকার্বন থেকেও আযালকোহল, আ্যালডিহাইড ও জৈব এসিড প্রস্তুত করা যায়।",
+            "pdf_page": 283,
+            "bbox_normalized": [
+              0.10138,
+              0.75421,
+              0.89862,
+              0.82842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কার্বন কঙ্কাল + মূলক = পরিচয়।"
+      ],
+      "memory_cue": "কার্বন কঙ্কাল + মূলক = পরিচয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_11_6",
+      "chapter_id": "ssc_chemistry_bn_2026_ch11",
+      "number": "11.6",
+      "title": "অ্যালকোহল, অ্যালডিহাইড ও জৈব এসিডের ব্যবহার",
+      "pdf_page_start": 284,
+      "heading_line": 11,
+      "heading_bbox": [
+        0.10966,
+        0.36368,
+        0.74138,
+        0.39526
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 285,
+      "ocr_title": "আযালকোহল, আযালডিহাইড ও জৈব এসিডের ব্যবহার",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "জৈব যৌগের ব্যবহার তার দ্রাবকতা, বিক্রিয়াশীলতা ও অন্যান্য ধর্মের ওপর নির্ভর করে।",
+      "description_blocks": [
+        {
+          "text": "ইথানল দ্রাবক ও জ্বালানিতে, ইথানয়িক এসিড বিভিন্ন শিল্প ও খাদ্যপ্রসঙ্গে ব্যবহৃত হয়। উপযোগী ব্যবহার নির্দিষ্ট বিশুদ্ধতা ও মাত্রানির্ভর।",
+          "pdf_page": 284,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ধর্ম দিয়ে ব্যবহার ব্যাখ্যা করো।",
+          "pdf_page": 284,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_6_recall01",
+          "question": "ভিনেগারের প্রধান অম্ল কোনটি?",
+          "answer": "পাতলা ইথানয়িক বা অ্যাসিটিক এসিড।",
+          "source_pdf_page": 284,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0284.webp",
+      "source_pdf_pages": [
+        284,
+        285
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "রাসায়নিক শিল্পে ইথানয়িক এসিড, বিভিন্ন জৈব এসিডের এস্টার প্রস্তুত করা হয়।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.10069,
+              0.45632,
+              0.90069,
+              0.71684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইথানলকে প্রধানত পারফিউম, কসমেটিকস ও ওষুধ শিল্পে দ্রাবক হিসেবে ব্যবহার করা হয়।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.10069,
+              0.45632,
+              0.90069,
+              0.71684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফার্মাসিউটিক্যাল গ্রেডের ইথানলকে ওষুধ শিল্পে এবং রেকটিফাইড স্পিরিটকে হোমিও ওষুধে ব্যবহার করা হয়।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.10069,
+              0.45632,
+              0.90069,
+              0.71684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পারফিউমে ইথানল ব্যবহারের পূর্বে তাকে গন্ধমুস্ত করা হয়।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.10069,
+              0.45632,
+              0.90069,
+              0.71684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ওষুধ ও খাদ্য শিল্প ব্যতীত অন্য শিল্পে রেকটিফাইড স্পিরিট সামান্য মিথানল যোগে বিষান্ত করে ব্যবহার করা হয়।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.10069,
+              0.45632,
+              0.90069,
+              0.71684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জৈব এসিডের ব্যাকটেরিয়া ধ্বংস করার ক্ষমতা থাকায় একে খাদ্য সংরক্ষক হিসেবে ব্যবহার করা হয়।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1,
+              0.19368,
+              0.89931,
+              0.32421
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "রাসায়নিক শিল্পে ইথানয়িক এসিড, বিভিন্ন জৈব এসিডের এস্টার প্রস্তুত করা হয়।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.10069,
+              0.45632,
+              0.90069,
+              0.71684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইথানলকে প্রধানত পারফিউম, কসমেটিকস ও ওষুধ শিল্পে দ্রাবক হিসেবে ব্যবহার করা হয়।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.10069,
+              0.45632,
+              0.90069,
+              0.71684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফার্মাসিউটিক্যাল গ্রেডের ইথানলকে ওষুধ শিল্পে এবং রেকটিফাইড স্পিরিটকে হোমিও ওষুধে ব্যবহার করা হয়।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.10069,
+              0.45632,
+              0.90069,
+              0.71684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পারফিউমে ইথানল ব্যবহারের পূর্বে তাকে গন্ধমুস্ত করা হয়।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.10069,
+              0.45632,
+              0.90069,
+              0.71684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": [
+          {
+            "text": "জৈব এসিডের ব্যাকটেরিয়া ধ্বংস করার ক্ষমতা থাকায় একে খাদ্য সংরক্ষক হিসেবে ব্যবহার করা হয়।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1,
+              0.19368,
+              0.89931,
+              0.32421
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "ধর্ম দিয়ে ব্যবহার ব্যাখ্যা করো।"
+      ],
+      "memory_cue": "ধর্ম দিয়ে ব্যবহার ব্যাখ্যা করো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_11_7",
+      "chapter_id": "ssc_chemistry_bn_2026_ch11",
+      "number": "11.7",
+      "title": "পলিমার",
+      "pdf_page_start": 285,
+      "heading_line": 9,
+      "heading_bbox": [
+        0.10828,
+        0.36105,
+        0.39655,
+        0.38789
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Polymer",
+      "pdf_page_end": 291,
+      "ocr_title": "পলিমার",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "পলিমারে অনেক মনোমার একত্রে দীর্ঘ অণু বা জালক গঠন করে।",
+      "description_blocks": [
+        {
+          "text": "সংযোজন ও ঘনীভবন পলিমারকরণ ভিন্ন পথে হয়। সব পলিমার একইভাবে পচে বা পুনর্ব্যবহার হয় না।",
+          "pdf_page": 285,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মনোমার পুনরাবৃত্তি → পলিমার।",
+          "pdf_page": 285,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_7_recall01",
+          "question": "পলিথিনের মনোমার কী?",
+          "answer": "ইথিন।",
+          "source_pdf_page": 285,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0285.webp",
+      "source_pdf_pages": [
+        285,
+        286
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_chemistry_bn_2026_eq_p0286_01",
+        "ssc_chemistry_bn_2026_eq_p0286_02",
+        "ssc_chemistry_bn_2026_eq_p0290_01",
+        "ssc_chemistry_bn_2026_eq_p0291_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যে বিক্িয়ায় কোনো পদার্থের অনেকগুলো ক্ষুদ্র অণু পরস্পর যুক্ত হয়ে বৃহৎ অণু গঠন করে সেই বিক্রিয়াকে পলিমারকরণ বিক্রিয়া (Polymerization Reaction) বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1,
+              0.41684,
+              0.89793,
+              0.52211
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পলিমারকরণ বিক্রিয়ায় যে ছোট অণুগুলো অংশগ্রহণ করে তাদের প্রত্যেকটিকে এক একটি মনোমার (monomer) বলে এবং বিক্রিয়ার ফলে যে বৃহৎ অণু গঠিত হয় তাকে পলিমার অণু বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1,
+              0.41684,
+              0.89793,
+              0.52211
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হলে তাকে বলে ডাইমার (dimer), তিনটি মনোমার একসাথে যুন্ত হয়ে তৈরি হয় ট্রাইমার (trimer) | এভাবে অনেকগুলো মনোমার এক সাথে যুক্ত হয়ে পলিমারের সৃষ্টি হয়।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1,
+              0.52316,
+              0.90069,
+              0.59947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে পলিমারকরণ Rea মনোমার অণুগুলো সরাসরি একে অপরের সাথে যুন্ত হয়ে দীর্ঘ শিকলবিশিষ্ট পলিমার গঠন করে তাকে সংযোজন পলিমারকরণ বিক্রিয়া বলা হয়।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09931,
+              0.73105,
+              0.90276,
+              0.80684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংযোজন পলিমারকরণ বিক্রিয়ায় গঠিত পলিমারকে সংযোজন পলিমার বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09931,
+              0.73105,
+              0.90276,
+              0.80684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে পলিমারকরণ বিক্িয়ায় মনোমার অণুসমূহ পরস্পরের সাথে যুক্ত হবার সময় ক্ষুদ্র ক্ষুদ্র অণু যেমন: H,0, CO, ইত্যাদি অপসারণ করে সেই পলিমারকরণ বিক্রিয়াকে ঘনীভবন পলিমারকরণ বিক্রিয়া বলা হয়।",
+            "pdf_page": 286,
+            "bbox_normalized": [
+              0.10138,
+              0.57421,
+              0.9,
+              0.65105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যে বিক্িয়ায় কোনো পদার্থের অনেকগুলো ক্ষুদ্র অণু পরস্পর যুক্ত হয়ে বৃহৎ অণু গঠন করে সেই বিক্রিয়াকে পলিমারকরণ বিক্রিয়া (Polymerization Reaction) বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1,
+              0.41684,
+              0.89793,
+              0.52211
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পলিমারকরণ বিক্রিয়ায় যে ছোট অণুগুলো অংশগ্রহণ করে তাদের প্রত্যেকটিকে এক একটি মনোমার (monomer) বলে এবং বিক্রিয়ার ফলে যে বৃহৎ অণু গঠিত হয় তাকে পলিমার অণু বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1,
+              0.41684,
+              0.89793,
+              0.52211
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হলে তাকে বলে ডাইমার (dimer), তিনটি মনোমার একসাথে যুন্ত হয়ে তৈরি হয় ট্রাইমার (trimer) | এভাবে অনেকগুলো মনোমার এক সাথে যুক্ত হয়ে পলিমারের সৃষ্টি হয়।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1,
+              0.52316,
+              0.90069,
+              0.59947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে পলিমারকরণ Rea মনোমার অণুগুলো সরাসরি একে অপরের সাথে যুন্ত হয়ে দীর্ঘ শিকলবিশিষ্ট পলিমার গঠন করে তাকে সংযোজন পলিমারকরণ বিক্রিয়া বলা হয়।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09931,
+              0.73105,
+              0.90276,
+              0.80684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যে বিক্িয়ায় কোনো পদার্থের অনেকগুলো ক্ষুদ্র অণু পরস্পর যুক্ত হয়ে বৃহৎ অণু গঠন করে সেই বিক্রিয়াকে পলিমারকরণ বিক্রিয়া (Polymerization Reaction) বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1,
+              0.41684,
+              0.89793,
+              0.52211
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পলিমারকরণ বিক্রিয়ায় যে ছোট অণুগুলো অংশগ্রহণ করে তাদের প্রত্যেকটিকে এক একটি মনোমার (monomer) বলে এবং বিক্রিয়ার ফলে যে বৃহৎ অণু গঠিত হয় তাকে পলিমার অণু বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1,
+              0.41684,
+              0.89793,
+              0.52211
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হলে তাকে বলে ডাইমার (dimer), তিনটি মনোমার একসাথে যুন্ত হয়ে তৈরি হয় ট্রাইমার (trimer) | এভাবে অনেকগুলো মনোমার এক সাথে যুক্ত হয়ে পলিমারের সৃষ্টি হয়।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1,
+              0.52316,
+              0.90069,
+              0.59947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংযোজন পলিমারকরণ বিক্রিয়ায় গঠিত পলিমারকে সংযোজন পলিমার বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09931,
+              0.73105,
+              0.90276,
+              0.80684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মনোমার পুনরাবৃত্তি → পলিমার।"
+      ],
+      "memory_cue": "মনোমার পুনরাবৃত্তি → পলিমার।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

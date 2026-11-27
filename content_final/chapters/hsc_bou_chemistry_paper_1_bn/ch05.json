@@ -1,0 +1,2188 @@
+{
+  "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch05",
+  "number": "5",
+  "title": "রাসায়নিক পরিবর্তন",
+  "pdf_page_start": 195,
+  "pdf_page_end": 228,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_chemistry_paper_1_bn",
+  "lessons": [
+    {
+      "number": "5.1",
+      "title": "রাসায়নিক বিক্রিয়া",
+      "printed_page": 186,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 196,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12588,
+        0.09727,
+        0.24264,
+        0.12
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_1",
+      "pdf_page_end": 201,
+      "overview": "রাসায়নিক বিক্রিয়ায় পরমাণুর নতুন সংযোগ ও বিন্যাস তৈরি হয়।",
+      "description_blocks": [
+        {
+          "text": "সমতা করা সমীকরণে মৌল ও আধানের হিসাব মেলে। বিপজ্জনক বর্জ্য কমানো ও উপযোগী উৎপাদ বাড়ানো green chemistry-এর উদ্দেশ্যের অংশ।",
+          "pdf_page": 196,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সাম্য করা সমীকরণ ভর-হিসাবের ভিত্তি।",
+          "pdf_page": 196,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• গ্রিন কেমিস্ট্রি সম্পর্কে বর্ণনা করতে পারবেন।",
+          "pdf_page": 196
+        },
+        {
+          "text": "• একমুখী বিক্রিয়া বর্ণনা করতে পারবেন।",
+          "pdf_page": 196
+        },
+        {
+          "text": "• উভমুখী বিক্রিয়া বর্ণনা করতে পারবেন।",
+          "pdf_page": 196
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_1_recall01",
+          "question": "সমীকরণ সমতায় উপসূচক বদলানো যায়?",
+          "answer": "না; সহগ বদলাতে হয়।",
+          "source_pdf_page": 196,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0196.webp",
+      "source_pdf_pages": [
+        196,
+        200
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            199,
+            201
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0197_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0199_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0201_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তাই রসায়ন শিল্পকারখানায় ও গবেষণাগারে ক্ষতিকর রাসায়নিক পদার্থ উৎপাদন হ্রাস বা বন্ধ করা, ঝুঁকিপূর্ণ বর্জ্য হ্রাস, শ্রমিক ও ভোক্তাদের ঝুঁকিপূর্ণ পদার্থের ব্যবহার হ্রাস বা বন্ধ বা প্রতিস্থাপন করার জন্য সবুজ রসায়নে নতুন বিকল্প উৎপাদ অনুসন্ধান এবং সংশ্লেষণ প্রক্রিয়ার আবিষ্কার, পরিবর্তন, পরিমার্জন, ডিজাইন ও প্রয়োগ অধ্যয়ন করা হয়।",
+            "pdf_page": 196,
+            "bbox_normalized": [
+              0.11765,
+              0.36455,
+              0.88762,
+              0.67697
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আর যে বিক্রিয়ক তুল্য পরিমাণ অপেক্ষা কম থাকে ও বিক্রিয়ায় সম্পূর্ণরূপে বিক্রিয়া করে নিঃশেষ হয় তাকে 'লিমিটিং বিক্রিয়ক' (Limiting reagent) বলে।",
+            "pdf_page": 196,
+            "bbox_normalized": [
+              0.11765,
+              0.36455,
+              0.88762,
+              0.67697
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্টয়কিওমেট্রি ও উৎপাদের শতকরা পরিমাণ (Stoichiometry and Percentage of Yield) : কোনো নির্দিষ্ট একটি বিক্রিয়ক অপর কোনো বিক্রিয়কের সাথে নির্দিষ্ট অনুপাতে বিক্রিয়া করে নির্দিষ্ট পরিমাণ উৎপাদ তৈরি হয়।",
+            "pdf_page": 196,
+            "bbox_normalized": [
+              0.11765,
+              0.69061,
+              0.88761,
+              0.88848
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক্ষেত্রে একটি বিক্রিয়কের সাথে অপর বিক্রিয়কের ভর অনুপাতে বা আয়তন অনুপাতে বা মোল অনুপাতে বিক্রিয়ায় উৎপাদ তৈরি হয়।",
+            "pdf_page": 196,
+            "bbox_normalized": [
+              0.11765,
+              0.69061,
+              0.88761,
+              0.88848
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিরাপদ ও পরিবেশ বান্ধব উৎপাদ উৎপাদনের পদ্ধতিকে অনুসরণ করা, যেসব পদ্ধতির মাধ্যমে সর্বোচ্চ পরিমাণ উৎপাদ উৎপন্ন হয় এবং কোনো বর্জ্য যেন উৎপন্ন না হয়।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.12471,
+              0.18394,
+              0.87859,
+              0.23784
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "না, সেসব বিক্রিয়াগুলোকে একমুখী বিক্রিয়া হিসেবে ধরা হয়ে থাকে।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.12471,
+              0.2397,
+              0.87836,
+              0.27722
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তাই রসায়ন শিল্পকারখানায় ও গবেষণাগারে ক্ষতিকর রাসায়নিক পদার্থ উৎপাদন হ্রাস বা বন্ধ করা, ঝুঁকিপূর্ণ বর্জ্য হ্রাস, শ্রমিক ও ভোক্তাদের ঝুঁকিপূর্ণ পদার্থের ব্যবহার হ্রাস বা বন্ধ বা প্রতিস্থাপন করার জন্য সবুজ রসায়নে নতুন বিকল্প উৎপাদ অনুসন্ধান এবং সংশ্লেষণ প্রক্রিয়ার আবিষ্কার, পরিবর্তন, পরিমার্জন, ডিজাইন ও প্রয়োগ অধ্যয়ন করা হয়।",
+            "pdf_page": 196,
+            "bbox_normalized": [
+              0.11765,
+              0.36455,
+              0.88762,
+              0.67697
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আর যে বিক্রিয়ক তুল্য পরিমাণ অপেক্ষা কম থাকে ও বিক্রিয়ায় সম্পূর্ণরূপে বিক্রিয়া করে নিঃশেষ হয় তাকে 'লিমিটিং বিক্রিয়ক' (Limiting reagent) বলে।",
+            "pdf_page": 196,
+            "bbox_normalized": [
+              0.11765,
+              0.36455,
+              0.88762,
+              0.67697
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্টয়কিওমেট্রি ও উৎপাদের শতকরা পরিমাণ (Stoichiometry and Percentage of Yield) : কোনো নির্দিষ্ট একটি বিক্রিয়ক অপর কোনো বিক্রিয়কের সাথে নির্দিষ্ট অনুপাতে বিক্রিয়া করে নির্দিষ্ট পরিমাণ উৎপাদ তৈরি হয়।",
+            "pdf_page": 196,
+            "bbox_normalized": [
+              0.11765,
+              0.69061,
+              0.88761,
+              0.88848
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক্ষেত্রে একটি বিক্রিয়কের সাথে অপর বিক্রিয়কের ভর অনুপাতে বা আয়তন অনুপাতে বা মোল অনুপাতে বিক্রিয়ায় উৎপাদ তৈরি হয়।",
+            "pdf_page": 196,
+            "bbox_normalized": [
+              0.11765,
+              0.69061,
+              0.88761,
+              0.88848
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আর যে বিক্রিয়ক তুল্য পরিমাণ অপেক্ষা কম থাকে ও বিক্রিয়ায় সম্পূর্ণরূপে বিক্রিয়া করে নিঃশেষ হয় তাকে 'লিমিটিং বিক্রিয়ক' (Limiting reagent) বলে।",
+            "pdf_page": 196,
+            "bbox_normalized": [
+              0.11765,
+              0.36455,
+              0.88762,
+              0.67697
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সাম্য করা সমীকরণ ভর-হিসাবের ভিত্তি।"
+      ],
+      "memory_cue": "সাম্য করা সমীকরণ ভর-হিসাবের ভিত্তি।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.2",
+      "title": "রাসায়নিক বিক্রিয়ার গতি",
+      "printed_page": 191,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 201,
+      "heading_line": 7,
+      "heading_bbox": [
+        0.1251,
+        0.13212,
+        0.24406,
+        0.15485
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_2",
+      "pdf_page_end": 204,
+      "overview": "বিক্রিয়ার হার সময়প্রতি concentration পরিবর্তনের পরিমাপ।",
+      "description_blocks": [
+        {
+          "text": "ভিন্ন সহগের পদে normalized rate সংজ্ঞা ব্যবহার করলে একই বিক্রিয়ার rate মেলে। order সাধারণত পরীক্ষা থেকে পাওয়া যায়।",
+          "pdf_page": 201,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সহগ দেখে সব rate law অনুমান নয়।",
+          "pdf_page": 201,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• রাসায়নিক বিক্রিয়ার গতি ও হার ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 201
+        },
+        {
+          "text": "• বিক্রিয়ার হারের গাণিতিক ব্যাখ্যা প্রদান করতে পারবেন।",
+          "pdf_page": 201
+        },
+        {
+          "text": "• বিক্রিয়ার হার ধ্রুবককে নির্ণয় করতে পারবেন।",
+          "pdf_page": 201
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_2_recall01",
+          "question": "rate law-এর ঘাত সব সময় সমীকরণের সহগ?",
+          "answer": "না।",
+          "source_pdf_page": 201,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0201.webp",
+      "source_pdf_pages": [
+        201,
+        202
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            201,
+            202,
+            204
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0201_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0202_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0204_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সুতরাং একক সময়ে কোনো বিক্রিয়ার বিক্রিয়কসমূহের ঘনমাত্রা বা পরিমাণ হ্রাসের হারকে অথবা উৎপাদ পদার্থের ঘনমাত্রা বা পরিমাণ বৃদ্ধির হারকে ঐ বিক্রিয়ার হার বা গতি বলে।",
+            "pdf_page": 201,
+            "bbox_normalized": [
+              0.11765,
+              0.53798,
+              0.88763,
+              0.82788
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "D চিত্র-২.১ A ও C পাত্রে বেশ কয়েক মিনিট ধরে বুদবুদ উৎপন্ন হয়।",
+            "pdf_page": 201,
+            "bbox_normalized": [
+              0.11765,
+              0.53798,
+              0.88763,
+              0.82788
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপরের পরীক্ষা থেকে দেখা যায়, কোনো কোনো বিক্রিয়া ধীরে ঘটে আবার কোনো কোনো বিক্রিয়া খুবই দ্রুত সংঘটিত হয়।",
+            "pdf_page": 201,
+            "bbox_normalized": [
+              0.11765,
+              0.53798,
+              0.88763,
+              0.82788
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মুখ্য শব্দ বিক্রিয়ার হার, হার ধ্রুবক, ঘনমাত্রা, ব্যয়িত সময়।",
+            "pdf_page": 201,
+            "bbox_normalized": [
+              0.21451,
+              0.332,
+              0.60683,
+              0.35818
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো নির্দিষ্ট তাপমাত্রায় কোনো বিক্রিয়ার হার বা হার ধ্রুবক নির্দিষ্ট এবং তাপমাত্রা পরিবর্তন করলে বিক্রিয়ার হার বা হার ধ্রুবক পরিবর্তিত হয়।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.11765,
+              0.58573,
+              0.8876,
+              0.7421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই তাপমাত্রায় বিভিন্ন বিক্রিয়ার হার ধ্রুবক বিভিন্ন হয়।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.11765,
+              0.58573,
+              0.8876,
+              0.7421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সুতরাং একক সময়ে কোনো বিক্রিয়ার বিক্রিয়কসমূহের ঘনমাত্রা বা পরিমাণ হ্রাসের হারকে অথবা উৎপাদ পদার্থের ঘনমাত্রা বা পরিমাণ বৃদ্ধির হারকে ঐ বিক্রিয়ার হার বা গতি বলে।",
+            "pdf_page": 201,
+            "bbox_normalized": [
+              0.11765,
+              0.53798,
+              0.88763,
+              0.82788
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "D চিত্র-২.১ A ও C পাত্রে বেশ কয়েক মিনিট ধরে বুদবুদ উৎপন্ন হয়।",
+            "pdf_page": 201,
+            "bbox_normalized": [
+              0.11765,
+              0.53798,
+              0.88763,
+              0.82788
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপরের পরীক্ষা থেকে দেখা যায়, কোনো কোনো বিক্রিয়া ধীরে ঘটে আবার কোনো কোনো বিক্রিয়া খুবই দ্রুত সংঘটিত হয়।",
+            "pdf_page": 201,
+            "bbox_normalized": [
+              0.11765,
+              0.53798,
+              0.88763,
+              0.82788
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মুখ্য শব্দ বিক্রিয়ার হার, হার ধ্রুবক, ঘনমাত্রা, ব্যয়িত সময়।",
+            "pdf_page": 201,
+            "bbox_normalized": [
+              0.21451,
+              0.332,
+              0.60683,
+              0.35818
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সুতরাং একক সময়ে কোনো বিক্রিয়ার বিক্রিয়কসমূহের ঘনমাত্রা বা পরিমাণ হ্রাসের হারকে অথবা উৎপাদ পদার্থের ঘনমাত্রা বা পরিমাণ বৃদ্ধির হারকে ঐ বিক্রিয়ার হার বা গতি বলে।",
+            "pdf_page": 201,
+            "bbox_normalized": [
+              0.11765,
+              0.53798,
+              0.88763,
+              0.82788
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সহগ দেখে সব rate law অনুমান নয়।"
+      ],
+      "memory_cue": "সহগ দেখে সব rate law অনুমান নয়।",
+      "formula_ids": [
+        "reaction_rate"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.3",
+      "title": "বিক্রিয়ার হারের উপর প্রভাব বিস্তারকারী নিয়ামকসমূহ",
+      "printed_page": 194,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 204,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12431,
+        0.09667,
+        0.24415,
+        0.11939
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_3",
+      "pdf_page_end": 208,
+      "overview": "হার তাপমাত্রা, ঘনমাত্রা, পৃষ্ঠতল ও প্রকৃতির ওপর নির্ভর করতে পারে।",
+      "description_blocks": [
+        {
+          "text": "কার্যকর সংঘর্ষে উপযুক্ত শক্তি ও অভিমুখ লাগে। শর্ত বদলে কত সংঘর্ষ কার্যকর হয় তা বদলায়।",
+          "pdf_page": 204,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সংঘর্ষ হলেই বিক্রিয়া নয়।",
+          "pdf_page": 204,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বিক্রিয়ার গতির উপর তাপমাত্রার প্রভাব বর্ণণা করতে পারবেন।",
+          "pdf_page": 204
+        },
+        {
+          "text": "• আরহেনিয়াসের সমীকরণ বর্ণনা করতে পারবেন।",
+          "pdf_page": 204
+        },
+        {
+          "text": "• সক্রিয়ন শক্তি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 204
+        },
+        {
+          "text": "• বিক্রিয়ার গতির উপর চাপের প্রভাবে ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 204
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_3_recall01",
+          "question": "তাপমাত্রা বাড়লে অনেক বিক্রিয়া দ্রুত হয় কেন?",
+          "answer": "সক্রিয়ণশক্তি অতিক্রমকারী কণার ভগ্নাংশ বাড়ে।",
+          "source_pdf_page": 204,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0204.webp",
+      "source_pdf_pages": [
+        204,
+        205,
+        206
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            204,
+            206,
+            208
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0204_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0205_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0205_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0206_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বিক্রিয়ার শর্ত হচ্ছে, বিক্রিয়ক অণুগুলো পরস্পরের সাথে একটা ন্যূনতম শক্তি নিয়ে ধাক্কা বা সংঘর্ষ হতে হবে।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.70091,
+              0.88762,
+              0.84758
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক্ষেত্রে বিক্রিয়ায় কঠিন সালফার উৎপন্ন হয় যা পানিতে অদ্রবণীয় হওয়ায় দ্রবণগুলো ক্রমশ ঘোলাটে হয়।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.70091,
+              0.88762,
+              0.84758
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর কারণ হচ্ছে, তাপমাত্রা বৃদ্ধির সাথে বিক্রিয়ক অণুসমূহের গতিবেগ বৃদ্ধি পায়।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.85,
+              0.88761,
+              0.90091
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একইভাবে তাপমাত্রা বৃদ্ধিতে বিক্রিয়ক অণুসমূহের সক্রিয়ণ শক্তি অর্জন করা সহজ হয় বলে তাপমাত্রা বৃদ্ধিতে বিক্রিয়ার হারও বৃদ্ধি পায়।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.11765,
+              0.09152,
+              0.88762,
+              0.58815
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সক্রিয়ণ শক্তি : যে পরিমাণ শক্তি অর্জন করে বিক্রিয়ক অণু বিক্রিয়ায় অংশগ্রহণ করতে পারে তাকে সক্রিয়ন শক্তি বলা হয়।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.12471,
+              0.64848,
+              0.87855,
+              0.6842
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমীকরণ প্রতিষ্ঠা করেন, যা আরহেনিয়াস সমীকরণ নামে পরিচিত।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.12471,
+              0.68606,
+              0.8785,
+              0.72239
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বিক্রিয়ার শর্ত হচ্ছে, বিক্রিয়ক অণুগুলো পরস্পরের সাথে একটা ন্যূনতম শক্তি নিয়ে ধাক্কা বা সংঘর্ষ হতে হবে।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.70091,
+              0.88762,
+              0.84758
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক্ষেত্রে বিক্রিয়ায় কঠিন সালফার উৎপন্ন হয় যা পানিতে অদ্রবণীয় হওয়ায় দ্রবণগুলো ক্রমশ ঘোলাটে হয়।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.70091,
+              0.88762,
+              0.84758
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর কারণ হচ্ছে, তাপমাত্রা বৃদ্ধির সাথে বিক্রিয়ক অণুসমূহের গতিবেগ বৃদ্ধি পায়।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.85,
+              0.88761,
+              0.90091
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একইভাবে তাপমাত্রা বৃদ্ধিতে বিক্রিয়ক অণুসমূহের সক্রিয়ণ শক্তি অর্জন করা সহজ হয় বলে তাপমাত্রা বৃদ্ধিতে বিক্রিয়ার হারও বৃদ্ধি পায়।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.11765,
+              0.09152,
+              0.88762,
+              0.58815
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বিক্রিয়ার শর্ত হচ্ছে, বিক্রিয়ক অণুগুলো পরস্পরের সাথে একটা ন্যূনতম শক্তি নিয়ে ধাক্কা বা সংঘর্ষ হতে হবে।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.70091,
+              0.88762,
+              0.84758
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর কারণ হচ্ছে, তাপমাত্রা বৃদ্ধির সাথে বিক্রিয়ক অণুসমূহের গতিবেগ বৃদ্ধি পায়।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.85,
+              0.88761,
+              0.90091
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একইভাবে তাপমাত্রা বৃদ্ধিতে বিক্রিয়ক অণুসমূহের সক্রিয়ণ শক্তি অর্জন করা সহজ হয় বলে তাপমাত্রা বৃদ্ধিতে বিক্রিয়ার হারও বৃদ্ধি পায়।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.11765,
+              0.09152,
+              0.88762,
+              0.58815
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সংঘর্ষ হলেই বিক্রিয়া নয়।"
+      ],
+      "memory_cue": "সংঘর্ষ হলেই বিক্রিয়া নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.4",
+      "title": "বিক্রিয়ার গতি ও প্রভাবক",
+      "printed_page": 198,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 208,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12471,
+        0.10091,
+        0.24445,
+        0.12364
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_4",
+      "pdf_page_end": 212,
+      "overview": "অনুঘটক বিকল্প পথ দিয়ে বিক্রিয়ার হার বদলায়।",
+      "description_blocks": [
+        {
+          "text": "সামগ্রিকভাবে পুনরুদ্ধার হলেও ধাপে অংশ নিতে পারে। নির্দিষ্ট T-তে equilibrium constant বদলায় না।",
+          "pdf_page": 208,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সাম্যে পৌঁছানোর হার বদলায়, K নয়।",
+          "pdf_page": 208,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• প্রভাবক সম্পর্কে ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 208
+        },
+        {
+          "text": "• প্রভাবকের শ্রেণি বিভাগ করতে পারবেন।",
+          "pdf_page": 208
+        },
+        {
+          "text": "• বিক্রিয়ার গতির উপর প্রভাবকের প্রভাব বর্ণনা করতে পারবেন।",
+          "pdf_page": 208
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_4_recall01",
+          "question": "অনুঘটক কি কেবল forward rate বাড়ায়?",
+          "answer": "না; সংশ্লিষ্ট বিপরীত পথও প্রভাবিত হয়।",
+          "source_pdf_page": 208,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0208.webp",
+      "source_pdf_pages": [
+        208,
+        211
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            208,
+            211
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0212_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এক্ষেত্রে বিক্রিয়ার গতি বৃদ্ধি বা হ্রাসের জন্য যেসব পদার্থ ব্যবহার করা হয় এবং ভর ও সংযুক্তিতে যারা অপরিবর্তিত থাকে তাদেরকে প্রভাবক বলে।",
+            "pdf_page": 208,
+            "bbox_normalized": [
+              0.11765,
+              0.54091,
+              0.88763,
+              0.77303
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রভাবন : প্রভাবক দ্বারা বিক্রিয়ার গতি হ্রাস-বৃদ্ধি করার প্রক্রিয়াকে প্রভাবন (Catalysis) বলে।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12471,
+              0.37879,
+              0.8783,
+              0.47208
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ধনাত্মক প্রভাবক : কোনো প্রভাবক যখন কোনো বিক্রিয়ার হারকে বৃদ্ধি করে তখন ঐ প্রভাবককে ধনাত্মক প্রভাবক বলে।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12471,
+              0.37879,
+              0.8783,
+              0.47208
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ঋণাত্মক প্রভাবক : যে প্রভাবক বিক্রিয়ার হার হ্রাস করে তাকে ঋণাত্মক প্রভাবক বলে।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12471,
+              0.37879,
+              0.8783,
+              0.47208
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্ব-প্রভাবক : কিছু কিছু রাসায়নিক বিক্রিয়া প্রথমে ধীরে ঘটলেও পরে ক্রমান্বয়ে বিক্রিয়ার গতি বৃদ্ধি পায়।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12471,
+              0.37879,
+              0.8783,
+              0.47208
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উৎপন্ন কোনো একটি উৎপাদ ঐ বিক্রিয়ার প্রভাবক হিসেবে কাজ করে।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.15412,
+              0.47394,
+              0.76919,
+              0.48909
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এক্ষেত্রে বিক্রিয়ার গতি বৃদ্ধি বা হ্রাসের জন্য যেসব পদার্থ ব্যবহার করা হয় এবং ভর ও সংযুক্তিতে যারা অপরিবর্তিত থাকে তাদেরকে প্রভাবক বলে।",
+            "pdf_page": 208,
+            "bbox_normalized": [
+              0.11765,
+              0.54091,
+              0.88763,
+              0.77303
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রভাবন : প্রভাবক দ্বারা বিক্রিয়ার গতি হ্রাস-বৃদ্ধি করার প্রক্রিয়াকে প্রভাবন (Catalysis) বলে।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12471,
+              0.37879,
+              0.8783,
+              0.47208
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ধনাত্মক প্রভাবক : কোনো প্রভাবক যখন কোনো বিক্রিয়ার হারকে বৃদ্ধি করে তখন ঐ প্রভাবককে ধনাত্মক প্রভাবক বলে।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12471,
+              0.37879,
+              0.8783,
+              0.47208
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ঋণাত্মক প্রভাবক : যে প্রভাবক বিক্রিয়ার হার হ্রাস করে তাকে ঋণাত্মক প্রভাবক বলে।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12471,
+              0.37879,
+              0.8783,
+              0.47208
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এক্ষেত্রে বিক্রিয়ার গতি বৃদ্ধি বা হ্রাসের জন্য যেসব পদার্থ ব্যবহার করা হয় এবং ভর ও সংযুক্তিতে যারা অপরিবর্তিত থাকে তাদেরকে প্রভাবক বলে।",
+            "pdf_page": 208,
+            "bbox_normalized": [
+              0.11765,
+              0.54091,
+              0.88763,
+              0.77303
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রভাবন : প্রভাবক দ্বারা বিক্রিয়ার গতি হ্রাস-বৃদ্ধি করার প্রক্রিয়াকে প্রভাবন (Catalysis) বলে।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12471,
+              0.37879,
+              0.8783,
+              0.47208
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ধনাত্মক প্রভাবক : কোনো প্রভাবক যখন কোনো বিক্রিয়ার হারকে বৃদ্ধি করে তখন ঐ প্রভাবককে ধনাত্মক প্রভাবক বলে।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12471,
+              0.37879,
+              0.8783,
+              0.47208
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ঋণাত্মক প্রভাবক : যে প্রভাবক বিক্রিয়ার হার হ্রাস করে তাকে ঋণাত্মক প্রভাবক বলে।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12471,
+              0.37879,
+              0.8783,
+              0.47208
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সাম্যে পৌঁছানোর হার বদলায়, K নয়।"
+      ],
+      "memory_cue": "সাম্যে পৌঁছানোর হার বদলায়, K নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.5",
+      "title": "রাসায়নিক বিক্রিয়ার সাম্যাবস্থা",
+      "printed_page": 202,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 212,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12431,
+        0.10091,
+        0.24423,
+        0.12364
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_5",
+      "pdf_page_end": 217,
+      "overview": "সাম্যাবস্থায় forward ও reverse rate সমান।",
+      "description_blocks": [
+        {
+          "text": "concentration স্থির থাকলেও বিক্রিয়া চলতে থাকে। K নির্দিষ্ট T-তে ধ্রুব; শর্তের পরিবর্তনে সাম্য অবস্থান বদলাতে পারে।",
+          "pdf_page": 212,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "চলমান সাম্য, বন্ধ বিক্রিয়া নয়।",
+          "pdf_page": 212,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ভর-ক্রিয়া সূত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 212
+        },
+        {
+          "text": "• রাসায়নিক সাম্যাবস্থায় ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 212
+        },
+        {
+          "text": "• সাম্যাবস্থায় রাসায়নিক বিক্রিয়া গতিশীল তা প্রমাণ করতে পারবেন।",
+          "pdf_page": 212
+        },
+        {
+          "text": "• রাসায়নিক সাম্যাবস্থায় বৈশিষ্ট্য বর্ণনা করতে পারবেন।",
+          "pdf_page": 212
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_5_recall01",
+          "question": "সাম্যে বিক্রিয়ক ও উৎপাদের concentration কি সমান?",
+          "answer": "প্রয়োজন নেই।",
+          "source_pdf_page": 212,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0212.webp",
+      "source_pdf_pages": [
+        212,
+        215,
+        216
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0212_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0213_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0213_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0214_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0214_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0216_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0217_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0217_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ii. সাম্যাবস্থায় শর্তের পরিবর্তন : বাহ্যিক শর্তগুলোর যেমন তাপমাত্রা, চাপ, প্রভাবক এর মধ্যে যেকোনো একটি বা একের অধিক শর্তের পরিবর্তন ঘটলে উভমুখী রাসায়নিক বিক্রিয়ার স্থায়িত্ব বিঘ্নিত হয়।",
+            "pdf_page": 215,
+            "bbox_normalized": [
+              0.11765,
+              0.09152,
+              0.88763,
+              0.9
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উভমুখী রাসায়নিক বিক্রিয়ার সম্মুখ বিক্রিয়ার গতিবেগ ও পশ্চাৎমুখী বিক্রিয়ার গতিবেগ তথা বিক্রিয়ার হার বেশি হলে ওই উভমুখী বিক্রিয়াটি খুব দ্রুত সাম্যাবস্থায় উপনীত হয়।",
+            "pdf_page": 215,
+            "bbox_normalized": [
+              0.11765,
+              0.09152,
+              0.88763,
+              0.9
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "vi. সাম্যাবস্থাকে উভয়দিক থেকে অর্জন করা যায় : কোনো একটি নির্দিষ্ট উভমুখী রাসায়নিক বিক্রিয়ার ক্ষেত্রে বিক্রিয়ক নিয়ে বিক্রিয়া শুরু করলে যে সাম্যাবস্থার সৃষ্টি হয়, উৎপাদ নিয়ে বিক্রিয়া শুরু করলে ওই একই সাম্যাবস্থার সৃষ্টি হয়।",
+            "pdf_page": 215,
+            "bbox_normalized": [
+              0.11765,
+              0.09152,
+              0.88763,
+              0.9
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাম্যাবস্থা তাপ, চাপ, ঘনমাত্রার সাথে পরিবর্তিত হলেও সাম্যধ্রুবক KP ও KC শুধু তাপমাত্রার সাথে পরিবর্তিত হয়।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.12471,
+              0.30182,
+              0.87855,
+              0.35572
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এমনভাবে পরিবর্তিত হবে যেন তাপ, চাপ ও ঘনমাত্রার পরিবর্তনের ফলাফল প্রশমিত হয়।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.15412,
+              0.35758,
+              0.68605,
+              0.37273
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "(vii) প্রভাবকের প্রভাব : প্রভাবকের উপস্থিতিতে কোনো উভমুখী রাসায়নিক বিক্রিয়ার সাম্যাবস্থা দ্রুত প্রতিষ্ঠিত হয়।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.11765,
+              0.09182,
+              0.88761,
+              0.17939
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ii. সাম্যাবস্থায় শর্তের পরিবর্তন : বাহ্যিক শর্তগুলোর যেমন তাপমাত্রা, চাপ, প্রভাবক এর মধ্যে যেকোনো একটি বা একের অধিক শর্তের পরিবর্তন ঘটলে উভমুখী রাসায়নিক বিক্রিয়ার স্থায়িত্ব বিঘ্নিত হয়।",
+            "pdf_page": 215,
+            "bbox_normalized": [
+              0.11765,
+              0.09152,
+              0.88763,
+              0.9
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উভমুখী রাসায়নিক বিক্রিয়ার সম্মুখ বিক্রিয়ার গতিবেগ ও পশ্চাৎমুখী বিক্রিয়ার গতিবেগ তথা বিক্রিয়ার হার বেশি হলে ওই উভমুখী বিক্রিয়াটি খুব দ্রুত সাম্যাবস্থায় উপনীত হয়।",
+            "pdf_page": 215,
+            "bbox_normalized": [
+              0.11765,
+              0.09152,
+              0.88763,
+              0.9
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "vi. সাম্যাবস্থাকে উভয়দিক থেকে অর্জন করা যায় : কোনো একটি নির্দিষ্ট উভমুখী রাসায়নিক বিক্রিয়ার ক্ষেত্রে বিক্রিয়ক নিয়ে বিক্রিয়া শুরু করলে যে সাম্যাবস্থার সৃষ্টি হয়, উৎপাদ নিয়ে বিক্রিয়া শুরু করলে ওই একই সাম্যাবস্থার সৃষ্টি হয়।",
+            "pdf_page": 215,
+            "bbox_normalized": [
+              0.11765,
+              0.09152,
+              0.88763,
+              0.9
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাম্যাবস্থা তাপ, চাপ, ঘনমাত্রার সাথে পরিবর্তিত হলেও সাম্যধ্রুবক KP ও KC শুধু তাপমাত্রার সাথে পরিবর্তিত হয়।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.12471,
+              0.30182,
+              0.87855,
+              0.35572
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "চলমান সাম্য, বন্ধ বিক্রিয়া নয়।"
+      ],
+      "memory_cue": "চলমান সাম্য, বন্ধ বিক্রিয়া নয়।",
+      "formula_ids": [
+        "equilibrium_constant"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.6",
+      "title": "রাসায়নিক বিক্রিয়ায় তাপের পরিবর্তন",
+      "printed_page": 207,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 217,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12471,
+        0.09727,
+        0.24384,
+        0.12
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_6",
+      "pdf_page_end": 220,
+      "overview": "রাসায়নিক প্রক্রিয়ায় enthalpy পরিবর্তন তাপ বিনিময়ের তথ্য দেয়।",
+      "description_blocks": [
+        {
+          "text": "স্থির চাপে উপযুক্ত শর্তে Qp=ΔH। তাপোৎপাদীতে ΔH<০, তাপহারীতে ΔH>০।",
+          "pdf_page": 217,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ব্যবস্থায় তাপ ঢোকা ধনাত্মক।",
+          "pdf_page": 217,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• উভমুখী বিক্রিয়ার সাম্যধ্রুবক Kp ও Kc গাণিতিক ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 217
+        },
+        {
+          "text": "Kp ও Kc এর মধ্যে সম্পর্ক স্থাপন করতে পারবেন।",
+          "pdf_page": 217
+        },
+        {
+          "text": "Kp ও Kc এর তাৎপর্য বর্ণনা করতে পারবেন।",
+          "pdf_page": 217
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_6_recall01",
+          "question": "বরফ গলা সাধারণত তাপহারী না তাপোৎপাদী?",
+          "answer": "তাপহারী।",
+          "source_pdf_page": 217,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0217.webp",
+      "source_pdf_pages": [
+        217,
+        218,
+        219
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0217_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0217_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0218_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0218_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0219_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0219_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0220_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0220_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো নির্দিষ্ট তাপমাত্রা ও চাপে কোনো বিক্রিয়ার উৎপাদসমূহের সক্রিয় ভরের গুণফল (মোলার ঘনমাত্রা বা আংশিক চাপ) এবং বিক্রিয়কসমূহের সক্রিয় ভরের গুণফলের অনুপাত নির্দিষ্ট বা ধ্রুবক হয়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.35121,
+              0.89272,
+              0.38394
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক্ষেত্রে সক্রিয় ভর মোলার ঘনমাত্রায় প্রকাশ করলে সাম্যধ্রুবককে Kc দ্বারা এবং সক্রিয় ভর আংশিক চাপে প্রকাশ করলে সাম্যধ্রুবককে Kp দ্বারা প্রকাশ করা হয়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.39182,
+              0.8875,
+              0.42542
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(i) কোনো নির্দিষ্ট তাপমাত্রায় কোনো বিক্রিয়ার সাম্যাঙ্ক নির্দিষ্ট সুতরাং তাপমাত্রা পরিবর্তনের সাথে সাম্যাঙ্কের মান পরিবর্তিত হবে।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.11765,
+              0.68515,
+              0.88764,
+              0.75816
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii) বিক্রিয়ক ও উৎপাদের ঘনমাত্রা ও চাপ পরিবর্তন করলে সাম্যাঙ্কের মানের কোনো পরিবর্তন ঘটে না যদিও সাম্যাবস্থার পরিবর্তন ঘটে।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.11765,
+              0.68515,
+              0.88764,
+              0.75816
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সক্রিয় ভর : বিক্রিয়কের মোলার ঘনমাত্রা ও আংশিক চাপকে সক্রিয় ভর বলা হয়।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.1251,
+              0.40727,
+              0.63546,
+              0.44329
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোন বিক্রিয়ায় বিক্রিয়ক ও উৎপাদের মোল সংখ্যা সমান হলে K এর একক কী হবে?",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.11765,
+              0.53515,
+              0.88758,
+              0.89846
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো নির্দিষ্ট তাপমাত্রা ও চাপে কোনো বিক্রিয়ার উৎপাদসমূহের সক্রিয় ভরের গুণফল (মোলার ঘনমাত্রা বা আংশিক চাপ) এবং বিক্রিয়কসমূহের সক্রিয় ভরের গুণফলের অনুপাত নির্দিষ্ট বা ধ্রুবক হয়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.35121,
+              0.89272,
+              0.38394
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক্ষেত্রে সক্রিয় ভর মোলার ঘনমাত্রায় প্রকাশ করলে সাম্যধ্রুবককে Kc দ্বারা এবং সক্রিয় ভর আংশিক চাপে প্রকাশ করলে সাম্যধ্রুবককে Kp দ্বারা প্রকাশ করা হয়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.39182,
+              0.8875,
+              0.42542
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(i) কোনো নির্দিষ্ট তাপমাত্রায় কোনো বিক্রিয়ার সাম্যাঙ্ক নির্দিষ্ট সুতরাং তাপমাত্রা পরিবর্তনের সাথে সাম্যাঙ্কের মান পরিবর্তিত হবে।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.11765,
+              0.68515,
+              0.88764,
+              0.75816
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii) বিক্রিয়ক ও উৎপাদের ঘনমাত্রা ও চাপ পরিবর্তন করলে সাম্যাঙ্কের মানের কোনো পরিবর্তন ঘটে না যদিও সাম্যাবস্থার পরিবর্তন ঘটে।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.11765,
+              0.68515,
+              0.88764,
+              0.75816
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ব্যবস্থায় তাপ ঢোকা ধনাত্মক।"
+      ],
+      "memory_cue": "ব্যবস্থায় তাপ ঢোকা ধনাত্মক।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.7",
+      "title": "বন্ধন শক্তি ও বিক্রিয়া তাপ",
+      "printed_page": 210,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 220,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12431,
+        0.09788,
+        0.24436,
+        0.12061
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_7",
+      "pdf_page_end": 222,
+      "overview": "বিক্রিয়ার আনুমানিক তাপ বন্ধন ভাঙা ও গড়ার শক্তির পার্থক্য থেকে পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "ΔH≈ΣEbroken−ΣEformed। গড় bond energy সাধারণত গ্যাসীয় সন্নিকর্ষ, সব অবস্থায় নিখুঁত নয়।",
+          "pdf_page": 220,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ভাঙতে লাগে, গড়তে ছাড়ে।",
+          "pdf_page": 220,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বন্ধন শক্তি ও শক্তির তাৎপর্য ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 220
+        },
+        {
+          "text": "• বিক্রিয়া তাপের ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 220
+        },
+        {
+          "text": "• বন্ধন শক্তির সাহায্যে বিক্রিয়ার তাপ নির্ণয় করতে পারবেন।",
+          "pdf_page": 220
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_7_recall01",
+          "question": "গড়ায় বেশি শক্তি বের হলে ΔH-এর চিহ্ন কী?",
+          "answer": "ঋণাত্মক।",
+          "source_pdf_page": 220,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0220.webp",
+      "source_pdf_pages": [
+        220,
+        221
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0220_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0220_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0221_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0221_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0222_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বন্ধন শক্তি ও বিক্রিয়া তাপ (Bond Energy and Heat of Reaction) কোনো নির্দিষ্ট দুটি পরমাণু A ও B এর মধ্যকার বন্ধন A B ভাঙতে শক্তি প্রয়োগ করতে হয়।",
+            "pdf_page": 220,
+            "bbox_normalized": [
+              0.11765,
+              0.33776,
+              0.88685,
+              0.39573
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই কোনো নির্দিষ্ট বন্ধন গড়তে যে পরিমাণ শক্তি নির্গত হয় ঐ বন্ধনকে ভাঙতেও একই পরিমাণ শক্তি প্রয়োগ করতে হয়।",
+            "pdf_page": 220,
+            "bbox_normalized": [
+              0.11765,
+              0.39818,
+              0.88765,
+              0.56152
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আয়নে পরিণত করতে যে পরিমাণ গড় শক্তির প্রয়োজন হয়, তাকে সংশ্লিষ্ট বন্ধনের বন্ধন শক্তি বলা হয়।",
+            "pdf_page": 221,
+            "bbox_normalized": [
+              0.12471,
+              0.58697,
+              0.87833,
+              0.62299
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিক্রিয়ার ফলে উৎপন্ন বা শোষিত তাপের পরিমাণকে বিক্রিয়া তাপ বলা হয়।",
+            "pdf_page": 221,
+            "bbox_normalized": [
+              0.15412,
+              0.62485,
+              0.60252,
+              0.64
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোনো বিক্রিয়ায় বিক্রিয়কের বন্ধন ভেঙে উৎপাদের বন্ধন গঠিত হয়।",
+            "pdf_page": 221,
+            "bbox_normalized": [
+              0.11765,
+              0.2227,
+              0.8875,
+              0.32848
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিক্রিয়ার উৎপাদসমূহের বন্ধন গড়তে যে শক্তির উদ্ভব হয়, তা থেকে বিক্রিয়কের বন্ধন ভাঙতে যে শক্তির শোষণ ঘটে তা বিয়োগ করলে যে শক্তি পাওয়া যায় তা-ই বিক্রিয়া তাপ।",
+            "pdf_page": 221,
+            "bbox_normalized": [
+              0.11765,
+              0.2227,
+              0.8875,
+              0.32848
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বন্ধন শক্তি ও বিক্রিয়া তাপ (Bond Energy and Heat of Reaction) কোনো নির্দিষ্ট দুটি পরমাণু A ও B এর মধ্যকার বন্ধন A B ভাঙতে শক্তি প্রয়োগ করতে হয়।",
+            "pdf_page": 220,
+            "bbox_normalized": [
+              0.11765,
+              0.33776,
+              0.88685,
+              0.39573
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই কোনো নির্দিষ্ট বন্ধন গড়তে যে পরিমাণ শক্তি নির্গত হয় ঐ বন্ধনকে ভাঙতেও একই পরিমাণ শক্তি প্রয়োগ করতে হয়।",
+            "pdf_page": 220,
+            "bbox_normalized": [
+              0.11765,
+              0.39818,
+              0.88765,
+              0.56152
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আয়নে পরিণত করতে যে পরিমাণ গড় শক্তির প্রয়োজন হয়, তাকে সংশ্লিষ্ট বন্ধনের বন্ধন শক্তি বলা হয়।",
+            "pdf_page": 221,
+            "bbox_normalized": [
+              0.12471,
+              0.58697,
+              0.87833,
+              0.62299
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিক্রিয়ার ফলে উৎপন্ন বা শোষিত তাপের পরিমাণকে বিক্রিয়া তাপ বলা হয়।",
+            "pdf_page": 221,
+            "bbox_normalized": [
+              0.15412,
+              0.62485,
+              0.60252,
+              0.64
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ভাঙতে লাগে, গড়তে ছাড়ে।"
+      ],
+      "memory_cue": "ভাঙতে লাগে, গড়তে ছাড়ে।",
+      "formula_ids": [
+        "bond_enthalpy"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.8",
+      "title": "প্রশমন তাপ",
+      "printed_page": 212,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 222,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12431,
+        0.09727,
+        0.24454,
+        0.12
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_8",
+      "pdf_page_end": 225,
+      "overview": "প্রশমন তাপ নির্দিষ্ট পরিমাণ এসিড-ক্ষারের বিক্রিয়ার enthalpy পরিবর্তন।",
+      "description_blocks": [
+        {
+          "text": "শক্তিশালী dilute acid-base-এর সরল নিট বিক্রিয়া H⁺+OH⁻→H₂O। দুর্বল acid/base-এর ionization energy-ও হিসাবে আসে।",
+          "pdf_page": 222,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রতি মোল কী উৎপাদে সংজ্ঞা তা বলো।",
+          "pdf_page": 222,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• তীব্র এসিড ও তীব্র ক্ষারের প্রশমন তাপের ব্যাখ্যা দিতে পারবেন।",
+          "pdf_page": 222
+        },
+        {
+          "text": "• এসিডের তীব্রতা ও ক্ষারের তীব্রতা পরিবর্তনের সাথে প্রশমন তাপের ভিন্নতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 222
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_8_recall01",
+          "question": "দুর্বল এসিডে প্রশমন তাপ আলাদা হতে পারে কেন?",
+          "answer": "আয়নীকরণে অতিরিক্ত শক্তিপরিবর্তন যুক্ত হয়।",
+          "source_pdf_page": 222,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0222.webp",
+      "source_pdf_pages": [
+        222,
+        223,
+        224
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0222_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0223_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0223_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0224_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0224_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0225_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মৃদু এসিড ও তীব্র এসিড : যে সব এসিড জলীয় দ্রবণে আংশিকভাবে বিয়োজিত হয় তাকে মৃদু এসিড বলা হয়।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.11765,
+              0.53624,
+              0.88753,
+              0.62788
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এসিড ও ক্ষারের বিক্রিয়ার প্রশমন তাপের মান : এক গ্রাম তুল্য ভর পরিমাণ এসিডের লঘু দ্রবণকে এক তুল্য ভর পরিমাণ ক্ষারের লঘু দ্রবণ দ্বারা প্রশমিত করতে বিক্রিয়া সিস্টেমের যে তাপের পরিবর্তন ঘটে তাকে প্রশমন তাপ বলে।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.11765,
+              0.32806,
+              0.88761,
+              0.4824
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই সকল তীব্র এসিড ও তীব্র ক্ষারের প্রশমন তাপ ধ্রুবক হয়।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.11765,
+              0.59876,
+              0.88752,
+              0.75876
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "করতে বিক্রিয়া সিস্টেমের যে তাপের পরিবর্তন ঘটে তাকে প্রশমন তাপ বলা হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.1251,
+              0.29727,
+              0.87855,
+              0.33299
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মৃদু এসিড : যে সব এসিড জলীয় দ্রবণে আংশিকভাবে বিয়োজিত হয় তাকে মৃদু এসিড বলা হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.1251,
+              0.29727,
+              0.87855,
+              0.33299
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তীব্র এসিড : যে সব এসিড জলীয় দ্রবণে সম্পূর্ণভাবে আয়নিত হয় তাকে তীব্র এসিড বলে।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.1251,
+              0.33606,
+              0.8783,
+              0.37178
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মৃদু এসিড ও তীব্র এসিড : যে সব এসিড জলীয় দ্রবণে আংশিকভাবে বিয়োজিত হয় তাকে মৃদু এসিড বলা হয়।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.11765,
+              0.53624,
+              0.88753,
+              0.62788
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এসিড ও ক্ষারের বিক্রিয়ার প্রশমন তাপের মান : এক গ্রাম তুল্য ভর পরিমাণ এসিডের লঘু দ্রবণকে এক তুল্য ভর পরিমাণ ক্ষারের লঘু দ্রবণ দ্বারা প্রশমিত করতে বিক্রিয়া সিস্টেমের যে তাপের পরিবর্তন ঘটে তাকে প্রশমন তাপ বলে।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.11765,
+              0.32806,
+              0.88761,
+              0.4824
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই সকল তীব্র এসিড ও তীব্র ক্ষারের প্রশমন তাপ ধ্রুবক হয়।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.11765,
+              0.59876,
+              0.88752,
+              0.75876
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "করতে বিক্রিয়া সিস্টেমের যে তাপের পরিবর্তন ঘটে তাকে প্রশমন তাপ বলা হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.1251,
+              0.29727,
+              0.87855,
+              0.33299
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এসিড ও ক্ষারের বিক্রিয়ার প্রশমন তাপের মান : এক গ্রাম তুল্য ভর পরিমাণ এসিডের লঘু দ্রবণকে এক তুল্য ভর পরিমাণ ক্ষারের লঘু দ্রবণ দ্বারা প্রশমিত করতে বিক্রিয়া সিস্টেমের যে তাপের পরিবর্তন ঘটে তাকে প্রশমন তাপ বলে।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.11765,
+              0.32806,
+              0.88761,
+              0.4824
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তীব্র এসিড : যে সব এসিড জলীয় দ্রবণে সম্পূর্ণভাবে আয়নিত হয় তাকে তীব্র এসিড বলে।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.1251,
+              0.33606,
+              0.8783,
+              0.37178
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রতি মোল কী উৎপাদে সংজ্ঞা তা বলো।"
+      ],
+      "memory_cue": "প্রতি মোল কী উৎপাদে সংজ্ঞা তা বলো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.9",
+      "title": "তাপ রাসায়নিক সূত্রাবলি",
+      "printed_page": 215,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 225,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.1251,
+        0.09576,
+        0.2438,
+        0.11848
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_9",
+      "pdf_page_end": 228,
+      "overview": "Hess-এর সূত্রে মোট enthalpy পরিবর্তন পথনিরপেক্ষ।",
+      "description_blocks": [
+        {
+          "text": "সমীকরণ উল্টালে ΔH-এর চিহ্ন উল্টায়; গুণ করলে একই গুণকে ΔH গুণ হয়। ধাপ যোগে প্রয়োজনীয় সমীকরণ তৈরি করো।",
+          "pdf_page": 225,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সমীকরণ বদলালে ΔH-ও সমানভাবে বদলাও।",
+          "pdf_page": 225,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ল্যাভয়সিয়ের সূত্র বর্ণনা করতে পারবেন।",
+          "pdf_page": 225
+        },
+        {
+          "text": "• যৌগের গঠন তাপ ও বিয়োজন তাপের ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 225
+        },
+        {
+          "text": "• হেসের তাপ সমষ্টিকরণ সূত্রের ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 225
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_9_recall01",
+          "question": "এক বিক্রিয়া দ্বিগুণ করলে ΔH কী হয়?",
+          "answer": "দ্বিগুণ।",
+          "source_pdf_page": 225,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0225.webp",
+      "source_pdf_pages": [
+        225,
+        227
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_9_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            226
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0225_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0226_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0226_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0226_03",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0227_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0227_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0228_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এক্ষেত্রে বিক্রিয়কের বন্ধন ভাঙতে শক্তি প্রয়োজন হয় এবং উৎপাদের বন্ধন গঠনের সময় শক্তি নির্গত হয়।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.14706,
+              0.55242,
+              0.89272,
+              0.64178
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অপরদিকে (ii) নং বিক্রিয়ায় বিক্রিয়ক 2NH3 এর বন্ধন ভাঙতে প্রয়োজনীয় শক্তি উৎপাদ N2 ও 3H2 এর মোট বন্ধন গঠনে নির্গত শক্তির চেয়ে বেশি হওয়ায় বিক্রিয়ায় তাপ শোষিত হয়।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.14706,
+              0.55242,
+              0.89272,
+              0.64178
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সূত্রটি হচ্ছে- \"যদি কোনো বিক্রিয়ার বিক্রিয়ক ও উৎপাদ স্থির থাকে (তাদের ভৌত অবস্থাও একই) তবে বিক্রিয়াটি এক বা একাধিক ধাপে সংঘটিত হোক না কেন মোট তাপ শক্তি পরিবর্তন সর্বদা একই হবে।\" অর্থাৎ কোনো বিক্রিয়ার তাপের পরিবর্তন ঐ বিক্রিয়ার প্রারম্ভিক অবস্থা ও শেষ অবস্থার উপর নির্ভর করে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.14706,
+              0.70485,
+              0.88761,
+              0.83269
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিক্রিয়ার পদ্ধতি বা বিক্রিয়া কীভাবে সম্পন্ন করা হলো তার উপর নির্ভর করে না।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.14706,
+              0.70485,
+              0.88761,
+              0.83269
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাপের পরিবর্তন ঘটে থাকে; তবে তাপ পরিবর্তনের চিহ্ন বিপরীত হয়।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.12471,
+              0.34939,
+              0.87838,
+              0.38542
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সংঘটিত হোক না কেন প্রতিক্ষেত্রে বিক্রিয়া তাপ সমান থাকবে।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.12471,
+              0.38727,
+              0.87824,
+              0.42299
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এক্ষেত্রে বিক্রিয়কের বন্ধন ভাঙতে শক্তি প্রয়োজন হয় এবং উৎপাদের বন্ধন গঠনের সময় শক্তি নির্গত হয়।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.14706,
+              0.55242,
+              0.89272,
+              0.64178
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অপরদিকে (ii) নং বিক্রিয়ায় বিক্রিয়ক 2NH3 এর বন্ধন ভাঙতে প্রয়োজনীয় শক্তি উৎপাদ N2 ও 3H2 এর মোট বন্ধন গঠনে নির্গত শক্তির চেয়ে বেশি হওয়ায় বিক্রিয়ায় তাপ শোষিত হয়।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.14706,
+              0.55242,
+              0.89272,
+              0.64178
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সূত্রটি হচ্ছে- \"যদি কোনো বিক্রিয়ার বিক্রিয়ক ও উৎপাদ স্থির থাকে (তাদের ভৌত অবস্থাও একই) তবে বিক্রিয়াটি এক বা একাধিক ধাপে সংঘটিত হোক না কেন মোট তাপ শক্তি পরিবর্তন সর্বদা একই হবে।\" অর্থাৎ কোনো বিক্রিয়ার তাপের পরিবর্তন ঐ বিক্রিয়ার প্রারম্ভিক অবস্থা ও শেষ অবস্থার উপর নির্ভর করে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.14706,
+              0.70485,
+              0.88761,
+              0.83269
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিক্রিয়ার পদ্ধতি বা বিক্রিয়া কীভাবে সম্পন্ন করা হলো তার উপর নির্ভর করে না।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.14706,
+              0.70485,
+              0.88761,
+              0.83269
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সূত্রটি হচ্ছে- \"যদি কোনো বিক্রিয়ার বিক্রিয়ক ও উৎপাদ স্থির থাকে (তাদের ভৌত অবস্থাও একই) তবে বিক্রিয়াটি এক বা একাধিক ধাপে সংঘটিত হোক না কেন মোট তাপ শক্তি পরিবর্তন সর্বদা একই হবে।\" অর্থাৎ কোনো বিক্রিয়ার তাপের পরিবর্তন ঐ বিক্রিয়ার প্রারম্ভিক অবস্থা ও শেষ অবস্থার উপর নির্ভর করে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.14706,
+              0.70485,
+              0.88761,
+              0.83269
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিক্রিয়ার পদ্ধতি বা বিক্রিয়া কীভাবে সম্পন্ন করা হলো তার উপর নির্ভর করে না।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.14706,
+              0.70485,
+              0.88761,
+              0.83269
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "সূত্রটি হচ্ছে- \"যদি কোনো বিক্রিয়ার বিক্রিয়ক ও উৎপাদ স্থির থাকে (তাদের ভৌত অবস্থাও একই) তবে বিক্রিয়াটি এক বা একাধিক ধাপে সংঘটিত হোক না কেন মোট তাপ শক্তি পরিবর্তন সর্বদা একই হবে।\" অর্থাৎ কোনো বিক্রিয়ার তাপের পরিবর্তন ঐ বিক্রিয়ার প্রারম্ভিক অবস্থা ও শেষ অবস্থার উপর নির্ভর করে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.14706,
+              0.70485,
+              0.88761,
+              0.83269
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "সমীকরণ বদলালে ΔH-ও সমানভাবে বদলাও।"
+      ],
+      "memory_cue": "সমীকরণ বদলালে ΔH-ও সমানভাবে বদলাও।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

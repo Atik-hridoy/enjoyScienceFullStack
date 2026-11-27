@@ -10,7 +10,11 @@ class ReaderRecall extends StatelessWidget {
   const ReaderRecall(this.c, {super.key});
   final ReaderController c;
   @override
-  Widget build(BuildContext context) => SurfaceCard(
+  Widget build(BuildContext context) {
+    if (c.topic.questions.isEmpty) {
+      return const SizedBox.shrink();
+    }
+    return SurfaceCard(
     child: Obx(
       () => Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -69,4 +73,5 @@ class ReaderRecall extends StatelessWidget {
       ),
     ),
   );
+  }
 }

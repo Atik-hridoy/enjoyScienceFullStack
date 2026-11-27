@@ -1,5 +1,6 @@
 import 'package:get/get.dart';
 
+import '../../core/api_client.dart';
 import '../../core/models.dart';
 import '../../data/content_repository.dart';
 import '../../data/pack_service.dart';
@@ -23,6 +24,11 @@ class BookController extends GetxController {
       final repo = Get.find<ContentRepository>();
       chapters.assignAll(await repo.chapters(book.id));
       lessons.assignAll(await repo.lessons(bookId: book.id));
+      loading.value = false;
+      if (await repo.syncBook(Get.find<ApiClient>(), book.id)) {
+        chapters.assignAll(await repo.chapters(book.id));
+        lessons.assignAll(await repo.lessons(bookId: book.id));
+      }
     } catch (e) {
       error.value = e.toString();
     } finally {

@@ -1,0 +1,963 @@
+{
+  "chapter_id": "ssc_higher_math_bn_2026_ch12",
+  "number": "12",
+  "title": "সমতলীয় ভেক্টর",
+  "pdf_page_start": 276,
+  "pdf_page_end": 291,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_higher_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch12_concept01",
+      "chapter_id": "ssc_higher_math_bn_2026_ch12",
+      "number": "12.1",
+      "title": "ভেক্টরের মান ও দিক",
+      "pdf_page_start": 277,
+      "heading_line": 26,
+      "heading_bbox": [
+        0.10276,
+        0.82947,
+        0.36759,
+        0.85368
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 278,
+      "overview": "ভেক্টর মান ও দিকসহ একটি নির্দেশিত রাশি।",
+      "description_blocks": [
+        {
+          "text": "সমান ভেক্টরের মান ও দিক একই, অবস্থান সব ক্ষেত্রে একই হতে হয় না। একক ভেক্টরের মান এক।",
+          "pdf_page": 277,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ভেক্টরের মান অঋণাত্মক; উপাংশ ঋণাত্মক হতে পারে।",
+          "pdf_page": 277,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch12_concept01_recall01",
+          "question": "একক ভেক্টরের মান কত?",
+          "answer": "১।",
+          "source_pdf_page": 277,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch12_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0277.webp",
+      "source_pdf_pages": [
+        277,
+        278
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0278_01",
+        "ssc_higher_math_bn_2026_eq_p0278_02",
+        "ssc_higher_math_bn_2026_eq_p0278_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "খ) & এর ধারক, & এর ধারকের সঙ্জে অভিন্ন অথবা সমান্তরাল হয় গ) u এর দিক % এর দিকের সঙ্জে একই মুখী হয়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.12,
+              0.09421,
+              0.66621,
+              0.15474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "খ) vu এর ধারক, u এর ধারকের সঙ্জে অভিন্ন বা সমান্তরাল হয় গ) % এর দিক & এর দিকের বিপরীত হয়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.12,
+              0.65316,
+              0.63862,
+              0.71316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রষ্টব্য: যেকোনো বিন্দু থেকে প্রদত্ত যেকোনো ভেক্টরের সমান করে একটি ভেক্টর টানা যায়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.1,
+              0.47211,
+              0.9,
+              0.54421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "& যদি & এর বিপরীত ভেক্টর হয়, তবে u হবে v এর বিপরীত ভেক্টর ।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.10138,
+              0.72684,
+              0.89655,
+              0.79737
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "খ) & এর ধারক, & এর ধারকের সঙ্জে অভিন্ন অথবা সমান্তরাল হয় গ) u এর দিক % এর দিকের সঙ্জে একই মুখী হয়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.12,
+              0.09421,
+              0.66621,
+              0.15474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "খ) vu এর ধারক, u এর ধারকের সঙ্জে অভিন্ন বা সমান্তরাল হয় গ) % এর দিক & এর দিকের বিপরীত হয়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.12,
+              0.65316,
+              0.63862,
+              0.71316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রষ্টব্য: যেকোনো বিন্দু থেকে প্রদত্ত যেকোনো ভেক্টরের সমান করে একটি ভেক্টর টানা যায়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.1,
+              0.47211,
+              0.9,
+              0.54421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "& যদি & এর বিপরীত ভেক্টর হয়, তবে u হবে v এর বিপরীত ভেক্টর ।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.10138,
+              0.72684,
+              0.89655,
+              0.79737
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ভেক্টরের মান অঋণাত্মক; উপাংশ ঋণাত্মক হতে পারে।"
+      ],
+      "memory_cue": "ভেক্টরের মান অঋণাত্মক; উপাংশ ঋণাত্মক হতে পারে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch12_concept02",
+      "chapter_id": "ssc_higher_math_bn_2026_ch12",
+      "number": "12.2",
+      "title": "ভেক্টরের যোগ ও বিয়োগ",
+      "pdf_page_start": 278,
+      "heading_line": 24,
+      "heading_bbox": [
+        0.10069,
+        0.81947,
+        0.21448,
+        0.84211
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 291,
+      "overview": "ভেক্টর যোগে ত্রিভুজ বা সামান্তরিক নিয়ম অনুসরণ করা হয়।",
+      "description_blocks": [
+        {
+          "text": "বিয়োগ মানে বিপরীত ভেক্টর যোগ। দুটি ভেক্টরের মান সরাসরি যোগ করলেই লব্ধির মান পাওয়া যায় না।",
+          "pdf_page": 278,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দিকসহ যোগ; মান আলাদা করে পরে বের করো।",
+          "pdf_page": 278,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch12_concept02_recall01",
+          "question": "সমান বিপরীত দুই ভেক্টরের যোগ কী?",
+          "answer": "শূন্য ভেক্টর।",
+          "source_pdf_page": 278,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch12_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0278.webp",
+      "source_pdf_pages": [
+        278,
+        279,
+        284
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0278_01",
+        "ssc_higher_math_bn_2026_eq_p0278_02",
+        "ssc_higher_math_bn_2026_eq_p0278_03",
+        "ssc_higher_math_bn_2026_eq_p0279_01",
+        "ssc_higher_math_bn_2026_eq_p0280_01",
+        "ssc_higher_math_bn_2026_eq_p0280_02",
+        "ssc_higher_math_bn_2026_eq_p0280_03",
+        "ssc_higher_math_bn_2026_eq_p0281_01",
+        "ssc_higher_math_bn_2026_eq_p0281_02",
+        "ssc_higher_math_bn_2026_eq_p0281_03",
+        "ssc_higher_math_bn_2026_eq_p0282_01",
+        "ssc_higher_math_bn_2026_eq_p0282_02",
+        "ssc_higher_math_bn_2026_eq_p0282_03",
+        "ssc_higher_math_bn_2026_eq_p0283_01",
+        "ssc_higher_math_bn_2026_eq_p0283_02",
+        "ssc_higher_math_bn_2026_eq_p0283_03",
+        "ssc_higher_math_bn_2026_eq_p0284_01",
+        "ssc_higher_math_bn_2026_eq_p0284_02",
+        "ssc_higher_math_bn_2026_eq_p0285_01",
+        "ssc_higher_math_bn_2026_eq_p0285_02",
+        "ssc_higher_math_bn_2026_eq_p0286_01",
+        "ssc_higher_math_bn_2026_eq_p0286_02",
+        "ssc_higher_math_bn_2026_eq_p0287_01",
+        "ssc_higher_math_bn_2026_eq_p0287_02",
+        "ssc_higher_math_bn_2026_eq_p0288_01",
+        "ssc_higher_math_bn_2026_eq_p0288_02",
+        "ssc_higher_math_bn_2026_eq_p0289_01",
+        "ssc_higher_math_bn_2026_eq_p0289_02",
+        "ssc_higher_math_bn_2026_eq_p0290_01",
+        "ssc_higher_math_bn_2026_eq_p0290_02",
+        "ssc_higher_math_bn_2026_eq_p0290_03",
+        "ssc_higher_math_bn_2026_eq_p0291_01",
+        "ssc_higher_math_bn_2026_eq_p0291_02",
+        "ssc_higher_math_bn_2026_eq_p0291_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তাহলে % এর আদিবিন্দু এবং % এর প্রান্তবিন্দু সংযোজক AC ভেক্টরকে u ও % ভেক্টরদ্ধয়ের সমষ্টি বলা হয় এবং ut v দ্বারা সূচিত হয়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.10276,
+              0.90421,
+              0.89724,
+              0.95474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভেন্টরদ্বয়ের ধারক রেখার ছেদবিন্দুগামী তা দ্বারা u+ v ভেক্টরের মান ও দিক সুচিত হয়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09655,
+              0.37158,
+              0.89379,
+              0.42105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভেক্টর যোগের ব্রিভুজবিধি: উপরের চিত্রে u ও % সমান্তরাল না হলে u,v এবং % +% ভেন্টরত্রয় দ্বারা ত্রিভুজ উৎপন্ন হয় বলে উপরিউন্ত যোজন পদ্ধতিকে ত্রিভুজবিধি বলা হয়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09793,
+              0.23789,
+              0.89931,
+              0.28526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্ণয়ের ক্ষেত্রে ভেক্টর যোগের পদ্ধতি অনুসরণ করতে হয়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09586,
+              0.78842,
+              0.89586,
+              0.83579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "u এবং % ভেন্টরদ্বয়ের বিয়োগফল %--% বলতে % এবং —v (অর্থাৎ ৮ এর বিপরীত ভেক্টর) ভেক্টরদ্বয়ের যোগফল u + (—v) বুঝায়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.10069,
+              0.90632,
+              0.89517,
+              0.95474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য: ক) দুটি ভেক্টরের ধারক রেখা অভিন্ন অথবা সমান্তরাল হলে এবং তাদের দিক একই হলে, তাদের সদৃশ (similar) ভেক্টর বলা VI খ) যে ভেক্টরের দৈর্ঘ্য] একক, তাকে (দিক নির্দেশক) একক ভেক্টর বলে।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.09931,
+              0.13053,
+              0.89586,
+              0.19947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তাহলে % এর আদিবিন্দু এবং % এর প্রান্তবিন্দু সংযোজক AC ভেক্টরকে u ও % ভেক্টরদ্ধয়ের সমষ্টি বলা হয় এবং ut v দ্বারা সূচিত হয়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.10276,
+              0.90421,
+              0.89724,
+              0.95474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভেন্টরদ্বয়ের ধারক রেখার ছেদবিন্দুগামী তা দ্বারা u+ v ভেক্টরের মান ও দিক সুচিত হয়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09655,
+              0.37158,
+              0.89379,
+              0.42105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভেক্টর যোগের ব্রিভুজবিধি: উপরের চিত্রে u ও % সমান্তরাল না হলে u,v এবং % +% ভেন্টরত্রয় দ্বারা ত্রিভুজ উৎপন্ন হয় বলে উপরিউন্ত যোজন পদ্ধতিকে ত্রিভুজবিধি বলা হয়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09793,
+              0.23789,
+              0.89931,
+              0.28526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্ণয়ের ক্ষেত্রে ভেক্টর যোগের পদ্ধতি অনুসরণ করতে হয়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09586,
+              0.78842,
+              0.89586,
+              0.83579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ভেক্টর যোগের ব্রিভুজবিধি: উপরের চিত্রে u ও % সমান্তরাল না হলে u,v এবং % +% ভেন্টরত্রয় দ্বারা ত্রিভুজ উৎপন্ন হয় বলে উপরিউন্ত যোজন পদ্ধতিকে ত্রিভুজবিধি বলা হয়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09793,
+              0.23789,
+              0.89931,
+              0.28526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "u এবং % ভেন্টরদ্বয়ের বিয়োগফল %--% বলতে % এবং —v (অর্থাৎ ৮ এর বিপরীত ভেক্টর) ভেক্টরদ্বয়ের যোগফল u + (—v) বুঝায়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.10069,
+              0.90632,
+              0.89517,
+              0.95474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য: ক) দুটি ভেক্টরের ধারক রেখা অভিন্ন অথবা সমান্তরাল হলে এবং তাদের দিক একই হলে, তাদের সদৃশ (similar) ভেক্টর বলা VI খ) যে ভেক্টরের দৈর্ঘ্য] একক, তাকে (দিক নির্দেশক) একক ভেক্টর বলে।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.09931,
+              0.13053,
+              0.89586,
+              0.19947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "দিকসহ যোগ; মান আলাদা করে পরে বের করো।"
+      ],
+      "memory_cue": "দিকসহ যোগ; মান আলাদা করে পরে বের করো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch12_concept03",
+      "chapter_id": "ssc_higher_math_bn_2026_ch12",
+      "number": "12.3",
+      "title": "ভেক্টরের উপাংশ",
+      "pdf_page_start": 278,
+      "heading_line": 24,
+      "heading_bbox": [
+        0.10069,
+        0.81947,
+        0.21448,
+        0.84211
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 291,
+      "overview": "ভেক্টরকে নির্বাচিত অক্ষ বরাবর উপাংশে ভাগ করা যায়।",
+      "description_blocks": [
+        {
+          "text": "লম্ব অক্ষে উপাংশ যোগ করে লব্ধি বের করা সুবিধাজনক। θ যদি x-অক্ষ থেকে হয়, x উপাংশে cosθ এবং y উপাংশে sinθ লাগে।",
+          "pdf_page": 278,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কোণ কোন অক্ষ থেকে মাপা তা দেখো।",
+          "pdf_page": 278,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch12_concept03_recall01",
+          "question": "একটি ভেক্টরের কোনো উপাংশ তার মানের চেয়ে বড় হতে পারে?",
+          "answer": "লম্ব অক্ষের সাধারণ উপাংশে না।",
+          "source_pdf_page": 278,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch12_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0278.webp",
+      "source_pdf_pages": [
+        278,
+        279,
+        284
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0278_01",
+        "ssc_higher_math_bn_2026_eq_p0278_02",
+        "ssc_higher_math_bn_2026_eq_p0278_03",
+        "ssc_higher_math_bn_2026_eq_p0279_01",
+        "ssc_higher_math_bn_2026_eq_p0280_01",
+        "ssc_higher_math_bn_2026_eq_p0280_02",
+        "ssc_higher_math_bn_2026_eq_p0280_03",
+        "ssc_higher_math_bn_2026_eq_p0281_01",
+        "ssc_higher_math_bn_2026_eq_p0281_02",
+        "ssc_higher_math_bn_2026_eq_p0281_03",
+        "ssc_higher_math_bn_2026_eq_p0282_01",
+        "ssc_higher_math_bn_2026_eq_p0282_02",
+        "ssc_higher_math_bn_2026_eq_p0282_03",
+        "ssc_higher_math_bn_2026_eq_p0283_01",
+        "ssc_higher_math_bn_2026_eq_p0283_02",
+        "ssc_higher_math_bn_2026_eq_p0283_03",
+        "ssc_higher_math_bn_2026_eq_p0284_01",
+        "ssc_higher_math_bn_2026_eq_p0284_02",
+        "ssc_higher_math_bn_2026_eq_p0285_01",
+        "ssc_higher_math_bn_2026_eq_p0285_02",
+        "ssc_higher_math_bn_2026_eq_p0286_01",
+        "ssc_higher_math_bn_2026_eq_p0286_02",
+        "ssc_higher_math_bn_2026_eq_p0287_01",
+        "ssc_higher_math_bn_2026_eq_p0287_02",
+        "ssc_higher_math_bn_2026_eq_p0288_01",
+        "ssc_higher_math_bn_2026_eq_p0288_02",
+        "ssc_higher_math_bn_2026_eq_p0289_01",
+        "ssc_higher_math_bn_2026_eq_p0289_02",
+        "ssc_higher_math_bn_2026_eq_p0290_01",
+        "ssc_higher_math_bn_2026_eq_p0290_02",
+        "ssc_higher_math_bn_2026_eq_p0290_03",
+        "ssc_higher_math_bn_2026_eq_p0291_01",
+        "ssc_higher_math_bn_2026_eq_p0291_02",
+        "ssc_higher_math_bn_2026_eq_p0291_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তাহলে % এর আদিবিন্দু এবং % এর প্রান্তবিন্দু সংযোজক AC ভেক্টরকে u ও % ভেক্টরদ্ধয়ের সমষ্টি বলা হয় এবং ut v দ্বারা সূচিত হয়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.10276,
+              0.90421,
+              0.89724,
+              0.95474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভেন্টরদ্বয়ের ধারক রেখার ছেদবিন্দুগামী তা দ্বারা u+ v ভেক্টরের মান ও দিক সুচিত হয়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09655,
+              0.37158,
+              0.89379,
+              0.42105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভেক্টর যোগের ব্রিভুজবিধি: উপরের চিত্রে u ও % সমান্তরাল না হলে u,v এবং % +% ভেন্টরত্রয় দ্বারা ত্রিভুজ উৎপন্ন হয় বলে উপরিউন্ত যোজন পদ্ধতিকে ত্রিভুজবিধি বলা হয়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09793,
+              0.23789,
+              0.89931,
+              0.28526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্ণয়ের ক্ষেত্রে ভেক্টর যোগের পদ্ধতি অনুসরণ করতে হয়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09586,
+              0.78842,
+              0.89586,
+              0.83579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "u এবং % ভেন্টরদ্বয়ের বিয়োগফল %--% বলতে % এবং —v (অর্থাৎ ৮ এর বিপরীত ভেক্টর) ভেক্টরদ্বয়ের যোগফল u + (—v) বুঝায়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.10069,
+              0.90632,
+              0.89517,
+              0.95474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য: ক) দুটি ভেক্টরের ধারক রেখা অভিন্ন অথবা সমান্তরাল হলে এবং তাদের দিক একই হলে, তাদের সদৃশ (similar) ভেক্টর বলা VI খ) যে ভেক্টরের দৈর্ঘ্য] একক, তাকে (দিক নির্দেশক) একক ভেক্টর বলে।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.09931,
+              0.13053,
+              0.89586,
+              0.19947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তাহলে % এর আদিবিন্দু এবং % এর প্রান্তবিন্দু সংযোজক AC ভেক্টরকে u ও % ভেক্টরদ্ধয়ের সমষ্টি বলা হয় এবং ut v দ্বারা সূচিত হয়।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.10276,
+              0.90421,
+              0.89724,
+              0.95474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভেন্টরদ্বয়ের ধারক রেখার ছেদবিন্দুগামী তা দ্বারা u+ v ভেক্টরের মান ও দিক সুচিত হয়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09655,
+              0.37158,
+              0.89379,
+              0.42105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভেক্টর যোগের ব্রিভুজবিধি: উপরের চিত্রে u ও % সমান্তরাল না হলে u,v এবং % +% ভেন্টরত্রয় দ্বারা ত্রিভুজ উৎপন্ন হয় বলে উপরিউন্ত যোজন পদ্ধতিকে ত্রিভুজবিধি বলা হয়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09793,
+              0.23789,
+              0.89931,
+              0.28526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্ণয়ের ক্ষেত্রে ভেক্টর যোগের পদ্ধতি অনুসরণ করতে হয়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09586,
+              0.78842,
+              0.89586,
+              0.83579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ভেক্টর যোগের ব্রিভুজবিধি: উপরের চিত্রে u ও % সমান্তরাল না হলে u,v এবং % +% ভেন্টরত্রয় দ্বারা ত্রিভুজ উৎপন্ন হয় বলে উপরিউন্ত যোজন পদ্ধতিকে ত্রিভুজবিধি বলা হয়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09793,
+              0.23789,
+              0.89931,
+              0.28526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "u এবং % ভেন্টরদ্বয়ের বিয়োগফল %--% বলতে % এবং —v (অর্থাৎ ৮ এর বিপরীত ভেক্টর) ভেক্টরদ্বয়ের যোগফল u + (—v) বুঝায়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.10069,
+              0.90632,
+              0.89517,
+              0.95474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য: ক) দুটি ভেক্টরের ধারক রেখা অভিন্ন অথবা সমান্তরাল হলে এবং তাদের দিক একই হলে, তাদের সদৃশ (similar) ভেক্টর বলা VI খ) যে ভেক্টরের দৈর্ঘ্য] একক, তাকে (দিক নির্দেশক) একক ভেক্টর বলে।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.09931,
+              0.13053,
+              0.89586,
+              0.19947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কোণ কোন অক্ষ থেকে মাপা তা দেখো।"
+      ],
+      "memory_cue": "কোণ কোন অক্ষ থেকে মাপা তা দেখো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch12_concept04",
+      "chapter_id": "ssc_higher_math_bn_2026_ch12",
+      "number": "12.4",
+      "title": "ভেক্টরের সাহায্যে জ্যামিতিক প্রমাণ",
+      "pdf_page_start": 276,
+      "heading_line": 16,
+      "heading_bbox": [
+        0.13103,
+        0.61842,
+        0.68828,
+        0.64211
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 291,
+      "overview": "ভেক্টর দিয়ে সমান্তরালতা, বিভাজন ও অন্যান্য জ্যামিতিক সম্পর্ক প্রমাণ করা যায়।",
+      "description_blocks": [
+        {
+          "text": "একটি সুবিধাজনক মূলবিন্দু নিয়ে বিন্দুর অবস্থানভেক্টর লেখো। অশূন্য দুই ভেক্টর পরস্পরের স্কেলার গুণিতক হলে সমান্তরাল।",
+          "pdf_page": 276,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "জ্যামিতিকে ভেক্টর সম্পর্কের ভাষায় লেখো।",
+          "pdf_page": 276,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "> ভেক্টরের সাহায্যে বিভিন্ন জ্যামিতিক সমস্যার সমাধান করতে পারবে।",
+          "pdf_page": 276
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch12_concept04_recall01",
+          "question": "b=৩a হলে a,b-এর সম্পর্ক কী?",
+          "answer": "অশূন্য হলে একই দিকের সমান্তরাল ভেক্টর।",
+          "source_pdf_page": 276,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch12_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0276.webp",
+      "source_pdf_pages": [
+        276,
+        277
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0278_01",
+        "ssc_higher_math_bn_2026_eq_p0278_02",
+        "ssc_higher_math_bn_2026_eq_p0278_03",
+        "ssc_higher_math_bn_2026_eq_p0279_01",
+        "ssc_higher_math_bn_2026_eq_p0280_01",
+        "ssc_higher_math_bn_2026_eq_p0280_02",
+        "ssc_higher_math_bn_2026_eq_p0280_03",
+        "ssc_higher_math_bn_2026_eq_p0281_01",
+        "ssc_higher_math_bn_2026_eq_p0281_02",
+        "ssc_higher_math_bn_2026_eq_p0281_03",
+        "ssc_higher_math_bn_2026_eq_p0282_01",
+        "ssc_higher_math_bn_2026_eq_p0282_02",
+        "ssc_higher_math_bn_2026_eq_p0282_03",
+        "ssc_higher_math_bn_2026_eq_p0283_01",
+        "ssc_higher_math_bn_2026_eq_p0283_02",
+        "ssc_higher_math_bn_2026_eq_p0283_03",
+        "ssc_higher_math_bn_2026_eq_p0284_01",
+        "ssc_higher_math_bn_2026_eq_p0284_02",
+        "ssc_higher_math_bn_2026_eq_p0285_01",
+        "ssc_higher_math_bn_2026_eq_p0285_02",
+        "ssc_higher_math_bn_2026_eq_p0286_01",
+        "ssc_higher_math_bn_2026_eq_p0286_02",
+        "ssc_higher_math_bn_2026_eq_p0287_01",
+        "ssc_higher_math_bn_2026_eq_p0287_02",
+        "ssc_higher_math_bn_2026_eq_p0288_01",
+        "ssc_higher_math_bn_2026_eq_p0288_02",
+        "ssc_higher_math_bn_2026_eq_p0289_01",
+        "ssc_higher_math_bn_2026_eq_p0289_02",
+        "ssc_higher_math_bn_2026_eq_p0290_01",
+        "ssc_higher_math_bn_2026_eq_p0290_02",
+        "ssc_higher_math_bn_2026_eq_p0290_03",
+        "ssc_higher_math_bn_2026_eq_p0291_01",
+        "ssc_higher_math_bn_2026_eq_p0291_02",
+        "ssc_higher_math_bn_2026_eq_p0291_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দৈনন্দিন জীবনে প্রায় সবক্ষেত্রেই বস্তুর পরিমাপের প্রয়োজন হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.09862,
+              0.68842,
+              0.89724,
+              0.84579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে রাশি কেবলমাত্র এককসহ পরিমাণ দ্বারা অথবা পরিমাণের পূর্বে + বা — eye করে সম্পূর্ণরূপে বুঝানো যায়, তাকে স্কেলার বা অদিক বা নির্দিক রাশি (scalar quantity) বলা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.1,
+              0.85842,
+              0.89517,
+              0.94632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দিক নির্দেশক রেখাংশকে জ্যামিতিক ভেক্টর বলেও উল্লেখ করা হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09793,
+              0.36,
+              0.89862,
+              0.49474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো ভেক্টর (দিক নির্দেশক রেখাংশ) যে অসীম সরলরেখার অংশ বিশেষ, তাকে এ ভেক্টরের ধারক রেখা বা শুধু ধারক (support) বলা হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.1,
+              0.50842,
+              0.89655,
+              0.55684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে রাশিকে সম্পূর্ণরূপে প্রকাশ করার জন্য তার পরিমাণ ও দিক উভয়ের প্রয়োজন হয়, তাকে ভেক্টর বা সদিক রাশি (vector quantity) বলা হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.1,
+              0.09158,
+              0.89655,
+              0.16053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো দিক নির্দেশক রেখাংশের আদি বিন্দু A এবং অন্তবিন্দু 13 হলে এ দিক নির্দেশক রেখাংশকে AB ছারা সূচিত করা হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.10069,
+              0.23263,
+              0.89724,
+              0.35
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দৈনন্দিন জীবনে প্রায় সবক্ষেত্রেই বস্তুর পরিমাপের প্রয়োজন হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.09862,
+              0.68842,
+              0.89724,
+              0.84579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে রাশি কেবলমাত্র এককসহ পরিমাণ দ্বারা অথবা পরিমাণের পূর্বে + বা — eye করে সম্পূর্ণরূপে বুঝানো যায়, তাকে স্কেলার বা অদিক বা নির্দিক রাশি (scalar quantity) বলা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.1,
+              0.85842,
+              0.89517,
+              0.94632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দিক নির্দেশক রেখাংশকে জ্যামিতিক ভেক্টর বলেও উল্লেখ করা হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09793,
+              0.36,
+              0.89862,
+              0.49474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো ভেক্টর (দিক নির্দেশক রেখাংশ) যে অসীম সরলরেখার অংশ বিশেষ, তাকে এ ভেক্টরের ধারক রেখা বা শুধু ধারক (support) বলা হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.1,
+              0.50842,
+              0.89655,
+              0.55684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দিক নির্দেশক রেখাংশকে জ্যামিতিক ভেক্টর বলেও উল্লেখ করা হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09793,
+              0.36,
+              0.89862,
+              0.49474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "জ্যামিতিকে ভেক্টর সম্পর্কের ভাষায় লেখো।"
+      ],
+      "memory_cue": "জ্যামিতিকে ভেক্টর সম্পর্কের ভাষায় লেখো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

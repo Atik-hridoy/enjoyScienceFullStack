@@ -1,0 +1,1647 @@
+{
+  "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch04",
+  "number": "4",
+  "title": "পরিমাণগত রসায়ন/রাসায়নিক গণনা",
+  "pdf_page_start": 151,
+  "pdf_page_end": 194,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_chemistry_paper_2_bn",
+  "lessons": [
+    {
+      "number": "4.1",
+      "title": "রাসায়নিক গণনা ও ঘনমাত্রা",
+      "printed_page": 142,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 152,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12725,
+        0.10009,
+        0.24443,
+        0.12705
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_1",
+      "pdf_page_end": 161,
+      "overview": "রাসায়নিক গণনায় ভর, মোল, কণা ও concentration-এ রূপান্তর করা হয়।",
+      "description_blocks": [
+        {
+          "text": "mL থেকে L এবং g থেকে প্রয়োজনীয় ভরের একক মিলাও। molarity-তে সম্পূর্ণ দ্রবণের volume লাগে।",
+          "pdf_page": 152,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আগে মোলের সেতু তৈরি করো।",
+          "pdf_page": 152,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• মোল, মোল সংখ্যা, মোলার ঘনমাত্রা সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 152
+        },
+        {
+          "text": "• অ্যাভোগ্যাড্রো সংখ্যা ও এর বহুল ব্যবহার আলোচনা করতে পারবেন।",
+          "pdf_page": 152
+        },
+        {
+          "text": "• দ্রবণের ঘনমাত্রা প্রকাশের বিভিন্ন রীতিসমূহ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 152
+        },
+        {
+          "text": "• পরীক্ষাগারে ব্যবহৃত লঘু দ্রবণ প্রস্তুত করণের প্রয়োজনীয় গণনা করতে পারবেন।",
+          "pdf_page": 152
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_1_recall01",
+          "question": "০.৫ mol দ্রব ২ L দ্রবণে concentration কত?",
+          "answer": "০.২৫ mol L⁻¹।",
+          "source_pdf_page": 152,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0152.webp",
+      "source_pdf_pages": [
+        152,
+        155,
+        158,
+        160
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0152_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0153_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0154_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0155_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0155_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0156_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0156_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0157_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0158_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0158_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0159_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0159_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0160_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0161_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দ্রবণের ঘনমাত্রা প্রকাশের রীতিসমূহ : ঘনমাত্রা বলতে কোন দ্রবণের নির্দিষ্ট আয়তনে দ্রবের পরিমাণকে বুঝায়।",
+            "pdf_page": 155,
+            "bbox_normalized": [
+              0.11765,
+              0.48976,
+              0.88804,
+              0.57591
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উচ্চ ঘনমাত্রা বিশিষ্ট কোন দ্রবণে প্রয়োজনীয় পরিমাণ দ্রাবক যোগে লঘু দ্রবণে পরিণত করার প্রক্রিয়াকে লঘুকরণ বলে।",
+            "pdf_page": 158,
+            "bbox_normalized": [
+              0.11765,
+              0.09067,
+              0.88804,
+              0.21334
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যাভোগ্যাড্রো সংখ্যা : C −12 আইসোটোপের 12 g পরিমাণে যতটি কার্বন পরমাণু উপস্থিত থাকে, সে সংখ্যাকে অ্যাভোগ্যাড্রো সংখ্যা বলে।",
+            "pdf_page": 160,
+            "bbox_normalized": [
+              0.11806,
+              0.21248,
+              0.83274,
+              0.27485
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মোলারিটি : স্থির তাপমাত্রায় প্রতি লিটার কোন দ্রবণে দ্রবীভূত দ্রবের মোল সংখ্যা হলো ঐ দ্রবণের মোলারিটি।",
+            "pdf_page": 160,
+            "bbox_normalized": [
+              0.11806,
+              0.279,
+              0.84509,
+              0.31788
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শতকরা হার : প্রতি 100 ভাগ দ্রবণে কত ভাগ দ্রব দ্রবীভূত থাকে তার পরিমাণগত প্রকাশকে শতকরা হার বলে।",
+            "pdf_page": 160,
+            "bbox_normalized": [
+              0.11806,
+              0.32476,
+              0.83157,
+              0.34425
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ppm : প্রতি মিলিয়ন ভাগ দ্রবণে যত ভাগ দ্রব উপস্থিত থাকে, তাকে ppm বলে।",
+            "pdf_page": 160,
+            "bbox_normalized": [
+              0.11804,
+              0.34845,
+              0.63938,
+              0.36773
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দ্রবণের ঘনমাত্রা প্রকাশের রীতিসমূহ : ঘনমাত্রা বলতে কোন দ্রবণের নির্দিষ্ট আয়তনে দ্রবের পরিমাণকে বুঝায়।",
+            "pdf_page": 155,
+            "bbox_normalized": [
+              0.11765,
+              0.48976,
+              0.88804,
+              0.57591
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উচ্চ ঘনমাত্রা বিশিষ্ট কোন দ্রবণে প্রয়োজনীয় পরিমাণ দ্রাবক যোগে লঘু দ্রবণে পরিণত করার প্রক্রিয়াকে লঘুকরণ বলে।",
+            "pdf_page": 158,
+            "bbox_normalized": [
+              0.11765,
+              0.09067,
+              0.88804,
+              0.21334
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যাভোগ্যাড্রো সংখ্যা : C −12 আইসোটোপের 12 g পরিমাণে যতটি কার্বন পরমাণু উপস্থিত থাকে, সে সংখ্যাকে অ্যাভোগ্যাড্রো সংখ্যা বলে।",
+            "pdf_page": 160,
+            "bbox_normalized": [
+              0.11806,
+              0.21248,
+              0.83274,
+              0.27485
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মোলারিটি : স্থির তাপমাত্রায় প্রতি লিটার কোন দ্রবণে দ্রবীভূত দ্রবের মোল সংখ্যা হলো ঐ দ্রবণের মোলারিটি।",
+            "pdf_page": 160,
+            "bbox_normalized": [
+              0.11806,
+              0.279,
+              0.84509,
+              0.31788
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দ্রবণের ঘনমাত্রা প্রকাশের রীতিসমূহ : ঘনমাত্রা বলতে কোন দ্রবণের নির্দিষ্ট আয়তনে দ্রবের পরিমাণকে বুঝায়।",
+            "pdf_page": 155,
+            "bbox_normalized": [
+              0.11765,
+              0.48976,
+              0.88804,
+              0.57591
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উচ্চ ঘনমাত্রা বিশিষ্ট কোন দ্রবণে প্রয়োজনীয় পরিমাণ দ্রাবক যোগে লঘু দ্রবণে পরিণত করার প্রক্রিয়াকে লঘুকরণ বলে।",
+            "pdf_page": 158,
+            "bbox_normalized": [
+              0.11765,
+              0.09067,
+              0.88804,
+              0.21334
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যাভোগ্যাড্রো সংখ্যা : C −12 আইসোটোপের 12 g পরিমাণে যতটি কার্বন পরমাণু উপস্থিত থাকে, সে সংখ্যাকে অ্যাভোগ্যাড্রো সংখ্যা বলে।",
+            "pdf_page": 160,
+            "bbox_normalized": [
+              0.11806,
+              0.21248,
+              0.83274,
+              0.27485
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মোলারিটি : স্থির তাপমাত্রায় প্রতি লিটার কোন দ্রবণে দ্রবীভূত দ্রবের মোল সংখ্যা হলো ঐ দ্রবণের মোলারিটি।",
+            "pdf_page": 160,
+            "bbox_normalized": [
+              0.11806,
+              0.279,
+              0.84509,
+              0.31788
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শতকরা হার : প্রতি 100 ভাগ দ্রবণে কত ভাগ দ্রব দ্রবীভূত থাকে তার পরিমাণগত প্রকাশকে শতকরা হার বলে।",
+            "pdf_page": 160,
+            "bbox_normalized": [
+              0.11806,
+              0.32476,
+              0.83157,
+              0.34425
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ppm : প্রতি মিলিয়ন ভাগ দ্রবণে যত ভাগ দ্রব উপস্থিত থাকে, তাকে ppm বলে।",
+            "pdf_page": 160,
+            "bbox_normalized": [
+              0.11804,
+              0.34845,
+              0.63938,
+              0.36773
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আগে মোলের সেতু তৈরি করো।"
+      ],
+      "memory_cue": "আগে মোলের সেতু তৈরি করো।",
+      "formula_ids": [
+        "moles",
+        "particles",
+        "molarity"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "4.2",
+      "title": "রাসায়নিক সমীকরণ ভিত্তিক গণনা",
+      "printed_page": 151,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 161,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12647,
+        0.10009,
+        0.24545,
+        0.12705
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_2",
+      "pdf_page_end": 170,
+      "overview": "সমতা করা সমীকরণের সহগ মোলের অনুপাত দেয়।",
+      "description_blocks": [
+        {
+          "text": "প্রদত্ত রাশি মোলে বদলে limiting reagent নির্ধারণ করো। gas volume অনুপাতের জন্য একই p,T এবং উপযুক্ত gas model লাগে।",
+          "pdf_page": 161,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সহগ ভরের সরাসরি অনুপাত নয়।",
+          "pdf_page": 161,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• সমতাকৃত রাসায়নিক সমীকরণ থেকে উৎপাদ ও বিক্রিয়কের মধ্যে পরিমাণগত সম্পর্ক বর্ণনা করতে পারবেন।",
+          "pdf_page": 161
+        },
+        {
+          "text": "• রাসায়নিক সমীকরণ থেকে বিক্রিয়ক ও উৎপাদের ভর সংক্রান্ত গণনা করতে পারবেন।",
+          "pdf_page": 161
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_2_recall01",
+          "question": "২H₂+O₂→২H₂O-তে mol H₂O/mol O₂ কত?",
+          "answer": "২।",
+          "source_pdf_page": 161,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0161.webp",
+      "source_pdf_pages": [
+        161,
+        169
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0161_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0162_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0162_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0163_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0163_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0164_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0164_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0164_03",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0164_04",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0165_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0166_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0166_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0167_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0167_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0168_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0169_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0170_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0170_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এভাবে রাসায়নিক বিক্রিয়াকে সংক্ষিপ্তভাবে প্রকাশ করাকে রাসায়নিক সমীকরণ বলে।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.11767,
+              0.35891,
+              0.88804,
+              0.45546
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি রাসায়নিক বিক্রিয়ায় যা ঘটে, তা বিক্রিয়া সংশ্লিষ্ট পদার্থসমূহের প্রতীক ও সংকেত এবং কতিপয় সাংকেতিক চিহ্নের সাহায্যে সংক্ষেপে প্রকাশ করা হয়।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.11767,
+              0.35891,
+              0.88804,
+              0.45546
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক সমীকরণ ভিত্তিক গণনাকে প্রধানত দু'ভাগে ভাগ করা যায়।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.11767,
+              0.81845,
+              0.60098,
+              0.87637
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক সমীকরণ : রাসায়নিক বিক্রিয়ার সংক্ষিপ্ত প্রকাশই হলো রাসায়নিক সমীকরণ।",
+            "pdf_page": 169,
+            "bbox_normalized": [
+              0.11804,
+              0.46218,
+              0.86963,
+              0.55894
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গ্রাম-আণবিক ভর : মৌলিক বা যৌগিক পদার্থের গ্রাম এককে প্রকাশিত আণবিক ভরকে গ্রাম আণবিক ভর বা গ্রাম অণু বলে।",
+            "pdf_page": 169,
+            "bbox_normalized": [
+              0.11804,
+              0.42203,
+              0.87529,
+              0.46091
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গ্রাম-পারমাণবিক ভর : কোন মৌলের গ্রাম এককে প্রকাশিত পারমাণবিক ভরকে গ্রাম পারমাণবিক ভর বা গ্রাম পরমাণু বলে।",
+            "pdf_page": 169,
+            "bbox_normalized": [
+              0.11804,
+              0.46218,
+              0.86963,
+              0.55894
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এভাবে রাসায়নিক বিক্রিয়াকে সংক্ষিপ্তভাবে প্রকাশ করাকে রাসায়নিক সমীকরণ বলে।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.11767,
+              0.35891,
+              0.88804,
+              0.45546
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি রাসায়নিক বিক্রিয়ায় যা ঘটে, তা বিক্রিয়া সংশ্লিষ্ট পদার্থসমূহের প্রতীক ও সংকেত এবং কতিপয় সাংকেতিক চিহ্নের সাহায্যে সংক্ষেপে প্রকাশ করা হয়।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.11767,
+              0.35891,
+              0.88804,
+              0.45546
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক সমীকরণ ভিত্তিক গণনাকে প্রধানত দু'ভাগে ভাগ করা যায়।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.11767,
+              0.81845,
+              0.60098,
+              0.87637
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক সমীকরণ : রাসায়নিক বিক্রিয়ার সংক্ষিপ্ত প্রকাশই হলো রাসায়নিক সমীকরণ।",
+            "pdf_page": 169,
+            "bbox_normalized": [
+              0.11804,
+              0.46218,
+              0.86963,
+              0.55894
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এভাবে রাসায়নিক বিক্রিয়াকে সংক্ষিপ্তভাবে প্রকাশ করাকে রাসায়নিক সমীকরণ বলে।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.11767,
+              0.35891,
+              0.88804,
+              0.45546
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক সমীকরণ : রাসায়নিক বিক্রিয়ার সংক্ষিপ্ত প্রকাশই হলো রাসায়নিক সমীকরণ।",
+            "pdf_page": 169,
+            "bbox_normalized": [
+              0.11804,
+              0.46218,
+              0.86963,
+              0.55894
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গ্রাম-আণবিক ভর : মৌলিক বা যৌগিক পদার্থের গ্রাম এককে প্রকাশিত আণবিক ভরকে গ্রাম আণবিক ভর বা গ্রাম অণু বলে।",
+            "pdf_page": 169,
+            "bbox_normalized": [
+              0.11804,
+              0.42203,
+              0.87529,
+              0.46091
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গ্রাম-পারমাণবিক ভর : কোন মৌলের গ্রাম এককে প্রকাশিত পারমাণবিক ভরকে গ্রাম পারমাণবিক ভর বা গ্রাম পরমাণু বলে।",
+            "pdf_page": 169,
+            "bbox_normalized": [
+              0.11804,
+              0.46218,
+              0.86963,
+              0.55894
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সহগ ভরের সরাসরি অনুপাত নয়।"
+      ],
+      "memory_cue": "সহগ ভরের সরাসরি অনুপাত নয়।",
+      "formula_ids": [
+        "moles"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "4.3",
+      "title": "যৌগের উপাদানের শতকরা পরিমাণ",
+      "printed_page": 160,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 170,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12569,
+        0.10009,
+        0.24599,
+        0.12705
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_3",
+      "pdf_page_end": 176,
+      "overview": "শতকরা উপাদান থেকে empirical formula-এর অনুপাত পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "প্রতি মৌলের mass-কে atomic molar mass দিয়ে ভাগ করো, তারপর ক্ষুদ্রতম অনুপাতে নামাও। molecular formula পেতে molar mass-ও প্রয়োজন।",
+          "pdf_page": 170,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "mass ratio থেকে mole ratio।",
+          "pdf_page": 170,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• কোন যৌগের উপাদান মৌলসমূহের শতকরা পরিমাণ নির্ণয় করতে পারবেন।",
+          "pdf_page": 170
+        },
+        {
+          "text": "• যৌগের শতকরা পরিমাণ থেকে সংশ্লিষ্ট যৌগের স্থূল সংকেত ও আণবিক সংকেত নির্ণয় করতে পারবেন।",
+          "pdf_page": 170
+        },
+        {
+          "text": "• স্থূল সংকেত ও আণবিক সংকেতের মধ্যে পার্থক্য নিরূপন করতে পারবেন।",
+          "pdf_page": 170
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_3_recall01",
+          "question": "empirical CH₂ ও molar mass ২৮ হলে molecular formula কী?",
+          "answer": "C₂H₄।",
+          "source_pdf_page": 170,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0170.webp",
+      "source_pdf_pages": [
+        170,
+        171,
+        172,
+        174,
+        175
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0170_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0170_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0171_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0172_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0173_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0173_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0174_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0176_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0176_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রথমে যৌগের উপাদান মৌলসমূহের প্রত্যেকের শতকরা পরিমাণ বের করে এদের একত্রে যোগ করতে হবে।",
+            "pdf_page": 171,
+            "bbox_normalized": [
+              0.11765,
+              0.37402,
+              0.88804,
+              0.45712
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ যৌগের আণবিক ভরকে তার স্থূল সংকেত হতে নির্ণীত স্থূল সংকেত ভর দ্বারা ভাগ করে n গণনা করা হয়।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.11767,
+              0.40315,
+              0.82725,
+              0.42243
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আণবিক সংকেত নির্ণয়ের জন্য যৌগের স্থূল সংকেত ও আণবিক ভর উভয়ই জানা প্রয়োজন হয়।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.52353,
+              0.79709,
+              0.85509,
+              0.8397
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শতকরা সংযুক্তি: কোন যৌগে100 ভাগ ভরে তার উপাদান মৌলসমূহের প্রত্যেকের কত ভাগ ভর বিদ্যমান তার প্রকাশকে ঐ যৌগের শতকরা সংযুক্তি বলে।",
+            "pdf_page": 174,
+            "bbox_normalized": [
+              0.11804,
+              0.83173,
+              0.86961,
+              0.87334
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যায়, পরমাণুর প্রকৃত সংখ্যা জানা যায় না তাকে ঐ যৌগের স্থূল সংকেত বলে।",
+            "pdf_page": 175,
+            "bbox_normalized": [
+              0.11806,
+              0.09148,
+              0.61451,
+              0.11076
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আণবিক সংকেত : যে সংকেতের সাহায্যে কোন পদার্থের অণুতে বিদ্যমান মৌল বা মৌলসমূহের পরমাণুর সঠিক সংখ্যা প্রকাশ পায়, তাকে ঐ পদার্থের আণবিক সংকেত বলে।",
+            "pdf_page": 175,
+            "bbox_normalized": [
+              0.11804,
+              0.12036,
+              0.86961,
+              0.16212
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রথমে যৌগের উপাদান মৌলসমূহের প্রত্যেকের শতকরা পরিমাণ বের করে এদের একত্রে যোগ করতে হবে।",
+            "pdf_page": 171,
+            "bbox_normalized": [
+              0.11765,
+              0.37402,
+              0.88804,
+              0.45712
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ যৌগের আণবিক ভরকে তার স্থূল সংকেত হতে নির্ণীত স্থূল সংকেত ভর দ্বারা ভাগ করে n গণনা করা হয়।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.11767,
+              0.40315,
+              0.82725,
+              0.42243
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আণবিক সংকেত নির্ণয়ের জন্য যৌগের স্থূল সংকেত ও আণবিক ভর উভয়ই জানা প্রয়োজন হয়।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.52353,
+              0.79709,
+              0.85509,
+              0.8397
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শতকরা সংযুক্তি: কোন যৌগে100 ভাগ ভরে তার উপাদান মৌলসমূহের প্রত্যেকের কত ভাগ ভর বিদ্যমান তার প্রকাশকে ঐ যৌগের শতকরা সংযুক্তি বলে।",
+            "pdf_page": 174,
+            "bbox_normalized": [
+              0.11804,
+              0.83173,
+              0.86961,
+              0.87334
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "শতকরা সংযুক্তি: কোন যৌগে100 ভাগ ভরে তার উপাদান মৌলসমূহের প্রত্যেকের কত ভাগ ভর বিদ্যমান তার প্রকাশকে ঐ যৌগের শতকরা সংযুক্তি বলে।",
+            "pdf_page": 174,
+            "bbox_normalized": [
+              0.11804,
+              0.83173,
+              0.86961,
+              0.87334
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যায়, পরমাণুর প্রকৃত সংখ্যা জানা যায় না তাকে ঐ যৌগের স্থূল সংকেত বলে।",
+            "pdf_page": 175,
+            "bbox_normalized": [
+              0.11806,
+              0.09148,
+              0.61451,
+              0.11076
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আণবিক সংকেত : যে সংকেতের সাহায্যে কোন পদার্থের অণুতে বিদ্যমান মৌল বা মৌলসমূহের পরমাণুর সঠিক সংখ্যা প্রকাশ পায়, তাকে ঐ পদার্থের আণবিক সংকেত বলে।",
+            "pdf_page": 175,
+            "bbox_normalized": [
+              0.11804,
+              0.12036,
+              0.86961,
+              0.16212
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "mass ratio থেকে mole ratio।"
+      ],
+      "memory_cue": "mass ratio থেকে mole ratio।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "4.4",
+      "title": "জারণ-বিজারণ",
+      "printed_page": 166,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 176,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12608,
+        0.10009,
+        0.24585,
+        0.12705
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_4",
+      "pdf_page_end": 181,
+      "overview": "জারণে ইলেকট্রন ত্যাগ ও বিজারণে গ্রহণ ঘটে।",
+      "description_blocks": [
+        {
+          "text": "বিক্রিয়ায় একটি পদার্থের oxidation number বাড়লে অন্যটির কমে। oxidizing agent নিজে reduced হয়।",
+          "pdf_page": 176,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "জারক গ্রহণ করে, বিজারক ত্যাগ করে।",
+          "pdf_page": 176,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• জারণ-বিজারণ বিক্রিয়া ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 176
+        },
+        {
+          "text": "• জারক ও বিজারককে সংজ্ঞায়িত করতে পারবেন।",
+          "pdf_page": 176
+        },
+        {
+          "text": "• কোন যৌগে বিদ্যমান মৌল বা আয়নের জারণ সংখ্যা নির্ণয় করতে পারবেন।",
+          "pdf_page": 176
+        },
+        {
+          "text": "• জারণ ও বিজারণের যুগপৎ ঘটনার ব্যাখ্যা দিতে পারবেন।",
+          "pdf_page": 176
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_4_recall01",
+          "question": "Fe²⁺→Fe³⁺ কী?",
+          "answer": "জারণ।",
+          "source_pdf_page": 176,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0176.webp",
+      "source_pdf_pages": [
+        176,
+        177,
+        179
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0176_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0176_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0177_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0177_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0178_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0179_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0180_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0181_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "জারণ-বিজারণ বিক্রিয়া (Redox reaction) যে বিক্রিয়াতে ইলেকট্রনের স্থানান্তর ঘটে, তাকে জারণ-বিজারণ বিক্রিয়া বা রিডক্স বিক্রিয়া বলে।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.19118,
+              0.38523,
+              0.85843,
+              0.45201
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিজারণ(Reduction): যে বিক্রিয়ায় কোন পদার্থের সঙ্গে হাইড্রোজেন বা অন্য কোন তড়িৎ ধনাত্মক মৌল বা মূলকের সংযোগ ঘটে অথবা কোন পদার্থ থেকে অক্সিজেন বা অপর কোন তড়িৎ ঋণাত্মক মৌল বা মূলক অপসারিত হয় এবং এর ফলে বিজারিত মৌলের ধনাত্মক চার্জ হ্রাস পায় তাকে বিজারণ বলে।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.11767,
+              0.68597,
+              0.88804,
+              0.74409
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জারিত মৌল (Oxidised element) : জারণ-বিজারণ বিক্রিয়ায় যে মৌলটির জারণ সংখ্যা ধনাত্মক দিকে বৃদ্ধি পায় তাকে, জারিত মৌল বলে।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.11767,
+              0.85402,
+              0.88804,
+              0.89758
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিজারিত মৌল (Reduced element) : জারণ-বিজারণ বিক্রিয়ায় যে মৌলটির জারণ সংখ্যা ঋণাত্মক দিকে বৃদ্ধি পায়, তাকে বিজারিত মৌল বলে।",
+            "pdf_page": 177,
+            "bbox_normalized": [
+              0.11767,
+              0.16248,
+              0.88804,
+              0.22667
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিজারণ : কোন রাসায়নিক বিক্রিয়ায় নিম্নের যে কোন একটি বৈশিষ্ট্য পরিলক্ষিত হলে তাকে বিজারণ বলে।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.11806,
+              0.60157,
+              0.79058,
+              0.71773
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জারণ : কোন রাসায়নিক বিক্রিয়ায় নিম্নের যে কোন একটি বৈশিষ্ট্য পরিলক্ষিত হলে তাকে জারণ বলে।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.11806,
+              0.47961,
+              0.76372,
+              0.59576
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "জারণ-বিজারণ বিক্রিয়া (Redox reaction) যে বিক্রিয়াতে ইলেকট্রনের স্থানান্তর ঘটে, তাকে জারণ-বিজারণ বিক্রিয়া বা রিডক্স বিক্রিয়া বলে।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.19118,
+              0.38523,
+              0.85843,
+              0.45201
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিজারণ(Reduction): যে বিক্রিয়ায় কোন পদার্থের সঙ্গে হাইড্রোজেন বা অন্য কোন তড়িৎ ধনাত্মক মৌল বা মূলকের সংযোগ ঘটে অথবা কোন পদার্থ থেকে অক্সিজেন বা অপর কোন তড়িৎ ঋণাত্মক মৌল বা মূলক অপসারিত হয় এবং এর ফলে বিজারিত মৌলের ধনাত্মক চার্জ হ্রাস পায় তাকে বিজারণ বলে।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.11767,
+              0.68597,
+              0.88804,
+              0.74409
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জারিত মৌল (Oxidised element) : জারণ-বিজারণ বিক্রিয়ায় যে মৌলটির জারণ সংখ্যা ধনাত্মক দিকে বৃদ্ধি পায় তাকে, জারিত মৌল বলে।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.11767,
+              0.85402,
+              0.88804,
+              0.89758
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিজারিত মৌল (Reduced element) : জারণ-বিজারণ বিক্রিয়ায় যে মৌলটির জারণ সংখ্যা ঋণাত্মক দিকে বৃদ্ধি পায়, তাকে বিজারিত মৌল বলে।",
+            "pdf_page": 177,
+            "bbox_normalized": [
+              0.11767,
+              0.16248,
+              0.88804,
+              0.22667
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "জারণ-বিজারণ বিক্রিয়া (Redox reaction) যে বিক্রিয়াতে ইলেকট্রনের স্থানান্তর ঘটে, তাকে জারণ-বিজারণ বিক্রিয়া বা রিডক্স বিক্রিয়া বলে।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.19118,
+              0.38523,
+              0.85843,
+              0.45201
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিজারণ(Reduction): যে বিক্রিয়ায় কোন পদার্থের সঙ্গে হাইড্রোজেন বা অন্য কোন তড়িৎ ধনাত্মক মৌল বা মূলকের সংযোগ ঘটে অথবা কোন পদার্থ থেকে অক্সিজেন বা অপর কোন তড়িৎ ঋণাত্মক মৌল বা মূলক অপসারিত হয় এবং এর ফলে বিজারিত মৌলের ধনাত্মক চার্জ হ্রাস পায় তাকে বিজারণ বলে।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.11767,
+              0.68597,
+              0.88804,
+              0.74409
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জারিত মৌল (Oxidised element) : জারণ-বিজারণ বিক্রিয়ায় যে মৌলটির জারণ সংখ্যা ধনাত্মক দিকে বৃদ্ধি পায় তাকে, জারিত মৌল বলে।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.11767,
+              0.85402,
+              0.88804,
+              0.89758
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিজারিত মৌল (Reduced element) : জারণ-বিজারণ বিক্রিয়ায় যে মৌলটির জারণ সংখ্যা ঋণাত্মক দিকে বৃদ্ধি পায়, তাকে বিজারিত মৌল বলে।",
+            "pdf_page": 177,
+            "bbox_normalized": [
+              0.11767,
+              0.16248,
+              0.88804,
+              0.22667
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিজারণ : কোন রাসায়নিক বিক্রিয়ায় নিম্নের যে কোন একটি বৈশিষ্ট্য পরিলক্ষিত হলে তাকে বিজারণ বলে।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.11806,
+              0.60157,
+              0.79058,
+              0.71773
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জারণ : কোন রাসায়নিক বিক্রিয়ায় নিম্নের যে কোন একটি বৈশিষ্ট্য পরিলক্ষিত হলে তাকে জারণ বলে।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.11806,
+              0.47961,
+              0.76372,
+              0.59576
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "জারক গ্রহণ করে, বিজারক ত্যাগ করে।"
+      ],
+      "memory_cue": "জারক গ্রহণ করে, বিজারক ত্যাগ করে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "4.5",
+      "title": "জারণ-বিজারণের বিভিন্ন মতবাদ",
+      "printed_page": 171,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 181,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12588,
+        0.10009,
+        0.24583,
+        0.12705
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_5",
+      "pdf_page_end": 187,
+      "overview": "অক্সিজেন-হাইড্রোজেন ধারণার চেয়ে electron transfer ও oxidation number অধিক সাধারণ ব্যাখ্যা।",
+      "description_blocks": [
+        {
+          "text": "নিট electron balance মেলালে জারণ-বিজারণ শনাক্ত হয়। oxidation number একটি formal হিসাব, সব সময় প্রকৃত সম্পূর্ণ আধান নয়।",
+          "pdf_page": 181,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "জারণ সংখ্যা ও বাস্তব আধান আলাদা।",
+          "pdf_page": 181,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ইলেকট্রনীয় মতবাদের আলোকে জারণ ও বিজারণ বিক্রিয়া ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 181
+        },
+        {
+          "text": "• অর্ধ-বিক্রিয়া সম্পর্কে বর্ণনা করতে পারবেন।",
+          "pdf_page": 181
+        },
+        {
+          "text": "• আয়ন-ইলেকট্রন পদ্ধতিতে জারণ-বিজারণ বিক্রিয়ার সমীকরণের সমতাকরণ করতে পারবেন।",
+          "pdf_page": 181
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_5_recall01",
+          "question": "CH₄-এ carbon-এর formal oxidation number কত?",
+          "answer": "−৪।",
+          "source_pdf_page": 181,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0181.webp",
+      "source_pdf_pages": [
+        181,
+        185
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0181_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0182_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0182_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0183_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0184_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0185_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0185_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0186_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0186_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "জারণ : কোন পরমানু বা আয়ন হতে ইলেকট্রনের অপসারণকে জারণ বলে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11806,
+              0.70385,
+              0.87921,
+              0.74273
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিজারণ : কোন পরমানু বা আয়ন কর্তৃক ইলেক্ট্রন গ্রহণ করাকে বিজারণ বলে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11804,
+              0.75006,
+              0.87921,
+              0.78879
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অর্ধ-বিক্রিয়া : যে কোন জারণ-বিজারণ বিক্রিয়া দুটি অংশে সংঘটিত হয়।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11806,
+              0.79764,
+              0.87921,
+              0.87656
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জারক ও বিজারক : আধুনিক মতবাদের আলোকে জারক হলো ইলেকট্রন গ্রহীতা এবং বিজারক হলো ইলেকট্রন দাতা।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11806,
+              0.79764,
+              0.87921,
+              0.87656
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিজারণের ফলে বিজারিত মৌলের ধনাত্মক আধান হ্রাস পায় এবং ঋণাত্মক আধানের বৃদ্ধি ঘটে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11804,
+              0.75006,
+              0.87921,
+              0.78879
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জারণের ফলে জারিত মৌলের ধনাত্মক আধান বৃদ্ধি পায় এবং ঋণাত্মক আধানের হ্রাস ঘটে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11806,
+              0.70385,
+              0.87921,
+              0.74273
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "জারণ : কোন পরমানু বা আয়ন হতে ইলেকট্রনের অপসারণকে জারণ বলে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11806,
+              0.70385,
+              0.87921,
+              0.74273
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিজারণ : কোন পরমানু বা আয়ন কর্তৃক ইলেক্ট্রন গ্রহণ করাকে বিজারণ বলে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11804,
+              0.75006,
+              0.87921,
+              0.78879
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অর্ধ-বিক্রিয়া : যে কোন জারণ-বিজারণ বিক্রিয়া দুটি অংশে সংঘটিত হয়।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11806,
+              0.79764,
+              0.87921,
+              0.87656
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জারক ও বিজারক : আধুনিক মতবাদের আলোকে জারক হলো ইলেকট্রন গ্রহীতা এবং বিজারক হলো ইলেকট্রন দাতা।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11806,
+              0.79764,
+              0.87921,
+              0.87656
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "জারণ : কোন পরমানু বা আয়ন হতে ইলেকট্রনের অপসারণকে জারণ বলে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11806,
+              0.70385,
+              0.87921,
+              0.74273
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিজারণ : কোন পরমানু বা আয়ন কর্তৃক ইলেক্ট্রন গ্রহণ করাকে বিজারণ বলে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11804,
+              0.75006,
+              0.87921,
+              0.78879
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জারক ও বিজারক : আধুনিক মতবাদের আলোকে জারক হলো ইলেকট্রন গ্রহীতা এবং বিজারক হলো ইলেকট্রন দাতা।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11806,
+              0.79764,
+              0.87921,
+              0.87656
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "জারণ সংখ্যা ও বাস্তব আধান আলাদা।"
+      ],
+      "memory_cue": "জারণ সংখ্যা ও বাস্তব আধান আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "4.6",
+      "title": "জারণ-বিজারণ টাইট্রেশন",
+      "printed_page": 177,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 187,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12627,
+        0.10009,
+        0.24548,
+        0.12705
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_6",
+      "pdf_page_end": 194,
+      "overview": "redox titration-এ electron balance থেকে reagent-এর mole ratio বের হয়।",
+      "description_blocks": [
+        {
+          "text": "সমীকরণ acidic বা basic পরিবেশে সঠিকভাবে সমতা করো। indicator বা self-indicating endpoint নির্দিষ্ট।",
+          "pdf_page": 187,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সমতা → মোল অনুপাত → concentration।",
+          "pdf_page": 187,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• জারণ-বিজারণ টাইট্রেশনের মূলনীতি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 187
+        },
+        {
+          "text": "বিষয়াবলী বর্ণনা করতে পারবেন।",
+          "pdf_page": 187
+        },
+        {
+          "text": "• জারণ-বিজারণ টাইট্রেশন সংক্রান্ত বিভিন্ন গাণিতিক সমস্যার সমাধান করতে পারবেন।",
+          "pdf_page": 187
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_6_recall01",
+          "question": "সব redox titration-এ অনুপাত ১:১?",
+          "answer": "না।",
+          "source_pdf_page": 187,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0187.webp",
+      "source_pdf_pages": [
+        187,
+        188,
+        192
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0188_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0188_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0189_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0189_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0190_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0191_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0191_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0191_03",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0192_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "টাইট্রেশন (Titration) : টাইট্রেশন হলো আয়তনিক বিশ্লেষণের কর্মপদ্ধতি।",
+            "pdf_page": 187,
+            "bbox_normalized": [
+              0.11767,
+              0.69385,
+              0.88804,
+              0.79182
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিক্রিয়ার সমাপ্তি বিন্দু (end point) নির্ণয়ের জন্য উপযুক্ত নির্দেশক ব্যবহার করা হয়।",
+            "pdf_page": 187,
+            "bbox_normalized": [
+              0.11767,
+              0.69385,
+              0.88804,
+              0.79182
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জারণ-বিজারণ টাইট্রেশনের মূলনীতি : যে কোন জারণ-বিজারণ বিক্রিয়ায় বিজারক পদার্থ যতটি ইলেকট্রন ত্যাগ করে জারিত হয়, জারক পদার্থ ঠিক ততটি ইলেকট্রন গ্রহন করে বিজারিত হয়।",
+            "pdf_page": 188,
+            "bbox_normalized": [
+              0.11765,
+              0.23339,
+              0.88804,
+              0.33031
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেকেন্ডরী স্ট্যান্ডার্ড পদার্থ : নিম্নবর্ণিত বৈশিষ্ট্যধারী পদার্থ সেকেন্ডারী স্ট্যান্ডার্ড পদার্থ- (ক) বিশুদ্ধ অবস্থায় পাওয়া যায় না ; (খ) বায়ুর সংস্পর্শে জলীয় বাষ্প শোষণ করে; (গ) রাসায়নিক নিক্তিতে ভর মেপে দ্রবণ প্রস্তুত করা সম্ভব হয় না এবং প্রস্তুত দ্রবণের ঘনমাত্রা অল্প সময়ের মধ্যেই ধীরে ধীরে পরির্বতিত হয়।",
+            "pdf_page": 192,
+            "bbox_normalized": [
+              0.11804,
+              0.69354,
+              0.87921,
+              0.75182
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "নির্দেশক : টাইট্রেশন প্রক্রিয়া ব্যবহৃত বস্তুসমূহ যারা নিজেদের বর্ণ পরির্বতনের মাধ্যমে বিক্রিয়ার সমাপ্তি বিন্দু নির্দেশ করে।",
+            "pdf_page": 192,
+            "bbox_normalized": [
+              0.11806,
+              0.76051,
+              0.87921,
+              0.85137
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রাইমারী স্ট্যান্ডার্ড পদার্থ : নিম্নে বর্ণিত বৈশিষ্ট্যধারী পদার্থ প্রাইমারী স্ট্যান্ডার্ড পদার্থ- (ক) বিশুদ্ধ অবস্থায় পাওয়া যায় ; (খ) বায়ুর সংস্পর্শে অপরিবর্তিত থাকে ; (গ) রাসায়নিক নিক্তিতে ভর মেপে দ্রবণ প্রস্তুত করা যায় এবং প্রস্তত দ্রবণের ঘনমাত্রা দীর্ঘ সময় অপরির্বতিত থাকে।",
+            "pdf_page": 192,
+            "bbox_normalized": [
+              0.11804,
+              0.62673,
+              0.84666,
+              0.68485
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "টাইট্রেশন (Titration) : টাইট্রেশন হলো আয়তনিক বিশ্লেষণের কর্মপদ্ধতি।",
+            "pdf_page": 187,
+            "bbox_normalized": [
+              0.11767,
+              0.69385,
+              0.88804,
+              0.79182
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিক্রিয়ার সমাপ্তি বিন্দু (end point) নির্ণয়ের জন্য উপযুক্ত নির্দেশক ব্যবহার করা হয়।",
+            "pdf_page": 187,
+            "bbox_normalized": [
+              0.11767,
+              0.69385,
+              0.88804,
+              0.79182
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জারণ-বিজারণ টাইট্রেশনের মূলনীতি : যে কোন জারণ-বিজারণ বিক্রিয়ায় বিজারক পদার্থ যতটি ইলেকট্রন ত্যাগ করে জারিত হয়, জারক পদার্থ ঠিক ততটি ইলেকট্রন গ্রহন করে বিজারিত হয়।",
+            "pdf_page": 188,
+            "bbox_normalized": [
+              0.11765,
+              0.23339,
+              0.88804,
+              0.33031
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেকেন্ডরী স্ট্যান্ডার্ড পদার্থ : নিম্নবর্ণিত বৈশিষ্ট্যধারী পদার্থ সেকেন্ডারী স্ট্যান্ডার্ড পদার্থ- (ক) বিশুদ্ধ অবস্থায় পাওয়া যায় না ; (খ) বায়ুর সংস্পর্শে জলীয় বাষ্প শোষণ করে; (গ) রাসায়নিক নিক্তিতে ভর মেপে দ্রবণ প্রস্তুত করা সম্ভব হয় না এবং প্রস্তুত দ্রবণের ঘনমাত্রা অল্প সময়ের মধ্যেই ধীরে ধীরে পরির্বতিত হয়।",
+            "pdf_page": 192,
+            "bbox_normalized": [
+              0.11804,
+              0.69354,
+              0.87921,
+              0.75182
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "টাইট্রেশন (Titration) : টাইট্রেশন হলো আয়তনিক বিশ্লেষণের কর্মপদ্ধতি।",
+            "pdf_page": 187,
+            "bbox_normalized": [
+              0.11767,
+              0.69385,
+              0.88804,
+              0.79182
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "জারণ-বিজারণ টাইট্রেশনের মূলনীতি : যে কোন জারণ-বিজারণ বিক্রিয়ায় বিজারক পদার্থ যতটি ইলেকট্রন ত্যাগ করে জারিত হয়, জারক পদার্থ ঠিক ততটি ইলেকট্রন গ্রহন করে বিজারিত হয়।",
+            "pdf_page": 188,
+            "bbox_normalized": [
+              0.11765,
+              0.23339,
+              0.88804,
+              0.33031
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "সমতা → মোল অনুপাত → concentration।"
+      ],
+      "memory_cue": "সমতা → মোল অনুপাত → concentration।",
+      "formula_ids": [
+        "molarity"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

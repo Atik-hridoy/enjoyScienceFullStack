@@ -1,0 +1,2875 @@
+{
+  "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch05",
+  "number": "5",
+  "title": "কনিক (পাঠ- ৫.১-৫.৭)",
+  "pdf_page_start": 122,
+  "pdf_page_end": 166,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_higher_math_paper_2_bn",
+  "lessons": [
+    {
+      "number": "5.1",
+      "title": "কনিক সম্পর্কে ধারণা",
+      "printed_page": 112,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 123,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12,
+        0.10679,
+        0.22142,
+        0.12709
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_1",
+      "pdf_page_end": 125,
+      "overview": "কনিক নির্দিষ্ট জ্যামিতিক শর্ত বা শঙ্কুর সমতল ছেদ থেকে পাওয়া বক্ররেখা।",
+      "description_blocks": [
+        {
+          "text": "ফোকাস-নিয়ামক দূরত্বের অনুপাত দিয়ে বহু কনিক বর্ণিত হয়। বৃত্ত উপবৃত্তের বিশেষ রূপ; সাধারণীকৃত সমীকরণে অবক্ষয়িত ঘটনাও থাকতে পারে।",
+          "pdf_page": 123,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আকৃতি ও defining condition একসঙ্গে পড়ো।",
+          "pdf_page": 123,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• কনিক সম্পর্কে বর্ণনা করতে পারবেন,",
+          "pdf_page": 123
+        },
+        {
+          "text": "• চিত্রের মাধ্যমে বিভিন্ন কণিকের বর্ণনা দিতে পারবেন।",
+          "pdf_page": 123
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_1_recall01",
+          "question": "কনিকের পরিচিত তিন অ-বৃত্তীয় ধরন কী?",
+          "answer": "পরাবৃত্ত, উপবৃত্ত ও অধিবৃত্ত।",
+          "source_pdf_page": 123,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0123.webp",
+      "source_pdf_pages": [
+        123,
+        124
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0123_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0123_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0124_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আবার এক জোড়া সরলরেখাকেও কখনো কখনো কনিকহিসেবে বিবেচনা করা হয়।নিম্নের চিত্রগুলো হতে বিভিন্ন কনিকের আকৃতির পরিচয় পাওয়া যায়।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.11765,
+              0.61145,
+              0.88805,
+              0.70361
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রেখাগুলোর সাহায্যেসৃষ্ট কোণকে দ্বি-কোণ(double cone) বলে।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.11765,
+              0.34115,
+              0.88803,
+              0.45422
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কনিকের আকৃতি কনিক সাধারণত তিন ধরনের,যেমন- পরাবৃত্ত, উপবৃত্ত, অধিবৃত্ত।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.11765,
+              0.61145,
+              0.88805,
+              0.70361
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোণককে বিভিন্ন অবস্থায় একটি সমতল দিয়ে ছেদ করলে বিভিন্ন আকৃতির বক্ররেখা,যেমন-বৃত্ত, পরাবৃত্ত, উপবৃত্ত, অধিবৃত্ত ইত্যাদিপাওয়া যায়।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.11765,
+              0.34115,
+              0.88803,
+              0.45422
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এভাবে সমবৃত্তভূমিক কোনকটি, সমতলটির দ্বারা বিভিন্ন অবস্থায় খন্ডিত হয়ে বৃত্ত, পরাবৃত্ত, উপবৃত্ত, অধিবৃত্ত সৃষ্টি করে বলেই এই বক্ররেখাগুলোর সাধারণ নাম কনিক।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.11765,
+              0.516,
+              0.88803,
+              0.87752
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপরের চিত্রগুলো হতে আমরা দেখি, একটি সমতলকোনকের সাথে বিভিন্নভাবে ছেদ করেমোটা দাগাঙ্কিত কনিকসমূহ উৎপন্ন করেছে।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.11765,
+              0.516,
+              0.88803,
+              0.87752
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আবার এক জোড়া সরলরেখাকেও কখনো কখনো কনিকহিসেবে বিবেচনা করা হয়।নিম্নের চিত্রগুলো হতে বিভিন্ন কনিকের আকৃতির পরিচয় পাওয়া যায়।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.11765,
+              0.61145,
+              0.88805,
+              0.70361
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রেখাগুলোর সাহায্যেসৃষ্ট কোণকে দ্বি-কোণ(double cone) বলে।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.11765,
+              0.34115,
+              0.88803,
+              0.45422
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কনিকের আকৃতি কনিক সাধারণত তিন ধরনের,যেমন- পরাবৃত্ত, উপবৃত্ত, অধিবৃত্ত।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.11765,
+              0.61145,
+              0.88805,
+              0.70361
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোণককে বিভিন্ন অবস্থায় একটি সমতল দিয়ে ছেদ করলে বিভিন্ন আকৃতির বক্ররেখা,যেমন-বৃত্ত, পরাবৃত্ত, উপবৃত্ত, অধিবৃত্ত ইত্যাদিপাওয়া যায়।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.11765,
+              0.34115,
+              0.88803,
+              0.45422
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "রেখাগুলোর সাহায্যেসৃষ্ট কোণকে দ্বি-কোণ(double cone) বলে।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.11765,
+              0.34115,
+              0.88803,
+              0.45422
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এভাবে সমবৃত্তভূমিক কোনকটি, সমতলটির দ্বারা বিভিন্ন অবস্থায় খন্ডিত হয়ে বৃত্ত, পরাবৃত্ত, উপবৃত্ত, অধিবৃত্ত সৃষ্টি করে বলেই এই বক্ররেখাগুলোর সাধারণ নাম কনিক।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.11765,
+              0.516,
+              0.88803,
+              0.87752
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আকৃতি ও defining condition একসঙ্গে পড়ো।"
+      ],
+      "memory_cue": "আকৃতি ও defining condition একসঙ্গে পড়ো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.2",
+      "title": "বিভিন্ন ধরনের কনিক (বৃত্ত, পরাবৃত্ত, উপবৃত্ত, অধিবৃত্ত)",
+      "printed_page": 114,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 125,
+      "heading_line": 22,
+      "heading_bbox": [
+        0.11922,
+        0.46952,
+        0.22224,
+        0.48982
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_2",
+      "pdf_page_end": 126,
+      "overview": "উৎকেন্দ্রিকতা কনিকের আকৃতি চেনার একটি পরিমাপক।",
+      "description_blocks": [
+        {
+          "text": "পরাবৃত্তে e=১, উপবৃত্তে ০<e<১ ও অধিবৃত্তে e>১। বৃত্তের উৎকেন্দ্রিকতা ০।",
+          "pdf_page": 125,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "e দিয়ে ধরন, সমীকরণ দিয়ে মাপ।",
+          "pdf_page": 125,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• কনিকের উপকেন্দ্র, নিয়ামকরেখা ও উৎকেন্দ্রিকতার সংজ্ঞা বলতে পারবেন,",
+          "pdf_page": 125
+        },
+        {
+          "text": "• উৎকেন্দ্রিকতার মানের উপর ভিত্তি করে বিভিন্ন কনিকের ব্যাখ্যা দিতে পারবেন,",
+          "pdf_page": 125
+        },
+        {
+          "text": "• পরাবৃত্ত, উপবৃত্ত ও অধিবৃত্ত চিহ্নিত এবং চিত্রের সাহায্যে উপস্থাপন করতে পারবেন।",
+          "pdf_page": 125
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_2_recall01",
+          "question": "e=১.৫ হলে কনিকের ধরন কী?",
+          "answer": "অধিবৃত্ত।",
+          "source_pdf_page": 125,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0125.webp",
+      "source_pdf_pages": [
+        125,
+        126
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0126_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0126_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বৃত্ত সম্পর্কে পূর্বে আলোচনা করা হয়েছে, তাইএইইউনিটেশুধুপরাবৃত্ত, উপবৃত্ত ও অধিবৃত্ত সম্পর্কে আলোচনা হলো- কনিক,উপকেন্দ্র, নিয়ামকরেখা ও উৎকেন্দ্রিকতা কার্তেসীয় সমতলে একটি নির্দিষ্ট বিন্দু ও একটি নির্দিষ্ট সরলরেখা থেকে যেসব বিন্দুর দূরত্বের অনুপাত একটি ধ্রুবক, ঐসব বিন্দুর সেট দ্বারা সৃষ্ট সঞ্চারপথকে কনিক বলে।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.72539,
+              0.83471,
+              0.89716
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্দিষ্ট বিন্দুটিকে কনিকেরউপকেন্দ্র বা ফোকাস(Focus)বলে।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.72539,
+              0.83471,
+              0.89716
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্দিষ্ট সরলরেখাটিকে কনিকেরনিয়ামকরেখা (Directrix) বলা হয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.72539,
+              0.83471,
+              0.89716
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব পরাবৃত্ত হলো উপকেন্দ্র ও নিয়ামকরেখা থেকে সমান দূরে অবস্থিত বিন্দুগুলোর সেট।",
+            "pdf_page": 126,
+            "bbox_normalized": [
+              0.11765,
+              0.16842,
+              0.88804,
+              0.28291
+            ],
+            "score": 14,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং উপকেন্দ্র ও নিয়ামকরেখা থেকে যে সব বিন্দুর দূরত্বের অনুপাত1-এর চেয়ে ছোট একটি ধ্রুবক তাদের সেট যে সঞ্চারপথ তৈরি করে সেটিই উপবৃত্ত।",
+            "pdf_page": 126,
+            "bbox_normalized": [
+              0.11765,
+              0.16842,
+              0.88804,
+              0.28291
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একইভাবে বলা যায় যে, উপকেন্দ্র ও নিয়ামকরেখা থেকে যে সব বিন্দুর দূরত্বের অনুপাত 1-এর চেয়ে বড় একটিধ্রুবক সে সব বিন্দুর সেটই অধিবৃত্ত।",
+            "pdf_page": 126,
+            "bbox_normalized": [
+              0.11765,
+              0.16842,
+              0.88804,
+              0.28291
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বৃত্ত সম্পর্কে পূর্বে আলোচনা করা হয়েছে, তাইএইইউনিটেশুধুপরাবৃত্ত, উপবৃত্ত ও অধিবৃত্ত সম্পর্কে আলোচনা হলো- কনিক,উপকেন্দ্র, নিয়ামকরেখা ও উৎকেন্দ্রিকতা কার্তেসীয় সমতলে একটি নির্দিষ্ট বিন্দু ও একটি নির্দিষ্ট সরলরেখা থেকে যেসব বিন্দুর দূরত্বের অনুপাত একটি ধ্রুবক, ঐসব বিন্দুর সেট দ্বারা সৃষ্ট সঞ্চারপথকে কনিক বলে।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.72539,
+              0.83471,
+              0.89716
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্দিষ্ট বিন্দুটিকে কনিকেরউপকেন্দ্র বা ফোকাস(Focus)বলে।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.72539,
+              0.83471,
+              0.89716
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্দিষ্ট সরলরেখাটিকে কনিকেরনিয়ামকরেখা (Directrix) বলা হয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.72539,
+              0.83471,
+              0.89716
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব পরাবৃত্ত হলো উপকেন্দ্র ও নিয়ামকরেখা থেকে সমান দূরে অবস্থিত বিন্দুগুলোর সেট।",
+            "pdf_page": 126,
+            "bbox_normalized": [
+              0.11765,
+              0.16842,
+              0.88804,
+              0.28291
+            ],
+            "score": 14,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বৃত্ত সম্পর্কে পূর্বে আলোচনা করা হয়েছে, তাইএইইউনিটেশুধুপরাবৃত্ত, উপবৃত্ত ও অধিবৃত্ত সম্পর্কে আলোচনা হলো- কনিক,উপকেন্দ্র, নিয়ামকরেখা ও উৎকেন্দ্রিকতা কার্তেসীয় সমতলে একটি নির্দিষ্ট বিন্দু ও একটি নির্দিষ্ট সরলরেখা থেকে যেসব বিন্দুর দূরত্বের অনুপাত একটি ধ্রুবক, ঐসব বিন্দুর সেট দ্বারা সৃষ্ট সঞ্চারপথকে কনিক বলে।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.72539,
+              0.83471,
+              0.89716
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্দিষ্ট বিন্দুটিকে কনিকেরউপকেন্দ্র বা ফোকাস(Focus)বলে।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.72539,
+              0.83471,
+              0.89716
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব পরাবৃত্ত হলো উপকেন্দ্র ও নিয়ামকরেখা থেকে সমান দূরে অবস্থিত বিন্দুগুলোর সেট।",
+            "pdf_page": 126,
+            "bbox_normalized": [
+              0.11765,
+              0.16842,
+              0.88804,
+              0.28291
+            ],
+            "score": 14,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "e দিয়ে ধরন, সমীকরণ দিয়ে মাপ।"
+      ],
+      "memory_cue": "e দিয়ে ধরন, সমীকরণ দিয়ে মাপ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.3",
+      "title": "পরাবৃত্ত",
+      "printed_page": 115,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 126,
+      "heading_line": 61,
+      "heading_bbox": [
+        0.11843,
+        0.55648,
+        0.22259,
+        0.57679
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_3",
+      "pdf_page_end": 128,
+      "overview": "পরাবৃত্তের বিন্দু ফোকাস ও নিয়ামক রেখা থেকে সমদূরে।",
+      "description_blocks": [
+        {
+          "text": "y²=৪ax-এ শীর্ষ মূলবিন্দু, ফোকাস (a,০) এবং নিয়ামক x=−a। a-এর চিহ্ন খোলার দিক বদলায়।",
+          "pdf_page": 126,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ফোকাস-নিয়ামক সমদূরত্ব।",
+          "pdf_page": 126,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পরাবৃত্ত অঙ্কন করতে পারবেন,",
+          "pdf_page": 126
+        },
+        {
+          "text": "• পরাবৃত্ত সম্পর্কিত বিভিন্ন সংজ্ঞা বলতে পারবেন,",
+          "pdf_page": 126
+        },
+        {
+          "text": "• পরাবৃত্তের প্রমিত বা আদর্শ সমীকরণ নির্ণয় করতে পারবেন।",
+          "pdf_page": 126
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_3_recall01",
+          "question": "y²=৮x-এর ফোকাস কী?",
+          "answer": "(২,০)।",
+          "source_pdf_page": 126,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0126.webp",
+      "source_pdf_pages": [
+        126,
+        127
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0126_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0126_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0127_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0127_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0128_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0128_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "S বিন্দুগামী LSL' রেখাটি হলো পরাবৃত্তের উপকেন্দ্রিক লম্ব।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11961,
+              0.35145,
+              0.51196,
+              0.36836
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শীর্ষবিন্দু(Vertex): পরাবৃত্ত ও ইহার অক্ষরেখার ছেদবিন্দুকে শীর্ষবিন্দু বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11765,
+              0.37994,
+              0.88803,
+              0.53155
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপকেন্দ্রিক দূরত্ব(Focal length): উপকেন্দ্র থেকে পরাবৃত্তের উপর যেকোনো বিন্দুর দূরত্বকে ঐ বিন্দুর উপকেন্দ্রিক দূরত্ব বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11765,
+              0.37994,
+              0.88803,
+              0.53155
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপকেন্দ্রিক জ্যা(Focal chord):যে জ্যাটি পরাবৃত্তের উপকেন্দ্র দিয়ে গমন করে, তাকে উপকেন্দ্রিক জ্যা বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11765,
+              0.37994,
+              0.88803,
+              0.53155
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রয়োজনীয় সংজ্ঞা অক্ষরেখা(Axis): উপকেন্দ্রের মধ্যে দিয়ে নিয়ামকেরউপর অঙ্কিত লম্বরেখাকে অক্ষরেখা বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11765,
+              0.37994,
+              0.88803,
+              0.53155
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপকেন্দ্রিক লম্ব(Latusrectum):উপকেন্দ্রিক জ্যা অক্ষরেখার উপর লম্ব হলে, তাকে উপকেন্দ্রিক লম্ব বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11765,
+              0.37994,
+              0.88803,
+              0.53155
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "S বিন্দুগামী LSL' রেখাটি হলো পরাবৃত্তের উপকেন্দ্রিক লম্ব।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11961,
+              0.35145,
+              0.51196,
+              0.36836
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শীর্ষবিন্দু(Vertex): পরাবৃত্ত ও ইহার অক্ষরেখার ছেদবিন্দুকে শীর্ষবিন্দু বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11765,
+              0.37994,
+              0.88803,
+              0.53155
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপকেন্দ্রিক দূরত্ব(Focal length): উপকেন্দ্র থেকে পরাবৃত্তের উপর যেকোনো বিন্দুর দূরত্বকে ঐ বিন্দুর উপকেন্দ্রিক দূরত্ব বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11765,
+              0.37994,
+              0.88803,
+              0.53155
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপকেন্দ্রিক জ্যা(Focal chord):যে জ্যাটি পরাবৃত্তের উপকেন্দ্র দিয়ে গমন করে, তাকে উপকেন্দ্রিক জ্যা বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11765,
+              0.37994,
+              0.88803,
+              0.53155
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "S বিন্দুগামী LSL' রেখাটি হলো পরাবৃত্তের উপকেন্দ্রিক লম্ব।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11961,
+              0.35145,
+              0.51196,
+              0.36836
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শীর্ষবিন্দু(Vertex): পরাবৃত্ত ও ইহার অক্ষরেখার ছেদবিন্দুকে শীর্ষবিন্দু বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11765,
+              0.37994,
+              0.88803,
+              0.53155
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপকেন্দ্রিক দূরত্ব(Focal length): উপকেন্দ্র থেকে পরাবৃত্তের উপর যেকোনো বিন্দুর দূরত্বকে ঐ বিন্দুর উপকেন্দ্রিক দূরত্ব বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11765,
+              0.37994,
+              0.88803,
+              0.53155
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপকেন্দ্রিক জ্যা(Focal chord):যে জ্যাটি পরাবৃত্তের উপকেন্দ্র দিয়ে গমন করে, তাকে উপকেন্দ্রিক জ্যা বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11765,
+              0.37994,
+              0.88803,
+              0.53155
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রয়োজনীয় সংজ্ঞা অক্ষরেখা(Axis): উপকেন্দ্রের মধ্যে দিয়ে নিয়ামকেরউপর অঙ্কিত লম্বরেখাকে অক্ষরেখা বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11765,
+              0.37994,
+              0.88803,
+              0.53155
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপকেন্দ্রিক লম্ব(Latusrectum):উপকেন্দ্রিক জ্যা অক্ষরেখার উপর লম্ব হলে, তাকে উপকেন্দ্রিক লম্ব বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.11765,
+              0.37994,
+              0.88803,
+              0.53155
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ফোকাস-নিয়ামক সমদূরত্ব।"
+      ],
+      "memory_cue": "ফোকাস-নিয়ামক সমদূরত্ব।",
+      "formula_ids": [
+        "parabola"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.4",
+      "title": "পরাবৃত্ত (বিভিন্ন সমীকরণ)",
+      "printed_page": 117,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 128,
+      "heading_line": 64,
+      "heading_bbox": [
+        0.11882,
+        0.64315,
+        0.22255,
+        0.66345
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_4",
+      "pdf_page_end": 133,
+      "overview": "শীর্ষ বা অক্ষ বদলালে পরাবৃত্তের সমীকরণে স্থানান্তর লাগে।",
+      "description_blocks": [
+        {
+          "text": "শীর্ষ (h,k) ও অনুভূমিক অক্ষে (y−k)²=৪a(x−h)। উল্লম্ব অক্ষে x ও y-এর ভূমিকা বদলায়।",
+          "pdf_page": 128,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কোন চলক বর্গে আছে তা দিয়ে অক্ষ চেনো।",
+          "pdf_page": 128,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পরাবৃত্তের উপকেন্দ্রিক লম্বের দৈর্ঘ্য নির্ণয় করতে পারবেন,",
+          "pdf_page": 128
+        },
+        {
+          "text": "• পরাবৃত্ত সম্পর্কিত বিভিন্ন সূত্র বর্ণনা করতে পারবেন,",
+          "pdf_page": 128
+        },
+        {
+          "text": "• ক্ষেত্রবিশেষে পরাবৃত্তের বিভিন্ন সমীকরণ ও আকৃতি সমূহ নির্ণয় করতে পারবেন,",
+          "pdf_page": 128
+        },
+        {
+          "text": "• পরাবৃত্ত সম্পর্কিত বিভিন্ন সমস্যা সমাধান করতে পারবেন।",
+          "pdf_page": 128
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_4_recall01",
+          "question": "(x−h)²=৪a(y−k)-এ অক্ষ কোন দিকে?",
+          "answer": "উল্লম্ব।",
+          "source_pdf_page": 128,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0128.webp",
+      "source_pdf_pages": [
+        128,
+        130,
+        131
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            133
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0128_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0128_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0129_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0130_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0131_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0132_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0133_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0133_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বিশেষ ক্ষেত্র (Special cases) (i) উপকেন্দ্রকে মূলবিন্দু ধরে পরাবৃত্তের সমীকরণ এখানে,পরাবৃত্তের উপকেন্দ্র S -এর স্থানাঙ্ক ) 0,0 ( , অক্ষরেখা SX কে x-অক্ষ এবং এর উপর লম্বরেখা ও উপকেন্দ্রগামী SY কে y -অক্ষ বিবেচনা করা হলো।",
+            "pdf_page": 130,
+            "bbox_normalized": [
+              0.1102,
+              0.31176,
+              0.55394,
+              0.47209
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরাবৃত্তের বিভিন্ন আকৃতি স্থানাঙ্কের অক্ষসাপেক্ষে অবস্থান ভেদে পরাবৃত্তের আকৃতি চার প্রকার।",
+            "pdf_page": 130,
+            "bbox_normalized": [
+              0.11765,
+              0.77024,
+              0.60686,
+              0.806
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব পরাবৃত্তটি y -অক্ষের বামদিকে x- অক্ষের প্রতিসমরূপে অবস্থান করবে।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.1102,
+              0.13388,
+              0.529,
+              0.21205
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং পরাবৃত্তটি y -অক্ষের ধনাত্মক দিকে এর প্রতিসমরূপে অবস্থান করবে।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.1102,
+              0.23031,
+              0.5414,
+              0.33236
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং অধিবৃত্তটি x-অক্ষের নিচে y-অক্ষের প্রতিসম আকারে অবস্থান করবে।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.1102,
+              0.38728,
+              0.54685,
+              0.48796
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বিশেষ ক্ষেত্র (Special cases) (i) উপকেন্দ্রকে মূলবিন্দু ধরে পরাবৃত্তের সমীকরণ এখানে,পরাবৃত্তের উপকেন্দ্র S -এর স্থানাঙ্ক ) 0,0 ( , অক্ষরেখা SX কে x-অক্ষ এবং এর উপর লম্বরেখা ও উপকেন্দ্রগামী SY কে y -অক্ষ বিবেচনা করা হলো।",
+            "pdf_page": 130,
+            "bbox_normalized": [
+              0.1102,
+              0.31176,
+              0.55394,
+              0.47209
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরাবৃত্তের বিভিন্ন আকৃতি স্থানাঙ্কের অক্ষসাপেক্ষে অবস্থান ভেদে পরাবৃত্তের আকৃতি চার প্রকার।",
+            "pdf_page": 130,
+            "bbox_normalized": [
+              0.11765,
+              0.77024,
+              0.60686,
+              0.806
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব পরাবৃত্তটি y -অক্ষের বামদিকে x- অক্ষের প্রতিসমরূপে অবস্থান করবে।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.1102,
+              0.13388,
+              0.529,
+              0.21205
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং পরাবৃত্তটি y -অক্ষের ধনাত্মক দিকে এর প্রতিসমরূপে অবস্থান করবে।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.1102,
+              0.23031,
+              0.5414,
+              0.33236
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বিশেষ ক্ষেত্র (Special cases) (i) উপকেন্দ্রকে মূলবিন্দু ধরে পরাবৃত্তের সমীকরণ এখানে,পরাবৃত্তের উপকেন্দ্র S -এর স্থানাঙ্ক ) 0,0 ( , অক্ষরেখা SX কে x-অক্ষ এবং এর উপর লম্বরেখা ও উপকেন্দ্রগামী SY কে y -অক্ষ বিবেচনা করা হলো।",
+            "pdf_page": 130,
+            "bbox_normalized": [
+              0.1102,
+              0.31176,
+              0.55394,
+              0.47209
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কোন চলক বর্গে আছে তা দিয়ে অক্ষ চেনো।"
+      ],
+      "memory_cue": "কোন চলক বর্গে আছে তা দিয়ে অক্ষ চেনো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.5",
+      "title": "পরাবৃত্তের লেখচিত্র",
+      "printed_page": 122,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 133,
+      "heading_line": 97,
+      "heading_bbox": [
+        0.11882,
+        0.52558,
+        0.22271,
+        0.54588
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_5",
+      "pdf_page_end": 135,
+      "overview": "পরাবৃত্তের স্কেচে শীর্ষ, ফোকাস, অক্ষ ও নিয়ামক চিহ্নিত হয়।",
+      "description_blocks": [
+        {
+          "text": "উভয় পাশে সমমিত বিন্দু নাও। স্কেল বজায় রেখে a-এর চিহ্ন অনুযায়ী সঠিক দিকে শাখা খোলো।",
+          "pdf_page": 133,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "এক অক্ষের প্রতি প্রতিসম।",
+          "pdf_page": 133,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বিভিন্ন প্রকার পরাবৃত্তের লেখচিত্র অঙ্কন করতে পারবেন।",
+          "pdf_page": 133
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_5_recall01",
+          "question": "y²=−৪x কোন দিকে খোলে?",
+          "answer": "ঋণাত্মক x দিকে।",
+          "source_pdf_page": 133,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0133.webp",
+      "source_pdf_pages": [
+        133,
+        134
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            133
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0133_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0133_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0134_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0134_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0134_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0135_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0135_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সুতরাং পরাবৃত্তটি x-অক্ষের সাপেক্ষে ধনাত্মক দিকে এর প্রতিসমরূপে অবস্থান করবে এবং পরাবৃত্তটি সম্পূর্ণরূপে y অক্ষের ডান অর্ধতলে অবস্থিত।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.14706,
+              0.78124,
+              0.88805,
+              0.86873
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার, x -এর মানের সাথে সাথে y -এর পরমমান বৃদ্ধি পায় এবং এই বৃদ্ধির কোনো শেষ নেই।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.14706,
+              0.78124,
+              0.88805,
+              0.86873
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক্ষেত্রে পরাবৃত্তটি সম্পূর্ণরূপে y - অক্ষের বাম অর্ধতলে অবস্থিত হবে।",
+            "pdf_page": 134,
+            "bbox_normalized": [
+              0.14706,
+              0.09418,
+              0.88272,
+              0.13297
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং পরাবৃত্তটি y -অক্ষের সাপেক্ষে ধনাত্মক দিকে এর প্রতিসমরূপে এবং সম্পূর্ণরূপে x -অক্ষের উপরি অর্ধতলে অবস্থিত।",
+            "pdf_page": 134,
+            "bbox_normalized": [
+              0.14706,
+              0.16236,
+              0.88805,
+              0.22388
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার, y -এর মানের সাথে সাথে x -এর পরমমান বৃদ্ধি পায় এবং এই বৃদ্ধির কোনো শেষ নেই।",
+            "pdf_page": 134,
+            "bbox_normalized": [
+              0.14706,
+              0.16236,
+              0.88805,
+              0.22388
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক্ষেত্রে পরাবৃত্তটি সম্পূর্ণরূপে x -অক্ষের নিচের অর্ধতলে অবস্থিত হবে।",
+            "pdf_page": 134,
+            "bbox_normalized": [
+              0.14706,
+              0.23206,
+              0.88804,
+              0.29327
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সুতরাং পরাবৃত্তটি x-অক্ষের সাপেক্ষে ধনাত্মক দিকে এর প্রতিসমরূপে অবস্থান করবে এবং পরাবৃত্তটি সম্পূর্ণরূপে y অক্ষের ডান অর্ধতলে অবস্থিত।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.14706,
+              0.78124,
+              0.88805,
+              0.86873
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার, x -এর মানের সাথে সাথে y -এর পরমমান বৃদ্ধি পায় এবং এই বৃদ্ধির কোনো শেষ নেই।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.14706,
+              0.78124,
+              0.88805,
+              0.86873
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক্ষেত্রে পরাবৃত্তটি সম্পূর্ণরূপে y - অক্ষের বাম অর্ধতলে অবস্থিত হবে।",
+            "pdf_page": 134,
+            "bbox_normalized": [
+              0.14706,
+              0.09418,
+              0.88272,
+              0.13297
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং পরাবৃত্তটি y -অক্ষের সাপেক্ষে ধনাত্মক দিকে এর প্রতিসমরূপে এবং সম্পূর্ণরূপে x -অক্ষের উপরি অর্ধতলে অবস্থিত।",
+            "pdf_page": 134,
+            "bbox_normalized": [
+              0.14706,
+              0.16236,
+              0.88805,
+              0.22388
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "এক অক্ষের প্রতি প্রতিসম।"
+      ],
+      "memory_cue": "এক অক্ষের প্রতি প্রতিসম।",
+      "formula_ids": [
+        "parabola"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.6",
+      "title": "উপবৃত্ত",
+      "printed_page": 124,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 135,
+      "heading_line": 91,
+      "heading_bbox": [
+        0.11922,
+        0.568,
+        0.2224,
+        0.5883
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_6",
+      "pdf_page_end": 137,
+      "overview": "উপবৃত্তের বিন্দু থেকে দুই ফোকাসের দূরত্বের যোগ ধ্রুব।",
+      "description_blocks": [
+        {
+          "text": "বৃহৎ ও ক্ষুদ্র অর্ধ অক্ষ a,b এবং c²=a²−b²। কেন্দ্র থেকে ফোকাসের দূরত্ব c; a ও b সমান হলে বৃত্ত।",
+          "pdf_page": 135,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ফোকাসদ্বয় বৃহৎ অক্ষে থাকে।",
+          "pdf_page": 135,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• উপবৃত্ত অঙ্কন করতে পারবেন,",
+          "pdf_page": 135
+        },
+        {
+          "text": "• উপবৃত্তের আদর্শ সমীকরণ নির্ণয় করতে পারবেন।",
+          "pdf_page": 135
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_6_recall01",
+          "question": "a>b হলে x²/a²+y²/b²=১-এর বৃহৎ অক্ষ কোনটি?",
+          "answer": "x-অক্ষ।",
+          "source_pdf_page": 135,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0135.webp",
+      "source_pdf_pages": [
+        135,
+        137
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0135_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0135_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0136_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0137_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উপবৃত্তের উৎকেন্দ্রিকতা b a, এর মাধ্যমে প্রকাশিত হয়েছে।",
+            "pdf_page": 137,
+            "bbox_normalized": [
+              0.11765,
+              0.19388,
+              0.50374,
+              0.21055
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উপবৃত্তের উৎকেন্দ্রিকতা b a, এর মাধ্যমে প্রকাশিত হয়েছে।",
+            "pdf_page": 137,
+            "bbox_normalized": [
+              0.11765,
+              0.19388,
+              0.50374,
+              0.21055
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ফোকাসদ্বয় বৃহৎ অক্ষে থাকে।"
+      ],
+      "memory_cue": "ফোকাসদ্বয় বৃহৎ অক্ষে থাকে।",
+      "formula_ids": [
+        "ellipse"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.7",
+      "title": "উপবৃত্ত (বিভিন্ন সমীকরণ)",
+      "printed_page": 126,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 137,
+      "heading_line": 156,
+      "heading_bbox": [
+        0.11882,
+        0.61103,
+        0.22282,
+        0.63133
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_7",
+      "pdf_page_end": 142,
+      "overview": "কেন্দ্র সরে গেলে উপবৃত্তের মানক সমীকরণে x−h ও y−k বসে।",
+      "description_blocks": [
+        {
+          "text": "প্রথমে পূর্ণবর্গ করে কেন্দ্র ও অক্ষের মাপ বের করো। বৃহত্তর ধনাত্মক হর কোন চলকে আছে তা দেখে বৃহৎ অক্ষ নির্ধারণ হয়।",
+          "pdf_page": 137,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দুই হরই বর্গদৈর্ঘ্য।",
+          "pdf_page": 137,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• উপবৃত্তের উপকেন্দ্র ও নিয়ামকরেখা চিহ্নিত ও উপকেন্দ্রিক লম্বের দৈর্ঘ্য নির্ণয় করতে পারবেন।",
+          "pdf_page": 137
+        },
+        {
+          "text": "• বিভিন্ন রূপের উপবৃত্তের সমীকরণ নির্ণয় ও সংশ্লিষ্ট চিত্রাদি অঙ্কন করতে পারবেন,",
+          "pdf_page": 137
+        },
+        {
+          "text": "• উপবৃত্তের সাধারণ সমীকরণ নির্ণয় করতে পারবেন,",
+          "pdf_page": 137
+        },
+        {
+          "text": "• উপবৃত্ত সম্পর্কিত বিভিন্ন সমস্যার সমাধান করতে পারবেন।",
+          "pdf_page": 137
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_7_recall01",
+          "question": "(x−২)²/৯+(y+১)²/৪=১-এর কেন্দ্র কী?",
+          "answer": "(২,−১)।",
+          "source_pdf_page": 137,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0137.webp",
+      "source_pdf_pages": [
+        137,
+        138,
+        139,
+        141
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            142
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0137_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0138_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0139_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0140_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0141_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0142_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উপকেন্দ্রিক লম্ব(Latus rectum) উপবৃত্তের যেকোনো উপকেন্দ্রের মধ্য দিয়ে অঙ্কিত বৃহৎ অক্ষের উপর লম্ব রেখার উপবৃত্তের অন্তর্গত অংশকে উপকেন্দ্রিক লম্ব বলা হয়।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11765,
+              0.25479,
+              0.88803,
+              0.33664
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "y a x উপবৃত্তের সমীকরণ এবং ) , ( y x P উপবৃত্তের উপর যেকোনো বিন্দু।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.21137,
+              0.60287,
+              0.88805,
+              0.63559
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপবৃত্তের উপরস্থ যেকোনো বিন্দুর উপকেন্দ্রিক দূরত্ব দুইটির যোগফল বৃহৎ অক্ষের দৈর্ঘ্যের সমান।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.57903,
+              0.73745,
+              0.59539
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "P বিন্দুর ফোকাস দূরত্ব দুইটির যোগফল বৃহৎ অক্ষের দৈর্ঘ্যের সমান।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.12118,
+              0.52418,
+              0.55902,
+              0.54055
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উপকেন্দ্রিক লম্ব(Latus rectum) উপবৃত্তের যেকোনো উপকেন্দ্রের মধ্য দিয়ে অঙ্কিত বৃহৎ অক্ষের উপর লম্ব রেখার উপবৃত্তের অন্তর্গত অংশকে উপকেন্দ্রিক লম্ব বলা হয়।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11765,
+              0.25479,
+              0.88803,
+              0.33664
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "y a x উপবৃত্তের সমীকরণ এবং ) , ( y x P উপবৃত্তের উপর যেকোনো বিন্দু।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.21137,
+              0.60287,
+              0.88805,
+              0.63559
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপবৃত্তের উপরস্থ যেকোনো বিন্দুর উপকেন্দ্রিক দূরত্ব দুইটির যোগফল বৃহৎ অক্ষের দৈর্ঘ্যের সমান।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.57903,
+              0.73745,
+              0.59539
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "P বিন্দুর ফোকাস দূরত্ব দুইটির যোগফল বৃহৎ অক্ষের দৈর্ঘ্যের সমান।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.12118,
+              0.52418,
+              0.55902,
+              0.54055
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "দুই হরই বর্গদৈর্ঘ্য।"
+      ],
+      "memory_cue": "দুই হরই বর্গদৈর্ঘ্য।",
+      "formula_ids": [
+        "ellipse"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.8",
+      "title": "উপবৃত্তের লেখচিত্র",
+      "printed_page": 131,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 142,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.11843,
+        0.10073,
+        0.22294,
+        0.12103
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_8",
+      "pdf_page_end": 144,
+      "overview": "উপবৃত্ত আঁকতে কেন্দ্র, চার শীর্ষ এবং ফোকাস স্থাপন করো।",
+      "description_blocks": [
+        {
+          "text": "দুই অক্ষ বরাবর সমমিতি ব্যবহার করে মসৃণ বন্ধ রেখা আঁকো। হরের মানই অর্ধ অক্ষ নয়, তার বর্গমূল নিতে হয়।",
+          "pdf_page": 142,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "হর ২৫ হলে অর্ধ অক্ষ ৫।",
+          "pdf_page": 142,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• উপবৃত্তের লেখচিত্র অঙ্কন করতে পারবেন।",
+          "pdf_page": 142
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_8_recall01",
+          "question": "x²/২৫+y²/৯=১-এ ক্ষুদ্র অর্ধ অক্ষ কত?",
+          "answer": "৩।",
+          "source_pdf_page": 142,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0142.webp",
+      "source_pdf_pages": [
+        142,
+        143
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            142
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0142_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0143_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0143_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0143_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0144_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এখন বিন্দুগুলো একটি প্রতিসম বক্ররেখা দ্বারা যোগ করলে লেখচিত্রটি পাওয়া যায়।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11765,
+              0.20903,
+              0.43666,
+              0.32327
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(i) মূলবিন্দু অর্থাৎ ) 0 ,0 ( দিয়ে যায় (ii) x-অক্ষের সাপেক্ষে প্রতিসম (iii) y -অক্ষ হবে বৃহৎ অক্ষ উপরের তথ্যের আলোকে কোনটি সত্য ?",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.14706,
+              0.68024,
+              0.81588,
+              0.77621
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এখন বিন্দুগুলো একটি প্রতিসম বক্ররেখা দ্বারা যোগ করলে লেখচিত্রটি পাওয়া যায়।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11765,
+              0.20903,
+              0.43666,
+              0.32327
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(i) মূলবিন্দু অর্থাৎ ) 0 ,0 ( দিয়ে যায় (ii) x-অক্ষের সাপেক্ষে প্রতিসম (iii) y -অক্ষ হবে বৃহৎ অক্ষ উপরের তথ্যের আলোকে কোনটি সত্য ?",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.14706,
+              0.68024,
+              0.81588,
+              0.77621
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "হর ২৫ হলে অর্ধ অক্ষ ৫।"
+      ],
+      "memory_cue": "হর ২৫ হলে অর্ধ অক্ষ ৫।",
+      "formula_ids": [
+        "ellipse"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.9",
+      "title": "উপবৃত্তের উপরস্থ কোনো বিন্দুর পরামিতিক স্থানাঙ্ক",
+      "printed_page": 133,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 144,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.11922,
+        0.10073,
+        0.22236,
+        0.12103
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_9",
+      "pdf_page_end": 146,
+      "overview": "পরামিতিক স্থানাঙ্কে উপবৃত্তের বিন্দু x=a cos t,y=b sin t হিসেবে লেখা যায়।",
+      "description_blocks": [
+        {
+          "text": "প্রতিস্থাপন করলে মানক সমীকরণ সত্য হয়। t সাধারণত কেন্দ্রীয় পোলার কোণের সমান নয়।",
+          "pdf_page": 144,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পরামিতি ও জ্যামিতিক পোলার কোণ আলাদা হতে পারে।",
+          "pdf_page": 144,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• উপবৃত্তের উপরস্থ যেকোনো বিন্দুর পরামিতিক স্থানাঙ্ক নির্ণয় করতে পারবেন,",
+          "pdf_page": 144
+        },
+        {
+          "text": "• উপবৃত্তের পরামিতিক সমীকরণ নির্ণয় করতে পারবেন।",
+          "pdf_page": 144
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_9_recall01",
+          "question": "t=০-এ বিন্দু কী?",
+          "answer": "(a,০)।",
+          "source_pdf_page": 144,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0144.webp",
+      "source_pdf_pages": [
+        144
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0144_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0145_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0146_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উপবৃত্তের উপরস্থ যেকোনো বিন্দুর পরামিতিক স্থানাঙ্ক সহায়ক বৃত্ত(Auxiliary circle):কোনো উপবৃত্তের কেন্দ্র এবং বৃহৎ অক্ষকে একটি বৃত্তের যথাক্রমে কেন্দ্র এবং ব্যাস ধরে অঙ্কিত বৃত্তটিকে উপবৃত্তের সহায়ক বৃত্ত বলা হয়।",
+            "pdf_page": 144,
+            "bbox_normalized": [
+              0.11765,
+              0.33539,
+              0.88803,
+              0.41267
+            ],
+            "score": 12,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উৎকেন্দ্রিক কোণ (Eccentric angle):উপবৃত্তের উপরস্থ যেকোনো বিন্দু হতে বৃহৎ অক্ষের উপর অঙ্কিত লম্বকে বর্ধিত করলে তা সহায়ক বৃত্তকে যে বিন্দুতে ছেদ করে তার সাথে কেন্দ্রের সংযোজক রেখা এবং বৃহৎ অক্ষের মধ্যবর্তী কোণকে উপবৃত্তের ঐ বিন্দুর উৎকেন্দ্রিক কোণ বলা হয়।",
+            "pdf_page": 144,
+            "bbox_normalized": [
+              0.11765,
+              0.42448,
+              0.56884,
+              0.55881
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উপবৃত্তের উপরস্থ যেকোনো বিন্দুর পরামিতিক স্থানাঙ্ক সহায়ক বৃত্ত(Auxiliary circle):কোনো উপবৃত্তের কেন্দ্র এবং বৃহৎ অক্ষকে একটি বৃত্তের যথাক্রমে কেন্দ্র এবং ব্যাস ধরে অঙ্কিত বৃত্তটিকে উপবৃত্তের সহায়ক বৃত্ত বলা হয়।",
+            "pdf_page": 144,
+            "bbox_normalized": [
+              0.11765,
+              0.33539,
+              0.88803,
+              0.41267
+            ],
+            "score": 12,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উৎকেন্দ্রিক কোণ (Eccentric angle):উপবৃত্তের উপরস্থ যেকোনো বিন্দু হতে বৃহৎ অক্ষের উপর অঙ্কিত লম্বকে বর্ধিত করলে তা সহায়ক বৃত্তকে যে বিন্দুতে ছেদ করে তার সাথে কেন্দ্রের সংযোজক রেখা এবং বৃহৎ অক্ষের মধ্যবর্তী কোণকে উপবৃত্তের ঐ বিন্দুর উৎকেন্দ্রিক কোণ বলা হয়।",
+            "pdf_page": 144,
+            "bbox_normalized": [
+              0.11765,
+              0.42448,
+              0.56884,
+              0.55881
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পরামিতি ও জ্যামিতিক পোলার কোণ আলাদা হতে পারে।"
+      ],
+      "memory_cue": "পরামিতি ও জ্যামিতিক পোলার কোণ আলাদা হতে পারে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.10",
+      "title": "অধিবৃত্ত",
+      "printed_page": 135,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 146,
+      "heading_line": 270,
+      "heading_bbox": [
+        0.11373,
+        0.71315,
+        0.23486,
+        0.73345
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_10",
+      "pdf_page_end": 148,
+      "overview": "অধিবৃত্তে দুই ফোকাসের দূরত্বের পার্থক্যের পরমমান ধ্রুব।",
+      "description_blocks": [
+        {
+          "text": "x²/a²−y²/b²=১-এ c²=a²+b²। দুটি পৃথক শাখা ও অসীমতট থাকে।",
+          "pdf_page": 146,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বিয়োগচিহ্ন কনিকের ধরন বদলায়।",
+          "pdf_page": 146,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অধিবৃত্ত অঙ্কন করতে পারবেন,",
+          "pdf_page": 146
+        },
+        {
+          "text": "• অধিবৃত্তের আর্দশ বা প্রমিত সমীকরণ নির্ণয় করতে পারবেন।",
+          "pdf_page": 146
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_10_recall01",
+          "question": "এই মানক রূপের শীর্ষ কোথায়?",
+          "answer": "(±a,০)।",
+          "source_pdf_page": 146,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0146.webp",
+      "source_pdf_pages": [
+        146,
+        147,
+        148
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0146_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0147_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0147_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0148_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এভাবে অধিবৃত্তের উপর আরও দুইটি বিন্দু P এবং Qপাওয়া গেল।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.1102,
+              0.2257,
+              0.55392,
+              0.35068
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এভাবে অধিবৃত্তের অপর শাখার উপর অবস্থিত দুইটি বিন্দু পাওয়া গেল।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.1102,
+              0.35691,
+              0.55393,
+              0.43994
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "S-কেন্দ্র করে e.NZ ব্যাসার্ধ নিয়ে দুইটি বৃত্তচাপ আঁকা হলে চাপ দুইটি N বিন্দুগামী উক্ত লম্বরেখাকে P এবং Qবিন্দুতে ছেদ করে।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.1102,
+              0.2257,
+              0.55392,
+              0.35068
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "y a x যেখানে x-অক্ষ হলো আড় অক্ষ ও y -অক্ষ হলো অনুবন্ধী অক্ষ।",
+            "pdf_page": 148,
+            "bbox_normalized": [
+              0.34157,
+              0.33785,
+              0.84297,
+              0.3721
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এভাবে অধিবৃত্তের উপর আরও দুইটি বিন্দু P এবং Qপাওয়া গেল।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.1102,
+              0.2257,
+              0.55392,
+              0.35068
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এভাবে অধিবৃত্তের অপর শাখার উপর অবস্থিত দুইটি বিন্দু পাওয়া গেল।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.1102,
+              0.35691,
+              0.55393,
+              0.43994
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "S-কেন্দ্র করে e.NZ ব্যাসার্ধ নিয়ে দুইটি বৃত্তচাপ আঁকা হলে চাপ দুইটি N বিন্দুগামী উক্ত লম্বরেখাকে P এবং Qবিন্দুতে ছেদ করে।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.1102,
+              0.2257,
+              0.55392,
+              0.35068
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "y a x যেখানে x-অক্ষ হলো আড় অক্ষ ও y -অক্ষ হলো অনুবন্ধী অক্ষ।",
+            "pdf_page": 148,
+            "bbox_normalized": [
+              0.34157,
+              0.33785,
+              0.84297,
+              0.3721
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "y a x যেখানে x-অক্ষ হলো আড় অক্ষ ও y -অক্ষ হলো অনুবন্ধী অক্ষ।",
+            "pdf_page": 148,
+            "bbox_normalized": [
+              0.34157,
+              0.33785,
+              0.84297,
+              0.3721
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বিয়োগচিহ্ন কনিকের ধরন বদলায়।"
+      ],
+      "memory_cue": "বিয়োগচিহ্ন কনিকের ধরন বদলায়।",
+      "formula_ids": [
+        "hyperbola"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.11",
+      "title": "অধিবৃত্ত (বিভিন্ন সমীকরণ)",
+      "printed_page": 137,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 148,
+      "heading_line": 148,
+      "heading_bbox": [
+        0.1149,
+        0.71042,
+        0.23357,
+        0.73073
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_11",
+      "pdf_page_end": 152,
+      "overview": "অধিবৃত্তের কেন্দ্র ও বাস্তব অক্ষ অনুযায়ী মানক রূপ বদলায়।",
+      "description_blocks": [
+        {
+          "text": "ধনাত্মক বর্গপদ বাস্তব অক্ষের দিক জানায়। স্থানান্তরে x−h ও y−k ব্যবহার করে কেন্দ্র বের করো।",
+          "pdf_page": 148,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ধনাত্মক পদ কোনটি—প্রথমে দেখো।",
+          "pdf_page": 148,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অধিবৃত্তের উপকেন্দ্রিক লম্বের দৈর্ঘ্য ও উৎকেন্দ্রিকতা নির্ণয় করতে পারবেন,",
+          "pdf_page": 148
+        },
+        {
+          "text": "• অধিবৃত্তের বৈশিষ্ট্যসমূহ বর্ণনা করতে পারবেন,",
+          "pdf_page": 148
+        },
+        {
+          "text": "• অধিবৃত্তের সাধারণ সমীকরণ নির্ণয় করতে পারবেন,",
+          "pdf_page": 148
+        },
+        {
+          "text": "• অধিবৃত্ত সম্পর্কিত বিভিন্ন সমস্যা সমাধান করতে পারবেন।",
+          "pdf_page": 148
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_11_recall01",
+          "question": "y²/a²−x²/b²=১-এর বাস্তব অক্ষ কোন দিকে?",
+          "answer": "y-অক্ষ বরাবর।",
+          "source_pdf_page": 148,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0148.webp",
+      "source_pdf_pages": [
+        148,
+        149
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_11_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            152
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0148_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0149_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0150_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0150_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0151_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0152_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0152_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অধিবৃত্তের উপকেন্দ্রিক লম্ব (Latus rectum) উপকেন্দ্রের মধ্য দিয়ে অঙ্কিত জ্যা যা প্রধান অক্ষ বা আড় অক্ষের সাথে লম্ব, তাকে উপকেন্দ্রিক লম্ব বলে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.18236,
+              0.88175,
+              0.21812
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "LL' একটি উপকেন্দ্রিক লম্বরেখা যা অধিবৃত্তকে L ও L' বিন্দুতে ছেদ করে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.12118,
+              0.22115,
+              0.88804,
+              0.23798
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অধিবৃত্তের উপকেন্দ্রিক লম্ব (Latus rectum) উপকেন্দ্রের মধ্য দিয়ে অঙ্কিত জ্যা যা প্রধান অক্ষ বা আড় অক্ষের সাথে লম্ব, তাকে উপকেন্দ্রিক লম্ব বলে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.18236,
+              0.88175,
+              0.21812
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "LL' একটি উপকেন্দ্রিক লম্বরেখা যা অধিবৃত্তকে L ও L' বিন্দুতে ছেদ করে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.12118,
+              0.22115,
+              0.88804,
+              0.23798
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অধিবৃত্তের উপকেন্দ্রিক লম্ব (Latus rectum) উপকেন্দ্রের মধ্য দিয়ে অঙ্কিত জ্যা যা প্রধান অক্ষ বা আড় অক্ষের সাথে লম্ব, তাকে উপকেন্দ্রিক লম্ব বলে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.18236,
+              0.88175,
+              0.21812
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ধনাত্মক পদ কোনটি—প্রথমে দেখো।"
+      ],
+      "memory_cue": "ধনাত্মক পদ কোনটি—প্রথমে দেখো।",
+      "formula_ids": [
+        "hyperbola"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.12",
+      "title": "অধিবৃত্তের লেখচিত্র",
+      "printed_page": 141,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 152,
+      "heading_line": 181,
+      "heading_bbox": [
+        0.11608,
+        0.47648,
+        0.23635,
+        0.49679
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_12",
+      "pdf_page_end": 154,
+      "overview": "অধিবৃত্তের স্কেচে কেন্দ্র, শীর্ষ ও অসীমতট প্রধান পথনির্দেশ।",
+      "description_blocks": [
+        {
+          "text": "অসীমতটের কাছে শাখা যায়, কিন্তু সাধারণ মানক অধিবৃত্তে সেগুলোকে ছেদ করে না। দুই শাখা বাস্তব অক্ষ বরাবর খোলে।",
+          "pdf_page": 152,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রথমে সহায়ক আয়তক্ষেত্র ও কর্ণ।",
+          "pdf_page": 152,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অধিবৃত্তের লেখচিত্র অঙ্কন করতে পারবেন।",
+          "pdf_page": 152
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_12_recall01",
+          "question": "x²/a²−y²/b²=১-এর অসীমতট কী?",
+          "answer": "y=±(b/a)x।",
+          "source_pdf_page": 152,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0152.webp",
+      "source_pdf_pages": [
+        152,
+        153
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_12_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            152
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0152_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0152_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0153_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0153_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0154_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0154_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এখানে, BB' অধিবৃত্তের অনুবন্ধী অক্ষ এবং এর দৈর্ঘ্য b 2।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.11765,
+              0.83267,
+              0.85823,
+              0.84932
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ, লেখচিত্রটি x-অক্ষ এবং y -অক্ষের সাপেক্ষে প্রতিসম।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.11765,
+              0.26327,
+              0.88806,
+              0.32063
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "x-এর মান বৃদ্ধির সাথে সাথে y -এর মানও অসীম পর্যন্ত বাড়ে।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.11765,
+              0.26327,
+              0.88806,
+              0.32063
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শীর্ষবিন্দু, দুইটি উপকেন্দ্র, এবং দুইটি নিয়ামকরেখা থাকে।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.15882,
+              0.83503,
+              0.53709,
+              0.85261
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এখানে, BB' অধিবৃত্তের অনুবন্ধী অক্ষ এবং এর দৈর্ঘ্য b 2।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.11765,
+              0.83267,
+              0.85823,
+              0.84932
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ, লেখচিত্রটি x-অক্ষ এবং y -অক্ষের সাপেক্ষে প্রতিসম।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.11765,
+              0.26327,
+              0.88806,
+              0.32063
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "x-এর মান বৃদ্ধির সাথে সাথে y -এর মানও অসীম পর্যন্ত বাড়ে।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.11765,
+              0.26327,
+              0.88806,
+              0.32063
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শীর্ষবিন্দু, দুইটি উপকেন্দ্র, এবং দুইটি নিয়ামকরেখা থাকে।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.15882,
+              0.83503,
+              0.53709,
+              0.85261
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রথমে সহায়ক আয়তক্ষেত্র ও কর্ণ।"
+      ],
+      "memory_cue": "প্রথমে সহায়ক আয়তক্ষেত্র ও কর্ণ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.13",
+      "title": "অধিবৃত্তের অসীমতট ও পরামিতিক স্থানাঙ্ক",
+      "printed_page": 143,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 154,
+      "heading_line": 40,
+      "heading_bbox": [
+        0.11608,
+        0.43376,
+        0.23749,
+        0.45406
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_13",
+      "pdf_page_end": 157,
+      "overview": "অসীমতট দূরে অধিবৃত্তের শাখার আসন্ন সরলরেখা।",
+      "description_blocks": [
+        {
+          "text": "পরামিতিক রূপে একটি উপযুক্ত বর্ণনা x=a sec t,y=b tan t। sec ও tan-এর ডোমেন এবং শাখা নির্ধারণ জরুরি।",
+          "pdf_page": 154,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পরামিতি সীমা মেনে বিন্দু তৈরি করে।",
+          "pdf_page": 154,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অধিবৃত্তের অসীমতট নির্ণয় করতে পারবেন,",
+          "pdf_page": 154
+        },
+        {
+          "text": "• অধিবৃত্তের উপরস্থ যেকোনো বিন্দুর পরামিতিক স্থানাঙ্ক নির্ণয় করতে পারবেন,",
+          "pdf_page": 154
+        },
+        {
+          "text": "• অধিবৃত্তের পরামিতিক সমীকরণ নির্ণয় করতে পারবেন।",
+          "pdf_page": 154
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_13_recall01",
+          "question": "sec²t−tan²t কত?",
+          "answer": "১।",
+          "source_pdf_page": 154,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0154.webp",
+      "source_pdf_pages": [
+        154,
+        155
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0154_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0154_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0155_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0155_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0156_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0157_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এক্ষেত্রে সরলরেখা দুটি অধিবৃত্তের অসীমতট বলে অভিহিত হবে।",
+            "pdf_page": 155,
+            "bbox_normalized": [
+              0.11765,
+              0.24479,
+              0.88804,
+              0.29964
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উৎকেন্দ্রিক কোণ(Eccentric Angle): অধিবৃত্তের উপরস্থ যেকোনো বিন্দু হতে আড় অক্ষের উপর অঙ্কিত লম্ব আড় অক্ষকে যে বিন্দুতে ছেদ করে সে বিন্দু দিয়ে সহায়ক বৃত্তের স্পর্শক সহায়ক বৃত্তকে যে বিন্দুতে স্পর্শ করে তার সাথে কেন্দ্রের সংযোজক রেখা এবং আড় অক্ষের মধ্যবর্তী কোণকে অধিবৃত্তের ঐ বিন্দুর উৎকেন্দ্রিক কোণ বলা হয়।",
+            "pdf_page": 155,
+            "bbox_normalized": [
+              0.11765,
+              0.51085,
+              0.52489,
+              0.62388
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "x -এর মান বৃদ্ধির সাথে সাথে অধিবৃত্তের লেখচিত্র এবং এই দুইটি সরলরেখার মধ্যবর্তী দূরত্ব ক্রমশ হ্রাস পাবে, কিন্তু কখনও তারা স্পর্শ করবে না।",
+            "pdf_page": 155,
+            "bbox_normalized": [
+              0.11765,
+              0.24479,
+              0.88804,
+              0.29964
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একইভাবে x -এর ঋণাত্মক মান বৃদ্ধির সাথে সাথে একই ঘটনা ঘটবে।",
+            "pdf_page": 155,
+            "bbox_normalized": [
+              0.11765,
+              0.24479,
+              0.88804,
+              0.29964
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এক্ষেত্রে সরলরেখা দুটি অধিবৃত্তের অসীমতট বলে অভিহিত হবে।",
+            "pdf_page": 155,
+            "bbox_normalized": [
+              0.11765,
+              0.24479,
+              0.88804,
+              0.29964
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উৎকেন্দ্রিক কোণ(Eccentric Angle): অধিবৃত্তের উপরস্থ যেকোনো বিন্দু হতে আড় অক্ষের উপর অঙ্কিত লম্ব আড় অক্ষকে যে বিন্দুতে ছেদ করে সে বিন্দু দিয়ে সহায়ক বৃত্তের স্পর্শক সহায়ক বৃত্তকে যে বিন্দুতে স্পর্শ করে তার সাথে কেন্দ্রের সংযোজক রেখা এবং আড় অক্ষের মধ্যবর্তী কোণকে অধিবৃত্তের ঐ বিন্দুর উৎকেন্দ্রিক কোণ বলা হয়।",
+            "pdf_page": 155,
+            "bbox_normalized": [
+              0.11765,
+              0.51085,
+              0.52489,
+              0.62388
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "x -এর মান বৃদ্ধির সাথে সাথে অধিবৃত্তের লেখচিত্র এবং এই দুইটি সরলরেখার মধ্যবর্তী দূরত্ব ক্রমশ হ্রাস পাবে, কিন্তু কখনও তারা স্পর্শ করবে না।",
+            "pdf_page": 155,
+            "bbox_normalized": [
+              0.11765,
+              0.24479,
+              0.88804,
+              0.29964
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একইভাবে x -এর ঋণাত্মক মান বৃদ্ধির সাথে সাথে একই ঘটনা ঘটবে।",
+            "pdf_page": 155,
+            "bbox_normalized": [
+              0.11765,
+              0.24479,
+              0.88804,
+              0.29964
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এক্ষেত্রে সরলরেখা দুটি অধিবৃত্তের অসীমতট বলে অভিহিত হবে।",
+            "pdf_page": 155,
+            "bbox_normalized": [
+              0.11765,
+              0.24479,
+              0.88804,
+              0.29964
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পরামিতি সীমা মেনে বিন্দু তৈরি করে।"
+      ],
+      "memory_cue": "পরামিতি সীমা মেনে বিন্দু তৈরি করে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.14",
+      "title": "ব্যবহারিক",
+      "printed_page": 146,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 157,
+      "heading_line": 228,
+      "heading_bbox": [
+        0.1149,
+        0.59012,
+        0.23588,
+        0.61042
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_14",
+      "pdf_page_end": 166,
+      "overview": "কনিকের গ্রাফে defining condition ও গণিতের ফল তুলনা করা যায়।",
+      "description_blocks": [
+        {
+          "text": "পরাবৃত্তে ফোকাস-নিয়ামক দূরত্ব অথবা উপবৃত্তে দূরত্বের যোগ নির্বাচিত বিন্দুতে মাপো। কাগজের মাপে আসন্ন বিচ্যুতি থাকতে পারে।",
+          "pdf_page": 157,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "তত্ত্বের শর্ত দিয়ে আঁকা বিন্দু যাচাই।",
+          "pdf_page": 157,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পরাবৃত্ত, উপবৃত্ত ও অধিবৃত্তের লেখচিত্র অঙ্কন করতে পারবেন।",
+          "pdf_page": 157
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_5_14_recall01",
+          "question": "পরাবৃত্তে দুই তুলনীয় দূরত্ব কী?",
+          "answer": "ফোকাসের দূরত্ব ও নিয়ামকে লম্ব দূরত্ব।",
+          "source_pdf_page": 157,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0157.webp",
+      "source_pdf_pages": [
+        157,
+        159,
+        161
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0157_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0158_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0158_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0159_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0159_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0160_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0160_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0161_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0161_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0161_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0162_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0162_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0163_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0164_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0165_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0165_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0166_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0166_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সমাধান: তত্ত্ব: পরাবৃত্ত হচ্ছে একটি সমতলে সেই সমস্ত বিন্দুর সেট, একটি নির্দিষ্টবিন্দু এবং একটি নির্দিষ্ট সরলরেখা থেকে যাদের দূরত্বসমান।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.11765,
+              0.82479,
+              0.88803,
+              0.87964
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্দিষ্ট বিন্দুটিকে পরাবৃত্তের উপকেন্দ্র এবং নির্দিষ্ট সরলরেখাটিকে পরাবৃত্তের নিয়ামকরেখা বলা হয়।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.11765,
+              0.82479,
+              0.88803,
+              0.87964
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমস্যা: পরাবৃত্তের উপকেন্দ্র এবং নিয়ামকরেখা আছে, পরাবৃত্ত অঙ্কন করুন।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.11765,
+              0.82479,
+              0.88803,
+              0.87964
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাধান: তত্ত্ব: উপবৃত্ত হচ্ছে একটি সমতলে সেই সমস্ত বিন্দুর সেট, একটি নির্দিষ্ট বিন্দু এবং একটি নির্দিষ্ট সরলরেখা থেকে যাদের দূরত্বের অনুপাত 1-এর চেয়ে ছোট একটি ধ্রুবক।",
+            "pdf_page": 159,
+            "bbox_normalized": [
+              0.11765,
+              0.43236,
+              0.88803,
+              0.52721
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্দিষ্ট বিন্দুটিকে উপকেন্দ্র এবং নির্দিষ্ট সরলরেখাটিকে উপবৃত্তের নিয়ামকরেখা বলা হয়।",
+            "pdf_page": 159,
+            "bbox_normalized": [
+              0.11765,
+              0.43236,
+              0.88803,
+              0.52721
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাধান: তত্ত্ব: অধিবৃত্ত হচ্ছে কোনো সমতলে ঐ সমস্ত বিন্দুর সেট, সমতলটির একটি নির্দিষ্ট বিন্দু এবং একটি নির্দিষ্ট সরলরেখা থেকে যাদের প্রতিটির দূরত্বের অনুপাত 1-এর চেয়ে বড় একটি ধ্রুবক।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.11765,
+              0.21479,
+              0.88803,
+              0.28952
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সমাধান: তত্ত্ব: পরাবৃত্ত হচ্ছে একটি সমতলে সেই সমস্ত বিন্দুর সেট, একটি নির্দিষ্টবিন্দু এবং একটি নির্দিষ্ট সরলরেখা থেকে যাদের দূরত্বসমান।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.11765,
+              0.82479,
+              0.88803,
+              0.87964
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্দিষ্ট বিন্দুটিকে পরাবৃত্তের উপকেন্দ্র এবং নির্দিষ্ট সরলরেখাটিকে পরাবৃত্তের নিয়ামকরেখা বলা হয়।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.11765,
+              0.82479,
+              0.88803,
+              0.87964
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমস্যা: পরাবৃত্তের উপকেন্দ্র এবং নিয়ামকরেখা আছে, পরাবৃত্ত অঙ্কন করুন।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.11765,
+              0.82479,
+              0.88803,
+              0.87964
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাধান: তত্ত্ব: উপবৃত্ত হচ্ছে একটি সমতলে সেই সমস্ত বিন্দুর সেট, একটি নির্দিষ্ট বিন্দু এবং একটি নির্দিষ্ট সরলরেখা থেকে যাদের দূরত্বের অনুপাত 1-এর চেয়ে ছোট একটি ধ্রুবক।",
+            "pdf_page": 159,
+            "bbox_normalized": [
+              0.11765,
+              0.43236,
+              0.88803,
+              0.52721
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সমাধান: তত্ত্ব: পরাবৃত্ত হচ্ছে একটি সমতলে সেই সমস্ত বিন্দুর সেট, একটি নির্দিষ্টবিন্দু এবং একটি নির্দিষ্ট সরলরেখা থেকে যাদের দূরত্বসমান।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.11765,
+              0.82479,
+              0.88803,
+              0.87964
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাধান: তত্ত্ব: উপবৃত্ত হচ্ছে একটি সমতলে সেই সমস্ত বিন্দুর সেট, একটি নির্দিষ্ট বিন্দু এবং একটি নির্দিষ্ট সরলরেখা থেকে যাদের দূরত্বের অনুপাত 1-এর চেয়ে ছোট একটি ধ্রুবক।",
+            "pdf_page": 159,
+            "bbox_normalized": [
+              0.11765,
+              0.43236,
+              0.88803,
+              0.52721
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাধান: তত্ত্ব: অধিবৃত্ত হচ্ছে কোনো সমতলে ঐ সমস্ত বিন্দুর সেট, সমতলটির একটি নির্দিষ্ট বিন্দু এবং একটি নির্দিষ্ট সরলরেখা থেকে যাদের প্রতিটির দূরত্বের অনুপাত 1-এর চেয়ে বড় একটি ধ্রুবক।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.11765,
+              0.21479,
+              0.88803,
+              0.28952
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "তত্ত্বের শর্ত দিয়ে আঁকা বিন্দু যাচাই।"
+      ],
+      "memory_cue": "তত্ত্বের শর্ত দিয়ে আঁকা বিন্দু যাচাই।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

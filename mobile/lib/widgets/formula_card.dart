@@ -60,21 +60,29 @@ class FormulaCard extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(width: 12),
-                  Expanded(child: LText('${s['meaning']} · ${s['unit']}')),
+                  Expanded(
+                    child: LText(
+                      (s['unit']?.toString().isNotEmpty ?? false)
+                          ? '${s['meaning']} · ${s['unit']}'
+                          : '${s['meaning']}',
+                    ),
+                  ),
                 ],
               ),
             ),
           ),
-          const Divider(height: 24),
-          LText(
-            'কখন ব্যবহার করবে',
-            style: TextStyle(
-              fontWeight: FontWeight.w700,
-              color: Theme.of(context).colorScheme.primary,
+          if (strings(formula['conditions']).isNotEmpty) ...[
+            const Divider(height: 24),
+            LText(
+              'কখন ব্যবহার করবে',
+              style: TextStyle(
+                fontWeight: FontWeight.w700,
+                color: Theme.of(context).colorScheme.primary,
+              ),
             ),
-          ),
-          const SizedBox(height: 8),
-          ...strings(formula['conditions']).map(Text.new),
+            const SizedBox(height: 8),
+            ...strings(formula['conditions']).map(Text.new),
+          ],
         ],
       ),
     ),

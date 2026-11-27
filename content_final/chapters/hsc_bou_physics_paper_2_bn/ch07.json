@@ -1,0 +1,1609 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_2_bn_ch07",
+  "number": "7",
+  "title": "ভৌত আলোক বিজ্ঞান",
+  "pdf_page_start": 257,
+  "pdf_page_end": 289,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_physics_paper_2_bn",
+  "lessons": [
+    {
+      "number": "7.1",
+      "title": "তাড়িতচৌম্বক তরঙ্গ",
+      "printed_page": 245,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 257,
+      "heading_line": 12,
+      "heading_bbox": [
+        0.11765,
+        0.41921,
+        0.19783,
+        0.43952
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_7_1",
+      "pdf_page_end": 262,
+      "overview": "তড়িৎচৌম্বক তরঙ্গে পরিবর্তনশীল বৈদ্যুতিক ও চৌম্বক ক্ষেত্র একসঙ্গে অগ্রসর হয়।",
+      "description_blocks": [
+        {
+          "text": "শূন্যস্থানে মাধ্যম লাগে না; E,B ও propagation direction পরস্পর লম্ব। সব electromagnetic radiation দৃশ্যমান নয়।",
+          "pdf_page": 257,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আলো বৃহত্তর EM spectrum-এর অংশ।",
+          "pdf_page": 257,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "তাড়িতচৌম্বক তরঙ্গের বৈশিষ্ট্য ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 257
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_1_recall01",
+          "question": "রেডিও তরঙ্গ কি শূন্যস্থানে চলতে পারে?",
+          "answer": "হ্যাঁ।",
+          "source_pdf_page": 257,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0257.webp",
+      "source_pdf_pages": [
+        257,
+        258,
+        259,
+        261
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_7_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            258,
+            259
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0257_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0258_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0258_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0258_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0259_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0259_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0259_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0260_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0260_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0261_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0261_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0261_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অতএব, কোনো স্থানে পরিবর্তনশীল তড়িৎক্ষেত্র ও চৌম্বক ক্ষেত্রের অস্তিত্ব থাকলে সেটি যে তরঙ্গ আকারে ছড়িয়ে পড়ে তাকে তাড়িতচৌম্বক তরঙ্গ বলে।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.11765,
+              0.33691,
+              0.88804,
+              0.43085
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৭.১খ) চিত্রে তড়িৎক্ষেত্র তরঙ্গ XY-তলে ও চৌম্বকক্ষেত্র তরঙ্গ XZ-তলে অবস্থান করছে এবং তাড়িতচৌম্বক তরঙ্গ X-অক্ষ বরাবর অগ্রসর হচ্ছে।",
+            "pdf_page": 259,
+            "bbox_normalized": [
+              0.11765,
+              0.27388,
+              0.88805,
+              0.38691
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাড়িতচৌম্বক তরঙ্গ: কোনো স্থানে পরিবর্তনশীল তড়িৎক্ষেত্র ও চৌম্বক ক্ষেত্রের অস্তিত্ব থাকলে সেটি যে তরঙ্গ আকারে ছড়িয়ে পড়ে তাকে তাড়িতচৌম্বক তরঙ্গ বলে।",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.1251,
+              0.52933,
+              0.87785,
+              0.56757
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তরঙ্গদৈর্ঘ্যের ক্রমানুসারে রেডিও তরঙ্গ, মাইক্রোওয়েভ, অবলোহিত রশ্মি, দৃশ্যমান আলো, অতিবেগুণী রশ্মি, এক্সরে, গামা রশ্মি হলো কয়েকটি উল্লেখযোগ্য তাড়িতচৌম্বক তরঙ্গ।",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.1251,
+              0.63509,
+              0.8779,
+              0.70933
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তাড়িতচৌম্বক বর্ণালী: কিছু বিশেষ বৈশিষ্ট্য ও ব্যবহারের উপর ভিত্তি করে তাড়িতচৌম্বক তরঙ্গের বিভিন্ন তরঙ্গদৈর্ঘ্য পাল্লার কয়েকটি শ্রেণীতে বিভক্ত করা হয়েছে।",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.1251,
+              0.63509,
+              0.8779,
+              0.70933
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তাড়িতচৌম্বক বর্ণালীর বিভিন্ন তরঙ্গদৈর্ঘ্যের তরঙ্গের মাঝে আমরা ডুবে আছি।",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.1251,
+              0.63509,
+              0.8779,
+              0.70933
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অতএব, কোনো স্থানে পরিবর্তনশীল তড়িৎক্ষেত্র ও চৌম্বক ক্ষেত্রের অস্তিত্ব থাকলে সেটি যে তরঙ্গ আকারে ছড়িয়ে পড়ে তাকে তাড়িতচৌম্বক তরঙ্গ বলে।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.11765,
+              0.33691,
+              0.88804,
+              0.43085
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৭.১খ) চিত্রে তড়িৎক্ষেত্র তরঙ্গ XY-তলে ও চৌম্বকক্ষেত্র তরঙ্গ XZ-তলে অবস্থান করছে এবং তাড়িতচৌম্বক তরঙ্গ X-অক্ষ বরাবর অগ্রসর হচ্ছে।",
+            "pdf_page": 259,
+            "bbox_normalized": [
+              0.11765,
+              0.27388,
+              0.88805,
+              0.38691
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাড়িতচৌম্বক তরঙ্গ: কোনো স্থানে পরিবর্তনশীল তড়িৎক্ষেত্র ও চৌম্বক ক্ষেত্রের অস্তিত্ব থাকলে সেটি যে তরঙ্গ আকারে ছড়িয়ে পড়ে তাকে তাড়িতচৌম্বক তরঙ্গ বলে।",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.1251,
+              0.52933,
+              0.87785,
+              0.56757
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তরঙ্গদৈর্ঘ্যের ক্রমানুসারে রেডিও তরঙ্গ, মাইক্রোওয়েভ, অবলোহিত রশ্মি, দৃশ্যমান আলো, অতিবেগুণী রশ্মি, এক্সরে, গামা রশ্মি হলো কয়েকটি উল্লেখযোগ্য তাড়িতচৌম্বক তরঙ্গ।",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.1251,
+              0.63509,
+              0.8779,
+              0.70933
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অতএব, কোনো স্থানে পরিবর্তনশীল তড়িৎক্ষেত্র ও চৌম্বক ক্ষেত্রের অস্তিত্ব থাকলে সেটি যে তরঙ্গ আকারে ছড়িয়ে পড়ে তাকে তাড়িতচৌম্বক তরঙ্গ বলে।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.11765,
+              0.33691,
+              0.88804,
+              0.43085
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৭.১খ) চিত্রে তড়িৎক্ষেত্র তরঙ্গ XY-তলে ও চৌম্বকক্ষেত্র তরঙ্গ XZ-তলে অবস্থান করছে এবং তাড়িতচৌম্বক তরঙ্গ X-অক্ষ বরাবর অগ্রসর হচ্ছে।",
+            "pdf_page": 259,
+            "bbox_normalized": [
+              0.11765,
+              0.27388,
+              0.88805,
+              0.38691
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাড়িতচৌম্বক তরঙ্গ: কোনো স্থানে পরিবর্তনশীল তড়িৎক্ষেত্র ও চৌম্বক ক্ষেত্রের অস্তিত্ব থাকলে সেটি যে তরঙ্গ আকারে ছড়িয়ে পড়ে তাকে তাড়িতচৌম্বক তরঙ্গ বলে।",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.1251,
+              0.52933,
+              0.87785,
+              0.56757
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তরঙ্গদৈর্ঘ্যের ক্রমানুসারে রেডিও তরঙ্গ, মাইক্রোওয়েভ, অবলোহিত রশ্মি, দৃশ্যমান আলো, অতিবেগুণী রশ্মি, এক্সরে, গামা রশ্মি হলো কয়েকটি উল্লেখযোগ্য তাড়িতচৌম্বক তরঙ্গ।",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.1251,
+              0.63509,
+              0.8779,
+              0.70933
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আলো বৃহত্তর EM spectrum-এর অংশ।"
+      ],
+      "memory_cue": "আলো বৃহত্তর EM spectrum-এর অংশ।",
+      "formula_ids": [
+        "wave_speed"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.2",
+      "title": "তরঙ্গ : হাইগেনস্‌ এর নীতি",
+      "printed_page": 250,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 262,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.11765,
+        0.09194,
+        0.19901,
+        0.11224
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_7_2",
+      "pdf_page_end": 264,
+      "overview": "হাইগেনসের মডেলে তরঙ্গমুখের প্রতিটি বিন্দু গৌণ তরঙ্গের উৎস হিসেবে কাজ করে।",
+      "description_blocks": [
+        {
+          "text": "পরে গৌণ তরঙ্গগুলোর envelope নতুন তরঙ্গমুখ দেয়। জ্যামিতিক তরঙ্গ বিস্তার বোঝাতে এই নীতি কার্যকর।",
+          "pdf_page": 262,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "নতুন wavefront হলো গৌণ তরঙ্গের envelope।",
+          "pdf_page": 262,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "তরঙ্গ ও তরঙ্গমুখের ধারণা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 262
+        },
+        {
+          "text": "তরঙ্গ সঞ্চালন সংক্রান্ত হাইগেনস্‌ এর নীতি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 262
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_2_recall01",
+          "question": "রশ্মি ও সমসত্ত্ব মাধ্যমে wavefront-এর সম্পর্ক কী?",
+          "answer": "রশ্মি wavefront-এর লম্ব।",
+          "source_pdf_page": 262,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0262.webp",
+      "source_pdf_pages": [
+        262,
+        263,
+        264
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_7_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            263,
+            264
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যেকোনো মুহূর্তে একই দশা সম্পন্ন বিন্দুগুলো যে রেখার বা তলের উপর অবস্থিত থাকে তাকে তরঙ্গমুখ বলে।",
+            "pdf_page": 263,
+            "bbox_normalized": [
+              0.1251,
+              0.76691,
+              0.87786,
+              0.89933
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তরঙ্গমুখ: কোনো উৎস থেকে তরঙ্গ যখন শূন্য বা কোনো মাধ্যমে মধ্য দিয়ে সঞ্চালিত হয় তখন শূন্য বা কোনো মাধ্যমের বিন্দুগুলো কম্পিত হতে থাকে।",
+            "pdf_page": 263,
+            "bbox_normalized": [
+              0.1251,
+              0.76691,
+              0.87786,
+              0.89933
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গোলীয় তরঙ্গমুখ: কোনো বিন্দু উৎস বা ক্ষুদ্র ছিদ্র থেকে আলোক তরঙ্গ চারিদিকে ছড়িয়ে পড়লে যে তরঙ্গমুখ অগ্রসর হয় সেটি গোলাকার তরঙ্গমুখ।",
+            "pdf_page": 263,
+            "bbox_normalized": [
+              0.1251,
+              0.76691,
+              0.87786,
+              0.89933
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চোঙাকৃতি তরঙ্গমুখ: কোনো রেখা থেকে বা চিড় থেকে আলোক তরঙ্গ চারিদিকে ছড়িয়ে পড়লে যে তরঙ্গমুখ অগ্রসর হয় সেটি চোঙাকৃতি তরঙ্গমুখ।",
+            "pdf_page": 263,
+            "bbox_normalized": [
+              0.1251,
+              0.76691,
+              0.87786,
+              0.89933
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমতল তরঙ্গমুখ: অসীমে অবস্থিত উৎস থেকে যে রশ্মিগুলো আসে সেগুলো সমান্তরাল হওয়ায় এর তরঙ্গমুখ সমতল হয়।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87784,
+              0.22479
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "হাইগেন্‌সের নীতি: একটি তরঙ্গমুখের উপর অবস্থিত প্রতিটি বিন্দু এক একটি আন্দোলনের ক্ষুদ্র উৎস (গৌণ উৎস) এবং ঐ বিন্দুগুলো থেকে গৌণ তরঙ্গমালা নির্গত হয়ে একই বেগে চারিদিকে ছড়িয়ে পড়ে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87784,
+              0.22479
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যেকোনো মুহূর্তে একই দশা সম্পন্ন বিন্দুগুলো যে রেখার বা তলের উপর অবস্থিত থাকে তাকে তরঙ্গমুখ বলে।",
+            "pdf_page": 263,
+            "bbox_normalized": [
+              0.1251,
+              0.76691,
+              0.87786,
+              0.89933
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তরঙ্গমুখ: কোনো উৎস থেকে তরঙ্গ যখন শূন্য বা কোনো মাধ্যমে মধ্য দিয়ে সঞ্চালিত হয় তখন শূন্য বা কোনো মাধ্যমের বিন্দুগুলো কম্পিত হতে থাকে।",
+            "pdf_page": 263,
+            "bbox_normalized": [
+              0.1251,
+              0.76691,
+              0.87786,
+              0.89933
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গোলীয় তরঙ্গমুখ: কোনো বিন্দু উৎস বা ক্ষুদ্র ছিদ্র থেকে আলোক তরঙ্গ চারিদিকে ছড়িয়ে পড়লে যে তরঙ্গমুখ অগ্রসর হয় সেটি গোলাকার তরঙ্গমুখ।",
+            "pdf_page": 263,
+            "bbox_normalized": [
+              0.1251,
+              0.76691,
+              0.87786,
+              0.89933
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চোঙাকৃতি তরঙ্গমুখ: কোনো রেখা থেকে বা চিড় থেকে আলোক তরঙ্গ চারিদিকে ছড়িয়ে পড়লে যে তরঙ্গমুখ অগ্রসর হয় সেটি চোঙাকৃতি তরঙ্গমুখ।",
+            "pdf_page": 263,
+            "bbox_normalized": [
+              0.1251,
+              0.76691,
+              0.87786,
+              0.89933
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যেকোনো মুহূর্তে একই দশা সম্পন্ন বিন্দুগুলো যে রেখার বা তলের উপর অবস্থিত থাকে তাকে তরঙ্গমুখ বলে।",
+            "pdf_page": 263,
+            "bbox_normalized": [
+              0.1251,
+              0.76691,
+              0.87786,
+              0.89933
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "হাইগেন্‌সের নীতি: একটি তরঙ্গমুখের উপর অবস্থিত প্রতিটি বিন্দু এক একটি আন্দোলনের ক্ষুদ্র উৎস (গৌণ উৎস) এবং ঐ বিন্দুগুলো থেকে গৌণ তরঙ্গমালা নির্গত হয়ে একই বেগে চারিদিকে ছড়িয়ে পড়ে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87784,
+              0.22479
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "নতুন wavefront হলো গৌণ তরঙ্গের envelope।"
+      ],
+      "memory_cue": "নতুন wavefront হলো গৌণ তরঙ্গের envelope।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.3",
+      "title": "হাইগেনস্‌ এর নীতির সাহায্যে আলোর প্রতিফলন ও প্রতিসরণ ব্যাখ্যা",
+      "printed_page": 252,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 264,
+      "heading_line": 23,
+      "heading_bbox": [
+        0.11765,
+        0.49527,
+        0.20685,
+        0.51558
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_7_3",
+      "pdf_page_end": 266,
+      "overview": "তরঙ্গমুখের বিভিন্ন অংশের অগ্রসর হওয়ার সময় থেকে প্রতিফলন-প্রতিসরণ নিয়ম পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "সীমানায় গতির পরিবর্তনে wavefront ঘোরে। একই কম্পাঙ্ক ও ভিন্ন বেগের অনুপাত Snell-এর সম্পর্ক দেয়।",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বেগ বদল → wavefront-এর দিক বদল।",
+          "pdf_page": 264,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "হাইগেনস্‌ এর নীতি ব্যবহার করে আলোর প্রতিফলনের সূত্র বিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 264
+        },
+        {
+          "text": "হাইগেনস্‌ এর নীতি ব্যবহার করে আলোর প্রতিসরণের সূত্র বিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 264
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_3_recall01",
+          "question": "প্রতিফলনে আপতন ও প্রতিফলন কোণ কেমন?",
+          "answer": "সমান।",
+          "source_pdf_page": 264,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0264.webp",
+      "source_pdf_pages": [
+        264,
+        265,
+        266
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_7_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            264,
+            265
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0265_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0265_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0266_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0266_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0266_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এখানে উল্লেখ্য যে, আপতিত সমতল তরঙ্গমুখ এবং কাগজতল পরস্পর AB তলে ছেদ করেছে (চিত্র ৭.৪)।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.11765,
+              0.66448,
+              0.89314,
+              0.8942
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হাইগেন্‌সের নীতি অনুসারে, AB তরঙ্গমুখের প্রতি বিন্দু গৌণ উৎস হিসাবে কাজ করবে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.11765,
+              0.66448,
+              0.89314,
+              0.8942
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং হাইগেন্‌স নীতির সাহায্যে প্রতিসরণের সূত্র প্রমাণিত হলো।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.62361
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "XA ও YB দুটি সমান্তরাল আলোক রশ্মি PQ বিভেদতলে আপতিত হলো।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.62361
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঐ সময়ে A বিন্দু থেকে উৎপন্ন অণুতরঙ্গ ct দূরত্ব অতিক্রম করবে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.62361
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং হাইগেন্‌স নীতির সাহায্যে প্রতিসরণের সূত্র প্রমাণিত হলে।",
+            "pdf_page": 266,
+            "bbox_normalized": [
+              0.11765,
+              0.23721,
+              0.88803,
+              0.27297
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এখানে উল্লেখ্য যে, আপতিত সমতল তরঙ্গমুখ এবং কাগজতল পরস্পর AB তলে ছেদ করেছে (চিত্র ৭.৪)।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.11765,
+              0.66448,
+              0.89314,
+              0.8942
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হাইগেন্‌সের নীতি অনুসারে, AB তরঙ্গমুখের প্রতি বিন্দু গৌণ উৎস হিসাবে কাজ করবে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.11765,
+              0.66448,
+              0.89314,
+              0.8942
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং হাইগেন্‌স নীতির সাহায্যে প্রতিসরণের সূত্র প্রমাণিত হলো।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.62361
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "XA ও YB দুটি সমান্তরাল আলোক রশ্মি PQ বিভেদতলে আপতিত হলো।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.62361
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সুতরাং হাইগেন্‌স নীতির সাহায্যে প্রতিসরণের সূত্র প্রমাণিত হলো।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.62361
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "XA ও YB দুটি সমান্তরাল আলোক রশ্মি PQ বিভেদতলে আপতিত হলো।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.62361
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "হাইগেন্‌সের নীতি অনুসারে, AB তরঙ্গমুখের প্রতি বিন্দু গৌণ উৎস হিসাবে কাজ করবে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.11765,
+              0.66448,
+              0.89314,
+              0.8942
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং হাইগেন্‌স নীতির সাহায্যে প্রতিসরণের সূত্র প্রমাণিত হলো।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.62361
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং হাইগেন্‌স নীতির সাহায্যে প্রতিসরণের সূত্র প্রমাণিত হলে।",
+            "pdf_page": 266,
+            "bbox_normalized": [
+              0.11765,
+              0.23721,
+              0.88803,
+              0.27297
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "বেগ বদল → wavefront-এর দিক বদল।"
+      ],
+      "memory_cue": "বেগ বদল → wavefront-এর দিক বদল।",
+      "formula_ids": [
+        "snell"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.4",
+      "title": "আলোর ব্যতিচার : ইয়ং এর দ্বি-চিড় পরীক্ষা",
+      "printed_page": 254,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 266,
+      "heading_line": 115,
+      "heading_bbox": [
+        0.11765,
+        0.63406,
+        0.20646,
+        0.65436
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_7_4",
+      "pdf_page_end": 271,
+      "overview": "সুসঙ্গত দুই আলোকতরঙ্গের superposition-এ ব্যতিচার হয়।",
+      "description_blocks": [
+        {
+          "text": "স্থির আপেক্ষিক দশা থাকলে উজ্জ্বল-অন্ধকার বিন্যাস স্থায়ীভাবে দেখা যায়। ইয়ংয়ের দ্বি-চিড় একই উৎস থেকে coherence তৈরি করে।",
+          "pdf_page": 266,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পথপার্থক্য → দশাপার্থক্য → তীব্রতা।",
+          "pdf_page": 266,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "আলোর ব্যতিচার ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 266
+        },
+        {
+          "text": "ইয়ং এর দ্বি-চিড় পরীক্ষা বর্ণনা করতে পারবেন।",
+          "pdf_page": 266
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_4_recall01",
+          "question": "গঠনমূলক ব্যতিচারে পথপার্থক্য কত?",
+          "answer": "mλ, একই প্রাথমিক দশায়।",
+          "source_pdf_page": 266,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0266.webp",
+      "source_pdf_pages": [
+        266,
+        270,
+        271
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_7_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            267,
+            268,
+            270
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0266_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0266_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0266_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0267_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0268_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0268_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0268_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0269_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0270_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0271_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উপরিপাতন নীতি: তরঙ্গ প্রবাহের ফলে মাধ্যমের কণাগুলো আন্দোলিত হয়।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.1251,
+              0.80661,
+              0.87783,
+              0.90509
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সুসঙ্গত উৎস: যদি দুটি আলোক উৎস থেকে সব সময় একই দশার বা একই দশা পার্থক্যের তরঙ্গ নির্গত হয় তবে আলোক উৎস দুটিকে সুসংগত উৎস বলে।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.1251,
+              0.80661,
+              0.87783,
+              0.90509
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোন মাধ্যমের মধ্য দিয়ে একাধিক তরঙ্গ সঞ্চালিত হলে কোনো কণা বা বিন্দুর লব্ধি-সরণ ঘটবে।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.1251,
+              0.80661,
+              0.87783,
+              0.90509
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ লব্ধি-সরণ তরঙ্গগুলো কর্তৃক পৃথক পৃথক সরণের ভেক্টর যোগফলের সমান।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.1251,
+              0.80661,
+              0.87783,
+              0.90509
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আপতিত হলে উপরিপাতনের ফলে কোথাও উজ্জ্বল এবং কোথাও অন্ধকার সৃষ্টি হয়।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.1251,
+              0.09176,
+              0.87784,
+              0.14085
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমদশা সম্পন্ন আলো রশ্মির উপরিপাতনের ফলে উজ্জ্বল বা চরম এবং বিপরীত দশা সম্পন্ন আলো রশ্মির উপরিপাতনের ফলে অন্ধকার বা অবম-এর সৃষ্টি হয়।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.1251,
+              0.09176,
+              0.87784,
+              0.14085
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উপরিপাতন নীতি: তরঙ্গ প্রবাহের ফলে মাধ্যমের কণাগুলো আন্দোলিত হয়।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.1251,
+              0.80661,
+              0.87783,
+              0.90509
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সুসঙ্গত উৎস: যদি দুটি আলোক উৎস থেকে সব সময় একই দশার বা একই দশা পার্থক্যের তরঙ্গ নির্গত হয় তবে আলোক উৎস দুটিকে সুসংগত উৎস বলে।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.1251,
+              0.80661,
+              0.87783,
+              0.90509
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোন মাধ্যমের মধ্য দিয়ে একাধিক তরঙ্গ সঞ্চালিত হলে কোনো কণা বা বিন্দুর লব্ধি-সরণ ঘটবে।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.1251,
+              0.80661,
+              0.87783,
+              0.90509
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ লব্ধি-সরণ তরঙ্গগুলো কর্তৃক পৃথক পৃথক সরণের ভেক্টর যোগফলের সমান।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.1251,
+              0.80661,
+              0.87783,
+              0.90509
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সুসঙ্গত উৎস: যদি দুটি আলোক উৎস থেকে সব সময় একই দশার বা একই দশা পার্থক্যের তরঙ্গ নির্গত হয় তবে আলোক উৎস দুটিকে সুসংগত উৎস বলে।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.1251,
+              0.80661,
+              0.87783,
+              0.90509
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "উপরিপাতন নীতি: তরঙ্গ প্রবাহের ফলে মাধ্যমের কণাগুলো আন্দোলিত হয়।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.1251,
+              0.80661,
+              0.87783,
+              0.90509
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "পথপার্থক্য → দশাপার্থক্য → তীব্রতা।"
+      ],
+      "memory_cue": "পথপার্থক্য → দশাপার্থক্য → তীব্রতা।",
+      "formula_ids": [
+        "fringe"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.5",
+      "title": "ব্যতিচার ডোরার প্রস্থ",
+      "printed_page": 259,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 271,
+      "heading_line": 20,
+      "heading_bbox": [
+        0.11765,
+        0.39588,
+        0.20646,
+        0.41618
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_7_5",
+      "pdf_page_end": 276,
+      "overview": "ইয়ং পরীক্ষায় পাশাপাশি ডোরার ব্যবধান β=λD/d।",
+      "description_blocks": [
+        {
+          "text": "এটি ক্ষুদ্র কোণ ও দূর পর্দার সন্নিকর্ষ। চিড়ের দূরত্ব d ও পর্দার দূরত্ব D আলাদা রাখো।",
+          "pdf_page": 271,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "λ বা D বাড়লে β বাড়ে; d বাড়লে কমে।",
+          "pdf_page": 271,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "আলোর ব্যতিচারের শর্তসমূহ বিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 271
+        },
+        {
+          "text": "আলোর ব্যতিচার ডোরার প্রস্থ নির্ণয় করতে পারবেন।",
+          "pdf_page": 271
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_5_recall01",
+          "question": "d দ্বিগুণ হলে ডোরার প্রস্থ কত হয়?",
+          "answer": "অর্ধেক।",
+          "source_pdf_page": 271,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0271.webp",
+      "source_pdf_pages": [
+        271,
+        274,
+        275,
+        276
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_7_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            272,
+            276
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0271_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0272_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0272_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0273_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0274_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0274_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0275_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0275_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0276_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সুতরাং প্রতিটি উজ্জ্বল ডোরার প্রস্থ এবং প্রতিটি অন্ধকার ডোরার প্রস্থ সমান।",
+            "pdf_page": 274,
+            "bbox_normalized": [
+              0.11765,
+              0.40782,
+              0.88801,
+              0.48267
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ তরঙ্গদৈর্ঘ্য হ্রাস পায় সেহেতু সেই মাধ্যমে ডোরার প্রস্থ শূন্য বা বায়ু মাধ্যম অপেক্ষা কম হবে।",
+            "pdf_page": 274,
+            "bbox_normalized": [
+              0.11765,
+              0.7463,
+              0.88804,
+              0.84752
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উ: 41.7cm উদাহরণ ৭.৭ : mm 2.0 ব্যবধান বিশিষ্ট দুটি চিড় হতে cm 50 দূরত্বে অবস্থিত পর্দার উপর ব্যতিচার সৃষ্টি করা হল।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.11765,
+              0.42418,
+              0.88797,
+              0.54236
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গঠনমূলক ব্যাতিচার (চরম বা উজ্জ্বল ডোরার): যে সব বিন্দুতে সর্বাধিক প্রাবল্য হবে সেখানেই গঠনমূলক ব্যাতিচার হবে অর্থাৎ চরম বা উজ্জ্বল ডোরা পাওয়া যাবে।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.1251,
+              0.73145,
+              0.87783,
+              0.8057
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ধ্বংসাত্মক ব্যাতিচার (অবম বা অন্ধকার ডোরার ): যে সব বিন্দুতে সর্বনিু প্রাবল্য হবে সেখানেই ধ্বংসাত্মক ব্যাতিচার হবে অর্থাৎ অবম বা অন্ধকার ডোরা পাওয়া যাবে।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.1251,
+              0.73145,
+              0.87783,
+              0.8057
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ধ্বংসাত্মক ব্যতিচারে অন্ধকার ডোরা সৃষ্টির কারণ ঐ স্থানে i. তরঙ্গ দুটি বিপরীত দশায় মিলিত হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.11765,
+              0.13236,
+              0.50882,
+              0.18755
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সুতরাং প্রতিটি উজ্জ্বল ডোরার প্রস্থ এবং প্রতিটি অন্ধকার ডোরার প্রস্থ সমান।",
+            "pdf_page": 274,
+            "bbox_normalized": [
+              0.11765,
+              0.40782,
+              0.88801,
+              0.48267
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ তরঙ্গদৈর্ঘ্য হ্রাস পায় সেহেতু সেই মাধ্যমে ডোরার প্রস্থ শূন্য বা বায়ু মাধ্যম অপেক্ষা কম হবে।",
+            "pdf_page": 274,
+            "bbox_normalized": [
+              0.11765,
+              0.7463,
+              0.88804,
+              0.84752
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উ: 41.7cm উদাহরণ ৭.৭ : mm 2.0 ব্যবধান বিশিষ্ট দুটি চিড় হতে cm 50 দূরত্বে অবস্থিত পর্দার উপর ব্যতিচার সৃষ্টি করা হল।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.11765,
+              0.42418,
+              0.88797,
+              0.54236
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গঠনমূলক ব্যাতিচার (চরম বা উজ্জ্বল ডোরার): যে সব বিন্দুতে সর্বাধিক প্রাবল্য হবে সেখানেই গঠনমূলক ব্যাতিচার হবে অর্থাৎ চরম বা উজ্জ্বল ডোরা পাওয়া যাবে।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.1251,
+              0.73145,
+              0.87783,
+              0.8057
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "λ বা D বাড়লে β বাড়ে; d বাড়লে কমে।"
+      ],
+      "memory_cue": "λ বা D বাড়লে β বাড়ে; d বাড়লে কমে।",
+      "formula_ids": [
+        "fringe"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.6",
+      "title": "আলোর অপবর্তন ও সমবর্তন",
+      "printed_page": 264,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 276,
+      "heading_line": 26,
+      "heading_bbox": [
+        0.11765,
+        0.42861,
+        0.20607,
+        0.44891
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_7_6",
+      "pdf_page_end": 289,
+      "overview": "অপবর্তনে আলো সরু বাধা বা ছিদ্রের কাছে ছড়ায়; সমবর্তন কম্পনের দিক বাছাই করে।",
+      "description_blocks": [
+        {
+          "text": "সমবর্তন আলোর অনুপ্রস্থ প্রকৃতির প্রমাণ। অপবর্তন ও ব্যতিচার সম্পর্কিত হলেও জ্যামিতিক পরিস্থিতি আলাদা।",
+          "pdf_page": 276,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সমবর্তন direction selection; diffraction spreading।",
+          "pdf_page": 276,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "আলোর অপবর্তন ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 276
+        },
+        {
+          "text": "আলোর সমবর্তন ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 276
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_6_recall01",
+          "question": "অনুদৈর্ঘ্য শব্দ কি আলোর মতো plane-polarized হয়?",
+          "answer": "সাধারণভাবে না।",
+          "source_pdf_page": 276,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0276.webp",
+      "source_pdf_pages": [
+        276,
+        285
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_7_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            276,
+            278,
+            280,
+            281,
+            282,
+            283,
+            284
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0276_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0278_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0278_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0279_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0280_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0281_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0282_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0283_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0284_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0285_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0285_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0286_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0286_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0287_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0287_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0288_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0288_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বাঁক ঘুরে জ্যািমতিক ছায়া অঞ্চলে আলোর অনুপ্রবেশের ঘটনাকে আলোর অপবর্তন বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1251,
+              0.366,
+              0.87784,
+              0.7361
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফ্রনহফার শ্রেণী অপবর্তনঃ যে সব অপবর্তনের ক্ষেত্রে প্রতিবন্ধক বা চিড় বা ছিদ্র থেকে আলোক উৎস এবং পর্দা উভয়ই কার্যকরভাবে অসীম দুরত্বে থাকে তাদেরকে ফ্রনহফার শ্রেণী অপবর্তন বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1251,
+              0.366,
+              0.87784,
+              0.7361
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফ্রেনেল শ্রেণী অপবর্তনঃ যে সব অপবর্তনের ক্ষেত্রে প্রতিবন্ধক বা চিড় বা ছিদ্র থেকে আলোক উৎস এবং পর্দা উভয়ই কার্যকরভাবে সসীম দুরত্বে থাকে তাদেরকে ফ্রেনেল শ্রেণী অপবর্তন বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1251,
+              0.366,
+              0.87784,
+              0.7361
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমবর্তন তল: কম্পন তলের সাথে লম্বভাবে অবস্থিত তলের উপরে আলোকরশ্মিটি বর্তমান, সেই তলটিকে সমবর্তন তল বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1251,
+              0.366,
+              0.87784,
+              0.7361
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমবর্তন কোণ: যে বিশেষ আপাতন কোণের জন্য কোনো নির্দিষ্ট প্রতিফলক তল থেকে প্রতিফলিত রশ্মি সম্পূর্ণরূপে সমতল সমবর্তিত হয় সেই কোণকে সমবর্তন কোণ বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1251,
+              0.366,
+              0.87784,
+              0.7361
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অপবর্তনঃ আলোক রশ্মির সম্মুখে কোনো তীক্ষ্ন ধার বিশিষ্ট অস্বচ্ছ বস্তু থাকলে বা কোনো সূক্ষ্ণ চিড় বা ছিদ্র থাকলে বাধা বা ছিদ্রের ধার ঘেঁষে বাঁক ঘুরে জ্যািমতিক ছায়ার মধ্যে আলোর অনুপ্রবেশ ঘটে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1251,
+              0.366,
+              0.87784,
+              0.7361
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বাঁক ঘুরে জ্যািমতিক ছায়া অঞ্চলে আলোর অনুপ্রবেশের ঘটনাকে আলোর অপবর্তন বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1251,
+              0.366,
+              0.87784,
+              0.7361
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফ্রনহফার শ্রেণী অপবর্তনঃ যে সব অপবর্তনের ক্ষেত্রে প্রতিবন্ধক বা চিড় বা ছিদ্র থেকে আলোক উৎস এবং পর্দা উভয়ই কার্যকরভাবে অসীম দুরত্বে থাকে তাদেরকে ফ্রনহফার শ্রেণী অপবর্তন বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1251,
+              0.366,
+              0.87784,
+              0.7361
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফ্রেনেল শ্রেণী অপবর্তনঃ যে সব অপবর্তনের ক্ষেত্রে প্রতিবন্ধক বা চিড় বা ছিদ্র থেকে আলোক উৎস এবং পর্দা উভয়ই কার্যকরভাবে সসীম দুরত্বে থাকে তাদেরকে ফ্রেনেল শ্রেণী অপবর্তন বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1251,
+              0.366,
+              0.87784,
+              0.7361
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমবর্তন তল: কম্পন তলের সাথে লম্বভাবে অবস্থিত তলের উপরে আলোকরশ্মিটি বর্তমান, সেই তলটিকে সমবর্তন তল বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1251,
+              0.366,
+              0.87784,
+              0.7361
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বাঁক ঘুরে জ্যািমতিক ছায়া অঞ্চলে আলোর অনুপ্রবেশের ঘটনাকে আলোর অপবর্তন বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1251,
+              0.366,
+              0.87784,
+              0.7361
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফ্রনহফার শ্রেণী অপবর্তনঃ যে সব অপবর্তনের ক্ষেত্রে প্রতিবন্ধক বা চিড় বা ছিদ্র থেকে আলোক উৎস এবং পর্দা উভয়ই কার্যকরভাবে অসীম দুরত্বে থাকে তাদেরকে ফ্রনহফার শ্রেণী অপবর্তন বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1251,
+              0.366,
+              0.87784,
+              0.7361
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফ্রেনেল শ্রেণী অপবর্তনঃ যে সব অপবর্তনের ক্ষেত্রে প্রতিবন্ধক বা চিড় বা ছিদ্র থেকে আলোক উৎস এবং পর্দা উভয়ই কার্যকরভাবে সসীম দুরত্বে থাকে তাদেরকে ফ্রেনেল শ্রেণী অপবর্তন বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1251,
+              0.366,
+              0.87784,
+              0.7361
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমবর্তন তল: কম্পন তলের সাথে লম্বভাবে অবস্থিত তলের উপরে আলোকরশ্মিটি বর্তমান, সেই তলটিকে সমবর্তন তল বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1251,
+              0.366,
+              0.87784,
+              0.7361
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমবর্তন কোণ: যে বিশেষ আপাতন কোণের জন্য কোনো নির্দিষ্ট প্রতিফলক তল থেকে প্রতিফলিত রশ্মি সম্পূর্ণরূপে সমতল সমবর্তিত হয় সেই কোণকে সমবর্তন কোণ বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1251,
+              0.366,
+              0.87784,
+              0.7361
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সমবর্তন direction selection; diffraction spreading।"
+      ],
+      "memory_cue": "সমবর্তন direction selection; diffraction spreading।",
+      "formula_ids": [
+        "malus_law"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

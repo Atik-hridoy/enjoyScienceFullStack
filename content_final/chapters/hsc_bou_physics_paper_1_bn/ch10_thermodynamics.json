@@ -1,0 +1,1784 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_1_bn_ch10",
+  "number": "10",
+  "title": "তাপগতিবিদ্যা",
+  "pdf_page_start": 378,
+  "pdf_page_end": 409,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Thermodynamics",
+  "summary_bn": "তাপমাত্রা স্কেল ও শূন্যতম সূত্র, তাপগতিবিদ্যার প্রথম সূত্র, সমোষ্ণ ও রুদ্ধতাপীয় প্রক্রিয়া, Cp-Cv=R, দ্বিতীয় সূত্র, কার্নো ইঞ্জিন ও এনট্রপি।",
+  "summary_en": "Temperature scales & Zeroth law, First law of thermodynamics, isothermal & adiabatic processes, Mayer's relation, Second law, Carnot engine, and entropy.",
+  "laws": [
+    {
+      "id": "ch10_law_01",
+      "name_en": "First Law of Thermodynamics",
+      "name_bn": "তাপগতিবিদ্যার প্রথম সূত্র",
+      "statement_en": "Heat supplied to a system equals the increase in internal energy plus external work done.",
+      "statement_bn": "সিস্টেমে সরবরাহকৃত তাপ অভ্যন্তরীণ শক্তির বৃদ্ধি ও বাহ্যিক কাজের সমষ্টির সমান।",
+      "formula": "dQ = dU + dW = dU + PdV; Cp - Cv = R"
+    },
+    {
+      "id": "ch10_law_02",
+      "name_en": "Carnot Efficiency & Entropy",
+      "name_bn": "কার্নো দক্ষতা ও এনট্রপি",
+      "statement_en": "Maximum reversible engine efficiency depends only on reservoir Kelvin temperatures; entropy increases in irreversible processes.",
+      "statement_bn": "প্রত্যাগামী ইঞ্জিনের সর্বোচ্চ দক্ষতা কেবল উৎস ও গ্রাহকের কেলভিন তাপমাত্রার ওপর নির্ভর করে; অপ্রত্যাগামী প্রক্রিয়ায় এনট্রপি বাড়ে।",
+      "formula": "η = 1 - T₂/T₁; ΔS = ∫dQ/T"
+    }
+  ],
+  "key_formulas": [
+    "C/5 = (F-32)/9 = (K-273.15)/5",
+    "dQ = dU + PdV; PV^γ = const (adiabatic)",
+    "Cp - Cv = R; γ = Cp/Cv",
+    "η = (1 - T₂/T₁) × 100%; ΔS = Q/T"
+  ],
+  "book_id": "hsc_bou_physics_paper_1_bn",
+  "lessons": [
+    {
+      "number": "10.1",
+      "title": "তাপমাত্রা পরিমাপের নীতি",
+      "printed_page": 369,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 378,
+      "heading_line": 17,
+      "heading_bbox": [
+        0.12663,
+        0.55316,
+        0.26421,
+        0.57588
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_10_1",
+      "pdf_page_end": 384,
+      "overview": "তাপমাত্রা মাপা হয় তাপমাত্রিক ধর্মের ক্যালিব্রেট করা পরিবর্তন দিয়ে।",
+      "description_blocks": [
+        {
+          "text": "তাপীয় সাম্যের শূন্যতম সূত্র মাপের ভিত্তি। থার্মোমিটারের মানক বিন্দু ও পরিসর জানতে হয়।",
+          "pdf_page": 378,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "তাপমাত্রা পরিমাপের নীতি",
+          "term_en": "Zeroth Law & Scales",
+          "definition_bn": "তাপগতীয় সাম্যাবস্থা তাপমাত্রার ধারণা দেয়; C/5 = (F-32)/9 = (K-273.15)/5।",
+          "definition_en": "Thermal equilibrium underlies thermometry across Celsius, Fahrenheit, and Kelvin scales."
+        }
+      ],
+      "principles": [
+        {
+          "text": "তাপীয় সাম্যে তুলনীয় পাঠ।",
+          "pdf_page": 378,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " তাপমাত্রা পরিমাপের নীতি ব্যবহার করে তাপীয় সমতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 378
+        },
+        {
+          "text": " তাপমাত্রা পরিমাপের নীতি ব্যবহার করে তাপমাত্রার ধারণা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 378
+        },
+        {
+          "text": " তাপমান যন্ত্র বা থার্মোমিটার নির্মাণের মূলনীতি সম্পর্কে ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 378
+        },
+        {
+          "text": "যদিও দু'হাতই একই তাপমাত্রার পানিতে ডোবানো হয়েছে। পরীক্ষাটি আপনি বাসায় বসে অতি সহজে করতে পারবেন।",
+          "pdf_page": 379
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_1_recall01",
+          "question": "তৃতীয় বস্তুর সঙ্গে দুটোই সাম্যে থাকলে তাদের পরস্পরের তাপীয় অবস্থা কেমন?",
+          "answer": "সাম্যে।",
+          "source_pdf_page": 378,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0378.webp",
+      "source_pdf_pages": [
+        378,
+        379,
+        380,
+        382
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0380_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0380_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0381_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0381_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0381_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0382_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0382_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0384_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দু'টি বস্তুর মধ্যে তাপের আদান-প্রদান যে বিষয়ের উপর নির্ভর করে তাহলো বস্তু দু'টির তাপীয় অবস্থা বা তাপমাত্রা।",
+            "pdf_page": 379,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88806,
+              0.30505
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু সঠিকভাবে আমরা এর উষ্ণতা বা তাপমাত্রা বলতে পারি না।",
+            "pdf_page": 379,
+            "bbox_normalized": [
+              0.11765,
+              0.31199,
+              0.88806,
+              0.56768
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং তাপমাত্রার পরিমাণ মাপার জন্য আমাদের যন্ত্রের প্রয়োজন হয়।",
+            "pdf_page": 379,
+            "bbox_normalized": [
+              0.11765,
+              0.31199,
+              0.88806,
+              0.56768
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাপমাত্রা পরিমাপের জন্য থার্মোমিটারের নলে একটি দাগ কাটা স্কেল প্রয়োজন হয়।",
+            "pdf_page": 380,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88807,
+              0.58218
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাপমাত্রায় বিশুদ্ধ বরফ গলতে শুরু করে তাকে নিম্ন স্থির বিন্দু বা বরফ বিন্দু বলে।",
+            "pdf_page": 382,
+            "bbox_normalized": [
+              0.125,
+              0.72045,
+              0.87882,
+              0.75958
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তাপমাত্রায় বিশুদ্ধ পানি জলীয় বাষ্পে পরিণত হতে শুরু করে তাকে ঊর্ধ্ব স্থির বিন্দু বা স্টিম বিন্দু বলে।",
+            "pdf_page": 382,
+            "bbox_normalized": [
+              0.125,
+              0.76149,
+              0.87875,
+              0.80061
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দু'টি বস্তুর মধ্যে তাপের আদান-প্রদান যে বিষয়ের উপর নির্ভর করে তাহলো বস্তু দু'টির তাপীয় অবস্থা বা তাপমাত্রা।",
+            "pdf_page": 379,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88806,
+              0.30505
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু সঠিকভাবে আমরা এর উষ্ণতা বা তাপমাত্রা বলতে পারি না।",
+            "pdf_page": 379,
+            "bbox_normalized": [
+              0.11765,
+              0.31199,
+              0.88806,
+              0.56768
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং তাপমাত্রার পরিমাণ মাপার জন্য আমাদের যন্ত্রের প্রয়োজন হয়।",
+            "pdf_page": 379,
+            "bbox_normalized": [
+              0.11765,
+              0.31199,
+              0.88806,
+              0.56768
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাপমাত্রা পরিমাপের জন্য থার্মোমিটারের নলে একটি দাগ কাটা স্কেল প্রয়োজন হয়।",
+            "pdf_page": 380,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88807,
+              0.58218
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দু'টি বস্তুর মধ্যে তাপের আদান-প্রদান যে বিষয়ের উপর নির্ভর করে তাহলো বস্তু দু'টির তাপীয় অবস্থা বা তাপমাত্রা।",
+            "pdf_page": 379,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88806,
+              0.30505
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু সঠিকভাবে আমরা এর উষ্ণতা বা তাপমাত্রা বলতে পারি না।",
+            "pdf_page": 379,
+            "bbox_normalized": [
+              0.11765,
+              0.31199,
+              0.88806,
+              0.56768
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাপমাত্রায় বিশুদ্ধ বরফ গলতে শুরু করে তাকে নিম্ন স্থির বিন্দু বা বরফ বিন্দু বলে।",
+            "pdf_page": 382,
+            "bbox_normalized": [
+              0.125,
+              0.72045,
+              0.87882,
+              0.75958
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তাপমাত্রায় বিশুদ্ধ পানি জলীয় বাষ্পে পরিণত হতে শুরু করে তাকে ঊর্ধ্ব স্থির বিন্দু বা স্টিম বিন্দু বলে।",
+            "pdf_page": 382,
+            "bbox_normalized": [
+              0.125,
+              0.76149,
+              0.87875,
+              0.80061
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "তাপীয় সাম্যে তুলনীয় পাঠ।",
+        "তাপমাত্রা স্কেল (Scales): C/5 = (F-32)/9 = (K-273.15)/5 [K = °C + 273.15]"
+      ],
+      "memory_cue": "তাপীয় সাম্যে তুলনীয় পাঠ।\nতাপমাত্রা স্কেল (Scales): C/5 = (F-32)/9 = (K-273.15)/5 [K = °C + 273.15]",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Principles of Temperature Measurement",
+      "overview_en": "Zeroth law defines thermal equilibrium; fixed points convert between Celsius, Fahrenheit, and Kelvin.",
+      "key_elements": [
+        {
+          "label_bn": "তাপমাত্রা স্কেল",
+          "label_en": "Scales",
+          "value": "C/5 = (F-32)/9 = (K-273.15)/5",
+          "unit": "K = °C + 273.15"
+        }
+      ]
+    },
+    {
+      "number": "10.2",
+      "title": "তাপগতিবিদ্যার প্রথম সূত্র",
+      "printed_page": 375,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 384,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12337,
+        0.1024,
+        0.2628,
+        0.12513
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_10_2",
+      "pdf_page_end": 389,
+      "overview": "তাপগতিবিদ্যার প্রথম সূত্র শক্তির হিসাব সংরক্ষণ করে।",
+      "description_blocks": [
+        {
+          "text": "ব্যবস্থা কাজ করলে ধনাত্মক রীতিতে Q=ΔU+W। সাইনরীতি বদলালে সূত্রের প্রকাশ বদলায়, পদার্থবিজ্ঞান নয়।",
+          "pdf_page": 384,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "তাপগতিবিদ্যার প্রথম সূত্র",
+          "term_en": "First Law",
+          "definition_bn": "সিস্টেমে তাপ দিলে তা অভ্যন্তরীণ শক্তি বৃদ্ধি ও বাহ্যিক কাজে ব্যয় হয়: dQ = dU + PdV।",
+          "definition_en": "Heat added equals change in internal energy plus work done by the system."
+        }
+      ],
+      "principles": [
+        {
+          "text": "ব্যবস্থা ও কাজের চিহ্ন আগে নির্দিষ্ট করো।",
+          "pdf_page": 384,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " তাপগতিবিদ্যার প্রথম সূত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 384
+        },
+        {
+          "text": " তাপীয় সিস্টেমের ধারণা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 384
+        },
+        {
+          "text": " অভ্যন্তরীণ শক্তির ধারণা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 384
+        },
+        {
+          "text": " কোনো সিষ্টেমে তাপ, তার অভ্যন্তরীণ শক্তি এবং সম্পন্ন কাজের মধ্যে সম্পর্ক বিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 384
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_2_recall01",
+          "question": "পূর্ণ চক্রে ΔU কত?",
+          "answer": "শূন্য।",
+          "source_pdf_page": 384,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0384.webp",
+      "source_pdf_pages": [
+        384,
+        388
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_10_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            386
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0384_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0385_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0386_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0387_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0387_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0387_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0388_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0389_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0389_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এ সূত্রকে জুলের সূত্র আবার তাপগতিবিদ্যার প্রথম সূত্রও বলা হয়।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.11765,
+              0.31225,
+              0.88807,
+              0.58093
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সিস্টেম: পদার্থের বা জড় জগতের একটি অংশ যা পরীক্ষা-নিরীক্ষার জন্য বিবেচনা করা হয়।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.125,
+              0.1529,
+              0.87903,
+              0.21097
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমচাপ প্রক্রিয়া: যে তাপগতীয় প্রক্রিয়ায় সিস্টেমের চাপের কোনো পরিবর্তন হয় না, তাকে সমচাপ প্রক্রিয়া বলে।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.125,
+              0.21351,
+              0.87907,
+              0.29556
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমোষ্ণ প্রক্রিয়া: যে তাপগতীয় প্রক্রিয়ায় সিস্টেমের তাপমাত্রা স্থির থাকে, তাকে সমোষ্ণ প্রক্রিয়া বলে।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.125,
+              0.21351,
+              0.87907,
+              0.29556
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সিস্টেমের অভ্যন্তরীণ শক্তি বৃদ্ধিতে সহায়তা করে এবং তাপশক্তির বাকি অংশ দ্বারা সিস্টেম তার পরিবেশের উপর বাহ্যিক কাজ সম্পাদন করে।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.125,
+              0.1529,
+              0.87903,
+              0.21097
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সিস্টেমে তাপ প্রয়োগ করলে এ অভ্যন্তরীণ শক্তি বৃদ্ধি পায় এবং সিস্টেমকে শীতল করলে এ অভ্যন্তরীণ শক্তি হ্রাস পায়।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.15441,
+              0.33977,
+              0.879,
+              0.37601
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এ সূত্রকে জুলের সূত্র আবার তাপগতিবিদ্যার প্রথম সূত্রও বলা হয়।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.11765,
+              0.31225,
+              0.88807,
+              0.58093
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সিস্টেম: পদার্থের বা জড় জগতের একটি অংশ যা পরীক্ষা-নিরীক্ষার জন্য বিবেচনা করা হয়।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.125,
+              0.1529,
+              0.87903,
+              0.21097
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমচাপ প্রক্রিয়া: যে তাপগতীয় প্রক্রিয়ায় সিস্টেমের চাপের কোনো পরিবর্তন হয় না, তাকে সমচাপ প্রক্রিয়া বলে।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.125,
+              0.21351,
+              0.87907,
+              0.29556
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমোষ্ণ প্রক্রিয়া: যে তাপগতীয় প্রক্রিয়ায় সিস্টেমের তাপমাত্রা স্থির থাকে, তাকে সমোষ্ণ প্রক্রিয়া বলে।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.125,
+              0.21351,
+              0.87907,
+              0.29556
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সমচাপ প্রক্রিয়া: যে তাপগতীয় প্রক্রিয়ায় সিস্টেমের চাপের কোনো পরিবর্তন হয় না, তাকে সমচাপ প্রক্রিয়া বলে।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.125,
+              0.21351,
+              0.87907,
+              0.29556
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমোষ্ণ প্রক্রিয়া: যে তাপগতীয় প্রক্রিয়ায় সিস্টেমের তাপমাত্রা স্থির থাকে, তাকে সমোষ্ণ প্রক্রিয়া বলে।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.125,
+              0.21351,
+              0.87907,
+              0.29556
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "এ সূত্রকে জুলের সূত্র আবার তাপগতিবিদ্যার প্রথম সূত্রও বলা হয়।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.11765,
+              0.31225,
+              0.88807,
+              0.58093
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "ব্যবস্থা ও কাজের চিহ্ন আগে নির্দিষ্ট করো।",
+        "১ম সূত্র (1st Law): dQ = dU + PdV; PV^γ=const (adiabatic) [J]"
+      ],
+      "memory_cue": "ব্যবস্থা ও কাজের চিহ্ন আগে নির্দিষ্ট করো।\n১ম সূত্র (1st Law): dQ = dU + PdV; PV^γ=const (adiabatic) [J]",
+      "formula_ids": [
+        "first_law"
+      ],
+      "external_reference_ids": [],
+      "title_en": "First Law of Thermodynamics",
+      "overview_en": "Energy conservation for heat systems: dQ = dU + dW; covers isothermal, adiabatic, isobaric, isochoric processes.",
+      "key_elements": [
+        {
+          "label_bn": "১ম সূত্র",
+          "label_en": "1st Law",
+          "value": "dQ = dU + PdV; PV^γ=const (adiabatic)",
+          "unit": "J"
+        }
+      ]
+    },
+    {
+      "number": "10.3",
+      "title": "গ্যাসের মোলার আপেক্ষিক তাপ",
+      "printed_page": 380,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 389,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12663,
+        0.10114,
+        0.26739,
+        0.12386
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_10_3",
+      "pdf_page_end": 393,
+      "overview": "মোলার তাপধারণ ক্ষমতায় এক মোলের তাপমাত্রা এক কেলভিন বাড়ানোর তাপ লাগে।",
+      "description_blocks": [
+        {
+          "text": "স্থির চাপের Cp ও স্থির আয়তনের Cv ভিন্ন; আদর্শ গ্যাসে Cp−Cv=R। একই তাপে চাপস্থির প্রসারণে কাজও হতে পারে।",
+          "pdf_page": 389,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "গ্যাসের মোলার আপেক্ষিক তাপ",
+          "term_en": "Mayer's Relation",
+          "definition_bn": "স্থির চাপে মোলার আপেক্ষিক তাপ Cp এবং স্থির আয়তনে Cv-এর পার্থক্য সর্বজনীন গ্যাস ধ্রুবক R-এর সমান।",
+          "definition_en": "Cp exceeds Cv by R because expanding gas at constant pressure also does external work."
+        }
+      ],
+      "principles": [
+        {
+          "text": "Cp ও Cv শর্তভিন্ন পরিমাপ।",
+          "pdf_page": 389,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " গ্যাসের মোলার আপেক্ষিক তাপ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 389
+        },
+        {
+          "text": " গ্যাসের মোলার আপেক্ষিক তাপদ্বয় ব্যাখ্যা ও এদের সম্পর্ক লিখতে পারবেন।",
+          "pdf_page": 389
+        },
+        {
+          "text": " গ্যাসের মোলার আপেক্ষিক তাপদ্বয়ের অনুপাত () ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 389
+        },
+        {
+          "text": " রুদ্ধতাপীয় পরিবর্তনের ক্ষেত্রে আদর্শ গ্যাসের চাপ ও আয়তনের সম্পর্ক বর্ণনা করতে পারবেন এবং  এর গুরুত্ব",
+          "pdf_page": 389
+        },
+        {
+          "text": "বর্ণনা করতে পারবেন।",
+          "pdf_page": 389
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_3_recall01",
+          "question": "আদর্শ গ্যাসে Cp সাধারণত Cv-এর চেয়ে বড় কেন?",
+          "answer": "তাপমাত্রা বৃদ্ধির সঙ্গে প্রসারণের কাজও হয়।",
+          "source_pdf_page": 389,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0389.webp",
+      "source_pdf_pages": [
+        389,
+        391,
+        392
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0389_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0389_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0390_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0390_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0391_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0392_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "চাপ স্থির রেখে এক মোল গ্যাসের তাপমাত্রা এক কেলভিন বৃদ্ধি করতে প্রয়োজনীয় তাপশক্তিকে স্থির চাপে গ্যাসের মোলার আপেক্ষিক তাপ, Cp বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.11765,
+              0.67374,
+              0.88807,
+              0.71605
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আয়তন স্থির রেখে কোনো গ্যাসের এক মোলের তাপমাত্রা এক কেলভিন বৃদ্ধি করতে প্রয়োজনীয় তাপশক্তিকে স্থির আয়তনে গ্যাসের মোলার আপেক্ষিক তাপ, Cv বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.11765,
+              0.86187,
+              0.88806,
+              0.90481
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো পদার্থের এক মোলের তাপমাত্রা এক কেলভিন বৃদ্ধি করতে প্রয়োজনীয় তাপকে ঐ পদার্থের মোলার আপেক্ষিক তাপ বা মোলার তাপীয় ক্ষমতা বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.11765,
+              0.39407,
+              0.88802,
+              0.47045
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "করতে প্রয়োজনীয় তাপশক্তিকে স্থির চাপে গ্যাসের মোলার আপেক্ষিক তাপ, Cp বলে।",
+            "pdf_page": 391,
+            "bbox_normalized": [
+              0.15441,
+              0.77983,
+              0.75979,
+              0.80948
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কেলভিন বৃদ্ধি করতে প্রয়োজনীয় তাপশক্তিকে স্থির আয়তনে গ্যাসের মোলার আপেক্ষিক তাপ, Cv বলে।",
+            "pdf_page": 391,
+            "bbox_normalized": [
+              0.15441,
+              0.83914,
+              0.82025,
+              0.86188
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোনো পদার্থের এক মোলের তাপমাত্রা এক কেলভিন বৃদ্ধি করতে প্রয়োজনীয় তাপকে কী বলে?- (ক) আপেক্ষিক তাপ (খ) মোলার আপেক্ষিক তাপ (গ) সুপ্ততাপ (ঘ) আপেক্ষিক সুপ্ততাপ ২।",
+            "pdf_page": 392,
+            "bbox_normalized": [
+              0.11765,
+              0.13712,
+              0.75407,
+              0.32526
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "চাপ স্থির রেখে এক মোল গ্যাসের তাপমাত্রা এক কেলভিন বৃদ্ধি করতে প্রয়োজনীয় তাপশক্তিকে স্থির চাপে গ্যাসের মোলার আপেক্ষিক তাপ, Cp বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.11765,
+              0.67374,
+              0.88807,
+              0.71605
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আয়তন স্থির রেখে কোনো গ্যাসের এক মোলের তাপমাত্রা এক কেলভিন বৃদ্ধি করতে প্রয়োজনীয় তাপশক্তিকে স্থির আয়তনে গ্যাসের মোলার আপেক্ষিক তাপ, Cv বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.11765,
+              0.86187,
+              0.88806,
+              0.90481
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো পদার্থের এক মোলের তাপমাত্রা এক কেলভিন বৃদ্ধি করতে প্রয়োজনীয় তাপকে ঐ পদার্থের মোলার আপেক্ষিক তাপ বা মোলার তাপীয় ক্ষমতা বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.11765,
+              0.39407,
+              0.88802,
+              0.47045
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "করতে প্রয়োজনীয় তাপশক্তিকে স্থির চাপে গ্যাসের মোলার আপেক্ষিক তাপ, Cp বলে।",
+            "pdf_page": 391,
+            "bbox_normalized": [
+              0.15441,
+              0.77983,
+              0.75979,
+              0.80948
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "চাপ স্থির রেখে এক মোল গ্যাসের তাপমাত্রা এক কেলভিন বৃদ্ধি করতে প্রয়োজনীয় তাপশক্তিকে স্থির চাপে গ্যাসের মোলার আপেক্ষিক তাপ, Cp বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.11765,
+              0.67374,
+              0.88807,
+              0.71605
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আয়তন স্থির রেখে কোনো গ্যাসের এক মোলের তাপমাত্রা এক কেলভিন বৃদ্ধি করতে প্রয়োজনীয় তাপশক্তিকে স্থির আয়তনে গ্যাসের মোলার আপেক্ষিক তাপ, Cv বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.11765,
+              0.86187,
+              0.88806,
+              0.90481
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো পদার্থের এক মোলের তাপমাত্রা এক কেলভিন বৃদ্ধি করতে প্রয়োজনীয় তাপকে ঐ পদার্থের মোলার আপেক্ষিক তাপ বা মোলার তাপীয় ক্ষমতা বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.11765,
+              0.39407,
+              0.88802,
+              0.47045
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "করতে প্রয়োজনীয় তাপশক্তিকে স্থির চাপে গ্যাসের মোলার আপেক্ষিক তাপ, Cp বলে।",
+            "pdf_page": 391,
+            "bbox_normalized": [
+              0.15441,
+              0.77983,
+              0.75979,
+              0.80948
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কেলভিন বৃদ্ধি করতে প্রয়োজনীয় তাপশক্তিকে স্থির আয়তনে গ্যাসের মোলার আপেক্ষিক তাপ, Cv বলে।",
+            "pdf_page": 391,
+            "bbox_normalized": [
+              0.15441,
+              0.83914,
+              0.82025,
+              0.86188
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোনো পদার্থের এক মোলের তাপমাত্রা এক কেলভিন বৃদ্ধি করতে প্রয়োজনীয় তাপকে কী বলে?- (ক) আপেক্ষিক তাপ (খ) মোলার আপেক্ষিক তাপ (গ) সুপ্ততাপ (ঘ) আপেক্ষিক সুপ্ততাপ ২।",
+            "pdf_page": 392,
+            "bbox_normalized": [
+              0.11765,
+              0.13712,
+              0.75407,
+              0.32526
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "Cp ও Cv শর্তভিন্ন পরিমাপ।",
+        "মেয়ারের সম্পর্ক (Mayer's Eq.): Cp - Cv = R; γ = Cp/Cv [J/(mol·K)]"
+      ],
+      "memory_cue": "Cp ও Cv শর্তভিন্ন পরিমাপ।\nমেয়ারের সম্পর্ক (Mayer's Eq.): Cp - Cv = R; γ = Cp/Cv [J/(mol·K)]",
+      "formula_ids": [
+        "mayer_relation"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Molar Specific Heats of a Gas",
+      "overview_en": "Defines Cv, Cp, their ratio γ = Cp/Cv, and Mayer's relation Cp - Cv = R.",
+      "key_elements": [
+        {
+          "label_bn": "মেয়ারের সম্পর্ক",
+          "label_en": "Mayer's Eq.",
+          "value": "Cp - Cv = R; γ = Cp/Cv",
+          "unit": "J/(mol·K)"
+        }
+      ]
+    },
+    {
+      "number": "10.4",
+      "title": "তাপগতিবিদ্যার দ্বিতীয় সূত্র",
+      "printed_page": 384,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 393,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12582,
+        0.10114,
+        0.26607,
+        0.12386
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_10_4",
+      "pdf_page_end": 397,
+      "overview": "দ্বিতীয় সূত্র স্বতঃস্ফূর্ত প্রক্রিয়ার দিক ও তাপ ইঞ্জিনের সীমা জানায়।",
+      "description_blocks": [
+        {
+          "text": "একটি মাত্র তাপাধার থেকে নেওয়া তাপ সম্পূর্ণ কাজে রূপান্তরকারী চক্রীয় ইঞ্জিন সম্ভব নয়। বিপরীতমুখী তাপ স্থানান্তরে বাইরের কাজ লাগতে পারে।",
+          "pdf_page": 393,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "তাপগতিবিদ্যার দ্বিতীয় সূত্র",
+          "term_en": "Second Law",
+          "definition_bn": "স্বতঃস্ফূর্তভাবে তাপ নিম্ন তাপমাত্রা থেকে উচ্চ তাপমাত্রায় যায় না; তাপের সম্পূর্ণ অংশ কাজে রূপান্তর অসম্ভব।",
+          "definition_en": "Heat cannot spontaneously flow from cold to hot, nor be 100% converted into work."
+        }
+      ],
+      "principles": [
+        {
+          "text": "শক্তি সংরক্ষণ একা প্রক্রিয়ার দিক নির্ধারণ করে না।",
+          "pdf_page": 393,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " তাপগতিবিদ্যার দ্বিতীয় সূত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 393
+        },
+        {
+          "text": " প্রত্যাগামী ও অপ্রত্যাগামী প্রক্রিয়ার মধ্যে ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 393
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_4_recall01",
+          "question": "প্রথম সূত্র মানলেই সব ইঞ্জিন সম্ভব?",
+          "answer": "না; দ্বিতীয় সূত্রও মানতে হয়।",
+          "source_pdf_page": 393,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0393.webp",
+      "source_pdf_pages": [
+        393,
+        395
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_10_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            397
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0396_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0397_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অর্থাৎ তাপশক্তির একটি বিশেষ গুণ হলো, অন্য সবরকম শক্তি খুব সহজেই স্বতঃস্ফূর্তভাবে তাপশক্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 393,
+            "bbox_normalized": [
+              0.11765,
+              0.33093,
+              0.88806,
+              0.53396
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন- ঝরনার পানি যখন প্রচন্ড বেগে নিচে পতিত হয় তখন আপনা থেকেই এটি তাপশক্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 393,
+            "bbox_normalized": [
+              0.11765,
+              0.33093,
+              0.88806,
+              0.53396
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং বলা যায়, \"তাপশক্তিকে অন্য কোনো শক্তিতে রূপান্তরের জন্য যন্ত্রের প্রয়োজন হয়।",
+            "pdf_page": 393,
+            "bbox_normalized": [
+              0.11765,
+              0.33093,
+              0.88806,
+              0.53396
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সে প্রক্রিয়াকে প্রত্যাবর্তী বা প্রত্যাগামী প্রক্রিয়া বলে।",
+            "pdf_page": 395,
+            "bbox_normalized": [
+              0.125,
+              0.54179,
+              0.87873,
+              0.58248
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্তরে তাপ ও কাজের ফলাফল সমান ও বিপরীত হয় না তাকে অপ্রত্যাবর্তী প্রক্রিয়া বলে।",
+            "pdf_page": 395,
+            "bbox_normalized": [
+              0.15441,
+              0.58308,
+              0.71202,
+              0.60076
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উচ্চ তাপমাত্রার কোনো বস্তুতে তাপের স্থানান্তর সম্ভব নয়।",
+            "pdf_page": 395,
+            "bbox_normalized": [
+              0.125,
+              0.45972,
+              0.87903,
+              0.49885
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অর্থাৎ তাপশক্তির একটি বিশেষ গুণ হলো, অন্য সবরকম শক্তি খুব সহজেই স্বতঃস্ফূর্তভাবে তাপশক্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 393,
+            "bbox_normalized": [
+              0.11765,
+              0.33093,
+              0.88806,
+              0.53396
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন- ঝরনার পানি যখন প্রচন্ড বেগে নিচে পতিত হয় তখন আপনা থেকেই এটি তাপশক্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 393,
+            "bbox_normalized": [
+              0.11765,
+              0.33093,
+              0.88806,
+              0.53396
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং বলা যায়, \"তাপশক্তিকে অন্য কোনো শক্তিতে রূপান্তরের জন্য যন্ত্রের প্রয়োজন হয়।",
+            "pdf_page": 393,
+            "bbox_normalized": [
+              0.11765,
+              0.33093,
+              0.88806,
+              0.53396
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সে প্রক্রিয়াকে প্রত্যাবর্তী বা প্রত্যাগামী প্রক্রিয়া বলে।",
+            "pdf_page": 395,
+            "bbox_normalized": [
+              0.125,
+              0.54179,
+              0.87873,
+              0.58248
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অর্থাৎ তাপশক্তির একটি বিশেষ গুণ হলো, অন্য সবরকম শক্তি খুব সহজেই স্বতঃস্ফূর্তভাবে তাপশক্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 393,
+            "bbox_normalized": [
+              0.11765,
+              0.33093,
+              0.88806,
+              0.53396
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সে প্রক্রিয়াকে প্রত্যাবর্তী বা প্রত্যাগামী প্রক্রিয়া বলে।",
+            "pdf_page": 395,
+            "bbox_normalized": [
+              0.125,
+              0.54179,
+              0.87873,
+              0.58248
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্তরে তাপ ও কাজের ফলাফল সমান ও বিপরীত হয় না তাকে অপ্রত্যাবর্তী প্রক্রিয়া বলে।",
+            "pdf_page": 395,
+            "bbox_normalized": [
+              0.15441,
+              0.58308,
+              0.71202,
+              0.60076
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শক্তি সংরক্ষণ একা প্রক্রিয়ার দিক নির্ধারণ করে না।",
+        "২য় সূত্র (2nd Law): η < 100% always [Irreversibility]"
+      ],
+      "memory_cue": "শক্তি সংরক্ষণ একা প্রক্রিয়ার দিক নির্ধারণ করে না।\n২য় সূত্র (2nd Law): η < 100% always [Irreversibility]",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Second Law of Thermodynamics",
+      "overview_en": "Kelvin-Planck and Clausius statements set directionality of heat flow and prohibit 100% efficient heat engines.",
+      "key_elements": [
+        {
+          "label_bn": "২য় সূত্র",
+          "label_en": "2nd Law",
+          "value": "η < 100% always",
+          "unit": "Irreversibility"
+        }
+      ]
+    },
+    {
+      "number": "10.5",
+      "title": "কার্নোর ইঞ্জিন, কার্নোর চক্র",
+      "printed_page": 388,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 397,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12663,
+        0.10303,
+        0.26707,
+        0.12576
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_10_5",
+      "pdf_page_end": 401,
+      "overview": "কার্নো চক্র দুটি সমতাপী ও দুটি রুদ্ধতাপীয় প্রত্যাবর্তী ধাপের আদর্শ চক্র।",
+      "description_blocks": [
+        {
+          "text": "একই দুই তাপাধারে এর দক্ষতা সর্বোচ্চ সীমা দেয়। Tc ও Th কেলভিনে বসাতে হয়।",
+          "pdf_page": 397,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "কার্নোর ইঞ্জিন, কার্নোর চক্র",
+          "term_en": "Carnot Cycle",
+          "definition_bn": "দুটি সমোষ্ণ ও দুটি রুদ্ধতাপীয় প্রক্রিয়ার সমন্বয়ে গঠিত আদর্শ প্রত্যাগামী চক্রকে কার্নো চক্র বলে।",
+          "definition_en": "Ideal reversible cycle of two isothermal and two adiabatic processes."
+        }
+      ],
+      "principles": [
+        {
+          "text": "বাস্তব ইঞ্জিন আদর্শ সীমার নিচে থাকে।",
+          "pdf_page": 397,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " তাপীয় ইঞ্জিনের মূলনীতি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 397
+        },
+        {
+          "text": " কার্নোর ইঞ্জিন বর্ণনা করতে পারবেন।",
+          "pdf_page": 397
+        },
+        {
+          "text": " কার্নো চক্রের মূলনীতি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 397
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_5_recall01",
+          "question": "কার্নো দক্ষতা কী?",
+          "answer": "১−Tc/Th।",
+          "source_pdf_page": 397,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0397.webp",
+      "source_pdf_pages": [
+        397,
+        398,
+        400
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_10_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            397,
+            398,
+            399
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0397_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0400_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0401_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0401_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এ যন্ত্র বা যান্ত্রিক ব্যবস্থাকে তাপীয় ইঞ্জিন বা তাপ ইঞ্জিন বলে।",
+            "pdf_page": 397,
+            "bbox_normalized": [
+              0.11765,
+              0.29836,
+              0.88803,
+              0.79533
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা: যে যন্ত্র দ্বারা তাপশক্তিকে যান্ত্রিক শক্তিতে রূপান্তর করা যায় তাকে তাপীয় ইঞ্জিন বলে।",
+            "pdf_page": 397,
+            "bbox_normalized": [
+              0.11765,
+              0.29836,
+              0.88803,
+              0.79533
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা: তাপশক্তিকে যান্ত্রিক শক্তিতে রূপান্তরিত করার জন্য সাদী কার্নো সকল দোষ-ত্রুটি মুক্ত যে আদর্শ যন্ত্রের পরিকল্পনা করেন তাকে কার্নো ইঞ্জিন বলে।",
+            "pdf_page": 398,
+            "bbox_normalized": [
+              0.11765,
+              0.13523,
+              0.88803,
+              0.24823
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাপ ইঞ্জিন: তাপশক্তিকে কাজে পরিণত করার জন্য একটি যন্ত্রের বা যান্ত্রিক ব্যবস্থার প্রয়োজন হয়।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.125,
+              0.45152,
+              0.87904,
+              0.46854
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কার্নো চক্রে প্রত্যাগামী প্রক্রিয়ার মাধ্যমে কার্যনির্বাহী বস্তু উৎস থেকে তাপ গ্রহণ করে একটি নির্দিষ্ট চাপ, আয়তন ও তাপমাত্রা হতে আরম্ভ করে একটি সমোষ্ণ প্রসারণ ও একটি রুদ্ধতাপীয় প্রসারণ এবং একটি সমোষ্ণ সঙ্কোচন ও একটি রুদ্ধতাপীয় সঙ্কোচনের মাধ্যমে তাপের কিছু অংশ কাজে রূপান্তরিত করে এবং বাকি অংশ তাপ গ্রাহকে বর্জন করে আদি অবস্থায় ফিরে আসে।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.15441,
+              0.51275,
+              0.87907,
+              0.60707
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে বিশেষ প্রক্রিয়ায় কাজ করলে একটি কার্ণো ইঞ্জিন অবিরাম শক্তি সরবরাহ করতে পারে তাকে কী বলে?",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.11765,
+              0.72235,
+              0.80799,
+              0.7779
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এ যন্ত্র বা যান্ত্রিক ব্যবস্থাকে তাপীয় ইঞ্জিন বা তাপ ইঞ্জিন বলে।",
+            "pdf_page": 397,
+            "bbox_normalized": [
+              0.11765,
+              0.29836,
+              0.88803,
+              0.79533
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা: যে যন্ত্র দ্বারা তাপশক্তিকে যান্ত্রিক শক্তিতে রূপান্তর করা যায় তাকে তাপীয় ইঞ্জিন বলে।",
+            "pdf_page": 397,
+            "bbox_normalized": [
+              0.11765,
+              0.29836,
+              0.88803,
+              0.79533
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা: তাপশক্তিকে যান্ত্রিক শক্তিতে রূপান্তরিত করার জন্য সাদী কার্নো সকল দোষ-ত্রুটি মুক্ত যে আদর্শ যন্ত্রের পরিকল্পনা করেন তাকে কার্নো ইঞ্জিন বলে।",
+            "pdf_page": 398,
+            "bbox_normalized": [
+              0.11765,
+              0.13523,
+              0.88803,
+              0.24823
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাপ ইঞ্জিন: তাপশক্তিকে কাজে পরিণত করার জন্য একটি যন্ত্রের বা যান্ত্রিক ব্যবস্থার প্রয়োজন হয়।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.125,
+              0.45152,
+              0.87904,
+              0.46854
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এ যন্ত্র বা যান্ত্রিক ব্যবস্থাকে তাপীয় ইঞ্জিন বা তাপ ইঞ্জিন বলে।",
+            "pdf_page": 397,
+            "bbox_normalized": [
+              0.11765,
+              0.29836,
+              0.88803,
+              0.79533
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা: যে যন্ত্র দ্বারা তাপশক্তিকে যান্ত্রিক শক্তিতে রূপান্তর করা যায় তাকে তাপীয় ইঞ্জিন বলে।",
+            "pdf_page": 397,
+            "bbox_normalized": [
+              0.11765,
+              0.29836,
+              0.88803,
+              0.79533
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা: তাপশক্তিকে যান্ত্রিক শক্তিতে রূপান্তরিত করার জন্য সাদী কার্নো সকল দোষ-ত্রুটি মুক্ত যে আদর্শ যন্ত্রের পরিকল্পনা করেন তাকে কার্নো ইঞ্জিন বলে।",
+            "pdf_page": 398,
+            "bbox_normalized": [
+              0.11765,
+              0.13523,
+              0.88803,
+              0.24823
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে বিশেষ প্রক্রিয়ায় কাজ করলে একটি কার্ণো ইঞ্জিন অবিরাম শক্তি সরবরাহ করতে পারে তাকে কী বলে?",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.11765,
+              0.72235,
+              0.80799,
+              0.7779
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বাস্তব ইঞ্জিন আদর্শ সীমার নিচে থাকে।",
+        "কার্নো দক্ষতা (Carnot Eff.): η = 1 - T₂/T₁ = 1 - Q₂/Q₁ [T in Kelvin]"
+      ],
+      "memory_cue": "বাস্তব ইঞ্জিন আদর্শ সীমার নিচে থাকে।\nকার্নো দক্ষতা (Carnot Eff.): η = 1 - T₂/T₁ = 1 - Q₂/Q₁ [T in Kelvin]",
+      "formula_ids": [
+        "carnot"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Carnot Engine & Carnot Cycle",
+      "overview_en": "Ideal reversible engine operating between T₁ and T₂ via two isothermal and two adiabatic stages.",
+      "key_elements": [
+        {
+          "label_bn": "কার্নো দক্ষতা",
+          "label_en": "Carnot Eff.",
+          "value": "η = 1 - T₂/T₁ = 1 - Q₂/Q₁",
+          "unit": "T in Kelvin"
+        }
+      ]
+    },
+    {
+      "number": "10.6",
+      "title": "ইঞ্জিনের দক্ষতা, এনট্রপি, বিসৃঙ্খলা",
+      "printed_page": 392,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 401,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12663,
+        0.10303,
+        0.26625,
+        0.12576
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_10_6",
+      "pdf_page_end": 409,
+      "overview": "এনট্রপি অবস্থার একটি তাপগতীয় রাশি, যা শক্তিবণ্টন ও প্রক্রিয়ার দিকের সঙ্গে যুক্ত।",
+      "description_blocks": [
+        {
+          "text": "প্রত্যাবর্তী পথে dS=δQrev/T। বিচ্ছিন্ন ব্যবস্থায় মোট এনট্রপি কমে না; একে শুধু দৃশ্যমান অগোছালোভাব বলা অসম্পূর্ণ।",
+          "pdf_page": 401,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "ইঞ্জিনের দক্ষতা, এনট্রপি, বিসৃঙ্খলা",
+          "term_en": "Entropy",
+          "definition_bn": "তাপগতীয় প্রক্রিয়ায় তাপ ও পরম তাপমাত্রার অনুপাত দ্বারা নির্ধারিত বিশৃঙ্খলার পরিমাপকে এনট্রপি বলে।",
+          "definition_en": "Measure of disorder; zero change in reversible cycles, increases in irreversible processes."
+        }
+      ],
+      "principles": [
+        {
+          "text": "প্রত্যাবর্তীতে মোট ΔS=০; অপ্রত্যাবর্তীতে বৃদ্ধি।",
+          "pdf_page": 401,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " ইঞ্জিনের দক্ষতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 401
+        },
+        {
+          "text": " এনট্রপি ও বিশৃঙ্খলা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 401
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_6_recall01",
+          "question": "এনট্রপির SI একক কী?",
+          "answer": "J K⁻¹।",
+          "source_pdf_page": 401,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0401.webp",
+      "source_pdf_pages": [
+        401,
+        402
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0401_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0401_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0402_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0402_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0403_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0403_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0403_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0404_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0404_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0404_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0404_04",
+        "hsc_bou_physics_paper_1_bn_eq_p0405_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0408_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0409_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0409_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সংজ্ঞা: কোনো তাপ ইঞ্জিন দ্বারা কাজে রূপান্তরিত তাপশক্তির পরিমাণ এবং ইঞ্জিন দ্বারা শোষিত মোট তাপশক্তির পরিমাণের অনুপাতকে ইঞ্জিনের দক্ষতা বলে।",
+            "pdf_page": 401,
+            "bbox_normalized": [
+              0.11765,
+              0.27247,
+              0.88807,
+              0.39785
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার যেকোনো দুইটি নির্দিষ্ট তাপমাত্রার মধ্যে কার্যরত সকল প্রত্যাবর্তী ইঞ্জিনের দক্ষতা সমান হয়।",
+            "pdf_page": 402,
+            "bbox_normalized": [
+              0.11765,
+              0.16048,
+              0.88806,
+              0.2154
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে কোনো বস্তু যদি তাপ গ্রহণ বা বর্জন করে, তাহলে বস্তুর এনট্রপির পরিবর্তন হয়।",
+            "pdf_page": 402,
+            "bbox_normalized": [
+              0.11765,
+              0.2274,
+              0.88806,
+              0.7318
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বস্তুর তাপমাত্রার সাপেক্ষে গৃহীত বা বর্জিত তাপ পরিবর্তনের হার দ্বারা এনট্রপির পরিবর্তন পরিমাপ করা হয়।",
+            "pdf_page": 402,
+            "bbox_normalized": [
+              0.11765,
+              0.2274,
+              0.88806,
+              0.7318
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রুদ্ধতাপীয় প্রক্রিয়ায় বস্তুর যে তাপীয় ধর্ম স্থির থাকে, তাকে এনট্রপি বলে।",
+            "pdf_page": 402,
+            "bbox_normalized": [
+              0.11765,
+              0.85745,
+              0.88804,
+              0.89375
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অন্যভাবে বলা হয়, এনট্রপি হলো বস্তুর এমন একটি ভৌত ধর্ম যা রুদ্ধতাপীয় প্রক্রিয়ায় স্থির থাকে।",
+            "pdf_page": 402,
+            "bbox_normalized": [
+              0.11765,
+              0.85745,
+              0.88804,
+              0.89375
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সংজ্ঞা: কোনো তাপ ইঞ্জিন দ্বারা কাজে রূপান্তরিত তাপশক্তির পরিমাণ এবং ইঞ্জিন দ্বারা শোষিত মোট তাপশক্তির পরিমাণের অনুপাতকে ইঞ্জিনের দক্ষতা বলে।",
+            "pdf_page": 401,
+            "bbox_normalized": [
+              0.11765,
+              0.27247,
+              0.88807,
+              0.39785
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার যেকোনো দুইটি নির্দিষ্ট তাপমাত্রার মধ্যে কার্যরত সকল প্রত্যাবর্তী ইঞ্জিনের দক্ষতা সমান হয়।",
+            "pdf_page": 402,
+            "bbox_normalized": [
+              0.11765,
+              0.16048,
+              0.88806,
+              0.2154
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে কোনো বস্তু যদি তাপ গ্রহণ বা বর্জন করে, তাহলে বস্তুর এনট্রপির পরিবর্তন হয়।",
+            "pdf_page": 402,
+            "bbox_normalized": [
+              0.11765,
+              0.2274,
+              0.88806,
+              0.7318
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বস্তুর তাপমাত্রার সাপেক্ষে গৃহীত বা বর্জিত তাপ পরিবর্তনের হার দ্বারা এনট্রপির পরিবর্তন পরিমাপ করা হয়।",
+            "pdf_page": 402,
+            "bbox_normalized": [
+              0.11765,
+              0.2274,
+              0.88806,
+              0.7318
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সংজ্ঞা: কোনো তাপ ইঞ্জিন দ্বারা কাজে রূপান্তরিত তাপশক্তির পরিমাণ এবং ইঞ্জিন দ্বারা শোষিত মোট তাপশক্তির পরিমাণের অনুপাতকে ইঞ্জিনের দক্ষতা বলে।",
+            "pdf_page": 401,
+            "bbox_normalized": [
+              0.11765,
+              0.27247,
+              0.88807,
+              0.39785
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রুদ্ধতাপীয় প্রক্রিয়ায় বস্তুর যে তাপীয় ধর্ম স্থির থাকে, তাকে এনট্রপি বলে।",
+            "pdf_page": 402,
+            "bbox_normalized": [
+              0.11765,
+              0.85745,
+              0.88804,
+              0.89375
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অন্যভাবে বলা হয়, এনট্রপি হলো বস্তুর এমন একটি ভৌত ধর্ম যা রুদ্ধতাপীয় প্রক্রিয়ায় স্থির থাকে।",
+            "pdf_page": 402,
+            "bbox_normalized": [
+              0.11765,
+              0.85745,
+              0.88804,
+              0.89375
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রত্যাবর্তীতে মোট ΔS=০; অপ্রত্যাবর্তীতে বৃদ্ধি।",
+        "এনট্রপি (Entropy): ΔS = Q/T (isothermal) [J/K]"
+      ],
+      "memory_cue": "প্রত্যাবর্তীতে মোট ΔS=০; অপ্রত্যাবর্তীতে বৃদ্ধি।\nএনট্রপি (Entropy): ΔS = Q/T (isothermal) [J/K]",
+      "formula_ids": [
+        "entropy_change",
+        "carnot"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Engine Efficiency, Entropy & Disorder",
+      "overview_en": "Entropy ΔS = ∫dQ/T measures molecular disorder; ΔS = 0 for reversible, ΔS > 0 for irreversible processes.",
+      "key_elements": [
+        {
+          "label_bn": "এনট্রপি",
+          "label_en": "Entropy",
+          "value": "ΔS = Q/T (isothermal)",
+          "unit": "J/K"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2371 @@
+{
+  "chapter_id": "ssc_physics_bn_2026_ch03",
+  "number": "3",
+  "title": "বল",
+  "pdf_page_start": 67,
+  "pdf_page_end": 102,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_physics_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_3_1",
+      "chapter_id": "ssc_physics_bn_2026_ch03",
+      "number": "3.1",
+      "title": "জড়তা ও বল: নিউটনের প্রথম গতিসূত্র",
+      "pdf_page_start": 69,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10276,
+        0.10737,
+        0.71655,
+        0.14
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 72,
+      "ocr_title": "জড়তা এবং বলের ধারণা: নিউটনের প্রথম গতি সূত্র",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "বাহ্যিক লব্ধি বল শূন্য হলে বস্তু স্থির বা সরলরেখায় সমবেগে থাকে।",
+      "description_blocks": [
+        {
+          "text": "অবস্থা বদলাতে বাধা দেওয়ার প্রবণতা জড়তা; ভর তার পরিমাপক। দৈনন্দিন চলনে ঘর্ষণ থাকায় গতি বজায় রাখতেও বাহ্যিক বল লাগতে দেখা যায়।",
+          "pdf_page": 69,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "লব্ধি বল শূন্য মানে বেগ অপরিবর্তিত।",
+          "pdf_page": 69,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "হলে দিক পরিবর্তন করতে পারবে না, সরলরেখায় সমদ্রুতিতে যেতে হবে |)",
+          "pdf_page": 69
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_1_recall01",
+          "question": "প্রথম সূত্র কোন কাঠামোয় প্রযোজ্য?",
+          "answer": "জড় প্রসঙ্গ কাঠামোয়।",
+          "source_pdf_page": 69,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0069.webp",
+      "source_pdf_pages": [
+        69,
+        70,
+        71,
+        72
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_3_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            71
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমাদের দৈনন্দিন জীবনের অভিজ্ঞতা থেকে মনে হয় যে কোনো কিছুকে সমবেগে চালিয়ে নিতে হলে ক্রমাগত সেটাতে বল প্রয়োগ করে যেতে হয়।",
+            "pdf_page": 69,
+            "bbox_normalized": [
+              0.09724,
+              0.46211,
+              0.9,
+              0.71895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঘর্ষণ, বাতাসের বাধা, এ ধরনের বল বেগের বিপরীত দিকে কাজ করে বলে চলমান একটি বস্তু থেমে যায়।",
+            "pdf_page": 69,
+            "bbox_normalized": [
+              0.09724,
+              0.46211,
+              0.9,
+              0.71895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বল প্রয়োগ না করা পর্যন্ত স্থির বস্তু যে স্থির থাকতে চায় কিংবা গতিশীল বস্তু যে গতিশীল থাকতে চায়, বস্তুর এই বৈশিষ্ট্যটাই হচ্ছে জড়তা ।",
+            "pdf_page": 69,
+            "bbox_normalized": [
+              0.09793,
+              0.77737,
+              0.89931,
+              0.85211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা নিশ্চয়ই এটা লক্ষ্য করেছ যে সমান পরিমাণ বল দুটি বস্তুর উপর প্রয়োগ করা হলে যার ভর বেশি সেটি কম বিচ্যুত হয়; কিন্তু যার ভর কম সেটি বেশ বিচ্যুত হয়।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.09862,
+              0.56737,
+              0.89655,
+              0.63421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "£ থেকে t, সময়ে অবস্থানের পরিবর্তন হচ্ছে কিন্তু যেহেতু সমহারে পরিবর্তন (রেখাটি যেহেতু সরলরেখা) হচ্ছে তার অর্থ সমবেগ।",
+            "pdf_page": 71,
+            "bbox_normalized": [
+              0.09448,
+              0.40421,
+              0.89655,
+              0.60158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউটনের প্রথম সুত্রে প্রথমবার “বল\" শব্দটা ব্যবহার করা হয়েছে কিন্তু মজার ব্যাপার হচ্ছে বল বলতে আমরা কী বুঝি, সেটা এখনো বলা হয়নি ।",
+            "pdf_page": 72,
+            "bbox_normalized": [
+              0.09862,
+              0.14263,
+              0.89931,
+              0.19316
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমাদের দৈনন্দিন জীবনের অভিজ্ঞতা থেকে মনে হয় যে কোনো কিছুকে সমবেগে চালিয়ে নিতে হলে ক্রমাগত সেটাতে বল প্রয়োগ করে যেতে হয়।",
+            "pdf_page": 69,
+            "bbox_normalized": [
+              0.09724,
+              0.46211,
+              0.9,
+              0.71895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঘর্ষণ, বাতাসের বাধা, এ ধরনের বল বেগের বিপরীত দিকে কাজ করে বলে চলমান একটি বস্তু থেমে যায়।",
+            "pdf_page": 69,
+            "bbox_normalized": [
+              0.09724,
+              0.46211,
+              0.9,
+              0.71895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বল প্রয়োগ না করা পর্যন্ত স্থির বস্তু যে স্থির থাকতে চায় কিংবা গতিশীল বস্তু যে গতিশীল থাকতে চায়, বস্তুর এই বৈশিষ্ট্যটাই হচ্ছে জড়তা ।",
+            "pdf_page": 69,
+            "bbox_normalized": [
+              0.09793,
+              0.77737,
+              0.89931,
+              0.85211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা নিশ্চয়ই এটা লক্ষ্য করেছ যে সমান পরিমাণ বল দুটি বস্তুর উপর প্রয়োগ করা হলে যার ভর বেশি সেটি কম বিচ্যুত হয়; কিন্তু যার ভর কম সেটি বেশ বিচ্যুত হয়।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.09862,
+              0.56737,
+              0.89655,
+              0.63421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ঘর্ষণ, বাতাসের বাধা, এ ধরনের বল বেগের বিপরীত দিকে কাজ করে বলে চলমান একটি বস্তু থেমে যায়।",
+            "pdf_page": 69,
+            "bbox_normalized": [
+              0.09724,
+              0.46211,
+              0.9,
+              0.71895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বল প্রয়োগ না করা পর্যন্ত স্থির বস্তু যে স্থির থাকতে চায় কিংবা গতিশীল বস্তু যে গতিশীল থাকতে চায়, বস্তুর এই বৈশিষ্ট্যটাই হচ্ছে জড়তা ।",
+            "pdf_page": 69,
+            "bbox_normalized": [
+              0.09793,
+              0.77737,
+              0.89931,
+              0.85211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "£ থেকে t, সময়ে অবস্থানের পরিবর্তন হচ্ছে কিন্তু যেহেতু সমহারে পরিবর্তন (রেখাটি যেহেতু সরলরেখা) হচ্ছে তার অর্থ সমবেগ।",
+            "pdf_page": 71,
+            "bbox_normalized": [
+              0.09448,
+              0.40421,
+              0.89655,
+              0.60158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউটনের প্রথম সুত্রে প্রথমবার “বল\" শব্দটা ব্যবহার করা হয়েছে কিন্তু মজার ব্যাপার হচ্ছে বল বলতে আমরা কী বুঝি, সেটা এখনো বলা হয়নি ।",
+            "pdf_page": 72,
+            "bbox_normalized": [
+              0.09862,
+              0.14263,
+              0.89931,
+              0.19316
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "লব্ধি বল শূন্য মানে বেগ অপরিবর্তিত।"
+      ],
+      "memory_cue": "লব্ধি বল শূন্য মানে বেগ অপরিবর্তিত।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_3_2",
+      "chapter_id": "ssc_physics_bn_2026_ch03",
+      "number": "3.2",
+      "title": "মৌলিক বলের প্রকৃতি",
+      "pdf_page_start": 72,
+      "heading_line": 13,
+      "heading_bbox": [
+        0.10138,
+        0.52947,
+        0.78966,
+        0.55421
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Nature of Fundamental Forces",
+      "pdf_page_end": 74,
+      "ocr_title": "মৌলিক বলের প্রকৃতি",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "চার মৌলিক পারস্পরিক ক্রিয়া হলো মহাকর্ষ, তড়িৎচৌম্বক, সবল ও দুর্বল ক্রিয়া।",
+      "description_blocks": [
+        {
+          "text": "দৈনন্দিন স্পর্শবল ও ঘর্ষণের পেছনে প্রধানত তড়িৎচৌম্বক ক্রিয়া কাজ করে। নিউক্লিয়াসে সবল ও কিছু ক্ষয়ে দুর্বল ক্রিয়া গুরুত্বপূর্ণ।",
+          "pdf_page": 72,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "চার মৌলিক ক্রিয়া থেকে বহু পরিচিত বলের ব্যাখ্যা।",
+          "pdf_page": 72,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "একটা বিশাল তালিকা তৈরি করতে পারবে।",
+          "pdf_page": 72
+        },
+        {
+          "text": "তোমরা অনুমান করতে পারবে । যখন একটা চিরুনি দিয়ে চুল আঁচড়ে একটা কাগজকে আকর্ষণ",
+          "pdf_page": 73
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_2_recall01",
+          "question": "মহাকর্ষ প্রধানত কোন বৈশিষ্ট্যের সঙ্গে যুক্ত?",
+          "answer": "ভর-শক্তির উপস্থিতির সঙ্গে।",
+          "source_pdf_page": 72,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0072.webp",
+      "source_pdf_pages": [
+        72,
+        73
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সেগুলো হচ্ছে: মহাকর্ষ বল, তড়িৎ চৌম্বক বা বিদ্যুৎ চৌন্বকীয় বল, দুর্বল ATS বল ও সবল OR বল।",
+            "pdf_page": 72,
+            "bbox_normalized": [
+              0.09724,
+              0.76842,
+              0.90207,
+              0.87158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবীতে কত ধরনের বল আছে জিজ্ঞেস করা হলে তোমরা নিশ্চয়ই বলবে অনেক ধরনের | কোনো কিছুকে যদি ধাক্কা দিই সেটা একটা বল।",
+            "pdf_page": 72,
+            "bbox_normalized": [
+              0.09655,
+              0.58263,
+              0.90414,
+              0.73368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে টানের কারণে ট্রাক বোঝা টেনে নিয়ে যায়, সেটা একটা বল।",
+            "pdf_page": 72,
+            "bbox_normalized": [
+              0.09655,
+              0.58263,
+              0.90414,
+              0.73368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ওপরে যে তালিকা দেওয়া হয়েছে সেগুলোকে বিশ্লেষণ করা হলে দেখা যাবে, এগুলো ঘুরে ফিরে এই চার রকমের বাইরে কোনোটা নয়।",
+            "pdf_page": 72,
+            "bbox_normalized": [
+              0.09724,
+              0.76842,
+              0.90207,
+              0.87158
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এটাকে দুর্বল বলা হয় কারণ এটা তড়িৎ চৌম্বক বল থেকে দুর্বল (প্রায় ট্রিলিয়ন গুণ) কিন্তু মোটেও মহাকর্ষ বলের মতো এত দুর্বল নয়।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.09931,
+              0.74579,
+              0.9,
+              0.84789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মহাবিশ্বের সকল বস্তু তাদের ভরের কারণে একে অপরকে যে বল দিয়ে আকর্ষণ করে, সেটাই পৃথিবী ঘোরে, কিংবা পৃথিবীকে ঘিরে চাঁদ ঘোরে।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.09862,
+              0.15684,
+              0.89862,
+              0.28105
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সেগুলো হচ্ছে: মহাকর্ষ বল, তড়িৎ চৌম্বক বা বিদ্যুৎ চৌন্বকীয় বল, দুর্বল ATS বল ও সবল OR বল।",
+            "pdf_page": 72,
+            "bbox_normalized": [
+              0.09724,
+              0.76842,
+              0.90207,
+              0.87158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবীতে কত ধরনের বল আছে জিজ্ঞেস করা হলে তোমরা নিশ্চয়ই বলবে অনেক ধরনের | কোনো কিছুকে যদি ধাক্কা দিই সেটা একটা বল।",
+            "pdf_page": 72,
+            "bbox_normalized": [
+              0.09655,
+              0.58263,
+              0.90414,
+              0.73368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে টানের কারণে ট্রাক বোঝা টেনে নিয়ে যায়, সেটা একটা বল।",
+            "pdf_page": 72,
+            "bbox_normalized": [
+              0.09655,
+              0.58263,
+              0.90414,
+              0.73368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ওপরে যে তালিকা দেওয়া হয়েছে সেগুলোকে বিশ্লেষণ করা হলে দেখা যাবে, এগুলো ঘুরে ফিরে এই চার রকমের বাইরে কোনোটা নয়।",
+            "pdf_page": 72,
+            "bbox_normalized": [
+              0.09724,
+              0.76842,
+              0.90207,
+              0.87158
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সেগুলো হচ্ছে: মহাকর্ষ বল, তড়িৎ চৌম্বক বা বিদ্যুৎ চৌন্বকীয় বল, দুর্বল ATS বল ও সবল OR বল।",
+            "pdf_page": 72,
+            "bbox_normalized": [
+              0.09724,
+              0.76842,
+              0.90207,
+              0.87158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এটাকে দুর্বল বলা হয় কারণ এটা তড়িৎ চৌম্বক বল থেকে দুর্বল (প্রায় ট্রিলিয়ন গুণ) কিন্তু মোটেও মহাকর্ষ বলের মতো এত দুর্বল নয়।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.09931,
+              0.74579,
+              0.9,
+              0.84789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "চার মৌলিক ক্রিয়া থেকে বহু পরিচিত বলের ব্যাখ্যা।"
+      ],
+      "memory_cue": "চার মৌলিক ক্রিয়া থেকে বহু পরিচিত বলের ব্যাখ্যা।",
+      "formula_ids": [
+        "gravity"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_3_3",
+      "chapter_id": "ssc_physics_bn_2026_ch03",
+      "number": "3.3",
+      "title": "বলের সাম্যাবস্থা ও অসাম্যাবস্থা",
+      "pdf_page_start": 74,
+      "heading_line": 0,
+      "heading_bbox": [
+        0.10276,
+        0.70789,
+        0.58,
+        0.73579
+      ],
+      "boundary_status": "editorial_source_page_anchor",
+      "english_title": "Weak Nuclear Force",
+      "pdf_page_end": 76,
+      "ocr_title": "দুর্বল নিউক্লীয় বল",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "লব্ধি বল শূন্য হলে কণার সাম্যাবস্থা, অশূন্য হলে ত্বরণ হয়।",
+      "description_blocks": [
+        {
+          "text": "বিপরীতমুখী সমান বল একই বস্তুর ওপর পড়লে লব্ধি শূন্য হতে পারে। সাম্যাবস্থা মানেই স্থির থাকা নয়; সরল সমবেগেও সাম্য থাকতে পারে।",
+          "pdf_page": 74,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সাম্য → ত্বরণ শূন্য, বেগ সব সময় শূন্য নয়।",
+          "pdf_page": 74,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "সোজা করতে পারবে না, কারণ তাহলে বইয়ের ওজনের বলটিকে fafa করা যাবে না।",
+          "pdf_page": 75
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_3_recall01",
+          "question": "সমবেগে চলা বস্তু কি সাম্যাবস্থায় থাকতে পারে?",
+          "answer": "হ্যাঁ।",
+          "source_pdf_page": 74,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0074.webp",
+      "source_pdf_pages": [
+        74,
+        75
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_3_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            75
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0076_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তাই বড় নিউক্লিয়াসকে ভেঙে কিংবা ছোট নিউক্লিয়াসকে জোড়া দিয়ে এই বলের কারণে অনেক শন্তি তৈরি করা সম্ভব।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.09586,
+              0.13684,
+              0.90483,
+              0.29368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই অসাম্য বলের কারণে বস্তুটি মাধ্যাকর্ষণজনিত ত্বরণে নিচের দিকে পড়তে শুরু করবে।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.09724,
+              0.81789,
+              0.89862,
+              0.91316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রচণ্ড বলে আটকে থাকার কারণে এর মাঝে অনেক শন্তি জমা থাকে ।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.09586,
+              0.13684,
+              0.90483,
+              0.29368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(কাজেই তুমি ইচ্ছে করলে বলতে পার বল তিন ধরনের: মহাকর্ষ, ইলেকট্রো উইক (Electro-weak) এবং নিউক্লিয়ার বল।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.09448,
+              0.33053,
+              0.90276,
+              0.48579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তুটি ছেড়ে দেওয়া মাত্র এই লব্ধি বলটি বস্তুটির চিত ৩.০২: প্রথম ছবিতে বলের একটি সাম্যাবস্থা আছে।",
+            "pdf_page": 75,
+            "bbox_normalized": [
+              0.09931,
+              0.26895,
+              0.88414,
+              0.42053
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বইটি যেহেতু স্থির অব্সথায় আছে তাই এখানে বইটির ওজন W এবং দড়ির দুই প্রান্তের দুটি টান T, এবং T, মিলে বলের লব্ধি শূন্য হয়েছে।",
+            "pdf_page": 75,
+            "bbox_normalized": [
+              0.09931,
+              0.43263,
+              0.89931,
+              0.53421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তাই বড় নিউক্লিয়াসকে ভেঙে কিংবা ছোট নিউক্লিয়াসকে জোড়া দিয়ে এই বলের কারণে অনেক শন্তি তৈরি করা সম্ভব।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.09586,
+              0.13684,
+              0.90483,
+              0.29368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই অসাম্য বলের কারণে বস্তুটি মাধ্যাকর্ষণজনিত ত্বরণে নিচের দিকে পড়তে শুরু করবে।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.09724,
+              0.81789,
+              0.89862,
+              0.91316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রচণ্ড বলে আটকে থাকার কারণে এর মাঝে অনেক শন্তি জমা থাকে ।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.09586,
+              0.13684,
+              0.90483,
+              0.29368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(কাজেই তুমি ইচ্ছে করলে বলতে পার বল তিন ধরনের: মহাকর্ষ, ইলেকট্রো উইক (Electro-weak) এবং নিউক্লিয়ার বল।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.09448,
+              0.33053,
+              0.90276,
+              0.48579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তাই বড় নিউক্লিয়াসকে ভেঙে কিংবা ছোট নিউক্লিয়াসকে জোড়া দিয়ে এই বলের কারণে অনেক শন্তি তৈরি করা সম্ভব।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.09586,
+              0.13684,
+              0.90483,
+              0.29368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই অসাম্য বলের কারণে বস্তুটি মাধ্যাকর্ষণজনিত ত্বরণে নিচের দিকে পড়তে শুরু করবে।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.09724,
+              0.81789,
+              0.89862,
+              0.91316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রচণ্ড বলে আটকে থাকার কারণে এর মাঝে অনেক শন্তি জমা থাকে ।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.09586,
+              0.13684,
+              0.90483,
+              0.29368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(কাজেই তুমি ইচ্ছে করলে বলতে পার বল তিন ধরনের: মহাকর্ষ, ইলেকট্রো উইক (Electro-weak) এবং নিউক্লিয়ার বল।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.09448,
+              0.33053,
+              0.90276,
+              0.48579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তুটি ছেড়ে দেওয়া মাত্র এই লব্ধি বলটি বস্তুটির চিত ৩.০২: প্রথম ছবিতে বলের একটি সাম্যাবস্থা আছে।",
+            "pdf_page": 75,
+            "bbox_normalized": [
+              0.09931,
+              0.26895,
+              0.88414,
+              0.42053
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বইটি যেহেতু স্থির অব্সথায় আছে তাই এখানে বইটির ওজন W এবং দড়ির দুই প্রান্তের দুটি টান T, এবং T, মিলে বলের লব্ধি শূন্য হয়েছে।",
+            "pdf_page": 75,
+            "bbox_normalized": [
+              0.09931,
+              0.43263,
+              0.89931,
+              0.53421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সাম্য → ত্বরণ শূন্য, বেগ সব সময় শূন্য নয়।"
+      ],
+      "memory_cue": "সাম্য → ত্বরণ শূন্য, বেগ সব সময় শূন্য নয়।",
+      "formula_ids": [
+        "newton2"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_3_4",
+      "chapter_id": "ssc_physics_bn_2026_ch03",
+      "number": "3.4",
+      "title": "ভরবেগ",
+      "pdf_page_start": 76,
+      "heading_line": 6,
+      "heading_bbox": [
+        0.10207,
+        0.34105,
+        0.41862,
+        0.36263
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Momentum",
+      "pdf_page_end": 77,
+      "ocr_title": "ভরবেগ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "ভরবেগ বস্তুর ভর ও বেগের গুণফল।",
+      "description_blocks": [
+        {
+          "text": "এটি ভেক্টর, তাই দিকসহ যোগ করতে হয়। সমবেগে বেশি ভরের বস্তুর ভরবেগ বেশি; লব্ধি বাহ্যিক ঘাত মোট ভরবেগ বদলায়।",
+          "pdf_page": 76,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ভরবেগে ভর ও বেগ দুটোই গুরুত্বপূর্ণ।",
+          "pdf_page": 76,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "করেছে। এই সংঘর্ষে সাইকেল নাকি ট্রাক, কোনটি ছোট গাড়িটার বেশি ক্ষতি করতে পারবে? অবশ্যই",
+          "pdf_page": 76
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_4_recall01",
+          "question": "একই ভরে বেগ দ্বিগুণ হলে ভরবেগ কী হয়?",
+          "answer": "দ্বিগুণ।",
+          "source_pdf_page": 76,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0076.webp",
+      "source_pdf_pages": [
+        76,
+        77
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_3_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            77
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0076_01",
+        "ssc_physics_bn_2026_eq_p0077_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সাইকেল এবং ট্রাক দুটোর বেগ এক হলেও ট্রাকের ভর অনেক বেশি, সেজন্য তার ভরবেগ অনেক বেশি।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.1,
+              0.38895,
+              0.9,
+              0.51684
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে ভর স্কেলার রাশি কিন্তু বেগ ভেক্টর, তাই ভরবেগ ভেক্টর।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.10138,
+              0.56263,
+              0.90207,
+              0.78421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা ধারণা করতে পার যে, সাধারণভাবে যেহেতু কোনো কিছুর ভরের পরিবর্তন হয় না তাই ভরবেগের পরিবর্তন হতে পারে শুধু বেগের পরিবর্তন হয়নি, কিন্তু ভরের পরিবর্তন হওয়ার কারণে তার ভরবেগের পরিবর্তন হয়ে গেছে!",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.10138,
+              0.56263,
+              0.90207,
+              0.78421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমাদের মনে হতে পারে, ভরবেগ নামে নতুন একটা রাশির প্রচলন না করে এটিকে সব সময় ভর এবং বেগের গুণফল হিসেবে বিবেচনা করা হলে কী সমস্যা ছিল?",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.10138,
+              0.56263,
+              0.90207,
+              0.78421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি একাধিক বস্তু গতিশীল হয় এবং তারা ভিন্ন ভিন্ন বেগে যেতে থাকে, তাহলে তাদের একটা সম্মিলিত ভরবেগ থাকে।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.1,
+              0.87737,
+              0.9,
+              0.92474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি বাইরে থেকে কোনো বল প্রয়োগ করা না হয় তাহলে সংঘর্ষের পরেও সম্মিলিত ভরবেগের কোনো পরিবর্তন হয় না।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.09793,
+              0.10368,
+              0.90345,
+              0.18105
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সাইকেল এবং ট্রাক দুটোর বেগ এক হলেও ট্রাকের ভর অনেক বেশি, সেজন্য তার ভরবেগ অনেক বেশি।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.1,
+              0.38895,
+              0.9,
+              0.51684
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে ভর স্কেলার রাশি কিন্তু বেগ ভেক্টর, তাই ভরবেগ ভেক্টর।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.10138,
+              0.56263,
+              0.90207,
+              0.78421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা ধারণা করতে পার যে, সাধারণভাবে যেহেতু কোনো কিছুর ভরের পরিবর্তন হয় না তাই ভরবেগের পরিবর্তন হতে পারে শুধু বেগের পরিবর্তন হয়নি, কিন্তু ভরের পরিবর্তন হওয়ার কারণে তার ভরবেগের পরিবর্তন হয়ে গেছে!",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.10138,
+              0.56263,
+              0.90207,
+              0.78421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমাদের মনে হতে পারে, ভরবেগ নামে নতুন একটা রাশির প্রচলন না করে এটিকে সব সময় ভর এবং বেগের গুণফল হিসেবে বিবেচনা করা হলে কী সমস্যা ছিল?",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.10138,
+              0.56263,
+              0.90207,
+              0.78421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ভরবেগে ভর ও বেগ দুটোই গুরুত্বপূর্ণ।"
+      ],
+      "memory_cue": "ভরবেগে ভর ও বেগ দুটোই গুরুত্বপূর্ণ।",
+      "formula_ids": [
+        "momentum",
+        "impulse"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_3_5",
+      "chapter_id": "ssc_physics_bn_2026_ch03",
+      "number": "3.5",
+      "title": "সংঘর্ষ",
+      "pdf_page_start": 77,
+      "heading_line": 12,
+      "heading_bbox": [
+        0.10483,
+        0.57316,
+        0.36966,
+        0.59842
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Collision",
+      "pdf_page_end": 80,
+      "ocr_title": "সংঘর্ষ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "সংঘর্ষে বস্তুগুলো পরস্পর বল দিয়ে ভরবেগ আদানপ্রদান করে।",
+      "description_blocks": [
+        {
+          "text": "বাহ্যিক ঘাত উপেক্ষণীয় হলে মোট ভরবেগ সংরক্ষিত হয়। সব সংঘর্ষে গতিশক্তি সংরক্ষিত হয় না; স্থিতিস্থাপক সংঘর্ষে হয়।",
+          "pdf_page": 77,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মোট ভরবেগ বনাম মোট গতিশক্তির শর্ত আলাদা।",
+          "pdf_page": 77,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_5_recall01",
+          "question": "সম্পূর্ণ অস্থিতিস্থাপক সংঘর্ষে কী বিশেষ ঘটনা ঘটে?",
+          "answer": "বস্তুদ্বয় লেগে একসঙ্গে চলতে পারে।",
+          "source_pdf_page": 77,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0077.webp",
+      "source_pdf_pages": [
+        77,
+        79,
+        80
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_3_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            77,
+            78,
+            80
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0077_01",
+        "ssc_physics_bn_2026_eq_p0078_01",
+        "ssc_physics_bn_2026_eq_p0079_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তাদের বেগের ভিন্নতার কারণে ধরা যাক তাদের মাঝে সংঘর্ষ হলো এবং সে কারণে তাদের বেগ পাল্টে গেল।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.09793,
+              0.7,
+              0.89862,
+              0.80053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা কি সংঘর্ষের পর বেগ ৮1 এবং vy কত, সেটা বের করতে পারব?",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.09793,
+              0.7,
+              0.89862,
+              0.80053
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু বাইরে থেকে কোনো বল দেওয়া হয়নি তাই সংঘর্ষের আগে যেটুকু ভরবেগ ছিল সংঘর্ষের পরেও সেটুকু ভরবেগ থাকবে।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.1,
+              0.87526,
+              0.89586,
+              0.92263
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু “সংঘর্ষ” পড়ার সময় এর মাঝে জেনে গেছি যে গতিশন্তিকে 57,/2 হিসেবে প্রকাশ করতে হয়।",
+            "pdf_page": 79,
+            "bbox_normalized": [
+              0.09448,
+              0.35895,
+              0.9,
+              0.54053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তখন গাড়িকে নিয়ন্ত্রণ করাও কঠিন হয় এবং দুর্ঘটনা ঘটার সময় সেখানে অনেক শন্তি ব্যয় হয়।",
+            "pdf_page": 79,
+            "bbox_normalized": [
+              0.09448,
+              0.35895,
+              0.9,
+              0.54053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ দুর্ঘটনায় তারা বেশি ক্ষতিগ্রস্ত না হলেও তাদের সাথে মুখোমুখি সংঘর্ষ হলে ছোট গাড়ি অনেক বেশি ক্ষতিগ্রস্ত হয়।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.09862,
+              0.25737,
+              0.90138,
+              0.30684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তাদের বেগের ভিন্নতার কারণে ধরা যাক তাদের মাঝে সংঘর্ষ হলো এবং সে কারণে তাদের বেগ পাল্টে গেল।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.09793,
+              0.7,
+              0.89862,
+              0.80053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা কি সংঘর্ষের পর বেগ ৮1 এবং vy কত, সেটা বের করতে পারব?",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.09793,
+              0.7,
+              0.89862,
+              0.80053
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু বাইরে থেকে কোনো বল দেওয়া হয়নি তাই সংঘর্ষের আগে যেটুকু ভরবেগ ছিল সংঘর্ষের পরেও সেটুকু ভরবেগ থাকবে।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.1,
+              0.87526,
+              0.89586,
+              0.92263
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু “সংঘর্ষ” পড়ার সময় এর মাঝে জেনে গেছি যে গতিশন্তিকে 57,/2 হিসেবে প্রকাশ করতে হয়।",
+            "pdf_page": 79,
+            "bbox_normalized": [
+              0.09448,
+              0.35895,
+              0.9,
+              0.54053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তাদের বেগের ভিন্নতার কারণে ধরা যাক তাদের মাঝে সংঘর্ষ হলো এবং সে কারণে তাদের বেগ পাল্টে গেল।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.09793,
+              0.7,
+              0.89862,
+              0.80053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মোট ভরবেগ বনাম মোট গতিশক্তির শর্ত আলাদা।"
+      ],
+      "memory_cue": "মোট ভরবেগ বনাম মোট গতিশক্তির শর্ত আলাদা।",
+      "formula_ids": [
+        "momentum"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_3_6",
+      "chapter_id": "ssc_physics_bn_2026_ch03",
+      "number": "3.6",
+      "title": "গতির ওপর বলের প্রভাব: নিউটনের দ্বিতীয় গতিসূত্র",
+      "pdf_page_start": 80,
+      "heading_line": 14,
+      "heading_bbox": [
+        0.10414,
+        0.72053,
+        0.71379,
+        0.75
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 83,
+      "ocr_title": "বস্তুর গতির উপর বলের প্রভাব: নিউটনের দ্বিতীয় গতি সূত্র",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "নিউটনের দ্বিতীয় সূত্র লব্ধি বলকে ভরবেগ পরিবর্তনের হারের সঙ্গে যুক্ত করে।",
+      "description_blocks": [
+        {
+          "text": "ধ্রুব ভরে লব্ধি বল ma। কোনো একটি বলের বদলে একই বস্তুর সব বাহ্যিক বলের ভেক্টর যোগফল বসাতে হয়।",
+          "pdf_page": 80,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "লব্ধি বলের দিকেই ত্বরণ।",
+          "pdf_page": 80,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "মহাকর্ষ বলের কারণে সূর্যকে ঘিরে ঘুরতে থাকা গ্রহদের গতিও ব্যাখ্যা করতে পারব। তবে আমরা",
+          "pdf_page": 82
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_6_recall01",
+          "question": "বল একই রেখে ভর দ্বিগুণ করলে ত্বরণ কত হয়?",
+          "answer": "অর্ধেক।",
+          "source_pdf_page": 80,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0080.webp",
+      "source_pdf_pages": [
+        80,
+        81,
+        82
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_3_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            80,
+            83
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0081_01",
+        "ssc_physics_bn_2026_eq_p0082_01",
+        "ssc_physics_bn_2026_eq_p0082_02",
+        "ssc_physics_bn_2026_eq_p0083_01",
+        "ssc_physics_bn_2026_eq_p0083_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ফুটবলের মাঠে আমরা অনেক সময়ই একজন খেলোয়াড়কে একটা স্থির ফুটবলকে কিক করে সেটা গতিশীল করে দূরে পাঠিয়ে দিতে দেখেছি।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.09724,
+              0.78789,
+              0.89931,
+              0.86474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিক করার সময় যখন ফুটবলটি স্পর্শ করে শুধু সেই মুহূর্তটিতে ফুটবলটিতে বল প্রয়োগ করা হয়, সেই বলের কারণে স্থির ফুটবলটি গতিশীল হয়।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.09724,
+              0.78789,
+              0.89931,
+              0.86474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা বলতে পারি নিউটনের দ্বিতীয় সূত্র প্রয়োগ করার সময় সমানুপাতিক ধুবককে 1 ধরা হলে যেটা পাব সেটাই হচ্ছে বলের পরিমাপ।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.1,
+              0.70474,
+              0.9,
+              0.87474
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা আগের অধ্যায়ে দেখেছি যে বেগের পরিবর্তনের হার হচ্ছে ত্বরণ।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.09931,
+              0.17316,
+              0.89724,
+              0.27579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই বলা যেতে পারে কোনো বস্তুর উপর বল প্রয়োগ করা হলে তার ত্বরণ হয়।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.09931,
+              0.17316,
+              0.89724,
+              0.27579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে মনে রাখতে হবে, নিউটনের দ্বিতীয় সূত্রটি শুধু রৈখিক গতির জন্য সত্যি নয়, এটি যেকোনো গতির জন্য সত্যি।",
+            "pdf_page": 82,
+            "bbox_normalized": [
+              0.09931,
+              0.20316,
+              0.89862,
+              0.30526
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ফুটবলের মাঠে আমরা অনেক সময়ই একজন খেলোয়াড়কে একটা স্থির ফুটবলকে কিক করে সেটা গতিশীল করে দূরে পাঠিয়ে দিতে দেখেছি।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.09724,
+              0.78789,
+              0.89931,
+              0.86474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিক করার সময় যখন ফুটবলটি স্পর্শ করে শুধু সেই মুহূর্তটিতে ফুটবলটিতে বল প্রয়োগ করা হয়, সেই বলের কারণে স্থির ফুটবলটি গতিশীল হয়।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.09724,
+              0.78789,
+              0.89931,
+              0.86474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা বলতে পারি নিউটনের দ্বিতীয় সূত্র প্রয়োগ করার সময় সমানুপাতিক ধুবককে 1 ধরা হলে যেটা পাব সেটাই হচ্ছে বলের পরিমাপ।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.1,
+              0.70474,
+              0.9,
+              0.87474
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা আগের অধ্যায়ে দেখেছি যে বেগের পরিবর্তনের হার হচ্ছে ত্বরণ।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.09931,
+              0.17316,
+              0.89724,
+              0.27579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ফুটবলের মাঠে আমরা অনেক সময়ই একজন খেলোয়াড়কে একটা স্থির ফুটবলকে কিক করে সেটা গতিশীল করে দূরে পাঠিয়ে দিতে দেখেছি।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.09724,
+              0.78789,
+              0.89931,
+              0.86474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিক করার সময় যখন ফুটবলটি স্পর্শ করে শুধু সেই মুহূর্তটিতে ফুটবলটিতে বল প্রয়োগ করা হয়, সেই বলের কারণে স্থির ফুটবলটি গতিশীল হয়।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.09724,
+              0.78789,
+              0.89931,
+              0.86474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা বলতে পারি নিউটনের দ্বিতীয় সূত্র প্রয়োগ করার সময় সমানুপাতিক ধুবককে 1 ধরা হলে যেটা পাব সেটাই হচ্ছে বলের পরিমাপ।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.1,
+              0.70474,
+              0.9,
+              0.87474
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা আগের অধ্যায়ে দেখেছি যে বেগের পরিবর্তনের হার হচ্ছে ত্বরণ।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.09931,
+              0.17316,
+              0.89724,
+              0.27579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "আমরা বলতে পারি নিউটনের দ্বিতীয় সূত্র প্রয়োগ করার সময় সমানুপাতিক ধুবককে 1 ধরা হলে যেটা পাব সেটাই হচ্ছে বলের পরিমাপ।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.1,
+              0.70474,
+              0.9,
+              0.87474
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে মনে রাখতে হবে, নিউটনের দ্বিতীয় সূত্রটি শুধু রৈখিক গতির জন্য সত্যি নয়, এটি যেকোনো গতির জন্য সত্যি।",
+            "pdf_page": 82,
+            "bbox_normalized": [
+              0.09931,
+              0.20316,
+              0.89862,
+              0.30526
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "লব্ধি বলের দিকেই ত্বরণ।"
+      ],
+      "memory_cue": "লব্ধি বলের দিকেই ত্বরণ।",
+      "formula_ids": [
+        "newton2"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_3_7",
+      "chapter_id": "ssc_physics_bn_2026_ch03",
+      "number": "3.7",
+      "title": "মহাকর্ষ বল",
+      "pdf_page_start": 83,
+      "heading_line": 25,
+      "heading_bbox": [
+        0.10345,
+        0.83895,
+        0.52,
+        0.86053
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Gravitational Force",
+      "pdf_page_end": 89,
+      "ocr_title": "মহাকর্ষ বল",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "মহাকর্ষ ভরযুক্ত বস্তুর পারস্পরিক আকর্ষণ।",
+      "description_blocks": [
+        {
+          "text": "দুটি বিন্দু ভরের মধ্যে দূরত্ব দ্বিগুণ করলে বল এক-চতুর্থাংশ হয়। ভর ও ওজন আলাদা; একই বস্তুতে g বদলালে ওজন বদলায়।",
+          "pdf_page": 83,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ওজন mg; ভর স্থান বদলালে সাধারণভাবে অপরিবর্তিত।",
+          "pdf_page": 83,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_7_recall01",
+          "question": "চাঁদে ভর কমে না ওজন কমে?",
+          "answer": "ওজন কমে।",
+          "source_pdf_page": 83,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0083.webp",
+      "source_pdf_pages": [
+        83,
+        84,
+        86
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_3_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            83,
+            84,
+            85,
+            86,
+            87,
+            88
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0083_01",
+        "ssc_physics_bn_2026_eq_p0083_02",
+        "ssc_physics_bn_2026_eq_p0084_01",
+        "ssc_physics_bn_2026_eq_p0085_01",
+        "ssc_physics_bn_2026_eq_p0085_02",
+        "ssc_physics_bn_2026_eq_p0086_01",
+        "ssc_physics_bn_2026_eq_p0086_02",
+        "ssc_physics_bn_2026_eq_p0087_01",
+        "ssc_physics_bn_2026_eq_p0088_01",
+        "ssc_physics_bn_2026_eq_p0089_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমরা বল কী সেটা বলেছি (যেটা ত্বরণের জন্ম দেয়) সেটা কেমন করে পরিমাপ করতে হয় সেটাও বলেছি (ভর আর ত্বরণের গুণফল) কিন্তু এখনো তোমাদের সত্যিকার কোনো বলের সাথে পরিচয় করিয়ে দিইনি।",
+            "pdf_page": 83,
+            "bbox_normalized": [
+              0.09862,
+              0.87895,
+              0.89862,
+              0.95526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে মনে রাখতে হবে m, ভরটি 772 কে নিজের দিকে F বলে আকর্ষণ করে আবার 72 ভরটি একই বলে 771 কে নিজের দিকে আকর্ষণ করে।",
+            "pdf_page": 84,
+            "bbox_normalized": [
+              0.10345,
+              0.29947,
+              0.89655,
+              0.34895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হয় তাহলে পৃথিবী m ভরকে তার কেন্দ্রের দিকে m, ms F বলে আকর্ষণ করবে।",
+            "pdf_page": 84,
+            "bbox_normalized": [
+              0.10138,
+              0.44,
+              0.82345,
+              0.48947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবীর মাধ্যাকর্ষণ বলের জন্য m ভরটি একটি ত্বরণ অনুভব করবে।",
+            "pdf_page": 84,
+            "bbox_normalized": [
+              0.09862,
+              0.74105,
+              0.90138,
+              0.79158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মাধ্যাকর্ষণের জন্য যে ত্বরণ হয় সেটাকে a না লিখে 9 লেখা হয় সেটা আমরা আগেই বলেছি।",
+            "pdf_page": 84,
+            "bbox_normalized": [
+              0.09862,
+              0.74105,
+              0.90138,
+              0.79158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বল এবং ত্বরণ ভেক্টর রাশি বলে এদের মান এবং দিক দুটোই খেয়াল রাখতে হবে।",
+            "pdf_page": 86,
+            "bbox_normalized": [
+              0.09862,
+              0.32579,
+              0.89655,
+              0.48789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমরা বল কী সেটা বলেছি (যেটা ত্বরণের জন্ম দেয়) সেটা কেমন করে পরিমাপ করতে হয় সেটাও বলেছি (ভর আর ত্বরণের গুণফল) কিন্তু এখনো তোমাদের সত্যিকার কোনো বলের সাথে পরিচয় করিয়ে দিইনি।",
+            "pdf_page": 83,
+            "bbox_normalized": [
+              0.09862,
+              0.87895,
+              0.89862,
+              0.95526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে মনে রাখতে হবে m, ভরটি 772 কে নিজের দিকে F বলে আকর্ষণ করে আবার 72 ভরটি একই বলে 771 কে নিজের দিকে আকর্ষণ করে।",
+            "pdf_page": 84,
+            "bbox_normalized": [
+              0.10345,
+              0.29947,
+              0.89655,
+              0.34895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হয় তাহলে পৃথিবী m ভরকে তার কেন্দ্রের দিকে m, ms F বলে আকর্ষণ করবে।",
+            "pdf_page": 84,
+            "bbox_normalized": [
+              0.10138,
+              0.44,
+              0.82345,
+              0.48947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবীর মাধ্যাকর্ষণ বলের জন্য m ভরটি একটি ত্বরণ অনুভব করবে।",
+            "pdf_page": 84,
+            "bbox_normalized": [
+              0.09862,
+              0.74105,
+              0.90138,
+              0.79158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আমরা বল কী সেটা বলেছি (যেটা ত্বরণের জন্ম দেয়) সেটা কেমন করে পরিমাপ করতে হয় সেটাও বলেছি (ভর আর ত্বরণের গুণফল) কিন্তু এখনো তোমাদের সত্যিকার কোনো বলের সাথে পরিচয় করিয়ে দিইনি।",
+            "pdf_page": 83,
+            "bbox_normalized": [
+              0.09862,
+              0.87895,
+              0.89862,
+              0.95526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে মনে রাখতে হবে m, ভরটি 772 কে নিজের দিকে F বলে আকর্ষণ করে আবার 72 ভরটি একই বলে 771 কে নিজের দিকে আকর্ষণ করে।",
+            "pdf_page": 84,
+            "bbox_normalized": [
+              0.10345,
+              0.29947,
+              0.89655,
+              0.34895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হয় তাহলে পৃথিবী m ভরকে তার কেন্দ্রের দিকে m, ms F বলে আকর্ষণ করবে।",
+            "pdf_page": 84,
+            "bbox_normalized": [
+              0.10138,
+              0.44,
+              0.82345,
+              0.48947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবীর মাধ্যাকর্ষণ বলের জন্য m ভরটি একটি ত্বরণ অনুভব করবে।",
+            "pdf_page": 84,
+            "bbox_normalized": [
+              0.09862,
+              0.74105,
+              0.90138,
+              0.79158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মাধ্যাকর্ষণের জন্য যে ত্বরণ হয় সেটাকে a না লিখে 9 লেখা হয় সেটা আমরা আগেই বলেছি।",
+            "pdf_page": 84,
+            "bbox_normalized": [
+              0.09862,
+              0.74105,
+              0.90138,
+              0.79158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বল এবং ত্বরণ ভেক্টর রাশি বলে এদের মান এবং দিক দুটোই খেয়াল রাখতে হবে।",
+            "pdf_page": 86,
+            "bbox_normalized": [
+              0.09862,
+              0.32579,
+              0.89655,
+              0.48789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ওজন mg; ভর স্থান বদলালে সাধারণভাবে অপরিবর্তিত।"
+      ],
+      "memory_cue": "ওজন mg; ভর স্থান বদলালে সাধারণভাবে অপরিবর্তিত।",
+      "formula_ids": [
+        "gravity",
+        "gravity_field"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_3_8",
+      "chapter_id": "ssc_physics_bn_2026_ch03",
+      "number": "3.8",
+      "title": "নিউটনের তৃতীয় গতিসূত্র",
+      "pdf_page_start": 89,
+      "heading_line": 13,
+      "heading_bbox": [
+        0.10276,
+        0.55474,
+        0.86069,
+        0.58368
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Newton’s Third Law of Motion",
+      "pdf_page_end": 93,
+      "ocr_title": "নিউটনের তৃতীয় গতি সুত্র",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "ক্রিয়া ও প্রতিক্রিয়া সমান মানের বিপরীতমুখী বল, যা ভিন্ন বস্তুর ওপর কাজ করে।",
+      "description_blocks": [
+        {
+          "text": "দুটি বল একই পারস্পরিক ক্রিয়ার অংশ এবং একসঙ্গে থাকে। ভিন্ন বস্তুর বল বলে একই বস্তুর বলচিত্রে তারা পরস্পর বাতিল হয় না।",
+          "pdf_page": 89,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "এক জোড়া, দুই বস্তু।",
+          "pdf_page": 89,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_8_recall01",
+          "question": "হাঁটার সময় মাটিকে পিছনে ঠেললে মানুষ এগোয় কেন?",
+          "answer": "মাটি মানুষের ওপর সামনের দিকে প্রতিক্রিয়া বল দেয়।",
+          "source_pdf_page": 89,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0089.webp",
+      "source_pdf_pages": [
+        89,
+        90,
+        91
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_3_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            90,
+            91,
+            92,
+            93
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0089_01",
+        "ssc_physics_bn_2026_eq_p0090_01",
+        "ssc_physics_bn_2026_eq_p0092_01",
+        "ssc_physics_bn_2026_eq_p0093_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো বল প্রয়োগ না করলে কী হয় সেটি আমরা জানতে পেরেছি নিউটনের প্রথম সুত্র থেকে।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.10138,
+              0.60789,
+              0.89931,
+              0.71105
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বল প্রয়োগ করলে কী হয় সেটা আমরা জেনেছি নিউটনের দ্বিতীয় সুত্র থেকে।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.10138,
+              0.60789,
+              0.89931,
+              0.71105
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ জন্য তৃতীয় সুত্রটিতে খুব স্পষ্ট করে লিখে দেওয়া দরকার, তৃতীয় সূত্র বলছে যে যদি দুটি বস্তু A এবং ৪ থাকে তাহলে A যখন ৪ বলের ওপর বল প্রয়োগ করে তখন B বল প্রয়োগ করে A এর ওপর।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.10138,
+              0.10421,
+              0.89931,
+              0.25684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তুমি যেহেতু আসলে তোমার একটি ত্বরণ হচ্ছে, যার অর্থ তোমার উপর বল প্রয়োগ করা হচ্ছে।",
+            "pdf_page": 91,
+            "bbox_normalized": [
+              0.09931,
+              0.24316,
+              0.89862,
+              0.47053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিষয়টা যাদের বুঝতে একটু সমস্যা হচ্ছে তাদেরকে মনে করিয়ে দেওয়া যায়, শন্তু মাটিতে হাঁটা সোজা;কিন্তু ঝুরঝুরে বালুর উপর হাঁটা সোজা না।",
+            "pdf_page": 91,
+            "bbox_normalized": [
+              0.09379,
+              0.69895,
+              0.90069,
+              0.90105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ব্যাপারটা আরো অনেক স্পষ্ট করে দেওয়া যায় যদি কাউকে অসম্ভব মসৃণ একটা মেঝেতে সাবান পানি কিংবা তেল দিয়ে পিচ্ছিল করে হাঁটতে দেওয়া হয়।",
+            "pdf_page": 91,
+            "bbox_normalized": [
+              0.09379,
+              0.69895,
+              0.90069,
+              0.90105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো বল প্রয়োগ না করলে কী হয় সেটি আমরা জানতে পেরেছি নিউটনের প্রথম সুত্র থেকে।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.10138,
+              0.60789,
+              0.89931,
+              0.71105
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বল প্রয়োগ করলে কী হয় সেটা আমরা জেনেছি নিউটনের দ্বিতীয় সুত্র থেকে।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.10138,
+              0.60789,
+              0.89931,
+              0.71105
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ জন্য তৃতীয় সুত্রটিতে খুব স্পষ্ট করে লিখে দেওয়া দরকার, তৃতীয় সূত্র বলছে যে যদি দুটি বস্তু A এবং ৪ থাকে তাহলে A যখন ৪ বলের ওপর বল প্রয়োগ করে তখন B বল প্রয়োগ করে A এর ওপর।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.10138,
+              0.10421,
+              0.89931,
+              0.25684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তুমি যেহেতু আসলে তোমার একটি ত্বরণ হচ্ছে, যার অর্থ তোমার উপর বল প্রয়োগ করা হচ্ছে।",
+            "pdf_page": 91,
+            "bbox_normalized": [
+              0.09931,
+              0.24316,
+              0.89862,
+              0.47053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এ জন্য তৃতীয় সুত্রটিতে খুব স্পষ্ট করে লিখে দেওয়া দরকার, তৃতীয় সূত্র বলছে যে যদি দুটি বস্তু A এবং ৪ থাকে তাহলে A যখন ৪ বলের ওপর বল প্রয়োগ করে তখন B বল প্রয়োগ করে A এর ওপর।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.10138,
+              0.10421,
+              0.89931,
+              0.25684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তুমি যেহেতু আসলে তোমার একটি ত্বরণ হচ্ছে, যার অর্থ তোমার উপর বল প্রয়োগ করা হচ্ছে।",
+            "pdf_page": 91,
+            "bbox_normalized": [
+              0.09931,
+              0.24316,
+              0.89862,
+              0.47053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিষয়টা যাদের বুঝতে একটু সমস্যা হচ্ছে তাদেরকে মনে করিয়ে দেওয়া যায়, শন্তু মাটিতে হাঁটা সোজা;কিন্তু ঝুরঝুরে বালুর উপর হাঁটা সোজা না।",
+            "pdf_page": 91,
+            "bbox_normalized": [
+              0.09379,
+              0.69895,
+              0.90069,
+              0.90105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "এ জন্য তৃতীয় সুত্রটিতে খুব স্পষ্ট করে লিখে দেওয়া দরকার, তৃতীয় সূত্র বলছে যে যদি দুটি বস্তু A এবং ৪ থাকে তাহলে A যখন ৪ বলের ওপর বল প্রয়োগ করে তখন B বল প্রয়োগ করে A এর ওপর।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.10138,
+              0.10421,
+              0.89931,
+              0.25684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "এক জোড়া, দুই বস্তু।"
+      ],
+      "memory_cue": "এক জোড়া, দুই বস্তু।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_3_9",
+      "chapter_id": "ssc_physics_bn_2026_ch03",
+      "number": "3.9",
+      "title": "ঘর্ষণ বল",
+      "pdf_page_start": 93,
+      "heading_line": 8,
+      "heading_bbox": [
+        0.10621,
+        0.44053,
+        0.45448,
+        0.46263
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Frictional Force",
+      "pdf_page_end": 102,
+      "ocr_title": "ঘর্ষণ বল",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "ঘর্ষণ সংস্পর্শে আপেক্ষিক স্খলন বা তার প্রবণতার বিরোধিতা করে।",
+      "description_blocks": [
+        {
+          "text": "স্থিতি ঘর্ষণ প্রয়োজনমতো সীমা পর্যন্ত বদলায়। সীমান্তিক ও গতিশীল ঘর্ষণ আলাদা; অভিলম্ব প্রতিক্রিয়া সব পরিস্থিতিতে mg নয়।",
+          "pdf_page": 93,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "স্থিতি ঘর্ষণ সব সময় সর্বোচ্চ মানে থাকে না।",
+          "pdf_page": 93,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_9_recall01",
+          "question": "স্থিতি ঘর্ষণ μsN-এর সমান কখন?",
+          "answer": "স্খলনের ঠিক প্রান্তে সীমান্তিক অবস্থায়।",
+          "source_pdf_page": 93,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0093.webp",
+      "source_pdf_pages": [
+        93,
+        94
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_3_9_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            93,
+            94,
+            96,
+            97,
+            98
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0093_01",
+        "ssc_physics_bn_2026_eq_p0094_01",
+        "ssc_physics_bn_2026_eq_p0095_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমরা এর আগে মহাকর্ষ বল, মাধ্যাকর্ষণ বল এবং স্প্রিয়ের বল নিয়ে আলোচনা করেছি, এবারে সম্পূর্ণ ভিন্ন একটি বল নিয়ে আলোচনা করব, সেটি হলো ঘর্ষণ বল।",
+            "pdf_page": 93,
+            "bbox_normalized": [
+              0.10069,
+              0.48053,
+              0.89586,
+              0.53158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঘর্ষণ বল সব সময়েই প্রয়োগ করা বলের বিপরীত দিকে কাজ করে!",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.09862,
+              0.10684,
+              0.89517,
+              0.18263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আপাতদৃষ্টিতে কাঠ, টেবিলকে (কিংবা যে দুটো তলদেশের মাঝে ঘর্ষণ হচ্ছে) অনেক মসৃণ মনে হয় কিন্তু অণুবীক্ষণ যন্ত্র দিয়ে দেখলে দেখা যাবে (চিত্র ৩.১৬) সব তলদেশেই এবড়োথেবড়ো এবং এই এবড়োথেবড়ো অংশগুলো একে অন্যকে স্পর্শ করে বা খাঁজগুলো একে অন্যের সাথে আটকে যায়।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.09862,
+              0.19737,
+              0.89724,
+              0.51
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার কারণেই গতি বাধাপ্রাপ্ত হয় এবং আমরা বলি বিপরীত দিক থেকে ঘর্ষণ বলের জন্ম হয়েছে।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.09862,
+              0.19737,
+              0.89724,
+              0.51
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পিস্টনকে ওঠানামা করার সময়ে সেখানে ঘর্ষণের জন্য তাপের সৃষ্টি হয় আর সেই তাপ নিয়ন্ত্রণ করার জন্য গাড়ির ইঞ্জিনকে শীতল রাখতে হয়।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.09793,
+              0.57895,
+              0.89586,
+              0.65474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই সেখানে ঘর্ষণ কমানোর জন্য নানা ধরনের ব্যবস্থা নেওয়া হয়।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.09793,
+              0.57895,
+              0.89586,
+              0.65474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমরা এর আগে মহাকর্ষ বল, মাধ্যাকর্ষণ বল এবং স্প্রিয়ের বল নিয়ে আলোচনা করেছি, এবারে সম্পূর্ণ ভিন্ন একটি বল নিয়ে আলোচনা করব, সেটি হলো ঘর্ষণ বল।",
+            "pdf_page": 93,
+            "bbox_normalized": [
+              0.10069,
+              0.48053,
+              0.89586,
+              0.53158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঘর্ষণ বল সব সময়েই প্রয়োগ করা বলের বিপরীত দিকে কাজ করে!",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.09862,
+              0.10684,
+              0.89517,
+              0.18263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আপাতদৃষ্টিতে কাঠ, টেবিলকে (কিংবা যে দুটো তলদেশের মাঝে ঘর্ষণ হচ্ছে) অনেক মসৃণ মনে হয় কিন্তু অণুবীক্ষণ যন্ত্র দিয়ে দেখলে দেখা যাবে (চিত্র ৩.১৬) সব তলদেশেই এবড়োথেবড়ো এবং এই এবড়োথেবড়ো অংশগুলো একে অন্যকে স্পর্শ করে বা খাঁজগুলো একে অন্যের সাথে আটকে যায়।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.09862,
+              0.19737,
+              0.89724,
+              0.51
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার কারণেই গতি বাধাপ্রাপ্ত হয় এবং আমরা বলি বিপরীত দিক থেকে ঘর্ষণ বলের জন্ম হয়েছে।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.09862,
+              0.19737,
+              0.89724,
+              0.51
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আমরা এর আগে মহাকর্ষ বল, মাধ্যাকর্ষণ বল এবং স্প্রিয়ের বল নিয়ে আলোচনা করেছি, এবারে সম্পূর্ণ ভিন্ন একটি বল নিয়ে আলোচনা করব, সেটি হলো ঘর্ষণ বল।",
+            "pdf_page": 93,
+            "bbox_normalized": [
+              0.10069,
+              0.48053,
+              0.89586,
+              0.53158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঘর্ষণ বল সব সময়েই প্রয়োগ করা বলের বিপরীত দিকে কাজ করে!",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.09862,
+              0.10684,
+              0.89517,
+              0.18263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আপাতদৃষ্টিতে কাঠ, টেবিলকে (কিংবা যে দুটো তলদেশের মাঝে ঘর্ষণ হচ্ছে) অনেক মসৃণ মনে হয় কিন্তু অণুবীক্ষণ যন্ত্র দিয়ে দেখলে দেখা যাবে (চিত্র ৩.১৬) সব তলদেশেই এবড়োথেবড়ো এবং এই এবড়োথেবড়ো অংশগুলো একে অন্যকে স্পর্শ করে বা খাঁজগুলো একে অন্যের সাথে আটকে যায়।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.09862,
+              0.19737,
+              0.89724,
+              0.51
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার কারণেই গতি বাধাপ্রাপ্ত হয় এবং আমরা বলি বিপরীত দিক থেকে ঘর্ষণ বলের জন্ম হয়েছে।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.09862,
+              0.19737,
+              0.89724,
+              0.51
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "স্থিতি ঘর্ষণ সব সময় সর্বোচ্চ মানে থাকে না।"
+      ],
+      "memory_cue": "স্থিতি ঘর্ষণ সব সময় সর্বোচ্চ মানে থাকে না।",
+      "formula_ids": [
+        "friction"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

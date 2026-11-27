@@ -1,0 +1,1503 @@
+{
+  "chapter_id": "ssc_physics_bn_2026_ch11",
+  "number": "11",
+  "title": "চল বিদ্যুৎ",
+  "pdf_page_start": 303,
+  "pdf_page_end": 333,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_physics_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_11_1",
+      "number": "11.1",
+      "title": "তড়িৎপ্রবাহ",
+      "chapter_id": "ssc_physics_bn_2026_ch11",
+      "heading_line": 0,
+      "boundary_status": "editorial_source_page_anchor",
+      "pdf_page_start": 306,
+      "index_title_origin": "editorially_normalized_source_heading",
+      "pdf_page_end": 309,
+      "overview": "একটি প্রস্থচ্ছেদ দিয়ে আধান যাওয়ার হার তড়িৎপ্রবাহ।",
+      "description_blocks": [
+        {
+          "text": "প্রচলিত প্রবাহের দিক ধনাত্মক আধান চলার দিক ধরা হয়। ধাতুতে ইলেকট্রনের গড় সঞ্চালন তার বিপরীত দিকে।",
+          "pdf_page": 306,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রচলিত I ও ইলেকট্রনের গতি বিপরীত।",
+          "pdf_page": 306,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_11_1_recall01",
+          "question": "প্রবাহের SI একক কী?",
+          "answer": "অ্যাম্পিয়ার।",
+          "source_pdf_page": 306,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0306.webp",
+      "source_pdf_pages": [
+        306,
+        307,
+        308
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_11_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            306,
+            307
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0307_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তোমরা সবাই সে রকম পদ্ধতি দেখেছ, এগুলো হচ্ছে ব্যাটারি এবং জেনারেটর | ব্যাটারির ভেতর রাসায়নিক বিক্রিয়া করে বিভবের পার্থক্য তৈরি করা হয়।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.10069,
+              0.10842,
+              0.9,
+              0.22895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা ব্যাটারি বা একটা জেনারেটরে ক্রমাগত বিদ্যুৎপ্রবাহের জন্য ক্রমাগত চার্জকে কম পটেনশিয়াল বা বিভব থেকে বেশি পটেনশিয়াল বা বিভবের স্থানে হাজির করে রাখতে হয় এবং এর জন্য শন্তির প্রয়োজন হয়।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.1,
+              0.24053,
+              0.9,
+              0.41737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমাদের বিভ্রান্ত হওয়ার কোনো কারণ নেই কারণ চিত্র ১১.০২: একটি ব্যাটারি সেল দিয়ে যেহেতু একটা ব্যাটারি সেল বা জেনারেটর এর দুই প্রান্তে পজিটিভ বা নেগেটিভ ভোল্টেজ দুটোই যে পরিমাণ বিভব পার্থক্য তৈরি করে সেটাই হচ্ছে তার তৈরি করা সম্ভব।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.10138,
+              0.77842,
+              0.87931,
+              0.85211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা আগেই বলেছি বিভবের মানটি গুরুত্বপূর্ণ নয়, তার পার্থক্যটুকু গুরুত্বপূর্ণ।",
+            "pdf_page": 307,
+            "bbox_normalized": [
+              0.09793,
+              0.10421,
+              0.89517,
+              0.18053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অপরিবাহী পদার্থ: যে পদার্থের ভেতর তড়িৎ বা বিদ্যুৎ পরিবহনের জন্য কোনো YS ইলেকট্রন নেই সেই পদার্থগুলো হচ্ছে বিদ্যুৎ অপরিবাহী বা অন্তরক পদার্থ।",
+            "pdf_page": 308,
+            "bbox_normalized": [
+              0.10138,
+              0.16632,
+              0.89862,
+              0.24053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্লাস্টিক, রাবার, কাঠ, কাচ এগুলো হচ্ছে অপরিবাহী পদার্থের উদাহরণ ।",
+            "pdf_page": 308,
+            "bbox_normalized": [
+              0.10138,
+              0.16632,
+              0.89862,
+              0.24053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তোমরা সবাই সে রকম পদ্ধতি দেখেছ, এগুলো হচ্ছে ব্যাটারি এবং জেনারেটর | ব্যাটারির ভেতর রাসায়নিক বিক্রিয়া করে বিভবের পার্থক্য তৈরি করা হয়।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.10069,
+              0.10842,
+              0.9,
+              0.22895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা ব্যাটারি বা একটা জেনারেটরে ক্রমাগত বিদ্যুৎপ্রবাহের জন্য ক্রমাগত চার্জকে কম পটেনশিয়াল বা বিভব থেকে বেশি পটেনশিয়াল বা বিভবের স্থানে হাজির করে রাখতে হয় এবং এর জন্য শন্তির প্রয়োজন হয়।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.1,
+              0.24053,
+              0.9,
+              0.41737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমাদের বিভ্রান্ত হওয়ার কোনো কারণ নেই কারণ চিত্র ১১.০২: একটি ব্যাটারি সেল দিয়ে যেহেতু একটা ব্যাটারি সেল বা জেনারেটর এর দুই প্রান্তে পজিটিভ বা নেগেটিভ ভোল্টেজ দুটোই যে পরিমাণ বিভব পার্থক্য তৈরি করে সেটাই হচ্ছে তার তৈরি করা সম্ভব।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.10138,
+              0.77842,
+              0.87931,
+              0.85211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা আগেই বলেছি বিভবের মানটি গুরুত্বপূর্ণ নয়, তার পার্থক্যটুকু গুরুত্বপূর্ণ।",
+            "pdf_page": 307,
+            "bbox_normalized": [
+              0.09793,
+              0.10421,
+              0.89517,
+              0.18053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তোমরা সবাই সে রকম পদ্ধতি দেখেছ, এগুলো হচ্ছে ব্যাটারি এবং জেনারেটর | ব্যাটারির ভেতর রাসায়নিক বিক্রিয়া করে বিভবের পার্থক্য তৈরি করা হয়।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.10069,
+              0.10842,
+              0.9,
+              0.22895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমাদের বিভ্রান্ত হওয়ার কোনো কারণ নেই কারণ চিত্র ১১.০২: একটি ব্যাটারি সেল দিয়ে যেহেতু একটা ব্যাটারি সেল বা জেনারেটর এর দুই প্রান্তে পজিটিভ বা নেগেটিভ ভোল্টেজ দুটোই যে পরিমাণ বিভব পার্থক্য তৈরি করে সেটাই হচ্ছে তার তৈরি করা সম্ভব।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.10138,
+              0.77842,
+              0.87931,
+              0.85211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা আগেই বলেছি বিভবের মানটি গুরুত্বপূর্ণ নয়, তার পার্থক্যটুকু গুরুত্বপূর্ণ।",
+            "pdf_page": 307,
+            "bbox_normalized": [
+              0.09793,
+              0.10421,
+              0.89517,
+              0.18053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অপরিবাহী পদার্থ: যে পদার্থের ভেতর তড়িৎ বা বিদ্যুৎ পরিবহনের জন্য কোনো YS ইলেকট্রন নেই সেই পদার্থগুলো হচ্ছে বিদ্যুৎ অপরিবাহী বা অন্তরক পদার্থ।",
+            "pdf_page": 308,
+            "bbox_normalized": [
+              0.10138,
+              0.16632,
+              0.89862,
+              0.24053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্লাস্টিক, রাবার, কাঠ, কাচ এগুলো হচ্ছে অপরিবাহী পদার্থের উদাহরণ ।",
+            "pdf_page": 308,
+            "bbox_normalized": [
+              0.10138,
+              0.16632,
+              0.89862,
+              0.24053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রচলিত I ও ইলেকট্রনের গতি বিপরীত।"
+      ],
+      "memory_cue": "প্রচলিত I ও ইলেকট্রনের গতি বিপরীত।",
+      "formula_ids": [
+        "current"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_11_2",
+      "chapter_id": "ssc_physics_bn_2026_ch11",
+      "number": "11.2",
+      "title": "বিভব পার্থক্য ও তড়িৎপ্রবাহের সম্পর্ক",
+      "pdf_page_start": 309,
+      "heading_line": 9,
+      "heading_bbox": [
+        0.10483,
+        0.33737,
+        0.6731,
+        0.36158
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 322,
+      "ocr_title": "বিভব পার্থক্য এবং তড়িৎ্প্রবাহের মধ্যে সম্পর্ক",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "ওহমীয় পরিবাহকে ভৌত অবস্থা স্থির থাকলে V ও I সমানুপাতিক।",
+      "description_blocks": [
+        {
+          "text": "তাপমাত্রা বদলে রোধ বদলালে একটি স্থির R দিয়ে সব অবস্থার হিসাব চলে না। শ্রেণি সংযোগে I এবং সমান্তরালে V একই থাকে।",
+          "pdf_page": 309,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ওমের সূত্রে তাপমাত্রাসহ শর্ত বজায় রাখো।",
+          "pdf_page": 309,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_11_2_recall01",
+          "question": "দুটি সমান R সমান্তরালে তুল্য রোধ কত?",
+          "answer": "R/২।",
+          "source_pdf_page": 309,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0309.webp",
+      "source_pdf_pages": [
+        309,
+        310,
+        311,
+        312,
+        316
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_11_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            310,
+            311,
+            312,
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0312_01",
+        "ssc_physics_bn_2026_eq_p0313_01",
+        "ssc_physics_bn_2026_eq_p0313_02",
+        "ssc_physics_bn_2026_eq_p0314_01",
+        "ssc_physics_bn_2026_eq_p0314_02",
+        "ssc_physics_bn_2026_eq_p0315_01",
+        "ssc_physics_bn_2026_eq_p0316_01",
+        "ssc_physics_bn_2026_eq_p0316_02",
+        "ssc_physics_bn_2026_eq_p0317_01",
+        "ssc_physics_bn_2026_eq_p0317_02",
+        "ssc_physics_bn_2026_eq_p0318_01",
+        "ssc_physics_bn_2026_eq_p0318_02",
+        "ssc_physics_bn_2026_eq_p0320_01",
+        "ssc_physics_bn_2026_eq_p0322_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমরা অনেকবার বলেছি যে দুটি বিন্দুতে যদি পটেনশিয়াল বা বিভব পার্থক্য থাকে এবং আমরা যদি একটি পরিবাহী তার দিয়ে সেই দুটি বিন্দুকে জুড়ে দিই, তাহলে বিন্দু দুটির ভেতরে বিদ্যুৎ প্রবাহ হবে, কিন্তু কতটুকু বিদ্যুতপ্রবাহ হবে সেটি নিয়ে এখনো কিছু বলা হয়নি।",
+            "pdf_page": 309,
+            "bbox_normalized": [
+              0.09862,
+              0.42316,
+              0.89862,
+              0.57579
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে সরলরেখার ঢালটা হয়তো অন্য রকম হবে (চিত্র 11.04 (b))1 এখন এই দুটি পরীক্ষণের ফলাফল যদি বিশ্লেষণ করি তাহলে বুঝতে পারব প্রথমে একটা নির্দিষ্ট বিভব পার্থক্য যতটুকু বিদ্যুৎ প্রবাহিত হয়েছে দ্বিতীয় বস্তুর জন্য সেই একই বিভব পার্থক্যে বিদ্যুৎপ্রবাহ হচ্ছে কম।",
+            "pdf_page": 310,
+            "bbox_normalized": [
+              0.09931,
+              0.37947,
+              0.89724,
+              0.55632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বস্তুর দুই প্রান্তে 1 ৬ বিভব পার্থক্য age হলে যদি দেখা যায় 1 A বিদ্যুৎ প্রবাহিত হচ্ছে তাহলে বুঝতে হবে সেই বস্তুর রোধ 1 0।",
+            "pdf_page": 310,
+            "bbox_normalized": [
+              0.09862,
+              0.67842,
+              0.89655,
+              0.75316
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রোধ হচ্ছে বিদ্যুৎ প্রবাহের বাধা, তাই কোনো পদার্থের দৈর্ঘ্য 0.) যত বেশি হবে তার বাধা তত বেশি হবে অর্থাৎ রোধও বেশি হবে।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.09862,
+              0.53053,
+              0.89793,
+              0.59789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে একটা বিষয় মনে রাখতে হবে কোনো পদার্থের রোধ হচ্ছে ইলেকট্রন প্রবাহের বাধা, অণু- পরমাণুগুলো যত বেশি কাঁপাকাঁপি করে একটা ইলেকট্রন তাদের ভেতর দিয়ে যেতে তত বেশি বাধাগ্রস্ত হয়, কিংবা তার রোধ তত বেশি।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.09931,
+              0.43579,
+              0.89862,
+              0.58789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা সার্কিটের যেকোনো অংশ দিয়ে কতটুকু বিদ্যুৎ প্রবাহিত হচ্ছে এবং যেকোনো অংশের দুই প্রান্তের বিভব পার্থক্য কত সেটা জানলেই আমরা ধরে নেব সার্কিটটা আমরা পুরোপুরি বুঝে গেছি।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.09862,
+              0.10632,
+              0.9,
+              0.30684
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমরা অনেকবার বলেছি যে দুটি বিন্দুতে যদি পটেনশিয়াল বা বিভব পার্থক্য থাকে এবং আমরা যদি একটি পরিবাহী তার দিয়ে সেই দুটি বিন্দুকে জুড়ে দিই, তাহলে বিন্দু দুটির ভেতরে বিদ্যুৎ প্রবাহ হবে, কিন্তু কতটুকু বিদ্যুতপ্রবাহ হবে সেটি নিয়ে এখনো কিছু বলা হয়নি।",
+            "pdf_page": 309,
+            "bbox_normalized": [
+              0.09862,
+              0.42316,
+              0.89862,
+              0.57579
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে সরলরেখার ঢালটা হয়তো অন্য রকম হবে (চিত্র 11.04 (b))1 এখন এই দুটি পরীক্ষণের ফলাফল যদি বিশ্লেষণ করি তাহলে বুঝতে পারব প্রথমে একটা নির্দিষ্ট বিভব পার্থক্য যতটুকু বিদ্যুৎ প্রবাহিত হয়েছে দ্বিতীয় বস্তুর জন্য সেই একই বিভব পার্থক্যে বিদ্যুৎপ্রবাহ হচ্ছে কম।",
+            "pdf_page": 310,
+            "bbox_normalized": [
+              0.09931,
+              0.37947,
+              0.89724,
+              0.55632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বস্তুর দুই প্রান্তে 1 ৬ বিভব পার্থক্য age হলে যদি দেখা যায় 1 A বিদ্যুৎ প্রবাহিত হচ্ছে তাহলে বুঝতে হবে সেই বস্তুর রোধ 1 0।",
+            "pdf_page": 310,
+            "bbox_normalized": [
+              0.09862,
+              0.67842,
+              0.89655,
+              0.75316
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রোধ হচ্ছে বিদ্যুৎ প্রবাহের বাধা, তাই কোনো পদার্থের দৈর্ঘ্য 0.) যত বেশি হবে তার বাধা তত বেশি হবে অর্থাৎ রোধও বেশি হবে।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.09862,
+              0.53053,
+              0.89793,
+              0.59789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আমরা অনেকবার বলেছি যে দুটি বিন্দুতে যদি পটেনশিয়াল বা বিভব পার্থক্য থাকে এবং আমরা যদি একটি পরিবাহী তার দিয়ে সেই দুটি বিন্দুকে জুড়ে দিই, তাহলে বিন্দু দুটির ভেতরে বিদ্যুৎ প্রবাহ হবে, কিন্তু কতটুকু বিদ্যুতপ্রবাহ হবে সেটি নিয়ে এখনো কিছু বলা হয়নি।",
+            "pdf_page": 309,
+            "bbox_normalized": [
+              0.09862,
+              0.42316,
+              0.89862,
+              0.57579
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে সরলরেখার ঢালটা হয়তো অন্য রকম হবে (চিত্র 11.04 (b))1 এখন এই দুটি পরীক্ষণের ফলাফল যদি বিশ্লেষণ করি তাহলে বুঝতে পারব প্রথমে একটা নির্দিষ্ট বিভব পার্থক্য যতটুকু বিদ্যুৎ প্রবাহিত হয়েছে দ্বিতীয় বস্তুর জন্য সেই একই বিভব পার্থক্যে বিদ্যুৎপ্রবাহ হচ্ছে কম।",
+            "pdf_page": 310,
+            "bbox_normalized": [
+              0.09931,
+              0.37947,
+              0.89724,
+              0.55632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বস্তুর দুই প্রান্তে 1 ৬ বিভব পার্থক্য age হলে যদি দেখা যায় 1 A বিদ্যুৎ প্রবাহিত হচ্ছে তাহলে বুঝতে হবে সেই বস্তুর রোধ 1 0।",
+            "pdf_page": 310,
+            "bbox_normalized": [
+              0.09862,
+              0.67842,
+              0.89655,
+              0.75316
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রোধ হচ্ছে বিদ্যুৎ প্রবাহের বাধা, তাই কোনো পদার্থের দৈর্ঘ্য 0.) যত বেশি হবে তার বাধা তত বেশি হবে অর্থাৎ রোধও বেশি হবে।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.09862,
+              0.53053,
+              0.89793,
+              0.59789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে একটা বিষয় মনে রাখতে হবে কোনো পদার্থের রোধ হচ্ছে ইলেকট্রন প্রবাহের বাধা, অণু- পরমাণুগুলো যত বেশি কাঁপাকাঁপি করে একটা ইলেকট্রন তাদের ভেতর দিয়ে যেতে তত বেশি বাধাগ্রস্ত হয়, কিংবা তার রোধ তত বেশি।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.09931,
+              0.43579,
+              0.89862,
+              0.58789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা সার্কিটের যেকোনো অংশ দিয়ে কতটুকু বিদ্যুৎ প্রবাহিত হচ্ছে এবং যেকোনো অংশের দুই প্রান্তের বিভব পার্থক্য কত সেটা জানলেই আমরা ধরে নেব সার্কিটটা আমরা পুরোপুরি বুঝে গেছি।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.09862,
+              0.10632,
+              0.9,
+              0.30684
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ওমের সূত্রে তাপমাত্রাসহ শর্ত বজায় রাখো।"
+      ],
+      "memory_cue": "ওমের সূত্রে তাপমাত্রাসহ শর্ত বজায় রাখো।",
+      "formula_ids": [
+        "ohms_law",
+        "resistance",
+        "series",
+        "parallel"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_11_3",
+      "chapter_id": "ssc_physics_bn_2026_ch11",
+      "number": "11.3",
+      "title": "তড়িৎ ক্ষমতা",
+      "pdf_page_start": 322,
+      "heading_line": 6,
+      "heading_bbox": [
+        0.10276,
+        0.22789,
+        0.53793,
+        0.25263
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Electric Power",
+      "pdf_page_end": 324,
+      "ocr_title": "তড়িৎ ক্ষমতা",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "বৈদ্যুতিক ক্ষমতা প্রতি সময়ে শক্তি রূপান্তরের হার।",
+      "description_blocks": [
+        {
+          "text": "DC-তে P=VI; বিশুদ্ধ ওহমীয় রোধে I²R বা V²/R-ও ব্যবহার করা যায়। কোন রাশি স্থির রাখা হয়েছে তা দেখে তুলনা করো।",
+          "pdf_page": 322,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "একই V ও একই I-তে রোধের প্রভাব একভাবে তুলনা নয়।",
+          "pdf_page": 322,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_11_3_recall01",
+          "question": "স্থির V-তে R দ্বিগুণ হলে ক্ষমতা কী হয়?",
+          "answer": "অর্ধেক।",
+          "source_pdf_page": 322,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0322.webp",
+      "source_pdf_pages": [
+        322,
+        323
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_11_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            322
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0322_01",
+        "ssc_physics_bn_2026_eq_p0323_01",
+        "ssc_physics_bn_2026_eq_p0324_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমরা যখন বিভব বা পটেনশিয়াল আলোচনা করছিলাম তখন দেখেছি পটেনশিয়াল প্রয়োগ করে চার্জকে সরানো হলে কাজ করা হয় বা শন্তি ক্ষয় হয়।",
+            "pdf_page": 322,
+            "bbox_normalized": [
+              0.1,
+              0.28105,
+              0.89931,
+              0.35526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি রোধের ভেতর যদি t সময় বিদ্যুৎ প্রবাহিত করা হয় তাহলে তার ভেতর Pt শস্তি দেওয়া হয়।",
+            "pdf_page": 322,
+            "bbox_normalized": [
+              0.10483,
+              0.75632,
+              0.89517,
+              0.78158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো একটি বৈদ্যুতিক যন্ত্রে প্রতি সেকেন্ডে কী পরিমাণ বৈদ্যুতিক শন্তি খরচ হচ্ছে সেটি খুব সহজেই VI থেকে বের করতে পারব।",
+            "pdf_page": 323,
+            "bbox_normalized": [
+              0.09793,
+              0.17421,
+              0.89655,
+              0.40158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর সাথে মোট সময় গুণ করে ব্যবহৃত মোট বৈদ্যুতিক শন্তি বের করা হয়।",
+            "pdf_page": 323,
+            "bbox_normalized": [
+              0.09793,
+              0.17421,
+              0.89655,
+              0.40158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বৈদ্যুতিক “KE ব্যয়ের প্রচলিত একক হচ্ছে কিলোওয়াট-ঘণ্টা (kWh) | এই একককে বোর্ড অব ট্রেড (BOT) ইউনিট বা সংক্ষপে ইউনিট বলে।",
+            "pdf_page": 323,
+            "bbox_normalized": [
+              0.09793,
+              0.17421,
+              0.89655,
+              0.40158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা যে বিদ্যুৎ বিল.পরিশোধ করি তা এই এককেই হিসাব করা হয়।",
+            "pdf_page": 323,
+            "bbox_normalized": [
+              0.09793,
+              0.17421,
+              0.89655,
+              0.40158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমরা যখন বিভব বা পটেনশিয়াল আলোচনা করছিলাম তখন দেখেছি পটেনশিয়াল প্রয়োগ করে চার্জকে সরানো হলে কাজ করা হয় বা শন্তি ক্ষয় হয়।",
+            "pdf_page": 322,
+            "bbox_normalized": [
+              0.1,
+              0.28105,
+              0.89931,
+              0.35526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি রোধের ভেতর যদি t সময় বিদ্যুৎ প্রবাহিত করা হয় তাহলে তার ভেতর Pt শস্তি দেওয়া হয়।",
+            "pdf_page": 322,
+            "bbox_normalized": [
+              0.10483,
+              0.75632,
+              0.89517,
+              0.78158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো একটি বৈদ্যুতিক যন্ত্রে প্রতি সেকেন্ডে কী পরিমাণ বৈদ্যুতিক শন্তি খরচ হচ্ছে সেটি খুব সহজেই VI থেকে বের করতে পারব।",
+            "pdf_page": 323,
+            "bbox_normalized": [
+              0.09793,
+              0.17421,
+              0.89655,
+              0.40158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর সাথে মোট সময় গুণ করে ব্যবহৃত মোট বৈদ্যুতিক শন্তি বের করা হয়।",
+            "pdf_page": 323,
+            "bbox_normalized": [
+              0.09793,
+              0.17421,
+              0.89655,
+              0.40158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোনো একটি বৈদ্যুতিক যন্ত্রে প্রতি সেকেন্ডে কী পরিমাণ বৈদ্যুতিক শন্তি খরচ হচ্ছে সেটি খুব সহজেই VI থেকে বের করতে পারব।",
+            "pdf_page": 323,
+            "bbox_normalized": [
+              0.09793,
+              0.17421,
+              0.89655,
+              0.40158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বৈদ্যুতিক “KE ব্যয়ের প্রচলিত একক হচ্ছে কিলোওয়াট-ঘণ্টা (kWh) | এই একককে বোর্ড অব ট্রেড (BOT) ইউনিট বা সংক্ষপে ইউনিট বলে।",
+            "pdf_page": 323,
+            "bbox_normalized": [
+              0.09793,
+              0.17421,
+              0.89655,
+              0.40158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একই V ও একই I-তে রোধের প্রভাব একভাবে তুলনা নয়।"
+      ],
+      "memory_cue": "একই V ও একই I-তে রোধের প্রভাব একভাবে তুলনা নয়।",
+      "formula_ids": [
+        "electric_power"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_11_4",
+      "number": "11.4",
+      "title": "তড়িৎ শক্তি",
+      "chapter_id": "ssc_physics_bn_2026_ch11",
+      "heading_line": 0,
+      "boundary_status": "editorial_source_page_anchor",
+      "pdf_page_start": 324,
+      "index_title_origin": "editorially_normalized_source_heading",
+      "pdf_page_end": 325,
+      "overview": "বৈদ্যুতিক শক্তি ক্ষমতা ও ব্যবহারের সময়ের গুণফল।",
+      "description_blocks": [
+        {
+          "text": "kW ও ঘণ্টায় হিসাব করলে kWh পাওয়া যায়। পরিবহনে একই ক্ষমতায় বেশি ভোল্টেজে প্রবাহ কমালে তারের I²R ক্ষতি কমতে পারে।",
+          "pdf_page": 324,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "kWh শক্তি, kW ক্ষমতা।",
+          "pdf_page": 324,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_11_4_recall01",
+          "question": "১ kWh কত জুল?",
+          "answer": "৩.৬×১০⁶ J।",
+          "source_pdf_page": 324,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0324.webp",
+      "source_pdf_pages": [
+        324,
+        325
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0324_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যখন দেশের এক জায়গা থেকে অন্য জায়গায় বিদ্যুৎ সরবরাহ করতে হয়, তখন সেটি অনেক উচ্চ ভোল্টেজে নিয়ে যাওয়া হয়।",
+            "pdf_page": 324,
+            "bbox_normalized": [
+              0.09793,
+              0.33789,
+              0.9,
+              0.56632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বৈদ্যুতিক তারে বিদ্যুতের অপচয় কমানোর জন্য এটি করা হয়।",
+            "pdf_page": 324,
+            "bbox_normalized": [
+              0.09793,
+              0.33789,
+              0.9,
+              0.56632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা জানো তাপ হিসেবে প্রতি সেকেন্ডে যে পরিমাণ «fe ক্ষয় হয় সেটি হচ্ছে 157 কাজেই যদি বৈদ্যুতিক তারে কোনো রোধ R না থাকত তাহলে তাপ হিসেবে কোনো শন্তির অপচয় হতো না।",
+            "pdf_page": 324,
+            "bbox_normalized": [
+              0.09793,
+              0.33789,
+              0.9,
+              0.56632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সে জন্য বিদ্যুৎকেন্দ্রে যে বিদ্যুৎ উৎপাদন করা হয় তার বিভবকে বা ভোল্টেজকে সেটিকে স্টেপ আপট্রা্সফর্মার দিয়ে উচ্চ ভোল্টেজে রুপান্তর করা হয়।",
+            "pdf_page": 325,
+            "bbox_normalized": [
+              0.09862,
+              0.10421,
+              0.89931,
+              0.32684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ্রাহকদের ব্যবহারের জন্য বিদ্যুৎশন্তিকে বিতরণ করার আগে স্টেপ ডাউন ট্রাসফর্মার ব্যবহার করে বিদ্যুতের ভোল্টেজকে আবার ব্যবহারযোগ্য নিম্ন ভোল্টেজে নামিয়ে আনা হয়।",
+            "pdf_page": 325,
+            "bbox_normalized": [
+              0.09862,
+              0.10421,
+              0.89931,
+              0.32684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রত্যেকটি বিদ্যুৎকেন্দ্রে একটি নির্দিষ্ট পরিমাণ বিদ্যুৎশন্তি উৎপাদন করে এবং সবগুলো বিদ্যুৎকেন্দ্রের উৎপাদিত বিদ্যুৎ জাতীয় গ্রিডে যোগ হয়।",
+            "pdf_page": 325,
+            "bbox_normalized": [
+              0.09448,
+              0.37474,
+              0.9,
+              0.57526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যখন দেশের এক জায়গা থেকে অন্য জায়গায় বিদ্যুৎ সরবরাহ করতে হয়, তখন সেটি অনেক উচ্চ ভোল্টেজে নিয়ে যাওয়া হয়।",
+            "pdf_page": 324,
+            "bbox_normalized": [
+              0.09793,
+              0.33789,
+              0.9,
+              0.56632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বৈদ্যুতিক তারে বিদ্যুতের অপচয় কমানোর জন্য এটি করা হয়।",
+            "pdf_page": 324,
+            "bbox_normalized": [
+              0.09793,
+              0.33789,
+              0.9,
+              0.56632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা জানো তাপ হিসেবে প্রতি সেকেন্ডে যে পরিমাণ «fe ক্ষয় হয় সেটি হচ্ছে 157 কাজেই যদি বৈদ্যুতিক তারে কোনো রোধ R না থাকত তাহলে তাপ হিসেবে কোনো শন্তির অপচয় হতো না।",
+            "pdf_page": 324,
+            "bbox_normalized": [
+              0.09793,
+              0.33789,
+              0.9,
+              0.56632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সে জন্য বিদ্যুৎকেন্দ্রে যে বিদ্যুৎ উৎপাদন করা হয় তার বিভবকে বা ভোল্টেজকে সেটিকে স্টেপ আপট্রা্সফর্মার দিয়ে উচ্চ ভোল্টেজে রুপান্তর করা হয়।",
+            "pdf_page": 325,
+            "bbox_normalized": [
+              0.09862,
+              0.10421,
+              0.89931,
+              0.32684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তোমরা জানো তাপ হিসেবে প্রতি সেকেন্ডে যে পরিমাণ «fe ক্ষয় হয় সেটি হচ্ছে 157 কাজেই যদি বৈদ্যুতিক তারে কোনো রোধ R না থাকত তাহলে তাপ হিসেবে কোনো শন্তির অপচয় হতো না।",
+            "pdf_page": 324,
+            "bbox_normalized": [
+              0.09793,
+              0.33789,
+              0.9,
+              0.56632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "kWh শক্তি, kW ক্ষমতা।"
+      ],
+      "memory_cue": "kWh শক্তি, kW ক্ষমতা।",
+      "formula_ids": [
+        "electric_energy"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_11_5",
+      "chapter_id": "ssc_physics_bn_2026_ch11",
+      "number": "11.5",
+      "title": "বিদ্যুতের নিরাপদ ব্যবহার",
+      "pdf_page_start": 325,
+      "heading_line": 21,
+      "heading_bbox": [
+        0.10552,
+        0.66842,
+        0.77724,
+        0.69579
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Safe Use of Electricity",
+      "pdf_page_end": 328,
+      "ocr_title": "বিদ্যুতের নিরাপদ ব্যবহার",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "নিরোধন, আর্থিং ও সঠিক সুরক্ষাযন্ত্র বৈদ্যুতিক ঝুঁকি কমাতে সাহায্য করে।",
+      "description_blocks": [
+        {
+          "text": "ফিউজ বা সার্কিট ব্রেকার অতিপ্রবাহে বিচ্ছিন্ন করে; আর্থিং ত্রুটিপ্রবাহের পথ দিতে পারে। এগুলো যথাযথ নকশা ও স্থাপনের অংশ।",
+          "pdf_page": 325,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ভেজা অবস্থা শরীরের কার্যকর রোধ কমিয়ে ঝুঁকি বাড়াতে পারে।",
+          "pdf_page": 325,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_11_5_recall01",
+          "question": "ফিউজ সাধারণত কোন তারে বসানো হয়?",
+          "answer": "লাইভ বা ফেজ তারে, উপযুক্ত বর্তনী নকশায়।",
+          "source_pdf_page": 325,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0325.webp",
+      "source_pdf_pages": [
+        325,
+        326,
+        327,
+        328
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_11_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            327,
+            328
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "করলে আমরা বিদ্যুতের ব্যবহারের কথা বলে শেষ করতে পারব না।",
+            "pdf_page": 326,
+            "bbox_normalized": [
+              0.09931,
+              0.10789,
+              0.89862,
+              0.20632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৮) ভালো সংযোগ: যখন কোনো বৈদ্যুতিক যন্ত্রপাতি ব্যবহার করার সময় অনেক বিদ্যুৎ ব্যবহার হয়, তখন বৈদ্যুতিক সংযোগগুলো খুব ভালো হতে হয়।",
+            "pdf_page": 326,
+            "bbox_normalized": [
+              0.10069,
+              0.76684,
+              0.89724,
+              0.86474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভোল্টেজহীন নিরপেক্ষ তারটি নিরাপদ কিন্তু উচ্চ বিভবের তারটি অনিরাপদ, তাই সতর্কভাবে ব্যবহার করতে হয়।",
+            "pdf_page": 327,
+            "bbox_normalized": [
+              0.09931,
+              0.67842,
+              0.89655,
+              0.80474
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(9) সার্কিট ব্রেকার এবং ফিউজ: বিদ্যুতের বড় বড় দুর্ঘটনা হয় যখন হঠাৎ কোনো একটা ত্রুটির কারণে অনেক বেশি বিদ্যুৎ প্রবাহিত হয়।",
+            "pdf_page": 327,
+            "bbox_normalized": [
+              0.09655,
+              0.16579,
+              0.89862,
+              0.37211
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হঠাৎ করে বিপজ্জনক বিদ্যুৎ প্রবাহ বন্ধ করার জন্য সার্কিট ব্রেকার কিংবা ফিউজ ব্যবহার করা হয়।",
+            "pdf_page": 327,
+            "bbox_normalized": [
+              0.09655,
+              0.16579,
+              0.89862,
+              0.37211
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "| ১১.১৬ ছবিতে বিদ্যুতের ব্যবহার নিয়ে কী কী বিপজ্জনক কাজ করা হচ্ছে?",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.13793,
+              0.71368,
+              0.86138,
+              0.75211
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "করলে আমরা বিদ্যুতের ব্যবহারের কথা বলে শেষ করতে পারব না।",
+            "pdf_page": 326,
+            "bbox_normalized": [
+              0.09931,
+              0.10789,
+              0.89862,
+              0.20632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৮) ভালো সংযোগ: যখন কোনো বৈদ্যুতিক যন্ত্রপাতি ব্যবহার করার সময় অনেক বিদ্যুৎ ব্যবহার হয়, তখন বৈদ্যুতিক সংযোগগুলো খুব ভালো হতে হয়।",
+            "pdf_page": 326,
+            "bbox_normalized": [
+              0.10069,
+              0.76684,
+              0.89724,
+              0.86474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভোল্টেজহীন নিরপেক্ষ তারটি নিরাপদ কিন্তু উচ্চ বিভবের তারটি অনিরাপদ, তাই সতর্কভাবে ব্যবহার করতে হয়।",
+            "pdf_page": 327,
+            "bbox_normalized": [
+              0.09931,
+              0.67842,
+              0.89655,
+              0.80474
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(9) সার্কিট ব্রেকার এবং ফিউজ: বিদ্যুতের বড় বড় দুর্ঘটনা হয় যখন হঠাৎ কোনো একটা ত্রুটির কারণে অনেক বেশি বিদ্যুৎ প্রবাহিত হয়।",
+            "pdf_page": 327,
+            "bbox_normalized": [
+              0.09655,
+              0.16579,
+              0.89862,
+              0.37211
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "করলে আমরা বিদ্যুতের ব্যবহারের কথা বলে শেষ করতে পারব না।",
+            "pdf_page": 326,
+            "bbox_normalized": [
+              0.09931,
+              0.10789,
+              0.89862,
+              0.20632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "| ১১.১৬ ছবিতে বিদ্যুতের ব্যবহার নিয়ে কী কী বিপজ্জনক কাজ করা হচ্ছে?",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.13793,
+              0.71368,
+              0.86138,
+              0.75211
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ভেজা অবস্থা শরীরের কার্যকর রোধ কমিয়ে ঝুঁকি বাড়াতে পারে।"
+      ],
+      "memory_cue": "ভেজা অবস্থা শরীরের কার্যকর রোধ কমিয়ে ঝুঁকি বাড়াতে পারে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_11_6",
+      "chapter_id": "ssc_physics_bn_2026_ch11",
+      "number": "11.6",
+      "title": "বাসাবাড়িতে তড়িৎ বর্তনীর নকশা",
+      "pdf_page_start": 328,
+      "heading_line": 13,
+      "heading_bbox": [
+        0.10621,
+        0.76421,
+        0.53586,
+        0.79421
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 333,
+      "ocr_title": "বাসাবাড়িতে তড়িৎ বর্তনীর নকশা",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "বাসাবাড়ির যন্ত্র সাধারণত সমান্তরালে যুক্ত থাকে।",
+      "description_blocks": [
+        {
+          "text": "প্রতিটি শাখা প্রায় একই সরবরাহ ভোল্টেজ পায় এবং আলাদা নিয়ন্ত্রণ সম্ভব হয়। লাইভ, নিউট্রাল ও আর্থের কাজ আলাদা।",
+          "pdf_page": 328,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সমান্তরালে স্বাধীন শাখা, একই V।",
+          "pdf_page": 328,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "করতে পারবে।",
+          "pdf_page": 330
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_11_6_recall01",
+          "question": "বাড়ির বাতিগুলো শ্রেণিতে বসানো হয় না কেন?",
+          "answer": "একটির পরিবর্তন বা বিচ্ছিন্নতা অন্যগুলোর কাজকে প্রভাবিত করত।",
+          "source_pdf_page": 328,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0328.webp",
+      "source_pdf_pages": [
+        328,
+        329,
+        333
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_11_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            328,
+            329,
+            330,
+            332
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0332_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বিদ্যুৎকেন্দ্র থেকে সাপ্লাই ক্যাবল দিয়ে সেটি একটি বাসায় সরবরাহ করা হয়।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.09931,
+              0.84737,
+              0.9,
+              0.92158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি বাসায় বিদ্যুৎ সরবরাহ করার জন্য একটি সার্কিট কেমন হতে পারে সেটি ১১.১৭ চিত্রে দেখানো হয়েছে।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.09931,
+              0.84737,
+              0.9,
+              0.92158
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লাইনটি লাল রং এবং নিউট্রাল লাইনটি নীল রং দিয়ে দেখানো হয়েছে।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.10207,
+              0.92316,
+              0.89931,
+              0.94789
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ১১.১৭ : একটি বাসায় বিদ্যুৎ সরবরাহ করার জন্য সম্ভাব্য বিদ্যুৎ বর্তনী।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.22276,
+              0.53842,
+              0.77172,
+              0.56211
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যর তালে বিদ্যুৎপ্রবাহ সব সময়ই দুটি ভিন্ন পথে হতে পারে।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.10207,
+              0.65316,
+              0.90069,
+              0.70474
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(খ) একটি ড্রাইসেলের তড়িচ্চালক শস্তি 1.5 V বলতে কী বোঝায়?",
+            "pdf_page": 333,
+            "bbox_normalized": [
+              0.1069,
+              0.42105,
+              0.8931,
+              0.58053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বিদ্যুৎকেন্দ্র থেকে সাপ্লাই ক্যাবল দিয়ে সেটি একটি বাসায় সরবরাহ করা হয়।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.09931,
+              0.84737,
+              0.9,
+              0.92158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি বাসায় বিদ্যুৎ সরবরাহ করার জন্য একটি সার্কিট কেমন হতে পারে সেটি ১১.১৭ চিত্রে দেখানো হয়েছে।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.09931,
+              0.84737,
+              0.9,
+              0.92158
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লাইনটি লাল রং এবং নিউট্রাল লাইনটি নীল রং দিয়ে দেখানো হয়েছে।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.10207,
+              0.92316,
+              0.89931,
+              0.94789
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ১১.১৭ : একটি বাসায় বিদ্যুৎ সরবরাহ করার জন্য সম্ভাব্য বিদ্যুৎ বর্তনী।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.22276,
+              0.53842,
+              0.77172,
+              0.56211
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "(খ) একটি ড্রাইসেলের তড়িচ্চালক শস্তি 1.5 V বলতে কী বোঝায়?",
+            "pdf_page": 333,
+            "bbox_normalized": [
+              0.1069,
+              0.42105,
+              0.8931,
+              0.58053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সমান্তরালে স্বাধীন শাখা, একই V।"
+      ],
+      "memory_cue": "সমান্তরালে স্বাধীন শাখা, একই V।",
+      "formula_ids": [
+        "parallel"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

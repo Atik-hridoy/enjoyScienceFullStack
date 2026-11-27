@@ -1,0 +1,707 @@
+{
+  "chapter_id": "ssc_biology_bn_2026_ch03",
+  "number": "3",
+  "title": "কোষ বিভাজন",
+  "pdf_page_start": 55,
+  "pdf_page_end": 68,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_biology_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_biology_bn_2026_lesson_3_1",
+      "chapter_id": "ssc_biology_bn_2026_ch03",
+      "number": "3.1",
+      "title": "কোষ বিভাজন এবং তার প্রকারভেদ",
+      "pdf_page_start": 57,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10345,
+        0.09105,
+        0.54414,
+        0.11368
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 64,
+      "ocr_title": "কোষ বিভাজন এবং তার প্রকারভেদ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "কোষ বিভাজনে একটি কোষ থেকে নতুন কোষ তৈরি হয়।",
+      "description_blocks": [
+        {
+          "text": "বৃদ্ধি, মেরামত ও প্রজননে বিভাজন প্রয়োজন। নিউক্লিয়াসের বিভাজন ও সাইটোপ্লাজমের বিভাজন আলাদা ধাপ হিসেবে বোঝা যায়।",
+          "pdf_page": 57,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "নতুন কোষ তৈরির সঙ্গে DNA-এর সুষ্ঠু বণ্টন যুক্ত।",
+          "pdf_page": 57,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_3_1_recall01",
+          "question": "দেহের ক্ষত সারতে কোষ বিভাজন কেন লাগে?",
+          "answer": "নষ্ট কোষের জায়গায় নতুন কোষ তৈরি করতে।",
+          "source_pdf_page": 57,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_biology_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0057.webp",
+      "source_pdf_pages": [
+        57
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_biology_bn_2026_lesson_3_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            58,
+            59,
+            60,
+            61,
+            62,
+            64
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এককোষী নিষিন্ত ডিম্বাণু থেকে কোষ বিভাজন প্রক্রিয়ায় একসময় কোটি কোটি কোষের একটি পরিণত মানুষের সৃষ্টি হয়।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09793,
+              0.16158,
+              0.89793,
+              0.43211
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার কোষ বিভাজনের মাধ্যমেই পুং ও স্ত্রী গ্যামেট সৃষ্টি হয়ে নতুন প্রজন্মের জন্ম হয়।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09793,
+              0.16158,
+              0.89793,
+              0.43211
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিভাজনের মাধ্যমে কোষের সংখ্যাবৃদ্ধি জীবদেহের একটি স্বাভাবিক এবং অতি গুরুত্বপূর্ণ বৈশিষ্ট্য।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09793,
+              0.16158,
+              0.89793,
+              0.43211
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এদের বলা হয় এককোষী (unicellular) জীব, যেমন ব্যাকটেরিয়া, ত্যামিবা, প্লাজমোডিয়াম ইত্যাদি এককোষী জীব বিভাজনের মাধ্যমেই একটি থেকে অসংখ্য এককোষী জীব উৎপন্ন করে | আবার অনেক জীব একাধিক কোষ দিয়ে গঠিত।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09793,
+              0.16158,
+              0.89793,
+              0.43211
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মানুষ, বট গাছ, তিমি মাছ ইত্যাদি জীব কোটি কোটি কোষ দিয়ে গঠিত।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09793,
+              0.16158,
+              0.89793,
+              0.43211
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিশালদেহী একটি বট গাছের সূচনাও ঘটে একটি মাত্র কোষ (জাইগোট বা নিষিন্ত ডিম্বাণু) থেকে ।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09793,
+              0.16158,
+              0.89793,
+              0.43211
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এককোষী নিষিন্ত ডিম্বাণু থেকে কোষ বিভাজন প্রক্রিয়ায় একসময় কোটি কোটি কোষের একটি পরিণত মানুষের সৃষ্টি হয়।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09793,
+              0.16158,
+              0.89793,
+              0.43211
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার কোষ বিভাজনের মাধ্যমেই পুং ও স্ত্রী গ্যামেট সৃষ্টি হয়ে নতুন প্রজন্মের জন্ম হয়।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09793,
+              0.16158,
+              0.89793,
+              0.43211
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিভাজনের মাধ্যমে কোষের সংখ্যাবৃদ্ধি জীবদেহের একটি স্বাভাবিক এবং অতি গুরুত্বপূর্ণ বৈশিষ্ট্য।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09793,
+              0.16158,
+              0.89793,
+              0.43211
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এদের বলা হয় এককোষী (unicellular) জীব, যেমন ব্যাকটেরিয়া, ত্যামিবা, প্লাজমোডিয়াম ইত্যাদি এককোষী জীব বিভাজনের মাধ্যমেই একটি থেকে অসংখ্য এককোষী জীব উৎপন্ন করে | আবার অনেক জীব একাধিক কোষ দিয়ে গঠিত।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09793,
+              0.16158,
+              0.89793,
+              0.43211
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "নতুন কোষ তৈরির সঙ্গে DNA-এর সুষ্ঠু বণ্টন যুক্ত।"
+      ],
+      "memory_cue": "নতুন কোষ তৈরির সঙ্গে DNA-এর সুষ্ঠু বণ্টন যুক্ত।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_biology_bn_2026_lesson_3_2",
+      "chapter_id": "ssc_biology_bn_2026_ch03",
+      "number": "3.2",
+      "title": "মাইটোসিস",
+      "pdf_page_start": 57,
+      "heading_line": 16,
+      "heading_bbox": [
+        0.10069,
+        0.49842,
+        0.39724,
+        0.52316
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Mitosis",
+      "pdf_page_end": 64,
+      "ocr_title": "মাইটোসিস",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "মাইটোসিসে সাধারণত সমসংখ্যক ক্রোমোসোমযুক্ত দুই অপত্য কোষ তৈরি হয়।",
+      "description_blocks": [
+        {
+          "text": "বিভাজনের আগে DNA প্রতিলিপি হয়। প্রোফেজ, মেটাফেজ, অ্যানাফেজ ও টেলোফেজে ক্রোমোসোম বিন্যস্ত হয়ে সমানভাবে পৃথক হয়।",
+          "pdf_page": 57,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বৃদ্ধি ও মেরামতে ক্রোমোসোমসংখ্যা বজায় থাকে।",
+          "pdf_page": 57,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_3_2_recall01",
+          "question": "মাইটোসিসে সিস্টার ক্রোমাটিড কখন পৃথক হয়?",
+          "answer": "অ্যানাফেজে।",
+          "source_pdf_page": 57,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_biology_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0057.webp",
+      "source_pdf_pages": [
+        57,
+        63
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_biology_bn_2026_lesson_3_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            58,
+            59,
+            60,
+            61,
+            62,
+            64
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মাইটোসিসে নিউক্লিয়াস প্রায় সমানভাবে একবার বিভাজিত হয়।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09724,
+              0.54,
+              0.89862,
+              0.80579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রাণীর দেহকোষে এবং উদ্ভিদের বর্ধনশীল অংশের ভাজক টিস্যু, যেমন: কাণ্ড ও মূলের অগ্রভাগ, FPA এবং ভুণমূল, বর্ধনশীল পাতা, মুকুল ইত্যাদিতে মাইটোসিস প্রক্রিয়ায় বিভাজন হয়।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09724,
+              0.54,
+              0.89862,
+              0.80579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্ণনার সুবিধার জন্য মাইটোসিসের নিউক্লিয়াসের বিভাজন প্রক্রিয়াকে পাঁচটি পর্যায়ে ভাগ করা হয়ে থাকে, পর্যায়গুলো হচ্ছে: প্রোফেজ, প্রো-মেটাফেজ, মেটাফেজ, আযানাফেজ এবং টেলোফেজ।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.10069,
+              0.84579,
+              0.90069,
+              0.96421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই কোষ বিভাজন প্রক্রিয়ায় প্রকৃত বা সুকেন্দ্রিক কোষ একটি ধারাবাহিক প্রক্রিয়ায় বিভন্ত হয়ে দুটি অপত্য কোষে পরিণত হয়।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09724,
+              0.54,
+              0.89862,
+              0.80579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মাইটোসিস প্রক্রিয়ায় কোষ বিভাজনের কারণে প্রতিটি কোষের নিউক্লিয়াস এবং সাইটোপ্লাজমের মধ্যকার আয়তন ও পরিমাণগত ভারসাম্য রক্ষিত হয়।",
+            "pdf_page": 63,
+            "bbox_normalized": [
+              0.09931,
+              0.15737,
+              0.90069,
+              0.57842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মাইটোসিস বিভাজনের ফলে অসংখ্য কোষ সৃষ্টির মাধ্যমে পূর্ণ জীবে পরিণত হয়।",
+            "pdf_page": 63,
+            "bbox_normalized": [
+              0.09931,
+              0.15737,
+              0.90069,
+              0.57842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মাইটোসিসে নিউক্লিয়াস প্রায় সমানভাবে একবার বিভাজিত হয়।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09724,
+              0.54,
+              0.89862,
+              0.80579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রাণীর দেহকোষে এবং উদ্ভিদের বর্ধনশীল অংশের ভাজক টিস্যু, যেমন: কাণ্ড ও মূলের অগ্রভাগ, FPA এবং ভুণমূল, বর্ধনশীল পাতা, মুকুল ইত্যাদিতে মাইটোসিস প্রক্রিয়ায় বিভাজন হয়।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09724,
+              0.54,
+              0.89862,
+              0.80579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্ণনার সুবিধার জন্য মাইটোসিসের নিউক্লিয়াসের বিভাজন প্রক্রিয়াকে পাঁচটি পর্যায়ে ভাগ করা হয়ে থাকে, পর্যায়গুলো হচ্ছে: প্রোফেজ, প্রো-মেটাফেজ, মেটাফেজ, আযানাফেজ এবং টেলোফেজ।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.10069,
+              0.84579,
+              0.90069,
+              0.96421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই কোষ বিভাজন প্রক্রিয়ায় প্রকৃত বা সুকেন্দ্রিক কোষ একটি ধারাবাহিক প্রক্রিয়ায় বিভন্ত হয়ে দুটি অপত্য কোষে পরিণত হয়।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.09724,
+              0.54,
+              0.89862,
+              0.80579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বর্ণনার সুবিধার জন্য মাইটোসিসের নিউক্লিয়াসের বিভাজন প্রক্রিয়াকে পাঁচটি পর্যায়ে ভাগ করা হয়ে থাকে, পর্যায়গুলো হচ্ছে: প্রোফেজ, প্রো-মেটাফেজ, মেটাফেজ, আযানাফেজ এবং টেলোফেজ।",
+            "pdf_page": 57,
+            "bbox_normalized": [
+              0.10069,
+              0.84579,
+              0.90069,
+              0.96421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বৃদ্ধি ও মেরামতে ক্রোমোসোমসংখ্যা বজায় থাকে।"
+      ],
+      "memory_cue": "বৃদ্ধি ও মেরামতে ক্রোমোসোমসংখ্যা বজায় থাকে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_biology_bn_2026_lesson_3_3",
+      "chapter_id": "ssc_biology_bn_2026_ch03",
+      "number": "3.3",
+      "title": "মিয়োসিস",
+      "pdf_page_start": 64,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.1,
+        0.10684,
+        0.38828,
+        0.13158
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Meiosis",
+      "pdf_page_end": 68,
+      "ocr_title": "মিয়োসিস",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "মিয়োসিসে ক্রোমোসোমসংখ্যা অর্ধেক হয়।",
+      "description_blocks": [
+        {
+          "text": "একবার DNA প্রতিলিপির পর দুই দফা বিভাজন ঘটে। সমসংস্থ ক্রোমোসোমের বিনিময় ও স্বাধীন বণ্টন বৈচিত্র্য তৈরিতে সাহায্য করে।",
+          "pdf_page": 64,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মিয়োসিস-১: সমসংস্থ ক্রোমোসোম পৃথক; মিয়োসিস-২: ক্রোমাটিড পৃথক।",
+          "pdf_page": 64,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_3_3_recall01",
+          "question": "যৌন প্রজননে মিয়োসিসের গুরুত্ব কী?",
+          "answer": "নিষেকের পর প্রজন্মে ক্রোমোসোমসংখ্যা স্থির রাখে।",
+          "source_pdf_page": 64,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_biology_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0064.webp",
+      "source_pdf_pages": [
+        64,
+        65
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_biology_bn_2026_lesson_3_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            64,
+            65,
+            66,
+            68
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মিয়োসিস বিভাজনের এক চকে নিউক্লিয়াস দুবার বিভাজিত হয়।",
+            "pdf_page": 64,
+            "bbox_normalized": [
+              0.09724,
+              0.15526,
+              0.89724,
+              0.31211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই বিভাজনে মাতৃকোষের যে দুটি নিউক্লিয়াস পাওয়া যায়, দ্বিতীয়বারে তার প্রতিটিই আবার দুটি কোষে বিভাজিত হয়।",
+            "pdf_page": 64,
+            "bbox_normalized": [
+              0.09724,
+              0.15526,
+              0.89724,
+              0.31211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই সব মিলিয়ে চূড়ান্ত ফল হলো, মিয়োসিস বিভাজনে একটি মাতৃকোষ থেকে চারটি অপত্য কোষ পাওয়া যায়, যেগুলোর প্রতিটিই মাতৃকোষের অর্ধেকসংখ্যক ক্লোমোজোম ধারণ করে (কাজেই ট0াবএ-এর পরিমাণও হয় প্রায় অর্ধেক)।",
+            "pdf_page": 64,
+            "bbox_normalized": [
+              0.09724,
+              0.15526,
+              0.89724,
+              0.31211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জনন কোষ সৃষ্টির সময় এবং এক সময় যখন এ রকম ঘটে, তখন কোষের অর্ধেক ক্লোমোজোম সংখ্যার সে অবস্থাকে হ্যাপ্লয়েড (0) বলে।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.09655,
+              0.09842,
+              0.89724,
+              0.62158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন দুটি হ্যাপ্পয়েড কোষের মিলন ঘটে, তখন সে অবস্থাকে ডিগপ্লয়েড (27) বলে।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.09655,
+              0.09842,
+              0.89724,
+              0.62158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ মিয়োসিস কোষ বিভাজন হয় বলেই প্রতিটি প্রজাতির বৈশিষ্ট্য বংশপরম্পরায় টিকে থাকতে পারে।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.09655,
+              0.09842,
+              0.89724,
+              0.62158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মিয়োসিস বিভাজনের এক চকে নিউক্লিয়াস দুবার বিভাজিত হয়।",
+            "pdf_page": 64,
+            "bbox_normalized": [
+              0.09724,
+              0.15526,
+              0.89724,
+              0.31211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই বিভাজনে মাতৃকোষের যে দুটি নিউক্লিয়াস পাওয়া যায়, দ্বিতীয়বারে তার প্রতিটিই আবার দুটি কোষে বিভাজিত হয়।",
+            "pdf_page": 64,
+            "bbox_normalized": [
+              0.09724,
+              0.15526,
+              0.89724,
+              0.31211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই সব মিলিয়ে চূড়ান্ত ফল হলো, মিয়োসিস বিভাজনে একটি মাতৃকোষ থেকে চারটি অপত্য কোষ পাওয়া যায়, যেগুলোর প্রতিটিই মাতৃকোষের অর্ধেকসংখ্যক ক্লোমোজোম ধারণ করে (কাজেই ট0াবএ-এর পরিমাণও হয় প্রায় অর্ধেক)।",
+            "pdf_page": 64,
+            "bbox_normalized": [
+              0.09724,
+              0.15526,
+              0.89724,
+              0.31211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জনন কোষ সৃষ্টির সময় এবং এক সময় যখন এ রকম ঘটে, তখন কোষের অর্ধেক ক্লোমোজোম সংখ্যার সে অবস্থাকে হ্যাপ্লয়েড (0) বলে।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.09655,
+              0.09842,
+              0.89724,
+              0.62158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তাই সব মিলিয়ে চূড়ান্ত ফল হলো, মিয়োসিস বিভাজনে একটি মাতৃকোষ থেকে চারটি অপত্য কোষ পাওয়া যায়, যেগুলোর প্রতিটিই মাতৃকোষের অর্ধেকসংখ্যক ক্লোমোজোম ধারণ করে (কাজেই ট0াবএ-এর পরিমাণও হয় প্রায় অর্ধেক)।",
+            "pdf_page": 64,
+            "bbox_normalized": [
+              0.09724,
+              0.15526,
+              0.89724,
+              0.31211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জনন কোষ সৃষ্টির সময় এবং এক সময় যখন এ রকম ঘটে, তখন কোষের অর্ধেক ক্লোমোজোম সংখ্যার সে অবস্থাকে হ্যাপ্লয়েড (0) বলে।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.09655,
+              0.09842,
+              0.89724,
+              0.62158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন দুটি হ্যাপ্পয়েড কোষের মিলন ঘটে, তখন সে অবস্থাকে ডিগপ্লয়েড (27) বলে।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.09655,
+              0.09842,
+              0.89724,
+              0.62158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ মিয়োসিস কোষ বিভাজন হয় বলেই প্রতিটি প্রজাতির বৈশিষ্ট্য বংশপরম্পরায় টিকে থাকতে পারে।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.09655,
+              0.09842,
+              0.89724,
+              0.62158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মিয়োসিস-১: সমসংস্থ ক্রোমোসোম পৃথক; মিয়োসিস-২: ক্রোমাটিড পৃথক।"
+      ],
+      "memory_cue": "মিয়োসিস-১: সমসংস্থ ক্রোমোসোম পৃথক; মিয়োসিস-২: ক্রোমাটিড পৃথক।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

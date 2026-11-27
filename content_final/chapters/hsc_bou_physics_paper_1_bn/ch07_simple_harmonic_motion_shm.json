@@ -1,0 +1,1999 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_1_bn_ch07",
+  "number": "7",
+  "title": "সরল দোলন গতি",
+  "pdf_page_start": 240,
+  "pdf_page_end": 289,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Simple Harmonic Motion (SHM)",
+  "summary_bn": "সরল দোলন গতির সংজ্ঞা, অন্তরক সমীকরণ ও সমাধান, পর্যায়কাল-কম্পাঙ্ক-দশা, মোট শক্তি, স্প্রিং ও সরল দোলকের সূত্রসমূহ।",
+  "summary_en": "Definition of SHM, differential equation & solution, period/frequency/phase, mechanical energy in SHM, spring-mass system, and simple pendulum.",
+  "laws": [
+    {
+      "id": "ch07_law_01",
+      "name_en": "SHM Differential Equation",
+      "name_bn": "সরল দোলন গতির মূল সমীকরণ",
+      "statement_en": "Restoring acceleration is proportional to displacement from equilibrium and directed opposite to it.",
+      "statement_bn": "ত্বরণ সাম্যাবস্থান থেকে সরণের সমানুপাতিক এবং সর্বদা সাম্যাবস্থানের দিকে মুখ করে থাকে।",
+      "formula": "d²x/dt² + ω²x = 0; x = A sin(ωt + δ)"
+    },
+    {
+      "id": "ch07_law_02",
+      "name_en": "Simple Pendulum Period",
+      "name_bn": "সরল দোলকের পর্যায়কাল সূত্র",
+      "statement_en": "For small oscillations, the period depends on length L and g, independent of bob mass.",
+      "statement_bn": "ক্ষুদ্র কৌণিক বিস্তারে সরল দোলকের পর্যায়কাল কার্যকরী দৈর্ঘ্য L ও g-এর ওপর নির্ভর করে, ভরের ওপর নয়।",
+      "formula": "T = 2π√(L/g); Tspring = 2π√(m/k)"
+    }
+  ],
+  "key_formulas": [
+    "a = -ω²x; v = ω√(A² - x²); vmax = ωA",
+    "Ek = ½k(A² - x²); Ep = ½kx²; Etotal = ½kA²",
+    "T = 2π√(L/g); T = 2π√(m/k)"
+  ],
+  "book_id": "hsc_bou_physics_paper_1_bn",
+  "lessons": [
+    {
+      "number": "7.1",
+      "title": "সরল দোলন গতি",
+      "printed_page": 232,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 241,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12745,
+        0.10051,
+        0.24999,
+        0.12323
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_7_1",
+      "pdf_page_end": 245,
+      "overview": "সরল দোলনে পুনঃস্থাপন ত্বরণ সাম্যাবস্থার দিকে এবং সরণের সমানুপাতিক।",
+      "description_blocks": [
+        {
+          "text": "আদর্শ অবমন্দনহীন মডেলে চলন sinusoidal। শুধু সামনে-পেছনে চললেই SHM হয় না।",
+          "pdf_page": 241,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "সরল দোলন গতি",
+          "term_en": "SHM",
+          "definition_bn": "পর্যায়বৃত্ত গতির ত্বরণ সাম্যাবস্থান থেকে সরণের সমানুপাতিক ও বিপরীতমুখী হলে তাকে সরল দোলন গতি বলে।",
+          "definition_en": "Oscillatory motion with restoring force proportional to negative displacement."
+        }
+      ],
+      "principles": [
+        {
+          "text": "a=−ω²x।",
+          "pdf_page": 241,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " সরল দোলন গতি কী ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 241
+        },
+        {
+          "text": " সরল দোলন গতি সংশ্লিষ্ট রাশি সমূহ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 241
+        },
+        {
+          "text": " সরল দোলন গতির ক্ষেত্রে বলের প্রকৃতি ও বৈশিষ্ট্য ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 241
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_1_recall01",
+          "question": "প্রান্তে কোনটি সর্বোচ্চ—বেগ না ত্বরণের মান?",
+          "answer": "ত্বরণের মান।",
+          "source_pdf_page": 241,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0241.webp",
+      "source_pdf_pages": [
+        241,
+        243,
+        244
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_7_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            241,
+            242,
+            243
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0241_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0241_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0242_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0242_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0243_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0244_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0245_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0245_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "শুধুমাত্র সরল দোলন গতির ধর্মগুলি জানা থাকলেই যেকোনো জটিল দোলন বা কম্পনের বিশ্লেষণ করা সম্ভব হয়।",
+            "pdf_page": 241,
+            "bbox_normalized": [
+              0.11765,
+              0.29621,
+              0.88806,
+              0.58914
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সর্বদাই সাম্যাবস্থান অভিমুখী হলে, ঐ কণার গতিকে সরল দোলন গতি বলা হয়।",
+            "pdf_page": 243,
+            "bbox_normalized": [
+              0.12663,
+              0.83788,
+              0.87897,
+              0.87544
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আবার সেই বিন্দুতে সেই দিকে গতিশীল অবস্থায় ফিরে আসার ঘটনাটিকে পূর্ণদোলন বা পূর্ণকম্পন বলা হয়।",
+            "pdf_page": 244,
+            "bbox_normalized": [
+              0.12663,
+              0.11187,
+              0.87907,
+              0.19047
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দোলনকাল : একটি পূর্ণদোলনের জন্য কোনো কণা যে সময় নেয় তাকে পর্যায়কাল বা দোলনকাল বলা হয়।",
+            "pdf_page": 244,
+            "bbox_normalized": [
+              0.12663,
+              0.11187,
+              0.87907,
+              0.19047
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কম্পাঙ্ক : একক সময়ে কোনো কণা যে কয়টি পূর্ণদোলন সম্পন্ন করে তাকে কম্পাঙ্ক বলা হয়।",
+            "pdf_page": 244,
+            "bbox_normalized": [
+              0.12663,
+              0.11187,
+              0.87907,
+              0.19047
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিস্তার : কোনো কম্পনশীল কণার সাম্যাবস্থান থেকে সর্বাধিক সরণের মানকে বিস্তার বলা হয়।",
+            "pdf_page": 244,
+            "bbox_normalized": [
+              0.12663,
+              0.23245,
+              0.74383,
+              0.26938
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "শুধুমাত্র সরল দোলন গতির ধর্মগুলি জানা থাকলেই যেকোনো জটিল দোলন বা কম্পনের বিশ্লেষণ করা সম্ভব হয়।",
+            "pdf_page": 241,
+            "bbox_normalized": [
+              0.11765,
+              0.29621,
+              0.88806,
+              0.58914
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সর্বদাই সাম্যাবস্থান অভিমুখী হলে, ঐ কণার গতিকে সরল দোলন গতি বলা হয়।",
+            "pdf_page": 243,
+            "bbox_normalized": [
+              0.12663,
+              0.83788,
+              0.87897,
+              0.87544
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আবার সেই বিন্দুতে সেই দিকে গতিশীল অবস্থায় ফিরে আসার ঘটনাটিকে পূর্ণদোলন বা পূর্ণকম্পন বলা হয়।",
+            "pdf_page": 244,
+            "bbox_normalized": [
+              0.12663,
+              0.11187,
+              0.87907,
+              0.19047
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দোলনকাল : একটি পূর্ণদোলনের জন্য কোনো কণা যে সময় নেয় তাকে পর্যায়কাল বা দোলনকাল বলা হয়।",
+            "pdf_page": 244,
+            "bbox_normalized": [
+              0.12663,
+              0.11187,
+              0.87907,
+              0.19047
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "a=−ω²x।",
+        "প্রত্যয়নী বল (Restoring Force): F = -kx; a = -ω²x [ω² = k/m]"
+      ],
+      "memory_cue": "a=−ω²x।\nপ্রত্যয়নী বল (Restoring Force): F = -kx; a = -ω²x [ω² = k/m]",
+      "formula_ids": [
+        "shm"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Simple Harmonic Motion",
+      "overview_en": "Periodic motion where restoring force and acceleration are proportional and opposite to displacement: F = -kx.",
+      "key_elements": [
+        {
+          "label_bn": "প্রত্যয়নী বল",
+          "label_en": "Restoring Force",
+          "value": "F = -kx; a = -ω²x",
+          "unit": "ω² = k/m"
+        }
+      ]
+    },
+    {
+      "number": "7.2",
+      "title": "সরল দোলন গতির অন্তরক সমীকরণ ও তার সমাধান",
+      "printed_page": 236,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 245,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12582,
+        0.10114,
+        0.24565,
+        0.12386
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_7_2",
+      "pdf_page_end": 248,
+      "overview": "SHM-এর অন্তরক সমীকরণ x″+ω²x=০।",
+      "description_blocks": [
+        {
+          "text": "সমাধানে amplitude ও প্রাথমিক দশা প্রাথমিক শর্তে নির্ধারিত হয়। sin বা cos রূপ পরস্পর দশা সরিয়ে সমতুল্য।",
+          "pdf_page": 245,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "সরল দোলন গতির অন্তরক সমীকরণ ও তার সমাধান",
+          "term_en": "SHM Solution",
+          "definition_bn": "অন্তরক সমীকরণ d²x/dt² + ω²x = 0-এর সাধারণ সমাধান x = A sin(ωt + δ)।",
+          "definition_en": "Harmonic displacement, velocity, and acceleration as functions of time."
+        }
+      ],
+      "principles": [
+        {
+          "text": "সমীকরণের সঙ্গে প্রাথমিক শর্ত লাগবে।",
+          "pdf_page": 245,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " সরল দোলন গতির অন্তরক সমীকরণ প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 245
+        },
+        {
+          "text": "যে সরল দোলন গতির অন্তরক সমীকরণের একটি সমাধান তা প্রমাণ করতে পারবেন।",
+          "pdf_page": 245
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_2_recall01",
+          "question": "x=Acosωt-এ t=০-এ অবস্থান কী?",
+          "answer": "A।",
+          "source_pdf_page": 245,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0245.webp",
+      "source_pdf_pages": [
+        245,
+        246
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_7_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            248
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0245_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0245_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0246_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0247_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0248_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0248_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সরল দোলন গতির অন্তরক সমীকরণ (Differential Equation of SHM) : যদি কোনো পর্যাবৃত্ত গতিসম্পন্ন বস্তুর ত্বরণ তার সাম্যাবস্থান থেকে সরণের সমানুপাতিক এবং বিপরীতমুখী অর্থাৎ সর্বদা সাম্য বিন্দু অভিমুখী হয় তবে ঐ বস্তুর গতিকে সরল দোলন গতি বলে।",
+            "pdf_page": 245,
+            "bbox_normalized": [
+              0.11765,
+              0.28485,
+              0.88806,
+              0.38079
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং, এক্ষেত্রে কণার উপর ক্রিয়াশীল বলও সরণের সমানুপাতিক এবং বিপরীতমুখী হবে।",
+            "pdf_page": 245,
+            "bbox_normalized": [
+              0.11765,
+              0.28485,
+              0.88806,
+              0.38079
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৭.৬) নং সমীকরণ হলো সরল দোলন গতির অন্তরক সমীকরণের সমাধান।",
+            "pdf_page": 246,
+            "bbox_normalized": [
+              0.11765,
+              0.43321,
+              0.89337,
+              0.55
+            ],
+            "score": 17,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সরল দোলন গতির অন্তরক সমীকরণ (Differential Equation of SHM) : যদি কোনো পর্যাবৃত্ত গতিসম্পন্ন বস্তুর ত্বরণ তার সাম্যাবস্থান থেকে সরণের সমানুপাতিক এবং বিপরীতমুখী অর্থাৎ সর্বদা সাম্য বিন্দু অভিমুখী হয় তবে ঐ বস্তুর গতিকে সরল দোলন গতি বলে।",
+            "pdf_page": 245,
+            "bbox_normalized": [
+              0.11765,
+              0.28485,
+              0.88806,
+              0.38079
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং, এক্ষেত্রে কণার উপর ক্রিয়াশীল বলও সরণের সমানুপাতিক এবং বিপরীতমুখী হবে।",
+            "pdf_page": 245,
+            "bbox_normalized": [
+              0.11765,
+              0.28485,
+              0.88806,
+              0.38079
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৭.৬) নং সমীকরণ হলো সরল দোলন গতির অন্তরক সমীকরণের সমাধান।",
+            "pdf_page": 246,
+            "bbox_normalized": [
+              0.11765,
+              0.43321,
+              0.89337,
+              0.55
+            ],
+            "score": 17,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সরল দোলন গতির অন্তরক সমীকরণ (Differential Equation of SHM) : যদি কোনো পর্যাবৃত্ত গতিসম্পন্ন বস্তুর ত্বরণ তার সাম্যাবস্থান থেকে সরণের সমানুপাতিক এবং বিপরীতমুখী অর্থাৎ সর্বদা সাম্য বিন্দু অভিমুখী হয় তবে ঐ বস্তুর গতিকে সরল দোলন গতি বলে।",
+            "pdf_page": 245,
+            "bbox_normalized": [
+              0.11765,
+              0.28485,
+              0.88806,
+              0.38079
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৭.৬) নং সমীকরণ হলো সরল দোলন গতির অন্তরক সমীকরণের সমাধান।",
+            "pdf_page": 246,
+            "bbox_normalized": [
+              0.11765,
+              0.43321,
+              0.89337,
+              0.55
+            ],
+            "score": 17,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "সরল দোলন গতির অন্তরক সমীকরণ (Differential Equation of SHM) : যদি কোনো পর্যাবৃত্ত গতিসম্পন্ন বস্তুর ত্বরণ তার সাম্যাবস্থান থেকে সরণের সমানুপাতিক এবং বিপরীতমুখী অর্থাৎ সর্বদা সাম্য বিন্দু অভিমুখী হয় তবে ঐ বস্তুর গতিকে সরল দোলন গতি বলে।",
+            "pdf_page": 245,
+            "bbox_normalized": [
+              0.11765,
+              0.28485,
+              0.88806,
+              0.38079
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং, এক্ষেত্রে কণার উপর ক্রিয়াশীল বলও সরণের সমানুপাতিক এবং বিপরীতমুখী হবে।",
+            "pdf_page": 245,
+            "bbox_normalized": [
+              0.11765,
+              0.28485,
+              0.88806,
+              0.38079
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "সমীকরণের সঙ্গে প্রাথমিক শর্ত লাগবে।",
+        "সমাধান (SHM Eq.): x = A sin(ωt+δ); v = ω√(A²-x²) [A = amplitude]"
+      ],
+      "memory_cue": "সমীকরণের সঙ্গে প্রাথমিক শর্ত লাগবে।\nসমাধান (SHM Eq.): x = A sin(ωt+δ); v = ω√(A²-x²) [A = amplitude]",
+      "formula_ids": [
+        "shm"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Differential Equation of SHM & Solution",
+      "overview_en": "Solving d²x/dt² + ω²x = 0 gives x = A sin(ωt + δ), v = ωA cos(ωt + δ), and a = -ω²x.",
+      "key_elements": [
+        {
+          "label_bn": "সমাধান",
+          "label_en": "SHM Eq.",
+          "value": "x = A sin(ωt+δ); v = ω√(A²-x²)",
+          "unit": "A = amplitude"
+        }
+      ]
+    },
+    {
+      "number": "7.3",
+      "title": "সরল দোলন গতির ক্ষেত্রে বিভিন্ন রাশি এবং বৃত্তাকার গতির সাথে সরল দোলন গতির সম্পর্ক",
+      "printed_page": 239,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 248,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12827,
+        0.10051,
+        0.25023,
+        0.12323
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_7_3",
+      "pdf_page_end": 259,
+      "overview": "SHM-কে সমদ্রুতি বৃত্তীয় গতির এক ব্যাসে প্রক্ষেপণ হিসেবে দেখা যায়।",
+      "description_blocks": [
+        {
+          "text": "বেগের মান ω√(A²−x²) এবং সময়কাল ২π/ω। বৃত্তে বাস্তবে ঘোরা ও সরল পথে প্রক্ষেপিত চলন আলাদা।",
+          "pdf_page": 248,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "সরল দোলন গতির ক্ষেত্রে বিভিন্ন রাশি এবং বৃত্তাকার গতির সাথে সরল দোলন গতির সম্পর্ক",
+          "term_en": "Phase & Period",
+          "definition_bn": "সুষম বৃত্তাকার গতির কোনো ব্যাসের ওপর লম্ব অভিক্ষেপই সরল দোলন গতি।",
+          "definition_en": "SHM corresponds to the 1D projection of uniform circular motion."
+        }
+      ],
+      "principles": [
+        {
+          "text": "বৃত্তের projection দোলন বোঝায়।",
+          "pdf_page": 248,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "সমীকরণটির বিভিন্ন রাশি ব্যাখ্যা করতে পারবেন এবং তাদের মধ্যকার সম্পর্ক স্থাপন করতে",
+          "pdf_page": 248
+        },
+        {
+          "text": "পারবেন।",
+          "pdf_page": 248
+        },
+        {
+          "text": " সরল দোলন গতি ও বৃত্তাকার গতির মধ্যে সম্পর্ক স্থাপন করতে পারবেন।",
+          "pdf_page": 248
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_3_recall01",
+          "question": "সাম্যাবস্থায় বেগের মান কী?",
+          "answer": "ωA।",
+          "source_pdf_page": 248,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0248.webp",
+      "source_pdf_pages": [
+        248,
+        249,
+        250,
+        258
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_7_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            248,
+            251,
+            252,
+            253
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0248_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0248_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0249_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0249_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0250_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0250_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0250_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0251_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0251_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0251_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0251_04",
+        "hsc_bou_physics_paper_1_bn_eq_p0252_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0252_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0252_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0253_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0253_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0254_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0255_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0255_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0256_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0257_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0258_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0258_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0258_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0259_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "একক সময়ে যতটি পূর্ণ দোলন (পূর্ণ পর্যায়) সম্পন্ন হয়, তাকে সরল দোলন গতির কম্পাঙ্ক f বলা হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.86439,
+              0.76714,
+              0.90121
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং, সরল দোলন গতিসম্পন্ন কণার বেগ তার গতিপথের বিভিন্ন অবস্থানে বিভিন্ন হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88804,
+              0.14596
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং, সরল দোলনগতি সম্পন্ন কণার ত্বরণ তার গতিপথের বিভিন্ন অবস্থানে বিভিন্ন হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.14706,
+              0.34735,
+              0.88802,
+              0.42311
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দশা (Phase) ঃ সরল দোলন গতি বিশিষ্ট কণার যেকোনো মুহূর্তের গতির অবস্থাকে দশা বলা হয়।",
+            "pdf_page": 250,
+            "bbox_normalized": [
+              0.11765,
+              0.49192,
+              0.88778,
+              0.62746
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গতির অবস্থা বলতে সেই মুহূর্তে কণাটির সরণ, বেগ, ত্বরণ ইত্যাদি বোঝায়।",
+            "pdf_page": 250,
+            "bbox_normalized": [
+              0.11765,
+              0.49192,
+              0.88778,
+              0.62746
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দশা : সরল দোলন গতি বিশিষ্ট কণার যেকোনো মুহূর্তের গতির অবস্থাকে দশা বলা হয়।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.12582,
+              0.13333,
+              0.87907,
+              0.17026
+            ],
+            "score": 17,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "একক সময়ে যতটি পূর্ণ দোলন (পূর্ণ পর্যায়) সম্পন্ন হয়, তাকে সরল দোলন গতির কম্পাঙ্ক f বলা হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.86439,
+              0.76714,
+              0.90121
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং, সরল দোলন গতিসম্পন্ন কণার বেগ তার গতিপথের বিভিন্ন অবস্থানে বিভিন্ন হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88804,
+              0.14596
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং, সরল দোলনগতি সম্পন্ন কণার ত্বরণ তার গতিপথের বিভিন্ন অবস্থানে বিভিন্ন হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.14706,
+              0.34735,
+              0.88802,
+              0.42311
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দশা (Phase) ঃ সরল দোলন গতি বিশিষ্ট কণার যেকোনো মুহূর্তের গতির অবস্থাকে দশা বলা হয়।",
+            "pdf_page": 250,
+            "bbox_normalized": [
+              0.11765,
+              0.49192,
+              0.88778,
+              0.62746
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "গতির অবস্থা বলতে সেই মুহূর্তে কণাটির সরণ, বেগ, ত্বরণ ইত্যাদি বোঝায়।",
+            "pdf_page": 250,
+            "bbox_normalized": [
+              0.11765,
+              0.49192,
+              0.88778,
+              0.62746
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বৃত্তের projection দোলন বোঝায়।",
+        "পর্যায়কাল (Period): T = 2π/ω = 1/f [s, Hz]"
+      ],
+      "memory_cue": "বৃত্তের projection দোলন বোঝায়।\nপর্যায়কাল (Period): T = 2π/ω = 1/f [s, Hz]",
+      "formula_ids": [
+        "period"
+      ],
+      "external_reference_ids": [],
+      "title_en": "SHM Quantities & Circular Motion Relation",
+      "overview_en": "SHM is the projection of uniform circular motion onto a diameter; defines amplitude, period, frequency, and phase.",
+      "key_elements": [
+        {
+          "label_bn": "পর্যায়কাল",
+          "label_en": "Period",
+          "value": "T = 2π/ω = 1/f",
+          "unit": "s, Hz"
+        }
+      ]
+    },
+    {
+      "number": "7.4",
+      "title": "সরল দোলন গতির শক্তি",
+      "printed_page": 250,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 259,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12337,
+        0.1024,
+        0.24401,
+        0.12513
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_7_4",
+      "pdf_page_end": 264,
+      "overview": "আদর্শ SHM-এ গতিশক্তি ও বিভবশক্তির যোগ স্থির।",
+      "description_blocks": [
+        {
+          "text": "স্প্রিংয়ে U=½kx² এবং মোট E=½kA²। প্রান্তে শক্তি সম্পূর্ণ বিভবে, সাম্যে গতিশক্তি সর্বোচ্চ।",
+          "pdf_page": 259,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "সরল দোলন গতির শক্তি",
+          "term_en": "Energy in SHM",
+          "definition_bn": "সাম্যাবস্থানে গতিশক্তি সর্বোচ্চ এবং বিস্তার অবস্থানে বিভবশক্তি সর্বোচ্চ; মোট শক্তি ½kA² ধ্রুব।",
+          "definition_en": "Continuous interchange between kinetic and potential energy while total energy stays ½kA²."
+        }
+      ],
+      "principles": [
+        {
+          "text": "শক্তির রূপ বদলায়, মোট স্থির।",
+          "pdf_page": 259,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " সরল দোলন গতির ক্ষেত্রে বিভব শক্তি ও গতি শক্তি হিসাব করতে পারবেন।",
+          "pdf_page": 259
+        },
+        {
+          "text": " লেখচিত্র ব্যবহার করে সরল দোলন গতি সম্পন্ন বস্তুর মোট যান্ত্রিক শক্তির সংরক্ষণশীলতা প্রমাণ করতে পারবেন।",
+          "pdf_page": 259
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_4_recall01",
+          "question": "x=০-এ স্প্রিংয়ের U কত?",
+          "answer": "নির্বাচিত শূন্যস্তরে শূন্য।",
+          "source_pdf_page": 259,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0259.webp",
+      "source_pdf_pages": [
+        259,
+        260
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_7_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            260,
+            261,
+            264
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0259_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0260_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0261_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0261_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0262_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0263_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0264_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আবার, সাম্যাবস্থান ছাড়া অন্যত্র কণার ওপর প্রত্যায়নী বল ক্রিয়া করে; ফলে ওই বলের বিরুদ্ধে কণাকে সরাতে যে কার্য করতে হয় তা কণার মধ্যে বিভবশক্তি হিসেবে সঞ্চিত থাকে।",
+            "pdf_page": 259,
+            "bbox_normalized": [
+              0.11765,
+              0.32083,
+              0.88885,
+              0.3947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব, সরল দোলন গতি সম্পন্ন কোনো কণার সাম্যাবস্থানে বিভবশক্তির শূন্য হয় এবং বিস্তারের উভয় প্রান্তবিন্দুতে সর্বোচ্চ হয়।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.11765,
+              0.51528,
+              0.88802,
+              0.55126
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সরল দোলন গতিসম্পন্ন কোনো বস্তকণার সরণের পরিবর্তনের সঙ্গে সঙ্গে গতিশক্তি ও বিভবশক্তি কীভাবে পরিবর্তিত হয় তা নিম্নলিখিত সারণিতে দেখানো হলো।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.11765,
+              0.73056,
+              0.88803,
+              0.90101
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেক্ষেত্রে বস্তুকণাটির শক্তি পারিপার্শ্বিক অন্য বস্তুতে (যেমন বিভিন্ন বায়ুকণায়) স্থানান্তরিত হয়।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.11765,
+              0.73056,
+              0.88803,
+              0.90101
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং সরল দোলন গতিসম্পন্ন যেকোনো বস্তুকণার গতির সঙ্গে সঙ্গে তার গতিশক্তি ও বিভবশক্তি- উভয়েই পরিবর্তিত হলেও মোট যান্ত্রিক শক্তি অপরিবর্তিত থাকে।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.11765,
+              0.73056,
+              0.88803,
+              0.90101
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বাহ্যিক কারণে (যেমন বায়ুর বাধার জন্য) দোলন গতির বিস্তার কমতে থাকলে মোট শক্তিও কমতে থাকে।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.11765,
+              0.73056,
+              0.88803,
+              0.90101
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আবার, সাম্যাবস্থান ছাড়া অন্যত্র কণার ওপর প্রত্যায়নী বল ক্রিয়া করে; ফলে ওই বলের বিরুদ্ধে কণাকে সরাতে যে কার্য করতে হয় তা কণার মধ্যে বিভবশক্তি হিসেবে সঞ্চিত থাকে।",
+            "pdf_page": 259,
+            "bbox_normalized": [
+              0.11765,
+              0.32083,
+              0.88885,
+              0.3947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব, সরল দোলন গতি সম্পন্ন কোনো কণার সাম্যাবস্থানে বিভবশক্তির শূন্য হয় এবং বিস্তারের উভয় প্রান্তবিন্দুতে সর্বোচ্চ হয়।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.11765,
+              0.51528,
+              0.88802,
+              0.55126
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সরল দোলন গতিসম্পন্ন কোনো বস্তকণার সরণের পরিবর্তনের সঙ্গে সঙ্গে গতিশক্তি ও বিভবশক্তি কীভাবে পরিবর্তিত হয় তা নিম্নলিখিত সারণিতে দেখানো হলো।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.11765,
+              0.73056,
+              0.88803,
+              0.90101
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেক্ষেত্রে বস্তুকণাটির শক্তি পারিপার্শ্বিক অন্য বস্তুতে (যেমন বিভিন্ন বায়ুকণায়) স্থানান্তরিত হয়।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.11765,
+              0.73056,
+              0.88803,
+              0.90101
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আবার, সাম্যাবস্থান ছাড়া অন্যত্র কণার ওপর প্রত্যায়নী বল ক্রিয়া করে; ফলে ওই বলের বিরুদ্ধে কণাকে সরাতে যে কার্য করতে হয় তা কণার মধ্যে বিভবশক্তি হিসেবে সঞ্চিত থাকে।",
+            "pdf_page": 259,
+            "bbox_normalized": [
+              0.11765,
+              0.32083,
+              0.88885,
+              0.3947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সরল দোলন গতিসম্পন্ন কোনো বস্তকণার সরণের পরিবর্তনের সঙ্গে সঙ্গে গতিশক্তি ও বিভবশক্তি কীভাবে পরিবর্তিত হয় তা নিম্নলিখিত সারণিতে দেখানো হলো।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.11765,
+              0.73056,
+              0.88803,
+              0.90101
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শক্তির রূপ বদলায়, মোট স্থির।",
+        "শক্তি (SHM Energy): Ek=½k(A²-x²); Ep=½kx²; E=½kA² [J]"
+      ],
+      "memory_cue": "শক্তির রূপ বদলায়, মোট স্থির।\nশক্তি (SHM Energy): Ek=½k(A²-x²); Ep=½kx²; E=½kA² [J]",
+      "formula_ids": [
+        "spring_energy",
+        "kinetic"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Energy in SHM",
+      "overview_en": "Total energy E = ½kA² remains constant, oscillating between kinetic Ek = ½k(A²-x²) and potential Ep = ½kx².",
+      "key_elements": [
+        {
+          "label_bn": "শক্তি",
+          "label_en": "SHM Energy",
+          "value": "Ek=½k(A²-x²); Ep=½kx²; E=½kA²",
+          "unit": "J"
+        }
+      ]
+    },
+    {
+      "number": "7.5",
+      "title": "সরল দোলন গতির উদাহরণ",
+      "printed_page": 255,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 264,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.125,
+        0.1024,
+        0.24583,
+        0.12513
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_7_5",
+      "pdf_page_end": 279,
+      "overview": "স্প্রিং-ভর ও ক্ষুদ্র-কোণের সরল দোলক SHM-এর উদাহরণ।",
+      "description_blocks": [
+        {
+          "text": "প্রতিটি ব্যবস্থার পুনঃস্থাপন প্রভাব থেকে সময়কাল বের হয়। বড় কোণে সরল দোলকের পরিচিত সময়কাল সূত্রটি নিখুঁত নয়।",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "সরল দোলন গতির উদাহরণ",
+          "term_en": "Simple & Second Pendulum",
+          "definition_bn": "যে সরল দোলকের দোলনকাল ২ সেকেন্ড তাকে সেকেন্ড দোলক বলে।",
+          "definition_en": "Period of a simple pendulum depends on L and g; a seconds pendulum has T = 2 s."
+        }
+      ],
+      "principles": [
+        {
+          "text": "মডেলের অনুমান থেকেই সূত্রের সীমা।",
+          "pdf_page": 264,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " উলম্ব স্প্রিং এর গতি সরল দোলন গতি প্রমাণ করতে পারবেন।",
+          "pdf_page": 264
+        },
+        {
+          "text": " অনুভূমিক স্প্রিং-এর গতি সরল দোলন গতি প্রমাণ করতে পারবেন।",
+          "pdf_page": 264
+        },
+        {
+          "text": " অল্প বিস্তারে গতিশীল একটি সরল দোলকের গতি সরল দোলন গতি রূপে ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 264
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_5_recall01",
+          "question": "সরল দোলকের সময়কাল ভরের ওপর নির্ভর করে?",
+          "answer": "আদর্শ ক্ষুদ্র-কোণ মডেলে না।",
+          "source_pdf_page": 264,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0264.webp",
+      "source_pdf_pages": [
+        264,
+        277
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_7_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            264,
+            267,
+            268,
+            270,
+            277,
+            279
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0264_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0265_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0265_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0265_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0266_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0266_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0266_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0266_04",
+        "hsc_bou_physics_paper_1_bn_eq_p0267_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0267_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0268_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0268_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0268_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0269_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0269_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0269_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0269_04",
+        "hsc_bou_physics_paper_1_bn_eq_p0269_05",
+        "hsc_bou_physics_paper_1_bn_eq_p0270_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0270_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0271_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0271_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0272_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0272_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0273_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0273_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0273_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0274_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0274_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0275_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0275_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0276_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0276_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0277_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0277_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0277_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0278_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0278_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0278_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0278_04",
+        "hsc_bou_physics_paper_1_bn_eq_p0279_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দোলন তল : সুতাসহ ববটি যে তলে দুলতে থাকে তাকে দোলন তল বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.125,
+              0.45593,
+              0.8789,
+              0.55347
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পর্যায় কাল : একবার পূর্ণ দোলন দিতে যে সময় লাগে তাকে দোলন কাল বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.125,
+              0.55568,
+              0.86392,
+              0.61345
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কম্পাঙ্ক : কোনো কম্পমান বস্তু প্রতি সেকেন্ডে যতবার কম্পন বা দোলন বা পুনরাবৃত্তি ঘটায় তাকে কম্পাঙ্ক বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.125,
+              0.55568,
+              0.86392,
+              0.61345
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ভারী বস্তুকে ঝুলিয়ে যদি মুক্তভাবে দোলানো সম্ভব হয় তবে সূতাসহ ববটিকে সরল দোলক বলা হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.125,
+              0.4149,
+              0.87908,
+              0.45213
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কার্যকরী দৈর্ঘ্য : আলম্ব বিন্দু থেকে ববের ভারকেন্দ্র পর্যন্ত দূরত্বকে দোলকের কার্যকর দৈর্ঘ্য বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.125,
+              0.4149,
+              0.87908,
+              0.45213
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিস্তার : সাম্যাবস্থান থেকে যেকোনো দিকে ববের সর্বাধিক সরণকে বিস্তার বলা হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.125,
+              0.45593,
+              0.8789,
+              0.55347
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দোলন তল : সুতাসহ ববটি যে তলে দুলতে থাকে তাকে দোলন তল বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.125,
+              0.45593,
+              0.8789,
+              0.55347
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পর্যায় কাল : একবার পূর্ণ দোলন দিতে যে সময় লাগে তাকে দোলন কাল বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.125,
+              0.55568,
+              0.86392,
+              0.61345
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কম্পাঙ্ক : কোনো কম্পমান বস্তু প্রতি সেকেন্ডে যতবার কম্পন বা দোলন বা পুনরাবৃত্তি ঘটায় তাকে কম্পাঙ্ক বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.125,
+              0.55568,
+              0.86392,
+              0.61345
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ভারী বস্তুকে ঝুলিয়ে যদি মুক্তভাবে দোলানো সম্ভব হয় তবে সূতাসহ ববটিকে সরল দোলক বলা হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.125,
+              0.4149,
+              0.87908,
+              0.45213
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দোলন তল : সুতাসহ ববটি যে তলে দুলতে থাকে তাকে দোলন তল বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.125,
+              0.45593,
+              0.8789,
+              0.55347
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পর্যায় কাল : একবার পূর্ণ দোলন দিতে যে সময় লাগে তাকে দোলন কাল বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.125,
+              0.55568,
+              0.86392,
+              0.61345
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কম্পাঙ্ক : কোনো কম্পমান বস্তু প্রতি সেকেন্ডে যতবার কম্পন বা দোলন বা পুনরাবৃত্তি ঘটায় তাকে কম্পাঙ্ক বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.125,
+              0.55568,
+              0.86392,
+              0.61345
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কার্যকরী দৈর্ঘ্য : আলম্ব বিন্দু থেকে ববের ভারকেন্দ্র পর্যন্ত দূরত্বকে দোলকের কার্যকর দৈর্ঘ্য বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.125,
+              0.4149,
+              0.87908,
+              0.45213
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মডেলের অনুমান থেকেই সূত্রের সীমা।",
+        "দোলনকাল (Pendulum/Spring): T = 2π√(L/g); T = 2π√(m/k) [Second pendulum T=2s]"
+      ],
+      "memory_cue": "মডেলের অনুমান থেকেই সূত্রের সীমা।\nদোলনকাল (Pendulum/Spring): T = 2π√(L/g); T = 2π√(m/k) [Second pendulum T=2s]",
+      "formula_ids": [
+        "spring",
+        "pendulum"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Examples of SHM (Pendulum & Spring)",
+      "overview_en": "Simple pendulum T = 2π√(L/g) and spring-mass T = 2π√(m/k); second pendulum has T = 2 s.",
+      "key_elements": [
+        {
+          "label_bn": "দোলনকাল",
+          "label_en": "Pendulum/Spring",
+          "value": "T = 2π√(L/g); T = 2π√(m/k)",
+          "unit": "Second pendulum T=2s"
+        }
+      ]
+    },
+    {
+      "number": "7.6",
+      "title": "ব্যবহারিক -৬ : একটি স্প্রিং এর স্প্রিং ধ্রুবক নির্ণয়",
+      "printed_page": 270,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 279,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12663,
+        0.10114,
+        0.24665,
+        0.12386
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_7_6",
+      "pdf_page_end": 282,
+      "overview": "স্প্রিং ধ্রুবক বল ও প্রসারণের ঢাল থেকে নির্ণয় হয়।",
+      "description_blocks": [
+        {
+          "text": "F–x রেখার সরল অংশে k=ΔF/Δx। ভার বাড়িয়ে ও কমিয়ে পাঠ নিলে স্থিতিস্থাপক আচরণ ও পুনরাবৃত্তি পরীক্ষা করা যায়।",
+          "pdf_page": 279,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "ব্যবহারিক -৬ : একটি স্প্রিং এর স্প্রিং ধ্রুবক নির্ণয়",
+          "term_en": "Spring Constant k",
+          "definition_bn": "স্প্রিং-এ ভর ঝুলিয়ে প্রসারণ বা দোলনকাল মেপে স্প্রিং ধ্রুবক k নির্ণয়।",
+          "definition_en": "Finding spring constant from load-extension or oscillation period."
+        }
+      ],
+      "principles": [
+        {
+          "text": "প্রসারণ মূল দৈর্ঘ্য থেকে মাপো।",
+          "pdf_page": 279,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " উলম্ব স্প্রিং-এর দোলন প্রকৃতি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 279
+        },
+        {
+          "text": " উলম্ব স্প্রিং-এর স্প্রিং ধ্রুবক পরিমাপ করতে পারবেন।",
+          "pdf_page": 279
+        },
+        {
+          "text": " উলম্ব স্প্রিং-এর উপর চাপানো ভরের পরিবর্তনে স্প্রিং-এর কিরূপ বিকৃতি হয় তা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 279
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_6_recall01",
+          "question": "k-এর SI একক কী?",
+          "answer": "N m⁻¹।",
+          "source_pdf_page": 279,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0279.webp",
+      "source_pdf_pages": [
+        279,
+        280,
+        281
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_7_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            279,
+            280,
+            282
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0279_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0280_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0280_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0281_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0282_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পরীক্ষণের নামঃ একটি স্প্রিং এর স্প্রিং ধ্রুবক নির্ণয় (Determination of Spring Constant of a Spring)ঃ তত্ত্ব: স্থিতিস্থাপক সীমার মধ্যে একটি স্প্রিংকে একক পরিমাণ বৃদ্ধি করতে যে পরিমাণ বল প্রয়োগ করতে হয় তাকে ঐ স্প্রিংয়ের বল বা স্প্রিং ধ্রুবক বলে।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.14706,
+              0.30341,
+              0.88802,
+              0.38396
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি স্প্রিংয়ের এক প্রান্ত কোনো দৃঢ় অবলম্বন থেকে ঝুলিয়ে অপর প্রান্তে একটি m ভরের বস্তু ঝুলিয়ে নিচের দিকে সমান্য টেনে ছেড়ে দিলে তা সরণ দোলকের ন্যায় উপর-নিচে দুলতে থাকে (চিত্র: ৭.১৫)।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.14706,
+              0.39343,
+              0.74672,
+              0.44771
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি হালকা স্প্রিং, কয়েকটি জানা ভর, একটি থামা ঘড়ি ইত্যাদি।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.14706,
+              0.75076,
+              0.57678,
+              0.76717
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ সরল রেখার উপর ছক কাগজের কোনো ক্ষুদ্র বর্গাকার ঘরের কৌণিক বিন্দু দিয়ে যায় এমন যেকোনো একটি বিন্দু P নিয়ে P থেকে ভুজ ও কটির উপর যথাক্রমে PM ও PN লম্ব টানা হয়।",
+            "pdf_page": 280,
+            "bbox_normalized": [
+              0.17647,
+              0.44141,
+              0.54723,
+              0.60111
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চাপানো ভর এমন নেয়া হলো যেন কখনোই তা স্প্রিংয়ের স্থিতিস্থাপক সীমা অতিক্রম না করে।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.14706,
+              0.33725,
+              0.77041,
+              0.35366
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই বিন্দু থেকে দোলনের সংখ্যা গণনা হলো যাতে T এর মান ভুল না হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.14706,
+              0.3625,
+              0.66093,
+              0.37953
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পরীক্ষণের নামঃ একটি স্প্রিং এর স্প্রিং ধ্রুবক নির্ণয় (Determination of Spring Constant of a Spring)ঃ তত্ত্ব: স্থিতিস্থাপক সীমার মধ্যে একটি স্প্রিংকে একক পরিমাণ বৃদ্ধি করতে যে পরিমাণ বল প্রয়োগ করতে হয় তাকে ঐ স্প্রিংয়ের বল বা স্প্রিং ধ্রুবক বলে।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.14706,
+              0.30341,
+              0.88802,
+              0.38396
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি স্প্রিংয়ের এক প্রান্ত কোনো দৃঢ় অবলম্বন থেকে ঝুলিয়ে অপর প্রান্তে একটি m ভরের বস্তু ঝুলিয়ে নিচের দিকে সমান্য টেনে ছেড়ে দিলে তা সরণ দোলকের ন্যায় উপর-নিচে দুলতে থাকে (চিত্র: ৭.১৫)।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.14706,
+              0.39343,
+              0.74672,
+              0.44771
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি হালকা স্প্রিং, কয়েকটি জানা ভর, একটি থামা ঘড়ি ইত্যাদি।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.14706,
+              0.75076,
+              0.57678,
+              0.76717
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ সরল রেখার উপর ছক কাগজের কোনো ক্ষুদ্র বর্গাকার ঘরের কৌণিক বিন্দু দিয়ে যায় এমন যেকোনো একটি বিন্দু P নিয়ে P থেকে ভুজ ও কটির উপর যথাক্রমে PM ও PN লম্ব টানা হয়।",
+            "pdf_page": 280,
+            "bbox_normalized": [
+              0.17647,
+              0.44141,
+              0.54723,
+              0.60111
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পরীক্ষণের নামঃ একটি স্প্রিং এর স্প্রিং ধ্রুবক নির্ণয় (Determination of Spring Constant of a Spring)ঃ তত্ত্ব: স্থিতিস্থাপক সীমার মধ্যে একটি স্প্রিংকে একক পরিমাণ বৃদ্ধি করতে যে পরিমাণ বল প্রয়োগ করতে হয় তাকে ঐ স্প্রিংয়ের বল বা স্প্রিং ধ্রুবক বলে।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.14706,
+              0.30341,
+              0.88802,
+              0.38396
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চাপানো ভর এমন নেয়া হলো যেন কখনোই তা স্প্রিংয়ের স্থিতিস্থাপক সীমা অতিক্রম না করে।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.14706,
+              0.33725,
+              0.77041,
+              0.35366
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই বিন্দু থেকে দোলনের সংখ্যা গণনা হলো যাতে T এর মান ভুল না হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.14706,
+              0.3625,
+              0.66093,
+              0.37953
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রসারণ মূল দৈর্ঘ্য থেকে মাপো।",
+        "স্প্রিং ধ্রুবক (Spring k): k = mg/x = 4π²m/T² [N/m]"
+      ],
+      "memory_cue": "প্রসারণ মূল দৈর্ঘ্য থেকে মাপো।\nস্প্রিং ধ্রুবক (Spring k): k = mg/x = 4π²m/T² [N/m]",
+      "formula_ids": [
+        "spring"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Practical-6: Spring Constant Determination",
+      "overview_en": "Determines k statically from mg = kx or dynamically from T² = 4π²m/k.",
+      "key_elements": [
+        {
+          "label_bn": "স্প্রিং ধ্রুবক",
+          "label_en": "Spring k",
+          "value": "k = mg/x = 4π²m/T²",
+          "unit": "N/m"
+        }
+      ]
+    },
+    {
+      "number": "7.7",
+      "title": "ব্যবহারিক -৭ : একটি স্প্রিংকে দোলক হিসাবে ব্যবহার করে দুটি ভরের তুলনা",
+      "printed_page": 273,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 282,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12663,
+        0.10366,
+        0.2476,
+        0.12639
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_7_7",
+      "pdf_page_end": 289,
+      "overview": "একই স্প্রিংয়ের দোলনকাল দিয়ে উপযুক্ত অবস্থায় দুটি ভর তুলনা করা যায়।",
+      "description_blocks": [
+        {
+          "text": "আদর্শ ভরহীন স্প্রিংয়ে T²∝m। বাস্তবে স্প্রিংয়ের কার্যকর ভর বা স্থায়ী ধারকের ভর থাকলে সংশোধন প্রয়োজন হতে পারে।",
+          "pdf_page": 282,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "ব্যবহারিক -৭ : একটি স্প্রিংকে দোলক হিসাবে ব্যবহার করে দুটি ভরের তুলনা",
+          "term_en": "Mass Ratio",
+          "definition_bn": "একই স্প্রিং-এ দুটি ভরের দোলনকাল T₁ ও T₂ মেপে ভরের অনুপাত নির্ণয়।",
+          "definition_en": "Comparing two masses by measuring their oscillation periods on the same spring."
+        }
+      ],
+      "principles": [
+        {
+          "text": "একই k ও একই বাড়তি ভরের শর্ত।",
+          "pdf_page": 282,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " উলম্ব স্প্রিং-এর দোলন প্রকৃতি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 282
+        },
+        {
+          "text": " উলম্ব স্প্রিং-এ চাপানো ভরের পরিবর্তনে এর পর্যায়কালের পরিবর্তন ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 282
+        },
+        {
+          "text": " উলম্ব স্প্রিং-এর উপর চাপানো ভরের পরিবর্তনে স্প্রিং-এর বিকৃতি প্রকৃতি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 282
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_7_recall01",
+          "question": "আদর্শ একই স্প্রিংয়ে T দ্বিগুণ হলে m কত গুণ?",
+          "answer": "চার গুণ।",
+          "source_pdf_page": 282,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0282.webp",
+      "source_pdf_pages": [
+        282,
+        285,
+        286
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_7_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            282
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0282_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0283_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0284_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0285_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0285_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0285_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0286_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0287_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0287_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0287_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0288_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0288_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0289_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তত্ত্ব: একটি স্প্রিংয়ের এক প্রান্ত কোনো দৃঢ় অবলম্বন থেকে ঝুলিয়ে অপর প্রান্তে m ভরের একটি বস্তু ঝুলিয়ে নিচের দিকে সমান্য টেনে ছেড়ে দিলে তা উপর-নীচ দুলতে থাকে।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.20098,
+              0.32083,
+              0.88808,
+              0.37702
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যন্ত্রপাতি: দুটি নির্দিষ্ট ভরের বস্তু, স্প্রিং, থামা ঘড়ি ইত্যদি।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.11765,
+              0.6851,
+              0.49181,
+              0.70152
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই গোলকের মধ্যে পানি পূর্ণ করে নিচে একটি ছোট ছিদ্র করে দেয়া হলো।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11765,
+              0.425,
+              0.88791,
+              0.46098
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি L কার্যকরী দৈর্ঘ্য বিশিষ্ট সরণ দোলককে লিফ্‌টের সিলিংয়ে ঝুলানো আছে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11765,
+              0.46414,
+              0.84557,
+              0.55805
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তুটির উপর ক্রিযাশীল বল এবং পূর্ণ দোলনের সরণ লেখচিত্রে দেখানো হলো।",
+            "pdf_page": 286,
+            "bbox_normalized": [
+              0.11765,
+              0.20682,
+              0.88757,
+              0.26402
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কণাটির বিভিন্ন অবস্থানে ত্বরণে পরীক্ষালব্ধ মান নিচে দেয়া হলো।",
+            "pdf_page": 286,
+            "bbox_normalized": [
+              0.11765,
+              0.38902,
+              0.80309,
+              0.50833
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তত্ত্ব: একটি স্প্রিংয়ের এক প্রান্ত কোনো দৃঢ় অবলম্বন থেকে ঝুলিয়ে অপর প্রান্তে m ভরের একটি বস্তু ঝুলিয়ে নিচের দিকে সমান্য টেনে ছেড়ে দিলে তা উপর-নীচ দুলতে থাকে।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.20098,
+              0.32083,
+              0.88808,
+              0.37702
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যন্ত্রপাতি: দুটি নির্দিষ্ট ভরের বস্তু, স্প্রিং, থামা ঘড়ি ইত্যদি।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.11765,
+              0.6851,
+              0.49181,
+              0.70152
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই গোলকের মধ্যে পানি পূর্ণ করে নিচে একটি ছোট ছিদ্র করে দেয়া হলো।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11765,
+              0.425,
+              0.88791,
+              0.46098
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি L কার্যকরী দৈর্ঘ্য বিশিষ্ট সরণ দোলককে লিফ্‌টের সিলিংয়ে ঝুলানো আছে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11765,
+              0.46414,
+              0.84557,
+              0.55805
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এই গোলকের মধ্যে পানি পূর্ণ করে নিচে একটি ছোট ছিদ্র করে দেয়া হলো।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11765,
+              0.425,
+              0.88791,
+              0.46098
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তুটির উপর ক্রিযাশীল বল এবং পূর্ণ দোলনের সরণ লেখচিত্রে দেখানো হলো।",
+            "pdf_page": 286,
+            "bbox_normalized": [
+              0.11765,
+              0.20682,
+              0.88757,
+              0.26402
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কণাটির বিভিন্ন অবস্থানে ত্বরণে পরীক্ষালব্ধ মান নিচে দেয়া হলো।",
+            "pdf_page": 286,
+            "bbox_normalized": [
+              0.11765,
+              0.38902,
+              0.80309,
+              0.50833
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একই k ও একই বাড়তি ভরের শর্ত।",
+        "ভরের তুলনা (Mass Ratio): m₁/m₂ = T₁²/T₂² [ratio]"
+      ],
+      "memory_cue": "একই k ও একই বাড়তি ভরের শর্ত।\nভরের তুলনা (Mass Ratio): m₁/m₂ = T₁²/T₂² [ratio]",
+      "formula_ids": [
+        "spring"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Practical-7: Comparing Two Masses Using a Spring",
+      "overview_en": "Compares unknown mass m₂ to m₁ using m₁/m₂ = T₁²/T₂².",
+      "key_elements": [
+        {
+          "label_bn": "ভরের তুলনা",
+          "label_en": "Mass Ratio",
+          "value": "m₁/m₂ = T₁²/T₂²",
+          "unit": "ratio"
+        }
+      ]
+    }
+  ]
+}

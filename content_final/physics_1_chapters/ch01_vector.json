@@ -1,0 +1,2009 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_1_bn_ch01",
+  "number": "1",
+  "title": "ভেক্টর",
+  "pdf_page_start": 10,
+  "pdf_page_end": 33,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Vectors",
+  "summary_bn": "ভেক্টরের মান ও দিক দুটিই আছে। উপাংশে বিভাজন, ত্রিভুজ/সামান্তরিক সূত্র, ডট ও ক্রস গুণফল এবং ক্যালকুলাসের মৌলিক ধারণা পদার্থবিজ্ঞানের সব অধ্যায়ের ভিত্তি।",
+  "summary_en": "Vectors possess both magnitude and direction. Vector resolution, triangle/parallelogram addition, dot/cross products, and basic calculus form the mathematical foundation of physics.",
+  "laws": [
+    {
+      "id": "ch01_law_01",
+      "name_en": "Parallelogram Law of Vector Addition",
+      "name_bn": "ভেক্টর যোগের সামান্তরিক সূত্র",
+      "statement_en": "If two vectors P and Q act simultaneously at a point with angle α, the resultant R is represented by the diagonal of the parallelogram.",
+      "statement_bn": "একটি বিন্দুতে α কোণে ক্রিয়ারত দুটি ভেক্টর P ও Q-কে সামান্তরিকের দুটি সন্নিহিত বাহু দ্বারা নির্দেশ করলে কর্ণ লব্ধি R নির্দেশ করে।",
+      "formula": "R = √(P² + Q² + 2PQ cos α); tan θ = (Q sin α) / (P + Q cos α)"
+    },
+    {
+      "id": "ch01_law_02",
+      "name_en": "Dot & Cross Product Rules",
+      "name_bn": "ভেক্টরের ডট ও ক্রস গুণন নিয়ম",
+      "statement_en": "Scalar (dot) product yields a scalar proportional to cos θ; vector (cross) product yields a perpendicular vector proportional to sin θ.",
+      "statement_bn": "স্কেলার (ডট) গুণফলে cos θ যুক্ত স্কেলার রাশি এবং ভেক্টর (ক্রস) গুণফলে sin θ যুক্ত লম্ব ভেক্টর পাওয়া যায়।",
+      "formula": "A·B = AB cos θ; |A×B| = AB sin θ"
+    }
+  ],
+  "key_formulas": [
+    "â = A / |A|",
+    "R = √(P² + Q² + 2PQ cos α)",
+    "A·B = AxBx + AyBy + AzBz = AB cos θ",
+    "A×B = (AyBz-AzBy)î + (AzBx-AxBz)ĵ + (AxBy-AyBx)k̂",
+    "d/dx(xⁿ) = n·xⁿ⁻¹; ∫xⁿ dx = xⁿ⁺¹/(n+1) + C"
+  ],
+  "book_id": "hsc_bou_physics_paper_1_bn",
+  "lessons": [
+    {
+      "number": "1.1",
+      "title": "স্কেলার ও ভেক্টর রাশি",
+      "title_en": "Scalars vs. Vectors",
+      "module": {
+        "en": "Foundations & Types",
+        "bn": "ভেক্টরের মৌলিক ধারণা ও প্রকারভেদ"
+      },
+      "printed_page": 10,
+      "toc_pdf_page": 10,
+      "pdf_page_start": 10,
+      "pdf_page_end": 33,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_1_1",
+      "overview": "যে ভৌত রাশিকে সম্পূর্ণভাবে প্রকাশের জন্য শুধু মানের প্রয়োজন হয় তাকে স্কেলার রাশি বলে, আর যে রাশিকে প্রকাশের জন্য মান ও দিক উভয়ের প্রয়োজন হয় এবং ভেক্টর যোগের নিয়ম মেনে চলে তাকে ভেক্টর রাশি বলে।",
+      "overview_en": "A scalar quantity has only magnitude, whereas a vector quantity has both magnitude and direction and obeys vector addition laws.",
+      "description_blocks": [
+        {
+          "text": "ভর, সময় বা তাপমাত্রার কোনো নির্দিষ্ট দিক নেই, তাই এগুলো স্কেলার রাশি। অন্যদিকে সরণ, বেগ বা বলের ক্ষেত্রে মানের পাশাপাশি কোন দিকে কাজ করছে তা জানা জরুরি, তাই এগুলো ভেক্টর রাশি। জ্যামিতিকভাবে একটি তীর চিহ্নযুক্ত সরলরেখা দিয়ে ভেক্টর প্রকাশ করা হয়, যেখানে রেখার দৈর্ঘ্য মান এবং তীরের মাথা দিক নির্দেশ করে।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "explanation_en": "Physical quantities like mass, time, and temperature are scalars because they do not point anywhere. Quantities like displacement, velocity, and force are vectors because their effect depends on both how strong they are and which direction they act. Geometrically, a vector is drawn as a directed line segment (arrow) whose length represents magnitude and arrowhead represents direction.",
+      "tips": {
+        "en": "Electric current has both magnitude and direction, yet it is a scalar because it obeys ordinary algebraic addition, not vector addition.",
+        "bn": "মনে রেখো: তড়িৎ প্রবাহের মান ও দিক দুটোই থাকা সত্ত্বেও এটি স্কেলার রাশি, কারণ এটি ভেক্টর যোগের নিয়ম মেনে চলে না (সাধারণ বীজগাণিতিক যোগ হয়)।"
+      },
+      "definitions": [
+        {
+          "term_bn": "স্কেলার ও ভেক্টর রাশি",
+          "term_en": "Scalars vs. Vectors",
+          "definition_bn": "যে ভৌত রাশিকে সম্পূর্ণভাবে প্রকাশের জন্য শুধু মানের প্রয়োজন হয় তাকে স্কেলার রাশি বলে, আর যে রাশিকে প্রকাশের জন্য মান ও দিক উভয়ের প্রয়োজন হয় এবং ভেক্টর যোগের নিয়ম মেনে চলে তাকে ভেক্টর রাশি বলে।",
+          "definition_en": "A scalar quantity has only magnitude, whereas a vector quantity has both magnitude and direction and obeys vector addition laws."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "ভেক্টরের মান প্রকাশ",
+          "label_en": "Vector Magnitude Notation",
+          "value": "|\\vec{A}| = A",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\vec{A}",
+              "meaning": {
+                "en": "Vector quantity A (includes both magnitude and direction)",
+                "bn": "ভেক্টর রাশি A (মান ও দিক উভয়ই নির্দেশ করে)"
+              }
+            },
+            {
+              "symbol": "|\\vec{A}| \\text{ or } A",
+              "meaning": {
+                "en": "Magnitude (length) of vector A, always a non-negative scalar",
+                "bn": "ভেক্টর A-এর মান বা দৈর্ঘ্য, যা সর্বদা অঋণাত্মক স্কেলার"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রেখো: তড়িৎ প্রবাহের মান ও দিক দুটোই থাকা সত্ত্বেও এটি স্কেলার রাশি, কারণ এটি ভেক্টর যোগের নিয়ম মেনে চলে না (সাধারণ বীজগাণিতিক যোগ হয়)।"
+      ],
+      "memory_cue": "মনে রেখো: তড়িৎ প্রবাহের মান ও দিক দুটোই থাকা সত্ত্বেও এটি স্কেলার রাশি, কারণ এটি ভেক্টর যোগের নিয়ম মেনে চলে না (সাধারণ বীজগাণিতিক যোগ হয়)।",
+      "formulas": [
+        {
+          "name": {
+            "en": "Vector Magnitude Notation",
+            "bn": "ভেক্টরের মান প্রকাশ"
+          },
+          "expression": "|\\vec{A}| = A",
+          "breakdown": [
+            {
+              "symbol": "\\vec{A}",
+              "meaning": {
+                "en": "Vector quantity A (includes both magnitude and direction)",
+                "bn": "ভেক্টর রাশি A (মান ও দিক উভয়ই নির্দেশ করে)"
+              }
+            },
+            {
+              "symbol": "|\\vec{A}| \\text{ or } A",
+              "meaning": {
+                "en": "Magnitude (length) of vector A, always a non-negative scalar",
+                "bn": "ভেক্টর A-এর মান বা দৈর্ঘ্য, যা সর্বদা অঋণাত্মক স্কেলার"
+              }
+            }
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_1_recall01",
+          "question": "স্কেলার ও ভেক্টর রাশি কী?",
+          "answer": "যে ভৌত রাশিকে সম্পূর্ণভাবে প্রকাশের জন্য শুধু মানের প্রয়োজন হয় তাকে স্কেলার রাশি বলে, আর যে রাশিকে প্রকাশের জন্য মান ও দিক উভয়ের প্রয়োজন হয় এবং ভেক্টর যোগের নিয়ম মেনে চলে তাকে ভেক্টর রাশি বলে।",
+          "source_pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "answer_is_verbatim_source": false
+        }
+      ]
+    },
+    {
+      "number": "1.2",
+      "title": "বিশেষ ধরনের ভেক্টর",
+      "title_en": "Types of Vectors",
+      "module": {
+        "en": "Foundations & Types",
+        "bn": "ভেক্টরের মৌলিক ধারণা ও প্রকারভেদ"
+      },
+      "printed_page": 10,
+      "toc_pdf_page": 10,
+      "pdf_page_start": 10,
+      "pdf_page_end": 33,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_1_2",
+      "overview": "মান, দিক ও অবস্থানের ওপর ভিত্তি করে ভেক্টরের বিশেষ শ্রেণিবিভাগ করা হয়—যেমন একক ভেক্টর (মান ১), শূন্য/নাল ভেক্টর (মান ০), সমান ভেক্টর, বিপরীত ভেক্টর, অবস্থান ভেক্টর এবং সরণ ভেক্টর।",
+      "overview_en": "Special vectors classify vectors based on magnitude, direction, and position—such as unit vector (magnitude 1), null vector (magnitude 0), equal vectors, opposite vectors, position vector, and displacement vector.",
+      "description_blocks": [
+        {
+          "text": "কোনো অশূন্য ভেক্টরকে তার মান দিয়ে ভাগ করলে ওই ভেক্টরের দিকে একটি একক ভেক্টর পাওয়া যায়, যা শুধু দিক নির্দেশ করে। দুটি সমান ও বিপরীত ভেক্টর যোগ করলে শূন্য বা নাল ভেক্টর পাওয়া যায়। মূলবিন্দুর সাপেক্ষে কোনো বিন্দুর অবস্থান নির্দেশ করে অবস্থান ভেক্টর, আর দুটি অবস্থানের পরিবর্তন নির্দেশ করে সরণ ভেক্টর।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "explanation_en": "A unit vector specifies only direction and is obtained by dividing a non-zero vector by its own magnitude. A null vector has zero magnitude and an arbitrary direction, often arising when two equal and opposite vectors are added. A position vector locates a point relative to the origin, while a displacement vector measures the change in position between two points.",
+      "tips": {
+        "en": "A unit vector is dimensionless and unitless because a vector and its magnitude share the same physical unit, which cancels out.",
+        "bn": "মনে রেখো: একক ভেক্টরের কোনো মাত্রা বা একক নেই (Dimensionless), কারণ ভেক্টর ও তার মানের একক পরস্পরকে বাতিল করে দেয়।"
+      },
+      "definitions": [
+        {
+          "term_bn": "বিশেষ ধরনের ভেক্টর",
+          "term_en": "Types of Vectors",
+          "definition_bn": "মান, দিক ও অবস্থানের ওপর ভিত্তি করে ভেক্টরের বিশেষ শ্রেণিবিভাগ করা হয়—যেমন একক ভেক্টর (মান ১), শূন্য/নাল ভেক্টর (মান ০), সমান ভেক্টর, বিপরীত ভেক্টর, অবস্থান ভেক্টর এবং সরণ ভেক্টর।",
+          "definition_en": "Special vectors classify vectors based on magnitude, direction, and position—such as unit vector (magnitude 1), null vector (magnitude 0), equal vectors, opposite vectors, position vector, and displacement vector."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "একক ভেক্টর",
+          "label_en": "Unit Vector",
+          "value": "\\hat{A} = \\frac{\\vec{A}}{|\\vec{A}|}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\hat{A}",
+              "meaning": {
+                "en": "Unit vector in the direction of A (magnitude = 1)",
+                "bn": "A ভেক্টরের দিকে একক ভেক্টর (যার মান = ১)"
+              }
+            },
+            {
+              "symbol": "\\vec{A}",
+              "meaning": {
+                "en": "Given non-zero vector",
+                "bn": "প্রদত্ত অশূন্য ভেক্টর"
+              }
+            },
+            {
+              "symbol": "|\\vec{A}|",
+              "meaning": {
+                "en": "Magnitude of vector A",
+                "bn": "ভেক্টর A-এর মান"
+              }
+            }
+          ]
+        },
+        {
+          "label_bn": "সরণ ভেক্টর",
+          "label_en": "Displacement Vector",
+          "value": "\\Delta\\vec{r} = \\vec{r}_2 - \\vec{r}_1",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\Delta\\vec{r}",
+              "meaning": {
+                "en": "Displacement vector from initial to final position",
+                "bn": "আদি অবস্থান থেকে শেষ অবস্থানের সরণ ভেক্টর"
+              }
+            },
+            {
+              "symbol": "\\vec{r}_2",
+              "meaning": {
+                "en": "Final position vector relative to the origin",
+                "bn": "মূলবিন্দুর সাপেক্ষে শেষ অবস্থান ভেক্টর"
+              }
+            },
+            {
+              "symbol": "\\vec{r}_1",
+              "meaning": {
+                "en": "Initial position vector relative to the origin",
+                "bn": "মূলবিন্দুর সাপেক্ষে আদি অবস্থান ভেক্টর"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রেখো: একক ভেক্টরের কোনো মাত্রা বা একক নেই (Dimensionless), কারণ ভেক্টর ও তার মানের একক পরস্পরকে বাতিল করে দেয়।"
+      ],
+      "memory_cue": "মনে রেখো: একক ভেক্টরের কোনো মাত্রা বা একক নেই (Dimensionless), কারণ ভেক্টর ও তার মানের একক পরস্পরকে বাতিল করে দেয়।",
+      "formulas": [
+        {
+          "name": {
+            "en": "Unit Vector",
+            "bn": "একক ভেক্টর"
+          },
+          "expression": "\\hat{A} = \\frac{\\vec{A}}{|\\vec{A}|}",
+          "breakdown": [
+            {
+              "symbol": "\\hat{A}",
+              "meaning": {
+                "en": "Unit vector in the direction of A (magnitude = 1)",
+                "bn": "A ভেক্টরের দিকে একক ভেক্টর (যার মান = ১)"
+              }
+            },
+            {
+              "symbol": "\\vec{A}",
+              "meaning": {
+                "en": "Given non-zero vector",
+                "bn": "প্রদত্ত অশূন্য ভেক্টর"
+              }
+            },
+            {
+              "symbol": "|\\vec{A}|",
+              "meaning": {
+                "en": "Magnitude of vector A",
+                "bn": "ভেক্টর A-এর মান"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Displacement Vector",
+            "bn": "সরণ ভেক্টর"
+          },
+          "expression": "\\Delta\\vec{r} = \\vec{r}_2 - \\vec{r}_1",
+          "breakdown": [
+            {
+              "symbol": "\\Delta\\vec{r}",
+              "meaning": {
+                "en": "Displacement vector from initial to final position",
+                "bn": "আদি অবস্থান থেকে শেষ অবস্থানের সরণ ভেক্টর"
+              }
+            },
+            {
+              "symbol": "\\vec{r}_2",
+              "meaning": {
+                "en": "Final position vector relative to the origin",
+                "bn": "মূলবিন্দুর সাপেক্ষে শেষ অবস্থান ভেক্টর"
+              }
+            },
+            {
+              "symbol": "\\vec{r}_1",
+              "meaning": {
+                "en": "Initial position vector relative to the origin",
+                "bn": "মূলবিন্দুর সাপেক্ষে আদি অবস্থান ভেক্টর"
+              }
+            }
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_2_recall01",
+          "question": "বিশেষ ধরনের ভেক্টর কী?",
+          "answer": "মান, দিক ও অবস্থানের ওপর ভিত্তি করে ভেক্টরের বিশেষ শ্রেণিবিভাগ করা হয়—যেমন একক ভেক্টর (মান ১), শূন্য/নাল ভেক্টর (মান ০), সমান ভেক্টর, বিপরীত ভেক্টর, অবস্থান ভেক্টর এবং সরণ ভেক্টর।",
+          "source_pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "answer_is_verbatim_source": false
+        }
+      ]
+    },
+    {
+      "number": "1.3",
+      "title": "ত্রিমাত্রিক স্থানাঙ্ক, আয়ত একক ভেক্টর ও দিক কোসাইন",
+      "title_en": "3D Rectangular Unit Vectors & Direction Cosines",
+      "module": {
+        "en": "Foundations & Types",
+        "bn": "ভেক্টরের মৌলিক ধারণা ও প্রকারভেদ"
+      },
+      "printed_page": 10,
+      "toc_pdf_page": 10,
+      "pdf_page_start": 10,
+      "pdf_page_end": 33,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_1_3",
+      "overview": "ত্রিমাত্রিক কার্তেসীয় স্থানাঙ্ক ব্যবস্থায় পরস্পর লম্ব X, Y ও Z অক্ষ বরাবর যথাক্রমে î, ĵ ও k̂ একক ভেক্টরগুলোকে আয়ত একক ভেক্টর বলে।",
+      "overview_en": "Rectangular unit vectors i-hat, j-hat, and k-hat represent unit vectors along the mutually perpendicular X, Y, and Z axes in a 3D Cartesian coordinate system.",
+      "description_blocks": [
+        {
+          "text": "যেকোনো ত্রিমাত্রিক ভেক্টরকে X, Y ও Z অক্ষ বরাবর উপাংশের মাধ্যমে প্রকাশ করা যায়। ত্রিমাত্রিক পিথাগোরাসের সূত্র ব্যবহার করে এর মোট মান পাওয়া যায়। ভেক্টরটি ধনাত্মক X, Y ও Z অক্ষের সাথে যে কোণ তৈরি করে তাদের কোসাইনকে দিক কোসাইন বলে এবং এদের বর্গের সমষ্টি সর্বদা ১ হয়।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "explanation_en": "Any 3D vector can be uniquely written as a combination of its components along the X, Y, and Z axes. Its total magnitude follows the 3D Pythagorean theorem. Direction cosines are the cosines of the angles the vector makes with the positive X, Y, and Z axes, and the sum of their squares always equals 1.",
+      "tips": {
+        "en": "To find the angle a 3D vector makes with any axis (say X-axis), simply use cos α = Ax / |A|—no need for extra geometry.",
+        "bn": "মনে রেখো: কোনো ত্রিমাত্রিক ভেক্টর X, Y বা Z অক্ষের সাথে কত কোণ তৈরি করে তা বের করতে সরাসরি cos α = Ax / |A| সূত্র ব্যবহার করলেই হয়।"
+      },
+      "definitions": [
+        {
+          "term_bn": "ত্রিমাত্রিক স্থানাঙ্ক, আয়ত একক ভেক্টর ও দিক কোসাইন",
+          "term_en": "3D Rectangular Unit Vectors & Direction Cosines",
+          "definition_bn": "ত্রিমাত্রিক কার্তেসীয় স্থানাঙ্ক ব্যবস্থায় পরস্পর লম্ব X, Y ও Z অক্ষ বরাবর যথাক্রমে î, ĵ ও k̂ একক ভেক্টরগুলোকে আয়ত একক ভেক্টর বলে।",
+          "definition_en": "Rectangular unit vectors i-hat, j-hat, and k-hat represent unit vectors along the mutually perpendicular X, Y, and Z axes in a 3D Cartesian coordinate system."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "ত্রিমাত্রিক ভেক্টর ও মান",
+          "label_en": "3D Vector & Magnitude",
+          "value": "\\vec{A} = A_x\\hat{i} + A_y\\hat{j} + A_z\\hat{k}, \\quad |\\vec{A}| = \\sqrt{A_x^2 + A_y^2 + A_z^2}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "A_x, A_y, A_z",
+              "meaning": {
+                "en": "Scalar components of vector A along X, Y, and Z axes",
+                "bn": "X, Y ও Z অক্ষ বরাবর ভেক্টর A-এর স্কেলার উপাংশ"
+              }
+            },
+            {
+              "symbol": "\\hat{i}, \\hat{j}, \\hat{k}",
+              "meaning": {
+                "en": "Unit vectors along positive X, Y, and Z axes",
+                "bn": "ধনাত্মক X, Y ও Z অক্ষ বরাবর আয়ত একক ভেক্টর"
+              }
+            },
+            {
+              "symbol": "|\\vec{A}|",
+              "meaning": {
+                "en": "Total magnitude of the 3D vector",
+                "bn": "ত্রিমাত্রিক ভেক্টরটির মোট মান"
+              }
+            }
+          ]
+        },
+        {
+          "label_bn": "দিক কোসাইনের অভেদ",
+          "label_en": "Direction Cosines Identity",
+          "value": "\\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma = 1",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Angles made by the vector with positive X, Y, and Z axes respectively",
+                "bn": "ভেক্টরটি ধনাত্মক X, Y ও Z অক্ষের সাথে যথাক্রমে যে কোণ তৈরি করে"
+              }
+            },
+            {
+              "symbol": "\\cos\\alpha, \\cos\\beta, \\cos\\gamma",
+              "meaning": {
+                "en": "Direction cosines (Ax/|A|, Ay/|A|, Az/|A|)",
+                "bn": "দিক কোসাইনসমূহ (যথাক্রমে Ax/|A|, Ay/|A|, Az/|A|)"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রেখো: কোনো ত্রিমাত্রিক ভেক্টর X, Y বা Z অক্ষের সাথে কত কোণ তৈরি করে তা বের করতে সরাসরি cos α = Ax / |A| সূত্র ব্যবহার করলেই হয়।"
+      ],
+      "memory_cue": "মনে রেখো: কোনো ত্রিমাত্রিক ভেক্টর X, Y বা Z অক্ষের সাথে কত কোণ তৈরি করে তা বের করতে সরাসরি cos α = Ax / |A| সূত্র ব্যবহার করলেই হয়।",
+      "formulas": [
+        {
+          "name": {
+            "en": "3D Vector & Magnitude",
+            "bn": "ত্রিমাত্রিক ভেক্টর ও মান"
+          },
+          "expression": "\\vec{A} = A_x\\hat{i} + A_y\\hat{j} + A_z\\hat{k}, \\quad |\\vec{A}| = \\sqrt{A_x^2 + A_y^2 + A_z^2}",
+          "breakdown": [
+            {
+              "symbol": "A_x, A_y, A_z",
+              "meaning": {
+                "en": "Scalar components of vector A along X, Y, and Z axes",
+                "bn": "X, Y ও Z অক্ষ বরাবর ভেক্টর A-এর স্কেলার উপাংশ"
+              }
+            },
+            {
+              "symbol": "\\hat{i}, \\hat{j}, \\hat{k}",
+              "meaning": {
+                "en": "Unit vectors along positive X, Y, and Z axes",
+                "bn": "ধনাত্মক X, Y ও Z অক্ষ বরাবর আয়ত একক ভেক্টর"
+              }
+            },
+            {
+              "symbol": "|\\vec{A}|",
+              "meaning": {
+                "en": "Total magnitude of the 3D vector",
+                "bn": "ত্রিমাত্রিক ভেক্টরটির মোট মান"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Direction Cosines Identity",
+            "bn": "দিক কোসাইনের অভেদ"
+          },
+          "expression": "\\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma = 1",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Angles made by the vector with positive X, Y, and Z axes respectively",
+                "bn": "ভেক্টরটি ধনাত্মক X, Y ও Z অক্ষের সাথে যথাক্রমে যে কোণ তৈরি করে"
+              }
+            },
+            {
+              "symbol": "\\cos\\alpha, \\cos\\beta, \\cos\\gamma",
+              "meaning": {
+                "en": "Direction cosines (Ax/|A|, Ay/|A|, Az/|A|)",
+                "bn": "দিক কোসাইনসমূহ (যথাক্রমে Ax/|A|, Ay/|A|, Az/|A|)"
+              }
+            }
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_3_recall01",
+          "question": "ত্রিমাত্রিক স্থানাঙ্ক, আয়ত একক ভেক্টর ও দিক কোসাইন কী?",
+          "answer": "ত্রিমাত্রিক কার্তেসীয় স্থানাঙ্ক ব্যবস্থায় পরস্পর লম্ব X, Y ও Z অক্ষ বরাবর যথাক্রমে î, ĵ ও k̂ একক ভেক্টরগুলোকে আয়ত একক ভেক্টর বলে।",
+          "source_pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "answer_is_verbatim_source": false
+        }
+      ]
+    },
+    {
+      "number": "1.4",
+      "title": "ভেক্টর যোগের জ্যামিতিক সূত্র",
+      "title_en": "Geometric Laws of Vector Addition",
+      "module": {
+        "en": "Addition, Subtraction & Resultant",
+        "bn": "ভেক্টর যোগ, বিয়োগ ও লব্ধি"
+      },
+      "printed_page": 10,
+      "toc_pdf_page": 10,
+      "pdf_page_start": 10,
+      "pdf_page_end": 33,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_1_4",
+      "overview": "ভেক্টর যোগের জ্যামিতিক নিয়মে একটি ভেক্টরের শীর্ষবিন্দুতে পরবর্তী ভেক্টরের পাদবিন্দু স্থাপন করে ত্রিভুজ সূত্র (২টি ভেক্টরের জন্য) বা বহুভুজ সূত্র (একাধিক ভেক্টরের জন্য) দ্বারা লব্ধি নির্ণয় করা হয়।",
+      "overview_en": "Geometric vector addition combines two or more vectors head-to-tail using the Triangle Law (for two vectors) or Polygon Law (for multiple vectors).",
+      "description_blocks": [
+        {
+          "text": "ত্রিভুজ সূত্র অনুযায়ী কোনো ত্রিভুজের দুটি সন্নিহিত বাহু একই ক্রমে দুটি ভেক্টর নির্দেশ করলে বিপরীত ক্রমে তৃতীয় বাহুটি তাদের লব্ধি নির্দেশ করে। তিন বা ততোধিক ভেক্টরের ক্ষেত্রে বহুভুজ সূত্র ব্যবহৃত হয়। ভেক্টর যোগ বিনিময় ও সংযোগ বিধি মেনে চলে।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "explanation_en": "In the Triangle Law, if two vectors form two consecutive sides of a triangle in the same order, the closing side in the opposite order gives their resultant. The Polygon Law extends this to three or more vectors. Vector addition is both commutative and associative.",
+      "tips": {
+        "en": "If multiple vectors placed head-to-tail form a closed polygon in the same cyclic order, their resultant is always a zero vector.",
+        "bn": "মনে রেখো: একাধিক ভেক্টর একই ক্রমে সাজালে যদি একটি বদ্ধ বহুভুজ তৈরি করে, তবে তাদের লব্ধি সর্বদা শূন্য ভেক্টর (Null Vector) হয়।"
+      },
+      "definitions": [
+        {
+          "term_bn": "ভেক্টর যোগের জ্যামিতিক সূত্র",
+          "term_en": "Geometric Laws of Vector Addition",
+          "definition_bn": "ভেক্টর যোগের জ্যামিতিক নিয়মে একটি ভেক্টরের শীর্ষবিন্দুতে পরবর্তী ভেক্টরের পাদবিন্দু স্থাপন করে ত্রিভুজ সূত্র (২টি ভেক্টরের জন্য) বা বহুভুজ সূত্র (একাধিক ভেক্টরের জন্য) দ্বারা লব্ধি নির্ণয় করা হয়।",
+          "definition_en": "Geometric vector addition combines two or more vectors head-to-tail using the Triangle Law (for two vectors) or Polygon Law (for multiple vectors)."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "ত্রিভুজ ও বিনিময় বিধি",
+          "label_en": "Triangle & Commutative Law",
+          "value": "\\vec{R} = \\vec{A} + \\vec{B} = \\vec{B} + \\vec{A}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\vec{R}",
+              "meaning": {
+                "en": "Resultant vector",
+                "bn": "লব্ধি ভেক্টর"
+              }
+            },
+            {
+              "symbol": "\\vec{A}, \\vec{B}",
+              "meaning": {
+                "en": "Two component vectors being added",
+                "bn": "যে দুটি ভেক্টর যোগ করা হচ্ছে"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রেখো: একাধিক ভেক্টর একই ক্রমে সাজালে যদি একটি বদ্ধ বহুভুজ তৈরি করে, তবে তাদের লব্ধি সর্বদা শূন্য ভেক্টর (Null Vector) হয়।"
+      ],
+      "memory_cue": "মনে রেখো: একাধিক ভেক্টর একই ক্রমে সাজালে যদি একটি বদ্ধ বহুভুজ তৈরি করে, তবে তাদের লব্ধি সর্বদা শূন্য ভেক্টর (Null Vector) হয়।",
+      "formulas": [
+        {
+          "name": {
+            "en": "Triangle & Commutative Law",
+            "bn": "ত্রিভুজ ও বিনিময় বিধি"
+          },
+          "expression": "\\vec{R} = \\vec{A} + \\vec{B} = \\vec{B} + \\vec{A}",
+          "breakdown": [
+            {
+              "symbol": "\\vec{R}",
+              "meaning": {
+                "en": "Resultant vector",
+                "bn": "লব্ধি ভেক্টর"
+              }
+            },
+            {
+              "symbol": "\\vec{A}, \\vec{B}",
+              "meaning": {
+                "en": "Two component vectors being added",
+                "bn": "যে দুটি ভেক্টর যোগ করা হচ্ছে"
+              }
+            }
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_4_recall01",
+          "question": "ভেক্টর যোগের জ্যামিতিক সূত্র কী?",
+          "answer": "ভেক্টর যোগের জ্যামিতিক নিয়মে একটি ভেক্টরের শীর্ষবিন্দুতে পরবর্তী ভেক্টরের পাদবিন্দু স্থাপন করে ত্রিভুজ সূত্র (২টি ভেক্টরের জন্য) বা বহুভুজ সূত্র (একাধিক ভেক্টরের জন্য) দ্বারা লব্ধি নির্ণয় করা হয়।",
+          "source_pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "answer_is_verbatim_source": false
+        }
+      ]
+    },
+    {
+      "number": "1.5",
+      "title": "সামান্তরিক সূত্র ও লব্ধি নির্ণয়",
+      "title_en": "Parallelogram Law & Resultant Formula",
+      "module": {
+        "en": "Addition, Subtraction & Resultant",
+        "bn": "ভেক্টর যোগ, বিয়োগ ও লব্ধি"
+      },
+      "printed_page": 10,
+      "toc_pdf_page": 10,
+      "pdf_page_start": 10,
+      "pdf_page_end": 33,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_1_5",
+      "overview": "কোনো সামান্তরিকের একই বিন্দু থেকে অঙ্কিত দুটি সন্নিহিত বাহু যদি দুটি সমজাতীয় ভেক্টরের মান ও দিক নির্দেশ করে, তবে ওই বিন্দুগামী কর্ণটি তাদের লব্ধির মান ও দিক নির্দেশ করে।",
+      "overview_en": "The Parallelogram Law states that if two vectors acting simultaneously at a point are represented by two adjacent sides of a parallelogram, their resultant is represented by the diagonal passing through that point.",
+      "description_blocks": [
+        {
+          "text": "সামান্তরিকের জ্যামিতি ও ত্রিকোণমিতি ব্যবহার করে লব্ধির মান ও দিকের গাণিতিক সূত্র পাওয়া যায়। ভেক্টরদ্বয়ের মধ্যবর্তী কোণ ০° হলে লব্ধি সর্বোচ্চ (P + Q) এবং ১৮০° হলে লব্ধি সর্বনিম্ন (|P - Q|) হয়।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "explanation_en": "Using trigonometry on the parallelogram gives exact analytical formulas for both the magnitude and angle of the resultant. The maximum resultant occurs when the angle between the vectors is 0° (P + Q) and the minimum occurs at 180° (|P - Q|).",
+      "tips": {
+        "en": "In tan α, the vector in the denominator WITHOUT cos θ (here P) is ALWAYS the vector with which the resultant makes angle α. Also, if P = Q, the resultant bisects θ and R = 2P cos(θ/2).",
+        "bn": "মনে রেখো: tan α এর সূত্রে নিচে যে ভেক্টরের সাথে cos θ নেই (এখানে P), লব্ধি সবসময় সেই P ভেক্টরের সাথেই α কোণ তৈরি করে। আর P = Q হলে লব্ধি মধ্যবর্তী কোণকে সমদ্বিখণ্ডিত করে এবং R = 2P cos(θ/2) হয়।"
+      },
+      "definitions": [
+        {
+          "term_bn": "সামান্তরিক সূত্র ও লব্ধি নির্ণয়",
+          "term_en": "Parallelogram Law & Resultant Formula",
+          "definition_bn": "কোনো সামান্তরিকের একই বিন্দু থেকে অঙ্কিত দুটি সন্নিহিত বাহু যদি দুটি সমজাতীয় ভেক্টরের মান ও দিক নির্দেশ করে, তবে ওই বিন্দুগামী কর্ণটি তাদের লব্ধির মান ও দিক নির্দেশ করে।",
+          "definition_en": "The Parallelogram Law states that if two vectors acting simultaneously at a point are represented by two adjacent sides of a parallelogram, their resultant is represented by the diagonal passing through that point."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "লব্ধির মান",
+          "label_en": "Resultant Magnitude",
+          "value": "R = \\sqrt{P^2 + Q^2 + 2PQ\\cos\\theta}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "R",
+              "meaning": {
+                "en": "Magnitude of the resultant vector",
+                "bn": "লব্ধি ভেক্টরের মান"
+              }
+            },
+            {
+              "symbol": "P, Q",
+              "meaning": {
+                "en": "Magnitudes of the two acting vectors",
+                "bn": "ক্রিয়াশীল দুটি ভেক্টরের মান"
+              }
+            },
+            {
+              "symbol": "\\theta",
+              "meaning": {
+                "en": "Angle between vectors P and Q (tail-to-tail)",
+                "bn": "P ও Q ভেক্টরের মধ্যবর্তী কোণ (পাদবিন্দু মিলিত অবস্থায়)"
+              }
+            }
+          ]
+        },
+        {
+          "label_bn": "লব্ধির দিক",
+          "label_en": "Resultant Direction",
+          "value": "\\tan\\alpha = \\frac{Q\\sin\\theta}{P + Q\\cos\\theta}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\alpha",
+              "meaning": {
+                "en": "Angle made by resultant R with vector P",
+                "bn": "লব্ধি R, ভেক্টর P-এর সাথে যে কোণ তৈরি করে"
+              }
+            },
+            {
+              "symbol": "P",
+              "meaning": {
+                "en": "Reference vector from which angle α is measured",
+                "bn": "যে ভেক্টরের সাপেক্ষে কোণ α পরিমাপ করা হচ্ছে"
+              }
+            },
+            {
+              "symbol": "Q, \\theta",
+              "meaning": {
+                "en": "Second vector magnitude and angle between P and Q",
+                "bn": "দ্বিতীয় ভেক্টরের মান ও দুই ভেক্টরের মধ্যবর্তী কোণ"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রেখো: tan α এর সূত্রে নিচে যে ভেক্টরের সাথে cos θ নেই (এখানে P), লব্ধি সবসময় সেই P ভেক্টরের সাথেই α কোণ তৈরি করে। আর P = Q হলে লব্ধি মধ্যবর্তী কোণকে সমদ্বিখণ্ডিত করে এবং R = 2P cos(θ/2) হয়।"
+      ],
+      "memory_cue": "মনে রেখো: tan α এর সূত্রে নিচে যে ভেক্টরের সাথে cos θ নেই (এখানে P), লব্ধি সবসময় সেই P ভেক্টরের সাথেই α কোণ তৈরি করে। আর P = Q হলে লব্ধি মধ্যবর্তী কোণকে সমদ্বিখণ্ডিত করে এবং R = 2P cos(θ/2) হয়।",
+      "formulas": [
+        {
+          "name": {
+            "en": "Resultant Magnitude",
+            "bn": "লব্ধির মান"
+          },
+          "expression": "R = \\sqrt{P^2 + Q^2 + 2PQ\\cos\\theta}",
+          "breakdown": [
+            {
+              "symbol": "R",
+              "meaning": {
+                "en": "Magnitude of the resultant vector",
+                "bn": "লব্ধি ভেক্টরের মান"
+              }
+            },
+            {
+              "symbol": "P, Q",
+              "meaning": {
+                "en": "Magnitudes of the two acting vectors",
+                "bn": "ক্রিয়াশীল দুটি ভেক্টরের মান"
+              }
+            },
+            {
+              "symbol": "\\theta",
+              "meaning": {
+                "en": "Angle between vectors P and Q (tail-to-tail)",
+                "bn": "P ও Q ভেক্টরের মধ্যবর্তী কোণ (পাদবিন্দু মিলিত অবস্থায়)"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Resultant Direction",
+            "bn": "লব্ধির দিক"
+          },
+          "expression": "\\tan\\alpha = \\frac{Q\\sin\\theta}{P + Q\\cos\\theta}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha",
+              "meaning": {
+                "en": "Angle made by resultant R with vector P",
+                "bn": "লব্ধি R, ভেক্টর P-এর সাথে যে কোণ তৈরি করে"
+              }
+            },
+            {
+              "symbol": "P",
+              "meaning": {
+                "en": "Reference vector from which angle α is measured",
+                "bn": "যে ভেক্টরের সাপেক্ষে কোণ α পরিমাপ করা হচ্ছে"
+              }
+            },
+            {
+              "symbol": "Q, \\theta",
+              "meaning": {
+                "en": "Second vector magnitude and angle between P and Q",
+                "bn": "দ্বিতীয় ভেক্টরের মান ও দুই ভেক্টরের মধ্যবর্তী কোণ"
+              }
+            }
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_5_recall01",
+          "question": "সামান্তরিক সূত্র ও লব্ধি নির্ণয় কী?",
+          "answer": "কোনো সামান্তরিকের একই বিন্দু থেকে অঙ্কিত দুটি সন্নিহিত বাহু যদি দুটি সমজাতীয় ভেক্টরের মান ও দিক নির্দেশ করে, তবে ওই বিন্দুগামী কর্ণটি তাদের লব্ধির মান ও দিক নির্দেশ করে।",
+          "source_pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "answer_is_verbatim_source": false
+        }
+      ]
+    },
+    {
+      "number": "1.6",
+      "title": "ভেক্টর বিয়োগ ও আপেক্ষিক বেগ",
+      "title_en": "Vector Subtraction & Relative Velocity",
+      "module": {
+        "en": "Addition, Subtraction & Resultant",
+        "bn": "ভেক্টর যোগ, বিয়োগ ও লব্ধি"
+      },
+      "printed_page": 10,
+      "toc_pdf_page": 10,
+      "pdf_page_start": 10,
+      "pdf_page_end": 33,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_1_6",
+      "overview": "একটি ভেক্টরের সাথে অপর একটি ভেক্টরের ঋণাত্মক ভেক্টর যোগ করাকেই ভেক্টর বিয়োগ বলে এবং এক বস্তুর সাপেক্ষে অপর বস্তুর বেগকে আপেক্ষিক বেগ বলে।",
+      "overview_en": "Vector subtraction adds the negative of the second vector to the first, and relative velocity describes the velocity of one moving object as observed from another.",
+      "description_blocks": [
+        {
+          "text": "আপেক্ষিক বেগের সূত্র ব্যবহার করে নদী-নৌকার অঙ্ক (স্রোতের বিপরীতে ন্যূনতম সময়ে বা ন্যূনতম দূরত্বে নদী পারাপার) এবং বৃষ্টি-ছাতার অঙ্ক (চলন্ত ব্যক্তির সাপেক্ষে বৃষ্টির আপেক্ষিক বেগ ও ছাতা ধরার কোণ) সমাধান করা হয়।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "explanation_en": "Relative velocity is directly applied to River-Boat problems (finding minimum time or minimum distance to cross a river with current) and Rain-Umbrella problems (finding the angle at which a moving person must hold an umbrella to stay dry).",
+      "tips": {
+        "en": "In River-Boat problems: for minimum time, steer perpendicular to the bank (α = 90°); for shortest path (zero drift), steer upstream so v cos α + u = 0 (possible only if v > u).",
+        "bn": "মনে রেখো: নদী-নৌকায় ন্যূনতম সময়ে পার হতে হলে স্রোতের সাথে ৯০° কোণে রওনা দিতে হয়। আর ঠিক সোজা অপর পাড়ে (ন্যূনতম দূরত্বে) পৌঁছাতে হলে স্রোতের বিপরীতে এমন কোণে রওনা দিতে হয় যেন v cos α + u = 0 হয় (যা কেবল v > u হলেই সম্ভব)।"
+      },
+      "definitions": [
+        {
+          "term_bn": "ভেক্টর বিয়োগ ও আপেক্ষিক বেগ",
+          "term_en": "Vector Subtraction & Relative Velocity",
+          "definition_bn": "একটি ভেক্টরের সাথে অপর একটি ভেক্টরের ঋণাত্মক ভেক্টর যোগ করাকেই ভেক্টর বিয়োগ বলে এবং এক বস্তুর সাপেক্ষে অপর বস্তুর বেগকে আপেক্ষিক বেগ বলে।",
+          "definition_en": "Vector subtraction adds the negative of the second vector to the first, and relative velocity describes the velocity of one moving object as observed from another."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "আপেক্ষিক বেগ",
+          "label_en": "Relative Velocity",
+          "value": "\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\vec{v}_{AB}",
+              "meaning": {
+                "en": "Velocity of object A relative to observer B",
+                "bn": "B-এর সাপেক্ষে A-এর আপেক্ষিক বেগ"
+              }
+            },
+            {
+              "symbol": "\\vec{v}_A, \\vec{v}_B",
+              "meaning": {
+                "en": "Actual velocities of A and B relative to ground",
+                "bn": "ভূমির সাপেক্ষে A ও B-এর প্রকৃত বেগ"
+              }
+            }
+          ]
+        },
+        {
+          "label_bn": "নদী পারাপারের সময়",
+          "label_en": "River Crossing Time",
+          "value": "t = \\frac{d}{v\\sin\\alpha}, \\quad t_{\\min} = \\frac{d}{v} \\text{ (when } \\alpha = 90^\\circ\\text{)}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "t, t_{\\min}",
+              "meaning": {
+                "en": "Crossing time and minimum possible crossing time",
+                "bn": "নদী পারাপারের সময় এবং ন্যূনতম সময়"
+              }
+            },
+            {
+              "symbol": "d",
+              "meaning": {
+                "en": "Width of the river",
+                "bn": "নদীর প্রস্থ"
+              }
+            },
+            {
+              "symbol": "v",
+              "meaning": {
+                "en": "Velocity of boat/swimmer in still water",
+                "bn": "স্থির পানিতে নৌকা বা সাঁতারুর বেগ"
+              }
+            },
+            {
+              "symbol": "\\alpha",
+              "meaning": {
+                "en": "Angle of boat velocity with respect to river current",
+                "bn": "নদীর স্রোতের দিকের সাথে নৌকা রওনা দেওয়ার কোণ"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রেখো: নদী-নৌকায় ন্যূনতম সময়ে পার হতে হলে স্রোতের সাথে ৯০° কোণে রওনা দিতে হয়। আর ঠিক সোজা অপর পাড়ে (ন্যূনতম দূরত্বে) পৌঁছাতে হলে স্রোতের বিপরীতে এমন কোণে রওনা দিতে হয় যেন v cos α + u = 0 হয় (যা কেবল v > u হলেই সম্ভব)।"
+      ],
+      "memory_cue": "মনে রেখো: নদী-নৌকায় ন্যূনতম সময়ে পার হতে হলে স্রোতের সাথে ৯০° কোণে রওনা দিতে হয়। আর ঠিক সোজা অপর পাড়ে (ন্যূনতম দূরত্বে) পৌঁছাতে হলে স্রোতের বিপরীতে এমন কোণে রওনা দিতে হয় যেন v cos α + u = 0 হয় (যা কেবল v > u হলেই সম্ভব)।",
+      "formulas": [
+        {
+          "name": {
+            "en": "Relative Velocity",
+            "bn": "আপেক্ষিক বেগ"
+          },
+          "expression": "\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B",
+          "breakdown": [
+            {
+              "symbol": "\\vec{v}_{AB}",
+              "meaning": {
+                "en": "Velocity of object A relative to observer B",
+                "bn": "B-এর সাপেক্ষে A-এর আপেক্ষিক বেগ"
+              }
+            },
+            {
+              "symbol": "\\vec{v}_A, \\vec{v}_B",
+              "meaning": {
+                "en": "Actual velocities of A and B relative to ground",
+                "bn": "ভূমির সাপেক্ষে A ও B-এর প্রকৃত বেগ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "River Crossing Time",
+            "bn": "নদী পারাপারের সময়"
+          },
+          "expression": "t = \\frac{d}{v\\sin\\alpha}, \\quad t_{\\min} = \\frac{d}{v} \\text{ (when } \\alpha = 90^\\circ\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "t, t_{\\min}",
+              "meaning": {
+                "en": "Crossing time and minimum possible crossing time",
+                "bn": "নদী পারাপারের সময় এবং ন্যূনতম সময়"
+              }
+            },
+            {
+              "symbol": "d",
+              "meaning": {
+                "en": "Width of the river",
+                "bn": "নদীর প্রস্থ"
+              }
+            },
+            {
+              "symbol": "v",
+              "meaning": {
+                "en": "Velocity of boat/swimmer in still water",
+                "bn": "স্থির পানিতে নৌকা বা সাঁতারুর বেগ"
+              }
+            },
+            {
+              "symbol": "\\alpha",
+              "meaning": {
+                "en": "Angle of boat velocity with respect to river current",
+                "bn": "নদীর স্রোতের দিকের সাথে নৌকা রওনা দেওয়ার কোণ"
+              }
+            }
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_6_recall01",
+          "question": "ভেক্টর বিয়োগ ও আপেক্ষিক বেগ কী?",
+          "answer": "একটি ভেক্টরের সাথে অপর একটি ভেক্টরের ঋণাত্মক ভেক্টর যোগ করাকেই ভেক্টর বিয়োগ বলে এবং এক বস্তুর সাপেক্ষে অপর বস্তুর বেগকে আপেক্ষিক বেগ বলে।",
+          "source_pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "answer_is_verbatim_source": false
+        }
+      ]
+    },
+    {
+      "number": "1.7",
+      "title": "ভেক্টরের লম্বাংশ বিভাজন",
+      "title_en": "Rectangular Components of a Vector",
+      "module": {
+        "en": "Resolution of Vectors",
+        "bn": "ভেক্টর বিভাজন ও উপাংশ"
+      },
+      "printed_page": 10,
+      "toc_pdf_page": 10,
+      "pdf_page_start": 10,
+      "pdf_page_end": 33,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_1_7",
+      "overview": "একটি ভেক্টরকে পরস্পর লম্ব দুটি বা ততোধিক অংশে বিভক্ত করার প্রক্রিয়াকে লম্বাংশ বিভাজন বলে।",
+      "overview_en": "Vector resolution splits a single vector into two or more mutually perpendicular components whose combined effect equals the original vector.",
+      "description_blocks": [
+        {
+          "text": "কোনো ভেক্টর A অনুভূমিক অক্ষের সাথে θ কোণ তৈরি করলে অনুভূমিক উপাংশ হয় A cos θ এবং উল্লম্ব উপাংশ হয় A sin θ। একাধিক ভেক্টরের লব্ধি বের করতে সব X-উপাংশ ও Y-উপাংশ আলাদাভাবে যোগ করা সবচেয়ে সহজ পদ্ধতি।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "explanation_en": "If a vector A makes an angle θ with the horizontal X-axis, its horizontal component is A cos θ and vertical component is A sin θ. When adding many vectors at once, summing all X-components and all Y-components separately is much faster than repeated parallelogram laws.",
+      "tips": {
+        "en": "Quick trick: the component ADJACENT to the given angle θ is always cos θ, and the component OPPOSITE/perpendicular to θ is always sin θ.",
+        "bn": "মনে রেখো: ভেক্টরটি যে অক্ষের সাথে θ কোণ তৈরি করে, সেই অক্ষ বরাবর উপাংশ সবসময় cos θ এবং তার লম্ব অক্ষ বরাবর উপাংশ সবসময় sin θ হয়।"
+      },
+      "definitions": [
+        {
+          "term_bn": "ভেক্টরের লম্বাংশ বিভাজন",
+          "term_en": "Rectangular Components of a Vector",
+          "definition_bn": "একটি ভেক্টরকে পরস্পর লম্ব দুটি বা ততোধিক অংশে বিভক্ত করার প্রক্রিয়াকে লম্বাংশ বিভাজন বলে।",
+          "definition_en": "Vector resolution splits a single vector into two or more mutually perpendicular components whose combined effect equals the original vector."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "দ্বিমাত্রিক লম্ব উপাংশ",
+          "label_en": "2D Rectangular Components",
+          "value": "A_x = A\\cos\\theta, \\quad A_y = A\\sin\\theta",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "A",
+              "meaning": {
+                "en": "Magnitude of the original vector",
+                "bn": "মূল ভেক্টরের মান"
+              }
+            },
+            {
+              "symbol": "\\theta",
+              "meaning": {
+                "en": "Angle made by vector A with the positive X-axis",
+                "bn": "ধনাত্মক X-অক্ষের সাথে ভেক্টর A-এর কোণ"
+              }
+            },
+            {
+              "symbol": "A_x, A_y",
+              "meaning": {
+                "en": "Horizontal (X) and vertical (Y) components",
+                "bn": "অনুভূমিক (X) এবং উল্লম্ব (Y) উপাংশ"
+              }
+            }
+          ]
+        },
+        {
+          "label_bn": "উপাংশ থেকে লব্ধি",
+          "label_en": "Resultant from Components",
+          "value": "R = \\sqrt{(\\sum A_x)^2 + (\\sum A_y)^2}, \\quad \\tan\\theta_R = \\frac{\\sum A_y}{\\sum A_x}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\sum A_x, \\sum A_y",
+              "meaning": {
+                "en": "Algebraic sums of all X and Y components",
+                "bn": "সকল ভেক্টরের X ও Y উপাংশের বীজগাণিতিক সমষ্টি"
+              }
+            },
+            {
+              "symbol": "R, \\theta_R",
+              "meaning": {
+                "en": "Magnitude and direction angle of the final resultant",
+                "bn": "চূড়ান্ত লব্ধির মান এবং X-অক্ষের সাথে উৎপন্ন কোণ"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রেখো: ভেক্টরটি যে অক্ষের সাথে θ কোণ তৈরি করে, সেই অক্ষ বরাবর উপাংশ সবসময় cos θ এবং তার লম্ব অক্ষ বরাবর উপাংশ সবসময় sin θ হয়।"
+      ],
+      "memory_cue": "মনে রেখো: ভেক্টরটি যে অক্ষের সাথে θ কোণ তৈরি করে, সেই অক্ষ বরাবর উপাংশ সবসময় cos θ এবং তার লম্ব অক্ষ বরাবর উপাংশ সবসময় sin θ হয়।",
+      "formulas": [
+        {
+          "name": {
+            "en": "2D Rectangular Components",
+            "bn": "দ্বিমাত্রিক লম্ব উপাংশ"
+          },
+          "expression": "A_x = A\\cos\\theta, \\quad A_y = A\\sin\\theta",
+          "breakdown": [
+            {
+              "symbol": "A",
+              "meaning": {
+                "en": "Magnitude of the original vector",
+                "bn": "মূল ভেক্টরের মান"
+              }
+            },
+            {
+              "symbol": "\\theta",
+              "meaning": {
+                "en": "Angle made by vector A with the positive X-axis",
+                "bn": "ধনাত্মক X-অক্ষের সাথে ভেক্টর A-এর কোণ"
+              }
+            },
+            {
+              "symbol": "A_x, A_y",
+              "meaning": {
+                "en": "Horizontal (X) and vertical (Y) components",
+                "bn": "অনুভূমিক (X) এবং উল্লম্ব (Y) উপাংশ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Resultant from Components",
+            "bn": "উপাংশ থেকে লব্ধি"
+          },
+          "expression": "R = \\sqrt{(\\sum A_x)^2 + (\\sum A_y)^2}, \\quad \\tan\\theta_R = \\frac{\\sum A_y}{\\sum A_x}",
+          "breakdown": [
+            {
+              "symbol": "\\sum A_x, \\sum A_y",
+              "meaning": {
+                "en": "Algebraic sums of all X and Y components",
+                "bn": "সকল ভেক্টরের X ও Y উপাংশের বীজগাণিতিক সমষ্টি"
+              }
+            },
+            {
+              "symbol": "R, \\theta_R",
+              "meaning": {
+                "en": "Magnitude and direction angle of the final resultant",
+                "bn": "চূড়ান্ত লব্ধির মান এবং X-অক্ষের সাথে উৎপন্ন কোণ"
+              }
+            }
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_7_recall01",
+          "question": "ভেক্টরের লম্বাংশ বিভাজন কী?",
+          "answer": "একটি ভেক্টরকে পরস্পর লম্ব দুটি বা ততোধিক অংশে বিভক্ত করার প্রক্রিয়াকে লম্বাংশ বিভাজন বলে।",
+          "source_pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "answer_is_verbatim_source": false
+        }
+      ]
+    },
+    {
+      "number": "1.8",
+      "title": "ভেক্টর বিভাজনের বাস্তব প্রয়োগ",
+      "title_en": "Physics Applications of Vector Resolution",
+      "module": {
+        "en": "Resolution of Vectors",
+        "bn": "ভেক্টর বিভাজন ও উপাংশ"
+      },
+      "printed_page": 10,
+      "toc_pdf_page": 10,
+      "pdf_page_start": 10,
+      "pdf_page_end": 33,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_1_8",
+      "overview": "ভেক্টর উপাংশ বিভাজনের মাধ্যমে লন রোলার ঠেলা অপেক্ষা টানা সহজ কেন, গুণ টানা নৌকার গতি এবং হেলানো তলে বস্তুর ওপর ক্রিয়াশীল বল ব্যাখ্যা করা হয়।",
+      "overview_en": "Vector resolution explains mechanical phenomena such as why pulling a lawn roller is easier than pushing it, how a boat is towed with a rope, and how forces act on an inclined plane.",
+      "description_blocks": [
+        {
+          "text": "লন রোলার ঠেলার সময় প্রযুক্ত বলের উল্লম্ব উপাংশ F sin θ নিচের দিকে কাজ করে রোলারের আপাত ওজন (W + F sin θ) বাড়িয়ে দেয়, ফলে ঘর্ষণ বাড়ে। কিন্তু টানার সময় F sin θ উপরের দিকে কাজ করে আপাত ওজন (W - F sin θ) কমিয়ে দেয়, তাই টানা সহজ হয়।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "explanation_en": "When pushing a lawn roller at angle θ, the vertical force component F sin θ acts downward and increases the apparent weight (W + F sin θ), increasing friction. When pulling, F sin θ acts upward and reduces the apparent weight (W - F sin θ), making it easier to move.",
+      "tips": {
+        "en": "For a towed boat, keeping the tow rope longer reduces the angle θ with the bank, which increases the forward-pulling component F cos θ!",
+        "bn": "মনে রেখো: গুণ টানা নৌকায় দড়ি লম্বা রাখলে পাড়ের সাথে কোণ θ ছোট হয়, ফলে সামনের দিকের কার্যকরী বল F cos θ বেড়ে যায় এবং নৌকা সহজে চলে।"
+      },
+      "definitions": [
+        {
+          "term_bn": "ভেক্টর বিভাজনের বাস্তব প্রয়োগ",
+          "term_en": "Physics Applications of Vector Resolution",
+          "definition_bn": "ভেক্টর উপাংশ বিভাজনের মাধ্যমে লন রোলার ঠেলা অপেক্ষা টানা সহজ কেন, গুণ টানা নৌকার গতি এবং হেলানো তলে বস্তুর ওপর ক্রিয়াশীল বল ব্যাখ্যা করা হয়।",
+          "definition_en": "Vector resolution explains mechanical phenomena such as why pulling a lawn roller is easier than pushing it, how a boat is towed with a rope, and how forces act on an inclined plane."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "আপাত ওজন (ঠেলা বনাম টানা)",
+          "label_en": "Apparent Weight (Push vs. Pull)",
+          "value": "W_{\\text{push}} = mg + F\\sin\\theta, \\quad W_{\\text{pull}} = mg - F\\sin\\theta",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "W_{\\text{push}}, W_{\\text{pull}}",
+              "meaning": {
+                "en": "Effective normal force / apparent weight during pushing and pulling",
+                "bn": "ঠেলার ও টানার সময় কার্যকর আপাত ওজন বা অভিলম্ব প্রতিক্রিয়া"
+              }
+            },
+            {
+              "symbol": "m, g",
+              "meaning": {
+                "en": "Mass of the roller and acceleration due to gravity",
+                "bn": "রোলারের ভর এবং অভিকর্ষজ ত্বরণ"
+              }
+            },
+            {
+              "symbol": "F, \\theta",
+              "meaning": {
+                "en": "Applied force and its angle with the horizontal ground",
+                "bn": "প্রযুক্ত বল এবং ভূমির সাথে এর কোণ"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রেখো: গুণ টানা নৌকায় দড়ি লম্বা রাখলে পাড়ের সাথে কোণ θ ছোট হয়, ফলে সামনের দিকের কার্যকরী বল F cos θ বেড়ে যায় এবং নৌকা সহজে চলে।"
+      ],
+      "memory_cue": "মনে রেখো: গুণ টানা নৌকায় দড়ি লম্বা রাখলে পাড়ের সাথে কোণ θ ছোট হয়, ফলে সামনের দিকের কার্যকরী বল F cos θ বেড়ে যায় এবং নৌকা সহজে চলে।",
+      "formulas": [
+        {
+          "name": {
+            "en": "Apparent Weight (Push vs. Pull)",
+            "bn": "আপাত ওজন (ঠেলা বনাম টানা)"
+          },
+          "expression": "W_{\\text{push}} = mg + F\\sin\\theta, \\quad W_{\\text{pull}} = mg - F\\sin\\theta",
+          "breakdown": [
+            {
+              "symbol": "W_{\\text{push}}, W_{\\text{pull}}",
+              "meaning": {
+                "en": "Effective normal force / apparent weight during pushing and pulling",
+                "bn": "ঠেলার ও টানার সময় কার্যকর আপাত ওজন বা অভিলম্ব প্রতিক্রিয়া"
+              }
+            },
+            {
+              "symbol": "m, g",
+              "meaning": {
+                "en": "Mass of the roller and acceleration due to gravity",
+                "bn": "রোলারের ভর এবং অভিকর্ষজ ত্বরণ"
+              }
+            },
+            {
+              "symbol": "F, \\theta",
+              "meaning": {
+                "en": "Applied force and its angle with the horizontal ground",
+                "bn": "প্রযুক্ত বল এবং ভূমির সাথে এর কোণ"
+              }
+            }
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_8_recall01",
+          "question": "ভেক্টর বিভাজনের বাস্তব প্রয়োগ কী?",
+          "answer": "ভেক্টর উপাংশ বিভাজনের মাধ্যমে লন রোলার ঠেলা অপেক্ষা টানা সহজ কেন, গুণ টানা নৌকার গতি এবং হেলানো তলে বস্তুর ওপর ক্রিয়াশীল বল ব্যাখ্যা করা হয়।",
+          "source_pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "answer_is_verbatim_source": false
+        }
+      ]
+    },
+    {
+      "number": "1.9",
+      "title": "স্কেলার গুণন বা ডট গুণন",
+      "title_en": "Dot Product (Scalar Product)",
+      "module": {
+        "en": "Vector Multiplication",
+        "bn": "ভেক্টর গুণন"
+      },
+      "printed_page": 10,
+      "toc_pdf_page": 10,
+      "pdf_page_start": 10,
+      "pdf_page_end": 33,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_1_9",
+      "overview": "দুটি ভেক্টরের স্কেলার গুণন বা ডট গুণন হলো এমন একটি স্কেলার রাশি যার মান ভেক্টর দুটির মান এবং এদের মধ্যবর্তী কোণের কোসাইনের গুণফলের সমান।",
+      "overview_en": "The dot product of two vectors is a scalar quantity equal to the product of their magnitudes and the cosine of the angle between them.",
+      "description_blocks": [
+        {
+          "text": "ডট গুণন দিয়ে দুটি ভেক্টরের মধ্যবর্তী কোণ এবং একটি ভেক্টরের ওপর অপরটির অভিক্ষেপ (Projection) নির্ণয় করা যায়। দুটি অশূন্য ভেক্টর পরস্পর লম্ব হলে তাদের ডট গুণফল শূন্য হয়। পদার্থবিজ্ঞানে বল ও সরণের ডট গুণফল হলো কৃতকাজ।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "explanation_en": "The dot product measures how much of one vector points in the direction of another. If two non-zero vectors are perpendicular (θ = 90°), their dot product is zero. In physics, mechanical work is the dot product of force and displacement.",
+      "tips": {
+        "en": "Orthogonality test: whenever a question asks to prove two vectors are perpendicular or find an unknown constant 'm' for perpendicularity, set A · B = 0.",
+        "bn": "মনে রেখো: দুটি ভেক্টর পরস্পর লম্ব প্রমাণ করতে বা লম্ব হওয়ার শর্তে কোনো অজানা মান (যেমন m) বের করতে সরাসরি A · B = 0 বসাবে।"
+      },
+      "definitions": [
+        {
+          "term_bn": "স্কেলার গুণন বা ডট গুণন",
+          "term_en": "Dot Product (Scalar Product)",
+          "definition_bn": "দুটি ভেক্টরের স্কেলার গুণন বা ডট গুণন হলো এমন একটি স্কেলার রাশি যার মান ভেক্টর দুটির মান এবং এদের মধ্যবর্তী কোণের কোসাইনের গুণফলের সমান।",
+          "definition_en": "The dot product of two vectors is a scalar quantity equal to the product of their magnitudes and the cosine of the angle between them."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "ডট গুণন ও উপাংশ রূপ",
+          "label_en": "Dot Product & Component Form",
+          "value": "\\vec{A} \\cdot \\vec{B} = AB\\cos\\theta = A_x B_x + A_y B_y + A_z B_z",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\vec{A} \\cdot \\vec{B}",
+              "meaning": {
+                "en": "Scalar (dot) product of vectors A and B",
+                "bn": "ভেক্টর A ও B-এর স্কেলার বা ডট গুণফল"
+              }
+            },
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Magnitudes of vectors A and B",
+                "bn": "ভেক্টর A ও B-এর মান"
+              }
+            },
+            {
+              "symbol": "\\theta",
+              "meaning": {
+                "en": "Angle between vectors A and B",
+                "bn": "ভেক্টর A ও B-এর মধ্যবর্তী কোণ"
+              }
+            },
+            {
+              "symbol": "A_x, A_y, A_z; B_x, B_y, B_z",
+              "meaning": {
+                "en": "Cartesian components of A and B along X, Y, Z axes",
+                "bn": "X, Y ও Z অক্ষ বরাবর A ও B-এর উপাংশ"
+              }
+            }
+          ]
+        },
+        {
+          "label_bn": "কৃতকাজ",
+          "label_en": "Work Done",
+          "value": "W = \\vec{F} \\cdot \\vec{s} = Fs\\cos\\theta",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "W",
+              "meaning": {
+                "en": "Mechanical work done (scalar)",
+                "bn": "কৃতকাজ (স্কেলার রাশি)"
+              }
+            },
+            {
+              "symbol": "\\vec{F}, \\vec{s}",
+              "meaning": {
+                "en": "Force vector and displacement vector",
+                "bn": "বল ভেক্টর এবং সরণ ভেক্টর"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রেখো: দুটি ভেক্টর পরস্পর লম্ব প্রমাণ করতে বা লম্ব হওয়ার শর্তে কোনো অজানা মান (যেমন m) বের করতে সরাসরি A · B = 0 বসাবে।"
+      ],
+      "memory_cue": "মনে রেখো: দুটি ভেক্টর পরস্পর লম্ব প্রমাণ করতে বা লম্ব হওয়ার শর্তে কোনো অজানা মান (যেমন m) বের করতে সরাসরি A · B = 0 বসাবে।",
+      "formulas": [
+        {
+          "name": {
+            "en": "Dot Product & Component Form",
+            "bn": "ডট গুণন ও উপাংশ রূপ"
+          },
+          "expression": "\\vec{A} \\cdot \\vec{B} = AB\\cos\\theta = A_x B_x + A_y B_y + A_z B_z",
+          "breakdown": [
+            {
+              "symbol": "\\vec{A} \\cdot \\vec{B}",
+              "meaning": {
+                "en": "Scalar (dot) product of vectors A and B",
+                "bn": "ভেক্টর A ও B-এর স্কেলার বা ডট গুণফল"
+              }
+            },
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Magnitudes of vectors A and B",
+                "bn": "ভেক্টর A ও B-এর মান"
+              }
+            },
+            {
+              "symbol": "\\theta",
+              "meaning": {
+                "en": "Angle between vectors A and B",
+                "bn": "ভেক্টর A ও B-এর মধ্যবর্তী কোণ"
+              }
+            },
+            {
+              "symbol": "A_x, A_y, A_z; B_x, B_y, B_z",
+              "meaning": {
+                "en": "Cartesian components of A and B along X, Y, Z axes",
+                "bn": "X, Y ও Z অক্ষ বরাবর A ও B-এর উপাংশ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Work Done",
+            "bn": "কৃতকাজ"
+          },
+          "expression": "W = \\vec{F} \\cdot \\vec{s} = Fs\\cos\\theta",
+          "breakdown": [
+            {
+              "symbol": "W",
+              "meaning": {
+                "en": "Mechanical work done (scalar)",
+                "bn": "কৃতকাজ (স্কেলার রাশি)"
+              }
+            },
+            {
+              "symbol": "\\vec{F}, \\vec{s}",
+              "meaning": {
+                "en": "Force vector and displacement vector",
+                "bn": "বল ভেক্টর এবং সরণ ভেক্টর"
+              }
+            }
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_9_recall01",
+          "question": "স্কেলার গুণন বা ডট গুণন কী?",
+          "answer": "দুটি ভেক্টরের স্কেলার গুণন বা ডট গুণন হলো এমন একটি স্কেলার রাশি যার মান ভেক্টর দুটির মান এবং এদের মধ্যবর্তী কোণের কোসাইনের গুণফলের সমান।",
+          "source_pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "answer_is_verbatim_source": false
+        }
+      ]
+    },
+    {
+      "number": "1.10",
+      "title": "ভেক্টর গুণন বা ক্রস গুণন",
+      "title_en": "Cross Product (Vector Product)",
+      "module": {
+        "en": "Vector Multiplication",
+        "bn": "ভেক্টর গুণন"
+      },
+      "printed_page": 10,
+      "toc_pdf_page": 10,
+      "pdf_page_start": 10,
+      "pdf_page_end": 33,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_1_10",
+      "overview": "দুটি ভেক্টরের ক্রস গুণনের ফলে একটি নতুন ভেক্টর রাশি পাওয়া যায়, যার মান ভেক্টর দুটির মান ও মধ্যবর্তী কোণের সাইনের গুণফলের সমান এবং দিক উভয় ভেক্টরের তলের ওপর লম্ব (ডান-হাতি স্ক্রু নিয়ম অনুযায়ী)।",
+      "overview_en": "The cross product of two vectors produces a third vector perpendicular to both original vectors, with magnitude equal to AB sin θ and direction given by the Right-Hand Rule.",
+      "description_blocks": [
+        {
+          "text": "ক্রস গুণন বিনিময় বিধি মেনে চলে না (A × B = - B × A)। জ্যামিতিকভাবে |A × B| হলো A ও B বাহুবিশিষ্ট সামান্তরিকের ক্ষেত্রফল এবং এর অর্ধেক ত্রিভুজের ক্ষেত্রফল। দুটি ভেক্টর সমান্তরাল হলে এদের ক্রস গুণফল শূন্য হয়। টর্ক ও কৌণিক ভরবেগ এর প্রধান উদাহরণ।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "explanation_en": "Unlike the dot product, the cross product is anti-commutative (A × B = - B × A). Geometrically, |A × B| equals the area of the parallelogram formed by A and B, and half of it gives the triangle area. If A × B = 0, the vectors are parallel. Torque and angular momentum are key physics applications.",
+      "tips": {
+        "en": "Parallel check: if two vectors are parallel, either use A × B = 0 OR check if their component ratios are equal (Ax/Bx = Ay/By = Az/Bz)—the ratio shortcut is much faster in MCQs!",
+        "bn": "মনে রেখো: দুটি ভেক্টর সমান্তরাল কি না তা MCQ-তে দ্রুত যাচাই করতে A × B = 0 এর বদলে উপাংশগুলোর অনুপাত সমান কি না (Ax/Bx = Ay/By = Az/Bz) দেখলে মুহূর্তেই উত্তর পাওয়া যায়!"
+      },
+      "definitions": [
+        {
+          "term_bn": "ভেক্টর গুণন বা ক্রস গুণন",
+          "term_en": "Cross Product (Vector Product)",
+          "definition_bn": "দুটি ভেক্টরের ক্রস গুণনের ফলে একটি নতুন ভেক্টর রাশি পাওয়া যায়, যার মান ভেক্টর দুটির মান ও মধ্যবর্তী কোণের সাইনের গুণফলের সমান এবং দিক উভয় ভেক্টরের তলের ওপর লম্ব (ডান-হাতি স্ক্রু নিয়ম অনুযায়ী)।",
+          "definition_en": "The cross product of two vectors produces a third vector perpendicular to both original vectors, with magnitude equal to AB sin θ and direction given by the Right-Hand Rule."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "ক্রস গুণনের মান ও ক্ষেত্রফল",
+          "label_en": "Cross Product Magnitude & Area",
+          "value": "|\\vec{A} \\times \\vec{B}| = AB\\sin\\theta = \\text{Area of Parallelogram}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "|\\vec{A} \\times \\vec{B}|",
+              "meaning": {
+                "en": "Magnitude of the cross product (also area of parallelogram with adjacent sides A, B)",
+                "bn": "ক্রস গুণফলের মান (এবং A ও B সন্নিহিত বাহুবিশিষ্ট সামান্তরিকের ক্ষেত্রফল)"
+              }
+            },
+            {
+              "symbol": "\\theta",
+              "meaning": {
+                "en": "Angle between vectors A and B",
+                "bn": "ভেক্টর A ও B-এর মধ্যবর্তী কোণ"
+              }
+            }
+          ]
+        },
+        {
+          "label_bn": "টর্ক ও কৌণিক ভরবেগ",
+          "label_en": "Torque & Angular Momentum",
+          "value": "\\vec{\\tau} = \\vec{r} \\times \\vec{F}, \\quad \\vec{L} = \\vec{r} \\times \\vec{p}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\vec{\\tau}",
+              "meaning": {
+                "en": "Torque (turning effect of force)",
+                "bn": "টর্ক বা বলের ভ্রামক"
+              }
+            },
+            {
+              "symbol": "\\vec{r}",
+              "meaning": {
+                "en": "Position vector from the axis of rotation",
+                "bn": "ঘূর্ণন অক্ষ থেকে অবস্থান ভেক্টর"
+              }
+            },
+            {
+              "symbol": "\\vec{F}, \\vec{p}",
+              "meaning": {
+                "en": "Applied force vector and linear momentum vector",
+                "bn": "প্রযুক্ত বল এবং রৈখিক ভরবেগ ভেক্টর"
+              }
+            },
+            {
+              "symbol": "\\vec{L}",
+              "meaning": {
+                "en": "Angular momentum vector",
+                "bn": "কৌণিক ভরবেগ ভেক্টর"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রেখো: দুটি ভেক্টর সমান্তরাল কি না তা MCQ-তে দ্রুত যাচাই করতে A × B = 0 এর বদলে উপাংশগুলোর অনুপাত সমান কি না (Ax/Bx = Ay/By = Az/Bz) দেখলে মুহূর্তেই উত্তর পাওয়া যায়!"
+      ],
+      "memory_cue": "মনে রেখো: দুটি ভেক্টর সমান্তরাল কি না তা MCQ-তে দ্রুত যাচাই করতে A × B = 0 এর বদলে উপাংশগুলোর অনুপাত সমান কি না (Ax/Bx = Ay/By = Az/Bz) দেখলে মুহূর্তেই উত্তর পাওয়া যায়!",
+      "formulas": [
+        {
+          "name": {
+            "en": "Cross Product Magnitude & Area",
+            "bn": "ক্রস গুণনের মান ও ক্ষেত্রফল"
+          },
+          "expression": "|\\vec{A} \\times \\vec{B}| = AB\\sin\\theta = \\text{Area of Parallelogram}",
+          "breakdown": [
+            {
+              "symbol": "|\\vec{A} \\times \\vec{B}|",
+              "meaning": {
+                "en": "Magnitude of the cross product (also area of parallelogram with adjacent sides A, B)",
+                "bn": "ক্রস গুণফলের মান (এবং A ও B সন্নিহিত বাহুবিশিষ্ট সামান্তরিকের ক্ষেত্রফল)"
+              }
+            },
+            {
+              "symbol": "\\theta",
+              "meaning": {
+                "en": "Angle between vectors A and B",
+                "bn": "ভেক্টর A ও B-এর মধ্যবর্তী কোণ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Torque & Angular Momentum",
+            "bn": "টর্ক ও কৌণিক ভরবেগ"
+          },
+          "expression": "\\vec{\\tau} = \\vec{r} \\times \\vec{F}, \\quad \\vec{L} = \\vec{r} \\times \\vec{p}",
+          "breakdown": [
+            {
+              "symbol": "\\vec{\\tau}",
+              "meaning": {
+                "en": "Torque (turning effect of force)",
+                "bn": "টর্ক বা বলের ভ্রামক"
+              }
+            },
+            {
+              "symbol": "\\vec{r}",
+              "meaning": {
+                "en": "Position vector from the axis of rotation",
+                "bn": "ঘূর্ণন অক্ষ থেকে অবস্থান ভেক্টর"
+              }
+            },
+            {
+              "symbol": "\\vec{F}, \\vec{p}",
+              "meaning": {
+                "en": "Applied force vector and linear momentum vector",
+                "bn": "প্রযুক্ত বল এবং রৈখিক ভরবেগ ভেক্টর"
+              }
+            },
+            {
+              "symbol": "\\vec{L}",
+              "meaning": {
+                "en": "Angular momentum vector",
+                "bn": "কৌণিক ভরবেগ ভেক্টর"
+              }
+            }
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_10_recall01",
+          "question": "ভেক্টর গুণন বা ক্রস গুণন কী?",
+          "answer": "দুটি ভেক্টরের ক্রস গুণনের ফলে একটি নতুন ভেক্টর রাশি পাওয়া যায়, যার মান ভেক্টর দুটির মান ও মধ্যবর্তী কোণের সাইনের গুণফলের সমান এবং দিক উভয় ভেক্টরের তলের ওপর লম্ব (ডান-হাতি স্ক্রু নিয়ম অনুযায়ী)।",
+          "source_pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "answer_is_verbatim_source": false
+        }
+      ]
+    },
+    {
+      "number": "1.11",
+      "title": "ভেক্টরের অন্তরীকরণ",
+      "title_en": "Vector Differentiation",
+      "module": {
+        "en": "Vector Calculus (Physics 1st Paper)",
+        "bn": "ভেক্টর ক্যালকুলাস"
+      },
+      "printed_page": 10,
+      "toc_pdf_page": 10,
+      "pdf_page_start": 10,
+      "pdf_page_end": 33,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_1_11",
+      "overview": "সময়ের মতো কোনো স্কেলার রাশির সাপেক্ষে ভেক্টর ফাংশনের পরিবর্তনের হার নির্ণয়কে ভেক্টরের অন্তরীকরণ বলে।",
+      "overview_en": "Vector differentiation calculates the rate of change of a vector-valued function with respect to a scalar variable such as time.",
+      "description_blocks": [
+        {
+          "text": "গতিবিদ্যায় সময়ের সাপেক্ষে অবস্থান ভেক্টর r(t)-কে অন্তরীকরণ করলে তাৎক্ষণিক বেগ v(t) এবং বেগকে অন্তরীকরণ করলে তাৎক্ষণিক ত্বরণ a(t) পাওয়া যায়। এক্ষেত্রে î, ĵ ও k̂ উপাংশগুলোকে আলাদাভাবে অন্তরীকরণ করা হয়।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "explanation_en": "In kinematics, differentiating the position vector r(t) with respect to time gives instantaneous velocity v(t), and differentiating velocity gives instantaneous acceleration a(t). Each component along i-hat, j-hat, and k-hat is differentiated independently.",
+      "tips": {
+        "en": "If the magnitude of a vector is constant (e.g., uniform circular motion where speed |v| is constant), its derivative dv/dt is ALWAYS perpendicular to v itself.",
+        "bn": "মনে রেখো: কোনো ভেক্টরের মান ধ্রুবক থাকলে (যেমন সমদ্রুতিতে বৃত্তাকার গতি), সময়ের সাপেক্ষে তার অন্তরক (dv/dt) সর্বদা মূল ভেক্টরটির ওপর লম্ব হয়।"
+      },
+      "definitions": [
+        {
+          "term_bn": "ভেক্টরের অন্তরীকরণ",
+          "term_en": "Vector Differentiation",
+          "definition_bn": "সময়ের মতো কোনো স্কেলার রাশির সাপেক্ষে ভেক্টর ফাংশনের পরিবর্তনের হার নির্ণয়কে ভেক্টরের অন্তরীকরণ বলে।",
+          "definition_en": "Vector differentiation calculates the rate of change of a vector-valued function with respect to a scalar variable such as time."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "তাৎক্ষণিক বেগ ও ত্বরণ",
+          "label_en": "Instantaneous Velocity & Acceleration",
+          "value": "\\vec{v} = \\frac{d\\vec{r}}{dt}, \\quad \\vec{a} = \\frac{d\\vec{v}}{dt} = \\frac{d^2\\vec{r}}{dt^2}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\vec{r}",
+              "meaning": {
+                "en": "Time-dependent position vector r(t)",
+                "bn": "সময়ের ফাংশন হিসেবে অবস্থান ভেক্টর r(t)"
+              }
+            },
+            {
+              "symbol": "\\vec{v}",
+              "meaning": {
+                "en": "Instantaneous velocity vector",
+                "bn": "তাৎক্ষণিক বেগ ভেক্টর"
+              }
+            },
+            {
+              "symbol": "\\vec{a}",
+              "meaning": {
+                "en": "Instantaneous acceleration vector",
+                "bn": "তাৎক্ষণিক ত্বরণ ভেক্টর"
+              }
+            },
+            {
+              "symbol": "t",
+              "meaning": {
+                "en": "Time (independent scalar variable)",
+                "bn": "সময় (স্বাধীন স্কেলার চলক)"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রেখো: কোনো ভেক্টরের মান ধ্রুবক থাকলে (যেমন সমদ্রুতিতে বৃত্তাকার গতি), সময়ের সাপেক্ষে তার অন্তরক (dv/dt) সর্বদা মূল ভেক্টরটির ওপর লম্ব হয়।"
+      ],
+      "memory_cue": "মনে রেখো: কোনো ভেক্টরের মান ধ্রুবক থাকলে (যেমন সমদ্রুতিতে বৃত্তাকার গতি), সময়ের সাপেক্ষে তার অন্তরক (dv/dt) সর্বদা মূল ভেক্টরটির ওপর লম্ব হয়।",
+      "formulas": [
+        {
+          "name": {
+            "en": "Instantaneous Velocity & Acceleration",
+            "bn": "তাৎক্ষণিক বেগ ও ত্বরণ"
+          },
+          "expression": "\\vec{v} = \\frac{d\\vec{r}}{dt}, \\quad \\vec{a} = \\frac{d\\vec{v}}{dt} = \\frac{d^2\\vec{r}}{dt^2}",
+          "breakdown": [
+            {
+              "symbol": "\\vec{r}",
+              "meaning": {
+                "en": "Time-dependent position vector r(t)",
+                "bn": "সময়ের ফাংশন হিসেবে অবস্থান ভেক্টর r(t)"
+              }
+            },
+            {
+              "symbol": "\\vec{v}",
+              "meaning": {
+                "en": "Instantaneous velocity vector",
+                "bn": "তাৎক্ষণিক বেগ ভেক্টর"
+              }
+            },
+            {
+              "symbol": "\\vec{a}",
+              "meaning": {
+                "en": "Instantaneous acceleration vector",
+                "bn": "তাৎক্ষণিক ত্বরণ ভেক্টর"
+              }
+            },
+            {
+              "symbol": "t",
+              "meaning": {
+                "en": "Time (independent scalar variable)",
+                "bn": "সময় (স্বাধীন স্কেলার চলক)"
+              }
+            }
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_11_recall01",
+          "question": "ভেক্টরের অন্তরীকরণ কী?",
+          "answer": "সময়ের মতো কোনো স্কেলার রাশির সাপেক্ষে ভেক্টর ফাংশনের পরিবর্তনের হার নির্ণয়কে ভেক্টরের অন্তরীকরণ বলে।",
+          "source_pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "answer_is_verbatim_source": false
+        }
+      ]
+    },
+    {
+      "number": "1.12",
+      "title": "ভেক্টর অপারেটর ডেল (∇) ও গ্রেডিয়েন্ট",
+      "title_en": "Del Operator & Gradient",
+      "module": {
+        "en": "Vector Calculus (Physics 1st Paper)",
+        "bn": "ভেক্টর ক্যালকুলাস"
+      },
+      "printed_page": 10,
+      "toc_pdf_page": 10,
+      "pdf_page_start": 10,
+      "pdf_page_end": 33,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_1_12",
+      "overview": "ডেল (∇) একটি ভেক্টর ব্যবকলন অপারেটর এবং কোনো স্কেলার ক্ষেত্রের গ্রেডিয়েন্ট (∇φ) হলো এমন একটি ভেক্টর যা ওই স্কেলার ক্ষেত্রের সর্বাধিক বৃদ্ধির হার ও দিক নির্দেশ করে।",
+      "overview_en": "The Del operator (∇) is a vector differential operator, and the gradient (∇φ) of a scalar field produces a vector pointing in the direction of the maximum rate of increase of that scalar field.",
+      "description_blocks": [
+        {
+          "text": "স্থানের প্রতিটি বিন্দুতে একটি স্কেলার মান থাকলে তাকে স্কেলার ক্ষেত্র বলে (যেমন তাপমাত্রা বা তড়িৎ বিভব)। স্কেলার ক্ষেত্রের ওপর ডেল অপারেটর প্রয়োগ করলে তা ভেক্টর ক্ষেত্রে রূপান্তরিত হয়। যেমন, তড়িৎ প্রাবল্য হলো তড়িৎ বিভবের ঋণাত্মক গ্রেডিয়েন্ট।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "explanation_en": "A scalar field assigns a single number to every point in space (like temperature or electric potential). Applying Del to a scalar field turns it into a vector field. For example, electric field is the negative gradient of electric potential.",
+      "tips": {
+        "en": "Gradient takes a SCALAR field as input and outputs a VECTOR field. When taking partial derivative ∂φ/∂x, treat y and z as constants!",
+        "bn": "মনে রেখো: গ্রেডিয়েন্ট একটি স্কেলার ক্ষেত্রকে ভেক্টর ক্ষেত্রে রূপান্তর করে। ∂φ/∂x বের করার সময় y এবং z-কে ধ্রুবক হিসেবে ধরতে হবে।"
+      },
+      "definitions": [
+        {
+          "term_bn": "ভেক্টর অপারেটর ডেল (∇) ও গ্রেডিয়েন্ট",
+          "term_en": "Del Operator & Gradient",
+          "definition_bn": "ডেল (∇) একটি ভেক্টর ব্যবকলন অপারেটর এবং কোনো স্কেলার ক্ষেত্রের গ্রেডিয়েন্ট (∇φ) হলো এমন একটি ভেক্টর যা ওই স্কেলার ক্ষেত্রের সর্বাধিক বৃদ্ধির হার ও দিক নির্দেশ করে।",
+          "definition_en": "The Del operator (∇) is a vector differential operator, and the gradient (∇φ) of a scalar field produces a vector pointing in the direction of the maximum rate of increase of that scalar field."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "ডেল অপারেটর",
+          "label_en": "Del Operator",
+          "value": "\\nabla = \\hat{i}\\frac{\\partial}{\\partial x} + \\hat{j}\\frac{\\partial}{\\partial y} + \\hat{k}\\frac{\\partial}{\\partial z}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\nabla",
+              "meaning": {
+                "en": "Del (Nabla) vector differential operator",
+                "bn": "ডেল (ন্যবলা) ভেক্টর ব্যবকলন অপারেটর"
+              }
+            },
+            {
+              "symbol": "\\frac{\\partial}{\\partial x}, \\frac{\\partial}{\\partial y}, \\frac{\\partial}{\\partial z}",
+              "meaning": {
+                "en": "Partial derivative operators with respect to x, y, and z",
+                "bn": "x, y ও z-এর সাপেক্ষে আংশিক অন্তরীকরণ অপারেটর"
+              }
+            }
+          ]
+        },
+        {
+          "label_bn": "স্কেলার ক্ষেত্রের গ্রেডিয়েন্ট",
+          "label_en": "Gradient of Scalar Field",
+          "value": "\\text{grad } \\phi = \\nabla\\phi = \\frac{\\partial\\phi}{\\partial x}\\hat{i} + \\frac{\\partial\\phi}{\\partial y}\\hat{j} + \\frac{\\partial\\phi}{\\partial z}\\hat{k}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\phi(x, y, z)",
+              "meaning": {
+                "en": "Differentiable scalar field",
+                "bn": "অন্তরীকরণযোগ্য স্কেলার ক্ষেত্র"
+              }
+            },
+            {
+              "symbol": "\\nabla\\phi",
+              "meaning": {
+                "en": "Gradient vector pointing in direction of steepest ascent",
+                "bn": "গ্রেডিয়েন্ট ভেক্টর যা সর্বাধিক বৃদ্ধির দিক নির্দেশ করে"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রেখো: গ্রেডিয়েন্ট একটি স্কেলার ক্ষেত্রকে ভেক্টর ক্ষেত্রে রূপান্তর করে। ∂φ/∂x বের করার সময় y এবং z-কে ধ্রুবক হিসেবে ধরতে হবে।"
+      ],
+      "memory_cue": "মনে রেখো: গ্রেডিয়েন্ট একটি স্কেলার ক্ষেত্রকে ভেক্টর ক্ষেত্রে রূপান্তর করে। ∂φ/∂x বের করার সময় y এবং z-কে ধ্রুবক হিসেবে ধরতে হবে।",
+      "formulas": [
+        {
+          "name": {
+            "en": "Del Operator",
+            "bn": "ডেল অপারেটর"
+          },
+          "expression": "\\nabla = \\hat{i}\\frac{\\partial}{\\partial x} + \\hat{j}\\frac{\\partial}{\\partial y} + \\hat{k}\\frac{\\partial}{\\partial z}",
+          "breakdown": [
+            {
+              "symbol": "\\nabla",
+              "meaning": {
+                "en": "Del (Nabla) vector differential operator",
+                "bn": "ডেল (ন্যবলা) ভেক্টর ব্যবকলন অপারেটর"
+              }
+            },
+            {
+              "symbol": "\\frac{\\partial}{\\partial x}, \\frac{\\partial}{\\partial y}, \\frac{\\partial}{\\partial z}",
+              "meaning": {
+                "en": "Partial derivative operators with respect to x, y, and z",
+                "bn": "x, y ও z-এর সাপেক্ষে আংশিক অন্তরীকরণ অপারেটর"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Gradient of Scalar Field",
+            "bn": "স্কেলার ক্ষেত্রের গ্রেডিয়েন্ট"
+          },
+          "expression": "\\text{grad } \\phi = \\nabla\\phi = \\frac{\\partial\\phi}{\\partial x}\\hat{i} + \\frac{\\partial\\phi}{\\partial y}\\hat{j} + \\frac{\\partial\\phi}{\\partial z}\\hat{k}",
+          "breakdown": [
+            {
+              "symbol": "\\phi(x, y, z)",
+              "meaning": {
+                "en": "Differentiable scalar field",
+                "bn": "অন্তরীকরণযোগ্য স্কেলার ক্ষেত্র"
+              }
+            },
+            {
+              "symbol": "\\nabla\\phi",
+              "meaning": {
+                "en": "Gradient vector pointing in direction of steepest ascent",
+                "bn": "গ্রেডিয়েন্ট ভেক্টর যা সর্বাধিক বৃদ্ধির দিক নির্দেশ করে"
+              }
+            }
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_12_recall01",
+          "question": "ভেক্টর অপারেটর ডেল (∇) ও গ্রেডিয়েন্ট কী?",
+          "answer": "ডেল (∇) একটি ভেক্টর ব্যবকলন অপারেটর এবং কোনো স্কেলার ক্ষেত্রের গ্রেডিয়েন্ট (∇φ) হলো এমন একটি ভেক্টর যা ওই স্কেলার ক্ষেত্রের সর্বাধিক বৃদ্ধির হার ও দিক নির্দেশ করে।",
+          "source_pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "answer_is_verbatim_source": false
+        }
+      ]
+    },
+    {
+      "number": "1.13",
+      "title": "ডাইভারজেন্স ও কার্ল",
+      "title_en": "Divergence & Curl",
+      "module": {
+        "en": "Vector Calculus (Physics 1st Paper)",
+        "bn": "ভেক্টর ক্যালকুলাস"
+      },
+      "printed_page": 10,
+      "toc_pdf_page": 10,
+      "pdf_page_start": 10,
+      "pdf_page_end": 33,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_1_13",
+      "overview": "কোনো ভেক্টর ক্ষেত্রের ডাইভারজেন্স (∇ · F) একটি স্কেলার রাশি যা কোনো বিন্দু থেকে ফ্লাক্সের বহির্মুখী প্রসারণ বা সংকোচন নির্দেশ করে, আর কার্ল (∇ × F) একটি ভেক্টর রাশি যা ক্ষেত্রটির ঘূর্ণন প্রবণতা নির্দেশ করে।",
+      "overview_en": "Divergence (∇ · F) is a scalar measuring the net outward flux or source strength of a vector field at a point, while Curl (∇ × F) is a vector measuring the rotational tendency or circulation of the field.",
+      "description_blocks": [
+        {
+          "text": "কোনো ভেক্টর ক্ষেত্রের ডাইভারজেন্স শূন্য হলে (∇ · F = 0) তাকে সলিনয়ডাল ক্ষেত্র বলে (যেমন চৌম্বক ক্ষেত্র)। আবার কার্ল শূন্য হলে (∇ × F = 0) ক্ষেত্রটিকে অঘূর্ণনশীল বা সংরক্ষণশীল ক্ষেত্র বলে (যেমন মহাকর্ষীয় ক্ষেত্র)।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "explanation_en": "If the divergence of a vector field is zero (∇ · F = 0), the field is called solenoidal (no net source or sink, like magnetic fields). If the curl is zero (∇ × F = 0), the field is irrotational or conservative (no swirling motion, like gravitational fields).",
+      "tips": {
+        "en": "Exam memory aid: Divergence = Dot (∇ · F) → Scalar → 0 means Solenoidal. Curl = Cross (∇ × F) → Vector → 0 means Irrotational / Conservative.",
+        "bn": "মনে রেখো: Divergence = Dot (∇ · F) → ফলাফল স্কেলার → শূন্য হলে সলিনয়ডাল। Curl = Cross (∇ × F) → ফলাফল ভেক্টর → শূন্য হলে অঘূর্ণনশীল বা সংরক্ষণশীল।"
+      },
+      "definitions": [
+        {
+          "term_bn": "ডাইভারজেন্স ও কার্ল",
+          "term_en": "Divergence & Curl",
+          "definition_bn": "কোনো ভেক্টর ক্ষেত্রের ডাইভারজেন্স (∇ · F) একটি স্কেলার রাশি যা কোনো বিন্দু থেকে ফ্লাক্সের বহির্মুখী প্রসারণ বা সংকোচন নির্দেশ করে, আর কার্ল (∇ × F) একটি ভেক্টর রাশি যা ক্ষেত্রটির ঘূর্ণন প্রবণতা নির্দেশ করে।",
+          "definition_en": "Divergence (∇ · F) is a scalar measuring the net outward flux or source strength of a vector field at a point, while Curl (∇ × F) is a vector measuring the rotational tendency or circulation of the field."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "ডাইভারজেন্স (সলিনয়ডাল শর্ত)",
+          "label_en": "Divergence (Solenoidal Condition)",
+          "value": "\\nabla \\cdot \\vec{F} = \\frac{\\partial F_x}{\\partial x} + \\frac{\\partial F_y}{\\partial y} + \\frac{\\partial F_z}{\\partial z} = 0",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\nabla \\cdot \\vec{F}",
+              "meaning": {
+                "en": "Divergence of vector field F (scalar output)",
+                "bn": "ভেক্টর ক্ষেত্র F-এর ডাইভারজেন্স (স্কেলার রাশি)"
+              }
+            },
+            {
+              "symbol": "F_x, F_y, F_z",
+              "meaning": {
+                "en": "X, Y, and Z components of vector field F",
+                "bn": "ভেক্টর ক্ষেত্র F-এর X, Y ও Z উপাংশ"
+              }
+            },
+            {
+              "symbol": "= 0",
+              "meaning": {
+                "en": "Condition for a solenoidal (incompressible) vector field",
+                "bn": "সলিনয়ডাল ক্ষেত্র হওয়ার শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "label_bn": "কার্ল (অঘূর্ণনশীল শর্ত)",
+          "label_en": "Curl (Irrotational Condition)",
+          "value": "\\nabla \\times \\vec{F} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ \\frac{\\partial}{\\partial x} & \\frac{\\partial}{\\partial y} & \\frac{\\partial}{\\partial z} \\\\ F_x & F_y & F_z \\end{vmatrix} = \\vec{0}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\nabla \\times \\vec{F}",
+              "meaning": {
+                "en": "Curl of vector field F (vector output)",
+                "bn": "ভেক্টর ক্ষেত্র F-এর কার্ল (ভেক্টর রাশি)"
+              }
+            },
+            {
+              "symbol": "F_x, F_y, F_z",
+              "meaning": {
+                "en": "X, Y, and Z components of vector field F",
+                "bn": "ভেক্টর ক্ষেত্র F-এর X, Y ও Z উপাংশ"
+              }
+            },
+            {
+              "symbol": "= \\vec{0}",
+              "meaning": {
+                "en": "Condition for an irrotational / conservative vector field",
+                "bn": "অঘূর্ণনশীল বা সংরক্ষণশীল ক্ষেত্র হওয়ার শর্ত"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রেখো: Divergence = Dot (∇ · F) → ফলাফল স্কেলার → শূন্য হলে সলিনয়ডাল। Curl = Cross (∇ × F) → ফলাফল ভেক্টর → শূন্য হলে অঘূর্ণনশীল বা সংরক্ষণশীল।"
+      ],
+      "memory_cue": "মনে রেখো: Divergence = Dot (∇ · F) → ফলাফল স্কেলার → শূন্য হলে সলিনয়ডাল। Curl = Cross (∇ × F) → ফলাফল ভেক্টর → শূন্য হলে অঘূর্ণনশীল বা সংরক্ষণশীল।",
+      "formulas": [
+        {
+          "name": {
+            "en": "Divergence (Solenoidal Condition)",
+            "bn": "ডাইভারজেন্স (সলিনয়ডাল শর্ত)"
+          },
+          "expression": "\\nabla \\cdot \\vec{F} = \\frac{\\partial F_x}{\\partial x} + \\frac{\\partial F_y}{\\partial y} + \\frac{\\partial F_z}{\\partial z} = 0",
+          "breakdown": [
+            {
+              "symbol": "\\nabla \\cdot \\vec{F}",
+              "meaning": {
+                "en": "Divergence of vector field F (scalar output)",
+                "bn": "ভেক্টর ক্ষেত্র F-এর ডাইভারজেন্স (স্কেলার রাশি)"
+              }
+            },
+            {
+              "symbol": "F_x, F_y, F_z",
+              "meaning": {
+                "en": "X, Y, and Z components of vector field F",
+                "bn": "ভেক্টর ক্ষেত্র F-এর X, Y ও Z উপাংশ"
+              }
+            },
+            {
+              "symbol": "= 0",
+              "meaning": {
+                "en": "Condition for a solenoidal (incompressible) vector field",
+                "bn": "সলিনয়ডাল ক্ষেত্র হওয়ার শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Curl (Irrotational Condition)",
+            "bn": "কার্ল (অঘূর্ণনশীল শর্ত)"
+          },
+          "expression": "\\nabla \\times \\vec{F} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ \\frac{\\partial}{\\partial x} & \\frac{\\partial}{\\partial y} & \\frac{\\partial}{\\partial z} \\\\ F_x & F_y & F_z \\end{vmatrix} = \\vec{0}",
+          "breakdown": [
+            {
+              "symbol": "\\nabla \\times \\vec{F}",
+              "meaning": {
+                "en": "Curl of vector field F (vector output)",
+                "bn": "ভেক্টর ক্ষেত্র F-এর কার্ল (ভেক্টর রাশি)"
+              }
+            },
+            {
+              "symbol": "F_x, F_y, F_z",
+              "meaning": {
+                "en": "X, Y, and Z components of vector field F",
+                "bn": "ভেক্টর ক্ষেত্র F-এর X, Y ও Z উপাংশ"
+              }
+            },
+            {
+              "symbol": "= \\vec{0}",
+              "meaning": {
+                "en": "Condition for an irrotational / conservative vector field",
+                "bn": "অঘূর্ণনশীল বা সংরক্ষণশীল ক্ষেত্র হওয়ার শর্ত"
+              }
+            }
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_13_recall01",
+          "question": "ডাইভারজেন্স ও কার্ল কী?",
+          "answer": "কোনো ভেক্টর ক্ষেত্রের ডাইভারজেন্স (∇ · F) একটি স্কেলার রাশি যা কোনো বিন্দু থেকে ফ্লাক্সের বহির্মুখী প্রসারণ বা সংকোচন নির্দেশ করে, আর কার্ল (∇ × F) একটি ভেক্টর রাশি যা ক্ষেত্রটির ঘূর্ণন প্রবণতা নির্দেশ করে।",
+          "source_pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "answer_is_verbatim_source": false
+        }
+      ]
+    }
+  ]
+}

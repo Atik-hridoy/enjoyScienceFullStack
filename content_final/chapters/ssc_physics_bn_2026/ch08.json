@@ -1,0 +1,1884 @@
+{
+  "chapter_id": "ssc_physics_bn_2026_ch08",
+  "number": "8",
+  "title": "আলোর প্রতিফলন",
+  "pdf_page_start": 215,
+  "pdf_page_end": 245,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_physics_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_8_1",
+      "chapter_id": "ssc_physics_bn_2026_ch08",
+      "number": "8.1",
+      "title": "আলোর প্রকৃতি",
+      "pdf_page_start": 217,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10621,
+        0.16579,
+        0.56069,
+        0.19789
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Nature of Light",
+      "pdf_page_end": 219,
+      "ocr_title": "আলোর প্রকৃতি",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "আলোর সাহায্যে বস্তু দেখা যায় যখন সেখান থেকে আলো চোখে পৌঁছায়।",
+      "description_blocks": [
+        {
+          "text": "আলো উৎস থেকে নির্গত বা বস্তু থেকে প্রতিফলিত হতে পারে। আলোর গতি, সরলপথে চলার মডেল এবং তরঙ্গ-কণিকা আচরণ প্রসঙ্গ অনুযায়ী ব্যবহৃত হয়।",
+          "pdf_page": 217,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অদীপ্ত বস্তুকে দেখা যায় প্রতিফলিত আলোয়।",
+          "pdf_page": 217,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_1_recall01",
+          "question": "চাঁদ নিজে দৃশ্যমান আলো উৎপন্ন করে বলেই কি দেখা যায়?",
+          "answer": "না; প্রধানত সূর্যালোক প্রতিফলিত করে।",
+          "source_pdf_page": 217,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0217.webp",
+      "source_pdf_pages": [
+        217,
+        218
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_8_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            217,
+            219
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মানুষ দেখি, তার মানে এই নয় যে গাছপালা, আকাশ, চেয়ার-টেবিল কিংবা মানুষ হচ্ছে আলো।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.10276,
+              0.24632,
+              0.86897,
+              0.27105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সকল পর্যাবৃত্ত তরঙ্গের একটা তরঙাদের্ঘ্য থাকে তার মানে আলোরও তরঙ্গদৈর্ঘ্য আছে।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.09793,
+              0.79632,
+              0.90345,
+              0.92316
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মিটারের ট্রিলিয়ন ট্রিলিয়ন ভাগের এক ভাগও হতে পারে (1 ট্রিলিয়ন -012) | যে বিষয়টা আমাদের ভালো করে জানা দরকার, সেটি হচ্ছে এই সম্ভাব্য বিশাল তরগ্জাদৈর্্েরে ছোট একটা অংশের আলো আমরা দেখতে পাই।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.09931,
+              0.08895,
+              0.89931,
+              0.34895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আরো ছোট হলে এক্স-রে,আরো ছোট হলে গামা রে--যেটা তেজস্কিয় নিউক্লিয়াস থেকে বের হয়।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.09931,
+              0.54579,
+              0.9,
+              0.72421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞান শিখতে হলে যে বিষয়গুলো জানতে হয়, বিদ্যুৎ চৌম্বকীয় তরঙ্গের এই বিভাজনটি হচ্ছে তার মধ্যে একটি অতি গুরুত্বপূর্ণ একটা বিষয়।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.09931,
+              0.54579,
+              0.9,
+              0.72421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "টেলিভিশনের রিমোট কন্ট্রোল করার ইউনিট থেকে ইনফ্রারেড আলো বের হয় বলে আমরা সেখান থেকে আলো বের হতে দেখি না।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.12621,
+              0.79316,
+              0.87448,
+              0.92105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মানুষ দেখি, তার মানে এই নয় যে গাছপালা, আকাশ, চেয়ার-টেবিল কিংবা মানুষ হচ্ছে আলো।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.10276,
+              0.24632,
+              0.86897,
+              0.27105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সকল পর্যাবৃত্ত তরঙ্গের একটা তরঙাদের্ঘ্য থাকে তার মানে আলোরও তরঙ্গদৈর্ঘ্য আছে।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.09793,
+              0.79632,
+              0.90345,
+              0.92316
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মিটারের ট্রিলিয়ন ট্রিলিয়ন ভাগের এক ভাগও হতে পারে (1 ট্রিলিয়ন -012) | যে বিষয়টা আমাদের ভালো করে জানা দরকার, সেটি হচ্ছে এই সম্ভাব্য বিশাল তরগ্জাদৈর্্েরে ছোট একটা অংশের আলো আমরা দেখতে পাই।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.09931,
+              0.08895,
+              0.89931,
+              0.34895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আরো ছোট হলে এক্স-রে,আরো ছোট হলে গামা রে--যেটা তেজস্কিয় নিউক্লিয়াস থেকে বের হয়।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.09931,
+              0.54579,
+              0.9,
+              0.72421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "মানুষ দেখি, তার মানে এই নয় যে গাছপালা, আকাশ, চেয়ার-টেবিল কিংবা মানুষ হচ্ছে আলো।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.10276,
+              0.24632,
+              0.86897,
+              0.27105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মিটারের ট্রিলিয়ন ট্রিলিয়ন ভাগের এক ভাগও হতে পারে (1 ট্রিলিয়ন -012) | যে বিষয়টা আমাদের ভালো করে জানা দরকার, সেটি হচ্ছে এই সম্ভাব্য বিশাল তরগ্জাদৈর্্েরে ছোট একটা অংশের আলো আমরা দেখতে পাই।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.09931,
+              0.08895,
+              0.89931,
+              0.34895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞান শিখতে হলে যে বিষয়গুলো জানতে হয়, বিদ্যুৎ চৌম্বকীয় তরঙ্গের এই বিভাজনটি হচ্ছে তার মধ্যে একটি অতি গুরুত্বপূর্ণ একটা বিষয়।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.09931,
+              0.54579,
+              0.9,
+              0.72421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "টেলিভিশনের রিমোট কন্ট্রোল করার ইউনিট থেকে ইনফ্রারেড আলো বের হয় বলে আমরা সেখান থেকে আলো বের হতে দেখি না।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.12621,
+              0.79316,
+              0.87448,
+              0.92105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অদীপ্ত বস্তুকে দেখা যায় প্রতিফলিত আলোয়।"
+      ],
+      "memory_cue": "অদীপ্ত বস্তুকে দেখা যায় প্রতিফলিত আলোয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_8_2",
+      "chapter_id": "ssc_physics_bn_2026_ch08",
+      "number": "8.2",
+      "title": "প্রতিফলন",
+      "pdf_page_start": 219,
+      "heading_line": 5,
+      "heading_bbox": [
+        0.10276,
+        0.24737,
+        0.42345,
+        0.27211
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Reflection",
+      "pdf_page_end": 223,
+      "ocr_title": "প্রতিফলন",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "প্রতিফলনে আলো একটি সীমানা থেকে আগের মাধ্যমে ফিরে আসে।",
+      "description_blocks": [
+        {
+          "text": "আপতন ও প্রতিফলন কোণ অভিলম্ব থেকে মাপা হয় এবং সমান। মসৃণ পৃষ্ঠে নিয়মিত, অমসৃণ পৃষ্ঠে বিচ্ছুরিত প্রতিফলন হয়; উভয়েই স্থানীয়ভাবে নিয়ম মানে।",
+          "pdf_page": 219,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কোণ মাপো অভিলম্ব থেকে।",
+          "pdf_page": 219,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_2_recall01",
+          "question": "আপতন কোণ ৩০° হলে প্রতিফলন কোণ কত?",
+          "answer": "৩০°।",
+          "source_pdf_page": 219,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0219.webp",
+      "source_pdf_pages": [
+        219,
+        221,
+        223
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_8_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            219,
+            220,
+            221,
+            222,
+            223
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রতিফলন কথাটা বলতেই আমাদের প্রায় থাকার চিত্রটা ভেসে ওঠে কিন্তু মনে রাখতে হবে প্রতিফলন বিষয়টা আরো অনেক ব্যাপক।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.09793,
+              0.30053,
+              0.44966,
+              0.52789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখনই এক মাধ্যম থেকে অন্য মাধ্যমে আলোকে পাঠানো হয়, তখনই আসলে তিনটি ভিন্ন ভিন্ন ঘটনা ঘটে, তার একটি হচ্ছে প্রতিফলন।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.09793,
+              0.30053,
+              0.44966,
+              0.52789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সত্যি কথা বলতে কি আমাদের দৈনন্দিন জীবনে আমরা কাচ বা পানিতে আলোর প্রতিফলন এবং প্রতিসরণের যে উদাহরণগুলো দেখি সেখানে একটা মাধ্যম বাতাস অন্যটি কাচ (কিংবা পানি)।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.09655,
+              0.70526,
+              0.9,
+              0.93421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিফলনের দুটি সুত্র বলা হলেই প্রতিফলন নিয়ে সবকিছু বলা হয়ে যায় না, সত্যি কথা বলতে কি প্রতিফলনের সবচেয়ে গুরুত্বপূর্ণ বিষয়টাই বলা হয়নি, কতটুকু প্রতিফলন হবে?",
+            "pdf_page": 221,
+            "bbox_normalized": [
+              0.09862,
+              0.47526,
+              0.89862,
+              0.7
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আয়না কিংবা আয়নার মতো মসৃণ পৃষ্ঠে আলোর সমান্তরাল রশ্মিগুলো প্রতিফলনের পরেও সমান্তরাল থাকে, কারণ প্রত্যেকটা রশ্মিই প্রতিফলনের সুত্র মেনে আপাতন কোণের সমান প্রতিফলন কোণে প্রতিফলিত হয়।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.09931,
+              0.14526,
+              0.89931,
+              0.29684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃষ্ঠটি যদি মসৃণ না হয় তাহলেও প্রত্যেকটা রশিই প্রতিফলনের সুত্র মেনে চলে কিন্তু একেক অংশের পৃষ্ঠ একেক কোণে থাকে বলে প্রতিফলনের পর আলোক রশ্মিগুলো ভিন্ন ভিন্ন কোণে প্রতিফলিত হয়।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.09931,
+              0.14526,
+              0.89931,
+              0.29684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রতিফলন কথাটা বলতেই আমাদের প্রায় থাকার চিত্রটা ভেসে ওঠে কিন্তু মনে রাখতে হবে প্রতিফলন বিষয়টা আরো অনেক ব্যাপক।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.09793,
+              0.30053,
+              0.44966,
+              0.52789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখনই এক মাধ্যম থেকে অন্য মাধ্যমে আলোকে পাঠানো হয়, তখনই আসলে তিনটি ভিন্ন ভিন্ন ঘটনা ঘটে, তার একটি হচ্ছে প্রতিফলন।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.09793,
+              0.30053,
+              0.44966,
+              0.52789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সত্যি কথা বলতে কি আমাদের দৈনন্দিন জীবনে আমরা কাচ বা পানিতে আলোর প্রতিফলন এবং প্রতিসরণের যে উদাহরণগুলো দেখি সেখানে একটা মাধ্যম বাতাস অন্যটি কাচ (কিংবা পানি)।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.09655,
+              0.70526,
+              0.9,
+              0.93421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিফলনের দুটি সুত্র বলা হলেই প্রতিফলন নিয়ে সবকিছু বলা হয়ে যায় না, সত্যি কথা বলতে কি প্রতিফলনের সবচেয়ে গুরুত্বপূর্ণ বিষয়টাই বলা হয়নি, কতটুকু প্রতিফলন হবে?",
+            "pdf_page": 221,
+            "bbox_normalized": [
+              0.09862,
+              0.47526,
+              0.89862,
+              0.7
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "প্রতিফলন কথাটা বলতেই আমাদের প্রায় থাকার চিত্রটা ভেসে ওঠে কিন্তু মনে রাখতে হবে প্রতিফলন বিষয়টা আরো অনেক ব্যাপক।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.09793,
+              0.30053,
+              0.44966,
+              0.52789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখনই এক মাধ্যম থেকে অন্য মাধ্যমে আলোকে পাঠানো হয়, তখনই আসলে তিনটি ভিন্ন ভিন্ন ঘটনা ঘটে, তার একটি হচ্ছে প্রতিফলন।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.09793,
+              0.30053,
+              0.44966,
+              0.52789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সত্যি কথা বলতে কি আমাদের দৈনন্দিন জীবনে আমরা কাচ বা পানিতে আলোর প্রতিফলন এবং প্রতিসরণের যে উদাহরণগুলো দেখি সেখানে একটা মাধ্যম বাতাস অন্যটি কাচ (কিংবা পানি)।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.09655,
+              0.70526,
+              0.9,
+              0.93421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিফলনের দুটি সুত্র বলা হলেই প্রতিফলন নিয়ে সবকিছু বলা হয়ে যায় না, সত্যি কথা বলতে কি প্রতিফলনের সবচেয়ে গুরুত্বপূর্ণ বিষয়টাই বলা হয়নি, কতটুকু প্রতিফলন হবে?",
+            "pdf_page": 221,
+            "bbox_normalized": [
+              0.09862,
+              0.47526,
+              0.89862,
+              0.7
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃষ্ঠটি যদি মসৃণ না হয় তাহলেও প্রত্যেকটা রশিই প্রতিফলনের সুত্র মেনে চলে কিন্তু একেক অংশের পৃষ্ঠ একেক কোণে থাকে বলে প্রতিফলনের পর আলোক রশ্মিগুলো ভিন্ন ভিন্ন কোণে প্রতিফলিত হয়।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.09931,
+              0.14526,
+              0.89931,
+              0.29684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কোণ মাপো অভিলম্ব থেকে।"
+      ],
+      "memory_cue": "কোণ মাপো অভিলম্ব থেকে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_8_3",
+      "chapter_id": "ssc_physics_bn_2026_ch08",
+      "number": "8.3",
+      "title": "আয়না বা দর্পণ",
+      "pdf_page_start": 223,
+      "heading_line": 9,
+      "heading_bbox": [
+        0.10552,
+        0.56789,
+        0.44138,
+        0.59316
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Mirror",
+      "pdf_page_end": 228,
+      "ocr_title": "আয়না বা দর্পণ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "সমতল দর্পণে অবাস্তব, সোজা ও সমান আকারের প্রতিবিম্ব হয়।",
+      "description_blocks": [
+        {
+          "text": "বস্তু ও প্রতিবিম্ব দর্পণ থেকে সমদূরে থাকে। বাস্তব রশ্মি নয়, প্রতিফলিত রশ্মির পশ্চাৎবর্ধিত অংশ মিলেছে বলে মনে হয়।",
+          "pdf_page": 223,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পর্দায় ধরা যায় না—অবাস্তব প্রতিবিম্ব।",
+          "pdf_page": 223,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_3_recall01",
+          "question": "বস্তু দর্পণের ২ m সামনে হলে প্রতিবিম্ব কোথায়?",
+          "answer": "দর্পণের ২ m পেছনে।",
+          "source_pdf_page": 223,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0223.webp",
+      "source_pdf_pages": [
+        223,
+        224,
+        225,
+        226
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_8_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            223,
+            224,
+            225,
+            226,
+            227,
+            228
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0224_01",
+        "ssc_physics_bn_2026_eq_p0226_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আয়নায় নিয়মিত প্রতিফলনের কারণে স্পষ্ট প্রতিবিষ্বের তৈরি হয়।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.09931,
+              0.62105,
+              0.76414,
+              0.67158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি 4% হালকা আরেকটি 96% স্পষ্ট, এ রকম দুটি প্রতিবিষ্ব তৈরি না হয়ে একটা 100% স্প্ট প্রতিবিষ্ব চিত্র ৮.০৮: xX বস্তুটির প্রতিবিষ্ব x!",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.1,
+              0.85053,
+              0.86483,
+              0.92421
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তুমি যখন আয়নার সামনে দাঁড়াও তখন তুমি নিজের প্রতিবিম্ব দেখতে পাও।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.09931,
+              0.14579,
+              0.89862,
+              0.29737
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ রকম প্রতিবিষ্বকে বলে বাস্তব প্রতিবিষ্ব এবং এই ধরনের প্রতিবিষ্ব দিয়ে অনেক কাজ করা সম্ভব।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.10138,
+              0.10737,
+              0.89931,
+              0.22421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "X এবং Y বিন্দু থেকে আলো আয়নায় প্রতিফলিত হয়ে যথাক্রমে »' এবং %' এ অবাস্তব প্রতিবিষ্ব তৈরি করেছে অর্থাৎ মনে হচ্ছে চোখে আলোক APY আসছে X' এবং %' থেকে ।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.09931,
+              0.24368,
+              0.89724,
+              0.44579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উত্তর: ৮.১২ চিত্রের জ্যামিতি থেকে বলা যায় সমতল আয়নার দৈর্ঘ্য 0.75 মিটার | মজার ব্যাপার হচ্ছে,তুমি আয়না থেকে 1 মিটার দূরেই থাকো কিংবা 10 মিটার দূরে থাকো তোমার তোমার দৈর্ঘ্যের অর্ধেক ।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.09862,
+              0.55053,
+              0.41241,
+              0.87684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আয়নায় নিয়মিত প্রতিফলনের কারণে স্পষ্ট প্রতিবিষ্বের তৈরি হয়।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.09931,
+              0.62105,
+              0.76414,
+              0.67158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি 4% হালকা আরেকটি 96% স্পষ্ট, এ রকম দুটি প্রতিবিষ্ব তৈরি না হয়ে একটা 100% স্প্ট প্রতিবিষ্ব চিত্র ৮.০৮: xX বস্তুটির প্রতিবিষ্ব x!",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.1,
+              0.85053,
+              0.86483,
+              0.92421
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তুমি যখন আয়নার সামনে দাঁড়াও তখন তুমি নিজের প্রতিবিম্ব দেখতে পাও।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.09931,
+              0.14579,
+              0.89862,
+              0.29737
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ রকম প্রতিবিষ্বকে বলে বাস্তব প্রতিবিষ্ব এবং এই ধরনের প্রতিবিষ্ব দিয়ে অনেক কাজ করা সম্ভব।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.10138,
+              0.10737,
+              0.89931,
+              0.22421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এ রকম প্রতিবিষ্বকে বলে বাস্তব প্রতিবিষ্ব এবং এই ধরনের প্রতিবিষ্ব দিয়ে অনেক কাজ করা সম্ভব।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.10138,
+              0.10737,
+              0.89931,
+              0.22421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "X এবং Y বিন্দু থেকে আলো আয়নায় প্রতিফলিত হয়ে যথাক্রমে »' এবং %' এ অবাস্তব প্রতিবিষ্ব তৈরি করেছে অর্থাৎ মনে হচ্ছে চোখে আলোক APY আসছে X' এবং %' থেকে ।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.09931,
+              0.24368,
+              0.89724,
+              0.44579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উত্তর: ৮.১২ চিত্রের জ্যামিতি থেকে বলা যায় সমতল আয়নার দৈর্ঘ্য 0.75 মিটার | মজার ব্যাপার হচ্ছে,তুমি আয়না থেকে 1 মিটার দূরেই থাকো কিংবা 10 মিটার দূরে থাকো তোমার তোমার দৈর্ঘ্যের অর্ধেক ।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.09862,
+              0.55053,
+              0.41241,
+              0.87684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পর্দায় ধরা যায় না—অবাস্তব প্রতিবিম্ব।"
+      ],
+      "memory_cue": "পর্দায় ধরা যায় না—অবাস্তব প্রতিবিম্ব।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_8_4",
+      "chapter_id": "ssc_physics_bn_2026_ch08",
+      "number": "8.4",
+      "title": "গোলীয় আয়না",
+      "pdf_page_start": 228,
+      "heading_line": 17,
+      "heading_bbox": [
+        0.10483,
+        0.59316,
+        0.56828,
+        0.62053
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Spherical Mirror",
+      "pdf_page_end": 229,
+      "ocr_title": "গোলীয় আয়না",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "গোলীয় দর্পণ গোলকের প্রতিফলক পৃষ্ঠের অংশ।",
+      "description_blocks": [
+        {
+          "text": "প্রধান অক্ষ, মেরু, বক্রতাকেন্দ্র ও ফোকাস দিয়ে রশ্মিচিত্র করা যায়। প্যারাক্সিয়াল রশ্মিতে ফোকাস দূরত্ব বক্রতার ব্যাসার্ধের প্রায় অর্ধেক।",
+          "pdf_page": 228,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "চিত্র আঁকার আগে অবতল না উত্তল চেনো।",
+          "pdf_page": 228,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_4_recall01",
+          "question": "গোলীয় দর্পণে প্যারাক্সিয়াল f ও R-এর সম্পর্ক কী?",
+          "answer": "f=R/২, সামঞ্জস্যপূর্ণ চিহ্নে।",
+          "source_pdf_page": 228,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0228.webp",
+      "source_pdf_pages": [
+        228
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_8_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            228,
+            229
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0229_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সাধারণ সমতল আয়না আমরা সবাই দেখেছি কিন্তু নতুন চামচে অনেকটা দেখা যায়।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.09862,
+              0.64526,
+              0.54759,
+              0.92316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা ফাঁপা গোলকের খানিকটা কেটে তার পৃষ্ঠে রুপা বা আ্যালুমিনিয়ামের প্রলেপ লাগিয়ে অবতল কিংবা উত্তল গোলীয় আয়না তৈরি করা যায়।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.09862,
+              0.64526,
+              0.54759,
+              0.92316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন পৃষ্ঠে রুপা বা আ্যালুমিনিয়ামের প্রলেপ দেওয়া হবে তার ওপর নির্ভর করবে এই গোলীয় আয়নাটি অবতল না উত্তল গোলীয় আয়না হবে।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.09862,
+              0.64526,
+              0.54759,
+              0.92316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র৮.১৬: একটি চামচের উল্টো পৃষ্ঠ উত্তল গোলীয় আয়নার মতো।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.57724,
+              0.89105,
+              0.89448,
+              0.94053
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সাধারণ সমতল আয়না আমরা সবাই দেখেছি কিন্তু নতুন চামচে অনেকটা দেখা যায়।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.09862,
+              0.64526,
+              0.54759,
+              0.92316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা ফাঁপা গোলকের খানিকটা কেটে তার পৃষ্ঠে রুপা বা আ্যালুমিনিয়ামের প্রলেপ লাগিয়ে অবতল কিংবা উত্তল গোলীয় আয়না তৈরি করা যায়।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.09862,
+              0.64526,
+              0.54759,
+              0.92316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন পৃষ্ঠে রুপা বা আ্যালুমিনিয়ামের প্রলেপ দেওয়া হবে তার ওপর নির্ভর করবে এই গোলীয় আয়নাটি অবতল না উত্তল গোলীয় আয়না হবে।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.09862,
+              0.64526,
+              0.54759,
+              0.92316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র৮.১৬: একটি চামচের উল্টো পৃষ্ঠ উত্তল গোলীয় আয়নার মতো।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.57724,
+              0.89105,
+              0.89448,
+              0.94053
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "চিত্র আঁকার আগে অবতল না উত্তল চেনো।"
+      ],
+      "memory_cue": "চিত্র আঁকার আগে অবতল না উত্তল চেনো।",
+      "formula_ids": [
+        "mirror"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_8_5",
+      "chapter_id": "ssc_physics_bn_2026_ch08",
+      "number": "8.5",
+      "title": "উত্তল আয়না",
+      "pdf_page_start": 229,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10207,
+        0.10789,
+        0.51862,
+        0.13263
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Convex Mirror",
+      "pdf_page_end": 232,
+      "ocr_title": "উত্তল আয়না",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "উত্তল দর্পণ আপতিত রশ্মিকে অপসারিত করে।",
+      "description_blocks": [
+        {
+          "text": "সাধারণ বাস্তব বস্তুর ক্ষেত্রে সোজা, ছোট ও অবাস্তব প্রতিবিম্ব পাওয়া যায়। বেশি এলাকা দেখা যায় বলে গাড়ির পাশের দর্পণে উপযোগী।",
+          "pdf_page": 229,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "উত্তলে সাধারণ বাস্তব বস্তুর প্রতিবিম্ব ছোট ও অবাস্তব।",
+          "pdf_page": 229,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_5_recall01",
+          "question": "উত্তল দর্পণের সুবিধা কী?",
+          "answer": "বিস্তৃত ক্ষেত্র দেখা যায়।",
+          "source_pdf_page": 229,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0229.webp",
+      "source_pdf_pages": [
+        229,
+        230,
+        232
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_8_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            229,
+            230,
+            231,
+            232
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0229_01",
+        "ssc_physics_bn_2026_eq_p0230_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সত্যিকারের গোলকীয় উত্তল আয়না একটা প্রকৃত গোলকের অংশ হয়।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.09793,
+              0.15737,
+              0.90069,
+              0.41158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উত্তল আয়নার যে পৃষ্ঠ থেকে প্রতিফলন হয় তার কেন্দ্রবিন্দুটিকে বলে মেরু বিন্দু এবং এই বিন্দু থেকে ফোকাস বিন্দুর দূরত্বটিকে ফোকাস দূরত্ব 0 বলে।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.09793,
+              0.15737,
+              0.90069,
+              0.41158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক, গোলকটির ব্যাসার্ধ\" (চিত্র ৮.১৭) এবং তার একটা অংশ কেটে তার উত্তল অংশটির দিক থেকে আলোর প্রতিফলনের ব্যবস্থা ছড়িয়ে যাওয়া আলোক রশ্মিগুলো যদি আয়নাটি যে গোলকের অংশ তার ভিতরে দিকে বর্ধিত করি তাহলে মনে হবে সেটা বুঝি একটা বিন্দু থেকে ছড়িয়ে গেছে।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.09793,
+              0.15737,
+              0.90069,
+              0.41158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ x বিন্দুতে আপতিত আলোক রশ্মি গোলীয় তলের সাথে স্পর্শক তলের উপর লম্বভাবে আপতিত হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09862,
+              0.09895,
+              0.9,
+              0.29368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বোঝাই যাচ্ছে X'Y' থেকে আসলে সত্যিকারের আলো বিচ্ছুরিত হচ্ছে না, আমাদের শুধু মনে হচ্ছে বুঝি প্রতিবিষ্টি এখানে আছে।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.09931,
+              0.30632,
+              0.89724,
+              0.38053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাধারণ আয়নার প্রতিবি্বের সাথে তুলনা করে আমরা বলতে পারি ।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.09931,
+              0.30632,
+              0.89724,
+              0.38053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সত্যিকারের গোলকীয় উত্তল আয়না একটা প্রকৃত গোলকের অংশ হয়।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.09793,
+              0.15737,
+              0.90069,
+              0.41158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উত্তল আয়নার যে পৃষ্ঠ থেকে প্রতিফলন হয় তার কেন্দ্রবিন্দুটিকে বলে মেরু বিন্দু এবং এই বিন্দু থেকে ফোকাস বিন্দুর দূরত্বটিকে ফোকাস দূরত্ব 0 বলে।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.09793,
+              0.15737,
+              0.90069,
+              0.41158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক, গোলকটির ব্যাসার্ধ\" (চিত্র ৮.১৭) এবং তার একটা অংশ কেটে তার উত্তল অংশটির দিক থেকে আলোর প্রতিফলনের ব্যবস্থা ছড়িয়ে যাওয়া আলোক রশ্মিগুলো যদি আয়নাটি যে গোলকের অংশ তার ভিতরে দিকে বর্ধিত করি তাহলে মনে হবে সেটা বুঝি একটা বিন্দু থেকে ছড়িয়ে গেছে।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.09793,
+              0.15737,
+              0.90069,
+              0.41158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ x বিন্দুতে আপতিত আলোক রশ্মি গোলীয় তলের সাথে স্পর্শক তলের উপর লম্বভাবে আপতিত হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09862,
+              0.09895,
+              0.9,
+              0.29368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "উত্তল আয়নার যে পৃষ্ঠ থেকে প্রতিফলন হয় তার কেন্দ্রবিন্দুটিকে বলে মেরু বিন্দু এবং এই বিন্দু থেকে ফোকাস বিন্দুর দূরত্বটিকে ফোকাস দূরত্ব 0 বলে।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.09793,
+              0.15737,
+              0.90069,
+              0.41158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বোঝাই যাচ্ছে X'Y' থেকে আসলে সত্যিকারের আলো বিচ্ছুরিত হচ্ছে না, আমাদের শুধু মনে হচ্ছে বুঝি প্রতিবিষ্টি এখানে আছে।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.09931,
+              0.30632,
+              0.89724,
+              0.38053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাধারণ আয়নার প্রতিবি্বের সাথে তুলনা করে আমরা বলতে পারি ।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.09931,
+              0.30632,
+              0.89724,
+              0.38053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "উত্তলে সাধারণ বাস্তব বস্তুর প্রতিবিম্ব ছোট ও অবাস্তব।"
+      ],
+      "memory_cue": "উত্তলে সাধারণ বাস্তব বস্তুর প্রতিবিম্ব ছোট ও অবাস্তব।",
+      "formula_ids": [
+        "mirror"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_8_6",
+      "chapter_id": "ssc_physics_bn_2026_ch08",
+      "number": "8.6",
+      "title": "অবতল গোলীয় আয়না",
+      "pdf_page_start": 232,
+      "heading_line": 17,
+      "heading_bbox": [
+        0.10828,
+        0.55,
+        0.65034,
+        0.57526
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Concave Mirror",
+      "pdf_page_end": 239,
+      "ocr_title": "অবতল গোলীয় আয়না",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "অবতল দর্পণ সমান্তরাল নিকট-অক্ষীয় আলোকে ফোকাসে মিলাতে পারে।",
+      "description_blocks": [
+        {
+          "text": "বস্তুর অবস্থান বদলালে প্রতিবিম্ব বাস্তব-অবাস্তব ও বড়-ছোট বদলায়। বস্তু মেরু ও ফোকাসের মাঝে থাকলে সোজা বড় অবাস্তব প্রতিবিম্ব হয়।",
+          "pdf_page": 232,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ফোকাসের তুলনায় বস্তুর অবস্থানই মুখ্য।",
+          "pdf_page": 232,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_6_recall01",
+          "question": "ফোকাসের বাইরে বস্তুতে অবতল দর্পণ বাস্তব প্রতিবিম্ব দিতে পারে?",
+          "answer": "হ্যাঁ।",
+          "source_pdf_page": 232,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0232.webp",
+      "source_pdf_pages": [
+        232,
+        233,
+        234,
+        235,
+        238
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_8_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            232,
+            233,
+            234,
+            235,
+            236,
+            238,
+            239
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "একটা চকচকে চামচের ভেতরের অংশটা অবতল চামচের ভেতরের দিকে তাকিয়েছ,তারা নিশ্চয়ই লক্ষ (চিত্র ৮.২০) করেছ সেখানে তোমার প্রতিবিস্বটি ছোট এবং সবচেয়ে চমকপ্রদ হচ্ছে যে প্রতিবিষ্বটি উল্টো।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.10138,
+              0.60632,
+              0.8669,
+              0.92947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বুঝতেই পারছ 7 ৃ এই বিন্দুটি অবতল আয়নার ফোকাস বিন্দু এবং /শা7 টা মেরু বিন্দু থেকে এই বিন্দু পর্যন্ত দৃরত্টা হচ্ছে og fey ৯৬ . ফোকাস দূরত্ব।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.09931,
+              0.32579,
+              0.84897,
+              0.50947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই দেখতে পাচ্ছ চামচের বাইরের অংশটা উত্তল আয়নার মতো এবং ভেতরের অংশটা অবতল আয়নার মতো কাজ করে।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.09931,
+              0.21842,
+              0.90138,
+              0.31789
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা PE ফোকাস দূরত্ব থেকে কম দূরত্বে রাখলে একধরনের প্রতিবিম্ব তৈরি হয়, ফোকাস দূরত্ব থেকে বেশি দূরত্বে রাখলে অন্য রকম প্রতিবিষ্ব তৈরি হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.1,
+              0.20579,
+              0.89931,
+              0.30737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "থেকে সত্যিকারভাবে কোনো আলো যাচ্ছে না, শুধু আমাদের মনে হচ্ছে এখানে বুঝি প্রতিবিষ্বটি তৈরি হয়েছে।",
+            "pdf_page": 235,
+            "bbox_normalized": [
+              0.09793,
+              0.46105,
+              0.89862,
+              0.71316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা দেখতেই পেয়েছ বাস্তব প্রতিবিষ্বে সত্যিকারের আলোক রশ্মি থাকে, তাই এটাকে যদি কোনো পর্দায় ফেলা যায়, সেখানে প্রতিবিষ্বটি দেখাও সম্ভব হয়।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.09931,
+              0.27789,
+              0.90207,
+              0.40579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "একটা চকচকে চামচের ভেতরের অংশটা অবতল চামচের ভেতরের দিকে তাকিয়েছ,তারা নিশ্চয়ই লক্ষ (চিত্র ৮.২০) করেছ সেখানে তোমার প্রতিবিস্বটি ছোট এবং সবচেয়ে চমকপ্রদ হচ্ছে যে প্রতিবিষ্বটি উল্টো।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.10138,
+              0.60632,
+              0.8669,
+              0.92947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বুঝতেই পারছ 7 ৃ এই বিন্দুটি অবতল আয়নার ফোকাস বিন্দু এবং /শা7 টা মেরু বিন্দু থেকে এই বিন্দু পর্যন্ত দৃরত্টা হচ্ছে og fey ৯৬ . ফোকাস দূরত্ব।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.09931,
+              0.32579,
+              0.84897,
+              0.50947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই দেখতে পাচ্ছ চামচের বাইরের অংশটা উত্তল আয়নার মতো এবং ভেতরের অংশটা অবতল আয়নার মতো কাজ করে।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.09931,
+              0.21842,
+              0.90138,
+              0.31789
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা PE ফোকাস দূরত্ব থেকে কম দূরত্বে রাখলে একধরনের প্রতিবিম্ব তৈরি হয়, ফোকাস দূরত্ব থেকে বেশি দূরত্বে রাখলে অন্য রকম প্রতিবিষ্ব তৈরি হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.1,
+              0.20579,
+              0.89931,
+              0.30737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "একটা চকচকে চামচের ভেতরের অংশটা অবতল চামচের ভেতরের দিকে তাকিয়েছ,তারা নিশ্চয়ই লক্ষ (চিত্র ৮.২০) করেছ সেখানে তোমার প্রতিবিস্বটি ছোট এবং সবচেয়ে চমকপ্রদ হচ্ছে যে প্রতিবিষ্বটি উল্টো।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.10138,
+              0.60632,
+              0.8669,
+              0.92947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বুঝতেই পারছ 7 ৃ এই বিন্দুটি অবতল আয়নার ফোকাস বিন্দু এবং /শা7 টা মেরু বিন্দু থেকে এই বিন্দু পর্যন্ত দৃরত্টা হচ্ছে og fey ৯৬ . ফোকাস দূরত্ব।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.09931,
+              0.32579,
+              0.84897,
+              0.50947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "থেকে সত্যিকারভাবে কোনো আলো যাচ্ছে না, শুধু আমাদের মনে হচ্ছে এখানে বুঝি প্রতিবিষ্বটি তৈরি হয়েছে।",
+            "pdf_page": 235,
+            "bbox_normalized": [
+              0.09793,
+              0.46105,
+              0.89862,
+              0.71316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ফোকাসের তুলনায় বস্তুর অবস্থানই মুখ্য।"
+      ],
+      "memory_cue": "ফোকাসের তুলনায় বস্তুর অবস্থানই মুখ্য।",
+      "formula_ids": [
+        "mirror"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_8_7",
+      "chapter_id": "ssc_physics_bn_2026_ch08",
+      "number": "8.7",
+      "title": "বিবর্ধন",
+      "pdf_page_start": 239,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10552,
+        0.09263,
+        0.44345,
+        0.12
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Magnification",
+      "pdf_page_end": 245,
+      "ocr_title": "বিবর্ধন",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "রৈখিক বিবর্ধন প্রতিবিম্বের উচ্চতা ও বস্তুর উচ্চতার অনুপাত।",
+      "description_blocks": [
+        {
+          "text": "চিহ্নসহ অনুপাতে সোজা বা উল্টো হওয়ার তথ্য থাকে। শুধু মান একের বেশি হলে বড়, কম হলে ছোট বোঝায়।",
+          "pdf_page": 239,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বিবর্ধনের মান আকার, চিহ্ন অভিমুখ জানায়।",
+          "pdf_page": 239,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_7_recall01",
+          "question": "বিবর্ধনের মান ০.৫ মানে কী?",
+          "answer": "প্রতিবিম্বের উচ্চতা বস্তুর অর্ধেক।",
+          "source_pdf_page": 239,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0239.webp",
+      "source_pdf_pages": [
+        239
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_8_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            239,
+            240,
+            241,
+            243,
+            244
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রতিবিষ্বটি মূল বস্তু থেকে কত গুণ বড় সেটাকে বিবর্ধন m বলা হয়।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.1,
+              0.14579,
+              0.9,
+              0.24158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা যখন টেলিস্কোপে কোনো বস্তুকে দেখি, খালি চোখে দেখলে সেটাকে যত বড় দেখানোর কথা টেলিস্কোপে দেখলে সেটাকে সে তুলনায় যত বড় দেখাবে, সেটাই হচ্ছে টেলিস্কোপের বিবর্ধন।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.1,
+              0.3,
+              0.89724,
+              0.34842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রতিবিষ্বটি মূল বস্তু থেকে কত গুণ বড় সেটাকে বিবর্ধন m বলা হয়।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.1,
+              0.14579,
+              0.9,
+              0.24158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা যখন টেলিস্কোপে কোনো বস্তুকে দেখি, খালি চোখে দেখলে সেটাকে যত বড় দেখানোর কথা টেলিস্কোপে দেখলে সেটাকে সে তুলনায় যত বড় দেখাবে, সেটাই হচ্ছে টেলিস্কোপের বিবর্ধন।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.1,
+              0.3,
+              0.89724,
+              0.34842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আমরা যখন টেলিস্কোপে কোনো বস্তুকে দেখি, খালি চোখে দেখলে সেটাকে যত বড় দেখানোর কথা টেলিস্কোপে দেখলে সেটাকে সে তুলনায় যত বড় দেখাবে, সেটাই হচ্ছে টেলিস্কোপের বিবর্ধন।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.1,
+              0.3,
+              0.89724,
+              0.34842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বিবর্ধনের মান আকার, চিহ্ন অভিমুখ জানায়।"
+      ],
+      "memory_cue": "বিবর্ধনের মান আকার, চিহ্ন অভিমুখ জানায়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_8_8",
+      "chapter_id": "ssc_physics_bn_2026_ch08",
+      "number": "8.8",
+      "title": "আয়নার ব্যবহার",
+      "pdf_page_start": 239,
+      "heading_line": 9,
+      "heading_bbox": [
+        0.1069,
+        0.36684,
+        0.56552,
+        0.38842
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Use of Mirrors",
+      "pdf_page_end": 245,
+      "ocr_title": "আয়নার ব্যবহার",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "দর্পণের ধরন বেছে তার প্রতিবিম্ব ও রশ্মির আচরণ কাজে লাগানো হয়।",
+      "description_blocks": [
+        {
+          "text": "উত্তল দর্পণ বিস্তৃত দৃশ্য দেখায়; অবতল দর্পণ উপযুক্ত অবস্থায় বড় প্রতিবিম্ব বা আলোকরশ্মি কেন্দ্রীভূত করতে পারে। সমতল দর্পণ সোজা সমান মাপের দৃশ্য দেয়।",
+          "pdf_page": 239,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রয়োজনীয় দৃশ্য → উপযুক্ত দর্পণ।",
+          "pdf_page": 239,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "করে তত স্পষ্ট প্রতিবিষ্ব তৈরি করতে পারবে।",
+          "pdf_page": 240
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_8_recall01",
+          "question": "শেভিং দর্পণে মুখ ফোকাসের ভেতরে রাখা হয় কেন?",
+          "answer": "সোজা বড় অবাস্তব প্রতিবিম্ব পেতে।",
+          "source_pdf_page": 239,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0239.webp",
+      "source_pdf_pages": [
+        239,
+        240,
+        241
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_8_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            239,
+            240,
+            241,
+            243,
+            244
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তাই যদি আমাদের ডান-বাম অবিকৃত রাখতে হয় তাহলে একটি আয়নার প্রতিবিষ্ব অন্য একটি আয়নার দ্বিতীয়বার প্রতিফলিত করে আবার ঠিক করে নিতে হয়।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.09862,
+              0.44526,
+              0.89793,
+              0.56737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে একটা খুব গুরুত্বপূর্ণ বিষয় জেনে রাখা ভালো, যখন খুব ভালো প্রতিফলনের প্রয়োজন হয় তখন কিন্তু সাধারণ আয়না ব্যবহার না করে সম্পূর্ণ ভিন্ন এক ধরনের প্রতিফলন করা হয়।",
+            "pdf_page": 240,
+            "bbox_normalized": [
+              0.10207,
+              0.08947,
+              0.9,
+              0.16526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অবতল আয়নার আরেকটি ব্যবহার হচ্ছে আলোকের সমান্তরাল বিম বা রশ্ি গুচ্ছ তৈরি Sal জাহাজ বা লঞ্চের সার্লাইটে অবতল আয়না ব্যবহার হয়।",
+            "pdf_page": 240,
+            "bbox_normalized": [
+              0.10276,
+              0.71105,
+              0.89172,
+              0.76053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অবতল আয়নায় ফোকাস দূরত্বের ভেতরে কিছু থাকলে যেহেতু সোজা এবং বড় প্রতিবিম্ব তৈরি হয় তাই কোনো কিছু বড় করে দেখতে হলেও অবতল আয়না ব্যবহার করা হয়।",
+            "pdf_page": 240,
+            "bbox_normalized": [
+              0.09793,
+              0.86579,
+              0.89793,
+              0.94158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উত্তল আয়নায় যেহেতু সোজা এবং ছোট প্রতিবিষ্ব তৈরি করা যায়, তাই বড় কোনো দৃশ্যকে ছোট সব সময় পেছনে কী হচ্ছে দেখার চেষ্টা করেন, সে জন্য গাড়ির ড্রাইভারের সামনে রিয়ার ভিউ মিরর ড্রাইভাররা পেছনের বড় একটা জায়গা দেখতে পারেন।",
+            "pdf_page": 240,
+            "bbox_normalized": [
+              0.09931,
+              0.21368,
+              0.9,
+              0.34
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পাহাড়ি রাস্তা সাধারণত আঁকাবাঁকা হয় আবার একই সাথে উচ্ু-নিচু হয়।",
+            "pdf_page": 241,
+            "bbox_normalized": [
+              0.1,
+              0.12632,
+              0.9,
+              0.31579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তাই যদি আমাদের ডান-বাম অবিকৃত রাখতে হয় তাহলে একটি আয়নার প্রতিবিষ্ব অন্য একটি আয়নার দ্বিতীয়বার প্রতিফলিত করে আবার ঠিক করে নিতে হয়।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.09862,
+              0.44526,
+              0.89793,
+              0.56737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে একটা খুব গুরুত্বপূর্ণ বিষয় জেনে রাখা ভালো, যখন খুব ভালো প্রতিফলনের প্রয়োজন হয় তখন কিন্তু সাধারণ আয়না ব্যবহার না করে সম্পূর্ণ ভিন্ন এক ধরনের প্রতিফলন করা হয়।",
+            "pdf_page": 240,
+            "bbox_normalized": [
+              0.10207,
+              0.08947,
+              0.9,
+              0.16526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অবতল আয়নার আরেকটি ব্যবহার হচ্ছে আলোকের সমান্তরাল বিম বা রশ্ি গুচ্ছ তৈরি Sal জাহাজ বা লঞ্চের সার্লাইটে অবতল আয়না ব্যবহার হয়।",
+            "pdf_page": 240,
+            "bbox_normalized": [
+              0.10276,
+              0.71105,
+              0.89172,
+              0.76053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অবতল আয়নায় ফোকাস দূরত্বের ভেতরে কিছু থাকলে যেহেতু সোজা এবং বড় প্রতিবিম্ব তৈরি হয় তাই কোনো কিছু বড় করে দেখতে হলেও অবতল আয়না ব্যবহার করা হয়।",
+            "pdf_page": 240,
+            "bbox_normalized": [
+              0.09793,
+              0.86579,
+              0.89793,
+              0.94158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অবতল আয়নার আরেকটি ব্যবহার হচ্ছে আলোকের সমান্তরাল বিম বা রশ্ি গুচ্ছ তৈরি Sal জাহাজ বা লঞ্চের সার্লাইটে অবতল আয়না ব্যবহার হয়।",
+            "pdf_page": 240,
+            "bbox_normalized": [
+              0.10276,
+              0.71105,
+              0.89172,
+              0.76053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উত্তল আয়নায় যেহেতু সোজা এবং ছোট প্রতিবিষ্ব তৈরি করা যায়, তাই বড় কোনো দৃশ্যকে ছোট সব সময় পেছনে কী হচ্ছে দেখার চেষ্টা করেন, সে জন্য গাড়ির ড্রাইভারের সামনে রিয়ার ভিউ মিরর ড্রাইভাররা পেছনের বড় একটা জায়গা দেখতে পারেন।",
+            "pdf_page": 240,
+            "bbox_normalized": [
+              0.09931,
+              0.21368,
+              0.9,
+              0.34
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রয়োজনীয় দৃশ্য → উপযুক্ত দর্পণ।"
+      ],
+      "memory_cue": "প্রয়োজনীয় দৃশ্য → উপযুক্ত দর্পণ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

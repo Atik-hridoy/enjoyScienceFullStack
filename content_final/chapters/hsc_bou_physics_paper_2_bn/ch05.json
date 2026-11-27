@@ -1,0 +1,1848 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_2_bn_ch05",
+  "number": "5",
+  "title": "চুম্বকত্ব",
+  "pdf_page_start": 169,
+  "pdf_page_end": 192,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_physics_paper_2_bn",
+  "lessons": [
+    {
+      "number": "5.1",
+      "title": "চুম্বক ও চুম্বকত্ব",
+      "printed_page": 159,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 169,
+      "heading_line": 20,
+      "heading_bbox": [
+        0.12627,
+        0.56248,
+        0.36277,
+        0.584
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_5_1",
+      "pdf_page_end": 173,
+      "overview": "চুম্বকত্ব চলন্ত আধান ও পদার্থের ক্ষুদ্র চৌম্বক ভ্রামকের সঙ্গে সম্পর্কিত।",
+      "description_blocks": [
+        {
+          "text": "দণ্ডচুম্বকের বাইরে রেখা উত্তর থেকে দক্ষিণে যায় এবং পূর্ণ ক্ষেত্ররেখা বন্ধ। সাধারণ চুম্বক ভেঙে এক মেরু বিচ্ছিন্ন পাওয়া যায় না।",
+          "pdf_page": 169,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "চৌম্বক ক্ষেত্ররেখা বন্ধ।",
+          "pdf_page": 169,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "চুম্বক ও চুম্বকত্বের ধারণা বর্ণনা করতে পারবেন।",
+          "pdf_page": 169
+        },
+        {
+          "text": "চুম্বক ও চৌম্বক পদার্থ সম্পর্কিত ধারণা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 169
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_1_recall01",
+          "question": "সমমেরুর বল কেমন?",
+          "answer": "বিকর্ষণ।",
+          "source_pdf_page": 169,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0169.webp",
+      "source_pdf_pages": [
+        169,
+        171,
+        172
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_5_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            169,
+            170,
+            172,
+            173
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0170_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0171_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0171_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "চৌম্বক ধারকত্ব (Magnetic retentivity): চুম্বাকায়ন বলের প্রভাব সরিয়ে নেওয়ার পরেও কোনো চৌম্বব পদার্থের মধ্যে উৎপন্ন চুম্বকত্ব বজায় রাখার ক্ষমতাকে চৌম্বক ধারকতা বলে।",
+            "pdf_page": 171,
+            "bbox_normalized": [
+              0.11765,
+              0.69721,
+              0.88803,
+              0.75206
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চুম্বকত্ব (Magnetism): চুম্বক পদার্থের ধর্মই হলো চুম্বকত্ব।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.12471,
+              0.75933,
+              0.87902,
+              0.79813
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চুম্বক: চুম্বক হচ্ছে সেই সকল পদার্থ যাদের আকর্ষণ ও দিকদর্শী ধর্ম আছে।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.12471,
+              0.74024,
+              0.87901,
+              0.75722
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চুম্বকের দুই মেরু বিশিষ্ট অণুচুম্বকগুলোকে চৌম্বক দ্বিমেরু বলে।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.15412,
+              0.86085,
+              0.87902,
+              0.89661
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "েচৗম্বক দ্বিমেরু (Magnetic dipole): একটি চুম্বকের ক্ষুদ্র অণুগুলোতেও দুটি মেরু থাকে।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.12471,
+              0.80055,
+              0.87896,
+              0.85843
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরিণত করলে এর ভর, ঘনত্ব, আয়তন ও তাপমাত্রার কোনো পরিবর্তন হয় না।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.12471,
+              0.80055,
+              0.87896,
+              0.85843
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "চৌম্বক ধারকত্ব (Magnetic retentivity): চুম্বাকায়ন বলের প্রভাব সরিয়ে নেওয়ার পরেও কোনো চৌম্বব পদার্থের মধ্যে উৎপন্ন চুম্বকত্ব বজায় রাখার ক্ষমতাকে চৌম্বক ধারকতা বলে।",
+            "pdf_page": 171,
+            "bbox_normalized": [
+              0.11765,
+              0.69721,
+              0.88803,
+              0.75206
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চুম্বকত্ব (Magnetism): চুম্বক পদার্থের ধর্মই হলো চুম্বকত্ব।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.12471,
+              0.75933,
+              0.87902,
+              0.79813
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চুম্বক: চুম্বক হচ্ছে সেই সকল পদার্থ যাদের আকর্ষণ ও দিকদর্শী ধর্ম আছে।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.12471,
+              0.74024,
+              0.87901,
+              0.75722
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চুম্বকের দুই মেরু বিশিষ্ট অণুচুম্বকগুলোকে চৌম্বক দ্বিমেরু বলে।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.15412,
+              0.86085,
+              0.87902,
+              0.89661
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "চৌম্বক ধারকত্ব (Magnetic retentivity): চুম্বাকায়ন বলের প্রভাব সরিয়ে নেওয়ার পরেও কোনো চৌম্বব পদার্থের মধ্যে উৎপন্ন চুম্বকত্ব বজায় রাখার ক্ষমতাকে চৌম্বক ধারকতা বলে।",
+            "pdf_page": 171,
+            "bbox_normalized": [
+              0.11765,
+              0.69721,
+              0.88803,
+              0.75206
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চুম্বকত্ব (Magnetism): চুম্বক পদার্থের ধর্মই হলো চুম্বকত্ব।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.12471,
+              0.75933,
+              0.87902,
+              0.79813
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চুম্বক: চুম্বক হচ্ছে সেই সকল পদার্থ যাদের আকর্ষণ ও দিকদর্শী ধর্ম আছে।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.12471,
+              0.74024,
+              0.87901,
+              0.75722
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চুম্বকের দুই মেরু বিশিষ্ট অণুচুম্বকগুলোকে চৌম্বক দ্বিমেরু বলে।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.15412,
+              0.86085,
+              0.87902,
+              0.89661
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "চৌম্বক ক্ষেত্ররেখা বন্ধ।"
+      ],
+      "memory_cue": "চৌম্বক ক্ষেত্ররেখা বন্ধ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.2",
+      "title": "চৌম্বক ডোমেন",
+      "printed_page": 163,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 173,
+      "heading_line": 24,
+      "heading_bbox": [
+        0.12118,
+        0.42,
+        0.20895,
+        0.44273
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_5_2",
+      "pdf_page_end": 176,
+      "overview": "ফেরোম্যাগনেটিক পদার্থে বহু ক্ষুদ্র ভ্রামক ডোমেনে একদিকে সজ্জিত থাকে।",
+      "description_blocks": [
+        {
+          "text": "অচুম্বকিত অবস্থায় বিভিন্ন ডোমেনের নিট প্রভাব বাতিল হতে পারে। বাহ্যিক ক্ষেত্রে ডোমেনের বিন্যাস বদলে চুম্বকায়ন বাড়ে।",
+          "pdf_page": 173,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "এক ডোমেন সজ্জিত, সব ডোমেন সব সময় নয়।",
+          "pdf_page": 173,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "চৌম্বক ডোমেইনের ধারণা বর্ণনা করতে পারবেন।",
+          "pdf_page": 173
+        },
+        {
+          "text": "হিস্টেরেসিস এর ভৌত ধারণা ডোমেইনের সাহায্যে ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 173
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_2_recall01",
+          "question": "গরমে চুম্বকত্ব কমতে পারে কেন?",
+          "answer": "তাপীয় গতিতে সজ্জা বিঘ্নিত হয়।",
+          "source_pdf_page": 173,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0173.webp",
+      "source_pdf_pages": [
+        173,
+        174,
+        175
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_5_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            173,
+            174,
+            175,
+            176
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "একটি ডোমেইনে সবগুলো মোমেন্ট একদিকে সজ্জিত থাকলেও পাশের ডোমেইনগুলোর নীট মোমেন্টর অভিমুখ ভিন্ন ভিন্ন হয়।",
+            "pdf_page": 173,
+            "bbox_normalized": [
+              0.11765,
+              0.7357,
+              0.88805,
+              0.90661
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফেরোচৌম্বকত্ব শুধুমাত্র কেলাসিত গঠন (crystalline structure) সম্বলিত কঠিন পদার্থেরই থাকতে পারে।",
+            "pdf_page": 173,
+            "bbox_normalized": [
+              0.11765,
+              0.7357,
+              0.88805,
+              0.90661
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক্যাসেট প্লেয়ারের টেপে ব্যবহৃত ক্রোমিয়াম ডাই অক্সাইড (CrO2) পদার্থে বহিঃচৌম্বক ক্ষেত্র সরিয়ে নিলেও আবিষ্ট চুম্বকত্বের বেশির ভাগ অটুট থাকে অর্থাৎ এর আবিষ্ট চুম্বকত্ব স্থায়ী হয়।",
+            "pdf_page": 174,
+            "bbox_normalized": [
+              0.11765,
+              0.69903,
+              0.88802,
+              0.73479
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থের মধ্যে ডোমেইনগুলো এমনভাবে সজ্জিত থাকে যে এদের মোমেন্টের বীজগাণিতিক যোগফল শূন্য হয়।",
+            "pdf_page": 174,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.20509
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে স্থায়ী চুম্বকের যে মেরুর কাছে লৌহখন্ডের যে প্রান্ত আনা হয়েছে, ঐ প্রান্তে চুম্বক মেরুর বিপরীত মেরু আবিষ্ট হয়েছে; এজন্য এদের মধ্যে আকর্ষণ হচ্ছে।",
+            "pdf_page": 174,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.20509
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে অঞ্চলের মধ্যে দ্বিপোল মোমেন্টগুলো একদিকে সজ্জিত থাকে সে অঞ্চলকে ডোমেইন (domain) বলে।",
+            "pdf_page": 175,
+            "bbox_normalized": [
+              0.15451,
+              0.37721,
+              0.87941,
+              0.41297
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "একটি ডোমেইনে সবগুলো মোমেন্ট একদিকে সজ্জিত থাকলেও পাশের ডোমেইনগুলোর নীট মোমেন্টর অভিমুখ ভিন্ন ভিন্ন হয়।",
+            "pdf_page": 173,
+            "bbox_normalized": [
+              0.11765,
+              0.7357,
+              0.88805,
+              0.90661
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফেরোচৌম্বকত্ব শুধুমাত্র কেলাসিত গঠন (crystalline structure) সম্বলিত কঠিন পদার্থেরই থাকতে পারে।",
+            "pdf_page": 173,
+            "bbox_normalized": [
+              0.11765,
+              0.7357,
+              0.88805,
+              0.90661
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক্যাসেট প্লেয়ারের টেপে ব্যবহৃত ক্রোমিয়াম ডাই অক্সাইড (CrO2) পদার্থে বহিঃচৌম্বক ক্ষেত্র সরিয়ে নিলেও আবিষ্ট চুম্বকত্বের বেশির ভাগ অটুট থাকে অর্থাৎ এর আবিষ্ট চুম্বকত্ব স্থায়ী হয়।",
+            "pdf_page": 174,
+            "bbox_normalized": [
+              0.11765,
+              0.69903,
+              0.88802,
+              0.73479
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থের মধ্যে ডোমেইনগুলো এমনভাবে সজ্জিত থাকে যে এদের মোমেন্টের বীজগাণিতিক যোগফল শূন্য হয়।",
+            "pdf_page": 174,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.20509
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এখানে স্থায়ী চুম্বকের যে মেরুর কাছে লৌহখন্ডের যে প্রান্ত আনা হয়েছে, ঐ প্রান্তে চুম্বক মেরুর বিপরীত মেরু আবিষ্ট হয়েছে; এজন্য এদের মধ্যে আকর্ষণ হচ্ছে।",
+            "pdf_page": 174,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.20509
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে অঞ্চলের মধ্যে দ্বিপোল মোমেন্টগুলো একদিকে সজ্জিত থাকে সে অঞ্চলকে ডোমেইন (domain) বলে।",
+            "pdf_page": 175,
+            "bbox_normalized": [
+              0.15451,
+              0.37721,
+              0.87941,
+              0.41297
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "এক ডোমেন সজ্জিত, সব ডোমেন সব সময় নয়।"
+      ],
+      "memory_cue": "এক ডোমেন সজ্জিত, সব ডোমেন সব সময় নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.3",
+      "title": "চৌম্বক পদার্থের শ্রেণিবিভাগ",
+      "printed_page": 166,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 176,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12627,
+        0.11152,
+        0.48331,
+        0.13424
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_5_3",
+      "pdf_page_end": 179,
+      "overview": "ডায়া, প্যারা ও ফেরোম্যাগনেটিক পদার্থের ক্ষেত্র-সাড়া ভিন্ন।",
+      "description_blocks": [
+        {
+          "text": "ডায়া দুর্বল বিরোধী, প্যারা দুর্বল অনুকূল এবং ferro শক্ত সজ্জিত সাড়া দিতে পারে। তাপমাত্রা ও গঠন আচরণ বদলায়।",
+          "pdf_page": 176,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সাড়ার দিক ও মাত্রা দিয়ে তুলনা।",
+          "pdf_page": 176,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "বিভিন্ন প্রকার চৌম্বক পদার্থের শ্রেণিবিভাগ আলোচনা করতে পারবেন।",
+          "pdf_page": 176
+        },
+        {
+          "text": "প্যারা, ডায়া ও ফেরো চৌম্বকত্বের তুলনা করতে পারবেন।",
+          "pdf_page": 176
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_3_recall01",
+          "question": "ডায়াম্যাগনেটিক পদার্থ ক্ষেত্রের শক্ত অঞ্চলের দিকে কেমন সাড়া দেয়?",
+          "answer": "দুর্বলভাবে সরে যেতে চায়।",
+          "source_pdf_page": 176,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0176.webp",
+      "source_pdf_pages": [
+        176,
+        177
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_5_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            176,
+            177,
+            178,
+            179
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ফলে, কিছু দ্বিপোল সজ্জিত হয় এবং ক্ষেত্রের দিকে কিছু চুম্বকায়ন ঘটায় অর্থাৎ নীট ফল হিসেবে পদার্থটি একটি চৌম্বক মোমেন্ট অর্জণ করে এবং এ চৌম্বক মোমেন্টের অভিমুখ প্রযুক্ত চৌম্বকক্ষেত্রের দিকে হয়।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.11765,
+              0.36539,
+              0.88804,
+              0.53661
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ সৃষ্ট চুম্বকায়নের অভিমুখ বহিঃচৌম্বক ক্ষেত্রের অভিমুখের বিপরীত দিকে হয়।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.11765,
+              0.70933,
+              0.88805,
+              0.76448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এসব পরমাণুতে ইলেকট্রনের কক্ষীয় ও স্পিন গতি থেকে চৌম্বক মোমেন্ট উৎপত্তি হয়।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.11765,
+              0.77509,
+              0.88802,
+              0.84933
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ সকল পদার্থ চৌম্বক ক্ষেত্রে রাখলে, পদার্থের মধ্যে দূর্বল চুম্বকত্ব আবিষ্ট হয় এবং এরা চুম্বকের দিকে মুখ করে থাকতে চায়।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.11765,
+              0.36539,
+              0.88804,
+              0.53661
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ সকল পদার্থকে চৌম্বক ক্ষেত্রে রাখলে, পদার্থের মধ্যে শক্তিশালী চুম্বকত্ব আবিষ্ট হয় এবং আবিষ্ট চুম্বকায়নের অভিমুখ বহিঃচৌম্বক ক্ষেত্রের অভিমুখের বরাবর হয়।",
+            "pdf_page": 177,
+            "bbox_normalized": [
+              0.11765,
+              0.38964,
+              0.88802,
+              0.48327
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই নীট চৌম্বক মোমেন্টের অভিমুখ প্রযুক্ত চৌম্বক ক্ষেত্রের বিপরীতে হয়।",
+            "pdf_page": 177,
+            "bbox_normalized": [
+              0.11765,
+              0.31661,
+              0.888,
+              0.35206
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ফলে, কিছু দ্বিপোল সজ্জিত হয় এবং ক্ষেত্রের দিকে কিছু চুম্বকায়ন ঘটায় অর্থাৎ নীট ফল হিসেবে পদার্থটি একটি চৌম্বক মোমেন্ট অর্জণ করে এবং এ চৌম্বক মোমেন্টের অভিমুখ প্রযুক্ত চৌম্বকক্ষেত্রের দিকে হয়।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.11765,
+              0.36539,
+              0.88804,
+              0.53661
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ সৃষ্ট চুম্বকায়নের অভিমুখ বহিঃচৌম্বক ক্ষেত্রের অভিমুখের বিপরীত দিকে হয়।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.11765,
+              0.70933,
+              0.88805,
+              0.76448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এসব পরমাণুতে ইলেকট্রনের কক্ষীয় ও স্পিন গতি থেকে চৌম্বক মোমেন্ট উৎপত্তি হয়।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.11765,
+              0.77509,
+              0.88802,
+              0.84933
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ সকল পদার্থ চৌম্বক ক্ষেত্রে রাখলে, পদার্থের মধ্যে দূর্বল চুম্বকত্ব আবিষ্ট হয় এবং এরা চুম্বকের দিকে মুখ করে থাকতে চায়।",
+            "pdf_page": 176,
+            "bbox_normalized": [
+              0.11765,
+              0.36539,
+              0.88804,
+              0.53661
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সাড়ার দিক ও মাত্রা দিয়ে তুলনা।"
+      ],
+      "memory_cue": "সাড়ার দিক ও মাত্রা দিয়ে তুলনা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.4",
+      "title": "হিস্টেরেসিস লেখচিত্র",
+      "printed_page": 169,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 179,
+      "heading_line": 14,
+      "heading_bbox": [
+        0.12235,
+        0.27727,
+        0.21836,
+        0.3
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_5_4",
+      "pdf_page_end": 182,
+      "overview": "হিস্টেরেসিসে চুম্বকায়নের বর্তমান মান অতীত ক্ষেত্রের ওপরও নির্ভর করে।",
+      "description_blocks": [
+        {
+          "text": "ক্ষেত্র সরালেও remanence থাকে; বিপরীত coercive field দিয়ে তা কমানো যায়। loop-এর ক্ষেত্রফল চক্রপ্রতি শক্তিক্ষয়ের সঙ্গে সম্পর্কিত।",
+          "pdf_page": 179,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "স্মৃতি-প্রভাব ও শক্তিক্ষয়।",
+          "pdf_page": 179,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "হিস্টেরেসিস লেখচিত্রের প্রয়োগ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 179
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_4_recall01",
+          "question": "সংকীর্ণ loop কোথায় সুবিধাজনক?",
+          "answer": "বারবার চুম্বকায়িত core-এ কম ক্ষয়ের জন্য।",
+          "source_pdf_page": 179,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0179.webp",
+      "source_pdf_pages": [
+        179,
+        181
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_5_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            179,
+            180,
+            182
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "I-H রেখচিত্রের একই পথে প্রত্যাবর্তনের এই অক্ষমতাকে হিসটেরেসিস বলে।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.11765,
+              0.49964,
+              0.88804,
+              0.55482
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ম্যাগনেটাইজেশনের এই মানকে চৌম্বকাবশেষ বা রিমেনেন্স (Remanece) বলে।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.11765,
+              0.65267,
+              0.55745,
+              0.90149
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ সমস্ত পদার্থ মটর, জেনারেটর এবং ট্রান্সফরমারের কোর (Core) বা অন্তর্ব্যস্ত হিসেবে ব্যবহার করা হয়।",
+            "pdf_page": 181,
+            "bbox_normalized": [
+              0.15412,
+              0.296,
+              0.87939,
+              0.33176
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিভিন্ন বৈদ্যুতিক মিটার, লাউডস্পিকারে স্থায়ী চুম্বক হিসেবে এদের ব্যবহার করা হয়।",
+            "pdf_page": 181,
+            "bbox_normalized": [
+              0.15412,
+              0.36418,
+              0.87935,
+              0.39964
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পূর্ণ চুম্বকায়ন চক্রে হিসটেরেসিস লুপে যে ক্ষেত্রফল আবদ্ধ হয় তাই হিসটেরেসিস ক্ষতি নির্দেশ করে।",
+            "pdf_page": 181,
+            "bbox_normalized": [
+              0.12471,
+              0.15388,
+              0.87939,
+              0.21176
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে সব পদার্থের চৌম্বক নিগ্রাহিতা বেশি তাদেরকে বলে- (ক) স্থায়ী চুম্বক (খ) কোমল চুম্বক (গ) কঠিন চুম্বক (ঘ) হিস্টেরেসিস পদার্থ ২।",
+            "pdf_page": 181,
+            "bbox_normalized": [
+              0.11765,
+              0.47873,
+              0.56529,
+              0.59785
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "I-H রেখচিত্রের একই পথে প্রত্যাবর্তনের এই অক্ষমতাকে হিসটেরেসিস বলে।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.11765,
+              0.49964,
+              0.88804,
+              0.55482
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ম্যাগনেটাইজেশনের এই মানকে চৌম্বকাবশেষ বা রিমেনেন্স (Remanece) বলে।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.11765,
+              0.65267,
+              0.55745,
+              0.90149
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ সমস্ত পদার্থ মটর, জেনারেটর এবং ট্রান্সফরমারের কোর (Core) বা অন্তর্ব্যস্ত হিসেবে ব্যবহার করা হয়।",
+            "pdf_page": 181,
+            "bbox_normalized": [
+              0.15412,
+              0.296,
+              0.87939,
+              0.33176
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিভিন্ন বৈদ্যুতিক মিটার, লাউডস্পিকারে স্থায়ী চুম্বক হিসেবে এদের ব্যবহার করা হয়।",
+            "pdf_page": 181,
+            "bbox_normalized": [
+              0.15412,
+              0.36418,
+              0.87935,
+              0.39964
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "I-H রেখচিত্রের একই পথে প্রত্যাবর্তনের এই অক্ষমতাকে হিসটেরেসিস বলে।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.11765,
+              0.49964,
+              0.88804,
+              0.55482
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ম্যাগনেটাইজেশনের এই মানকে চৌম্বকাবশেষ বা রিমেনেন্স (Remanece) বলে।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.11765,
+              0.65267,
+              0.55745,
+              0.90149
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে সব পদার্থের চৌম্বক নিগ্রাহিতা বেশি তাদেরকে বলে- (ক) স্থায়ী চুম্বক (খ) কোমল চুম্বক (গ) কঠিন চুম্বক (ঘ) হিস্টেরেসিস পদার্থ ২।",
+            "pdf_page": 181,
+            "bbox_normalized": [
+              0.11765,
+              0.47873,
+              0.56529,
+              0.59785
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "স্মৃতি-প্রভাব ও শক্তিক্ষয়।"
+      ],
+      "memory_cue": "স্মৃতি-প্রভাব ও শক্তিক্ষয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.5",
+      "title": "অস্থায়ী ও স্থায়ী চুম্বক",
+      "printed_page": 172,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 182,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12235,
+        0.10127,
+        0.22119,
+        0.12279
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_5_5",
+      "pdf_page_end": 184,
+      "overview": "স্থায়ী ও অস্থায়ী চুম্বকের জন্য ভিন্ন চৌম্বক ধর্ম দরকার।",
+      "description_blocks": [
+        {
+          "text": "স্থায়ী চুম্বকে remanence ও coercivity বেশি কাম্য। electromagnet core-এ সহজ চুম্বকায়ন-অচুম্বকায়ন উপযোগী।",
+          "pdf_page": 182,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কাজ অনুযায়ী পদার্থ বাছো।",
+          "pdf_page": 182,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "অস্থায়ী ও স্থায়ী চুম্বক সম্পর্কে জানতে পারবেন।",
+          "pdf_page": 182
+        },
+        {
+          "text": "অস্থায়ী ও স্থায়ী চুম্বকের ব্যবহার ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 182
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_5_recall01",
+          "question": "soft iron কোন কাজে বেশি উপযোগী?",
+          "answer": "অস্থায়ী electromagnet core।",
+          "source_pdf_page": 182,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0182.webp",
+      "source_pdf_pages": [
+        182,
+        184
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_5_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            182,
+            183
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যে সকল চুম্বকের চুম্বকত্ব সহজে নষ্ট হয় না তাকে স্থায়ী চুম্বক বলে।",
+            "pdf_page": 182,
+            "bbox_normalized": [
+              0.11765,
+              0.31812,
+              0.88805,
+              0.70206
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুপস্থিতিতে যদি তা চুম্বকত্ব হারায় তবে তাকে অস্থায়ী চুম্বক বলে।",
+            "pdf_page": 184,
+            "bbox_normalized": [
+              0.12471,
+              0.276,
+              0.8794,
+              0.31479
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্থায়ী চুম্বক: যে সকল চুম্বকের চুম্বকত্ব সহজে নষ্ট হয় না তাকে স্থায়ী চুম্বক বলে।",
+            "pdf_page": 184,
+            "bbox_normalized": [
+              0.12471,
+              0.23509,
+              0.87938,
+              0.27388
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তড়িৎ প্রবাহের ফলে এ চুম্বক সৃষ্টি হয় বলে একে তড়িৎ চুম্বক বলে।",
+            "pdf_page": 184,
+            "bbox_normalized": [
+              0.12471,
+              0.31691,
+              0.78686,
+              0.3557
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ডায়নামো বা জেনারেটর: যান্ত্রিক শক্তিকে তড়িৎ শক্তিতে রূপান্তরিত করে ডায়নামো বা জেনারেটর।",
+            "pdf_page": 184,
+            "bbox_normalized": [
+              0.12471,
+              0.31691,
+              0.78686,
+              0.3557
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে সব চুম্বকের চুম্বকত্ব সহজে নষ্ট হয় না তাদেরকে বলে- (ক) স্থায়ী চুম্বক (খ) অস্থায়ী চুম্বক (গ) তড়িৎ চুম্বক (ঘ) দন্ড চুম্বক ২।",
+            "pdf_page": 184,
+            "bbox_normalized": [
+              0.11765,
+              0.42055,
+              0.79471,
+              0.53604
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যে সকল চুম্বকের চুম্বকত্ব সহজে নষ্ট হয় না তাকে স্থায়ী চুম্বক বলে।",
+            "pdf_page": 182,
+            "bbox_normalized": [
+              0.11765,
+              0.31812,
+              0.88805,
+              0.70206
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুপস্থিতিতে যদি তা চুম্বকত্ব হারায় তবে তাকে অস্থায়ী চুম্বক বলে।",
+            "pdf_page": 184,
+            "bbox_normalized": [
+              0.12471,
+              0.276,
+              0.8794,
+              0.31479
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্থায়ী চুম্বক: যে সকল চুম্বকের চুম্বকত্ব সহজে নষ্ট হয় না তাকে স্থায়ী চুম্বক বলে।",
+            "pdf_page": 184,
+            "bbox_normalized": [
+              0.12471,
+              0.23509,
+              0.87938,
+              0.27388
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তড়িৎ প্রবাহের ফলে এ চুম্বক সৃষ্টি হয় বলে একে তড়িৎ চুম্বক বলে।",
+            "pdf_page": 184,
+            "bbox_normalized": [
+              0.12471,
+              0.31691,
+              0.78686,
+              0.3557
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যে সকল চুম্বকের চুম্বকত্ব সহজে নষ্ট হয় না তাকে স্থায়ী চুম্বক বলে।",
+            "pdf_page": 182,
+            "bbox_normalized": [
+              0.11765,
+              0.31812,
+              0.88805,
+              0.70206
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুপস্থিতিতে যদি তা চুম্বকত্ব হারায় তবে তাকে অস্থায়ী চুম্বক বলে।",
+            "pdf_page": 184,
+            "bbox_normalized": [
+              0.12471,
+              0.276,
+              0.8794,
+              0.31479
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্থায়ী চুম্বক: যে সকল চুম্বকের চুম্বকত্ব সহজে নষ্ট হয় না তাকে স্থায়ী চুম্বক বলে।",
+            "pdf_page": 184,
+            "bbox_normalized": [
+              0.12471,
+              0.23509,
+              0.87938,
+              0.27388
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তড়িৎ প্রবাহের ফলে এ চুম্বক সৃষ্টি হয় বলে একে তড়িৎ চুম্বক বলে।",
+            "pdf_page": 184,
+            "bbox_normalized": [
+              0.12471,
+              0.31691,
+              0.78686,
+              0.3557
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে সব চুম্বকের চুম্বকত্ব সহজে নষ্ট হয় না তাদেরকে বলে- (ক) স্থায়ী চুম্বক (খ) অস্থায়ী চুম্বক (গ) তড়িৎ চুম্বক (ঘ) দন্ড চুম্বক ২।",
+            "pdf_page": 184,
+            "bbox_normalized": [
+              0.11765,
+              0.42055,
+              0.79471,
+              0.53604
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কাজ অনুযায়ী পদার্থ বাছো।"
+      ],
+      "memory_cue": "কাজ অনুযায়ী পদার্থ বাছো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.6",
+      "title": "পৃথিবীর চৌম্বকত্ব",
+      "printed_page": 174,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 184,
+      "heading_line": 26,
+      "heading_bbox": [
+        0.12235,
+        0.56697,
+        0.21796,
+        0.5897
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_5_6",
+      "pdf_page_end": 186,
+      "overview": "পৃথিবীর চৌম্বক ক্ষেত্র স্থানভেদে মান ও দিক বদলায়।",
+      "description_blocks": [
+        {
+          "text": "কম্পাস ক্ষেত্রের অনুভূমিক উপাংশে সাড়া দেয়। চৌম্বক মেরু ও ভৌগোলিক মেরু একই বিন্দু নয়।",
+          "pdf_page": 184,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পৃথিবীকে নিখুঁত স্থির দণ্ডচুম্বক ভেবো না।",
+          "pdf_page": 184,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "পৃথিবীর চৌম্বকত্ব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 184
+        },
+        {
+          "text": "পৃথিবী একটি বিরাট চুম্বক-ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 184
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_6_recall01",
+          "question": "কম্পাস সরাসরি কোন দিক অনুসরণ করে?",
+          "answer": "স্থানীয় ক্ষেত্রের অনুভূমিক দিক।",
+          "source_pdf_page": 184,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0184.webp",
+      "source_pdf_pages": [
+        184,
+        185
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_5_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            185,
+            186
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পদার্থ বিজ্ঞানের যে শাখায় পৃথিবীর চুম্বকত্ব এবং এতদসংক্রান্ত বিভিন্ন বিষয় জানা যায় তাকে ভূ-চুম্বকত্ব বা পৃথিবীর চৌম্বকত্ব বলে।",
+            "pdf_page": 184,
+            "bbox_normalized": [
+              0.11765,
+              0.77721,
+              0.88803,
+              0.87085
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মুক্তভাবে সুতার সাহায্যে অনুভূমিকভাবে কিছু দিন ধরে ভূপৃষ্ঠের কোনো স্থানে যদি পৃথিবীর উত্তর-দক্ষিণ মেরু বরাবর মুখ করে একটি নরম লোহার দন্ড ঝুলিয়ে রাখা হয়, তবে দন্ডটির মধ্যে ক্ষীণ চৌম্বক ধর্মের সৃষ্টি হয়।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11765,
+              0.6863,
+              0.88804,
+              0.77994
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এজন্য আমরা সাধারণভাবে বলে থাকি যে, ভূ-চুম্বকের দক্ষিণ মেরু ভৌগলিক উত্তর মেরুর দিকে এবং ভূ-চুম্বকের উত্তর মেরু ভৌগলিক দক্ষিণ মেরুর দিকে থাকে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.20479
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভৌগলিক উত্তর এবং দক্ষিণ মেরুর সংযোজক রেখাকে ভৌগোলিক অক্ষ বলে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11765,
+              0.21539,
+              0.54646,
+              0.30903
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তেমনি ভূ-চুম্বকের উত্তর এবং দক্ষিণ মেরুর সংযোজক রেখাকে ভূ-চৌম্বক অক্ষ বলে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11765,
+              0.21539,
+              0.54646,
+              0.30903
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু মুক্তভাবে ঝুলন্ত সাধারণ চুম্বকের উত্তর ও দক্ষিণ মেরু যথাক্রমে ভৌগোলিক উত্তর ও দক্ষিণ দিক নির্দেশ করে সেজন্য সাধারণ চুম্বকের উত্তর মেরুকে উত্তর সন্ধানী (North-seeking) মেরু এবং দক্ষিণ মেরুকে দক্ষিণ সন্ধানী (South-seeking) মেরু বলে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11765,
+              0.31964,
+              0.54647,
+              0.4521
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পদার্থ বিজ্ঞানের যে শাখায় পৃথিবীর চুম্বকত্ব এবং এতদসংক্রান্ত বিভিন্ন বিষয় জানা যায় তাকে ভূ-চুম্বকত্ব বা পৃথিবীর চৌম্বকত্ব বলে।",
+            "pdf_page": 184,
+            "bbox_normalized": [
+              0.11765,
+              0.77721,
+              0.88803,
+              0.87085
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মুক্তভাবে সুতার সাহায্যে অনুভূমিকভাবে কিছু দিন ধরে ভূপৃষ্ঠের কোনো স্থানে যদি পৃথিবীর উত্তর-দক্ষিণ মেরু বরাবর মুখ করে একটি নরম লোহার দন্ড ঝুলিয়ে রাখা হয়, তবে দন্ডটির মধ্যে ক্ষীণ চৌম্বক ধর্মের সৃষ্টি হয়।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11765,
+              0.6863,
+              0.88804,
+              0.77994
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এজন্য আমরা সাধারণভাবে বলে থাকি যে, ভূ-চুম্বকের দক্ষিণ মেরু ভৌগলিক উত্তর মেরুর দিকে এবং ভূ-চুম্বকের উত্তর মেরু ভৌগলিক দক্ষিণ মেরুর দিকে থাকে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.20479
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভৌগলিক উত্তর এবং দক্ষিণ মেরুর সংযোজক রেখাকে ভৌগোলিক অক্ষ বলে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11765,
+              0.21539,
+              0.54646,
+              0.30903
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পদার্থ বিজ্ঞানের যে শাখায় পৃথিবীর চুম্বকত্ব এবং এতদসংক্রান্ত বিভিন্ন বিষয় জানা যায় তাকে ভূ-চুম্বকত্ব বা পৃথিবীর চৌম্বকত্ব বলে।",
+            "pdf_page": 184,
+            "bbox_normalized": [
+              0.11765,
+              0.77721,
+              0.88803,
+              0.87085
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এজন্য আমরা সাধারণভাবে বলে থাকি যে, ভূ-চুম্বকের দক্ষিণ মেরু ভৌগলিক উত্তর মেরুর দিকে এবং ভূ-চুম্বকের উত্তর মেরু ভৌগলিক দক্ষিণ মেরুর দিকে থাকে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.20479
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভৌগলিক উত্তর এবং দক্ষিণ মেরুর সংযোজক রেখাকে ভৌগোলিক অক্ষ বলে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11765,
+              0.21539,
+              0.54646,
+              0.30903
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তেমনি ভূ-চুম্বকের উত্তর এবং দক্ষিণ মেরুর সংযোজক রেখাকে ভূ-চৌম্বক অক্ষ বলে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11765,
+              0.21539,
+              0.54646,
+              0.30903
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু মুক্তভাবে ঝুলন্ত সাধারণ চুম্বকের উত্তর ও দক্ষিণ মেরু যথাক্রমে ভৌগোলিক উত্তর ও দক্ষিণ দিক নির্দেশ করে সেজন্য সাধারণ চুম্বকের উত্তর মেরুকে উত্তর সন্ধানী (North-seeking) মেরু এবং দক্ষিণ মেরুকে দক্ষিণ সন্ধানী (South-seeking) মেরু বলে।",
+            "pdf_page": 185,
+            "bbox_normalized": [
+              0.11765,
+              0.31964,
+              0.54647,
+              0.4521
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পৃথিবীকে নিখুঁত স্থির দণ্ডচুম্বক ভেবো না।"
+      ],
+      "memory_cue": "পৃথিবীকে নিখুঁত স্থির দণ্ডচুম্বক ভেবো না।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.7",
+      "title": "পৃথিবীর চৌম্বক উপাদান",
+      "printed_page": 176,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 186,
+      "heading_line": 13,
+      "heading_bbox": [
+        0.12235,
+        0.29794,
+        0.21361,
+        0.31945
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch05",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_5_7",
+      "pdf_page_end": 192,
+      "overview": "declination, dip ও horizontal component দিয়ে পৃথিবীর স্থানীয় ক্ষেত্র বর্ণনা করা হয়।",
+      "description_blocks": [
+        {
+          "text": "dip অনুভূমিক থেকে মোট ক্ষেত্রের কোণ; BH=B cosδ ও BV=B sinδ। declination ভৌগোলিক ও চৌম্বক মেরিডিয়ানের কোণ।",
+          "pdf_page": 186,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "dip উল্লম্ব ঢাল, declination অনুভূমিক দিকভেদ।",
+          "pdf_page": 186,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "পৃথিবীর চৌম্বক উপাদান ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 186
+        },
+        {
+          "text": "বিচ্যুতি, বিনতি, ভূ-চৌম্বক ক্ষেত্রের ধারনা লাভ করতে পারবেন।",
+          "pdf_page": 186
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_7_recall01",
+          "question": "dip শূন্য হলে উল্লম্ব উপাংশ কত?",
+          "answer": "শূন্য।",
+          "source_pdf_page": 186,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0186.webp",
+      "source_pdf_pages": [
+        186,
+        187,
+        189,
+        190
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_5_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            186,
+            187,
+            188
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0188_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0189_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0190_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0191_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0191_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো স্থানের ভূ-চুম্বকত্বের সঠিক পরিচয় ও পরিমাপের জন্য অর্থাৎ ভূ-চৌম্বক ক্ষেত্রের প্রাবেল্যের মান এবং দিক নির্ণয়ের জন্য যে সব রাশির মান জানা দরকার তাদের ভূ-চৌম্বকত্বের উপাদান বা মূল রাশি বলে।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.52297,
+              0.88801,
+              0.65539
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবীর কোনো স্থানে চৌম্বক মধ্যতল এবং ভৌগোলিক মধ্যতলের মধ্যবর্তী কোণকে ঐ স্থানের ভূ-চুম্বকত্বের বিচ্যুতি কোন বা বিচ্যুতি বলে।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.77448,
+              0.6837,
+              0.82964
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবীর কোন স্থানে ভারকেন্দ্র দিয়ে মুক্তভাবে ঝুলন্ত চুম্বকের চৌম্বক অক্ষ অনুভূমিকের সাথে যে কোণ উৎপন্ন করে স্থির থাকে, তাকে ঐ স্থানের ভূ-চুম্বকত্বের বিনতি কোণ বা বিনতি বলে।",
+            "pdf_page": 187,
+            "bbox_normalized": [
+              0.11765,
+              0.35236,
+              0.55196,
+              0.50785
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই কোণকে ঐ স্থানের ভূ-চুম্বকত্বের বিচ্যুতি কোণ বা চ্যুতি বলে।",
+            "pdf_page": 189,
+            "bbox_normalized": [
+              0.15412,
+              0.85903,
+              0.87941,
+              0.89448
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চৌম্বক অক্ষ অনুভূমিকের সাথে যে কোণ উৎপন্ন করে স্থির থাকে, তাকে ঐ স্থানের ভূ-চুম্বকত্বের বিনতি কোণ বা বিনতি বলে।",
+            "pdf_page": 190,
+            "bbox_normalized": [
+              0.12471,
+              0.13327,
+              0.87937,
+              0.19146
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্থানে একটি একক মেরুশক্তির উত্তর মেরুর উপর ভূ-চুম্বকত্বের দরুন যে বল ক্রিয়া করে তাকে ওই স্থানের ভূ- চৌম্বক ক্ষেত্রের প্রাবল্য বা মোট প্রাবল্য বলে।",
+            "pdf_page": 190,
+            "bbox_normalized": [
+              0.15412,
+              0.19388,
+              0.87331,
+              0.22933
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো স্থানের ভূ-চুম্বকত্বের সঠিক পরিচয় ও পরিমাপের জন্য অর্থাৎ ভূ-চৌম্বক ক্ষেত্রের প্রাবেল্যের মান এবং দিক নির্ণয়ের জন্য যে সব রাশির মান জানা দরকার তাদের ভূ-চৌম্বকত্বের উপাদান বা মূল রাশি বলে।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.52297,
+              0.88801,
+              0.65539
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবীর কোনো স্থানে চৌম্বক মধ্যতল এবং ভৌগোলিক মধ্যতলের মধ্যবর্তী কোণকে ঐ স্থানের ভূ-চুম্বকত্বের বিচ্যুতি কোন বা বিচ্যুতি বলে।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.77448,
+              0.6837,
+              0.82964
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবীর কোন স্থানে ভারকেন্দ্র দিয়ে মুক্তভাবে ঝুলন্ত চুম্বকের চৌম্বক অক্ষ অনুভূমিকের সাথে যে কোণ উৎপন্ন করে স্থির থাকে, তাকে ঐ স্থানের ভূ-চুম্বকত্বের বিনতি কোণ বা বিনতি বলে।",
+            "pdf_page": 187,
+            "bbox_normalized": [
+              0.11765,
+              0.35236,
+              0.55196,
+              0.50785
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই কোণকে ঐ স্থানের ভূ-চুম্বকত্বের বিচ্যুতি কোণ বা চ্যুতি বলে।",
+            "pdf_page": 189,
+            "bbox_normalized": [
+              0.15412,
+              0.85903,
+              0.87941,
+              0.89448
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোনো স্থানের ভূ-চুম্বকত্বের সঠিক পরিচয় ও পরিমাপের জন্য অর্থাৎ ভূ-চৌম্বক ক্ষেত্রের প্রাবেল্যের মান এবং দিক নির্ণয়ের জন্য যে সব রাশির মান জানা দরকার তাদের ভূ-চৌম্বকত্বের উপাদান বা মূল রাশি বলে।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.52297,
+              0.88801,
+              0.65539
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবীর কোনো স্থানে চৌম্বক মধ্যতল এবং ভৌগোলিক মধ্যতলের মধ্যবর্তী কোণকে ঐ স্থানের ভূ-চুম্বকত্বের বিচ্যুতি কোন বা বিচ্যুতি বলে।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.77448,
+              0.6837,
+              0.82964
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবীর কোন স্থানে ভারকেন্দ্র দিয়ে মুক্তভাবে ঝুলন্ত চুম্বকের চৌম্বক অক্ষ অনুভূমিকের সাথে যে কোণ উৎপন্ন করে স্থির থাকে, তাকে ঐ স্থানের ভূ-চুম্বকত্বের বিনতি কোণ বা বিনতি বলে।",
+            "pdf_page": 187,
+            "bbox_normalized": [
+              0.11765,
+              0.35236,
+              0.55196,
+              0.50785
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই কোণকে ঐ স্থানের ভূ-চুম্বকত্বের বিচ্যুতি কোণ বা চ্যুতি বলে।",
+            "pdf_page": 189,
+            "bbox_normalized": [
+              0.15412,
+              0.85903,
+              0.87941,
+              0.89448
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চৌম্বক অক্ষ অনুভূমিকের সাথে যে কোণ উৎপন্ন করে স্থির থাকে, তাকে ঐ স্থানের ভূ-চুম্বকত্বের বিনতি কোণ বা বিনতি বলে।",
+            "pdf_page": 190,
+            "bbox_normalized": [
+              0.12471,
+              0.13327,
+              0.87937,
+              0.19146
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্থানে একটি একক মেরুশক্তির উত্তর মেরুর উপর ভূ-চুম্বকত্বের দরুন যে বল ক্রিয়া করে তাকে ওই স্থানের ভূ- চৌম্বক ক্ষেত্রের প্রাবল্য বা মোট প্রাবল্য বলে।",
+            "pdf_page": 190,
+            "bbox_normalized": [
+              0.15412,
+              0.19388,
+              0.87331,
+              0.22933
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "dip উল্লম্ব ঢাল, declination অনুভূমিক দিকভেদ।"
+      ],
+      "memory_cue": "dip উল্লম্ব ঢাল, declination অনুভূমিক দিকভেদ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

@@ -1,0 +1,1585 @@
+{
+  "chapter_id": "ssc_chemistry_bn_2026_ch09",
+  "number": "9",
+  "title": "এসিড-ক্ষারক সমতা",
+  "pdf_page_start": 211,
+  "pdf_page_end": 237,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_chemistry_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_9_1",
+      "chapter_id": "ssc_chemistry_bn_2026_ch09",
+      "number": "9.1",
+      "title": "এসিড",
+      "pdf_page_start": 213,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10276,
+        0.11947,
+        0.30552,
+        0.14421
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Acid",
+      "pdf_page_end": 218,
+      "ocr_title": "এসিড",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "জলীয় এসিড দ্রবণে H₃O⁺ তৈরি করে বা প্রোটন দান করতে পারে।",
+      "description_blocks": [
+        {
+          "text": "এসিডের শক্তি আয়নীকরণের মাত্রা, গাঢ়ত্ব দ্রবণে পরিমাণের ধারণা। দুর্বল এসিডও গাঢ় হতে পারে।",
+          "pdf_page": 213,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শক্তিশালী ও গাঢ় এক নয়।",
+          "pdf_page": 213,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_1_recall01",
+          "question": "পাতলা HCl কি দুর্বল এসিড?",
+          "answer": "না; পাতলা হলেও HCl শক্তিশালী এসিড।",
+          "source_pdf_page": 213,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0213.webp",
+      "source_pdf_pages": [
+        213,
+        214,
+        217
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এসিড ও পানির দ্রবণে এসিডের পরিমাণ যদি বেশি থাকে তবে তাকে গাঢ় এসিড বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.09793,
+              0.50526,
+              0.9,
+              0.79421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার, এসিডের জলীয় দ্রবণে পানির পরিমাণ যদি এসিডের তুলনায় অনেক বেশি হয় তবে তাকে লঘু এসিড বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.09793,
+              0.50526,
+              0.9,
+              0.79421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমাদের পাকস্থলীর দেয়াল থেকে হাইদড্রোক্লোরিক এসিড উৎপন্ন হয়।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.09931,
+              0.22842,
+              0.90069,
+              0.62158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইথানয়িক এসিড, কার্বনিক এসিডও জলীয় দ্রবণে আর্শিক বিয়োজিত হয়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.09724,
+              0.18421,
+              0.89586,
+              0.23421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আয়নিত নয় বলে অর্থাৎ হাইড্রোজেন আয়ন উপস্থিত নয় বলে বিশুদ্ধ সালফিউরিক এসিড এবং TRS এসিড এসিডের ধর্ম প্রদর্শন করবে না, তেমনি বিদ্যুৎ পরিবহণও করবে না।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.09724,
+              0.40579,
+              0.89724,
+              0.59
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে এসিডে পানির পরিমাণ তুলনামূলকভাবে কম থাকে সেই এসিডকে গাঢ় এসিড বলে।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.10207,
+              0.88632,
+              0.89448,
+              0.93316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এসিড ও পানির দ্রবণে এসিডের পরিমাণ যদি বেশি থাকে তবে তাকে গাঢ় এসিড বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.09793,
+              0.50526,
+              0.9,
+              0.79421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার, এসিডের জলীয় দ্রবণে পানির পরিমাণ যদি এসিডের তুলনায় অনেক বেশি হয় তবে তাকে লঘু এসিড বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.09793,
+              0.50526,
+              0.9,
+              0.79421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমাদের পাকস্থলীর দেয়াল থেকে হাইদড্রোক্লোরিক এসিড উৎপন্ন হয়।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.09931,
+              0.22842,
+              0.90069,
+              0.62158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইথানয়িক এসিড, কার্বনিক এসিডও জলীয় দ্রবণে আর্শিক বিয়োজিত হয়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.09724,
+              0.18421,
+              0.89586,
+              0.23421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এসিড ও পানির দ্রবণে এসিডের পরিমাণ যদি বেশি থাকে তবে তাকে গাঢ় এসিড বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.09793,
+              0.50526,
+              0.9,
+              0.79421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার, এসিডের জলীয় দ্রবণে পানির পরিমাণ যদি এসিডের তুলনায় অনেক বেশি হয় তবে তাকে লঘু এসিড বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.09793,
+              0.50526,
+              0.9,
+              0.79421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আয়নিত নয় বলে অর্থাৎ হাইড্রোজেন আয়ন উপস্থিত নয় বলে বিশুদ্ধ সালফিউরিক এসিড এবং TRS এসিড এসিডের ধর্ম প্রদর্শন করবে না, তেমনি বিদ্যুৎ পরিবহণও করবে না।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.09724,
+              0.40579,
+              0.89724,
+              0.59
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে এসিডে পানির পরিমাণ তুলনামূলকভাবে কম থাকে সেই এসিডকে গাঢ় এসিড বলে।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.10207,
+              0.88632,
+              0.89448,
+              0.93316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শক্তিশালী ও গাঢ় এক নয়।"
+      ],
+      "memory_cue": "শক্তিশালী ও গাঢ় এক নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_9_2",
+      "chapter_id": "ssc_chemistry_bn_2026_ch09",
+      "number": "9.2",
+      "title": "ক্ষারক এবং ক্ষার",
+      "pdf_page_start": 218,
+      "heading_line": 26,
+      "heading_bbox": [
+        0.10207,
+        0.84947,
+        0.58345,
+        0.87105
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Base and Alkali",
+      "pdf_page_end": 223,
+      "ocr_title": "ক্ষারক এবং ক্ষার",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "ক্ষারক প্রোটন গ্রহণ করতে পারে; পানিতে দ্রবণীয় ক্ষারককে ক্ষার বলা হয়।",
+      "description_blocks": [
+        {
+          "text": "পাঠ্যবইয়ের সাধারণ ক্ষার দ্রবণে OH⁻ বাড়ায়। সব ক্ষারক পানিতে দ্রবণীয় নয়।",
+          "pdf_page": 218,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সব ক্ষার ক্ষারক, সব ক্ষারক ক্ষার নয়।",
+          "pdf_page": 218,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_2_recall01",
+          "question": "CuO ক্ষারক হলেও ক্ষার নয় কেন?",
+          "answer": "পানিতে দ্রবণীয় নয়।",
+          "source_pdf_page": 218,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0218.webp",
+      "source_pdf_pages": [
+        218,
+        219,
+        220,
+        221
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ক্ষারক (Base): সাধারণত ধাতু বা ধাতুর মতো ক্রিয়াশীল যৌগমূলকের অক্সাইড এবং হাইড্রোক্সাইড যা এসিডের সাথে বিকিয়া করে লবণ ও পানি উৎপন্ন করে তাকে ক্ষারক বলে।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.1,
+              0.89368,
+              0.89655,
+              0.94368
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এসিডের সাথে ক্ষারের বিক্রিয়ায় লবণ ও পানি উৎপন্ন হওয়ার বিক্রিয়াকে এসিড-ক্ষারক প্রশমন বিক্রিয়া বলে।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.10069,
+              0.33947,
+              0.89655,
+              0.49316
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বেশি পানির মধ্যে কম পরিমাণ ক্ষার যোগ করে যে দ্রবণ তৈরি করা হয় সেই দ্রবণকে লঘু ক্ষার দ্রবণ বলা হয়।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.1,
+              0.89105,
+              0.89517,
+              0.94
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচে ধাতব নাইট্রেট লবণের সাথে লঘু ক্ষারের বিক্রিয়া দেখানো হলো।",
+            "pdf_page": 220,
+            "bbox_normalized": [
+              0.09931,
+              0.38526,
+              0.90069,
+              0.53368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপরের বিক্রিয়াগুলোতে দেখা যায়, ধাতব NSS যৌগের সাথে ক্ষার দ্রবণ বিক্রিয়া করলে এ ধাতুর হাইড্রোক্সাইডের অধঃক্ষেপ উৎপন্ন হয়।",
+            "pdf_page": 221,
+            "bbox_normalized": [
+              0.10207,
+              0.65684,
+              0.89862,
+              0.70684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি পা্রে আযামোনিয়াম ক্লোরাইড (NH,Cl) নিয়ে এর মধ্যে ক্ষার (NaOH) যোগ করলে আ্যামোনিয়া গ্যাস (বান), সোডিয়াম ক্লোরাইড (NaCl) লবণ এবং পানি (720) উৎপন্ন হয়।",
+            "pdf_page": 221,
+            "bbox_normalized": [
+              0.10414,
+              0.75,
+              0.89724,
+              0.79526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ক্ষারক (Base): সাধারণত ধাতু বা ধাতুর মতো ক্রিয়াশীল যৌগমূলকের অক্সাইড এবং হাইড্রোক্সাইড যা এসিডের সাথে বিকিয়া করে লবণ ও পানি উৎপন্ন করে তাকে ক্ষারক বলে।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.1,
+              0.89368,
+              0.89655,
+              0.94368
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এসিডের সাথে ক্ষারের বিক্রিয়ায় লবণ ও পানি উৎপন্ন হওয়ার বিক্রিয়াকে এসিড-ক্ষারক প্রশমন বিক্রিয়া বলে।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.10069,
+              0.33947,
+              0.89655,
+              0.49316
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বেশি পানির মধ্যে কম পরিমাণ ক্ষার যোগ করে যে দ্রবণ তৈরি করা হয় সেই দ্রবণকে লঘু ক্ষার দ্রবণ বলা হয়।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.1,
+              0.89105,
+              0.89517,
+              0.94
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচে ধাতব নাইট্রেট লবণের সাথে লঘু ক্ষারের বিক্রিয়া দেখানো হলো।",
+            "pdf_page": 220,
+            "bbox_normalized": [
+              0.09931,
+              0.38526,
+              0.90069,
+              0.53368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ক্ষারক (Base): সাধারণত ধাতু বা ধাতুর মতো ক্রিয়াশীল যৌগমূলকের অক্সাইড এবং হাইড্রোক্সাইড যা এসিডের সাথে বিকিয়া করে লবণ ও পানি উৎপন্ন করে তাকে ক্ষারক বলে।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.1,
+              0.89368,
+              0.89655,
+              0.94368
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এসিডের সাথে ক্ষারের বিক্রিয়ায় লবণ ও পানি উৎপন্ন হওয়ার বিক্রিয়াকে এসিড-ক্ষারক প্রশমন বিক্রিয়া বলে।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.10069,
+              0.33947,
+              0.89655,
+              0.49316
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচে ধাতব নাইট্রেট লবণের সাথে লঘু ক্ষারের বিক্রিয়া দেখানো হলো।",
+            "pdf_page": 220,
+            "bbox_normalized": [
+              0.09931,
+              0.38526,
+              0.90069,
+              0.53368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সব ক্ষার ক্ষারক, সব ক্ষারক ক্ষার নয়।"
+      ],
+      "memory_cue": "সব ক্ষার ক্ষারক, সব ক্ষারক ক্ষার নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_9_3",
+      "chapter_id": "ssc_chemistry_bn_2026_ch09",
+      "number": "9.3",
+      "title": "গাঢ় এসিড ও গাঢ় ক্ষারের ক্ষয়কারী ধর্ম",
+      "pdf_page_start": 223,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10207,
+        0.11474,
+        0.58897,
+        0.14421
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 224,
+      "ocr_title": "গাঢ় এসিড ও গাঢ ক্ষারের ক্ষয়কারী ধর্ম",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "গাঢ় এসিড ও ক্ষারের ক্ষয়কারী ধর্ম বিপজ্জনক হতে পারে।",
+      "description_blocks": [
+        {
+          "text": "পাতলা করার সময় তাপ উৎপন্ন হতে পারে; নির্ধারিত নিরাপদ পদ্ধতি জরুরি। শক্তি, ঘনমাত্রা ও ক্ষয়ক্ষমতা সম্পর্কিত হলেও এক রাশি নয়।",
+          "pdf_page": 223,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "লেবেল ও নির্দেশনা দেখে ব্যবহার।",
+          "pdf_page": 223,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_3_recall01",
+          "question": "গাঢ় এসিড পাতলা করলে তাপের হিসাব কেন জরুরি?",
+          "answer": "দ্রবণে প্রচণ্ড তাপ সৃষ্টি হতে পারে।",
+          "source_pdf_page": 223,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0223.webp",
+      "source_pdf_pages": [
+        223
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_chemistry_bn_2026_eq_p0224_01",
+        "ssc_chemistry_bn_2026_eq_p0224_02",
+        "ssc_chemistry_bn_2026_eq_p0224_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পানির মধ্যে গাঢ় এসিড বা গা ক্ষার অল্প অল্প করে যোগ করে তাকে দ্রবীভূত করে লঘু দ্রবণ তৈরি করা হয়।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.1,
+              0.19789,
+              0.89793,
+              0.27368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি অসাবধানতাবশত কোনো গাঢ় এসিড বা গাঢ় ক্ষার শরীরে লেগে যায় তবে তোমাকে পানি দিয়ে বারবার সেই জায়গায় ধুতে হবে।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.09931,
+              0.28579,
+              0.89655,
+              0.33579
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন এসিডটি সবল এবং কোন এসিডটি দুর্বল তা একটি পরীক্ষার মাধ্যমে জানা যায়।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.13448,
+              0.48158,
+              0.86483,
+              0.63737
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তীব্র বা সবল এসিড জলীয় দ্রবণে মৃদু বা দুর্বল এসিড অপেক্ষা অধিক পরিমাণে HY সরবরাহ করে।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.1,
+              0.84842,
+              0.89655,
+              0.89789
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এগুলো কাপড়-চোপড় এবং শরীরে লাগলে ত্বক ও কাপড়কে ক্ষয় করতে পারে।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.1,
+              0.19789,
+              0.89793,
+              0.27368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবার এই বিকারের মধ্য দুটি গ্রাফাইট দণ্ড এমনভাবে বসাও যাতে তারা একে অপরের সাথে স্পর্শ না করে।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.13448,
+              0.48158,
+              0.86483,
+              0.63737
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পানির মধ্যে গাঢ় এসিড বা গা ক্ষার অল্প অল্প করে যোগ করে তাকে দ্রবীভূত করে লঘু দ্রবণ তৈরি করা হয়।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.1,
+              0.19789,
+              0.89793,
+              0.27368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি অসাবধানতাবশত কোনো গাঢ় এসিড বা গাঢ় ক্ষার শরীরে লেগে যায় তবে তোমাকে পানি দিয়ে বারবার সেই জায়গায় ধুতে হবে।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.09931,
+              0.28579,
+              0.89655,
+              0.33579
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন এসিডটি সবল এবং কোন এসিডটি দুর্বল তা একটি পরীক্ষার মাধ্যমে জানা যায়।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.13448,
+              0.48158,
+              0.86483,
+              0.63737
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তীব্র বা সবল এসিড জলীয় দ্রবণে মৃদু বা দুর্বল এসিড অপেক্ষা অধিক পরিমাণে HY সরবরাহ করে।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.1,
+              0.84842,
+              0.89655,
+              0.89789
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "লেবেল ও নির্দেশনা দেখে ব্যবহার।"
+      ],
+      "memory_cue": "লেবেল ও নির্দেশনা দেখে ব্যবহার।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_9_4",
+      "chapter_id": "ssc_chemistry_bn_2026_ch09",
+      "number": "9.4",
+      "title": "pH-এর ধারণা",
+      "pdf_page_start": 224,
+      "heading_line": 9,
+      "heading_bbox": [
+        0.1,
+        0.34684,
+        0.64207,
+        0.37053
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "The Conception of pH",
+      "pdf_page_end": 227,
+      "ocr_title": "pH এর ধারণা",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "pH জলীয় দ্রবণের অম্লতার লগারিদমিক পরিমাপ।",
+      "description_blocks": [
+        {
+          "text": "পাতলা দ্রবণে H⁺-এর ঘনমাত্রা দশগুণ হলে pH প্রায় এক কমে। নিরপেক্ষতার pH তাপমাত্রানির্ভর; ২৫°C-এ প্রায় ৭।",
+          "pdf_page": 224,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "pH কম → H⁺ বেশি।",
+          "pdf_page": 224,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_4_recall01",
+          "question": "pH ৩ ও ৪-এ H⁺-এর ঘনমাত্রার অনুপাত কত?",
+          "answer": "প্রায় ১০:১।",
+          "source_pdf_page": 224,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0224.webp",
+      "source_pdf_pages": [
+        224,
+        226
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_chemistry_bn_2026_lesson_9_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            225,
+            226
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_chemistry_bn_2026_eq_p0224_01",
+        "ssc_chemistry_bn_2026_eq_p0224_02",
+        "ssc_chemistry_bn_2026_eq_p0224_03",
+        "ssc_chemistry_bn_2026_eq_p0225_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো জলীয় দ্রবণের প্রকৃতি অঙ্লীয় নাকি ক্ষারীয় নাকি নিরপেক্ষ প্রকৃতির ইত্যাদি জানার জন্য pH একক ব্যবহার করা হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.10069,
+              0.39368,
+              0.89379,
+              0.46316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো দ্রবণের pH হলো এ Bat উপস্থিত হাইড্রোজেন আয়নের (77) ঘনমাত্রার খণাত্বক লগারিদম।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.10069,
+              0.39368,
+              0.89379,
+              0.46316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "[7] দ্বারা Ht OA মোলার ঘনমাত্রা অর্থাৎ 1 লিটার দ্রবণে কত মোল Ht আয়ন রয়েছে সেটা বোঝানো হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.09931,
+              0.57842,
+              0.89724,
+              0.62789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তৃতীয় বন্ধনীর মধ্যে কোনো আয়ন থাকলে মোলারিটি এককে সেই আয়নের ঘনমাত্রা বোঝানো হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.09793,
+              0.73368,
+              0.87655,
+              0.76
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইউনিভার্সাল নির্দেশক: বিভিন্ন এসিড-ক্ষার নির্দেশেকের মিশ্রণ হলো ইউনিভার্সাল নির্দেশক (Universal Indicator)!",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.09724,
+              0.22632,
+              0.9,
+              0.38316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো দ্রবণে কয়েক ফোঁটা ইউনিভার্সাল নির্দেশক যোগ করলে দ্রবণ যে বর্ণ ধারণ করে এই বর্ণ ইউনিভার্সাল নির্দেশক কালার চার্টের বর্ণের সাথে মিলিয়ে দ্রবণের pH পরিমাপ করা হয়।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.09724,
+              0.22632,
+              0.9,
+              0.38316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো জলীয় দ্রবণের প্রকৃতি অঙ্লীয় নাকি ক্ষারীয় নাকি নিরপেক্ষ প্রকৃতির ইত্যাদি জানার জন্য pH একক ব্যবহার করা হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.10069,
+              0.39368,
+              0.89379,
+              0.46316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো দ্রবণের pH হলো এ Bat উপস্থিত হাইড্রোজেন আয়নের (77) ঘনমাত্রার খণাত্বক লগারিদম।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.10069,
+              0.39368,
+              0.89379,
+              0.46316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "[7] দ্বারা Ht OA মোলার ঘনমাত্রা অর্থাৎ 1 লিটার দ্রবণে কত মোল Ht আয়ন রয়েছে সেটা বোঝানো হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.09931,
+              0.57842,
+              0.89724,
+              0.62789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তৃতীয় বন্ধনীর মধ্যে কোনো আয়ন থাকলে মোলারিটি এককে সেই আয়নের ঘনমাত্রা বোঝানো হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.09793,
+              0.73368,
+              0.87655,
+              0.76
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোনো দ্রবণের pH হলো এ Bat উপস্থিত হাইড্রোজেন আয়নের (77) ঘনমাত্রার খণাত্বক লগারিদম।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.10069,
+              0.39368,
+              0.89379,
+              0.46316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইউনিভার্সাল নির্দেশক: বিভিন্ন এসিড-ক্ষার নির্দেশেকের মিশ্রণ হলো ইউনিভার্সাল নির্দেশক (Universal Indicator)!",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.09724,
+              0.22632,
+              0.9,
+              0.38316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "pH কম → H⁺ বেশি।"
+      ],
+      "memory_cue": "pH কম → H⁺ বেশি।",
+      "formula_ids": [
+        "ph",
+        "kw"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_9_5",
+      "chapter_id": "ssc_chemistry_bn_2026_ch09",
+      "number": "9.5",
+      "title": "প্রশমন বিক্রিয়া",
+      "pdf_page_start": 227,
+      "heading_line": 23,
+      "heading_bbox": [
+        0.10069,
+        0.78474,
+        0.66621,
+        0.80947
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Neutralization Reaction",
+      "pdf_page_end": 229,
+      "ocr_title": "প্রশমন বিক্রিয়া",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "প্রশমন এসিড ও ক্ষারকের পারস্পরিক বিক্রিয়া।",
+      "description_blocks": [
+        {
+          "text": "শক্তিশালী এসিড-ক্ষারের সরল জলীয় বিক্রিয়ায় H⁺ ও OH⁻ থেকে পানি হয়। সব লবণের দ্রবণ নিরপেক্ষ হয় না; মূল এসিড-ক্ষারের প্রকৃতি গুরুত্বপূর্ণ।",
+          "pdf_page": 227,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রশমন মানেই সব ক্ষেত্রে শেষ pH ৭ নয়।",
+          "pdf_page": 227,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_5_recall01",
+          "question": "শক্তিশালী এসিড-ক্ষারের নিট বিক্রিয়া কী?",
+          "answer": "H⁺+OH⁻→H₂O।",
+          "source_pdf_page": 227,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0227.webp",
+      "source_pdf_pages": [
+        227,
+        228,
+        229
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমরা জানি, এসিড জলীয় দ্রবণে Ht দান করে এবং ক্ষার জলীয় দ্রবণে OH দান করে।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.09931,
+              0.83263,
+              0.89862,
+              0.93579
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই এসিড ও ক্ষার একত্রে মিশ্রিত করলে এসিডের Ht আয়ন এবং ক্ষারের OH আয়ন বিক্রিয়া করে পানি উৎপন্ন করে।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.09931,
+              0.83263,
+              0.89862,
+              0.93579
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এসিড ক্ষারের সাথে বিক্িয়া করে লবণ ও পানি উৎপন্ন হওয়ার বিক্রিয়াকে প্রশমন বিক্রিয়া বলে।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.09931,
+              0.10526,
+              0.89586,
+              0.20684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরিপাক: খাদ্য হজম করতে পাকস্থলীতে হাইড্রাক্লোরিক এসিড নিঃসৃত হয়।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.09862,
+              0.61211,
+              0.89655,
+              0.73947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো কারণে পাকস্থলীতে এই এসিডের পরিমাণ বেশি হয়ে গেলে তখন পেটে অস্বস্তি বোধ হয়।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.09862,
+              0.61211,
+              0.89655,
+              0.73947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা ইতোমধ্যে জেনেছো যে, প্রশমন বিক্রিয়ায় এসিডের সাথে ক্ষার বিক্রিয়া করে লবণ এবং পানি উৎপন্ন হয়।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.10138,
+              0.35263,
+              0.89931,
+              0.56263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমরা জানি, এসিড জলীয় দ্রবণে Ht দান করে এবং ক্ষার জলীয় দ্রবণে OH দান করে।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.09931,
+              0.83263,
+              0.89862,
+              0.93579
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই এসিড ও ক্ষার একত্রে মিশ্রিত করলে এসিডের Ht আয়ন এবং ক্ষারের OH আয়ন বিক্রিয়া করে পানি উৎপন্ন করে।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.09931,
+              0.83263,
+              0.89862,
+              0.93579
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এসিড ক্ষারের সাথে বিক্িয়া করে লবণ ও পানি উৎপন্ন হওয়ার বিক্রিয়াকে প্রশমন বিক্রিয়া বলে।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.09931,
+              0.10526,
+              0.89586,
+              0.20684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরিপাক: খাদ্য হজম করতে পাকস্থলীতে হাইড্রাক্লোরিক এসিড নিঃসৃত হয়।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.09862,
+              0.61211,
+              0.89655,
+              0.73947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এসিড ক্ষারের সাথে বিক্িয়া করে লবণ ও পানি উৎপন্ন হওয়ার বিক্রিয়াকে প্রশমন বিক্রিয়া বলে।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.09931,
+              0.10526,
+              0.89586,
+              0.20684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রশমন মানেই সব ক্ষেত্রে শেষ pH ৭ নয়।"
+      ],
+      "memory_cue": "প্রশমন মানেই সব ক্ষেত্রে শেষ pH ৭ নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_9_6",
+      "chapter_id": "ssc_chemistry_bn_2026_ch09",
+      "number": "9.6",
+      "title": "এসিড বৃষ্টি",
+      "pdf_page_start": 229,
+      "heading_line": 15,
+      "heading_bbox": [
+        0.1,
+        0.57526,
+        0.43655,
+        0.60316
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Acid Rain",
+      "pdf_page_end": 230,
+      "ocr_title": "এসিড বৃষ্টি",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "এসিডবৃষ্টিতে বায়ুদূষকের রূপান্তরে বৃষ্টির অম্লতা অস্বাভাবিকভাবে বাড়ে।",
+      "description_blocks": [
+        {
+          "text": "SO₂ ও নাইট্রোজেনের অক্সাইড থেকে অম্লীয় পদার্থ তৈরি হতে পারে। স্বাভাবিক বৃষ্টিও CO₂-এর জন্য সামান্য অম্লীয় হতে পারে।",
+          "pdf_page": 229,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "স্বাভাবিক সামান্য অম্লতা ও দূষণজনিত এসিডবৃষ্টি আলাদা।",
+          "pdf_page": 229,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_6_recall01",
+          "question": "এসিডবৃষ্টির দুটি গুরুত্বপূর্ণ পূর্বসূরি কী?",
+          "answer": "SO₂ ও NOₓ।",
+          "source_pdf_page": 229,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0229.webp",
+      "source_pdf_pages": [
+        229,
+        230
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বৃষ্টির পানিতে এ সকল অক্সাইড দ্রবীভূত হয়ে সামান্য পরিমাণ এসিড উৎপন্ন করে।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.10207,
+              0.62316,
+              0.9,
+              0.78053
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফলে বৃষ্টির পানির pH এর মান কমে 4 বা তারও কম হয়ে গেলে সে বৃষ্টিকে এসিড বৃষ্টি বলে।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09931,
+              0.22474,
+              0.9,
+              0.38
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ছাড়া এসিড বৃষ্টির কারণে দালান- কোঠা, ধাতুর তৈরি বিভিন্ন স্থাপনা, মার্বেল পাথর দিয়ে তৈরি স্থাপত্য বা ভাস্কর্য ক্ষতিগ্রস্ত হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09931,
+              0.22474,
+              0.9,
+              0.38
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফলে জলজ উদ্ভিদ ও প্রাণী বসবাসের অনুপযুক্ত হয়ে AM মৎস্য উৎপাদন ব্যাহত হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09931,
+              0.22474,
+              0.9,
+              0.38
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এরা বৃষ্টির পানিতে দ্রবীভূত হয়ে বিভিন্ন এসিড উৎপন্ন করে।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09931,
+              0.10789,
+              0.89931,
+              0.21316
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই কোনো স্থানে উপরোল্লেখিত কোনো কারণে কখনো কখনো বৃষ্টির পানিতে বিভিন্ন এসিডের পরিমাণ স্বাভাবিকের চেয়ে বেশি হয়ে যায়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09931,
+              0.22474,
+              0.9,
+              0.38
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বৃষ্টির পানিতে এ সকল অক্সাইড দ্রবীভূত হয়ে সামান্য পরিমাণ এসিড উৎপন্ন করে।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.10207,
+              0.62316,
+              0.9,
+              0.78053
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফলে বৃষ্টির পানির pH এর মান কমে 4 বা তারও কম হয়ে গেলে সে বৃষ্টিকে এসিড বৃষ্টি বলে।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09931,
+              0.22474,
+              0.9,
+              0.38
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ছাড়া এসিড বৃষ্টির কারণে দালান- কোঠা, ধাতুর তৈরি বিভিন্ন স্থাপনা, মার্বেল পাথর দিয়ে তৈরি স্থাপত্য বা ভাস্কর্য ক্ষতিগ্রস্ত হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09931,
+              0.22474,
+              0.9,
+              0.38
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফলে জলজ উদ্ভিদ ও প্রাণী বসবাসের অনুপযুক্ত হয়ে AM মৎস্য উৎপাদন ব্যাহত হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09931,
+              0.22474,
+              0.9,
+              0.38
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ফলে বৃষ্টির পানির pH এর মান কমে 4 বা তারও কম হয়ে গেলে সে বৃষ্টিকে এসিড বৃষ্টি বলে।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09931,
+              0.22474,
+              0.9,
+              0.38
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "স্বাভাবিক সামান্য অম্লতা ও দূষণজনিত এসিডবৃষ্টি আলাদা।"
+      ],
+      "memory_cue": "স্বাভাবিক সামান্য অম্লতা ও দূষণজনিত এসিডবৃষ্টি আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_9_7",
+      "chapter_id": "ssc_chemistry_bn_2026_ch09",
+      "number": "9.7",
+      "title": "পানি",
+      "pdf_page_start": 230,
+      "heading_line": 11,
+      "heading_bbox": [
+        0.10069,
+        0.39526,
+        0.31448,
+        0.42
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Water",
+      "pdf_page_end": 237,
+      "ocr_title": "পানি",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "পানির দ্রাবক ধর্ম ও বিশুদ্ধতার ওপর ব্যবহার নির্ভর করে।",
+      "description_blocks": [
+        {
+          "text": "Ca²⁺ ও Mg²⁺ খরতার প্রধান কারণ; কিছু খরতা ফুটিয়ে কমে, কিছু কমে না। স্বচ্ছ দেখালেই পানি জীবাণু বা দ্রবীভূত দূষকমুক্ত নিশ্চিত নয়।",
+          "pdf_page": 230,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "স্বচ্ছতা বিশুদ্ধতার পূর্ণ পরীক্ষা নয়।",
+          "pdf_page": 230,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_7_recall01",
+          "question": "খর পানিতে সাবান কম ফেনা দেয় কেন?",
+          "answer": "ক্যালসিয়াম-ম্যাগনেসিয়ামের অদ্রবণীয় সাবান তৈরি হয়।",
+          "source_pdf_page": 230,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0230.webp",
+      "source_pdf_pages": [
+        230,
+        231
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পানির উৎস হলো নদী-নালা, খাল-বিল, পুকুর, সমুদ্র বা টিউবওয়েল ইত্যাদি।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09931,
+              0.55368,
+              0.89931,
+              0.81105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "() অস্থায়ী খরতা: পানিতে ক্যালসিয়াম, ম্যাগনেসিয়াম, আয়রন প্রভৃতি লবণের বাইকার্বনেট (৪০০,) লবণ দ্রবীভূত থাকলে যে খরতা সৃষ্টি হয় তাকে অস্থায়ী খরতা বলে এবং এই পানিকে অস্থায়ী খর পানি বলা হয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.1,
+              0.23579,
+              0.89931,
+              0.38684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অস্থায়ী খর পানিকে শুধু উত্তপ্ত করলেই অদ্রবণীয় কার্বনেট লবণ উৎপন্ন হয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.1,
+              0.23579,
+              0.89931,
+              0.38684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফলে অস্থায়ী খরতা দূর হয় এবং অস্থায়ী খর পানি মৃদু পানিতে পরিণত হয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.1,
+              0.23579,
+              0.89931,
+              0.38684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "€) স্থায়ী খরতা: পানিতে ক্যালসিয়াম, ম্যাগনেসিয়াম, আয়রন প্রভৃতি ধাতুর ক্লোরাইড বা সালফেট লবণ দ্রবীভূত থাকলে স্থায়ী খরতার সৃষ্টি হয় এবং এই পানি স্থায়ী খর পানি বলে।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.09862,
+              0.44158,
+              0.9,
+              0.59842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফলে পানি থেকে ক্যালসিয়াম আয়ন এবং ম্যাগনেশিয়াম আয়ন পানি থেকে অপসারিত হয় অর্থাৎ স্থায়ী খরতা দূর হয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.09931,
+              0.63737,
+              0.9,
+              0.74211
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পানির উৎস হলো নদী-নালা, খাল-বিল, পুকুর, সমুদ্র বা টিউবওয়েল ইত্যাদি।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09931,
+              0.55368,
+              0.89931,
+              0.81105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "() অস্থায়ী খরতা: পানিতে ক্যালসিয়াম, ম্যাগনেসিয়াম, আয়রন প্রভৃতি লবণের বাইকার্বনেট (৪০০,) লবণ দ্রবীভূত থাকলে যে খরতা সৃষ্টি হয় তাকে অস্থায়ী খরতা বলে এবং এই পানিকে অস্থায়ী খর পানি বলা হয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.1,
+              0.23579,
+              0.89931,
+              0.38684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অস্থায়ী খর পানিকে শুধু উত্তপ্ত করলেই অদ্রবণীয় কার্বনেট লবণ উৎপন্ন হয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.1,
+              0.23579,
+              0.89931,
+              0.38684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফলে অস্থায়ী খরতা দূর হয় এবং অস্থায়ী খর পানি মৃদু পানিতে পরিণত হয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.1,
+              0.23579,
+              0.89931,
+              0.38684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পানির উৎস হলো নদী-নালা, খাল-বিল, পুকুর, সমুদ্র বা টিউবওয়েল ইত্যাদি।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09931,
+              0.55368,
+              0.89931,
+              0.81105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "() অস্থায়ী খরতা: পানিতে ক্যালসিয়াম, ম্যাগনেসিয়াম, আয়রন প্রভৃতি লবণের বাইকার্বনেট (৪০০,) লবণ দ্রবীভূত থাকলে যে খরতা সৃষ্টি হয় তাকে অস্থায়ী খরতা বলে এবং এই পানিকে অস্থায়ী খর পানি বলা হয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.1,
+              0.23579,
+              0.89931,
+              0.38684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "€) স্থায়ী খরতা: পানিতে ক্যালসিয়াম, ম্যাগনেসিয়াম, আয়রন প্রভৃতি ধাতুর ক্লোরাইড বা সালফেট লবণ দ্রবীভূত থাকলে স্থায়ী খরতার সৃষ্টি হয় এবং এই পানি স্থায়ী খর পানি বলে।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.09862,
+              0.44158,
+              0.9,
+              0.59842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "স্বচ্ছতা বিশুদ্ধতার পূর্ণ পরীক্ষা নয়।"
+      ],
+      "memory_cue": "স্বচ্ছতা বিশুদ্ধতার পূর্ণ পরীক্ষা নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

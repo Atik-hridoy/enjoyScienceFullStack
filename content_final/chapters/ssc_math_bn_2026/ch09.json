@@ -1,0 +1,657 @@
+{
+  "chapter_id": "ssc_math_bn_2026_ch09",
+  "number": "9",
+  "title": "ত্রিকোণমিতিক অনুপাত",
+  "pdf_page_start": 179,
+  "pdf_page_end": 201,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_math_bn_2026_ch09_concept01",
+      "chapter_id": "ssc_math_bn_2026_ch09",
+      "number": "9.1",
+      "title": "ত্রিকোণমিতিক অনুপাত",
+      "pdf_page_start": 179,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10069,
+        0.21316,
+        0.47862,
+        0.25526
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 184,
+      "overview": "সমকোণী ত্রিভুজে sin, cos ও tan নির্বাচিত কোণের বাহুর অনুপাত।",
+      "description_blocks": [
+        {
+          "text": "অতিভুজ সমকোণের বিপরীত বাহু; লম্ব ও ভূমি নির্বাচিত কোণ অনুযায়ী ঠিক করো। অনুপাত এককহীন।",
+          "pdf_page": 179,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "sin=লম্ব/অতিভুজ; cos=ভূমি/অতিভুজ।",
+          "pdf_page": 179,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "৯ সুক্মকোণের ত্রিকোণমিতিক অনুপাত বর্ণনা করতে পারবে;",
+          "pdf_page": 179
+        },
+        {
+          "text": "৯ সুক্মকোণের ত্রিকোণমিতিক অনুপাতগুলোর মধ্যে পারস্পরিক সম্পর্ক নির্ণয় করতে পারবে;",
+          "pdf_page": 179
+        },
+        {
+          "text": "করতে পারবে;",
+          "pdf_page": 179
+        },
+        {
+          "text": "৯ 0 ও 90” কোণের অর্থপূর্ণ ব্রিকোণমিতিক অনুপাতগুলোর মান নির্ণয় করে প্রয়োগ করতে পারবে;",
+          "pdf_page": 179
+        },
+        {
+          "text": "> ত্রিকোণমিতিক অভেদাবলি প্রমাণ করতে পারবে;",
+          "pdf_page": 179
+        },
+        {
+          "text": "> ত্রিকোণমিতিক অভেদাবলির প্রয়োগ করতে পারবে।",
+          "pdf_page": 179
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch09_concept01_recall01",
+          "question": "tanθ কোন দুই বাহুর অনুপাত?",
+          "answer": "লম্ব/ভূমি।",
+          "source_pdf_page": 179,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0179.webp",
+      "source_pdf_pages": [
+        179,
+        180,
+        182
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0182_01",
+        "ssc_math_bn_2026_eq_p0183_01",
+        "ssc_math_bn_2026_eq_p0183_02",
+        "ssc_math_bn_2026_eq_p0184_01",
+        "ssc_math_bn_2026_eq_p0184_02",
+        "ssc_math_bn_2026_eq_p0184_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ত্রিকোণমিতিতে ত্রিভুজের বাহু ও কোণের মধ্যে সম্পর্ক বিষয়ে পাঠদান করা হয়।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.10069,
+              0.33368,
+              0.90207,
+              0.61211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মিশরীয়রা ভূমি জরিপ ও প্রকৌশল কাজে এর বহুল ব্যবহার করত বলে ধারণা করা হয়।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.10069,
+              0.33368,
+              0.90207,
+              0.61211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমকোণী ত্রিভুজের বাহুগুলোর নামকরণ আমরা জানি, সমকোণী ত্রিভুজের বাহুগুলো অতিভূজ, ভূমি ও উন্নতি নামে অভিহিত হয়।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.10345,
+              0.89842,
+              0.89586,
+              0.95053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার সমকোণী ত্রিভুজের সুক্মকোণদ্বয়ের একটির সাপেক্ষে অবস্থানের প্রেক্ষিতেও বাহুগুলোর নামকরণ করা হয়।",
+            "pdf_page": 180,
+            "bbox_normalized": [
+              0.10276,
+              0.09105,
+              0.89724,
+              0.13737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জ্যামিতিক চিত্রের শীর্ষবিন্দু চিহিত করার জন্য বড় হাতের বর্ণ ও বাহু নির্দেশ করতে ছোট হাতের বর্ণ ব্যবহার করা হয়।",
+            "pdf_page": 180,
+            "bbox_normalized": [
+              0.10276,
+              0.48474,
+              0.9,
+              0.54895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ, অনুপাতসমূহের প্রত্যেকটি ae এই অনুপাতসমূহকে ত্রিকোণমিতিক অনুপাত বলে।",
+            "pdf_page": 182,
+            "bbox_normalized": [
+              0.10207,
+              0.49632,
+              0.82,
+              0.52105
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ত্রিকোণমিতিতে ত্রিভুজের বাহু ও কোণের মধ্যে সম্পর্ক বিষয়ে পাঠদান করা হয়।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.10069,
+              0.33368,
+              0.90207,
+              0.61211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মিশরীয়রা ভূমি জরিপ ও প্রকৌশল কাজে এর বহুল ব্যবহার করত বলে ধারণা করা হয়।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.10069,
+              0.33368,
+              0.90207,
+              0.61211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমকোণী ত্রিভুজের বাহুগুলোর নামকরণ আমরা জানি, সমকোণী ত্রিভুজের বাহুগুলো অতিভূজ, ভূমি ও উন্নতি নামে অভিহিত হয়।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.10345,
+              0.89842,
+              0.89586,
+              0.95053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার সমকোণী ত্রিভুজের সুক্মকোণদ্বয়ের একটির সাপেক্ষে অবস্থানের প্রেক্ষিতেও বাহুগুলোর নামকরণ করা হয়।",
+            "pdf_page": 180,
+            "bbox_normalized": [
+              0.10276,
+              0.09105,
+              0.89724,
+              0.13737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "মিশরীয়রা ভূমি জরিপ ও প্রকৌশল কাজে এর বহুল ব্যবহার করত বলে ধারণা করা হয়।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.10069,
+              0.33368,
+              0.90207,
+              0.61211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ, অনুপাতসমূহের প্রত্যেকটি ae এই অনুপাতসমূহকে ত্রিকোণমিতিক অনুপাত বলে।",
+            "pdf_page": 182,
+            "bbox_normalized": [
+              0.10207,
+              0.49632,
+              0.82,
+              0.52105
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "sin=লম্ব/অতিভুজ; cos=ভূমি/অতিভুজ।"
+      ],
+      "memory_cue": "sin=লম্ব/অতিভুজ; cos=ভূমি/অতিভুজ।",
+      "formula_ids": [
+        "trig_identity",
+        "tan_identity"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch09_concept02",
+      "chapter_id": "ssc_math_bn_2026_ch09",
+      "number": "9.2",
+      "title": "বিশেষ কোণের অনুপাত",
+      "pdf_page_start": 191,
+      "heading_line": 14,
+      "heading_bbox": [
+        0.09724,
+        0.41632,
+        0.60207,
+        0.45158
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 193,
+      "overview": "বিশেষ কোণের অনুপাত সমবাহু ও সমদ্বিবাহু ত্রিভুজ থেকে পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "৩০°-৬০°-৯০° ত্রিভুজে বাহু ১:√৩:২ এবং ৪৫°-৪৫°-৯০°-এ ১:১:√২। কোণের বিপরীত বাহু মিলিয়ে অনুপাত লেখো।",
+          "pdf_page": 191,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "৩০°-এর বিপরীতে অতিভুজের অর্ধেক।",
+          "pdf_page": 191,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch09_concept02_recall01",
+          "question": "sin৩০° ও cos৬০° কত?",
+          "answer": "দুটিই ১/২।",
+          "source_pdf_page": 191,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0191.webp",
+      "source_pdf_pages": [
+        191
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "৩০°-এর বিপরীতে অতিভুজের অর্ধেক।"
+      ],
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0191_01",
+        "ssc_math_bn_2026_eq_p0191_02",
+        "ssc_math_bn_2026_eq_p0192_01",
+        "ssc_math_bn_2026_eq_p0193_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "৪৫°-৪৫°-৯০° ত্রিভুজে বাহুর অনুপাত ১:১:√২। ৩০°-৬০°-৯০° ত্রিভুজে বিপরীত বাহুগুলোর অনুপাত ১:√৩:২।",
+            "pdf_page": 191,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "৩০°-এর বিপরীতে অতিভুজের অর্ধেক।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch09_concept03",
+      "chapter_id": "ssc_math_bn_2026_ch09",
+      "number": "9.3",
+      "title": "ত্রিকোণমিতিক অভেদাবলি",
+      "pdf_page_start": 184,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.09931,
+        0.09632,
+        0.30276,
+        0.11263
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 193,
+      "overview": "ত্রিকোণমিতিক অভেদ সব অনুমোদিত কোণে সত্য সম্পর্ক।",
+      "description_blocks": [
+        {
+          "text": "sin²θ+cos²θ=১ থেকে অন্য মৌলিক অভেদ পাওয়া যায়। ভাগ করার সময় হর অশূন্যের শর্ত রাখো।",
+          "pdf_page": 184,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "এক পাশ রূপান্তর করে অন্য পাশে পৌঁছাও।",
+          "pdf_page": 184,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch09_concept03_recall01",
+          "question": "১+tan²θ কী?",
+          "answer": "sec²θ, যেখানে cosθ≠০।",
+          "source_pdf_page": 184,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0184.webp",
+      "source_pdf_pages": [
+        184
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "এক পাশ রূপান্তর করে অন্য পাশে পৌঁছাও।"
+      ],
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0184_01",
+        "ssc_math_bn_2026_eq_p0184_02",
+        "ssc_math_bn_2026_eq_p0184_03",
+        "ssc_math_bn_2026_eq_p0185_01",
+        "ssc_math_bn_2026_eq_p0186_01",
+        "ssc_math_bn_2026_eq_p0186_02",
+        "ssc_math_bn_2026_eq_p0187_01",
+        "ssc_math_bn_2026_eq_p0187_02",
+        "ssc_math_bn_2026_eq_p0188_01",
+        "ssc_math_bn_2026_eq_p0189_01",
+        "ssc_math_bn_2026_eq_p0189_02",
+        "ssc_math_bn_2026_eq_p0190_01",
+        "ssc_math_bn_2026_eq_p0190_02",
+        "ssc_math_bn_2026_eq_p0190_03",
+        "ssc_math_bn_2026_eq_p0191_01",
+        "ssc_math_bn_2026_eq_p0191_02",
+        "ssc_math_bn_2026_eq_p0192_01",
+        "ssc_math_bn_2026_eq_p0193_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "sin²θ+cos²θ=১ থেকে cos²θ বা sin²θ দিয়ে ভাগ করে অন্যান্য মৌলিক অভেদ পাওয়া যায়। প্রমাণে সাধারণত এক পাশ রূপান্তর করে অন্য পাশে পৌঁছাও।",
+            "pdf_page": 184,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "এক পাশ রূপান্তর করে অন্য পাশে পৌঁছাও।",
+      "formula_ids": [
+        "trig_identity",
+        "tan_identity"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch09_concept04",
+      "chapter_id": "ssc_math_bn_2026_ch09",
+      "number": "9.4",
+      "title": "পূরক কোণের অনুপাত",
+      "pdf_page_start": 193,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10276,
+        0.09474,
+        0.39793,
+        0.11526
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 201,
+      "overview": "পূরক কোণের যোগ ৯০° এবং তাদের কিছু অনুপাত জোড়ায় সমান।",
+      "description_blocks": [
+        {
+          "text": "sinθ=cos(৯০°−θ) এবং cosθ=sin(৯০°−θ)। সমকোণী ত্রিভুজে দুই সূক্ষ্ম কোণ বিনিময়ে লম্ব-ভূমি বদলায়।",
+          "pdf_page": 193,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "sin ↔ cos; tan ↔ cot।",
+          "pdf_page": 193,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch09_concept04_recall01",
+          "question": "sin২০° কোন cos-এর সমান?",
+          "answer": "cos৭০°।",
+          "source_pdf_page": 193,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0193.webp",
+      "source_pdf_pages": [
+        193,
+        194,
+        195
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0193_01",
+        "ssc_math_bn_2026_eq_p0194_01",
+        "ssc_math_bn_2026_eq_p0194_02",
+        "ssc_math_bn_2026_eq_p0195_01",
+        "ssc_math_bn_2026_eq_p0196_01",
+        "ssc_math_bn_2026_eq_p0197_01",
+        "ssc_math_bn_2026_eq_p0198_01",
+        "ssc_math_bn_2026_eq_p0198_02",
+        "ssc_math_bn_2026_eq_p0198_03",
+        "ssc_math_bn_2026_eq_p0199_01",
+        "ssc_math_bn_2026_eq_p0199_02",
+        "ssc_math_bn_2026_eq_p0200_01",
+        "ssc_math_bn_2026_eq_p0201_01",
+        "ssc_math_bn_2026_eq_p0201_02",
+        "ssc_math_bn_2026_eq_p0201_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমরা জানি যে, দুইটি সুক্মকোণের পরিমাপের সমষ্টি 90” হলে, এদের একটিকে অপরটির পূরক কোণ বলা হয়।",
+            "pdf_page": 193,
+            "bbox_normalized": [
+              0.1,
+              0.13053,
+              0.89724,
+              0.17947
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ত্রিকোণমিতিতে আলোচনার সুবিধার্থে 0° কোণের অবতারণা করা হয় এবং প্রমিত অবস্থানে O° কোণের aay বাহু ও আদি বাহু একই রশ্মি ধরা হয়।",
+            "pdf_page": 194,
+            "bbox_normalized": [
+              0.10138,
+              0.56053,
+              0.89862,
+              0.63053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "O° কোণের জন্য সম্ভাব্য ক্ষেত্রে এ সম্পর্কপগুলো যাতে বজায় থাকে সে দিকে লক্ষ রেখে সংজ্ঞায়িত করা হয়।",
+            "pdf_page": 194,
+            "bbox_normalized": [
+              0.10207,
+              0.77632,
+              0.89793,
+              0.81895
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন O° এর খুব কাছে অবস্থিত হয়, OP প্রায় ON এর সাথে ০ N মিলে যায়।",
+            "pdf_page": 194,
+            "bbox_normalized": [
+              0.09931,
+              0.24,
+              0.81103,
+              0.28684
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন 6 কোণটি 0\" এর খুব নিকটে আসে PN রেখাংশের দৈর্ঘ্য শূন্যের কোঠায় নেমে আসে এবং এর মান প্রায় শূন্য।",
+            "pdf_page": 194,
+            "bbox_normalized": [
+              0.10207,
+              0.45,
+              0.89724,
+              0.50684
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লক্ষ করি: নির্ধারিত কয়েকটি কোণের জন্য ত্রিকোণমিতিক মানসমূহ মনে রাখার সহজ উপায়।",
+            "pdf_page": 195,
+            "bbox_normalized": [
+              0.09724,
+              0.81474,
+              0.83172,
+              0.84
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমরা জানি যে, দুইটি সুক্মকোণের পরিমাপের সমষ্টি 90” হলে, এদের একটিকে অপরটির পূরক কোণ বলা হয়।",
+            "pdf_page": 193,
+            "bbox_normalized": [
+              0.1,
+              0.13053,
+              0.89724,
+              0.17947
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ত্রিকোণমিতিতে আলোচনার সুবিধার্থে 0° কোণের অবতারণা করা হয় এবং প্রমিত অবস্থানে O° কোণের aay বাহু ও আদি বাহু একই রশ্মি ধরা হয়।",
+            "pdf_page": 194,
+            "bbox_normalized": [
+              0.10138,
+              0.56053,
+              0.89862,
+              0.63053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "O° কোণের জন্য সম্ভাব্য ক্ষেত্রে এ সম্পর্কপগুলো যাতে বজায় থাকে সে দিকে লক্ষ রেখে সংজ্ঞায়িত করা হয়।",
+            "pdf_page": 194,
+            "bbox_normalized": [
+              0.10207,
+              0.77632,
+              0.89793,
+              0.81895
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন O° এর খুব কাছে অবস্থিত হয়, OP প্রায় ON এর সাথে ০ N মিলে যায়।",
+            "pdf_page": 194,
+            "bbox_normalized": [
+              0.09931,
+              0.24,
+              0.81103,
+              0.28684
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "sin ↔ cos; tan ↔ cot।"
+      ],
+      "memory_cue": "sin ↔ cos; tan ↔ cot।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

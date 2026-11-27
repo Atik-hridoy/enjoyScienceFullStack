@@ -1,0 +1,2323 @@
+{
+  "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch06",
+  "number": "6",
+  "title": "পরিবেশ রসায়ন",
+  "pdf_page_start": 247,
+  "pdf_page_end": 304,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_chemistry_paper_2_bn",
+  "lessons": [
+    {
+      "number": "6.1",
+      "title": "মিঠা পানি ও পানির খরতা",
+      "printed_page": 238,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 248,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12765,
+        0.09994,
+        0.24423,
+        0.12746
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_1",
+      "pdf_page_end": 256,
+      "overview": "মিঠা পানির দ্রবীভূত লবণ ও খরতা ভিন্ন পরিমাপ।",
+      "description_blocks": [
+        {
+          "text": "Ca²⁺,Mg²⁺ খরতার প্রধান কারণ। temporary ও permanent hardness-এর অপসারণপদ্ধতি আলাদা।",
+          "pdf_page": 248,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "লবণমুক্ত, soft ও potable এক অর্থ নয়।",
+          "pdf_page": 248,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• মিঠা পানির উৎস উল্লেখ ও গুরুত্ব বিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 248
+        },
+        {
+          "text": "• পানির খরতা ও পানি খরতার প্রকারভেদ বর্ণনা করতে পারবেন।",
+          "pdf_page": 248
+        },
+        {
+          "text": "• পানির অম্লত্ব ও ক্ষারকত্ব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 248
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_1_recall01",
+          "question": "ফুটিয়ে সব খরতা দূর হয়?",
+          "answer": "না।",
+          "source_pdf_page": 248,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0248.webp",
+      "source_pdf_pages": [
+        248,
+        254,
+        255
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            252
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0248_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0249_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0251_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0252_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0253_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0255_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মিঠা পানির উৎস : মিঠা পানির একটি গুরুত্বপূর্ণ উৎস হলো বৃষ্টিপাত।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.11762,
+              0.63309,
+              0.88797,
+              0.8797
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মানুষের ব্যবহার্য মিঠা পানির উৎস হল ভূ-পূষ্ঠের পানি, ভূ-গর্ভের পানি • পৃথিবীতে মোট লবণাক্ত পানির পরিমাণ হলো মোট পানির 97.208%।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11804,
+              0.79694,
+              0.86961,
+              0.89636
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে পানিতে সামান্য পরিমাণ ভেজাল পদার্থ যেমন বিভিন্ন ধাতব আয়ন মিশ্রিত থাকে অথচ পান যোগ্য তাকে মিঠা পানি বলে।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11804,
+              0.79694,
+              0.86961,
+              0.89636
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে পানিতে ক্যালসিয়াম, ম্যাগনেশিয়াম, অ্যালুমিনিয়াম ও আয়রনের বাইকার্বনেট, ক্লোরাইড ও সালফেট লবণ দ্রবীভূত থাকে তাকে খর পানি বলে।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.11804,
+              0.09255,
+              0.86961,
+              0.23288
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পানির খরতা দুই প্রকার যেমন, অস্থায়ী খরতা ও স্থায়ী খরতা।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.11804,
+              0.09255,
+              0.86961,
+              0.23288
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অম্লীয় পানির pH এর মান 0 থেকে 6.9 ক্ষারীয় পানির pH এর মান 7.1 থেকে 14 এবং প্রশম পানির pH এর মান 7।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.11804,
+              0.09255,
+              0.86961,
+              0.23288
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মিঠা পানির উৎস : মিঠা পানির একটি গুরুত্বপূর্ণ উৎস হলো বৃষ্টিপাত।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.11762,
+              0.63309,
+              0.88797,
+              0.8797
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মানুষের ব্যবহার্য মিঠা পানির উৎস হল ভূ-পূষ্ঠের পানি, ভূ-গর্ভের পানি • পৃথিবীতে মোট লবণাক্ত পানির পরিমাণ হলো মোট পানির 97.208%।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11804,
+              0.79694,
+              0.86961,
+              0.89636
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে পানিতে সামান্য পরিমাণ ভেজাল পদার্থ যেমন বিভিন্ন ধাতব আয়ন মিশ্রিত থাকে অথচ পান যোগ্য তাকে মিঠা পানি বলে।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11804,
+              0.79694,
+              0.86961,
+              0.89636
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে পানিতে ক্যালসিয়াম, ম্যাগনেশিয়াম, অ্যালুমিনিয়াম ও আয়রনের বাইকার্বনেট, ক্লোরাইড ও সালফেট লবণ দ্রবীভূত থাকে তাকে খর পানি বলে।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.11804,
+              0.09255,
+              0.86961,
+              0.23288
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "মিঠা পানির উৎস : মিঠা পানির একটি গুরুত্বপূর্ণ উৎস হলো বৃষ্টিপাত।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.11762,
+              0.63309,
+              0.88797,
+              0.8797
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মানুষের ব্যবহার্য মিঠা পানির উৎস হল ভূ-পূষ্ঠের পানি, ভূ-গর্ভের পানি • পৃথিবীতে মোট লবণাক্ত পানির পরিমাণ হলো মোট পানির 97.208%।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11804,
+              0.79694,
+              0.86961,
+              0.89636
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে পানিতে সামান্য পরিমাণ ভেজাল পদার্থ যেমন বিভিন্ন ধাতব আয়ন মিশ্রিত থাকে অথচ পান যোগ্য তাকে মিঠা পানি বলে।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11804,
+              0.79694,
+              0.86961,
+              0.89636
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে পানিতে ক্যালসিয়াম, ম্যাগনেশিয়াম, অ্যালুমিনিয়াম ও আয়রনের বাইকার্বনেট, ক্লোরাইড ও সালফেট লবণ দ্রবীভূত থাকে তাকে খর পানি বলে।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.11804,
+              0.09255,
+              0.86961,
+              0.23288
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "লবণমুক্ত, soft ও potable এক অর্থ নয়।"
+      ],
+      "memory_cue": "লবণমুক্ত, soft ও potable এক অর্থ নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.2",
+      "title": "পানির বিশুদ্ধতার মানদন্ড",
+      "printed_page": 246,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 256,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12667,
+        0.09994,
+        0.24506,
+        0.12746
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_2",
+      "pdf_page_end": 265,
+      "overview": "পানির মান বিভিন্ন ভৌত, রাসায়নিক ও জীবাণুগত সূচক দিয়ে বিচার করা হয়।",
+      "description_blocks": [
+        {
+          "text": "pH, দ্রবীভূত অক্সিজেন ও দূষকের মাত্রা ভিন্ন তথ্য দেয়। নির্দিষ্ট ব্যবহারের মানদণ্ড অনুসরণ করতে হয়।",
+          "pdf_page": 256,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "একটি সূচক দিয়ে সব মান নিশ্চিত নয়।",
+          "pdf_page": 256,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "সারফেস ওয়াটারের বিশুদ্ধতার মানদন্ড (DO, BOD, COD, TDS) বর্ণনা করতে পারবেন।",
+          "pdf_page": 256
+        },
+        {
+          "text": "রাসায়নিক অক্সিজেনের চাহিদা (COD) এবং প্রাণ রাসায়নিক অক্সিজেন চাহিদা (BOD) এর মধ্যে পার্থক্য নির্ণয় করতে পারবেন।",
+          "pdf_page": 256
+        },
+        {
+          "text": "TDS পরিমাপের প্রয়োজনীয়তা এবং TDS কমানোর উপায় বর্ণনা করতে পারবেন।",
+          "pdf_page": 256
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_2_recall01",
+          "question": "স্বচ্ছতা কি পানযোগ্যতার পূর্ণ প্রমাণ?",
+          "answer": "না।",
+          "source_pdf_page": 256,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0256.webp",
+      "source_pdf_pages": [
+        256,
+        264
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0257_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0259_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0259_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0260_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পানির সাথে অক্সিজেনের মিশ্রিত হওয়ার প্রক্রিয়াকে এয়ারেশন (aeration) বলে।",
+            "pdf_page": 256,
+            "bbox_normalized": [
+              0.11765,
+              0.74518,
+              0.88804,
+              0.88636
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন নির্দিষ্ট আয়তনের পানিতে বিভিন্ন খনিজ পদার্থ, লবণ, অথবা ধাতব আয়নের মোট দ্রবীভূত পরিমাণকে পানির মোট দ্রবীভূত কঠিন বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12823,
+              0.13891,
+              0.87588,
+              0.35136
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে অক্সিজেন পানিতে দ্রবীভূত অবস্থায় থাকে তাকে দ্রবীভূত অক্সিজেন বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12823,
+              0.13891,
+              0.87588,
+              0.35136
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পানিতে উপস্থিত অনুজীব কর্তৃক জৈব ও অজৈব পদার্থকে বিয়োজিত করতে প্রয়োজনীয় দ্রবীভূত অক্সিজেনের পরিমাণকে প্রাণ রাসায়নিক অক্সিজেন চাহিদা বা BOD বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12823,
+              0.13891,
+              0.87588,
+              0.35136
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পানিতে উপস্থিত বিয়োজন যোগ্য ও বিয়োজন অযোগ্য দূষক পদার্থসমূহকে জারণের জন্য প্রয়োজনীয় মোট অক্সিজেনের চাহিদাকে রাসায়নিক অক্সিজেন চাহিদা বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12823,
+              0.13891,
+              0.87588,
+              0.35136
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পানিতে দ্রবীভূত অক্সিজেনের পরিমাণ তাপমাত্রা ও চাপের উপর নির্ভরশীল।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12823,
+              0.13891,
+              0.87588,
+              0.35136
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পানির সাথে অক্সিজেনের মিশ্রিত হওয়ার প্রক্রিয়াকে এয়ারেশন (aeration) বলে।",
+            "pdf_page": 256,
+            "bbox_normalized": [
+              0.11765,
+              0.74518,
+              0.88804,
+              0.88636
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন নির্দিষ্ট আয়তনের পানিতে বিভিন্ন খনিজ পদার্থ, লবণ, অথবা ধাতব আয়নের মোট দ্রবীভূত পরিমাণকে পানির মোট দ্রবীভূত কঠিন বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12823,
+              0.13891,
+              0.87588,
+              0.35136
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে অক্সিজেন পানিতে দ্রবীভূত অবস্থায় থাকে তাকে দ্রবীভূত অক্সিজেন বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12823,
+              0.13891,
+              0.87588,
+              0.35136
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পানিতে উপস্থিত অনুজীব কর্তৃক জৈব ও অজৈব পদার্থকে বিয়োজিত করতে প্রয়োজনীয় দ্রবীভূত অক্সিজেনের পরিমাণকে প্রাণ রাসায়নিক অক্সিজেন চাহিদা বা BOD বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12823,
+              0.13891,
+              0.87588,
+              0.35136
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পানির সাথে অক্সিজেনের মিশ্রিত হওয়ার প্রক্রিয়াকে এয়ারেশন (aeration) বলে।",
+            "pdf_page": 256,
+            "bbox_normalized": [
+              0.11765,
+              0.74518,
+              0.88804,
+              0.88636
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন নির্দিষ্ট আয়তনের পানিতে বিভিন্ন খনিজ পদার্থ, লবণ, অথবা ধাতব আয়নের মোট দ্রবীভূত পরিমাণকে পানির মোট দ্রবীভূত কঠিন বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12823,
+              0.13891,
+              0.87588,
+              0.35136
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে অক্সিজেন পানিতে দ্রবীভূত অবস্থায় থাকে তাকে দ্রবীভূত অক্সিজেন বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12823,
+              0.13891,
+              0.87588,
+              0.35136
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পানিতে উপস্থিত অনুজীব কর্তৃক জৈব ও অজৈব পদার্থকে বিয়োজিত করতে প্রয়োজনীয় দ্রবীভূত অক্সিজেনের পরিমাণকে প্রাণ রাসায়নিক অক্সিজেন চাহিদা বা BOD বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12823,
+              0.13891,
+              0.87588,
+              0.35136
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পানিতে উপস্থিত বিয়োজন যোগ্য ও বিয়োজন অযোগ্য দূষক পদার্থসমূহকে জারণের জন্য প্রয়োজনীয় মোট অক্সিজেনের চাহিদাকে রাসায়নিক অক্সিজেন চাহিদা বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12823,
+              0.13891,
+              0.87588,
+              0.35136
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একটি সূচক দিয়ে সব মান নিশ্চিত নয়।"
+      ],
+      "memory_cue": "একটি সূচক দিয়ে সব মান নিশ্চিত নয়।",
+      "formula_ids": [
+        "ph"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.3",
+      "title": "পানি দূষণ",
+      "printed_page": 255,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 265,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12627,
+        0.09844,
+        0.25971,
+        0.12908
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_3",
+      "pdf_page_end": 272,
+      "overview": "পানি দূষণে অনাকাঙ্ক্ষিত পদার্থ বা জীব পানির কাজ ও পরিবেশ বদলায়।",
+      "description_blocks": [
+        {
+          "text": "জৈব বর্জ্যে oxygen demand বাড়তে পারে; কিছু metal বা toxin অন্য ধরনের প্রভাব ফেলে। উৎস ও দূষকভেদে শোধনপদ্ধতি ভিন্ন।",
+          "pdf_page": 265,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দূষকের ধরন অনুযায়ী নিয়ন্ত্রণ।",
+          "pdf_page": 265,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• শিল্প বর্জ্য ও পানি দূষণ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 265
+        },
+        {
+          "text": "• কোনো এলাকার পানি বিশ্লেষণ করে প্রতিকার বর্ণনা করতে পারবেন।",
+          "pdf_page": 265
+        },
+        {
+          "text": "• পানির প্রাকৃতিক দূষণ, আর্সেনিক দূষণ ও এর প্রভাব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 265
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_3_recall01",
+          "question": "BOD বৃদ্ধি সাধারণত কী নির্দেশ করে?",
+          "answer": "জৈব অবক্ষয়ে অক্সিজেনের চাহিদা বেশি।",
+          "source_pdf_page": 265,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0265.webp",
+      "source_pdf_pages": [
+        265,
+        270
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0270_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0270_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0272_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পানির যেকোন ভৌত বা রাসায়নিক পরিবর্তনের ফলে যখন এটি জীবনের উপর ক্ষতিকর প্রভাব সৃষ্টি করে তখন তাকে পানি দূষণ বলে।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.11804,
+              0.61391,
+              0.86962,
+              0.81667
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিশ্ব স্বাস্থ্য সংস্থা (WHO) এর দিক নির্দেশনা অনুযায়ী পানিতে আর্সেনিকের নিরাপদ মাত্রা mg/L, 0.1 গবেষণায় দেখা যায় মানব দেহে আর্সেনিকের সর্বোচ্চ সহনসীমা ppm) (40 • পানির মাধ্যমে আর্সেনিক সংক্রমণ দ্বারা মানুষ তথা জীব পরিবেশের ক্ষতিকর পরিবর্তনকে \"আর্সেনিক দূষণ\" বলা হয়।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.11804,
+              0.61391,
+              0.86962,
+              0.81667
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ মান mg/L 6 4 − হওয়া প্রয়োজন, DO মানের হ্রাসের ফলে জলজ প্রাণি ও জলজ উদ্ভিদের জীবন বিপন্ন হয় এবং পানি পানীর জল হিসাবে ব্যবহারের অনুপযোগী হয়।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.11764,
+              0.18815,
+              0.88804,
+              0.38591
+            ],
+            "score": 13,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পানিতে অনুজীবসমূহের বংশবৃদ্ধির উপযুক্ত অনুকূল মাধ্যম সৃষ্টি হয়।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.11764,
+              0.18815,
+              0.88804,
+              0.38591
+            ],
+            "score": 13,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আর্সেনিক সংক্রমণে মানুষ ও পরিবেশের অনাকাঙ্খিত পরিবর্তনকে আর্সেনিক দূষণ বলে।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.11804,
+              0.61391,
+              0.86962,
+              0.81667
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শিল্পক্ষেত্রে জৈব ও অজৈব দ্রাবক রঞ্জক পদার্থ বাবহার করা হয়।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.11804,
+              0.61391,
+              0.86962,
+              0.81667
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পানির যেকোন ভৌত বা রাসায়নিক পরিবর্তনের ফলে যখন এটি জীবনের উপর ক্ষতিকর প্রভাব সৃষ্টি করে তখন তাকে পানি দূষণ বলে।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.11804,
+              0.61391,
+              0.86962,
+              0.81667
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিশ্ব স্বাস্থ্য সংস্থা (WHO) এর দিক নির্দেশনা অনুযায়ী পানিতে আর্সেনিকের নিরাপদ মাত্রা mg/L, 0.1 গবেষণায় দেখা যায় মানব দেহে আর্সেনিকের সর্বোচ্চ সহনসীমা ppm) (40 • পানির মাধ্যমে আর্সেনিক সংক্রমণ দ্বারা মানুষ তথা জীব পরিবেশের ক্ষতিকর পরিবর্তনকে \"আর্সেনিক দূষণ\" বলা হয়।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.11804,
+              0.61391,
+              0.86962,
+              0.81667
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ মান mg/L 6 4 − হওয়া প্রয়োজন, DO মানের হ্রাসের ফলে জলজ প্রাণি ও জলজ উদ্ভিদের জীবন বিপন্ন হয় এবং পানি পানীর জল হিসাবে ব্যবহারের অনুপযোগী হয়।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.11764,
+              0.18815,
+              0.88804,
+              0.38591
+            ],
+            "score": 13,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পানিতে অনুজীবসমূহের বংশবৃদ্ধির উপযুক্ত অনুকূল মাধ্যম সৃষ্টি হয়।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.11764,
+              0.18815,
+              0.88804,
+              0.38591
+            ],
+            "score": 13,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পানির যেকোন ভৌত বা রাসায়নিক পরিবর্তনের ফলে যখন এটি জীবনের উপর ক্ষতিকর প্রভাব সৃষ্টি করে তখন তাকে পানি দূষণ বলে।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.11804,
+              0.61391,
+              0.86962,
+              0.81667
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আর্সেনিক সংক্রমণে মানুষ ও পরিবেশের অনাকাঙ্খিত পরিবর্তনকে আর্সেনিক দূষণ বলে।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.11804,
+              0.61391,
+              0.86962,
+              0.81667
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "দূষকের ধরন অনুযায়ী নিয়ন্ত্রণ।"
+      ],
+      "memory_cue": "দূষকের ধরন অনুযায়ী নিয়ন্ত্রণ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.4",
+      "title": "অ্যাসিড ও ক্ষার",
+      "printed_page": 262,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 272,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.13078,
+        0.10147,
+        0.26783,
+        0.13211
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_4",
+      "pdf_page_end": 279,
+      "overview": "Arrhenius, Brønsted ও Lewis মডেল acid-base ধারণা ভিন্ন পরিসরে প্রকাশ করে।",
+      "description_blocks": [
+        {
+          "text": "প্রোটন দাতা-গ্রহীতার মডেল এবং electron-pair acceptor-donor মডেল আলাদা। সংজ্ঞা ব্যবহার করলে কোন মডেল তা বলো।",
+          "pdf_page": 272,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "Lewis acid জোড় গ্রহণ করে।",
+          "pdf_page": 272,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অ্যাসিড ক্ষার সংক্রান্ত আরহেনিয়াস তত্ত্ব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 272
+        },
+        {
+          "text": "• ব্রনস্টেড-লাউরী তত্ত্ব ব্যাখ্যা ও অনুবন্ধী অ্যাসিড ক্ষারক শনাক্তকরণকরতে পারবেন।",
+          "pdf_page": 272
+        },
+        {
+          "text": "• সমীকরনের সাহায্যে এসিড ও ক্ষারকের মধ্যে সম্পর্ক ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 272
+        },
+        {
+          "text": "• অ্যাসিড ক্ষার সম্পর্কিত লুইস তত্ত্ব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 272
+        },
+        {
+          "text": "অ্যাসিড ক্ষারকের ধর্মকে ব্যাখ্যা করতে পারে না।",
+          "pdf_page": 272
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_4_recall01",
+          "question": "NH₃ Lewis base কেন?",
+          "answer": "lone pair দান করতে পারে।",
+          "source_pdf_page": 272,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0272.webp",
+      "source_pdf_pages": [
+        272,
+        277
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0272_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0273_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0273_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0273_03",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0274_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0274_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0275_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0275_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0275_03",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0276_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0276_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0278_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0278_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোন অ্যাসিড হতে একটি প্রোটন অপসারণের পর যা পাওয়া যায় তাকে ঐ এসিডের অনুবন্ধী ক্ষারক বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোন ক্ষারকের সাথে একটি প্রোটন সংযোগের ফলে যা পাওয়া যায় তাকে ঐ ক্ষারকের অনুবন্ধী অ্যাসিড বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে সকল হাইড্রোক্সি যৌগ জলীয় দ্রবণে বিয়োজিত হয়ে হাইড্রক্সিল আয়ন (OH?) প্রদান করে তাদেরকে ক্ষারক বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ক্ষারক হলো এমন একটি যৌগ বা আয়ন যা অম্ল হতে প্রোটন গ্রহণ করতে পারে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে সকল যৌগ বা আয়ন অন্য কোন যৌগ বা আয়ন থেকে একজোড়া মুক্ত ইলেকট্রন গ্রহণ করে সন্নিবেশ সমযোজী বন্ধন গঠন করে তাদের লুইস অ্যাসিড বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে সকল যৌগ বা আয়ন অন্য কোন যৌগ বা আয়ন কে একজোড়া মুক্ত ইলেকট্রন প্রদান করে সন্নিবেশ সমযোজী বন্ধন গঠন করে তাদেরকে লুইস ক্ষার বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোন অ্যাসিড হতে একটি প্রোটন অপসারণের পর যা পাওয়া যায় তাকে ঐ এসিডের অনুবন্ধী ক্ষারক বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোন ক্ষারকের সাথে একটি প্রোটন সংযোগের ফলে যা পাওয়া যায় তাকে ঐ ক্ষারকের অনুবন্ধী অ্যাসিড বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে সকল হাইড্রোক্সি যৌগ জলীয় দ্রবণে বিয়োজিত হয়ে হাইড্রক্সিল আয়ন (OH?) প্রদান করে তাদেরকে ক্ষারক বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ক্ষারক হলো এমন একটি যৌগ বা আয়ন যা অম্ল হতে প্রোটন গ্রহণ করতে পারে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোন অ্যাসিড হতে একটি প্রোটন অপসারণের পর যা পাওয়া যায় তাকে ঐ এসিডের অনুবন্ধী ক্ষারক বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোন ক্ষারকের সাথে একটি প্রোটন সংযোগের ফলে যা পাওয়া যায় তাকে ঐ ক্ষারকের অনুবন্ধী অ্যাসিড বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে সকল হাইড্রোক্সি যৌগ জলীয় দ্রবণে বিয়োজিত হয়ে হাইড্রক্সিল আয়ন (OH?) প্রদান করে তাদেরকে ক্ষারক বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ক্ষারক হলো এমন একটি যৌগ বা আয়ন যা অম্ল হতে প্রোটন গ্রহণ করতে পারে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে সকল যৌগ বা আয়ন অন্য কোন যৌগ বা আয়ন থেকে একজোড়া মুক্ত ইলেকট্রন গ্রহণ করে সন্নিবেশ সমযোজী বন্ধন গঠন করে তাদের লুইস অ্যাসিড বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে সকল যৌগ বা আয়ন অন্য কোন যৌগ বা আয়ন কে একজোড়া মুক্ত ইলেকট্রন প্রদান করে সন্নিবেশ সমযোজী বন্ধন গঠন করে তাদেরকে লুইস ক্ষার বলে।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.11804,
+              0.38936,
+              0.86963,
+              0.79437
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "Lewis acid জোড় গ্রহণ করে।"
+      ],
+      "memory_cue": "Lewis acid জোড় গ্রহণ করে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.5",
+      "title": "বায়ু দূষণ",
+      "printed_page": 269,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 279,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12588,
+        0.1107,
+        0.24525,
+        0.13822
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_5",
+      "pdf_page_end": 287,
+      "overview": "বায়ুদূষকে গ্যাস ও কণা উভয়ই গুরুত্বপূর্ণ হতে পারে।",
+      "description_blocks": [
+        {
+          "text": "উৎস থেকে সরাসরি primary pollutant এবং পরিবেশে বিক্রিয়ায় secondary pollutant তৈরি হয়। গন্ধ বা দৃশ্যমানতা ক্ষতির পূর্ণ মাপকাঠি নয়।",
+          "pdf_page": 279,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "উৎস → পরিবহন → রূপান্তর → প্রভাব।",
+          "pdf_page": 279,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• শিল্প নিঃসরিত বায়ুদূষকসমূহ বর্ণনা করতে পারবেন।",
+          "pdf_page": 279
+        },
+        {
+          "text": "• কোন এলাকার বায়ুমন্ডলে গ্রিনহাউজ গ্যাসের উপস্থিতি ও গ্রিন হাউজ প্রভাব বিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 279
+        },
+        {
+          "text": "• CFC ব্যবহার ও ওজোন স্তর ক্ষয় ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 279
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_5_recall01",
+          "question": "ozone কি সব স্তরে একই ভূমিকা রাখে?",
+          "answer": "না; stratosphere ও ভূমিসংলগ্ন অবস্থায় ভূমিকা ভিন্ন।",
+          "source_pdf_page": 279,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0279.webp",
+      "source_pdf_pages": [
+        279,
+        280,
+        285
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0281_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0283_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0283_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0283_03",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0284_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0285_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কারিকুলাম অনুযায়ী এখানে শুধু শিল্পবর্জ্য নিয়ে আলোচনা করা হলো: যে সব শিল্প হতে দূষক পদার্থ বায়ুতে মিশে যায়: ১।",
+            "pdf_page": 280,
+            "bbox_normalized": [
+              0.11764,
+              0.09088,
+              0.88803,
+              0.22197
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বায়ু মন্ডলে উপস্থিত যে সব গ্যাসীয় পদার্থের আবরন পৃথিবীকে আচ্ছাদনরূপে ঢেকে রেখে পৃথিবী পৃষ্ঠ হতে বিকিরিত তাপকে মাহশূন্যে ফিরে যেতে বাধা দেয় এবং ভূ-পৃষ্ঠ ও তৎসংলগ্ন বায়ুমন্ডলকে উত্তপ্ত রাখে তাদেরকে গ্রীন হাউস গ্যাস বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11804,
+              0.34006,
+              0.86961,
+              0.39833
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোনো পদার্থ পরিবেশে তার স্বাভাবিক প্রাকৃতিক প্রাচুর্য অপেক্ষা অধিক পরিমাণে উপস্থিত থেকে মানুষ্যজাতি অথবা অন্যান্য জীবের স্বাভাবিক জীবন যাত্রার উপর বিরূপ প্রতিক্রিয়ার সৃষ্টি করলে ঐ পদার্থটিকে দূষক বলা হয়।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11804,
+              0.22506,
+              0.86961,
+              0.26394
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শীত প্রধান দেশে শীত কালে ফুল, ফল ও শাকসবজি উৎপাদনের উদ্দেশ্যে তাপ ও আর্দ্রতা নিয়ন্ত্রিত কাঁচের ঘর তৈরি করা হয় একে গ্রীন হাউজ বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11804,
+              0.29536,
+              0.86961,
+              0.33424
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দূষক দুই প্রকার: প্রাথমিক (প্রাইমারী) ও গৌন (সেকেন্ডারী) দূষক।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11804,
+              0.26991,
+              0.58431,
+              0.28955
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গ্রিন হাউজ প্রভাবের ফলে বিশ্বে দুই ধরণের প্রতিক্রিয়া দেখা যায়।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1147,
+              0.45385,
+              0.8696,
+              0.51439
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কারিকুলাম অনুযায়ী এখানে শুধু শিল্পবর্জ্য নিয়ে আলোচনা করা হলো: যে সব শিল্প হতে দূষক পদার্থ বায়ুতে মিশে যায়: ১।",
+            "pdf_page": 280,
+            "bbox_normalized": [
+              0.11764,
+              0.09088,
+              0.88803,
+              0.22197
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বায়ু মন্ডলে উপস্থিত যে সব গ্যাসীয় পদার্থের আবরন পৃথিবীকে আচ্ছাদনরূপে ঢেকে রেখে পৃথিবী পৃষ্ঠ হতে বিকিরিত তাপকে মাহশূন্যে ফিরে যেতে বাধা দেয় এবং ভূ-পৃষ্ঠ ও তৎসংলগ্ন বায়ুমন্ডলকে উত্তপ্ত রাখে তাদেরকে গ্রীন হাউস গ্যাস বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11804,
+              0.34006,
+              0.86961,
+              0.39833
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোনো পদার্থ পরিবেশে তার স্বাভাবিক প্রাকৃতিক প্রাচুর্য অপেক্ষা অধিক পরিমাণে উপস্থিত থেকে মানুষ্যজাতি অথবা অন্যান্য জীবের স্বাভাবিক জীবন যাত্রার উপর বিরূপ প্রতিক্রিয়ার সৃষ্টি করলে ঐ পদার্থটিকে দূষক বলা হয়।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11804,
+              0.22506,
+              0.86961,
+              0.26394
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শীত প্রধান দেশে শীত কালে ফুল, ফল ও শাকসবজি উৎপাদনের উদ্দেশ্যে তাপ ও আর্দ্রতা নিয়ন্ত্রিত কাঁচের ঘর তৈরি করা হয় একে গ্রীন হাউজ বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11804,
+              0.29536,
+              0.86961,
+              0.33424
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কারিকুলাম অনুযায়ী এখানে শুধু শিল্পবর্জ্য নিয়ে আলোচনা করা হলো: যে সব শিল্প হতে দূষক পদার্থ বায়ুতে মিশে যায়: ১।",
+            "pdf_page": 280,
+            "bbox_normalized": [
+              0.11764,
+              0.09088,
+              0.88803,
+              0.22197
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বায়ু মন্ডলে উপস্থিত যে সব গ্যাসীয় পদার্থের আবরন পৃথিবীকে আচ্ছাদনরূপে ঢেকে রেখে পৃথিবী পৃষ্ঠ হতে বিকিরিত তাপকে মাহশূন্যে ফিরে যেতে বাধা দেয় এবং ভূ-পৃষ্ঠ ও তৎসংলগ্ন বায়ুমন্ডলকে উত্তপ্ত রাখে তাদেরকে গ্রীন হাউস গ্যাস বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11804,
+              0.34006,
+              0.86961,
+              0.39833
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শীত প্রধান দেশে শীত কালে ফুল, ফল ও শাকসবজি উৎপাদনের উদ্দেশ্যে তাপ ও আর্দ্রতা নিয়ন্ত্রিত কাঁচের ঘর তৈরি করা হয় একে গ্রীন হাউজ বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11804,
+              0.29536,
+              0.86961,
+              0.33424
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "উৎস → পরিবহন → রূপান্তর → প্রভাব।"
+      ],
+      "memory_cue": "উৎস → পরিবহন → রূপান্তর → প্রভাব।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.6",
+      "title": "অ্যাসিড বৃষ্টি",
+      "printed_page": 277,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 287,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12667,
+        0.09994,
+        0.24528,
+        0.12746
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_6",
+      "pdf_page_end": 291,
+      "overview": "SO₂ ও NOₓ-এর রূপান্তরে acidic deposition হতে পারে।",
+      "description_blocks": [
+        {
+          "text": "স্বাভাবিক বৃষ্টির সামান্য অম্লতা এবং দূষণজনিত acid rain আলাদা। ভবন, জলাশয় ও মাটিতে প্রভাব পড়তে পারে।",
+          "pdf_page": 287,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রধান precursor শনাক্ত করো।",
+          "pdf_page": 287,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অ্যাসিড বৃষ্টির কারণ শনাক্ত করতে এবং প্রতিকার ব্যাখ্যা করতে পারবে।",
+          "pdf_page": 287
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_6_recall01",
+          "question": "acid rain-এ কোন দুটি acid গুরুত্বপূর্ণ?",
+          "answer": "sulfuric ও nitric acid।",
+          "source_pdf_page": 287,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0287.webp",
+      "source_pdf_pages": [
+        287,
+        289
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            291
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0289_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অ্যাসিড বৃষ্টির ক্ষেত্রে pH এর মান 7 এর চেয়ে কম সাধারণত: 5.5 থেকে 3.5 এর মধ্যে হয়।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.1147,
+              0.69461,
+              0.86962,
+              0.90591
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অ্যাসিড বৃষ্টির কারণে বিভিন্ন ঐতিহাসিক স্থাপনা, মারবেল পাথর নির্মিত বিল্ডিং, স্মৃতিসৌধ, ভাস্কর্য, ধাতব সেতু প্রভৃতি ব্যাপকভাবে ক্ষতিগ্রস্থ হয়।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.1147,
+              0.69461,
+              0.86962,
+              0.90591
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শিক্ষার্থীর কাজ কোন এলাকায় অ্যাসিড বৃষ্টির সম্ভাবনা বিশ্লেষণ।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.18039,
+              0.34679,
+              0.87882,
+              0.38892
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বায়ুতে NO2, SO2 ও 4 2SO H বাষ্প প্রভূতি বায়ুর জলীয় বাষ্পের জলীয় বাষ্পের সাথে বিক্রিয়ায় অ্যাসিড বৃষ্টি সৃষ্টি করে।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.1147,
+              0.69461,
+              0.86962,
+              0.90591
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অ্যাসিড বৃষ্টির কারণে মাটির pH কমে যায় এবং পানির pH হ্রাস পায়।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.1147,
+              0.69461,
+              0.86962,
+              0.90591
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অ্যাসিড বৃষ্টির কারণে বিভিন্ন ধাতব পদার্থ পানিতে মিশে যায় এবং এগুলো পানির মাধ্যমে শরীরে প্রবেশ করে মানুষের স্বাস্থ্য হানি ঘটায়।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.1147,
+              0.69461,
+              0.86962,
+              0.90591
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অ্যাসিড বৃষ্টির ক্ষেত্রে pH এর মান 7 এর চেয়ে কম সাধারণত: 5.5 থেকে 3.5 এর মধ্যে হয়।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.1147,
+              0.69461,
+              0.86962,
+              0.90591
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অ্যাসিড বৃষ্টির কারণে বিভিন্ন ঐতিহাসিক স্থাপনা, মারবেল পাথর নির্মিত বিল্ডিং, স্মৃতিসৌধ, ভাস্কর্য, ধাতব সেতু প্রভৃতি ব্যাপকভাবে ক্ষতিগ্রস্থ হয়।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.1147,
+              0.69461,
+              0.86962,
+              0.90591
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শিক্ষার্থীর কাজ কোন এলাকায় অ্যাসিড বৃষ্টির সম্ভাবনা বিশ্লেষণ।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.18039,
+              0.34679,
+              0.87882,
+              0.38892
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বায়ুতে NO2, SO2 ও 4 2SO H বাষ্প প্রভূতি বায়ুর জলীয় বাষ্পের জলীয় বাষ্পের সাথে বিক্রিয়ায় অ্যাসিড বৃষ্টি সৃষ্টি করে।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.1147,
+              0.69461,
+              0.86962,
+              0.90591
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রধান precursor শনাক্ত করো।"
+      ],
+      "memory_cue": "প্রধান precursor শনাক্ত করো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.7",
+      "title": "খাদ্যশৃঙ্খল",
+      "printed_page": 281,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 291,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12608,
+        0.09994,
+        0.24557,
+        0.12746
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_7",
+      "pdf_page_end": 297,
+      "overview": "খাদ্যশৃঙ্খলে শক্তি ও পদার্থ জীব থেকে জীবে যায়।",
+      "description_blocks": [
+        {
+          "text": "কিছু স্থায়ী ও bioaccumulative দূষকের concentration উচ্চ পুষ্টিস্তরে বাড়তে পারে। সব দূষক একইভাবে biomagnify করে না।",
+          "pdf_page": 291,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শক্তির ক্ষয় ও দূষকের ঘনীভবন আলাদা প্রবণতা।",
+          "pdf_page": 291,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• খাদ্য শৃঙ্খলে ভারী ধাতু যুক্ত হওয়ার কারণ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 291
+        },
+        {
+          "text": "• খাদ্য শৃঙ্খলে As, Cr, Pb ও Cd যুক্ত হওয়ার প্রভাব বিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 291
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_7_recall01",
+          "question": "biomagnification কোথায় দেখা যায়?",
+          "answer": "উপযুক্ত স্থায়ী দূষকে উচ্চ পুষ্টিস্তরে concentration বৃদ্ধিতে।",
+          "source_pdf_page": 291,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0291.webp",
+      "source_pdf_pages": [
+        291,
+        295
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            291
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0292_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0295_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "খাদ্যকে মাধ্যম ধরে তার উৎস ও ব্যবহারকারীদের মধ্যে পারস্পরিক সম্পর্কের যে শৃংখল রচনা করা যায় সেটাই হলো খাদ্য শৃংখল।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11803,
+              0.46648,
+              0.86961,
+              0.86954
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "খাদ্য শৃংখলে আর্সেনিকের প্রবেশের মূল উৎস হচ্ছে মাটি ও পানি।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11803,
+              0.46648,
+              0.86961,
+              0.86954
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বস্তুত আর্সেনিক শ্বাস-প্রশ্বাস (বায়ু) ও দৈনন্দিন খাবারের সংগে মানুষের শরীরে প্রবেশ করে এবং আর্সেনিকের বিষক্রিয়ায় আক্রান্ত হয়।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11803,
+              0.46648,
+              0.86961,
+              0.86954
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "রক্তে Cd এর মাত্রা ppb 10 এর নিচে থাকলে তা স্বাভাবিক বলে গন্য করা হয়।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11803,
+              0.46648,
+              0.86961,
+              0.86954
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দীর্ঘদিন স্বল্প মাত্রার আর্সেনিক গ্রহণ করলে স্বাস্থ্যের মারাত্মক ক্ষতি হয়।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11803,
+              0.46648,
+              0.86961,
+              0.86954
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "লেডের প্রধান জীব রাসায়নিক প্রভাব হলো রক্তে এটি হিমোগ্লোবিন সংশ্লেষণে বাধা প্রদান করে।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11803,
+              0.46648,
+              0.86961,
+              0.86954
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "খাদ্যকে মাধ্যম ধরে তার উৎস ও ব্যবহারকারীদের মধ্যে পারস্পরিক সম্পর্কের যে শৃংখল রচনা করা যায় সেটাই হলো খাদ্য শৃংখল।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11803,
+              0.46648,
+              0.86961,
+              0.86954
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "খাদ্য শৃংখলে আর্সেনিকের প্রবেশের মূল উৎস হচ্ছে মাটি ও পানি।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11803,
+              0.46648,
+              0.86961,
+              0.86954
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বস্তুত আর্সেনিক শ্বাস-প্রশ্বাস (বায়ু) ও দৈনন্দিন খাবারের সংগে মানুষের শরীরে প্রবেশ করে এবং আর্সেনিকের বিষক্রিয়ায় আক্রান্ত হয়।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11803,
+              0.46648,
+              0.86961,
+              0.86954
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "রক্তে Cd এর মাত্রা ppb 10 এর নিচে থাকলে তা স্বাভাবিক বলে গন্য করা হয়।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11803,
+              0.46648,
+              0.86961,
+              0.86954
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "খাদ্যকে মাধ্যম ধরে তার উৎস ও ব্যবহারকারীদের মধ্যে পারস্পরিক সম্পর্কের যে শৃংখল রচনা করা যায় সেটাই হলো খাদ্য শৃংখল।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11803,
+              0.46648,
+              0.86961,
+              0.86954
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "খাদ্য শৃংখলে আর্সেনিকের প্রবেশের মূল উৎস হচ্ছে মাটি ও পানি।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11803,
+              0.46648,
+              0.86961,
+              0.86954
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "রক্তে Cd এর মাত্রা ppb 10 এর নিচে থাকলে তা স্বাভাবিক বলে গন্য করা হয়।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11803,
+              0.46648,
+              0.86961,
+              0.86954
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "লেডের প্রধান জীব রাসায়নিক প্রভাব হলো রক্তে এটি হিমোগ্লোবিন সংশ্লেষণে বাধা প্রদান করে।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11803,
+              0.46648,
+              0.86961,
+              0.86954
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শক্তির ক্ষয় ও দূষকের ঘনীভবন আলাদা প্রবণতা।"
+      ],
+      "memory_cue": "শক্তির ক্ষয় ও দূষকের ঘনীভবন আলাদা প্রবণতা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.8",
+      "title": "দূষক পদার্থ",
+      "printed_page": 287,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 297,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12588,
+        0.10767,
+        0.246,
+        0.13519
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_8",
+      "pdf_page_end": 300,
+      "overview": "দূষককে প্রকৃতি, স্থায়িত্ব ও উৎস অনুযায়ী শ্রেণিবদ্ধ করা যায়।",
+      "description_blocks": [
+        {
+          "text": "ভারী ধাতু, particulate matter ও organic toxin-এর আচরণ এক নয়। মোট পরিমাণ, concentration ও exposure আলাদা রাশি।",
+          "pdf_page": 297,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পদার্থের ধরন ও সংস্পর্শ দুই গুরুত্বপূর্ণ।",
+          "pdf_page": 297,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• দূষক পদার্থসমূহের বায়ুতে দ্রবীভূত থাকার কৌশল বর্ণনা করতে পারবেন।",
+          "pdf_page": 297
+        },
+        {
+          "text": "• দূষক পদার্থসমূহের পানিতে দ্রবীভূত থাকার কৌশল বর্ণনা করতে পারবেন।",
+          "pdf_page": 297
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_8_recall01",
+          "question": "dilution-এ মোট দূষকের mass কমে?",
+          "answer": "শুধু পানি মেশালে না।",
+          "source_pdf_page": 297,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0297.webp",
+      "source_pdf_pages": [
+        297,
+        298
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0298_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এমন দূষক পদার্থসমূহ হলো কার্বন, উড়ন্ত ছাই, গ্রীজতেল ও ধাতব ক্ষুদ্রাংশ।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11803,
+              0.52755,
+              0.8696,
+              0.70091
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বায়ুমন্ডলে যে সব প্রাকৃতিক ও মনুষ্য সৃষ্ট পদার্থসমূহ মিশে বায়ুকে দূষিত করে সেগুলোই বায়ু দূষক।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11803,
+              0.52755,
+              0.8696,
+              0.70091
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গৌন বায়ুদূষক প্রকৃতি বা মানুষ দ্বারা সৃষ্ট উৎস থেকে সরাসরি উৎপন্ন বায়ুদূষক হল প্রাথমিক বায়ু দূষক।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11803,
+              0.52755,
+              0.8696,
+              0.70091
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সেকেন্ডারী দূষক বায়ূমন্ডলে তৈরি হয়েই বায়ূমন্ডলে দ্রবীভূত বায়ুকে দূষিত করে।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11803,
+              0.52755,
+              0.8696,
+              0.70091
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কিছু কিছু বায়ুবাহিত অতিক্ষুদ্র কনা (যাদের ব্যাস সাধারণত 1-10 ) বায়ুতে মুক্তভাবে ঘোরা ফেরা করে।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11803,
+              0.52755,
+              0.8696,
+              0.70091
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ধাতুসমূহের মধ্যে মূলত লেড ও ক্যাডমিয়াম ক্ষুদ্র কণা হিসেবে বায়ুমন্ডলে মিশ্রিত থাকে।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11803,
+              0.52755,
+              0.8696,
+              0.70091
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এমন দূষক পদার্থসমূহ হলো কার্বন, উড়ন্ত ছাই, গ্রীজতেল ও ধাতব ক্ষুদ্রাংশ।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11803,
+              0.52755,
+              0.8696,
+              0.70091
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বায়ুমন্ডলে যে সব প্রাকৃতিক ও মনুষ্য সৃষ্ট পদার্থসমূহ মিশে বায়ুকে দূষিত করে সেগুলোই বায়ু দূষক।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11803,
+              0.52755,
+              0.8696,
+              0.70091
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গৌন বায়ুদূষক প্রকৃতি বা মানুষ দ্বারা সৃষ্ট উৎস থেকে সরাসরি উৎপন্ন বায়ুদূষক হল প্রাথমিক বায়ু দূষক।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11803,
+              0.52755,
+              0.8696,
+              0.70091
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সেকেন্ডারী দূষক বায়ূমন্ডলে তৈরি হয়েই বায়ূমন্ডলে দ্রবীভূত বায়ুকে দূষিত করে।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11803,
+              0.52755,
+              0.8696,
+              0.70091
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এমন দূষক পদার্থসমূহ হলো কার্বন, উড়ন্ত ছাই, গ্রীজতেল ও ধাতব ক্ষুদ্রাংশ।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11803,
+              0.52755,
+              0.8696,
+              0.70091
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পদার্থের ধরন ও সংস্পর্শ দুই গুরুত্বপূর্ণ।"
+      ],
+      "memory_cue": "পদার্থের ধরন ও সংস্পর্শ দুই গুরুত্বপূর্ণ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.9",
+      "title": "দূষণের প্রতিকার",
+      "printed_page": 290,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 300,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12667,
+        0.09994,
+        0.24519,
+        0.12746
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_9",
+      "pdf_page_end": 304,
+      "overview": "দূষণ নিয়ন্ত্রণে উৎসে কমানো, সংগ্রহ ও উপযুক্ত শোধন একসঙ্গে লাগে।",
+      "description_blocks": [
+        {
+          "text": "সব দূষণ end-of-pipe পদ্ধতিতে সমানভাবে দূর হয় না। monitoring দিয়ে কার্যকারিতা যাচাই করতে হয়।",
+          "pdf_page": 300,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রতিরোধ আগে, শোধন পরে।",
+          "pdf_page": 300,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• কোন এলাকার পানি দূষণ বিশ্লেষণ করে প্রতিকার বর্ণনা করতে পারবেন।",
+          "pdf_page": 300
+        },
+        {
+          "text": "• কোন এলাকার বায়ু দূষণ বিশ্লেষণ করে প্রতিকার বর্ণনা করতে পারবেন।",
+          "pdf_page": 300
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_9_recall01",
+          "question": "দূষণ কমেছে কীভাবে বুঝবে?",
+          "answer": "নির্দিষ্ট সূচকের আগে-পরে পরিমাপ ও প্রাসঙ্গিক মানে তুলনা করে।",
+          "source_pdf_page": 300,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0300.webp",
+      "source_pdf_pages": [
+        300,
+        302
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0304_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমাদের দেশে পানি দূষণের প্রধান প্রধান উৎস হচ্ছে শিল্পজাত বর্জ্য নির্গমন, পয়ঃনিষ্কাশনজনিত বর্জ্য এবং কৃষি সম্পর্কিত বর্জ্য।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.11803,
+              0.58997,
+              0.87921,
+              0.89803
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বায়ুদূষণের প্রধান উৎসসমূহ হলো দুটি যথাঃ ১. প্রাকৃতিক উৎস ও ২. মনুষ্য সৃষ্ট উৎস।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.11803,
+              0.58997,
+              0.87921,
+              0.89803
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে অবস্থায় পানি তার স্বাভাবিক ব্যবহার উপযোগিতা হারায় সেই অবস্থাকে পানি দূষণ বলে।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.11803,
+              0.58997,
+              0.87921,
+              0.89803
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মানব জাতির ক্রিয়া কলাপের জন্য বাতাসে যে ঘনমাত্রায় বস্তু সমূহের অণু প্রবেশের দরুন মানুষের স্বাস্থ্য, সম্পত্তি বা সম্পওির উপভোগে মারাত্মক রকমের প্রভাব পড়ে তাকে বায়ুদূষণ বলে।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.11803,
+              0.58997,
+              0.87921,
+              0.89803
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরিবেশ দূষণ নিয়ন্ত্রনের সবচেয়ে বড় উপায় হলো পরিবেশ দূষণ এবং তার ক্ষতিকর প্রভাব সম্পর্কে সাধারণ জনগনকে সচেতন করে তোলা।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.11803,
+              0.58997,
+              0.87921,
+              0.89803
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পৃথিবীর প্রাণি এবং উদ্ভিদ জগতের উপর বায়ু দূষণের প্রভাব অত্যন্ত সুদূর প্রসারী।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.11803,
+              0.58997,
+              0.87921,
+              0.89803
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমাদের দেশে পানি দূষণের প্রধান প্রধান উৎস হচ্ছে শিল্পজাত বর্জ্য নির্গমন, পয়ঃনিষ্কাশনজনিত বর্জ্য এবং কৃষি সম্পর্কিত বর্জ্য।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.11803,
+              0.58997,
+              0.87921,
+              0.89803
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বায়ুদূষণের প্রধান উৎসসমূহ হলো দুটি যথাঃ ১. প্রাকৃতিক উৎস ও ২. মনুষ্য সৃষ্ট উৎস।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.11803,
+              0.58997,
+              0.87921,
+              0.89803
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে অবস্থায় পানি তার স্বাভাবিক ব্যবহার উপযোগিতা হারায় সেই অবস্থাকে পানি দূষণ বলে।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.11803,
+              0.58997,
+              0.87921,
+              0.89803
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মানব জাতির ক্রিয়া কলাপের জন্য বাতাসে যে ঘনমাত্রায় বস্তু সমূহের অণু প্রবেশের দরুন মানুষের স্বাস্থ্য, সম্পত্তি বা সম্পওির উপভোগে মারাত্মক রকমের প্রভাব পড়ে তাকে বায়ুদূষণ বলে।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.11803,
+              0.58997,
+              0.87921,
+              0.89803
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আমাদের দেশে পানি দূষণের প্রধান প্রধান উৎস হচ্ছে শিল্পজাত বর্জ্য নির্গমন, পয়ঃনিষ্কাশনজনিত বর্জ্য এবং কৃষি সম্পর্কিত বর্জ্য।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.11803,
+              0.58997,
+              0.87921,
+              0.89803
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বায়ুদূষণের প্রধান উৎসসমূহ হলো দুটি যথাঃ ১. প্রাকৃতিক উৎস ও ২. মনুষ্য সৃষ্ট উৎস।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.11803,
+              0.58997,
+              0.87921,
+              0.89803
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে অবস্থায় পানি তার স্বাভাবিক ব্যবহার উপযোগিতা হারায় সেই অবস্থাকে পানি দূষণ বলে।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.11803,
+              0.58997,
+              0.87921,
+              0.89803
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মানব জাতির ক্রিয়া কলাপের জন্য বাতাসে যে ঘনমাত্রায় বস্তু সমূহের অণু প্রবেশের দরুন মানুষের স্বাস্থ্য, সম্পত্তি বা সম্পওির উপভোগে মারাত্মক রকমের প্রভাব পড়ে তাকে বায়ুদূষণ বলে।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.11803,
+              0.58997,
+              0.87921,
+              0.89803
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরিবেশ দূষণ নিয়ন্ত্রনের সবচেয়ে বড় উপায় হলো পরিবেশ দূষণ এবং তার ক্ষতিকর প্রভাব সম্পর্কে সাধারণ জনগনকে সচেতন করে তোলা।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.11803,
+              0.58997,
+              0.87921,
+              0.89803
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রতিরোধ আগে, শোধন পরে।"
+      ],
+      "memory_cue": "প্রতিরোধ আগে, শোধন পরে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

@@ -1,0 +1,1547 @@
+{
+  "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch02",
+  "number": "2",
+  "title": "জটিল সংখ্যা",
+  "pdf_page_start": 42,
+  "pdf_page_end": 71,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_higher_math_paper_2_bn",
+  "lessons": [
+    {
+      "number": "2.1",
+      "title": "জটিল সংখ্যা ও এর জ্যামিতিক প্রতিরূপ (আরগঁ চিত্র)",
+      "printed_page": 32,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 43,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12039,
+        0.10679,
+        0.22103,
+        0.12709
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_1",
+      "pdf_page_end": 45,
+      "overview": "জটিল সংখ্যা z=a+ib-তে বাস্তব ও কাল্পনিক অংশ থাকে।",
+      "description_blocks": [
+        {
+          "text": "আর্গ্যান্ড সমতলে এটি (a,b) বিন্দু হিসেবে দেখা যায়। i²=−১ বাস্তব সংখ্যা ব্যবস্থায় অসম্ভব কিছু সমীকরণের সমাধান দেয়।",
+          "pdf_page": 43,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বাস্তব অক্ষ a, কাল্পনিক অক্ষ b।",
+          "pdf_page": 43,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• জটিল সংখ্যা কী বর্ণনা করতে পারবেন,",
+          "pdf_page": 43
+        },
+        {
+          "text": "• আরগঁ চিত্রের সাহায্যে জটিল সংখ্যা ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 43
+        },
+        {
+          "text": "• i এর ঘাত ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 43
+        },
+        {
+          "text": "• সংগঠক হিসেবে i কিভাবে ব্যবহৃত হয় তা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 43
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_1_recall01",
+          "question": "৩−২i কোন বিন্দুতে?",
+          "answer": "(৩,−২)।",
+          "source_pdf_page": 43,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0043.webp",
+      "source_pdf_pages": [
+        43,
+        44
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0043_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0044_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0044_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0045_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0045_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তাঁর নাম অনুসারে জটিল সংখ্যার সমতলে স্থাপনের চিত্রকে আরগঁ চিত্র(Argand diagram) বলা হয়।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.11765,
+              0.53964,
+              0.88804,
+              0.89573
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আরগঁ চিত্রে এই দুইটি অক্ষকে যথাক্রমে বাস্তব অক্ষ ও কাল্পনিক অক্ষ বলে চিহ্নিত করে থাকি।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.11765,
+              0.53964,
+              0.88804,
+              0.89573
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু ঋণাত্মক সংখ্যার বর্গমূল ধনাত্মক বা ঋণাত্মক কোনোটিই নয়।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.11765,
+              0.38267,
+              0.88804,
+              0.53664
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ধরণের সমীকরণ সমাধান করার জন্য নতুন এক ধরনের সংখ্যা প্রবর্তন করা হয়েছে।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.11765,
+              0.38267,
+              0.88804,
+              0.53664
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "a এবং b বাস্তব সংখ্যা হলে a + ib আকারের যে কোন সংখ্যাকে জটিল সংখ্যা বলা হয়।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.15882,
+              0.82539,
+              0.86913,
+              0.86205
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এখানে মূল বিন্দু 0 + i0 বা (0,0), x + i 0 সংখ্যাটি বাস্তব অক্ষের উপর এবং 0 + iy সংখ্যাটি কাল্পনিক অক্ষের উপর অবস্থান করে।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88684,
+              0.12755
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তাঁর নাম অনুসারে জটিল সংখ্যার সমতলে স্থাপনের চিত্রকে আরগঁ চিত্র(Argand diagram) বলা হয়।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.11765,
+              0.53964,
+              0.88804,
+              0.89573
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আরগঁ চিত্রে এই দুইটি অক্ষকে যথাক্রমে বাস্তব অক্ষ ও কাল্পনিক অক্ষ বলে চিহ্নিত করে থাকি।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.11765,
+              0.53964,
+              0.88804,
+              0.89573
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু ঋণাত্মক সংখ্যার বর্গমূল ধনাত্মক বা ঋণাত্মক কোনোটিই নয়।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.11765,
+              0.38267,
+              0.88804,
+              0.53664
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ধরণের সমীকরণ সমাধান করার জন্য নতুন এক ধরনের সংখ্যা প্রবর্তন করা হয়েছে।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.11765,
+              0.38267,
+              0.88804,
+              0.53664
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আরগঁ চিত্রে এই দুইটি অক্ষকে যথাক্রমে বাস্তব অক্ষ ও কাল্পনিক অক্ষ বলে চিহ্নিত করে থাকি।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.11765,
+              0.53964,
+              0.88804,
+              0.89573
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বাস্তব অক্ষ a, কাল্পনিক অক্ষ b।"
+      ],
+      "memory_cue": "বাস্তব অক্ষ a, কাল্পনিক অক্ষ b।",
+      "formula_ids": [
+        "complex_modulus"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "2.2",
+      "title": "জটিল সংখ্যার পরমমান ও নতি",
+      "printed_page": 34,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 45,
+      "heading_line": 68,
+      "heading_bbox": [
+        0.11961,
+        0.47073,
+        0.22185,
+        0.49103
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_2",
+      "pdf_page_end": 48,
+      "overview": "মডুলাস মূলবিন্দু থেকে দূরত্ব এবং আর্গুমেন্ট ধনাত্মক বাস্তব অক্ষ থেকে কোণ।",
+      "description_blocks": [
+        {
+          "text": "কোণের চতুর্ভাগ দেখে নির্ণয় করো; শুধু arctan(b/a) যথেষ্ট নয়। আর্গুমেন্টে ২π-এর পূর্ণ গুণিতক যোগে একই দিক পাওয়া যায়।",
+          "pdf_page": 45,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মূলবিন্দুতে আর্গুমেন্ট অনির্দিষ্ট।",
+          "pdf_page": 45,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• জটিল সংখ্যার পরমমান কি তা বর্ণনা করতে পারবেন,",
+          "pdf_page": 45
+        },
+        {
+          "text": "• জটিল সংখ্যার নতি বা আর্গুমেন্ট নির্ণয় করতে পারবেন,",
+          "pdf_page": 45
+        },
+        {
+          "text": "• জটিল সংখ্যার পোলার আকার বর্ণনা করতে পারবেন।",
+          "pdf_page": 45
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_2_recall01",
+          "question": "১+i-এর মডুলাস ও একটি আর্গুমেন্ট কী?",
+          "answer": "√২ ও π/৪।",
+          "source_pdf_page": 45,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0045.webp",
+      "source_pdf_pages": [
+        45,
+        46
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0045_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0045_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0046_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0046_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0047_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0047_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0047_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0048_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0048_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0048_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মন্তব্য:1. অনুবন্ধী নয় এমন দুইটি জটিল সংখ্যার যোগফল, বিয়োগফল, গুণফল, ভাগফল জটিল সংখ্যা হবে।",
+            "pdf_page": 46,
+            "bbox_normalized": [
+              0.11765,
+              0.63873,
+              0.83863,
+              0.77028
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মন্তব্য:1. অনুবন্ধী নয় এমন দুইটি জটিল সংখ্যার যোগফল, বিয়োগফল, গুণফল, ভাগফল জটিল সংখ্যা হবে।",
+            "pdf_page": 46,
+            "bbox_normalized": [
+              0.11765,
+              0.63873,
+              0.83863,
+              0.77028
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মূলবিন্দুতে আর্গুমেন্ট অনির্দিষ্ট।"
+      ],
+      "memory_cue": "মূলবিন্দুতে আর্গুমেন্ট অনির্দিষ্ট।",
+      "formula_ids": [
+        "complex_modulus"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "2.3",
+      "title": "অনুবন্ধি জটিল সংখ্যা",
+      "printed_page": 37,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 48,
+      "heading_line": 28,
+      "heading_bbox": [
+        0.11882,
+        0.21315,
+        0.2222,
+        0.23345
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_3",
+      "pdf_page_end": 49,
+      "overview": "জটিল সংখ্যার অনুবন্ধী পেতে কাল্পনিক অংশের চিহ্ন বদলাতে হয়।",
+      "description_blocks": [
+        {
+          "text": "z=a+ib হলে অনুবন্ধী a−ib। এদের যোগ 2a এবং গুণফল a²+b²; ভাগের হর বাস্তব করতে অনুবন্ধী দিয়ে গুণ করা সুবিধাজনক।",
+          "pdf_page": 48,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অনুবন্ধী নিতে বাস্তব অংশ অপরিবর্তিত থাকে।",
+          "pdf_page": 48,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অনুবন্ধি জটিল সংখ্যা কি তা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 48
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_3_recall01",
+          "question": "৩+২i-এর অনুবন্ধী কী?",
+          "answer": "৩−২i।",
+          "source_pdf_page": 48,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0048.webp",
+      "source_pdf_pages": [
+        48
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "অনুবন্ধী নিতে বাস্তব অংশ অপরিবর্তিত থাকে।"
+      ],
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0048_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0048_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0048_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0049_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0049_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "z=a+ib হলে অনুবন্ধী a−ib। এদের যোগ 2a এবং গুণফল a²+b²; ভাগের হর বাস্তব করতে অনুবন্ধী দিয়ে গুণ করা সুবিধাজনক।",
+            "pdf_page": 48,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "অনুবন্ধী নিতে বাস্তব অংশ অপরিবর্তিত থাকে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "2.4",
+      "title": "জটিল সংখ্যার ধর্ম",
+      "printed_page": 38,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 49,
+      "heading_line": 28,
+      "heading_bbox": [
+        0.11922,
+        0.44224,
+        0.22216,
+        0.46255
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_4",
+      "pdf_page_end": 52,
+      "overview": "জটিল সংখ্যার যোগ-গুণ বীজগাণিতিক নিয়ম ও i²=−১ মেনে চলে।",
+      "description_blocks": [
+        {
+          "text": "সমতায় বাস্তব ও কাল্পনিক অংশ পৃথকভাবে সমান হয়। জটিল সংখ্যার জন্য বাস্তবের মতো < বা > ক্রম সরাসরি সংজ্ঞায়িত নয়।",
+          "pdf_page": 49,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সমান মানে দুই অংশই সমান।",
+          "pdf_page": 49,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• জটিল সংখ্যার ধর্ম বর্ণনা করতে পারবেন,",
+          "pdf_page": 49
+        },
+        {
+          "text": "• জটিল সংখ্যার পরমমানের ধর্ম বর্ণনা করতে পারবেন।",
+          "pdf_page": 49
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_4_recall01",
+          "question": "a+ib=c+id হলে কী হয়?",
+          "answer": "a=c ও b=d।",
+          "source_pdf_page": 49,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0049.webp",
+      "source_pdf_pages": [
+        49,
+        50,
+        51
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0049_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0049_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0050_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0051_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0052_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "(iv)যেকোনো জটিল সংখ্যা এবং তার অনুবন্ধী জটিল সংখ্যার সমষ্টি ও গুণফল উভয়ই বাস্তব সংখ্যা।",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.11765,
+              0.15358,
+              0.75038,
+              0.17004
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(v)যেকোনো দুইটি অনুবন্ধী জটিল সংখ্যার বিয়োগফল একটি কাল্পনিক সংখ্যা এবং ভাগফল একটি জটিল সংখ্যা।",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.11765,
+              0.266,
+              0.83118,
+              0.28246
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(vi)অনুবন্ধী নয় এরূপ দুইটি জটিল সংখ্যার যোগফল, বিয়োগফল, গুণফল এবং ভাগফল প্রতিটিই এক একটি জটিল সংখ্যা।",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.11765,
+              0.37873,
+              0.85588,
+              0.473
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(viii) কোনো জটিল সংখ্যার শক্তির সূচক ধনাত্মক পূর্ণসংখ্যা হলে শক্তিবিশিষ্ট জটিল সংখ্যাটিও একটি জটিল সংখ্যা।",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.11765,
+              0.69479,
+              0.85314,
+              0.78846
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ix)যেকোনো জটিল সংখ্যা ও তার অনুবন্ধী জটিল সংখ্যার পরমমান পরস্পর সমান এবং তাদের গুণফল যেকোনোটির পরমমানের বর্গের সমান।",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.11765,
+              0.80024,
+              0.88805,
+              0.8357
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(x) যেকোনো দুইটি জটিল সংখ্যার যোগফলের অনুবন্ধী জটিল, পৃথকভাবে সংখ্যা দুইটির অনুবন্ধী জটিল সংখ্যার যোগফলের সমান।",
+            "pdf_page": 51,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88796,
+              0.12752
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "(iv)যেকোনো জটিল সংখ্যা এবং তার অনুবন্ধী জটিল সংখ্যার সমষ্টি ও গুণফল উভয়ই বাস্তব সংখ্যা।",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.11765,
+              0.15358,
+              0.75038,
+              0.17004
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(v)যেকোনো দুইটি অনুবন্ধী জটিল সংখ্যার বিয়োগফল একটি কাল্পনিক সংখ্যা এবং ভাগফল একটি জটিল সংখ্যা।",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.11765,
+              0.266,
+              0.83118,
+              0.28246
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(vi)অনুবন্ধী নয় এরূপ দুইটি জটিল সংখ্যার যোগফল, বিয়োগফল, গুণফল এবং ভাগফল প্রতিটিই এক একটি জটিল সংখ্যা।",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.11765,
+              0.37873,
+              0.85588,
+              0.473
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(viii) কোনো জটিল সংখ্যার শক্তির সূচক ধনাত্মক পূর্ণসংখ্যা হলে শক্তিবিশিষ্ট জটিল সংখ্যাটিও একটি জটিল সংখ্যা।",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.11765,
+              0.69479,
+              0.85314,
+              0.78846
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সমান মানে দুই অংশই সমান।"
+      ],
+      "memory_cue": "সমান মানে দুই অংশই সমান।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "2.5",
+      "title": "জটিল সংখ্যার যোগফল ও বিয়োগফলের জ্যামিতিক প্রতিরূপ",
+      "printed_page": 42,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 52,
+      "heading_line": 116,
+      "heading_bbox": [
+        0.11922,
+        0.86012,
+        0.22232,
+        0.88042
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_5",
+      "pdf_page_end": 54,
+      "overview": "জটিল সংখ্যার যোগ আর্গ্যান্ড সমতলে ভেক্টর যোগের মতো।",
+      "description_blocks": [
+        {
+          "text": "বাস্তব ও কাল্পনিক উপাংশ আলাদাভাবে যোগ-বিয়োগ করো। বিয়োগকে দুই বিন্দুর নির্দেশিত স্থানচ্যুতি হিসেবেও দেখা যায়।",
+          "pdf_page": 52,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "উপাংশে যোগ, তারপর মান-কোণ।",
+          "pdf_page": 52,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• জটিল সংখ্যার যোগফল চিত্রের সাহায্যে ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 53
+        },
+        {
+          "text": "• জটিল সংখ্যার বিয়োগফল চিত্রের সাহায্যে ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 53
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_5_recall01",
+          "question": "(১+২i)+(৩−i) কত?",
+          "answer": "৪+i।",
+          "source_pdf_page": 52,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0052.webp",
+      "source_pdf_pages": [
+        52,
+        53
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0052_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0053_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0054_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0054_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আরগঁ চিত্রে এদেরকে যথাক্রমে A এবং B বিন্দু দ্বারা চিহ্নিত করা হলো।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.1102,
+              0.28085,
+              0.88804,
+              0.45206
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং জ্যামিতিকভাবে জটিল সংখ্যার যোগ সামন্তরিকের সূত্র মেনে চলে।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.1102,
+              0.28085,
+              0.88804,
+              0.45206
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আরগঁ চিত্রে এদেরকে যথাক্রমে A এবং B বিন্দু দ্বারা চিহ্নিত করা হলো।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.1102,
+              0.28085,
+              0.88804,
+              0.45206
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং জ্যামিতিকভাবে জটিল সংখ্যার যোগ সামন্তরিকের সূত্র মেনে চলে।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.1102,
+              0.28085,
+              0.88804,
+              0.45206
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আরগঁ চিত্রে এদেরকে যথাক্রমে A এবং B বিন্দু দ্বারা চিহ্নিত করা হলো।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.1102,
+              0.28085,
+              0.88804,
+              0.45206
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "সুতরাং জ্যামিতিকভাবে জটিল সংখ্যার যোগ সামন্তরিকের সূত্র মেনে চলে।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.1102,
+              0.28085,
+              0.88804,
+              0.45206
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "উপাংশে যোগ, তারপর মান-কোণ।"
+      ],
+      "memory_cue": "উপাংশে যোগ, তারপর মান-কোণ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "2.6",
+      "title": "জটিল সংখ্যার গুণফল ও ভাগফলের জ্যামিতিক প্রতিরূপ",
+      "printed_page": 43,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 54,
+      "heading_line": 6,
+      "heading_bbox": [
+        0.11961,
+        0.24345,
+        0.222,
+        0.26376
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_6",
+      "pdf_page_end": 55,
+      "overview": "জটিল গুণে মডুলাস গুণ এবং আর্গুমেন্ট যোগ হয়।",
+      "description_blocks": [
+        {
+          "text": "ভাগে মডুলাস ভাগ ও আর্গুমেন্ট বিয়োগ হয়; ভাজক শূন্য নয়। i দিয়ে গুণ সমতলে ৯০° ঘূর্ণন হিসেবে দেখা যায়।",
+          "pdf_page": 54,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পোলার রূপে গুণ-ভাগ সহজ।",
+          "pdf_page": 54,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• জটিল সংখ্যার গুণফল ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 54
+        },
+        {
+          "text": "• আরগঁ চিত্রের সাহায্যে জটিল সংখ্যার গুণ ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 54
+        },
+        {
+          "text": "• জটিল সংখ্যার ভাগফল ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 54
+        },
+        {
+          "text": "• আরগঁ চিত্রের সাহায্যে জটিল সংখ্যার ভাগ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 54
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_6_recall01",
+          "question": "i·i কত?",
+          "answer": "−১।",
+          "source_pdf_page": 54,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0054.webp",
+      "source_pdf_pages": [
+        54,
+        55
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0054_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0054_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0055_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0055_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "জটিল সংখ্যার গুণফল: জটিল রাশিদ্বয়কে যথাক্রমে Pএবং Qবিন্দুদ্বয় দ্বারা সূচিত করুন।",
+            "pdf_page": 54,
+            "bbox_normalized": [
+              0.1102,
+              0.52115,
+              0.88801,
+              0.68967
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য:(i) দুইটি জটিল রাশির গুণফলের মডুলাস রাশি দুইটির মডুলাসের গুণফলের সমান।",
+            "pdf_page": 54,
+            "bbox_normalized": [
+              0.1102,
+              0.75964,
+              0.85706,
+              0.89269
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য:(i) দুইটি জটিল রাশির ভাগফলের মডুলাস রাশি দুইটির মডুলাসের ভাগফলের সমান।",
+            "pdf_page": 55,
+            "bbox_normalized": [
+              0.11765,
+              0.35302,
+              0.75979,
+              0.37664
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii)দুইটি জটিল রাশির ভাগফলের নতি বা আর্গুমেন্ট রাশি দুইটির নতির বিয়োগফল।",
+            "pdf_page": 55,
+            "bbox_normalized": [
+              0.11765,
+              0.39115,
+              0.65274,
+              0.42724
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "জটিল সংখ্যার গুণফল: জটিল রাশিদ্বয়কে যথাক্রমে Pএবং Qবিন্দুদ্বয় দ্বারা সূচিত করুন।",
+            "pdf_page": 54,
+            "bbox_normalized": [
+              0.1102,
+              0.52115,
+              0.88801,
+              0.68967
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য:(i) দুইটি জটিল রাশির গুণফলের মডুলাস রাশি দুইটির মডুলাসের গুণফলের সমান।",
+            "pdf_page": 54,
+            "bbox_normalized": [
+              0.1102,
+              0.75964,
+              0.85706,
+              0.89269
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য:(i) দুইটি জটিল রাশির ভাগফলের মডুলাস রাশি দুইটির মডুলাসের ভাগফলের সমান।",
+            "pdf_page": 55,
+            "bbox_normalized": [
+              0.11765,
+              0.35302,
+              0.75979,
+              0.37664
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii)দুইটি জটিল রাশির ভাগফলের নতি বা আর্গুমেন্ট রাশি দুইটির নতির বিয়োগফল।",
+            "pdf_page": 55,
+            "bbox_normalized": [
+              0.11765,
+              0.39115,
+              0.65274,
+              0.42724
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পোলার রূপে গুণ-ভাগ সহজ।"
+      ],
+      "memory_cue": "পোলার রূপে গুণ-ভাগ সহজ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "2.7",
+      "title": "জটিল সংখ্যার বর্গমূল",
+      "printed_page": 44,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 55,
+      "heading_line": 27,
+      "heading_bbox": [
+        0.11922,
+        0.51861,
+        0.22243,
+        0.53891
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_7",
+      "pdf_page_end": 57,
+      "overview": "জটিল সংখ্যার বর্গমূল বের করতে অজ্ঞাত বাস্তব ও কাল্পনিক অংশ ধরে বর্গ করা যায়।",
+      "description_blocks": [
+        {
+          "text": "√(a+ib)=x+iy ধরলে x²−y²=a এবং 2xy=b পাওয়া যায়। শর্ত মিলিয়ে x,y নির্ণয় করলে অশূন্য জটিল সংখ্যার দুটি বিপরীত বর্গমূল পাওয়া যায়।",
+          "pdf_page": 55,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বাস্তব ও কাল্পনিক অংশ পৃথকভাবে সমান করো।",
+          "pdf_page": 55,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• জটিল সংখ্যার বর্গমূল নির্ণয়ের পদ্ধতি বর্ণনা করতে পারবেন,",
+          "pdf_page": 55
+        },
+        {
+          "text": "• বর্গমূলের মাধ্যমে সমস্যা সমাধানের দক্ষতা অর্জন করতে পারবেন।",
+          "pdf_page": 55
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_7_recall01",
+          "question": "i-এর বর্গমূল কী?",
+          "answer": "±(১+i)/√২।",
+          "source_pdf_page": 55,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0055.webp",
+      "source_pdf_pages": [
+        55
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "বাস্তব ও কাল্পনিক অংশ পৃথকভাবে সমান করো।"
+      ],
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0055_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0055_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0056_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0057_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0057_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "√(a+ib)=x+iy ধরলে x²−y²=a এবং 2xy=b পাওয়া যায়। শর্ত মিলিয়ে x,y নির্ণয় করলে অশূন্য জটিল সংখ্যার দুটি বিপরীত বর্গমূল পাওয়া যায়।",
+            "pdf_page": 55,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "বাস্তব ও কাল্পনিক অংশ পৃথকভাবে সমান করো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "2.8",
+      "title": "এককের ঘনমূল",
+      "printed_page": 46,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 57,
+      "heading_line": 13,
+      "heading_bbox": [
+        0.11882,
+        0.36467,
+        0.22255,
+        0.38497
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_8",
+      "pdf_page_end": 59,
+      "overview": "এককের ঘনমূল হলো z³=১ সমীকরণের তিনটি জটিল সমাধান।",
+      "description_blocks": [
+        {
+          "text": "একটি মূল ১; বাকি দুটি −১/২ ± i√৩/২। অ-বাস্তব মূলকে ω ও ω² লিখলে ১+ω+ω²=০ এবং ω³=১ ব্যবহার করে রাশি সরল করা যায়।",
+          "pdf_page": 57,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ω-এর ঘাত তিন পরপর পুনরাবৃত্ত হয়।",
+          "pdf_page": 57,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• এককের ঘনমূল কী বলতে পারবেন,",
+          "pdf_page": 57
+        },
+        {
+          "text": "• এককের ঘনমূলের ধর্ম ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 57
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_8_recall01",
+          "question": "ω⁴-এর মান কী?",
+          "answer": "ω, যেখানে ω³=১।",
+          "source_pdf_page": 57,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0057.webp",
+      "source_pdf_pages": [
+        57
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "ω-এর ঘাত তিন পরপর পুনরাবৃত্ত হয়।"
+      ],
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0057_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0057_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0058_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0059_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0059_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "একটি মূল ১; বাকি দুটি −১/২ ± i√৩/২। অ-বাস্তব মূলকে ω ও ω² লিখলে ১+ω+ω²=০ এবং ω³=১ ব্যবহার করে রাশি সরল করা যায়।",
+            "pdf_page": 57,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "ω-এর ঘাত তিন পরপর পুনরাবৃত্ত হয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "2.9",
+      "title": "বিবিধ সমস্যা ও সমাধান",
+      "printed_page": 48,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 59,
+      "heading_line": 20,
+      "heading_bbox": [
+        0.11961,
+        0.47709,
+        0.22197,
+        0.49739
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_9",
+      "pdf_page_end": 64,
+      "overview": "জটিল সমস্যায় আয়তাকার ও পোলার রূপের সুবিধা ভিন্ন।",
+      "description_blocks": [
+        {
+          "text": "সমতা ও যোগে অংশভিত্তিক রূপ, গুণ-ঘাতে মডুলাস-কোণ উপযোগী। ফল মূল সমীকরণে বসিয়ে এবং চিহ্ন মিলিয়ে দেখো।",
+          "pdf_page": 59,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রশ্ন অনুযায়ী রূপ বদলাও।",
+          "pdf_page": 59,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• জটিল সংখ্যা সম্পর্কিত বিভিন্ন সমস্যার সমাধান করতে পারবেন।",
+          "pdf_page": 59
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_9_recall01",
+          "question": "জটিল ভগ্নাংশের হর বাস্তব করার একটি উপায় কী?",
+          "answer": "হরের অনুবন্ধী দিয়ে লব-হর গুণ করা।",
+          "source_pdf_page": 59,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0059.webp",
+      "source_pdf_pages": [
+        59,
+        61
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0059_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0059_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0060_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0061_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0062_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0062_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0063_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0064_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0064_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যা(3, 0) কেন্দ্র এবং 5ব্যাসার্ধ বিশিষ্ট একটি বৃত্তের সমীকরণ।",
+            "pdf_page": 61,
+            "bbox_normalized": [
+              0.11765,
+              0.41145,
+              0.50803,
+              0.42785
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যা(3, 0) কেন্দ্র এবং 5ব্যাসার্ধ বিশিষ্ট একটি বৃত্তের সমীকরণ।",
+            "pdf_page": 61,
+            "bbox_normalized": [
+              0.11765,
+              0.41145,
+              0.50803,
+              0.42785
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রশ্ন অনুযায়ী রূপ বদলাও।"
+      ],
+      "memory_cue": "প্রশ্ন অনুযায়ী রূপ বদলাও।",
+      "formula_ids": [
+        "complex_modulus"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "2.10",
+      "title": "ব্যবহারিক",
+      "printed_page": 53,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 64,
+      "heading_line": 47,
+      "heading_bbox": [
+        0.11569,
+        0.48164,
+        0.23604,
+        0.50194
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_10",
+      "pdf_page_end": 71,
+      "overview": "আর্গ্যান্ড চিত্র জটিল সংখ্যার স্থানিক সম্পর্ক দেখায়।",
+      "description_blocks": [
+        {
+          "text": "বাস্তব ও কাল্পনিক অক্ষে সমান একক নাও। যোগফল, অনুবন্ধী ও ঘূর্ণনের বিন্দু বসিয়ে বীজগাণিতিক ফল যাচাই করো।",
+          "pdf_page": 64,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অনুবন্ধী বাস্তব অক্ষের প্রতিফলন।",
+          "pdf_page": 64,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• লেখচিত্রের সাহায্যে জটিল সংখ্যার মডুলাস ও আর্গুমেন্ট নির্ণয় করতে পারবেন।",
+          "pdf_page": 64
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_2_10_recall01",
+          "question": "২+৩i ও ২−৩i চিত্রে কীভাবে সম্পর্কিত?",
+          "answer": "বাস্তব অক্ষের দুই পাশে প্রতিফলিত।",
+          "source_pdf_page": 64,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0064.webp",
+      "source_pdf_pages": [
+        64,
+        65,
+        68,
+        70
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0064_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0064_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0065_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0065_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0066_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0066_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0067_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0068_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0069_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0069_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0070_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0070_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0071_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রয়োজনীয় উপকরণ: ছক কাগজ, সরু শিষযুক্ত পেন্সিল, ইরেজার, স্কেল, চাঁদা, কম্পাস,শার্পনার ওক্যালকুলেটর ইত্যাদি।",
+            "pdf_page": 64,
+            "bbox_normalized": [
+              0.11765,
+              0.8557,
+              0.87627,
+              0.87206
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু আরগঁ চিত্রে এ দুইটি অক্ষকে যথাক্রমে বাস্তব অক্ষ এবং কাল্পনিক অক্ষ বলা হয়।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.1102,
+              0.09176,
+              0.64177,
+              0.28269
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ সামান্তরিকে চতুর্থ শীর্ষ বিন্দু P এর স্থানাঙ্ক হবে z1 + z2 এর প্রতিরূপী বিন্দু।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.11765,
+              0.28509,
+              0.88801,
+              0.35967
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রয়োজনীয় উপকরণ: ছক কাগজ, সরু শিষযুক্ত পেন্সিল, ইরেজার, স্কেল, চাঁদা, শার্পনার,ক্যালকুলেটর ইত্যাদি।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.11765,
+              0.82873,
+              0.88803,
+              0.90301
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কার্যপদ্ধতি: 1.ছক কাগজেX অক্ষ ও Y অক্ষ-নির্বাচন করুন যা যথাক্রমে বাস্তব ও কাল্পনিক অক্ষ।",
+            "pdf_page": 68,
+            "bbox_normalized": [
+              0.11765,
+              0.13509,
+              0.81274,
+              0.26755
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(গ) প্রমাণ করুন যে, ত্রিঘাত সমীকরণের মূলত্রয়ের সমষ্টি শূন্য।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.11765,
+              0.12873,
+              0.6598,
+              0.20726
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রয়োজনীয় উপকরণ: ছক কাগজ, সরু শিষযুক্ত পেন্সিল, ইরেজার, স্কেল, চাঁদা, কম্পাস,শার্পনার ওক্যালকুলেটর ইত্যাদি।",
+            "pdf_page": 64,
+            "bbox_normalized": [
+              0.11765,
+              0.8557,
+              0.87627,
+              0.87206
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু আরগঁ চিত্রে এ দুইটি অক্ষকে যথাক্রমে বাস্তব অক্ষ এবং কাল্পনিক অক্ষ বলা হয়।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.1102,
+              0.09176,
+              0.64177,
+              0.28269
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ সামান্তরিকে চতুর্থ শীর্ষ বিন্দু P এর স্থানাঙ্ক হবে z1 + z2 এর প্রতিরূপী বিন্দু।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.11765,
+              0.28509,
+              0.88801,
+              0.35967
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রয়োজনীয় উপকরণ: ছক কাগজ, সরু শিষযুক্ত পেন্সিল, ইরেজার, স্কেল, চাঁদা, শার্পনার,ক্যালকুলেটর ইত্যাদি।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.11765,
+              0.82873,
+              0.88803,
+              0.90301
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অনুবন্ধী বাস্তব অক্ষের প্রতিফলন।"
+      ],
+      "memory_cue": "অনুবন্ধী বাস্তব অক্ষের প্রতিফলন।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

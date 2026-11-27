@@ -24,7 +24,27 @@ class ReaderController extends GetxController {
   }
 
   Future<void> load() async {
-    formulas.assignAll(await Get.find<ContentRepository>().formulas(topic.formulaIds));
+    final loaded = await Get.find<ContentRepository>().formulas(topic.formulaIds);
+    final inline = maps(topic.data['formulas'])
+        .map((f) {
+          final name = f['name'];
+          final title = name is Map
+              ? (isEnglish ? name['en'] ?? name['bn'] : name['bn'] ?? name['en'])
+              : f['title'];
+          final symbols = maps(f['breakdown'] ?? f['symbols']).map((b) {
+            final m = b['meaning'];
+            final meaning = m is Map ? (isEnglish ? m['en'] ?? m['bn'] : m['bn'] ?? m['en']) : m;
+            return {'symbol': b['symbol'] ?? '', 'meaning': meaning ?? '', 'unit': b['unit'] ?? ''};
+          }).toList();
+          return <String, dynamic>{
+            'title': title?.toString() ?? '',
+            'latex': (f['expression'] ?? f['latex'] ?? '').toString(),
+            'symbols': symbols,
+            'conditions': strings(f['conditions']),
+          };
+        })
+        .where((f) => (f['latex'] as String).isNotEmpty);
+    formulas.assignAll([...loaded, ...inline]);
     bookmarked.value = await Get.find<UserRepository>().bookmarked(topic.id);
     note.text = await Get.find<UserRepository>().note(topic.id);
     await Get.find<SettingsService>().rememberTopic(topic.id);

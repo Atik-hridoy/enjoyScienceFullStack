@@ -1,0 +1,2733 @@
+{
+  "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch07",
+  "number": "7",
+  "title": "স্থিতিবিদ্যা",
+  "pdf_page_start": 212,
+  "pdf_page_end": 263,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_higher_math_paper_2_bn",
+  "lessons": [
+    {
+      "number": "7.1",
+      "title": "বলবিদ্যার প্রাথমিক ধারণা",
+      "printed_page": 200,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 213,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12,
+        0.10679,
+        0.22146,
+        0.12709
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_1",
+      "pdf_page_end": 214,
+      "overview": "বলবিদ্যায় বলের কারণে স্থিতি ও গতির পরিবর্তন বিশ্লেষণ করা হয়।",
+      "description_blocks": [
+        {
+          "text": "কণা ও দৃঢ় বস্তুর মডেলে বিবেচ্য বিষয় আলাদা। বলের মান, দিক, ক্রিয়ারেখা ও প্রয়োগবিন্দু নির্দিষ্ট করো।",
+          "pdf_page": 213,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আগে বস্তু ও মডেল নির্ধারণ।",
+          "pdf_page": 213,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বলবিদ্যা সম্পর্কে বর্ণনা করতে পারবেন,",
+          "pdf_page": 213
+        },
+        {
+          "text": "• স্থিতিবিদ্যা ও গতিবিদ্যা সম্পর্কে বর্ণনা করতে পারবেন,",
+          "pdf_page": 213
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_1_recall01",
+          "question": "বল ভেক্টর কেন?",
+          "answer": "মান ও দিকসহ যোগের নিয়ম মানে।",
+          "source_pdf_page": 213,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0213.webp",
+      "source_pdf_pages": [
+        213,
+        214
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বলবিদ্যারপ্রাথমিকধারণা(Elementary idea of Mechanics) সময়েরপরিবর্তনেরসাথেপারিপার্শ্বিকেরসাপেক্ষেযদিকোনোবস্তুরঅবস্থানেরপরিবর্তননাঘটে, তখনঐবস্তুটিকেস্থিরবস্তুবলাহয়।আবারযদিসময়েরপরিবর্তনেরসাথেপারিপার্শ্বিকেরসাপেক্ষেবস্তুটিরঅবস্থানেরপরিবর্তনঘটেকিং বা ঘটতে থাকে তখনঐবস্তুটিকেগতিশীলবস্তুবলাহয়।কোনোবস্তুস্থিরবাগতিশীলযেকোনোএকঅবস্থায়থাকতেপারে।স্থিরএবংগতিশীলএইদুইটি অবস্থাকেবস্তুরজড়অবস্থা এবং গতিশীলঅবস্থা বলাহয়।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.34115,
+              0.88803,
+              0.45418
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) স্থিতিবিদ্যা:বলবিদ্যারযেঅংশেকোনোকণাবাজড়বস্তুরউপরএকবাএকাধিকবলেরক্রিয়ায়শুধুমাত্রতারস্থিতিশীলঅবস্থাআলোচনাক রাহয়তাকেস্থিতিবিদ্যাবলে।এইউনিটেস্থিতিবিদ্যাসম্পর্কেআলোচনাকরাহয়েছে।মূলতঃএশাখায়বলেরপ্রভাবেস্থিরবস্তুরস্থিরঅবস্থা রআলোচনাকরাহয়েছে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.53297,
+              0.88803,
+              0.83933
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলবিদ্যা(Mechanics): বলবিদ্যামূলতঃগণিতশাস্ত্রেরএকটিশাখা।গণিতশাস্ত্রেরযেশাখায়কোনোবস্তুরস্থিতিশীলকিংবাগতিশীলঅবস্থানিয়েআলোচনাকরাহ য়তাকেবলবিদ্যাবলে।বলবিদ্যাকেপ্রধানতঃদুইভাগেভাগকরাযায়।যথা: (ক) স্থিতিবিদ্যা(Statics) (খ) গতিবিদ্যা(Dynamics)।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.53297,
+              0.88803,
+              0.83933
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সূতিবিদ্যায় মূলত : কোনো কারণ অনুসন্ধান করা হয় না অর্থাৎ বস্তুর উপর প্রযুত্ত বলকে অগ্রাহ্য করা হয়।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.53297,
+              0.88803,
+              0.83933
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii)বল গতিবিজ্ঞান: গতিবিদ্যার যে অংশে বস্তুর উপর প্রযুক্ত বলের সম্পর্ক ও বল প্রয়োগের ফলে উৎপন্ন গতি নিয়ে আলোচনা করা হয়, তাকে বল গতিবিজ্ঞান বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.53297,
+              0.88803,
+              0.83933
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তখনযদিবস্তুরআয়তনেরকোনোপরিবর্তননাহয়তাহলেতাকেঅনঢ়বস্তুবলে।অনঢ়বস্তুরদুইটিকণারদূরত্বসর্বদাইএকইথাকে।স্থিতিি বদ্যারআলোচিতসকলবস্তুঅনঢ়বস্তুবলেগণ্যকরাযায়।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.87775,
+              0.12752
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বলবিদ্যারপ্রাথমিকধারণা(Elementary idea of Mechanics) সময়েরপরিবর্তনেরসাথেপারিপার্শ্বিকেরসাপেক্ষেযদিকোনোবস্তুরঅবস্থানেরপরিবর্তননাঘটে, তখনঐবস্তুটিকেস্থিরবস্তুবলাহয়।আবারযদিসময়েরপরিবর্তনেরসাথেপারিপার্শ্বিকেরসাপেক্ষেবস্তুটিরঅবস্থানেরপরিবর্তনঘটেকিং বা ঘটতে থাকে তখনঐবস্তুটিকেগতিশীলবস্তুবলাহয়।কোনোবস্তুস্থিরবাগতিশীলযেকোনোএকঅবস্থায়থাকতেপারে।স্থিরএবংগতিশীলএইদুইটি অবস্থাকেবস্তুরজড়অবস্থা এবং গতিশীলঅবস্থা বলাহয়।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.34115,
+              0.88803,
+              0.45418
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) স্থিতিবিদ্যা:বলবিদ্যারযেঅংশেকোনোকণাবাজড়বস্তুরউপরএকবাএকাধিকবলেরক্রিয়ায়শুধুমাত্রতারস্থিতিশীলঅবস্থাআলোচনাক রাহয়তাকেস্থিতিবিদ্যাবলে।এইউনিটেস্থিতিবিদ্যাসম্পর্কেআলোচনাকরাহয়েছে।মূলতঃএশাখায়বলেরপ্রভাবেস্থিরবস্তুরস্থিরঅবস্থা রআলোচনাকরাহয়েছে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.53297,
+              0.88803,
+              0.83933
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলবিদ্যা(Mechanics): বলবিদ্যামূলতঃগণিতশাস্ত্রেরএকটিশাখা।গণিতশাস্ত্রেরযেশাখায়কোনোবস্তুরস্থিতিশীলকিংবাগতিশীলঅবস্থানিয়েআলোচনাকরাহ য়তাকেবলবিদ্যাবলে।বলবিদ্যাকেপ্রধানতঃদুইভাগেভাগকরাযায়।যথা: (ক) স্থিতিবিদ্যা(Statics) (খ) গতিবিদ্যা(Dynamics)।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.53297,
+              0.88803,
+              0.83933
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সূতিবিদ্যায় মূলত : কোনো কারণ অনুসন্ধান করা হয় না অর্থাৎ বস্তুর উপর প্রযুত্ত বলকে অগ্রাহ্য করা হয়।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.53297,
+              0.88803,
+              0.83933
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "(ক) স্থিতিবিদ্যা:বলবিদ্যারযেঅংশেকোনোকণাবাজড়বস্তুরউপরএকবাএকাধিকবলেরক্রিয়ায়শুধুমাত্রতারস্থিতিশীলঅবস্থাআলোচনাক রাহয়তাকেস্থিতিবিদ্যাবলে।এইউনিটেস্থিতিবিদ্যাসম্পর্কেআলোচনাকরাহয়েছে।মূলতঃএশাখায়বলেরপ্রভাবেস্থিরবস্তুরস্থিরঅবস্থা রআলোচনাকরাহয়েছে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.53297,
+              0.88803,
+              0.83933
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলবিদ্যা(Mechanics): বলবিদ্যামূলতঃগণিতশাস্ত্রেরএকটিশাখা।গণিতশাস্ত্রেরযেশাখায়কোনোবস্তুরস্থিতিশীলকিংবাগতিশীলঅবস্থানিয়েআলোচনাকরাহ য়তাকেবলবিদ্যাবলে।বলবিদ্যাকেপ্রধানতঃদুইভাগেভাগকরাযায়।যথা: (ক) স্থিতিবিদ্যা(Statics) (খ) গতিবিদ্যা(Dynamics)।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.53297,
+              0.88803,
+              0.83933
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii)বল গতিবিজ্ঞান: গতিবিদ্যার যে অংশে বস্তুর উপর প্রযুক্ত বলের সম্পর্ক ও বল প্রয়োগের ফলে উৎপন্ন গতি নিয়ে আলোচনা করা হয়, তাকে বল গতিবিজ্ঞান বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.53297,
+              0.88803,
+              0.83933
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তখনযদিবস্তুরআয়তনেরকোনোপরিবর্তননাহয়তাহলেতাকেঅনঢ়বস্তুবলে।অনঢ়বস্তুরদুইটিকণারদূরত্বসর্বদাইএকইথাকে।স্থিতিি বদ্যারআলোচিতসকলবস্তুঅনঢ়বস্তুবলেগণ্যকরাযায়।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.87775,
+              0.12752
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আগে বস্তু ও মডেল নির্ধারণ।"
+      ],
+      "memory_cue": "আগে বস্তু ও মডেল নির্ধারণ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.2",
+      "title": "বিভিন্ন প্রকারের বল",
+      "printed_page": 201,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 214,
+      "heading_line": 33,
+      "heading_bbox": [
+        0.11922,
+        0.79952,
+        0.22228,
+        0.81982
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_2",
+      "pdf_page_end": 216,
+      "overview": "বলকে সংস্পর্শ, অসংস্পর্শ, সমবিন্দু বা সমান্তরাল বৈশিষ্ট্যে শ্রেণিবদ্ধ করা যায়।",
+      "description_blocks": [
+        {
+          "text": "ওজন, টান ও অভিলম্ব প্রতিক্রিয়ার দিক তাদের উৎসে নির্ভর করে। প্রতিটি বল কোন বস্তু দিচ্ছে তা বলচিত্রে শনাক্ত করো।",
+          "pdf_page": 214,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "নাম নয় শুধু—উৎস ও দিক দেখো।",
+          "pdf_page": 214,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বিভিন্ন প্রকারের বল সম্পর্কে বর্ণনা করতে পারবেন,",
+          "pdf_page": 215
+        },
+        {
+          "text": "• বলের ক্রিয়া ও প্রতিক্রিয়া বর্ণনা করতে পারবেন।",
+          "pdf_page": 215
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_2_recall01",
+          "question": "আদর্শ টানা সুতার টান কোন দিকে?",
+          "answer": "সুতার বরাবর, সংশ্লিষ্ট বস্তু থেকে বাইরের দিকে।",
+          "source_pdf_page": 214,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0214.webp",
+      "source_pdf_pages": [
+        214,
+        216
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উপর দিয়ে গড়িয়ে যেতে বা চলাচলের বাঁধার সৃষ্টি করে সেই বাঁধা বলকেই ঘর্ষণ বল বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.15922,
+              0.40261,
+              0.7316,
+              0.42018
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উপর দূর হতে বল প্রয়োগের দ্বারা কিংবা পরস্পরকে নিকটে টানতে চায়, তখন সেই বলকে আকর্ষণ বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.15922,
+              0.43745,
+              0.82768,
+              0.45503
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অপর একটি বস্তুকে দূরে সরিয়ে রাখতে চায়, তখন ঐ বলকে বিকর্ষণ বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.15922,
+              0.4723,
+              0.6367,
+              0.48988
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "নির্দিষ্ট বিন্দু দিয়ে খাড়া নিচের দিকে ক্রিয়াশীল হয়; এখানে নির্দিষ্ট বিন্দুটিকে বস্তুটির ভারকেন্দ্র বলা হয়।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.15922,
+              0.50715,
+              0.81277,
+              0.52473
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তাকে ক্রিয়া (Action) বলে আবার সেই সময় দ্বিতীয় বস্তুটিও সমান ও বিপরীতমুখী একটি চাপ প্রথম বস্তুর দিকে দেয়, তখন একে প্রতিক্রিয়া (Reaction) বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.15922,
+              0.54297,
+              0.86921,
+              0.57664
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দড়ির দ্বারা কোনো বস্তুকে বেঁধে টানলে দড়ির মাধ্যমে যে বল প্রয়োগ করা হয় এটিই টান।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.15922,
+              0.36776,
+              0.72768,
+              0.38533
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উপর দিয়ে গড়িয়ে যেতে বা চলাচলের বাঁধার সৃষ্টি করে সেই বাঁধা বলকেই ঘর্ষণ বল বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.15922,
+              0.40261,
+              0.7316,
+              0.42018
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উপর দূর হতে বল প্রয়োগের দ্বারা কিংবা পরস্পরকে নিকটে টানতে চায়, তখন সেই বলকে আকর্ষণ বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.15922,
+              0.43745,
+              0.82768,
+              0.45503
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অপর একটি বস্তুকে দূরে সরিয়ে রাখতে চায়, তখন ঐ বলকে বিকর্ষণ বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.15922,
+              0.4723,
+              0.6367,
+              0.48988
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "নির্দিষ্ট বিন্দু দিয়ে খাড়া নিচের দিকে ক্রিয়াশীল হয়; এখানে নির্দিষ্ট বিন্দুটিকে বস্তুটির ভারকেন্দ্র বলা হয়।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.15922,
+              0.50715,
+              0.81277,
+              0.52473
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "উপর দিয়ে গড়িয়ে যেতে বা চলাচলের বাঁধার সৃষ্টি করে সেই বাঁধা বলকেই ঘর্ষণ বল বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.15922,
+              0.40261,
+              0.7316,
+              0.42018
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উপর দূর হতে বল প্রয়োগের দ্বারা কিংবা পরস্পরকে নিকটে টানতে চায়, তখন সেই বলকে আকর্ষণ বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.15922,
+              0.43745,
+              0.82768,
+              0.45503
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অপর একটি বস্তুকে দূরে সরিয়ে রাখতে চায়, তখন ঐ বলকে বিকর্ষণ বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.15922,
+              0.4723,
+              0.6367,
+              0.48988
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তাকে ক্রিয়া (Action) বলে আবার সেই সময় দ্বিতীয় বস্তুটিও সমান ও বিপরীতমুখী একটি চাপ প্রথম বস্তুর দিকে দেয়, তখন একে প্রতিক্রিয়া (Reaction) বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.15922,
+              0.54297,
+              0.86921,
+              0.57664
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "নাম নয় শুধু—উৎস ও দিক দেখো।"
+      ],
+      "memory_cue": "নাম নয় শুধু—উৎস ও দিক দেখো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.3",
+      "title": "বলের ক্রিয়াবিন্দুর স্থানান্তর বিধি",
+      "printed_page": 203,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 216,
+      "heading_line": 31,
+      "heading_bbox": [
+        0.11843,
+        0.76891,
+        0.22263,
+        0.78921
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_3",
+      "pdf_page_end": 219,
+      "overview": "দৃঢ় বস্তুর বাহ্যিক প্রভাবের মডেলে বলকে একই ক্রিয়ারেখা বরাবর সরানো যায়।",
+      "description_blocks": [
+        {
+          "text": "ক্রিয়ারেখা বদলালে মুহূর্ত বদলাতে পারে। বস্তুর অভ্যন্তরীণ পীড়নে প্রয়োগবিন্দুর পরিবর্তনের প্রভাব থাকতে পারে।",
+          "pdf_page": 216,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "স্থানান্তর একই ক্রিয়ারেখায়।",
+          "pdf_page": 216,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ভেক্টর রাশি হিসেবে বলকে প্রকাশ করতে পারবেন,",
+          "pdf_page": 216
+        },
+        {
+          "text": "• বলের ক্রিয়াবিন্দুর স্থানান্তর সূত্র বর্ণনা করতে পারবেন,",
+          "pdf_page": 217
+        },
+        {
+          "text": "• সমান বল ও বলের সাম্যবস্থা বর্ণনা করতে পারবেন,",
+          "pdf_page": 217
+        },
+        {
+          "text": "• বলের বিভিন্ন একক বর্ণনা করতে পরবেন।",
+          "pdf_page": 217
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_3_recall01",
+          "question": "সমান্তরাল অন্য রেখায় বল সরালে বাহ্যিক প্রভাব অপরিবর্তিত থাকে?",
+          "answer": "না; অতিরিক্ত যুগল লাগতে পারে।",
+          "source_pdf_page": 216,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0216.webp",
+      "source_pdf_pages": [
+        216,
+        217,
+        218
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0218_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0218_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বলেরস্থানান্তরসূত্র(The principle of transmissibility of a force): একটিবলকোনোদৃঢ়বস্তুরকোনোএকটিবিন্দুতেক্রিয়াশীলহলে যদিএরক্রিয়ারেখাবরাবরবস্তুটিরঅপরএকবিন্দুতেযদিএরপ্রয়োগবিন্দুরস্থানান্তরকরাহয়, তাহলেবস্তুটিরউপরবলটিরক্রিয়াফলেরকোনোপরিবর্তনহবেনা।এটিইবলেরপ্রয়োগবিন্দু স্থানান্তরসূত্র।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.43055,
+              0.72882,
+              0.50479
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য:কোনোবলেরক্রিয়ারেখারউপরিস্থযেকোনোবিন্দুকেএবলেরক্রিয়াবিন্দুহিসেবেগণ্যকরাযায়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.67122,
+              0.70333,
+              0.73267
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমানবলওবলের সাম্যবস্থা(Equal forces and equilibrium of forces): বলবিদ্যায়দুইটিসমানবলবলতেএমনদুইটিবলবুঝায়যাদেরপ্রত্যেকেসমানসমানভরেরউপরক্রিয়াশীলহলেসমানসমানত্বরণউৎপন্ন হয়।স্থিতিবিদ্যায়সমান বলবলতে–বিপরীতমুখীদুইটিবলেরক্রিয়াসত্ত্বেওযদিএকটিবস্তু-কণাস্থিরথাকে, তবেঐবলদুইটিকেসমানবলাহয়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.74448,
+              0.88807,
+              0.8963
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুইটিসমানবলেরবিপরীতমুখীক্রিয়ায়কিংবা, দুই-এরঅধিকবলেরক্রিয়াতেওবস্তুবিশেষস্থিরবাসাম্যবস্থায়থাকতেপারে।সুতরাং যদিদুইবাততোধিকবলেরঅধীনএকটিবস্তুস্থিরথাকে, তখন বলসাম্য(equilibrium)প্রতিষ্ঠিতহয়।এইরূপক্ষেত্রেবলগুলোকেসাম্যাবস্থায়আছেবলাহয়।সাম্যাবস্থায়ক্রিয়াশীলবলসমূহেরলব্ধি বলশূন্য।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.74448,
+              0.88807,
+              0.8963
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিন্দুতে যদি এর প্রয়োগবিন্দুর স্থানান্তর করা হয়, তাহলে বস্তুটির উপর বলটির ক্রিয়াফলের কোনো পরিবর্তন হবে না।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.15922,
+              0.61297,
+              0.8692,
+              0.64685
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "(iv) অভিকর্ষীয় একক:C. G. S. পদ্ধতিতে বলের পরম একক ডাইন এবং অভিকর্ষীয় একক গ্রাম-ওজন।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.11765,
+              0.34176,
+              0.88805,
+              0.45482
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বলেরস্থানান্তরসূত্র(The principle of transmissibility of a force): একটিবলকোনোদৃঢ়বস্তুরকোনোএকটিবিন্দুতেক্রিয়াশীলহলে যদিএরক্রিয়ারেখাবরাবরবস্তুটিরঅপরএকবিন্দুতেযদিএরপ্রয়োগবিন্দুরস্থানান্তরকরাহয়, তাহলেবস্তুটিরউপরবলটিরক্রিয়াফলেরকোনোপরিবর্তনহবেনা।এটিইবলেরপ্রয়োগবিন্দু স্থানান্তরসূত্র।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.43055,
+              0.72882,
+              0.50479
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য:কোনোবলেরক্রিয়ারেখারউপরিস্থযেকোনোবিন্দুকেএবলেরক্রিয়াবিন্দুহিসেবেগণ্যকরাযায়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.67122,
+              0.70333,
+              0.73267
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমানবলওবলের সাম্যবস্থা(Equal forces and equilibrium of forces): বলবিদ্যায়দুইটিসমানবলবলতেএমনদুইটিবলবুঝায়যাদেরপ্রত্যেকেসমানসমানভরেরউপরক্রিয়াশীলহলেসমানসমানত্বরণউৎপন্ন হয়।স্থিতিবিদ্যায়সমান বলবলতে–বিপরীতমুখীদুইটিবলেরক্রিয়াসত্ত্বেওযদিএকটিবস্তু-কণাস্থিরথাকে, তবেঐবলদুইটিকেসমানবলাহয়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.74448,
+              0.88807,
+              0.8963
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুইটিসমানবলেরবিপরীতমুখীক্রিয়ায়কিংবা, দুই-এরঅধিকবলেরক্রিয়াতেওবস্তুবিশেষস্থিরবাসাম্যবস্থায়থাকতেপারে।সুতরাং যদিদুইবাততোধিকবলেরঅধীনএকটিবস্তুস্থিরথাকে, তখন বলসাম্য(equilibrium)প্রতিষ্ঠিতহয়।এইরূপক্ষেত্রেবলগুলোকেসাম্যাবস্থায়আছেবলাহয়।সাম্যাবস্থায়ক্রিয়াশীলবলসমূহেরলব্ধি বলশূন্য।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.74448,
+              0.88807,
+              0.8963
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বলেরস্থানান্তরসূত্র(The principle of transmissibility of a force): একটিবলকোনোদৃঢ়বস্তুরকোনোএকটিবিন্দুতেক্রিয়াশীলহলে যদিএরক্রিয়ারেখাবরাবরবস্তুটিরঅপরএকবিন্দুতেযদিএরপ্রয়োগবিন্দুরস্থানান্তরকরাহয়, তাহলেবস্তুটিরউপরবলটিরক্রিয়াফলেরকোনোপরিবর্তনহবেনা।এটিইবলেরপ্রয়োগবিন্দু স্থানান্তরসূত্র।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.43055,
+              0.72882,
+              0.50479
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য:কোনোবলেরক্রিয়ারেখারউপরিস্থযেকোনোবিন্দুকেএবলেরক্রিয়াবিন্দুহিসেবেগণ্যকরাযায়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.67122,
+              0.70333,
+              0.73267
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমানবলওবলের সাম্যবস্থা(Equal forces and equilibrium of forces): বলবিদ্যায়দুইটিসমানবলবলতেএমনদুইটিবলবুঝায়যাদেরপ্রত্যেকেসমানসমানভরেরউপরক্রিয়াশীলহলেসমানসমানত্বরণউৎপন্ন হয়।স্থিতিবিদ্যায়সমান বলবলতে–বিপরীতমুখীদুইটিবলেরক্রিয়াসত্ত্বেওযদিএকটিবস্তু-কণাস্থিরথাকে, তবেঐবলদুইটিকেসমানবলাহয়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.74448,
+              0.88807,
+              0.8963
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুইটিসমানবলেরবিপরীতমুখীক্রিয়ায়কিংবা, দুই-এরঅধিকবলেরক্রিয়াতেওবস্তুবিশেষস্থিরবাসাম্যবস্থায়থাকতেপারে।সুতরাং যদিদুইবাততোধিকবলেরঅধীনএকটিবস্তুস্থিরথাকে, তখন বলসাম্য(equilibrium)প্রতিষ্ঠিতহয়।এইরূপক্ষেত্রেবলগুলোকেসাম্যাবস্থায়আছেবলাহয়।সাম্যাবস্থায়ক্রিয়াশীলবলসমূহেরলব্ধি বলশূন্য।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.74448,
+              0.88807,
+              0.8963
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(iv) অভিকর্ষীয় একক:C. G. S. পদ্ধতিতে বলের পরম একক ডাইন এবং অভিকর্ষীয় একক গ্রাম-ওজন।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.11765,
+              0.34176,
+              0.88805,
+              0.45482
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "বলেরস্থানান্তরসূত্র(The principle of transmissibility of a force): একটিবলকোনোদৃঢ়বস্তুরকোনোএকটিবিন্দুতেক্রিয়াশীলহলে যদিএরক্রিয়ারেখাবরাবরবস্তুটিরঅপরএকবিন্দুতেযদিএরপ্রয়োগবিন্দুরস্থানান্তরকরাহয়, তাহলেবস্তুটিরউপরবলটিরক্রিয়াফলেরকোনোপরিবর্তনহবেনা।এটিইবলেরপ্রয়োগবিন্দু স্থানান্তরসূত্র।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.43055,
+              0.72882,
+              0.50479
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "স্থানান্তর একই ক্রিয়ারেখায়।"
+      ],
+      "memory_cue": "স্থানান্তর একই ক্রিয়ারেখায়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.4",
+      "title": "সমবিন্দু দুইটি বলের লব্ধি",
+      "printed_page": 206,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 219,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.11882,
+        0.21679,
+        0.22259,
+        0.23709
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_4",
+      "pdf_page_end": 223,
+      "overview": "সমবিন্দু দুই বলের লব্ধি ভেক্টর যোগে পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "মধ্যবর্তী কোণ θ হলে R²=P²+Q²+২PQ cosθ। লব্ধির মানের সঙ্গে দিকও নির্ণয় করতে হয়।",
+          "pdf_page": 219,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মান সরাসরি যোগ কেবল একই দিকে।",
+          "pdf_page": 219,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• সমবিন্দু বল কী বর্ণনা করতে পারবেন,",
+          "pdf_page": 219
+        },
+        {
+          "text": "• বলের লব্ধি বর্ণনা করতে পারবেন,",
+          "pdf_page": 219
+        },
+        {
+          "text": "• বলের সামান্তরিক সূত্র বর্ণনা ও ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 219
+        },
+        {
+          "text": "• বলের ত্রিভূজ সূত্র বর্ণনা ও ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 219
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_4_recall01",
+          "question": "সমান বিপরীত দুই বলের লব্ধি কত?",
+          "answer": "শূন্য।",
+          "source_pdf_page": 219,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0219.webp",
+      "source_pdf_pages": [
+        219,
+        220,
+        221,
+        222
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0220_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0220_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0221_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0221_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0221_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0222_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0222_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0223_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সমবিন্দু বল (Concurrent Forces): যদি দুই বা ততোধিক বলের ক্রিয়ারেখা একটি বিন্দুতে মিলিত হয়, তখন ক্রিয়ারত ঐ বল সমূহকে সমবিন্দু বল বলে।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.11765,
+              0.49448,
+              0.88804,
+              0.82024
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলের লব্ধি(Resultant of Forces)ওউপাংশ(Conponents): যখনদুইবাততোধিকবলকোনোজড়বস্তুরউপরযুগপৎভাবে(simultaneously) ক্রিয়াশীলহয়এবংএদেরক্রিয়ারফলাফলকেএকটিমাত্রবলদ্বারাসূচিতকরাযায়, তখন সেইপ্রাপ্তএকক(single) বলটিকেলব্ধি বলবলাহয়।যখন লব্ধিবলেরপ্রভাবঐবস্তুরউপরপ্রয়োগকৃতবলগুলোরসম্মিলিতক্রিয়ারসমানহয় তখন ঐক্রিয়াশীলবলগুলোকেইলব্ধিবলেরউপাংশ(Component)বলাহয়।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.11765,
+              0.49448,
+              0.88804,
+              0.82024
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলেরসামান্তরিকসূত্র(Parallelogram Low of forces) কোনোবস্তুরএকটিবিন্দুতেক্রিয়াশীলদুইটিবলযদি ঐবিন্দুদিয়েঅঙ্কিতএকটিসামান্তরিকেরদুইটিসন্নিহিতবাহুদ্বারামানে, ক্রিয়ারেখায় ও দিকে নির্দেশিতহয়তাহলেবলদ্বয়েরলব্ধিরমান, ক্রিয়ারেখাওদিকসামান্তরিকটির উক্ত সন্নিহিত বাহুদ্বয়েরঐকৌণিকবিন্দুগামীকর্ণদ্বারানির্দেশিতহবে।",
+            "pdf_page": 220,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.20482
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলের ত্রিভুজ সূত্র (Law of Triangle of Forces) কোনো বস্তুকণায় একই বিন্দুতে যুগপৎভাবে ক্রিয়াশীল দুইটি বলকে, যদি কোনো ত্রিভুজের দুইটি বাহু দ্বারা দিকে, মানে ও একই ক্রমে সূচিত করা যায়, তাহলে উক্ত ত্রিভুজের তৃতীয় বাহু দ্বারা বল দুইটির লব্ধির দিক ও মান বিপরীত ক্রম অনুযায়ী সূচিত হয়।",
+            "pdf_page": 221,
+            "bbox_normalized": [
+              0.11765,
+              0.4063,
+              0.88804,
+              0.59694
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ 2: যদি একটি বিন্দুর উপর ক্রিয়াশীল দুইটি বলের লব্ধি এদের একটির সাথে লম্বভাবে অবস্থিত হয় এবং এর মান অপর বলটির মানের এক-তৃতীয়াংশ হয়, তবে দেখান যে, বৃহত্তর বল ও ক্ষুদ্রতর বলের মানের অনুপাত 3 : 2 2 ।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.11765,
+              0.45085,
+              0.88809,
+              0.48785
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ 3:একটি বস্তুকণার উপর ক্রিয়াশীল Pএবং Qমানের দুইটি বলের লব্ধির মান 3 Qএবং উহার দিক Pবলের দিকের সাথে 30° কোণ উৎপন্ন করে।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.11765,
+              0.64327,
+              0.88803,
+              0.67882
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সমবিন্দু বল (Concurrent Forces): যদি দুই বা ততোধিক বলের ক্রিয়ারেখা একটি বিন্দুতে মিলিত হয়, তখন ক্রিয়ারত ঐ বল সমূহকে সমবিন্দু বল বলে।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.11765,
+              0.49448,
+              0.88804,
+              0.82024
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলের লব্ধি(Resultant of Forces)ওউপাংশ(Conponents): যখনদুইবাততোধিকবলকোনোজড়বস্তুরউপরযুগপৎভাবে(simultaneously) ক্রিয়াশীলহয়এবংএদেরক্রিয়ারফলাফলকেএকটিমাত্রবলদ্বারাসূচিতকরাযায়, তখন সেইপ্রাপ্তএকক(single) বলটিকেলব্ধি বলবলাহয়।যখন লব্ধিবলেরপ্রভাবঐবস্তুরউপরপ্রয়োগকৃতবলগুলোরসম্মিলিতক্রিয়ারসমানহয় তখন ঐক্রিয়াশীলবলগুলোকেইলব্ধিবলেরউপাংশ(Component)বলাহয়।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.11765,
+              0.49448,
+              0.88804,
+              0.82024
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলেরসামান্তরিকসূত্র(Parallelogram Low of forces) কোনোবস্তুরএকটিবিন্দুতেক্রিয়াশীলদুইটিবলযদি ঐবিন্দুদিয়েঅঙ্কিতএকটিসামান্তরিকেরদুইটিসন্নিহিতবাহুদ্বারামানে, ক্রিয়ারেখায় ও দিকে নির্দেশিতহয়তাহলেবলদ্বয়েরলব্ধিরমান, ক্রিয়ারেখাওদিকসামান্তরিকটির উক্ত সন্নিহিত বাহুদ্বয়েরঐকৌণিকবিন্দুগামীকর্ণদ্বারানির্দেশিতহবে।",
+            "pdf_page": 220,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.20482
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলের ত্রিভুজ সূত্র (Law of Triangle of Forces) কোনো বস্তুকণায় একই বিন্দুতে যুগপৎভাবে ক্রিয়াশীল দুইটি বলকে, যদি কোনো ত্রিভুজের দুইটি বাহু দ্বারা দিকে, মানে ও একই ক্রমে সূচিত করা যায়, তাহলে উক্ত ত্রিভুজের তৃতীয় বাহু দ্বারা বল দুইটির লব্ধির দিক ও মান বিপরীত ক্রম অনুযায়ী সূচিত হয়।",
+            "pdf_page": 221,
+            "bbox_normalized": [
+              0.11765,
+              0.4063,
+              0.88804,
+              0.59694
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সমবিন্দু বল (Concurrent Forces): যদি দুই বা ততোধিক বলের ক্রিয়ারেখা একটি বিন্দুতে মিলিত হয়, তখন ক্রিয়ারত ঐ বল সমূহকে সমবিন্দু বল বলে।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.11765,
+              0.49448,
+              0.88804,
+              0.82024
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলের লব্ধি(Resultant of Forces)ওউপাংশ(Conponents): যখনদুইবাততোধিকবলকোনোজড়বস্তুরউপরযুগপৎভাবে(simultaneously) ক্রিয়াশীলহয়এবংএদেরক্রিয়ারফলাফলকেএকটিমাত্রবলদ্বারাসূচিতকরাযায়, তখন সেইপ্রাপ্তএকক(single) বলটিকেলব্ধি বলবলাহয়।যখন লব্ধিবলেরপ্রভাবঐবস্তুরউপরপ্রয়োগকৃতবলগুলোরসম্মিলিতক্রিয়ারসমানহয় তখন ঐক্রিয়াশীলবলগুলোকেইলব্ধিবলেরউপাংশ(Component)বলাহয়।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.11765,
+              0.49448,
+              0.88804,
+              0.82024
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলেরসামান্তরিকসূত্র(Parallelogram Low of forces) কোনোবস্তুরএকটিবিন্দুতেক্রিয়াশীলদুইটিবলযদি ঐবিন্দুদিয়েঅঙ্কিতএকটিসামান্তরিকেরদুইটিসন্নিহিতবাহুদ্বারামানে, ক্রিয়ারেখায় ও দিকে নির্দেশিতহয়তাহলেবলদ্বয়েরলব্ধিরমান, ক্রিয়ারেখাওদিকসামান্তরিকটির উক্ত সন্নিহিত বাহুদ্বয়েরঐকৌণিকবিন্দুগামীকর্ণদ্বারানির্দেশিতহবে।",
+            "pdf_page": 220,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.20482
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলের ত্রিভুজ সূত্র (Law of Triangle of Forces) কোনো বস্তুকণায় একই বিন্দুতে যুগপৎভাবে ক্রিয়াশীল দুইটি বলকে, যদি কোনো ত্রিভুজের দুইটি বাহু দ্বারা দিকে, মানে ও একই ক্রমে সূচিত করা যায়, তাহলে উক্ত ত্রিভুজের তৃতীয় বাহু দ্বারা বল দুইটির লব্ধির দিক ও মান বিপরীত ক্রম অনুযায়ী সূচিত হয়।",
+            "pdf_page": 221,
+            "bbox_normalized": [
+              0.11765,
+              0.4063,
+              0.88804,
+              0.59694
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ 2: যদি একটি বিন্দুর উপর ক্রিয়াশীল দুইটি বলের লব্ধি এদের একটির সাথে লম্বভাবে অবস্থিত হয় এবং এর মান অপর বলটির মানের এক-তৃতীয়াংশ হয়, তবে দেখান যে, বৃহত্তর বল ও ক্ষুদ্রতর বলের মানের অনুপাত 3 : 2 2 ।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.11765,
+              0.45085,
+              0.88809,
+              0.48785
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ 3:একটি বস্তুকণার উপর ক্রিয়াশীল Pএবং Qমানের দুইটি বলের লব্ধির মান 3 Qএবং উহার দিক Pবলের দিকের সাথে 30° কোণ উৎপন্ন করে।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.11765,
+              0.64327,
+              0.88803,
+              0.67882
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "বলেরসামান্তরিকসূত্র(Parallelogram Low of forces) কোনোবস্তুরএকটিবিন্দুতেক্রিয়াশীলদুইটিবলযদি ঐবিন্দুদিয়েঅঙ্কিতএকটিসামান্তরিকেরদুইটিসন্নিহিতবাহুদ্বারামানে, ক্রিয়ারেখায় ও দিকে নির্দেশিতহয়তাহলেবলদ্বয়েরলব্ধিরমান, ক্রিয়ারেখাওদিকসামান্তরিকটির উক্ত সন্নিহিত বাহুদ্বয়েরঐকৌণিকবিন্দুগামীকর্ণদ্বারানির্দেশিতহবে।",
+            "pdf_page": 220,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.20482
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলের ত্রিভুজ সূত্র (Law of Triangle of Forces) কোনো বস্তুকণায় একই বিন্দুতে যুগপৎভাবে ক্রিয়াশীল দুইটি বলকে, যদি কোনো ত্রিভুজের দুইটি বাহু দ্বারা দিকে, মানে ও একই ক্রমে সূচিত করা যায়, তাহলে উক্ত ত্রিভুজের তৃতীয় বাহু দ্বারা বল দুইটির লব্ধির দিক ও মান বিপরীত ক্রম অনুযায়ী সূচিত হয়।",
+            "pdf_page": 221,
+            "bbox_normalized": [
+              0.11765,
+              0.4063,
+              0.88804,
+              0.59694
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "মান সরাসরি যোগ কেবল একই দিকে।"
+      ],
+      "memory_cue": "মান সরাসরি যোগ কেবল একই দিকে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.5",
+      "title": "নির্দিষ্ট দিকে দুইটি বলের অংশক",
+      "printed_page": 213,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 223,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_5",
+      "pdf_page_end": 225,
+      "overview": "নির্দিষ্ট দিকে বলের অংশক বলের সেই দিকীয় প্রক্ষেপণ।",
+      "description_blocks": [
+        {
+          "text": "দিকের সঙ্গে θ কোণ হলে অংশক F cosθ। বিপরীত দিকে হলে ঋণাত্মক অংশক পাওয়া যায়।",
+          "pdf_page": 223,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কোণ নির্বাচিত দিক থেকে মাপো।",
+          "pdf_page": 223,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_5_recall01",
+          "question": "বল দিকটির লম্ব হলে অংশক কত?",
+          "answer": "শূন্য।",
+          "source_pdf_page": 223,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0223.webp",
+      "source_pdf_pages": [
+        223,
+        224
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0223_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0224_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0224_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0225_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0225_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এদের ক্ষুদ্রতরটি 8 Nএবং এদের লব্ধি ও বৃহত্তর বলের সমষ্টি 288 N।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.11765,
+              0.78024,
+              0.88802,
+              0.89422
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ 5:Pএবং Qমানের বলদ্বয়ের লব্ধির মান R; Qকে দ্বিগুণ করলে, Rদ্বিগুণ হয় এবং Q-এর দিক বিপরীতমুখী করলে Rপুনরায় দ্বিগুণ হয়।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.11765,
+              0.36176,
+              0.88804,
+              0.62361
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক্রিয়ার ফলাফলকে একটি মাত্র বল দ্বারা সূচিত করা যায়, তখন সেই প্রাপ্ত একক (single) বলটিকে লব্ধি বল বলা হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.15922,
+              0.69236,
+              0.8692,
+              0.72655
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উদাহরণ 7:দুইটি বল পরস্পর লম্বাভিমুখে ক্রিয়া করলে তাদের লব্ধি 10 কিলোগ্রাম ওজন হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.11765,
+              0.22085,
+              0.88801,
+              0.35876
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি তারা 60° কোণ করে ক্রিয়া করে তাহলে লব্ধি 13 কিলোগ্রাম ওজন হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.11765,
+              0.22085,
+              0.88801,
+              0.35876
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এদের মধ্যবর্তী কোণ 90° হলে লব্ধি 10কিলোগ্রাম ওজন এবং মধ্যবর্তী কোণ 60° হলে লব্ধি 13কিলোগ্রাম ওজন হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.11765,
+              0.22085,
+              0.88801,
+              0.35876
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এদের ক্ষুদ্রতরটি 8 Nএবং এদের লব্ধি ও বৃহত্তর বলের সমষ্টি 288 N।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.11765,
+              0.78024,
+              0.88802,
+              0.89422
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ 5:Pএবং Qমানের বলদ্বয়ের লব্ধির মান R; Qকে দ্বিগুণ করলে, Rদ্বিগুণ হয় এবং Q-এর দিক বিপরীতমুখী করলে Rপুনরায় দ্বিগুণ হয়।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.11765,
+              0.36176,
+              0.88804,
+              0.62361
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক্রিয়ার ফলাফলকে একটি মাত্র বল দ্বারা সূচিত করা যায়, তখন সেই প্রাপ্ত একক (single) বলটিকে লব্ধি বল বলা হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.15922,
+              0.69236,
+              0.8692,
+              0.72655
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উদাহরণ 7:দুইটি বল পরস্পর লম্বাভিমুখে ক্রিয়া করলে তাদের লব্ধি 10 কিলোগ্রাম ওজন হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.11765,
+              0.22085,
+              0.88801,
+              0.35876
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এদের ক্ষুদ্রতরটি 8 Nএবং এদের লব্ধি ও বৃহত্তর বলের সমষ্টি 288 N।",
+            "pdf_page": 223,
+            "bbox_normalized": [
+              0.11765,
+              0.78024,
+              0.88802,
+              0.89422
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কোণ নির্বাচিত দিক থেকে মাপো।"
+      ],
+      "memory_cue": "কোণ নির্বাচিত দিক থেকে মাপো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.6",
+      "title": "বলের লম্বাংশক",
+      "printed_page": 215,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 225,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_6",
+      "pdf_page_end": 230,
+      "overview": "লম্ব অক্ষের উপাংশে বলজোট সহজে যোগ করা যায়।",
+      "description_blocks": [
+        {
+          "text": "Fx=F cosθ ও Fy=F sinθ, θ x-অক্ষ থেকে হলে। প্রতিটি অক্ষে চিহ্নসহ সব বল যোগ করো।",
+          "pdf_page": 225,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "উপাংশ যোগ, তারপর লব্ধির মান।",
+          "pdf_page": 225,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_6_recall01",
+          "question": "ΣFx=৩, ΣFy=৪ হলে লব্ধি কত?",
+          "answer": "৫, সামঞ্জস্যপূর্ণ বলের এককে।",
+          "source_pdf_page": 225,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0225.webp",
+      "source_pdf_pages": [
+        225,
+        227,
+        228,
+        229
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0225_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0225_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0226_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0227_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0228_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0229_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0229_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0229_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0230_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0230_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বলেরবিশ্লেষণ (Resolution of Forces) দুইবাততোধিকবলেরসংশ্লেষণেবাসংযোজনেযেমনএকটিমাত্রবলবালব্ধিবলপাওয়াযায়, তেমনএকটিমাত্রবলকেভেঙ্গেবাবিভাজনকরেদুইবাততোধিকবলেপরিণতকরাকেবলেরবিশ্লেষণবলে।এভাবেবিশ্লিষ্টবলগুলোকেপ্র থমোক্তঐবলটিরউপাংশবাঅংশকওপ্রথমোক্তবলটিকেএইউপাংশগুলোরলব্ধিবলবলে।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.36509,
+              0.87805,
+              0.51358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সামান্তরিকসূত্রঅনুসারেএইরূপকর্ণেরসন্নিহিতদুইটিবাহুরদ্বারাবলেরদুইটিউপাংশদিকেওমানেনির্দেশিতহবে।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.36509,
+              0.87805,
+              0.51358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিদ্যমান যে, প্রত্যেক বল অপর দুই বলের মধ্যবর্তী কোণের সাইনের সমানুপাতিক।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.85206,
+              0.65078,
+              0.86842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটিমাত্র বলকে ভেঙ্গে বা বিভাজন করে দুই বা ততোধিক বলে পরিণত করাকে বলের বিশ্লেষণ বলে।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.15922,
+              0.85085,
+              0.86922,
+              0.90206
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এভাবে বিশ্লিষ্ট বলগুলোকে প্রথমোক্ত ঐ বলটির উপাংশ বা অংশক ও প্রথমোক্ত বলটিকে এই উপাংশগুলোর লব্ধি বল বলে।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.15922,
+              0.85085,
+              0.86922,
+              0.90206
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "লম্বাংশক:সাধারণতঃ একটি নির্দিষ্ট বলকে পরস্পর লম্বভাবে অবস্থিত দুইটি উপাংশে বিশ্লেষণ করলে যে দুইটি উপাংশ বা অংশক বল পাওয়া যায় তাকে লম্বাংশ বা লম্বাংশক বল বলা হয়।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.11765,
+              0.72479,
+              0.88795,
+              0.76055
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বলেরবিশ্লেষণ (Resolution of Forces) দুইবাততোধিকবলেরসংশ্লেষণেবাসংযোজনেযেমনএকটিমাত্রবলবালব্ধিবলপাওয়াযায়, তেমনএকটিমাত্রবলকেভেঙ্গেবাবিভাজনকরেদুইবাততোধিকবলেপরিণতকরাকেবলেরবিশ্লেষণবলে।এভাবেবিশ্লিষ্টবলগুলোকেপ্র থমোক্তঐবলটিরউপাংশবাঅংশকওপ্রথমোক্তবলটিকেএইউপাংশগুলোরলব্ধিবলবলে।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.36509,
+              0.87805,
+              0.51358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সামান্তরিকসূত্রঅনুসারেএইরূপকর্ণেরসন্নিহিতদুইটিবাহুরদ্বারাবলেরদুইটিউপাংশদিকেওমানেনির্দেশিতহবে।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.36509,
+              0.87805,
+              0.51358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিদ্যমান যে, প্রত্যেক বল অপর দুই বলের মধ্যবর্তী কোণের সাইনের সমানুপাতিক।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.85206,
+              0.65078,
+              0.86842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটিমাত্র বলকে ভেঙ্গে বা বিভাজন করে দুই বা ততোধিক বলে পরিণত করাকে বলের বিশ্লেষণ বলে।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.15922,
+              0.85085,
+              0.86922,
+              0.90206
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বলেরবিশ্লেষণ (Resolution of Forces) দুইবাততোধিকবলেরসংশ্লেষণেবাসংযোজনেযেমনএকটিমাত্রবলবালব্ধিবলপাওয়াযায়, তেমনএকটিমাত্রবলকেভেঙ্গেবাবিভাজনকরেদুইবাততোধিকবলেপরিণতকরাকেবলেরবিশ্লেষণবলে।এভাবেবিশ্লিষ্টবলগুলোকেপ্র থমোক্তঐবলটিরউপাংশবাঅংশকওপ্রথমোক্তবলটিকেএইউপাংশগুলোরলব্ধিবলবলে।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.36509,
+              0.87805,
+              0.51358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সামান্তরিকসূত্রঅনুসারেএইরূপকর্ণেরসন্নিহিতদুইটিবাহুরদ্বারাবলেরদুইটিউপাংশদিকেওমানেনির্দেশিতহবে।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.36509,
+              0.87805,
+              0.51358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিদ্যমান যে, প্রত্যেক বল অপর দুই বলের মধ্যবর্তী কোণের সাইনের সমানুপাতিক।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.85206,
+              0.65078,
+              0.86842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটিমাত্র বলকে ভেঙ্গে বা বিভাজন করে দুই বা ততোধিক বলে পরিণত করাকে বলের বিশ্লেষণ বলে।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.15922,
+              0.85085,
+              0.86922,
+              0.90206
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এভাবে বিশ্লিষ্ট বলগুলোকে প্রথমোক্ত ঐ বলটির উপাংশ বা অংশক ও প্রথমোক্ত বলটিকে এই উপাংশগুলোর লব্ধি বল বলে।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.15922,
+              0.85085,
+              0.86922,
+              0.90206
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "সামান্তরিকসূত্রঅনুসারেএইরূপকর্ণেরসন্নিহিতদুইটিবাহুরদ্বারাবলেরদুইটিউপাংশদিকেওমানেনির্দেশিতহবে।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.36509,
+              0.87805,
+              0.51358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিদ্যমান যে, প্রত্যেক বল অপর দুই বলের মধ্যবর্তী কোণের সাইনের সমানুপাতিক।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.85206,
+              0.65078,
+              0.86842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "উপাংশ যোগ, তারপর লব্ধির মান।"
+      ],
+      "memory_cue": "উপাংশ যোগ, তারপর লব্ধির মান।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.7",
+      "title": "বলজোটের সাম্যাবস্থা",
+      "printed_page": 220,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 230,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_7",
+      "pdf_page_end": 235,
+      "overview": "কণার সাম্যে লব্ধি বল শূন্য।",
+      "description_blocks": [
+        {
+          "text": "দৃঢ় বস্তুর সাম্যে ঘূর্ণনের প্রবণতাও শূন্য হতে হয়। একই বস্তুর সব বাহ্যিক বল দিয়ে মুক্ত-বস্তু চিত্র আঁকো।",
+          "pdf_page": 230,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ΣF=০; দৃঢ় বস্তুর জন্য ΣM=০-ও লাগে।",
+          "pdf_page": 230,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_7_recall01",
+          "question": "সমবেগে চলা বস্তু সাম্যে থাকতে পারে?",
+          "answer": "হ্যাঁ, লব্ধি বল শূন্য হলে।",
+          "source_pdf_page": 230,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0230.webp",
+      "source_pdf_pages": [
+        230,
+        231,
+        234
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0230_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0230_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0231_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0232_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0233_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0233_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0234_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0235_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0235_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বলের লম্বাংশক সম্পর্কিত একটি উপপাদ্য একই বিন্দুতেক্রিয়াশীল দুইটিসমবিন্দুবলের যেকোনো নির্দিষ্ট দিক বরাবরলম্বাংশকেরবীজগণিতীয় যোগফল ঐএকইদিকেবলগুলোরলব্ধিরলম্বাংশকেরসমান।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.11765,
+              0.32206,
+              0.88802,
+              0.37721
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য: একই বিন্দুতে ক্রিয়াশীল যেকোনো সংখ্যক একতলীয় বলের ক্ষেত্রে লম্বাংশক সম্পর্কীয় উপপাদ্যটি সত্য হবে অর্থাৎ একই বিন্দুগামী যেকোনো সংখ্যক সমতলীয় বল ক্রিয়াশীল হলে নির্দিষ্ট দিক বরাবর বলগুলোর লম্বংাশকের বীজগাণিতিক যোগফল ঐ একই দিকে লব্ধির লম্বাংশকের সমান।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.24024
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই বিন্দুতে ক্রিয়াশীল কয়েকটি সামতলিক বলের সাম্যাবস্থার শর্ত কোনো বস্তুকণার উপর ক্রিয়াশীল একাধিক বলের লব্ধি শূন্য হলে বলগুলো সাম্যাবস্থার সৃষ্টি করে।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.73267,
+              0.88804,
+              0.88448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii) কোনো বস্তুকণার উপর দুইয়ের অধিক ক্রিয়াশীল সমতলীয় বল যদি ক্রিয়াশীল বলের সমসংখ্যক বাহুবিশিষ্ট কোনো বহুভুজ দ্বারা একই ক্রমে সূচীত করা যায় তাহলে বলগুলো সাম্যাবস্থার সৃষ্টি করে।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.73267,
+              0.88804,
+              0.88448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(iii) ভিন্ন ভিন্ন রেখা বরাবর ক্রিয়াশীল তিনটি বল সাম্যাবস্থার সৃষ্টি করে যদি প্রত্যেকটি বল অপর দুইটি বলের অন্তর্গত কোণের সাইনের সমানুপাতিক হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.73267,
+              0.88804,
+              0.88448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার তিনটি বলের যেকোনো দুইটি বলের লব্ধি তৃতীয়টির সমান ও বিপরীত হলেও বলত্রয় সাম্যাবস্থার সৃষ্টি করে।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.73267,
+              0.88804,
+              0.88448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বলের লম্বাংশক সম্পর্কিত একটি উপপাদ্য একই বিন্দুতেক্রিয়াশীল দুইটিসমবিন্দুবলের যেকোনো নির্দিষ্ট দিক বরাবরলম্বাংশকেরবীজগণিতীয় যোগফল ঐএকইদিকেবলগুলোরলব্ধিরলম্বাংশকেরসমান।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.11765,
+              0.32206,
+              0.88802,
+              0.37721
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য: একই বিন্দুতে ক্রিয়াশীল যেকোনো সংখ্যক একতলীয় বলের ক্ষেত্রে লম্বাংশক সম্পর্কীয় উপপাদ্যটি সত্য হবে অর্থাৎ একই বিন্দুগামী যেকোনো সংখ্যক সমতলীয় বল ক্রিয়াশীল হলে নির্দিষ্ট দিক বরাবর বলগুলোর লম্বংাশকের বীজগাণিতিক যোগফল ঐ একই দিকে লব্ধির লম্বাংশকের সমান।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.24024
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই বিন্দুতে ক্রিয়াশীল কয়েকটি সামতলিক বলের সাম্যাবস্থার শর্ত কোনো বস্তুকণার উপর ক্রিয়াশীল একাধিক বলের লব্ধি শূন্য হলে বলগুলো সাম্যাবস্থার সৃষ্টি করে।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.73267,
+              0.88804,
+              0.88448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii) কোনো বস্তুকণার উপর দুইয়ের অধিক ক্রিয়াশীল সমতলীয় বল যদি ক্রিয়াশীল বলের সমসংখ্যক বাহুবিশিষ্ট কোনো বহুভুজ দ্বারা একই ক্রমে সূচীত করা যায় তাহলে বলগুলো সাম্যাবস্থার সৃষ্টি করে।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.73267,
+              0.88804,
+              0.88448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বলের লম্বাংশক সম্পর্কিত একটি উপপাদ্য একই বিন্দুতেক্রিয়াশীল দুইটিসমবিন্দুবলের যেকোনো নির্দিষ্ট দিক বরাবরলম্বাংশকেরবীজগণিতীয় যোগফল ঐএকইদিকেবলগুলোরলব্ধিরলম্বাংশকেরসমান।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.11765,
+              0.32206,
+              0.88802,
+              0.37721
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য: একই বিন্দুতে ক্রিয়াশীল যেকোনো সংখ্যক একতলীয় বলের ক্ষেত্রে লম্বাংশক সম্পর্কীয় উপপাদ্যটি সত্য হবে অর্থাৎ একই বিন্দুগামী যেকোনো সংখ্যক সমতলীয় বল ক্রিয়াশীল হলে নির্দিষ্ট দিক বরাবর বলগুলোর লম্বংাশকের বীজগাণিতিক যোগফল ঐ একই দিকে লব্ধির লম্বাংশকের সমান।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.24024
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই বিন্দুতে ক্রিয়াশীল কয়েকটি সামতলিক বলের সাম্যাবস্থার শর্ত কোনো বস্তুকণার উপর ক্রিয়াশীল একাধিক বলের লব্ধি শূন্য হলে বলগুলো সাম্যাবস্থার সৃষ্টি করে।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.73267,
+              0.88804,
+              0.88448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii) কোনো বস্তুকণার উপর দুইয়ের অধিক ক্রিয়াশীল সমতলীয় বল যদি ক্রিয়াশীল বলের সমসংখ্যক বাহুবিশিষ্ট কোনো বহুভুজ দ্বারা একই ক্রমে সূচীত করা যায় তাহলে বলগুলো সাম্যাবস্থার সৃষ্টি করে।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.73267,
+              0.88804,
+              0.88448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(iii) ভিন্ন ভিন্ন রেখা বরাবর ক্রিয়াশীল তিনটি বল সাম্যাবস্থার সৃষ্টি করে যদি প্রত্যেকটি বল অপর দুইটি বলের অন্তর্গত কোণের সাইনের সমানুপাতিক হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.73267,
+              0.88804,
+              0.88448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার তিনটি বলের যেকোনো দুইটি বলের লব্ধি তৃতীয়টির সমান ও বিপরীত হলেও বলত্রয় সাম্যাবস্থার সৃষ্টি করে।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.73267,
+              0.88804,
+              0.88448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "(iii) ভিন্ন ভিন্ন রেখা বরাবর ক্রিয়াশীল তিনটি বল সাম্যাবস্থার সৃষ্টি করে যদি প্রত্যেকটি বল অপর দুইটি বলের অন্তর্গত কোণের সাইনের সমানুপাতিক হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.73267,
+              0.88804,
+              0.88448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "ΣF=০; দৃঢ় বস্তুর জন্য ΣM=০-ও লাগে।"
+      ],
+      "memory_cue": "ΣF=০; দৃঢ় বস্তুর জন্য ΣM=০-ও লাগে।",
+      "formula_ids": [
+        "moment"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.8",
+      "title": "সাম্যাবস্থার লামির উপপাদ্য",
+      "printed_page": 225,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 235,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_8",
+      "pdf_page_end": 242,
+      "overview": "লামির উপপাদ্য সাম্যাবস্থায় থাকা তিন সমবিন্দু সমতলীয় বলকে যুক্ত করে।",
+      "description_blocks": [
+        {
+          "text": "প্রতিটি বলকে অন্য দুই বলের মধ্যবর্তী কোণের sin দিয়ে ভাগ করলে একই অনুপাত পাওয়া যায়। এটি যেকোনো সংখ্যক বলের সরাসরি সূত্র নয়।",
+          "pdf_page": 235,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "তিন বল, সমবিন্দু, সমতলীয় ও সাম্য।",
+          "pdf_page": 235,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_8_recall01",
+          "question": "এক বলের নিচে কোন কোণের sin বসে?",
+          "answer": "অন্য দুই বলের মধ্যবর্তী কোণ।",
+          "source_pdf_page": 235,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0235.webp",
+      "source_pdf_pages": [
+        235,
+        238
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0235_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0235_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0236_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0236_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0236_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0237_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0238_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0239_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0240_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0240_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0241_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0241_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0242_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0242_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0242_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "(ii) কোনো বস্তুকণার উপর দুইয়ের অধিক ক্রিয়াশীল সমতলীয় বল যদি ক্রিয়াশীল বলের সমসংখ্যক বাহুবিশিষ্ট কোনো বহুভুজ দ্বারা একই ক্রমে সূচীত করা যায় তাহলে বলগুলো সাম্যাবস্থার সৃষ্টি করে।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.15922,
+              0.66782,
+              0.88803,
+              0.7617
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "(iii) ভিন্ন ভিন্ন রেখা বরাবর ক্রিয়াশীল তিনটি বল সাম্যাবস্থার সৃষ্টি করে যদি প্রত্যেকটি বল অপর দুইটি বলের অন্তর্গত কোণের সাইনের সমানুপাতিক হয়।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.15922,
+              0.66782,
+              0.88803,
+              0.7617
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আবার তিনটি বলের যেকোনো দুইটি বলের লব্ধি তৃতীয়টির সমান ও বিপরীত হলেও বলত্রয় সাম্যাবস্থার সুষ্টি করে।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.15922,
+              0.66782,
+              0.88803,
+              0.7617
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্তুকণাটিস্থিরথাকেতবেবলগুলোসাম্যাবস্থায়থাকবে।এক্ষেত্রেক্রিয়ারতবলগুলোরলব্ধিশূন্যহবে।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.15882,
+              0.55079,
+              0.72611,
+              0.56836
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যেকোনো দুইদিকে ঐ বলগুলোর লম্বাংশকের বীজগণিতীয় সমষ্টি স্বতন্ত্রভাবে শূন্য হওয়াই প্রয়োজনীয় শর্ত।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.15922,
+              0.78291,
+              0.83003,
+              0.80048
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ক্রমানুসারে গৃহীত তিনটি বাহু দ্বারা দিকেও মানে সূচিত হয়, তাহলে বল তিনটি সাম্যাবস্থায় থাকবে।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.15922,
+              0.8217,
+              0.78885,
+              0.83927
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "(ii) কোনো বস্তুকণার উপর দুইয়ের অধিক ক্রিয়াশীল সমতলীয় বল যদি ক্রিয়াশীল বলের সমসংখ্যক বাহুবিশিষ্ট কোনো বহুভুজ দ্বারা একই ক্রমে সূচীত করা যায় তাহলে বলগুলো সাম্যাবস্থার সৃষ্টি করে।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.15922,
+              0.66782,
+              0.88803,
+              0.7617
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "(iii) ভিন্ন ভিন্ন রেখা বরাবর ক্রিয়াশীল তিনটি বল সাম্যাবস্থার সৃষ্টি করে যদি প্রত্যেকটি বল অপর দুইটি বলের অন্তর্গত কোণের সাইনের সমানুপাতিক হয়।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.15922,
+              0.66782,
+              0.88803,
+              0.7617
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আবার তিনটি বলের যেকোনো দুইটি বলের লব্ধি তৃতীয়টির সমান ও বিপরীত হলেও বলত্রয় সাম্যাবস্থার সুষ্টি করে।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.15922,
+              0.66782,
+              0.88803,
+              0.7617
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্তুকণাটিস্থিরথাকেতবেবলগুলোসাম্যাবস্থায়থাকবে।এক্ষেত্রেক্রিয়ারতবলগুলোরলব্ধিশূন্যহবে।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.15882,
+              0.55079,
+              0.72611,
+              0.56836
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "(ii) কোনো বস্তুকণার উপর দুইয়ের অধিক ক্রিয়াশীল সমতলীয় বল যদি ক্রিয়াশীল বলের সমসংখ্যক বাহুবিশিষ্ট কোনো বহুভুজ দ্বারা একই ক্রমে সূচীত করা যায় তাহলে বলগুলো সাম্যাবস্থার সৃষ্টি করে।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.15922,
+              0.66782,
+              0.88803,
+              0.7617
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "(iii) ভিন্ন ভিন্ন রেখা বরাবর ক্রিয়াশীল তিনটি বল সাম্যাবস্থার সৃষ্টি করে যদি প্রত্যেকটি বল অপর দুইটি বলের অন্তর্গত কোণের সাইনের সমানুপাতিক হয়।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.15922,
+              0.66782,
+              0.88803,
+              0.7617
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আবার তিনটি বলের যেকোনো দুইটি বলের লব্ধি তৃতীয়টির সমান ও বিপরীত হলেও বলত্রয় সাম্যাবস্থার সুষ্টি করে।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.15922,
+              0.66782,
+              0.88803,
+              0.7617
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "(iii) ভিন্ন ভিন্ন রেখা বরাবর ক্রিয়াশীল তিনটি বল সাম্যাবস্থার সৃষ্টি করে যদি প্রত্যেকটি বল অপর দুইটি বলের অন্তর্গত কোণের সাইনের সমানুপাতিক হয়।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.15922,
+              0.66782,
+              0.88803,
+              0.7617
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "তিন বল, সমবিন্দু, সমতলীয় ও সাম্য।"
+      ],
+      "memory_cue": "তিন বল, সমবিন্দু, সমতলীয় ও সাম্য।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.9",
+      "title": "সমতলীয় বলজোটের সাম্যাবস্থার শর্ত",
+      "printed_page": 232,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 242,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_9",
+      "pdf_page_end": 254,
+      "overview": "সমতলীয় দৃঢ় বস্তুর সাম্যে দুই অক্ষের বল ও মোট মুহূর্ত শূন্য হয়।",
+      "description_blocks": [
+        {
+          "text": "ΣFx=০, ΣFy=০ এবং নির্বাচিত বিন্দুর সাপেক্ষে ΣM=০ ব্যবহার করো। সুবিধাজনক মুহূর্তবিন্দু অজানা বল বাদ দিতে পারে।",
+          "pdf_page": 242,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বল ও মুহূর্ত—দুটি সাম্য একসঙ্গে।",
+          "pdf_page": 242,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_9_recall01",
+          "question": "একটি বলযুগলের লব্ধি বল শূন্য হলেও ঘূর্ণনপ্রভাব থাকে?",
+          "answer": "হ্যাঁ।",
+          "source_pdf_page": 242,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0242.webp",
+      "source_pdf_pages": [
+        242,
+        244,
+        245,
+        246
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0242_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0242_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0242_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0243_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0244_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0245_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0245_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0245_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0246_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0247_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0248_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0248_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0249_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0249_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0250_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0250_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0250_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0251_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0251_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0252_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0252_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0252_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0253_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0253_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0254_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0254_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যেহেতু বলত্রয় সাম্যাবস্থায় অবস্থিত, সুতরাং P ও Qবলের লব্ধি তৃতীয় বল R-এর সাথে সাম্যাবস্থায় থাকবে।",
+            "pdf_page": 242,
+            "bbox_normalized": [
+              0.11765,
+              0.62267,
+              0.88805,
+              0.77418
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "Oবিন্দু দিয়ে একটিবৃত্ত অঙ্কন করা হলো, যাতে বৃত্তটি বলগুলোর ক্রিয়ারেখাকে যথাক্রমে A, Bও Cবিন্দুতে ছেদ করে।",
+            "pdf_page": 244,
+            "bbox_normalized": [
+              0.11765,
+              0.48055,
+              0.88804,
+              0.55482
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলের মান অপর দুইটি বলের মধ্যবর্তী কোণের সাইনের সমানুপাতিক হবে।",
+            "pdf_page": 245,
+            "bbox_normalized": [
+              0.15922,
+              0.24836,
+              0.63905,
+              0.26594
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বলের মান অপর দুইটির বলের অন্তর্গত কোণের সাইনের সমানুপাতী, তবে বল তিনটি সাম্যাবস্থায় থাকবে।",
+            "pdf_page": 245,
+            "bbox_normalized": [
+              0.15922,
+              0.28685,
+              0.83395,
+              0.30442
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যদি কোনো বস্তুর উপর ক্রিয়াশীল বলসমূহের ক্রিয়ারেখা পরস্পরসমান্তরাল হয়, তাহলে ঐ বল সমূহকে সমান্তরাল বল বলে।",
+            "pdf_page": 246,
+            "bbox_normalized": [
+              0.11765,
+              0.6263,
+              0.88804,
+              0.80519
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুইটি সমান্তরাল বল পরস্পর একই অভিমুখে ক্রিয়াশীল হলে তাদেরকে সদৃশ বা সমমুখী (like) সমান্তরাল বল বলে এবং দুইটি সমান্তরাল বল পরস্পর বিপরীত অভিমুখে ক্রিয়াশীল হলে তাদেরকে অসদৃশ বা বিপরীতমুখী (unlike) সমান্তরাল বল বলে।",
+            "pdf_page": 246,
+            "bbox_normalized": [
+              0.11765,
+              0.81206,
+              0.88804,
+              0.89782
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যেহেতু বলত্রয় সাম্যাবস্থায় অবস্থিত, সুতরাং P ও Qবলের লব্ধি তৃতীয় বল R-এর সাথে সাম্যাবস্থায় থাকবে।",
+            "pdf_page": 242,
+            "bbox_normalized": [
+              0.11765,
+              0.62267,
+              0.88805,
+              0.77418
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "Oবিন্দু দিয়ে একটিবৃত্ত অঙ্কন করা হলো, যাতে বৃত্তটি বলগুলোর ক্রিয়ারেখাকে যথাক্রমে A, Bও Cবিন্দুতে ছেদ করে।",
+            "pdf_page": 244,
+            "bbox_normalized": [
+              0.11765,
+              0.48055,
+              0.88804,
+              0.55482
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলের মান অপর দুইটি বলের মধ্যবর্তী কোণের সাইনের সমানুপাতিক হবে।",
+            "pdf_page": 245,
+            "bbox_normalized": [
+              0.15922,
+              0.24836,
+              0.63905,
+              0.26594
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বলের মান অপর দুইটির বলের অন্তর্গত কোণের সাইনের সমানুপাতী, তবে বল তিনটি সাম্যাবস্থায় থাকবে।",
+            "pdf_page": 245,
+            "bbox_normalized": [
+              0.15922,
+              0.28685,
+              0.83395,
+              0.30442
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যেহেতু বলত্রয় সাম্যাবস্থায় অবস্থিত, সুতরাং P ও Qবলের লব্ধি তৃতীয় বল R-এর সাথে সাম্যাবস্থায় থাকবে।",
+            "pdf_page": 242,
+            "bbox_normalized": [
+              0.11765,
+              0.62267,
+              0.88805,
+              0.77418
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "Oবিন্দু দিয়ে একটিবৃত্ত অঙ্কন করা হলো, যাতে বৃত্তটি বলগুলোর ক্রিয়ারেখাকে যথাক্রমে A, Bও Cবিন্দুতে ছেদ করে।",
+            "pdf_page": 244,
+            "bbox_normalized": [
+              0.11765,
+              0.48055,
+              0.88804,
+              0.55482
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলের মান অপর দুইটি বলের মধ্যবর্তী কোণের সাইনের সমানুপাতিক হবে।",
+            "pdf_page": 245,
+            "bbox_normalized": [
+              0.15922,
+              0.24836,
+              0.63905,
+              0.26594
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বলের মান অপর দুইটির বলের অন্তর্গত কোণের সাইনের সমানুপাতী, তবে বল তিনটি সাম্যাবস্থায় থাকবে।",
+            "pdf_page": 245,
+            "bbox_normalized": [
+              0.15922,
+              0.28685,
+              0.83395,
+              0.30442
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যদি কোনো বস্তুর উপর ক্রিয়াশীল বলসমূহের ক্রিয়ারেখা পরস্পরসমান্তরাল হয়, তাহলে ঐ বল সমূহকে সমান্তরাল বল বলে।",
+            "pdf_page": 246,
+            "bbox_normalized": [
+              0.11765,
+              0.6263,
+              0.88804,
+              0.80519
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুইটি সমান্তরাল বল পরস্পর একই অভিমুখে ক্রিয়াশীল হলে তাদেরকে সদৃশ বা সমমুখী (like) সমান্তরাল বল বলে এবং দুইটি সমান্তরাল বল পরস্পর বিপরীত অভিমুখে ক্রিয়াশীল হলে তাদেরকে অসদৃশ বা বিপরীতমুখী (unlike) সমান্তরাল বল বলে।",
+            "pdf_page": 246,
+            "bbox_normalized": [
+              0.11765,
+              0.81206,
+              0.88804,
+              0.89782
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "বলের মান অপর দুইটি বলের মধ্যবর্তী কোণের সাইনের সমানুপাতিক হবে।",
+            "pdf_page": 245,
+            "bbox_normalized": [
+              0.15922,
+              0.24836,
+              0.63905,
+              0.26594
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বলের মান অপর দুইটির বলের অন্তর্গত কোণের সাইনের সমানুপাতী, তবে বল তিনটি সাম্যাবস্থায় থাকবে।",
+            "pdf_page": 245,
+            "bbox_normalized": [
+              0.15922,
+              0.28685,
+              0.83395,
+              0.30442
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "বল ও মুহূর্ত—দুটি সাম্য একসঙ্গে।"
+      ],
+      "memory_cue": "বল ও মুহূর্ত—দুটি সাম্য একসঙ্গে।",
+      "formula_ids": [
+        "moment"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.10",
+      "title": "ব্যবহারিক",
+      "printed_page": 244,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 254,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch07",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_10",
+      "pdf_page_end": 263,
+      "overview": "ভারবাহী দণ্ড ও বলজোটের ব্যবহারিকে মুহূর্ত ও সাম্য যাচাই করা হয়।",
+      "description_blocks": [
+        {
+          "text": "বলগুলোর ক্রিয়ারেখা ও লম্ব দূরত্ব চিত্রে দাও। প্রতিক্রিয়া ও প্রয়োগবল এক বস্তুতে মিলিয়ে হিসাব করো।",
+          "pdf_page": 254,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মুহূর্তে সরাসরি দণ্ডের দৈর্ঘ্য নয়, লম্ব বাহু লাগে।",
+          "pdf_page": 254,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_7_10_recall01",
+          "question": "কাঁধে ভার নেওয়ার দণ্ডে দূরত্ব বদলালে হাতের বল বদলায় কেন?",
+          "answer": "মুহূর্তের বাহু বদলায়।",
+          "source_pdf_page": 254,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0254.webp",
+      "source_pdf_pages": [
+        254,
+        255,
+        256
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0254_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0254_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0255_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0257_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0258_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0259_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0259_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0259_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0260_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0260_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0260_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0260_04",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0261_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0261_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0262_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0262_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0263_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এখন AB লাঠিটির C তে কাঁধ রেখে লাঠির অপর প্রান্তB-তে হাত দিয়ে নিম্নাভিমুখে যে চাপ দেওয়া হচ্ছে তা Pএবং কাঁধের উপর প্রতিক্রিয়া Rঊর্ধ্বাভিমুখে সক্রিয়।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11765,
+              0.29206,
+              0.88804,
+              0.4824
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ 9:P ওQ মানের দুইটি সদৃশ সমান্তরাল বলের লব্ধি O বিন্দৃতে ক্রিয়া করে।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11765,
+              0.54661,
+              0.88804,
+              0.5824
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবং দুইটি সমান্তরাল বল পরস্পর বিপরীত অভিমুখে ক্রিয়াশীল হলে তাদেরকে অসদৃশ বা বিপরীতমুখী সমান্তরাল বল বলে।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.15922,
+              0.84479,
+              0.86914,
+              0.88048
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমান্তরাল বলসমূহ দুই প্রকার যথা:(i) সদৃশ (like) বা সমমুখী সমান্তরাল বল ও (ii) অসদৃশ (unlike)বা বিপরীতমুখী সমান্তরাল বল।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.15922,
+              0.78661,
+              0.86804,
+              0.82261
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "Q বলদ্বয়ের প্রত্যেকের দিকের সমান্তরাল এবং যার ক্রিয়াবিন্দু P ও Q বলদ্বয়ের ক্রিয়াবিন্দুদ্বয়ের সংযোজক রেখাংশের উপর অবস্থিত এবং ঐ রেখাংশকে বলদ্বয়ের ব্যস্ত অনুপাতে অন্তর্বিভক্ত করে।",
+            "pdf_page": 256,
+            "bbox_normalized": [
+              0.15922,
+              0.09236,
+              0.86919,
+              0.12836
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমরূপ দ-ের ওজন ঐ দ-ের মধ্যবিন্দুতে খাড়া নিম্নদিকে ক্রিয়াশীল।",
+            "pdf_page": 256,
+            "bbox_normalized": [
+              0.15922,
+              0.15055,
+              0.8692,
+              0.18624
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এখন AB লাঠিটির C তে কাঁধ রেখে লাঠির অপর প্রান্তB-তে হাত দিয়ে নিম্নাভিমুখে যে চাপ দেওয়া হচ্ছে তা Pএবং কাঁধের উপর প্রতিক্রিয়া Rঊর্ধ্বাভিমুখে সক্রিয়।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11765,
+              0.29206,
+              0.88804,
+              0.4824
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ 9:P ওQ মানের দুইটি সদৃশ সমান্তরাল বলের লব্ধি O বিন্দৃতে ক্রিয়া করে।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11765,
+              0.54661,
+              0.88804,
+              0.5824
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবং দুইটি সমান্তরাল বল পরস্পর বিপরীত অভিমুখে ক্রিয়াশীল হলে তাদেরকে অসদৃশ বা বিপরীতমুখী সমান্তরাল বল বলে।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.15922,
+              0.84479,
+              0.86914,
+              0.88048
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমান্তরাল বলসমূহ দুই প্রকার যথা:(i) সদৃশ (like) বা সমমুখী সমান্তরাল বল ও (ii) অসদৃশ (unlike)বা বিপরীতমুখী সমান্তরাল বল।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.15922,
+              0.78661,
+              0.86804,
+              0.82261
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এখন AB লাঠিটির C তে কাঁধ রেখে লাঠির অপর প্রান্তB-তে হাত দিয়ে নিম্নাভিমুখে যে চাপ দেওয়া হচ্ছে তা Pএবং কাঁধের উপর প্রতিক্রিয়া Rঊর্ধ্বাভিমুখে সক্রিয়।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11765,
+              0.29206,
+              0.88804,
+              0.4824
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ 9:P ওQ মানের দুইটি সদৃশ সমান্তরাল বলের লব্ধি O বিন্দৃতে ক্রিয়া করে।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11765,
+              0.54661,
+              0.88804,
+              0.5824
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবং দুইটি সমান্তরাল বল পরস্পর বিপরীত অভিমুখে ক্রিয়াশীল হলে তাদেরকে অসদৃশ বা বিপরীতমুখী সমান্তরাল বল বলে।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.15922,
+              0.84479,
+              0.86914,
+              0.88048
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মুহূর্তে সরাসরি দণ্ডের দৈর্ঘ্য নয়, লম্ব বাহু লাগে।"
+      ],
+      "memory_cue": "মুহূর্তে সরাসরি দণ্ডের দৈর্ঘ্য নয়, লম্ব বাহু লাগে।",
+      "formula_ids": [
+        "moment"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

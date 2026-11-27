@@ -1,0 +1,694 @@
+{
+  "chapter_id": "hsc_bou_biology_paper_1_bn_ch05",
+  "number": "5",
+  "title": "ভাইরাস",
+  "pdf_page_start": 104,
+  "pdf_page_end": 115,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_biology_paper_1_bn",
+  "lessons": [
+    {
+      "number": "5.1",
+      "title": "ভাইরাসের বৈশিষ্ট্য, গঠন ও গুরুত্ব",
+      "printed_page": 94,
+      "toc_pdf_page": 4,
+      "pdf_page_start": 105,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12549,
+        0.10848,
+        0.24801,
+        0.13121
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_5_1",
+      "pdf_page_end": 109,
+      "overview": "ভাইরাস কোষীয় গঠনবিহীন এবং প্রতিলিপিতে host-এর ওপর নির্ভরশীল।",
+      "description_blocks": [
+        {
+          "text": "genome DNA অথবা RNA এবং protein capsid থাকে; কিছুতে envelope থাকে। স্বাধীন কোষীয় metabolism না থাকায় সাধারণ কোষের সঙ্গে সরাসরি মেলানো যায় না।",
+          "pdf_page": 105,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "host ছাড়া replication সম্ভব নয়।",
+          "pdf_page": 105,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ভাইরাস সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 105
+        },
+        {
+          "text": "• ভাইরাসের বৈশিষ্ট্য উল্লেখ করতে পারবেন।",
+          "pdf_page": 105
+        },
+        {
+          "text": "• ভাইরাসের বিভিন্ন প্রকার গঠন বর্ণনা করতে পারবেন।",
+          "pdf_page": 105
+        },
+        {
+          "text": "• ভাইরাসের গুরুত্ব বিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 105
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_5_1_recall01",
+          "question": "সব ভাইরাসে DNA থাকে?",
+          "answer": "না।",
+          "source_pdf_page": 105,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0105.webp",
+      "source_pdf_pages": [
+        105,
+        109
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_5_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            107
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ভাইরাসে দু'রকমের বৈশিষ্ট্য বিবেচনা করে একে জীব ও জড়ের মধ্যকার সেতুবন্ধন বলা হয়।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.12627,
+              0.28145,
+              0.87901,
+              0.54933
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রাণ-রসায়নবিদগণ ভাইরাসের জড় বৈশিষ্ট্যসমূহকে প্রাধান্য দেন।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.12627,
+              0.28145,
+              0.87901,
+              0.54933
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কিন্তু অণুজীব বিজ্ঞানীগণ ভাইরাসের জীব বৈশিষ্ট্যসমূহকে প্রাধান্য দেন।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.12627,
+              0.28145,
+              0.87901,
+              0.54933
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ভাইরাস নিউক্লিক অ্যাসিড (যা কেন্দ্রে থাকে) ও প্রোটিন (যা আবরণ হিসেবে থাকে) দিয়ে গঠিত অতি-আণুবীক্ষণিক বস্তু যা জীবদেহের অভ্যন্তরে সক্রিয় হয় এবং তথায় রোগ সৃষ্টি করে, কিন্তু জীবদেহের বাইরে নিষ্ক্রিয় অবস্থায় অবস্থান করে।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.12627,
+              0.28145,
+              0.87901,
+              0.54933
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ভাইরাস আক্রমণের ফলে মানুষের অন্ধত্ব, পঙ্গুত্ব এমনকি অকাল মৃত্যুও হতে পারে।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.12627,
+              0.28145,
+              0.87901,
+              0.54933
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কিন্তু তুলনামূলকভাবে ভাইরাস মানুষের উপকারের চেয়ে অপকারই বেশি করে।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.12627,
+              0.28145,
+              0.87901,
+              0.54933
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ভাইরাসে দু'রকমের বৈশিষ্ট্য বিবেচনা করে একে জীব ও জড়ের মধ্যকার সেতুবন্ধন বলা হয়।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.12627,
+              0.28145,
+              0.87901,
+              0.54933
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রাণ-রসায়নবিদগণ ভাইরাসের জড় বৈশিষ্ট্যসমূহকে প্রাধান্য দেন।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.12627,
+              0.28145,
+              0.87901,
+              0.54933
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কিন্তু অণুজীব বিজ্ঞানীগণ ভাইরাসের জীব বৈশিষ্ট্যসমূহকে প্রাধান্য দেন।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.12627,
+              0.28145,
+              0.87901,
+              0.54933
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ভাইরাস নিউক্লিক অ্যাসিড (যা কেন্দ্রে থাকে) ও প্রোটিন (যা আবরণ হিসেবে থাকে) দিয়ে গঠিত অতি-আণুবীক্ষণিক বস্তু যা জীবদেহের অভ্যন্তরে সক্রিয় হয় এবং তথায় রোগ সৃষ্টি করে, কিন্তু জীবদেহের বাইরে নিষ্ক্রিয় অবস্থায় অবস্থান করে।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.12627,
+              0.28145,
+              0.87901,
+              0.54933
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "host ছাড়া replication সম্ভব নয়।"
+      ],
+      "memory_cue": "host ছাড়া replication সম্ভব নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.2",
+      "title": "ব্যাকটেরিওফায ভাইরাসের সচিত্র জীবন চক্র",
+      "printed_page": 99,
+      "toc_pdf_page": 4,
+      "pdf_page_start": 109,
+      "heading_line": 38,
+      "heading_bbox": [
+        0.11765,
+        0.85758,
+        0.25428,
+        0.88752
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_5_2",
+      "pdf_page_end": 113,
+      "overview": "ব্যাকটেরিওফাজ ব্যাকটেরিয়াকে সংক্রমিত করে।",
+      "description_blocks": [
+        {
+          "text": "lytic cycle-এ সংযুক্তি, genome প্রবেশ, নতুন উপাদান তৈরি, assembly ও release হয়। lysogenic পথের integration আলাদা।",
+          "pdf_page": 109,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "lytic-এ নতুন phage ও host lysis।",
+          "pdf_page": 109,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ফায সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 110
+        },
+        {
+          "text": "• ব্যাকটেরিওফায ভাইরাসের সংখ্যা বৃদ্ধির ধাপগুলো বর্ণনা করতে পারবেন।",
+          "pdf_page": 110
+        },
+        {
+          "text": "• ব্যাকটেরিওফায ভাইরাসের সংখ্যা বৃদ্ধি চিহ্নিত চিত্রের মাধ্যমে দেখাতে পারবেন।",
+          "pdf_page": 110
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_5_2_recall01",
+          "question": "ফাজের host কী?",
+          "answer": "ব্যাকটেরিয়া।",
+          "source_pdf_page": 109,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0109.webp",
+      "source_pdf_pages": [
+        109,
+        110,
+        112
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_5_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            111,
+            113
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "লাইটিক চক্র : T2 ব্যাকটেরিওফায ভাইরাসের লাইটিক চক্রটি ৫টি ধাপে সংঘটিত হয়।",
+            "pdf_page": 110,
+            "bbox_normalized": [
+              0.11765,
+              0.40812,
+              0.88803,
+              0.54539
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "T2 ব্যাকটেরিওফায ভাইরাসের লাইটিক চক্রটি ৫টি ধাপে সংঘটিত হয়।",
+            "pdf_page": 112,
+            "bbox_normalized": [
+              0.12627,
+              0.14661,
+              0.87896,
+              0.27418
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তাই যে সমস্ত ভাইরাস ব্যাকটেরিয়াকে আক্রমণ করে ধ্বংস করে তাদেরকে ব্যাকটেরিওফায বলা হয়।",
+            "pdf_page": 112,
+            "bbox_normalized": [
+              0.12627,
+              0.14661,
+              0.87896,
+              0.27418
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রকৃত অর্থে ফায হলো ঐসব ভাইরাস যারা জীবদেহে অবস্থিত রোগ সৃষ্টিকারী ব্যাকটেরিয়াকে ধ্বংস করে।",
+            "pdf_page": 112,
+            "bbox_normalized": [
+              0.12627,
+              0.14661,
+              0.87896,
+              0.27418
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফায এর জেনেটিক বস্তু ব্যাকটেরিয়ার দেহে প্রবেশ করে এবং এক সময় ব্যাকটেরিয়া কোষটি ধ্বংস হয়।",
+            "pdf_page": 112,
+            "bbox_normalized": [
+              0.12627,
+              0.14661,
+              0.87896,
+              0.27418
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যথা- ধাপ-১ : সংযুক্তি, ধাপ-২ : ফায প্রবেশ, ধাপ-৩ : অনুলিপন, ধাপ-৪ : বিভিন্ন দেহাংশ একত্রিত হওয়া এবং ধাপ-৫ : নতুন ভাইরাস মুক্তি।",
+            "pdf_page": 112,
+            "bbox_normalized": [
+              0.12627,
+              0.14661,
+              0.87896,
+              0.27418
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "লাইটিক চক্র : T2 ব্যাকটেরিওফায ভাইরাসের লাইটিক চক্রটি ৫টি ধাপে সংঘটিত হয়।",
+            "pdf_page": 110,
+            "bbox_normalized": [
+              0.11765,
+              0.40812,
+              0.88803,
+              0.54539
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "T2 ব্যাকটেরিওফায ভাইরাসের লাইটিক চক্রটি ৫টি ধাপে সংঘটিত হয়।",
+            "pdf_page": 112,
+            "bbox_normalized": [
+              0.12627,
+              0.14661,
+              0.87896,
+              0.27418
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তাই যে সমস্ত ভাইরাস ব্যাকটেরিয়াকে আক্রমণ করে ধ্বংস করে তাদেরকে ব্যাকটেরিওফায বলা হয়।",
+            "pdf_page": 112,
+            "bbox_normalized": [
+              0.12627,
+              0.14661,
+              0.87896,
+              0.27418
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রকৃত অর্থে ফায হলো ঐসব ভাইরাস যারা জীবদেহে অবস্থিত রোগ সৃষ্টিকারী ব্যাকটেরিয়াকে ধ্বংস করে।",
+            "pdf_page": 112,
+            "bbox_normalized": [
+              0.12627,
+              0.14661,
+              0.87896,
+              0.27418
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "প্রকৃত অর্থে ফায হলো ঐসব ভাইরাস যারা জীবদেহে অবস্থিত রোগ সৃষ্টিকারী ব্যাকটেরিয়াকে ধ্বংস করে।",
+            "pdf_page": 112,
+            "bbox_normalized": [
+              0.12627,
+              0.14661,
+              0.87896,
+              0.27418
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "lytic-এ নতুন phage ও host lysis।"
+      ],
+      "memory_cue": "lytic-এ নতুন phage ও host lysis।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.3",
+      "title": "পেঁপের রিং স্পট রোগের কারণ, লক্ষণ, প্রতিকার ও প্রতিরোধের উপায়",
+      "printed_page": 102,
+      "toc_pdf_page": 4,
+      "pdf_page_start": 113,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.13176,
+        0.10182,
+        0.25158,
+        0.12455
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_5_3",
+      "pdf_page_end": 115,
+      "overview": "পেঁপের ring spot রোগ Papaya ringspot virus-এর সঙ্গে যুক্ত।",
+      "description_blocks": [
+        {
+          "text": "পাতা ও ফলে ring patternসহ বিভিন্ন লক্ষণ দেখা যায়; aphid বাহক হিসেবে সংক্রমণ ছড়াতে পারে। শুধু একটি লক্ষণে চূড়ান্ত রোগ নির্ণয় নয়।",
+          "pdf_page": 113,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ভাইরাস ও বাহক আলাদা জীব।",
+          "pdf_page": 113,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পেঁপের রিং স্পট রোগের কারণ বর্ণনা করতে পারবেন।",
+          "pdf_page": 113
+        },
+        {
+          "text": "• পেঁপের রিং স্পট রোগের লক্ষণ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 113
+        },
+        {
+          "text": "• পেঁপের রিং স্পট রোগের প্রতিকার উল্লেখ করতে পারবেন।",
+          "pdf_page": 113
+        },
+        {
+          "text": "• পেঁপের রিং স্পট রোগের প্রতিরোধমূলক ব্যবস্থা সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 113
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_5_3_recall01",
+          "question": "PRSV-এর পরিচিত বাহক কোনটি?",
+          "answer": "Aphid।",
+          "source_pdf_page": 113,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0113.webp",
+      "source_pdf_pages": [
+        113,
+        114
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_5_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            113
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "রিং স্পট : ভাইরাসের আক্রমণে পাতার উপর কিছুটা অঞ্চল ঘিরে গোলাকার বা হরিদ্রাভ দাগ সৃষ্টি হয়।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.33236,
+              0.88806,
+              0.89024
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাংলাদেশের বিভিন্ন এলাকায় বর্তমানে বাণিজ্যিকভাবে পেঁপে চাষ করা হয়।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.33236,
+              0.88806,
+              0.89024
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পেঁপের রিং স্পট এর ক্ষেত্রে নিম্নলিখিত লক্ষণসমূহ দৃশ্যমান হয়- ১।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.33236,
+              0.88806,
+              0.89024
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কান্ড, পাতার বোঁটা এবং ফলে গাঢ় সবুজ গোলাকার দাগ সৃষ্টি হয়।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.33236,
+              0.88806,
+              0.89024
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভাইরাসের আক্রমণে পাতার উপর কিছুটা অঞ্চল ঘিরে গোলাকার বা হরিদ্রাভ দাগ সৃষ্টি হয়।",
+            "pdf_page": 114,
+            "bbox_normalized": [
+              0.12627,
+              0.59661,
+              0.87901,
+              0.70964
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চাষকৃত জমিতে পেঁপে গাছে রোগের লক্ষণ দেখা দেওয়ার সাথে সাথে রোগাক্রান্ত গাছগুলো জমি থেকে তুলে ফেলতে হবে।",
+            "pdf_page": 114,
+            "bbox_normalized": [
+              0.11765,
+              0.09145,
+              0.88804,
+              0.49452
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "রিং স্পট : ভাইরাসের আক্রমণে পাতার উপর কিছুটা অঞ্চল ঘিরে গোলাকার বা হরিদ্রাভ দাগ সৃষ্টি হয়।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.33236,
+              0.88806,
+              0.89024
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাংলাদেশের বিভিন্ন এলাকায় বর্তমানে বাণিজ্যিকভাবে পেঁপে চাষ করা হয়।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.33236,
+              0.88806,
+              0.89024
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পেঁপের রিং স্পট এর ক্ষেত্রে নিম্নলিখিত লক্ষণসমূহ দৃশ্যমান হয়- ১।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.33236,
+              0.88806,
+              0.89024
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কান্ড, পাতার বোঁটা এবং ফলে গাঢ় সবুজ গোলাকার দাগ সৃষ্টি হয়।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.33236,
+              0.88806,
+              0.89024
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ভাইরাস ও বাহক আলাদা জীব।"
+      ],
+      "memory_cue": "ভাইরাস ও বাহক আলাদা জীব।",
+      "formula_ids": [],
+      "external_reference_ids": [
+        "aps_prsv"
+      ]
+    }
+  ]
+}

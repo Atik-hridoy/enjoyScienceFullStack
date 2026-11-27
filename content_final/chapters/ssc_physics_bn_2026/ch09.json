@@ -1,0 +1,994 @@
+{
+  "chapter_id": "ssc_physics_bn_2026_ch09",
+  "number": "9",
+  "title": "আলোর প্রতিসরণ",
+  "pdf_page_start": 246,
+  "pdf_page_end": 274,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_physics_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_9_1",
+      "chapter_id": "ssc_physics_bn_2026_ch09",
+      "number": "9.1",
+      "title": "আলোর প্রতিসরণ",
+      "pdf_page_start": 248,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.10345,
+        0.11526,
+        0.6331,
+        0.14211
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Refraction of Light",
+      "pdf_page_end": 253,
+      "ocr_title": "আলোর প্রতিসরণ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "মাধ্যম বদলালে আলোর গতি বদলায় এবং তির্যক আপতনে সাধারণত দিক বদলায়।",
+      "description_blocks": [
+        {
+          "text": "প্রতিসরণে কম্পাঙ্ক অপরিবর্তিত থাকলেও তরঙ্গদৈর্ঘ্য বদলায়। বেশি প্রতিসরণাঙ্কের মাধ্যমে ঢুকলে আলো সাধারণত অভিলম্বের দিকে বেঁকে যায়।",
+          "pdf_page": 248,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "গতি বদলায়; কম্পাঙ্ক একই থাকে।",
+          "pdf_page": 248,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_9_1_recall01",
+          "question": "অভিলম্ব বরাবর আপতনে দিক বদলায়?",
+          "answer": "না, যদিও গতি বদলাতে পারে।",
+          "source_pdf_page": 248,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0248.webp",
+      "source_pdf_pages": [
+        248,
+        250,
+        252
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_9_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            249,
+            250,
+            251,
+            252,
+            253
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0248_01",
+        "ssc_physics_bn_2026_eq_p0248_02",
+        "ssc_physics_bn_2026_eq_p0249_01",
+        "ssc_physics_bn_2026_eq_p0249_02",
+        "ssc_physics_bn_2026_eq_p0251_01",
+        "ssc_physics_bn_2026_eq_p0252_01",
+        "ssc_physics_bn_2026_eq_p0252_02",
+        "ssc_physics_bn_2026_eq_p0253_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আলোর প্রতিসরণ বোঝার জন্য প্রতিসরণাঙ্ক বলে একটা রাশি 0)) ব্যবহার করা হয়।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.09793,
+              0.32947,
+              0.90069,
+              0.46526
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্বিতীয়টি হচ্ছে প্রতিসরণ, যখন প্রথম মাধ্যম থেকে দ্বিতীয় মাধ্যমে আলো প্রবেশ করে, যে বিষয়টি আমরা এই অধ্যায়ে আলোচনা করব।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.09586,
+              0.16526,
+              0.89931,
+              0.31684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই প্রতিসরণের দ্বিতীয় সুত্র থেকে আমরা বলতে পারি, আলো হালকা মাধ্যম থেকে ঘন মাধ্যমে প্রবেশ করলে প্রতিসরিত রশ্মি লম্বের দিকে বেঁকে যাবে।",
+            "pdf_page": 250,
+            "bbox_normalized": [
+              0.09862,
+              0.19632,
+              0.90069,
+              0.34895
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিসরণ নিয়ে আলোচনা করা হচ্ছে বলে এই চিত্রগুলোতে শুধু আপতন রশ্মি এবং প্রতিসরিত রশ্মি আঁকা হয়েছে, কিন্তু সবাইকে মনে রাখতে হবে যখনই একটি আলোক রশ্মি এক মাধ্যম থেকে অন্য মাধ্যমে প্রবেশ করে তখনই খানিকটা আলো প্রতিফলিত হয়।",
+            "pdf_page": 250,
+            "bbox_normalized": [
+              0.09793,
+              0.72474,
+              0.90138,
+              0.85
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কম ঘনত্রের বায়ু মাধ্যমের প্রতিসরণাঙ্কের তুলনায় বেশী ঘনত্ের বায়ু মাধ্যমের প্রতিসরণাঙ্ক বেশী হয়।",
+            "pdf_page": 250,
+            "bbox_normalized": [
+              0.09586,
+              0.86053,
+              0.89862,
+              0.93789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ প্রতিসরণাঙ্ক হলো শুন্য মাধ্যমে আলোর বেগের তুলনায় সেই মাধ্যমে আলোর বেগের মান।",
+            "pdf_page": 252,
+            "bbox_normalized": [
+              0.09793,
+              0.62579,
+              0.89586,
+              0.72579
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আলোর প্রতিসরণ বোঝার জন্য প্রতিসরণাঙ্ক বলে একটা রাশি 0)) ব্যবহার করা হয়।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.09793,
+              0.32947,
+              0.90069,
+              0.46526
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্বিতীয়টি হচ্ছে প্রতিসরণ, যখন প্রথম মাধ্যম থেকে দ্বিতীয় মাধ্যমে আলো প্রবেশ করে, যে বিষয়টি আমরা এই অধ্যায়ে আলোচনা করব।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.09586,
+              0.16526,
+              0.89931,
+              0.31684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই প্রতিসরণের দ্বিতীয় সুত্র থেকে আমরা বলতে পারি, আলো হালকা মাধ্যম থেকে ঘন মাধ্যমে প্রবেশ করলে প্রতিসরিত রশ্মি লম্বের দিকে বেঁকে যাবে।",
+            "pdf_page": 250,
+            "bbox_normalized": [
+              0.09862,
+              0.19632,
+              0.90069,
+              0.34895
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিসরণ নিয়ে আলোচনা করা হচ্ছে বলে এই চিত্রগুলোতে শুধু আপতন রশ্মি এবং প্রতিসরিত রশ্মি আঁকা হয়েছে, কিন্তু সবাইকে মনে রাখতে হবে যখনই একটি আলোক রশ্মি এক মাধ্যম থেকে অন্য মাধ্যমে প্রবেশ করে তখনই খানিকটা আলো প্রতিফলিত হয়।",
+            "pdf_page": 250,
+            "bbox_normalized": [
+              0.09793,
+              0.72474,
+              0.90138,
+              0.85
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আলোর প্রতিসরণ বোঝার জন্য প্রতিসরণাঙ্ক বলে একটা রাশি 0)) ব্যবহার করা হয়।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.09793,
+              0.32947,
+              0.90069,
+              0.46526
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্বিতীয়টি হচ্ছে প্রতিসরণ, যখন প্রথম মাধ্যম থেকে দ্বিতীয় মাধ্যমে আলো প্রবেশ করে, যে বিষয়টি আমরা এই অধ্যায়ে আলোচনা করব।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.09586,
+              0.16526,
+              0.89931,
+              0.31684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই প্রতিসরণের দ্বিতীয় সুত্র থেকে আমরা বলতে পারি, আলো হালকা মাধ্যম থেকে ঘন মাধ্যমে প্রবেশ করলে প্রতিসরিত রশ্মি লম্বের দিকে বেঁকে যাবে।",
+            "pdf_page": 250,
+            "bbox_normalized": [
+              0.09862,
+              0.19632,
+              0.90069,
+              0.34895
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিসরণ নিয়ে আলোচনা করা হচ্ছে বলে এই চিত্রগুলোতে শুধু আপতন রশ্মি এবং প্রতিসরিত রশ্মি আঁকা হয়েছে, কিন্তু সবাইকে মনে রাখতে হবে যখনই একটি আলোক রশ্মি এক মাধ্যম থেকে অন্য মাধ্যমে প্রবেশ করে তখনই খানিকটা আলো প্রতিফলিত হয়।",
+            "pdf_page": 250,
+            "bbox_normalized": [
+              0.09793,
+              0.72474,
+              0.90138,
+              0.85
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ প্রতিসরণাঙ্ক হলো শুন্য মাধ্যমে আলোর বেগের তুলনায় সেই মাধ্যমে আলোর বেগের মান।",
+            "pdf_page": 252,
+            "bbox_normalized": [
+              0.09793,
+              0.62579,
+              0.89586,
+              0.72579
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "গতি বদলায়; কম্পাঙ্ক একই থাকে।"
+      ],
+      "memory_cue": "গতি বদলায়; কম্পাঙ্ক একই থাকে।",
+      "formula_ids": [
+        "snell",
+        "refractive_index"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_9_2",
+      "chapter_id": "ssc_physics_bn_2026_ch09",
+      "number": "9.2",
+      "title": "পূর্ণ অভ্যন্তরীণ প্রতিফলন",
+      "pdf_page_start": 253,
+      "heading_line": 15,
+      "heading_bbox": [
+        0.10759,
+        0.55421,
+        0.80483,
+        0.58211
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Total Internal Reflection",
+      "pdf_page_end": 257,
+      "ocr_title": "পূর্ণ অভ্যন্তরীণ প্রতিফলন",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "পূর্ণ অভ্যন্তরীণ প্রতিফলনে আলো সম্পূর্ণভাবে ঘন আলোকমাধ্যমে ফিরে আসে।",
+      "description_blocks": [
+        {
+          "text": "ঘন থেকে লঘু মাধ্যমে যাওয়ার সময় আপতন কোণ সংকট কোণের বেশি হতে হবে। সংকট কোণে প্রতিসৃত রশ্মি সীমানা বরাবর যায়।",
+          "pdf_page": 253,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ঘন → লঘু এবং i>C—দুটো শর্ত।",
+          "pdf_page": 253,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_9_2_recall01",
+          "question": "লঘু থেকে ঘন মাধ্যমে এই ঘটনা হয়?",
+          "answer": "না।",
+          "source_pdf_page": 253,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0253.webp",
+      "source_pdf_pages": [
+        253,
+        254,
+        255,
+        256
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_9_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            253,
+            254,
+            255,
+            256,
+            257
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0253_01",
+        "ssc_physics_bn_2026_eq_p0254_01",
+        "ssc_physics_bn_2026_eq_p0254_02",
+        "ssc_physics_bn_2026_eq_p0255_01",
+        "ssc_physics_bn_2026_eq_p0255_02",
+        "ssc_physics_bn_2026_eq_p0256_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রতিফলন সম্পর্কে আলোচনা করার সময় বলা হয়েছিল যখন অত্যন্ত নিখুঁত এবং পূর্ণাঙ্গ প্রতিফলন প্রয়োজন হয়, তখন আয়না ব্যবহার না করে পুরোপরি স্বচ্ছ মাধ্যম ব্যবহার করে এক ধরনের প্রতিফলন করানো হয়।",
+            "pdf_page": 253,
+            "bbox_normalized": [
+              0.10138,
+              0.61,
+              0.89586,
+              0.72895
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ৯.০৬: ঘন মাধ্যম থেকে হালকা মাধ্যমে যাওয়ার সময় আলোর পূর্ণ অভ্যন্তরীণ প্রতিফলন হতে পারে।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11655,
+              0.41684,
+              0.87172,
+              0.49789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা যদি একটি প্রিজম সংগ্রহ করতে পারো তাহলে খুব সহজেই পূর্ণ অভ্যন্তরীণ প্রতিফলন ব্যাপারটি নিজের চোখে দেখতে পাবে।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.10138,
+              0.10316,
+              0.89931,
+              0.25105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আপাতন কোণ যেহেতু 45°, যা ক্রান্তি কোণ 61.6° থেকে কম, তাই পূর্ণ অভ্যন্তরীণ প্রতিফলন হবে না।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.10207,
+              0.47316,
+              0.89931,
+              0.51632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই 75০ তে আলো আপতিত হলে সেটি প্রতিসরিত না হয়ে পূর্ণ অভ্যন্তরীণ প্রতিফলন হবে।",
+            "pdf_page": 256,
+            "bbox_normalized": [
+              0.10138,
+              0.13895,
+              0.85586,
+              0.19895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা যারা ভাবছ যে তোমরা সত্যি সত্যি কখনো পূর্ণ অভ্যন্তরীণ প্রতিফলন দেখনি, তাদেরকে মনে করিয়ে দেওয়া যায় যে যারা রংধনু দেখেছে তারাই পূর্ণ অভ্যন্তরীণ প্রতিফলন দেখেছে।",
+            "pdf_page": 256,
+            "bbox_normalized": [
+              0.10207,
+              0.20842,
+              0.89724,
+              0.28421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রতিফলন সম্পর্কে আলোচনা করার সময় বলা হয়েছিল যখন অত্যন্ত নিখুঁত এবং পূর্ণাঙ্গ প্রতিফলন প্রয়োজন হয়, তখন আয়না ব্যবহার না করে পুরোপরি স্বচ্ছ মাধ্যম ব্যবহার করে এক ধরনের প্রতিফলন করানো হয়।",
+            "pdf_page": 253,
+            "bbox_normalized": [
+              0.10138,
+              0.61,
+              0.89586,
+              0.72895
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ৯.০৬: ঘন মাধ্যম থেকে হালকা মাধ্যমে যাওয়ার সময় আলোর পূর্ণ অভ্যন্তরীণ প্রতিফলন হতে পারে।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11655,
+              0.41684,
+              0.87172,
+              0.49789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা যদি একটি প্রিজম সংগ্রহ করতে পারো তাহলে খুব সহজেই পূর্ণ অভ্যন্তরীণ প্রতিফলন ব্যাপারটি নিজের চোখে দেখতে পাবে।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.10138,
+              0.10316,
+              0.89931,
+              0.25105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আপাতন কোণ যেহেতু 45°, যা ক্রান্তি কোণ 61.6° থেকে কম, তাই পূর্ণ অভ্যন্তরীণ প্রতিফলন হবে না।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.10207,
+              0.47316,
+              0.89931,
+              0.51632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ঘন → লঘু এবং i>C—দুটো শর্ত।"
+      ],
+      "memory_cue": "ঘন → লঘু এবং i>C—দুটো শর্ত।",
+      "formula_ids": [
+        "critical_angle"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_9_3",
+      "chapter_id": "ssc_physics_bn_2026_ch09",
+      "number": "9.3",
+      "title": "প্রতিসরণের ব্যবহার",
+      "pdf_page_start": 257,
+      "heading_line": 13,
+      "heading_bbox": [
+        0.1069,
+        0.84632,
+        0.37517,
+        0.86947
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 260,
+      "ocr_title": "প্রতিসরণের ব্যবহার",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "প্রতিসরণ ও পূর্ণ অভ্যন্তরীণ প্রতিফলন বহু অপটিক্যাল ব্যবস্থায় ব্যবহৃত হয়।",
+      "description_blocks": [
+        {
+          "text": "অপটিক্যাল ফাইবারে উপযুক্ত কোর-ক্ল্যাডিং সীমায় আলো বারবার প্রতিফলিত হয়ে যায়। প্রিজম ও লেন্স আলোর পথ বদলে চিত্র বা বর্ণালী তৈরি করে।",
+          "pdf_page": 257,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আলোর পথ নিয়ন্ত্রণই প্রয়োগের ভিত্তি।",
+          "pdf_page": 257,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_9_3_recall01",
+          "question": "অপটিক্যাল ফাইবারে কোরের প্রতিসরণাঙ্ক ক্ল্যাডিংয়ের তুলনায় কেমন?",
+          "answer": "বেশি।",
+          "source_pdf_page": 257,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0257.webp",
+      "source_pdf_pages": [
+        257,
+        258,
+        259,
+        260
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_9_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            257,
+            258,
+            259,
+            260
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0258_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "নতুন পৃথিবীর যোগাযোগের ক্ষেত্রে বৈদ্যুতিক তারের বদলে অত্যন্ত সরু কাচের তন্ত্র ব্যবহার বেড়ে গেছে ।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.1,
+              0.14263,
+              0.52,
+              0.31737
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তৈরি হলেও ভেতরের অংশের (কোর) প্রতিসরণাঙ্ক বাইরের অংশ থেকে বেশি।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.09862,
+              0.39632,
+              0.88621,
+              0.54895
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ কারণে পূর্ণ অভ্যন্তরীণ প্রতিফলনের মাধ্যমে আলোকে কোরের মাঝে আটকে (b) রেখে অনেক দূরে নিয়ে যাওয়া যায়।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.09862,
+              0.39632,
+              0.88621,
+              0.54895
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই আলোকরশ্মিকে 75° কিংবা তার চেয়ে বেশি কোণে আপতিত হতে হবে।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.10069,
+              0.89789,
+              0.7331,
+              0.92053
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দিয়ে আলো বের হওয়ার সময় লম্ব থেকে সরে গেলেও চিত্র ৯.১২: প্রিজমের আলোক রশ্মির দিক সেটি আর মুল দিকে ঘুরে যেতে পারে না।",
+            "pdf_page": 259,
+            "bbox_normalized": [
+              0.09862,
+              0.30316,
+              0.83655,
+              0.35789
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লেল দিয়ে চশমা থেকে শুরু করে টেলিস্কোপ বা মাইক্োস্কোপের মতো সুক্ষ অপটিক্যাল যন্ত্রপাতি পর্যন্ত তৈরি করা হয়।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.09655,
+              0.15684,
+              0.89862,
+              0.26158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "নতুন পৃথিবীর যোগাযোগের ক্ষেত্রে বৈদ্যুতিক তারের বদলে অত্যন্ত সরু কাচের তন্ত্র ব্যবহার বেড়ে গেছে ।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.1,
+              0.14263,
+              0.52,
+              0.31737
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তৈরি হলেও ভেতরের অংশের (কোর) প্রতিসরণাঙ্ক বাইরের অংশ থেকে বেশি।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.09862,
+              0.39632,
+              0.88621,
+              0.54895
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ কারণে পূর্ণ অভ্যন্তরীণ প্রতিফলনের মাধ্যমে আলোকে কোরের মাঝে আটকে (b) রেখে অনেক দূরে নিয়ে যাওয়া যায়।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.09862,
+              0.39632,
+              0.88621,
+              0.54895
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই আলোকরশ্মিকে 75° কিংবা তার চেয়ে বেশি কোণে আপতিত হতে হবে।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.10069,
+              0.89789,
+              0.7331,
+              0.92053
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আলোর পথ নিয়ন্ত্রণই প্রয়োগের ভিত্তি।"
+      ],
+      "memory_cue": "আলোর পথ নিয়ন্ত্রণই প্রয়োগের ভিত্তি।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_9_4",
+      "chapter_id": "ssc_physics_bn_2026_ch09",
+      "number": "9.4",
+      "title": "লেন্সের প্রকারভেদ",
+      "pdf_page_start": 260,
+      "heading_line": 7,
+      "heading_bbox": [
+        0.10621,
+        0.29105,
+        0.59793,
+        0.31474
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Types of Lenses",
+      "pdf_page_end": 274,
+      "ocr_title": "লেনের প্রকারভেদ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "উত্তল ও অবতল লেন্সের প্রভাব আশপাশের মাধ্যমের তুলনায় প্রতিসরণাঙ্কের ওপর নির্ভর করে।",
+      "description_blocks": [
+        {
+          "text": "বাতাসে সাধারণ কাচের উত্তল লেন্স অভিসারী ও অবতল লেন্স অপসারী। ফোকাস দূরত্ব মিটারে নিয়ে লেন্সের ক্ষমতা নির্ণয় করো।",
+          "pdf_page": 260,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ক্ষমতা ১/f; f-এর একক মিটার।",
+          "pdf_page": 260,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_9_4_recall01",
+          "question": "+২ D লেন্সের f কত?",
+          "answer": "+০.৫ m।",
+          "source_pdf_page": 260,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0260.webp",
+      "source_pdf_pages": [
+        260,
+        261,
+        262,
+        269
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_9_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            270,
+            271,
+            272
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0265_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমরা উত্তল এবং অবতল আয়না পড়ার সময় দেখেছি এই আয়নাগুলোতে প্রতিফলিত হয়ে আলো কখনো একবিন্দুতে কেন্দ্রীভূত (অভিসারী রশি) হয় আবার কখনো ছড়িয়ে পড়ে (অপসারী রশ্মি), এবং সে কারণে বাস্তব বা অবাস্তব প্রতিবিষ্ব তৈরি হয়।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.09862,
+              0.35158,
+              0.89862,
+              0.49263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(সাধারণত বয়স্কদের চশমার লেস এ রকম হয়।) আবার অন্য ধরনের লেস দিয়ে খুব দূরের জিনিসকে একটু কাছে দেখা যায় (সাধারণত কম বয়সীদের চশমার লেস এ রকম হয়)।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.10069,
+              0.74895,
+              0.90069,
+              0.92789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দৈনন্দিন জীবনে বা বিজ্ঞানের নানা বিষয়ে নানা ধরনের লেস ব্যবহার করা হয়।",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.09862,
+              0.45474,
+              0.89586,
+              0.52421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেসব লেনের বেলায় তার কেন্দ্র দিয়ে আলোক রশ্মি যাওয়ার সময় ধরে নেওয়া যায় যে রশ্মিটির দিক অপরিবর্তিত আছে,সেই সব লেকে পাতলা লেন্স বলে (চিত্র ৯.১৭)।",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.09931,
+              0.82684,
+              0.90138,
+              0.90263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেই বিন্দুটিকে বলে লেনের ফোকাস বিন্দু (Focal Point), এবং লেন্সের কেন্দ্র থেকে এই ফোকাস বিন্দুর দৃরত্বটিকে বলে ফোকাস দূরত্ব (Focal Length) (চিত্র ৯.১৮)।",
+            "pdf_page": 262,
+            "bbox_normalized": [
+              0.09931,
+              0.85526,
+              0.90069,
+              0.93263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দূরত্বটি মেপে নাও, এটিই হচ্ছে এই লেন্সের ফোকাস দূরত্ব ।",
+            "pdf_page": 269,
+            "bbox_normalized": [
+              0.12552,
+              0.68842,
+              0.60621,
+              0.71474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমরা উত্তল এবং অবতল আয়না পড়ার সময় দেখেছি এই আয়নাগুলোতে প্রতিফলিত হয়ে আলো কখনো একবিন্দুতে কেন্দ্রীভূত (অভিসারী রশি) হয় আবার কখনো ছড়িয়ে পড়ে (অপসারী রশ্মি), এবং সে কারণে বাস্তব বা অবাস্তব প্রতিবিষ্ব তৈরি হয়।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.09862,
+              0.35158,
+              0.89862,
+              0.49263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(সাধারণত বয়স্কদের চশমার লেস এ রকম হয়।) আবার অন্য ধরনের লেস দিয়ে খুব দূরের জিনিসকে একটু কাছে দেখা যায় (সাধারণত কম বয়সীদের চশমার লেস এ রকম হয়)।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.10069,
+              0.74895,
+              0.90069,
+              0.92789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দৈনন্দিন জীবনে বা বিজ্ঞানের নানা বিষয়ে নানা ধরনের লেস ব্যবহার করা হয়।",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.09862,
+              0.45474,
+              0.89586,
+              0.52421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেসব লেনের বেলায় তার কেন্দ্র দিয়ে আলোক রশ্মি যাওয়ার সময় ধরে নেওয়া যায় যে রশ্মিটির দিক অপরিবর্তিত আছে,সেই সব লেকে পাতলা লেন্স বলে (চিত্র ৯.১৭)।",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.09931,
+              0.82684,
+              0.90138,
+              0.90263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যেসব লেনের বেলায় তার কেন্দ্র দিয়ে আলোক রশ্মি যাওয়ার সময় ধরে নেওয়া যায় যে রশ্মিটির দিক অপরিবর্তিত আছে,সেই সব লেকে পাতলা লেন্স বলে (চিত্র ৯.১৭)।",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.09931,
+              0.82684,
+              0.90138,
+              0.90263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেই বিন্দুটিকে বলে লেনের ফোকাস বিন্দু (Focal Point), এবং লেন্সের কেন্দ্র থেকে এই ফোকাস বিন্দুর দৃরত্বটিকে বলে ফোকাস দূরত্ব (Focal Length) (চিত্র ৯.১৮)।",
+            "pdf_page": 262,
+            "bbox_normalized": [
+              0.09931,
+              0.85526,
+              0.90069,
+              0.93263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দূরত্বটি মেপে নাও, এটিই হচ্ছে এই লেন্সের ফোকাস দূরত্ব ।",
+            "pdf_page": 269,
+            "bbox_normalized": [
+              0.12552,
+              0.68842,
+              0.60621,
+              0.71474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ক্ষমতা ১/f; f-এর একক মিটার।"
+      ],
+      "memory_cue": "ক্ষমতা ১/f; f-এর একক মিটার।",
+      "formula_ids": [
+        "lens_power"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

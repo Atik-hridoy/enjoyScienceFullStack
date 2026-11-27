@@ -1,0 +1,2533 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_1_bn_ch06",
+  "number": "6",
+  "title": "পদার্থের ধর্ম",
+  "pdf_page_start": 191,
+  "pdf_page_end": 239,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Properties of Matter",
+  "summary_bn": "স্থিতিস্থাপকতা, পীড়ন-বিকৃতি, হুকের সূত্র ও ইয়ং-এর গুণাঙ্ক, পৃষ্ঠটান, পৃষ্ঠশক্তি, কৈশিকতা, সান্দ্রতা, স্টোকসের সূত্র ও প্রান্তীয় বেগ।",
+  "summary_en": "Elasticity, stress-strain, Hooke's law & Young's modulus, surface tension, surface energy, capillarity, viscosity, Stokes' law, and terminal velocity.",
+  "laws": [
+    {
+      "id": "ch06_law_01",
+      "name_en": "Hooke's Law",
+      "name_bn": "হুকের সূত্র",
+      "statement_en": "Within the elastic limit, stress is directly proportional to strain.",
+      "statement_bn": "স্থিতিস্থাপক সীমার মধ্যে পীড়ন বিকৃতির সমানুপাতিক।",
+      "formula": "Y = Stress / Strain = (FL)/(Al)"
+    },
+    {
+      "id": "ch06_law_02",
+      "name_en": "Stokes' Law",
+      "name_bn": "স্টোক্‌সের সূত্র",
+      "statement_en": "The viscous drag force on a small sphere moving slowly through a fluid is F = 6πηrv.",
+      "statement_bn": "সান্দ্র প্রবাহীতে ধীরগতিতে চলমান ক্ষুদ্র গোলকের ওপর সান্দ্র বল F = 6πηrv।",
+      "formula": "F = 6πηrv; vt = 2r²(ρ - σ)g / (9η)"
+    }
+  ],
+  "key_formulas": [
+    "Y = FL/(Al) (Unit: N/m² or Pa); σ = Δd/d ÷ ΔL/L",
+    "T = F/L (N/m); E = T·ΔA",
+    "h = 2T cos θ / (rρg)",
+    "F = ηA(dv/dy); F = 6πηrv"
+  ],
+  "book_id": "hsc_bou_physics_paper_1_bn",
+  "lessons": [
+    {
+      "number": "6.1",
+      "title": "স্থিতিস্থাপকতা",
+      "printed_page": 184,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 192,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12908,
+        0.10177,
+        0.24705,
+        0.12449
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_6_1",
+      "pdf_page_end": 202,
+      "overview": "স্থিতিস্থাপকতায় বিকৃত বস্তু বল সরালে আগের গঠনে ফিরতে পারে।",
+      "description_blocks": [
+        {
+          "text": "পীড়ন বল/ক্ষেত্রফল ও বিকৃতি আপেক্ষিক পরিবর্তন। স্থিতিস্থাপক সীমা ও proportional limit ধারণাগতভাবে আলাদা।",
+          "pdf_page": 192,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "স্থিতিস্থাপকতা",
+          "term_en": "Elasticity, Stress & Strain",
+          "definition_bn": "বাহ্যিক বল অপসারণের পর বস্তুর পূর্বাবস্থায় ফিরে আসার ধর্মকে স্থিতিস্থাপকতা বলে।",
+          "definition_en": "Tendency of solid materials to return to their original shape after stress is removed."
+        }
+      ],
+      "principles": [
+        {
+          "text": "ফিরে আসা ও সরল সমানুপাত—এক শর্ত নয়।",
+          "pdf_page": 192,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " স্থিতিস্থাপকতা সম্পর্কে বিভিন্ন রাশি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 192
+        },
+        {
+          "text": " আন্তঃআণবিক বলের আলোকে পদার্থের স্থিতিস্থাপক আচরণ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 192
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_1_recall01",
+          "question": "বিকৃতির একক কী?",
+          "answer": "এককহীন।",
+          "source_pdf_page": 192,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0192.webp",
+      "source_pdf_pages": [
+        192,
+        200
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_6_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            202
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0194_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0194_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0194_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0196_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0197_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0197_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0198_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0198_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0199_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0202_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0202_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যে ধর্মের ফলে বস্তুটি এই পরিবর্তনের প্রচেষ্টাকে বাধা দেয় এবং বাহ্যিক বল অপসারিত হলে বস্তু তার পূর্বের আকার ও আয়তন ফিরে পায়, সেই ধর্মকে স্থিতিস্থাপকতা বলা হয়।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.12582,
+              0.37071,
+              0.8789,
+              0.42531
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অবিকল তার পূর্বের আকার ও আয়তন ফিরে পায় তবে ঐ বস্তুকে পূর্ণ স্থিতিস্থাপক বস্তু বলা হয়।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.12582,
+              0.4654,
+              0.87879,
+              0.50107
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তার বিকৃত অবস্থাতেই থেকে যায় তবে সেই বস্তুকে পূর্ণ প্লাস্টিক বস্তু বলা হয়।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.12582,
+              0.50328,
+              0.87908,
+              0.55789
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পীড়ন : বস্তুর ভিতর প্রতি একক ক্ষেত্রফলে প্রযুক্ত বলের কারণে উদ্ভূত প্রতিক্রিয়া বলকে পীড়ন বলে।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.12582,
+              0.50328,
+              0.87908,
+              0.55789
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিকৃতি : কোনো বস্তুর একক মাত্রায় মাত্রার যে পরিবর্তন ঘটে তাকে বিকৃতি বলে।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.12582,
+              0.63586,
+              0.87877,
+              0.69047
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরিবর্তন ঘটে তবে একক মাত্রার আকার পরিবর্তনকে কৃন্তন বিকৃতি বলে।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.12582,
+              0.73056,
+              0.87905,
+              0.76622
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যে ধর্মের ফলে বস্তুটি এই পরিবর্তনের প্রচেষ্টাকে বাধা দেয় এবং বাহ্যিক বল অপসারিত হলে বস্তু তার পূর্বের আকার ও আয়তন ফিরে পায়, সেই ধর্মকে স্থিতিস্থাপকতা বলা হয়।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.12582,
+              0.37071,
+              0.8789,
+              0.42531
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অবিকল তার পূর্বের আকার ও আয়তন ফিরে পায় তবে ঐ বস্তুকে পূর্ণ স্থিতিস্থাপক বস্তু বলা হয়।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.12582,
+              0.4654,
+              0.87879,
+              0.50107
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তার বিকৃত অবস্থাতেই থেকে যায় তবে সেই বস্তুকে পূর্ণ প্লাস্টিক বস্তু বলা হয়।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.12582,
+              0.50328,
+              0.87908,
+              0.55789
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পীড়ন : বস্তুর ভিতর প্রতি একক ক্ষেত্রফলে প্রযুক্ত বলের কারণে উদ্ভূত প্রতিক্রিয়া বলকে পীড়ন বলে।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.12582,
+              0.50328,
+              0.87908,
+              0.55789
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পীড়ন : বস্তুর ভিতর প্রতি একক ক্ষেত্রফলে প্রযুক্ত বলের কারণে উদ্ভূত প্রতিক্রিয়া বলকে পীড়ন বলে।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.12582,
+              0.50328,
+              0.87908,
+              0.55789
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিকৃতি : কোনো বস্তুর একক মাত্রায় মাত্রার যে পরিবর্তন ঘটে তাকে বিকৃতি বলে।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.12582,
+              0.63586,
+              0.87877,
+              0.69047
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরিবর্তন ঘটে তবে একক মাত্রার আকার পরিবর্তনকে কৃন্তন বিকৃতি বলে।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.12582,
+              0.73056,
+              0.87905,
+              0.76622
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ফিরে আসা ও সরল সমানুপাত—এক শর্ত নয়।",
+        "পীড়ন ও বিকৃতি (Stress & Strain): Stress = F/A; Strain = ΔL/L [N/m², dimensionless]"
+      ],
+      "memory_cue": "ফিরে আসা ও সরল সমানুপাত—এক শর্ত নয়।\nপীড়ন ও বিকৃতি (Stress & Strain): Stress = F/A; Strain = ΔL/L [N/m², dimensionless]",
+      "formula_ids": [
+        "young"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Elasticity",
+      "overview_en": "Property of matter by which a deformed body regains its original shape and size after deforming force is removed.",
+      "key_elements": [
+        {
+          "label_bn": "পীড়ন ও বিকৃতি",
+          "label_en": "Stress & Strain",
+          "value": "Stress = F/A; Strain = ΔL/L",
+          "unit": "N/m², dimensionless"
+        }
+      ]
+    },
+    {
+      "number": "6.2",
+      "title": "হুকের সূত্র ও স্থিতিস্থাপকতার বিভিন্ন গুণাঙ্ক",
+      "printed_page": 194,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 202,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12663,
+        0.12008,
+        0.24565,
+        0.1428
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_6_2",
+      "pdf_page_end": 211,
+      "overview": "হুকের সূত্রে উপযুক্ত সীমায় পীড়ন বিকৃতির সমানুপাতিক।",
+      "description_blocks": [
+        {
+          "text": "দৈর্ঘ্যে Young, আয়তনে bulk ও আকৃতি বদলে shear modulus লাগে। প্রয়োগের ধরন অনুযায়ী গুণাঙ্ক বেছে নাও।",
+          "pdf_page": 202,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "হুকের সূত্র ও স্থিতিস্থাপকতার বিভিন্ন গুণাঙ্ক",
+          "term_en": "Elastic Moduli",
+          "definition_bn": "স্থিতিস্থাপক সীমার মধ্যে পীড়ন ও বিকৃতির অনুপাত ধ্রুব; এই ধ্রুবকই স্থিতিস্থাপক গুণাঙ্ক।",
+          "definition_en": "Ratio of stress to strain defines Young's, Bulk, and Shear moduli."
+        }
+      ],
+      "principles": [
+        {
+          "text": "সঠিক পীড়ন ও সঠিক বিকৃতির অনুপাত।",
+          "pdf_page": 202,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " হুকের সূত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 202
+        },
+        {
+          "text": " স্থিতিস্থাপকতার বিভিন্ন গুণাঙ্ক ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 202
+        },
+        {
+          "text": " পয়সনের অনুপাত ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 202
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_2_recall01",
+          "question": "তারের দৈর্ঘ্য বৃদ্ধিতে কোন গুণাঙ্ক?",
+          "answer": "Young modulus।",
+          "source_pdf_page": 202,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0202.webp",
+      "source_pdf_pages": [
+        202,
+        203,
+        210
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_6_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            202,
+            203,
+            204,
+            211
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0202_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0202_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0203_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0203_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0204_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0204_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0205_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0205_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0205_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0206_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0207_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0207_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0208_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0209_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0209_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0210_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0210_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দৃঢ়তা গুণাঙ্ক : স্থিতিস্থাপক সীমার মধ্যে বাহ্যিক বল প্রয়োগের ফলে যদি কোনো কঠিন বস্তুর আয়তনের কোনো পরিবর্তন না হয়ে শুধু আকৃতির পরিবর্তন ঘটে তখন বস্তুর সেই বিকৃতিকে কৃন্তন বিকৃতি বলে।",
+            "pdf_page": 203,
+            "bbox_normalized": [
+              0.11765,
+              0.38018,
+              0.88805,
+              0.49676
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হুকের সূত্রঃ স্থিতিস্থাপক সীমার মধ্যে পীড়ন বিকৃতির সমানুপতিক।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.125,
+              0.42816,
+              0.87905,
+              0.46509
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ইয়াং গুণাঙ্ক : স্থিতিস্থাপক সীমার মধ্যে অনুদৈর্ঘ্য পীড়ন ও অনুদৈর্ঘ্য বিকৃতির অনুপাত একটি ধ্রুব সংখ্যা।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.125,
+              0.42816,
+              0.87905,
+              0.46509
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দৃঢ়তা গুণাঙ্ক : স্থিতিস্থাপক সীমার মধ্যে কৃন্তন পীড়ন ও কৃন্তন বিকৃতির অনুপাত একটি ধ্রুব সংখ্যা।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.125,
+              0.4673,
+              0.87904,
+              0.50486
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আয়তন গুণাঙ্ক : স্থিতিস্থাপক সীমার মধ্যে আয়তন পীড়ন ও আয়তন বিকৃতির অনুপাত একটি ধ্রুব সংখ্যা।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.125,
+              0.50707,
+              0.87907,
+              0.54463
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পয়সনের অনুপাত : স্থিতিস্থাপক সীমার মধ্যে পার্শ্ব বিকৃতি ও অনুদৈর্ঘ্য বিকৃতির অনুপাতকে একটি ধ্রুব সংখ্যা।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.125,
+              0.54684,
+              0.87905,
+              0.58441
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দৃঢ়তা গুণাঙ্ক : স্থিতিস্থাপক সীমার মধ্যে বাহ্যিক বল প্রয়োগের ফলে যদি কোনো কঠিন বস্তুর আয়তনের কোনো পরিবর্তন না হয়ে শুধু আকৃতির পরিবর্তন ঘটে তখন বস্তুর সেই বিকৃতিকে কৃন্তন বিকৃতি বলে।",
+            "pdf_page": 203,
+            "bbox_normalized": [
+              0.11765,
+              0.38018,
+              0.88805,
+              0.49676
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হুকের সূত্রঃ স্থিতিস্থাপক সীমার মধ্যে পীড়ন বিকৃতির সমানুপতিক।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.125,
+              0.42816,
+              0.87905,
+              0.46509
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ইয়াং গুণাঙ্ক : স্থিতিস্থাপক সীমার মধ্যে অনুদৈর্ঘ্য পীড়ন ও অনুদৈর্ঘ্য বিকৃতির অনুপাত একটি ধ্রুব সংখ্যা।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.125,
+              0.42816,
+              0.87905,
+              0.46509
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দৃঢ়তা গুণাঙ্ক : স্থিতিস্থাপক সীমার মধ্যে কৃন্তন পীড়ন ও কৃন্তন বিকৃতির অনুপাত একটি ধ্রুব সংখ্যা।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.125,
+              0.4673,
+              0.87904,
+              0.50486
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দৃঢ়তা গুণাঙ্ক : স্থিতিস্থাপক সীমার মধ্যে বাহ্যিক বল প্রয়োগের ফলে যদি কোনো কঠিন বস্তুর আয়তনের কোনো পরিবর্তন না হয়ে শুধু আকৃতির পরিবর্তন ঘটে তখন বস্তুর সেই বিকৃতিকে কৃন্তন বিকৃতি বলে।",
+            "pdf_page": 203,
+            "bbox_normalized": [
+              0.11765,
+              0.38018,
+              0.88805,
+              0.49676
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "হুকের সূত্রঃ স্থিতিস্থাপক সীমার মধ্যে পীড়ন বিকৃতির সমানুপতিক।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.125,
+              0.42816,
+              0.87905,
+              0.46509
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "সঠিক পীড়ন ও সঠিক বিকৃতির অনুপাত।",
+        "ইয়ং গুণাঙ্ক (Young's Mod.): Y = FL/(Al); -1 < σ < 0.5 [Pa (N/m²)]"
+      ],
+      "memory_cue": "সঠিক পীড়ন ও সঠিক বিকৃতির অনুপাত।\nইয়ং গুণাঙ্ক (Young's Mod.): Y = FL/(Al); -1 < σ < 0.5 [Pa (N/m²)]",
+      "formula_ids": [
+        "young"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Hooke's Law & Elastic Moduli",
+      "overview_en": "Within elastic limit stress ∝ strain, defining Young's (Y), Bulk (K), Rigidity (η) moduli, and Poisson's ratio (σ).",
+      "key_elements": [
+        {
+          "label_bn": "ইয়ং গুণাঙ্ক",
+          "label_en": "Young's Mod.",
+          "value": "Y = FL/(Al); -1 < σ < 0.5",
+          "unit": "Pa (N/m²)"
+        }
+      ]
+    },
+    {
+      "number": "6.3",
+      "title": "পৃষ্ঠটান",
+      "printed_page": 203,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 211,
+      "heading_line": 4,
+      "heading_bbox": [
+        0.12582,
+        0.18005,
+        0.24697,
+        0.20278
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_6_3",
+      "pdf_page_end": 214,
+      "overview": "পৃষ্ঠটান তরলপৃষ্ঠের দৈর্ঘ্যপ্রতি টানের পরিমাপ।",
+      "description_blocks": [
+        {
+          "text": "সমানভাবে পৃষ্ঠ বাড়াতে কাজ লাগে। অমিশ্রণ ও তাপমাত্রা পৃষ্ঠটান বদলাতে পারে।",
+          "pdf_page": 211,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "পৃষ্ঠটান",
+          "term_en": "Surface Tension",
+          "definition_bn": "তরল পৃষ্ঠে কল্পিত একক দৈর্ঘ্যের রেখার ওপর লম্বভাবে ক্রিয়াশীল স্পর্শকীয় বলকে পৃষ্ঠটান বলে।",
+          "definition_en": "Force per unit length acting tangentially to minimize liquid surface area."
+        }
+      ],
+      "principles": [
+        {
+          "text": "একক N/m বা শক্তি/ক্ষেত্রফল।",
+          "pdf_page": 211,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " তরল পদার্থের পৃষ্ঠটান ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 211
+        },
+        {
+          "text": " আণবিক তত্ত্বের সাহায্যে পৃষ্ঠটান ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 211
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_3_recall01",
+          "question": "ড্রপ প্রায় গোলাকার হয় কেন?",
+          "answer": "নির্দিষ্ট আয়তনে পৃষ্ঠতল কমানোর প্রবণতায়।",
+          "source_pdf_page": 211,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0211.webp",
+      "source_pdf_pages": [
+        211,
+        212,
+        213
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_6_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            211,
+            212,
+            214
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0212_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0213_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0214_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তরলপৃষ্ঠ সর্বদা সংকুচিত হতে চায় যাতে তার ক্ষেত্রফল যতটা সম্ভব কম হয়।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.11765,
+              0.32992,
+              0.88805,
+              0.44394
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তরলপৃষ্ঠের ক্ষেত্রফল সংকোচনের এই প্রবণতাকে তরলের পৃষ্ঠাটান বলা হয়।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.11765,
+              0.32992,
+              0.88805,
+              0.44394
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই পৃষ্ঠটানের নিম্নলিখিত সংজ্ঞাটি দেওয়া যায়, কোনো তরলের মুক্তপৃষ্ঠের উপর একটি রেখা কল্পনা করা হলে ঐ রেখার সঙ্গে লম্বভাবে এবং পৃষ্ঠতলের সঙ্গে স্পর্শকীয়ভাবে রেখাটির প্রতি একক দৈর্ঘ্যর উপর উভয়দিকে যে বল ক্রিয়া করে তাকে ঐ তরলের পৃষ্ঠটান বলা হয়।",
+            "pdf_page": 212,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88806,
+              0.26212
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কল্পিত রেখার উভয় দিকে বল ক্রিয়াশীল হলেও পৃষ্ঠটান হিসাবের সময় এক দিকের বল বিবেচনা করতে হয়।",
+            "pdf_page": 212,
+            "bbox_normalized": [
+              0.11765,
+              0.33018,
+              0.8105,
+              0.34912
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্পর্শকীয়ভাবে রেখাটির প্রতি একক দৈর্ঘ্যর উপর উভয়দিকে যে বল ক্রিয়া করে তাকে ঐ তরলের পৃষ্ঠটান বলা হয়।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.12173,
+              0.69836,
+              0.88306,
+              0.73276
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মুক্তপৃষ্ঠ সঙ্কুচিত হবার প্রয়াসে এর স্পর্শক বরাবর যে টান বল অনুভূত হয় তাকে পৃষ্ঠটান বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.888,
+              0.22771
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তরলপৃষ্ঠ সর্বদা সংকুচিত হতে চায় যাতে তার ক্ষেত্রফল যতটা সম্ভব কম হয়।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.11765,
+              0.32992,
+              0.88805,
+              0.44394
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তরলপৃষ্ঠের ক্ষেত্রফল সংকোচনের এই প্রবণতাকে তরলের পৃষ্ঠাটান বলা হয়।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.11765,
+              0.32992,
+              0.88805,
+              0.44394
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই পৃষ্ঠটানের নিম্নলিখিত সংজ্ঞাটি দেওয়া যায়, কোনো তরলের মুক্তপৃষ্ঠের উপর একটি রেখা কল্পনা করা হলে ঐ রেখার সঙ্গে লম্বভাবে এবং পৃষ্ঠতলের সঙ্গে স্পর্শকীয়ভাবে রেখাটির প্রতি একক দৈর্ঘ্যর উপর উভয়দিকে যে বল ক্রিয়া করে তাকে ঐ তরলের পৃষ্ঠটান বলা হয়।",
+            "pdf_page": 212,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88806,
+              0.26212
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কল্পিত রেখার উভয় দিকে বল ক্রিয়াশীল হলেও পৃষ্ঠটান হিসাবের সময় এক দিকের বল বিবেচনা করতে হয়।",
+            "pdf_page": 212,
+            "bbox_normalized": [
+              0.11765,
+              0.33018,
+              0.8105,
+              0.34912
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "মুক্তপৃষ্ঠ সঙ্কুচিত হবার প্রয়াসে এর স্পর্শক বরাবর যে টান বল অনুভূত হয় তাকে পৃষ্ঠটান বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.888,
+              0.22771
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একক N/m বা শক্তি/ক্ষেত্রফল।",
+        "পৃষ্ঠটান (Surface Tension): T = F / L [N/m]"
+      ],
+      "memory_cue": "একক N/m বা শক্তি/ক্ষেত্রফল।\nপৃষ্ঠটান (Surface Tension): T = F / L [N/m]",
+      "formula_ids": [
+        "surface_tension"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Surface Tension",
+      "overview_en": "Surface tension T = F/L tends to minimize the free surface area of a liquid.",
+      "key_elements": [
+        {
+          "label_bn": "পৃষ্ঠটান",
+          "label_en": "Surface Tension",
+          "value": "T = F / L",
+          "unit": "N/m"
+        }
+      ]
+    },
+    {
+      "number": "6.4",
+      "title": "পৃষ্ঠ শক্তি",
+      "printed_page": 206,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 214,
+      "heading_line": 5,
+      "heading_bbox": [
+        0.12745,
+        0.16427,
+        0.24728,
+        0.18699
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_6_4",
+      "pdf_page_end": 218,
+      "overview": "পৃষ্ঠশক্তি নতুন তরলপৃষ্ঠ তৈরির প্রয়োজনীয় কাজের সঙ্গে সম্পর্কিত।",
+      "description_blocks": [
+        {
+          "text": "প্রতি একক ক্ষেত্রফলে শক্তির পরিবর্তন surface tension-এর সমতুল্য একক দেয়। সাবান ফিল্মে দুই পৃষ্ঠ থাকলে দ্বিগুণ ক্ষেত্রফল ধরতে হয়।",
+          "pdf_page": 214,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "পৃষ্ঠ শক্তি",
+          "term_en": "Surface Energy",
+          "definition_bn": "স্থির তাপমাত্রায় তরলের পৃষ্ঠের ক্ষেত্রফল একক পরিমাণ বৃদ্ধি করতে কৃত কাজকে পৃষ্ঠশক্তি বলে।",
+          "definition_en": "Extra potential energy per unit area of a liquid surface, numerically equal to T."
+        }
+      ],
+      "principles": [
+        {
+          "text": "এক পৃষ্ঠ না দুই—গুনে নাও।",
+          "pdf_page": 214,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "\u0000 তরল পৃষ্ঠ শক্তি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 214
+        },
+        {
+          "text": " \u0000 তরলের পৃষ্ঠটান ও পৃষ্ঠ শক্তির মধ্যে সম্পর্ক স্থাপন করতে পারবেন।",
+          "pdf_page": 214
+        },
+        {
+          "text": " \u0000 তরলের পৃষ্ঠটানের উপর প্রভাব বিস্তারকারী বিভিন্ন বিষয় উল্লেখ করতে পারবেন।",
+          "pdf_page": 214
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_4_recall01",
+          "question": "সাবান ফিল্মের দুই পৃষ্ঠে ক্ষেত্র A হলে মোট ক্ষেত্র কত?",
+          "answer": "২A।",
+          "source_pdf_page": 214,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0214.webp",
+      "source_pdf_pages": [
+        214,
+        217
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_6_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            214,
+            218
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0214_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0215_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0215_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0216_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0216_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0217_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0217_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0218_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বহিস্থ উৎস পৃষ্ঠতলের ক্ষেত্রফল বাড়ানোর জন্য যে কাজ করে সেটি বিভবশক্তিরূপে তরলপৃষ্ঠে সঞ্চিত হয়।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.36944,
+              0.88877,
+              0.46349
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তরলপৃষ্ঠের ক্ষেত্রফল একক পরিমাণ বৃদ্ধি করতে যে পরিমাণ কাজ করা হয় তার দ্বারা তরলের পৃষ্ঠশক্তি পরিমাপ করা হয়।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.36944,
+              0.88877,
+              0.46349
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং তরল পৃষ্ঠের ক্ষেত্রফল বৃদ্ধি করতে হলে পৃষ্ঠটানের বিরূদ্ধে কাজ করতে হয় এবং এই কাজ বিভবশক্তি রূপে তরল পৃষ্ঠে সঞ্চিত হয়।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.65859,
+              0.88792,
+              0.8928
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতি একক ক্ষেত্রফলে পৃষ্ঠশক্তি বা বিভবশক্তি সংখ্যাগতভাবে তরলের পৃষ্ঠটানের সমান।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.12582,
+              0.60808,
+              0.87906,
+              0.66458
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পৃষ্ঠশক্তির পরিবর্তনের কারণ : তাপমাত্রা বাড়লে সব তরলের পৃষ্টটান কমে।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.12582,
+              0.60808,
+              0.87906,
+              0.66458
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তরলে অজৈব বস্তু দ্রবীভূত থাকলে ঐ তরলের পৃষ্ঠটান বেড়ে যায় এবং জৈব বস্তু দ্রবীভুত থাকলে পৃষ্ঠটান কমে যায়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.15523,
+              0.66742,
+              0.87881,
+              0.70278
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বহিস্থ উৎস পৃষ্ঠতলের ক্ষেত্রফল বাড়ানোর জন্য যে কাজ করে সেটি বিভবশক্তিরূপে তরলপৃষ্ঠে সঞ্চিত হয়।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.36944,
+              0.88877,
+              0.46349
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তরলপৃষ্ঠের ক্ষেত্রফল একক পরিমাণ বৃদ্ধি করতে যে পরিমাণ কাজ করা হয় তার দ্বারা তরলের পৃষ্ঠশক্তি পরিমাপ করা হয়।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.36944,
+              0.88877,
+              0.46349
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং তরল পৃষ্ঠের ক্ষেত্রফল বৃদ্ধি করতে হলে পৃষ্ঠটানের বিরূদ্ধে কাজ করতে হয় এবং এই কাজ বিভবশক্তি রূপে তরল পৃষ্ঠে সঞ্চিত হয়।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.65859,
+              0.88792,
+              0.8928
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতি একক ক্ষেত্রফলে পৃষ্ঠশক্তি বা বিভবশক্তি সংখ্যাগতভাবে তরলের পৃষ্ঠটানের সমান।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.12582,
+              0.60808,
+              0.87906,
+              0.66458
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "এক পৃষ্ঠ না দুই—গুনে নাও।",
+        "পৃষ্ঠশক্তি (Surface Energy): E = T · ΔA [J/m² = N/m]"
+      ],
+      "memory_cue": "এক পৃষ্ঠ না দুই—গুনে নাও।\nপৃষ্ঠশক্তি (Surface Energy): E = T · ΔA [J/m² = N/m]",
+      "formula_ids": [
+        "surface_tension"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Surface Energy",
+      "overview_en": "Work required to increase surface area by ΔA equals surface energy E = T·ΔA.",
+      "key_elements": [
+        {
+          "label_bn": "পৃষ্ঠশক্তি",
+          "label_en": "Surface Energy",
+          "value": "E = T · ΔA",
+          "unit": "J/m² = N/m"
+        }
+      ]
+    },
+    {
+      "number": "6.5",
+      "title": "কৈশিকতা",
+      "printed_page": 210,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 218,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12663,
+        0.18447,
+        0.24665,
+        0.2072
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_6_5",
+      "pdf_page_end": 223,
+      "overview": "কৈশিকতায় সরু নলে তরলের স্তর ওঠা বা নামা দেখা যায়।",
+      "description_blocks": [
+        {
+          "text": "পৃষ্ঠটান, স্পর্শকোণ, ঘনত্ব ও নলের ব্যাসার্ধ প্রভাব ফেলে। ভেজানো ও না-ভেজানো তরলে চিহ্ন বদলায়।",
+          "pdf_page": 218,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "কৈশিকতা",
+          "term_en": "Capillary Rise",
+          "definition_bn": "সরু কৈশিক নলে তরলের ওপরে ওঠা বা নিচে নামার ঘটনাকে কৈশিকতা বলে।",
+          "definition_en": "Liquid rise or fall in a narrow tube due to surface tension."
+        }
+      ],
+      "principles": [
+        {
+          "text": "নল সরু হলে প্রভাব বড় হতে পারে।",
+          "pdf_page": 218,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " কৈশিকতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 218
+        },
+        {
+          "text": " স্পর্শকোণ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 218
+        },
+        {
+          "text": " কৈশিক নলে তরলের অধিক্ষেপ ও অবক্ষেপের ঘটনা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 218
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_5_recall01",
+          "question": "পানি পরিষ্কার কাচের সরু নলে সাধারণত ওঠে না নামে?",
+          "answer": "ওঠে।",
+          "source_pdf_page": 218,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0218.webp",
+      "source_pdf_pages": [
+        218,
+        222
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_6_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            218,
+            219,
+            220,
+            221,
+            223
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0218_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0219_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0220_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0221_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0222_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0222_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কৈশিক নলের ভিতর তরলের উঠানামা-সংক্রন্ত ব্যাপারটিকে কৈশিকতা বলা হয়।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.11765,
+              0.3928,
+              0.88807,
+              0.68194
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কৈশিক নল : কেশের মত সরু রন্ধ্রবিশিষ্ট নলকে কৈশিক নল বলা হয়।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.125,
+              0.19205,
+              0.87907,
+              0.27001
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সংসক্তি বল : একই পদার্থের বিভিন্ন অণুর মধ্যে পারস্পরিক আকর্ষণকে সংসক্তি বল বলে।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.125,
+              0.19205,
+              0.87907,
+              0.27001
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আসঞ্জন বল : ভিন্ন পদার্থের অণুর মধ্যে পারস্পরিক আকর্ষণকে আসঞ্জন বল বলে।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.125,
+              0.19205,
+              0.87907,
+              0.27001
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তলের উপর স্পর্শক টানা হয়, তাহলে সেই স্পর্শক তরলের অভ্যন্তরে থাকা কঠিনের সঙ্গে যে কোণে আনত হয় তাকে ঐ কঠিন ও তরলের মধ্যে স্পর্শকোণ বলা হয়।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.15441,
+              0.27222,
+              0.87892,
+              0.30821
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জুরিনের সূত্র : কৈশিক নলে কোনো তরলের আরোহণ অথবা অবরোহণ কৈশিক নলের ব্যাসার্ধের ব্যস্তানুপাতিক।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.125,
+              0.31452,
+              0.86147,
+              0.33125
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কৈশিক নলের ভিতর তরলের উঠানামা-সংক্রন্ত ব্যাপারটিকে কৈশিকতা বলা হয়।",
+            "pdf_page": 218,
+            "bbox_normalized": [
+              0.11765,
+              0.3928,
+              0.88807,
+              0.68194
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কৈশিক নল : কেশের মত সরু রন্ধ্রবিশিষ্ট নলকে কৈশিক নল বলা হয়।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.125,
+              0.19205,
+              0.87907,
+              0.27001
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সংসক্তি বল : একই পদার্থের বিভিন্ন অণুর মধ্যে পারস্পরিক আকর্ষণকে সংসক্তি বল বলে।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.125,
+              0.19205,
+              0.87907,
+              0.27001
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আসঞ্জন বল : ভিন্ন পদার্থের অণুর মধ্যে পারস্পরিক আকর্ষণকে আসঞ্জন বল বলে।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.125,
+              0.19205,
+              0.87907,
+              0.27001
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সংসক্তি বল : একই পদার্থের বিভিন্ন অণুর মধ্যে পারস্পরিক আকর্ষণকে সংসক্তি বল বলে।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.125,
+              0.19205,
+              0.87907,
+              0.27001
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আসঞ্জন বল : ভিন্ন পদার্থের অণুর মধ্যে পারস্পরিক আকর্ষণকে আসঞ্জন বল বলে।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.125,
+              0.19205,
+              0.87907,
+              0.27001
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "জুরিনের সূত্র : কৈশিক নলে কোনো তরলের আরোহণ অথবা অবরোহণ কৈশিক নলের ব্যাসার্ধের ব্যস্তানুপাতিক।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.125,
+              0.31452,
+              0.86147,
+              0.33125
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "নল সরু হলে প্রভাব বড় হতে পারে।",
+        "কৈশিক উচ্চতা (Capillary Rise): h = 2T cos θ / (rρg) [m]"
+      ],
+      "memory_cue": "নল সরু হলে প্রভাব বড় হতে পারে।\nকৈশিক উচ্চতা (Capillary Rise): h = 2T cos θ / (rρg) [m]",
+      "formula_ids": [
+        "capillary_height"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Capillarity",
+      "overview_en": "Rise or depression of liquid in a narrow tube due to surface tension and adhesive/cohesive forces.",
+      "key_elements": [
+        {
+          "label_bn": "কৈশিক উচ্চতা",
+          "label_en": "Capillary Rise",
+          "value": "h = 2T cos θ / (rρg)",
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "number": "6.6",
+      "title": "প্রবাহী সান্দ্রতা",
+      "printed_page": 215,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 223,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12745,
+        0.14091,
+        0.24665,
+        0.16364
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_6_6",
+      "pdf_page_end": 227,
+      "overview": "সান্দ্রতা প্রবাহীর স্তরগুলোর আপেক্ষিক চলনের অভ্যন্তরীণ বাধা।",
+      "description_blocks": [
+        {
+          "text": "সান্দ্র বল বেগের নতিপার্থক্যের সঙ্গে সম্পর্কিত। এটি পৃষ্ঠটান বা ঘনত্বের সমার্থক নয়।",
+          "pdf_page": 223,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "প্রবাহী সান্দ্রতা",
+          "term_en": "Viscosity",
+          "definition_bn": "প্রবাহীর বিভিন্ন স্তরের আপেক্ষিক গতির বিরুদ্ধে অভ্যন্তরীণ বাধাকে সান্দ্রতা বলে।",
+          "definition_en": "Internal resistance of a fluid to shear flow between layers."
+        }
+      ],
+      "principles": [
+        {
+          "text": "স্তরের আপেক্ষিক গতি → সান্দ্র বাধা।",
+          "pdf_page": 223,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " প্রবাহীর গতি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 223
+        },
+        {
+          "text": " ঘর্ষণ ও সান্দ্রতার সম্পর্ক ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 223
+        },
+        {
+          "text": " সান্দ্রতা গুণাঙ্ক ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 223
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_6_recall01",
+          "question": "সান্দ্রতা ও পৃষ্ঠটান এক ধর্ম কি?",
+          "answer": "না।",
+          "source_pdf_page": 223,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0223.webp",
+      "source_pdf_pages": [
+        223,
+        225,
+        226
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_6_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            223,
+            224,
+            225,
+            227
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0225_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0225_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0226_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0226_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0227_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0227_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সান্দ্রতা ও ঘর্ষণের পার্থক্য সান্দ্রতা ঘর্ষণ সান্দ্রতা প্রবাহীর অণুগুলির মধ্যে আন্তঃআণবিক আকর্ষণ বল অর্থাৎ সংসক্তি বলের জন্য সৃষ্টি হয়।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.12663,
+              0.13775,
+              0.7136,
+              0.21351
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রবাহী পদার্থ : যে সব পদার্থ প্রবাহিত হয় তাদেরকে প্রবাহী পদার্থ বলে।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.125,
+              0.58788,
+              0.88637,
+              0.62258
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ক্ষেত্রফলে যে পরিমাণ স্পর্শকীয় বল প্রয়োজন সেই বলকেই ঐ তরলের সান্দ্রতা গুণাঙ্ক বলা হয়।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.15441,
+              0.78232,
+              0.75548,
+              0.79874
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কণার বেগের মান ও অভিমুখ উভয়ই দ্রুত এলোমেলোভাবে পরিবর্তিত হয় সেই প্রবাহকে বিক্ষুব্ধ বা অশান্ত প্রবাহ বলা হয়।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.125,
+              0.65859,
+              0.88641,
+              0.71097
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গ্যাসের ক্ষেত্রে তাপমাত্রা বাড়লে গ্যাসের সান্দ্রতা বাড়ে, এই আচরণ তরলের বিপরীত।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.11765,
+              0.49776,
+              0.88801,
+              0.53611
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক্রিয়া করে স্থির তাপমাত্রায় তার মান প্রবাহীর ক্ষেত্রফলের এবং তাদের মধ্যকার বেগের নতির সমানুপাতিক।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.125,
+              0.74697,
+              0.88626,
+              0.78167
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সান্দ্রতা ও ঘর্ষণের পার্থক্য সান্দ্রতা ঘর্ষণ সান্দ্রতা প্রবাহীর অণুগুলির মধ্যে আন্তঃআণবিক আকর্ষণ বল অর্থাৎ সংসক্তি বলের জন্য সৃষ্টি হয়।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.12663,
+              0.13775,
+              0.7136,
+              0.21351
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রবাহী পদার্থ : যে সব পদার্থ প্রবাহিত হয় তাদেরকে প্রবাহী পদার্থ বলে।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.125,
+              0.58788,
+              0.88637,
+              0.62258
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ক্ষেত্রফলে যে পরিমাণ স্পর্শকীয় বল প্রয়োজন সেই বলকেই ঐ তরলের সান্দ্রতা গুণাঙ্ক বলা হয়।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.15441,
+              0.78232,
+              0.75548,
+              0.79874
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কণার বেগের মান ও অভিমুখ উভয়ই দ্রুত এলোমেলোভাবে পরিবর্তিত হয় সেই প্রবাহকে বিক্ষুব্ধ বা অশান্ত প্রবাহ বলা হয়।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.125,
+              0.65859,
+              0.88641,
+              0.71097
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সান্দ্রতা ও ঘর্ষণের পার্থক্য সান্দ্রতা ঘর্ষণ সান্দ্রতা প্রবাহীর অণুগুলির মধ্যে আন্তঃআণবিক আকর্ষণ বল অর্থাৎ সংসক্তি বলের জন্য সৃষ্টি হয়।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.12663,
+              0.13775,
+              0.7136,
+              0.21351
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রবাহী পদার্থ : যে সব পদার্থ প্রবাহিত হয় তাদেরকে প্রবাহী পদার্থ বলে।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.125,
+              0.58788,
+              0.88637,
+              0.62258
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "ক্রিয়া করে স্থির তাপমাত্রায় তার মান প্রবাহীর ক্ষেত্রফলের এবং তাদের মধ্যকার বেগের নতির সমানুপাতিক।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.125,
+              0.74697,
+              0.88626,
+              0.78167
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "স্তরের আপেক্ষিক গতি → সান্দ্র বাধা।",
+        "সান্দ্রতা গুণাঙ্ক (Viscosity η): F = ηA(dv/dy) [Pa·s (N·s/m²)]"
+      ],
+      "memory_cue": "স্তরের আপেক্ষিক গতি → সান্দ্র বাধা।\nসান্দ্রতা গুণাঙ্ক (Viscosity η): F = ηA(dv/dy) [Pa·s (N·s/m²)]",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Fluid Viscosity",
+      "overview_en": "Internal friction opposing relative motion between adjacent fluid layers: F = ηA(dv/dy).",
+      "key_elements": [
+        {
+          "label_bn": "সান্দ্রতা গুণাঙ্ক",
+          "label_en": "Viscosity η",
+          "value": "F = ηA(dv/dy)",
+          "unit": "Pa·s (N·s/m²)"
+        }
+      ]
+    },
+    {
+      "number": "6.7",
+      "title": "স্টোক্‌সের সূত্র ও অন্তবেগ",
+      "printed_page": 219,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 227,
+      "heading_line": 10,
+      "heading_bbox": [
+        0.12582,
+        0.16553,
+        0.24597,
+        0.18826
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_6_7",
+      "pdf_page_end": 231,
+      "overview": "স্টোক্‌সের সূত্র ক্ষুদ্র গোলকের ধীর প্রবাহে সান্দ্র বাধা দেয়।",
+      "description_blocks": [
+        {
+          "text": "F=৬πηrv কম Reynolds সংখ্যার সীমায় প্রযোজ্য। অন্তবেগে ওজন, প্লবতা ও বাধার লব্ধি শূন্য হয়।",
+          "pdf_page": 227,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "স্টোক্‌সের সূত্র ও অন্তবেগ",
+          "term_en": "Terminal Velocity",
+          "definition_bn": "সান্দ্র প্রবাহীতে পড়ন্ত গোলকের ওজন ও ঊর্ধ্বমুখী বল সমান হলে যে ধ্রুব বেগে পড়ে তাকে অন্তবেগ বলে।",
+          "definition_en": "Constant maximum velocity reached when drag + buoyancy equals weight."
+        }
+      ],
+      "principles": [
+        {
+          "text": "অন্তবেগে ত্বরণ শূন্য, বেগ অশূন্য।",
+          "pdf_page": 227,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " স্টোক্‌সের সূত্রটি বর্ণনা করতে পারবেন।",
+          "pdf_page": 227
+        },
+        {
+          "text": " অভিকর্ষের প্রভাবে সান্দ্র প্রবাহীর মধ্য দিয়ে পতনশীল বস্তুর অন্তবেগের রাশিমালা প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 227
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_7_recall01",
+          "question": "অন্তবেগে গোলকের লব্ধি বল কত?",
+          "answer": "শূন্য।",
+          "source_pdf_page": 227,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0227.webp",
+      "source_pdf_pages": [
+        227,
+        228,
+        229,
+        230
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_6_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            227,
+            229,
+            231
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0227_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0227_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0228_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0229_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0229_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0230_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এর ফলে বস্তুটি থেকে বিভিন্ন দূরত্বে থেকে স্তরগুলির মধ্যে আপেক্ষিক গতি সৃষ্ট হয়।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.34886,
+              0.88805,
+              0.61944
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তু ক্ষুদ্র হলে, এই ঊর্ধ্বমুখী সান্দ্রতাজনিত বিরুদ্ধ বল শীঘ্রই বস্তুর নিম্নাভিমুখী ত্বরণ সৃষ্টিকারী বলের সমান হয়।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.34886,
+              0.88805,
+              0.61944
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব (৬.২৬) সমীকরণ থেকে অন্তবেগ সম্পর্কে আমরা বলতে পারি অন্তবেগঃ ১।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.11765,
+              0.6971,
+              0.88806,
+              0.8101
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গোলকের উপাদানে ঘনত্ব এবং মাধ্যমের ঘনত্বের পার্থক্যের সমানুপাতিক, গোলকের উপাদানের ঘনত্ব বেশি হলে অন্ত বেগ বেশি হয়।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.11765,
+              0.6971,
+              0.88806,
+              0.8101
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখন ধাতব গোলকগুলোকে প্রবাহী তরলে ভিজিয়ে একটি গোলককে মাপচোঙের তরলের উপর আস্তে করে ছাড়তে হবে যেন গোলকটি তরল স্পর্শের পূর্বে কোনো বেগ প্রাপ্ত না হয়।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.11765,
+              0.09416,
+              0.88806,
+              0.26685
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই ভরের 1r ও 2r ব্যাসার্ধের দুটি গোলক একটি সান্দ্র মাধ্যমে অবাধে পড়ছে।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.11765,
+              0.78295,
+              0.88234,
+              0.8905
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এর ফলে বস্তুটি থেকে বিভিন্ন দূরত্বে থেকে স্তরগুলির মধ্যে আপেক্ষিক গতি সৃষ্ট হয়।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.34886,
+              0.88805,
+              0.61944
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তু ক্ষুদ্র হলে, এই ঊর্ধ্বমুখী সান্দ্রতাজনিত বিরুদ্ধ বল শীঘ্রই বস্তুর নিম্নাভিমুখী ত্বরণ সৃষ্টিকারী বলের সমান হয়।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.34886,
+              0.88805,
+              0.61944
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব (৬.২৬) সমীকরণ থেকে অন্তবেগ সম্পর্কে আমরা বলতে পারি অন্তবেগঃ ১।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.11765,
+              0.6971,
+              0.88806,
+              0.8101
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গোলকের উপাদানে ঘনত্ব এবং মাধ্যমের ঘনত্বের পার্থক্যের সমানুপাতিক, গোলকের উপাদানের ঘনত্ব বেশি হলে অন্ত বেগ বেশি হয়।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.11765,
+              0.6971,
+              0.88806,
+              0.8101
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বস্তু ক্ষুদ্র হলে, এই ঊর্ধ্বমুখী সান্দ্রতাজনিত বিরুদ্ধ বল শীঘ্রই বস্তুর নিম্নাভিমুখী ত্বরণ সৃষ্টিকারী বলের সমান হয়।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.34886,
+              0.88805,
+              0.61944
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব (৬.২৬) সমীকরণ থেকে অন্তবেগ সম্পর্কে আমরা বলতে পারি অন্তবেগঃ ১।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.11765,
+              0.6971,
+              0.88806,
+              0.8101
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "গোলকের উপাদানে ঘনত্ব এবং মাধ্যমের ঘনত্বের পার্থক্যের সমানুপাতিক, গোলকের উপাদানের ঘনত্ব বেশি হলে অন্ত বেগ বেশি হয়।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.11765,
+              0.6971,
+              0.88806,
+              0.8101
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "অন্তবেগে ত্বরণ শূন্য, বেগ অশূন্য।",
+        "স্টোকস ও অন্তবেগ (Stokes & vt): F = 6πηrv; vt = 2r²(ρ-σ)g/(9η) [m/s]"
+      ],
+      "memory_cue": "অন্তবেগে ত্বরণ শূন্য, বেগ অশূন্য।\nস্টোকস ও অন্তবেগ (Stokes & vt): F = 6πηrv; vt = 2r²(ρ-σ)g/(9η) [m/s]",
+      "formula_ids": [
+        "stokes_drag"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Stokes' Law & Terminal Velocity",
+      "overview_en": "Viscous drag F = 6πηrv balances weight and buoyancy at constant terminal velocity vt.",
+      "key_elements": [
+        {
+          "label_bn": "স্টোকস ও অন্তবেগ",
+          "label_en": "Stokes & vt",
+          "value": "F = 6πηrv; vt = 2r²(ρ-σ)g/(9η)",
+          "unit": "m/s"
+        }
+      ]
+    },
+    {
+      "number": "6.8",
+      "title": "পৃষ্ঠটান ও সান্দ্রতা সংক্রান্ত কয়েকটি ঘটনা",
+      "printed_page": 223,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 231,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.125,
+        0.19457,
+        0.24574,
+        0.2173
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_6_8",
+      "pdf_page_end": 233,
+      "overview": "তরলপৃষ্ঠ ও প্রবাহের ঘটনাকে পৃষ্ঠটান বা সান্দ্রতা দিয়ে ব্যাখ্যা করতে হয়।",
+      "description_blocks": [
+        {
+          "text": "সাবান পৃষ্ঠটান বদলায়; তেলজাতীয় তরলের প্রবাহে সান্দ্রতা গুরুত্বপূর্ণ। ঘটনার কারণ হিসেবে দুটি ধর্ম গুলিয়ে ফেলো না।",
+          "pdf_page": 231,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "পৃষ্ঠটান ও সান্দ্রতা সংক্রান্ত কয়েকটি ঘটনা",
+          "term_en": "Real-World Applications",
+          "definition_bn": "বৃষ্টির ফোঁটার গোলাকার আকার, সাবানের ফেনা, এবং তেলের পিচ্ছিলকারক ধর্ম পৃষ্ঠটান ও সান্দ্রতার ফল।",
+          "definition_en": "Everyday phenomena governed by surface tension and viscosity."
+        }
+      ],
+      "principles": [
+        {
+          "text": "পৃষ্ঠের আচরণ বনাম স্তরের চলন।",
+          "pdf_page": 231,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " পৃষ্ঠটান সংক্রান্ত কয়েকটি সাধারণ ঘটনা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 231
+        },
+        {
+          "text": " সান্দ্রতা সংক্রান্ত কয়েকটি সাধারণ ঘটনা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 231
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_8_recall01",
+          "question": "সরু ফাঁকে তরল ওঠার প্রধান ধর্ম কী?",
+          "answer": "পৃষ্ঠটান ও ভেজানোর ধর্ম।",
+          "source_pdf_page": 231,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0231.webp",
+      "source_pdf_pages": [
+        231,
+        232,
+        233
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_6_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            231,
+            232,
+            233
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0232_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0233_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0233_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অ্যালকোহল পানির সংস্পর্শে এলে সেখানকার পৃষ্ঠটান কমে যায় কিন্তু অন্যদিকের পৃষ্ঠটান বেশি থাকায় গুঁড়োগুলি অসম বলের অধীনে পড়ে।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.11765,
+              0.38018,
+              0.88801,
+              0.74003
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কর্পূর পানির সংস্পর্শে এলে কর্পূরের খন্ডের কোনো কোনো জায়গা অপর জায়গার চেয়ে বেশি দ্রবীভূত হয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.11765,
+              0.38018,
+              0.88801,
+              0.74003
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ময়লা কাপড় পরিস্কার করার জন্য পানিতে ডিটারজেন্ট মেশানো হয়।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88806,
+              0.30758
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বেলেমাটির ছিদ্রগুলি বড়ো বলে নিচের পানি বেশি ওপরে উঠতে পারে না, সেজন্য বেলেমাটির উপরটা শুকনো হয়।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.11765,
+              0.32551,
+              0.88804,
+              0.54924
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই ভেজা মাটি থেকে পানি শোষণ করে দেয়াল যেন সিক্ত বা ড্যাম্প না হয় সেই জন্য মাটির কাছে ড্যাম্প-প্রুফের একটি স্তর দেয়া হয়।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.11765,
+              0.32551,
+              0.88804,
+              0.54924
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর কারণ হলো মধুর সান্দ্রতা গুণাঙ্ক সিরাপের সান্দ্রতা গুণাঙ্ক অপেক্ষ বেশী।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88806,
+              0.14596
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অ্যালকোহল পানির সংস্পর্শে এলে সেখানকার পৃষ্ঠটান কমে যায় কিন্তু অন্যদিকের পৃষ্ঠটান বেশি থাকায় গুঁড়োগুলি অসম বলের অধীনে পড়ে।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.11765,
+              0.38018,
+              0.88801,
+              0.74003
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কর্পূর পানির সংস্পর্শে এলে কর্পূরের খন্ডের কোনো কোনো জায়গা অপর জায়গার চেয়ে বেশি দ্রবীভূত হয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.11765,
+              0.38018,
+              0.88801,
+              0.74003
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ময়লা কাপড় পরিস্কার করার জন্য পানিতে ডিটারজেন্ট মেশানো হয়।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88806,
+              0.30758
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বেলেমাটির ছিদ্রগুলি বড়ো বলে নিচের পানি বেশি ওপরে উঠতে পারে না, সেজন্য বেলেমাটির উপরটা শুকনো হয়।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.11765,
+              0.32551,
+              0.88804,
+              0.54924
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অ্যালকোহল পানির সংস্পর্শে এলে সেখানকার পৃষ্ঠটান কমে যায় কিন্তু অন্যদিকের পৃষ্ঠটান বেশি থাকায় গুঁড়োগুলি অসম বলের অধীনে পড়ে।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.11765,
+              0.38018,
+              0.88801,
+              0.74003
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বেলেমাটির ছিদ্রগুলি বড়ো বলে নিচের পানি বেশি ওপরে উঠতে পারে না, সেজন্য বেলেমাটির উপরটা শুকনো হয়।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.11765,
+              0.32551,
+              0.88804,
+              0.54924
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর কারণ হলো মধুর সান্দ্রতা গুণাঙ্ক সিরাপের সান্দ্রতা গুণাঙ্ক অপেক্ষ বেশী।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88806,
+              0.14596
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পৃষ্ঠের আচরণ বনাম স্তরের চলন।",
+        "তাপমাত্রার প্রভাব (Temp Effect): T↑ ⇒ Surface tension↓; Liquid η↓, Gas η↑ [concept]"
+      ],
+      "memory_cue": "পৃষ্ঠের আচরণ বনাম স্তরের চলন।\nতাপমাত্রার প্রভাব (Temp Effect): T↑ ⇒ Surface tension↓; Liquid η↓, Gas η↑ [concept]",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Phenomena of Surface Tension & Viscosity",
+      "overview_en": "Explains spherical raindrops, insect walking on water, detergent action, and lubrication.",
+      "key_elements": [
+        {
+          "label_bn": "তাপমাত্রার প্রভাব",
+          "label_en": "Temp Effect",
+          "value": "T↑ ⇒ Surface tension↓; Liquid η↓, Gas η↑",
+          "unit": "concept"
+        }
+      ]
+    },
+    {
+      "number": "6.9",
+      "title": "ব্যবহারিক -৫ : ভার্ণিয়ার পদ্ধতি ব্যবহার করে স্থিতিস্থাপকতার ইয়ং এর গুণাঙ্ক নির্ণয়",
+      "printed_page": 225,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 233,
+      "heading_line": 5,
+      "heading_bbox": [
+        0.12745,
+        0.16553,
+        0.25081,
+        0.18826
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_6_9",
+      "pdf_page_end": 239,
+      "overview": "তারে বল দিয়ে ক্ষুদ্র প্রসারণ মেপে Young modulus নির্ণয় করা যায়।",
+      "description_blocks": [
+        {
+          "text": "ভার, মূল দৈর্ঘ্য, ব্যাস থেকে ক্ষেত্রফল এবং প্রসারণ সংগ্রহ করো। যন্ত্রের ক্ষুদ্র পাঠ ও শূন্য সংশোধন গুরুত্বপূর্ণ।",
+          "pdf_page": 233,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "ব্যবহারিক -৫ : ভার্ণিয়ার পদ্ধতি ব্যবহার করে স্থিতিস্থাপকতার ইয়ং এর গুণাঙ্ক নির্ণয়",
+          "term_en": "Vernier Young's Modulus",
+          "definition_bn": "তারের ওপর ভর চাপিয়ে ভার্নিয়ার স্কেলে দৈর্ঘ্য বৃদ্ধি l মেপে ইয়ং-এর গুণাঙ্ক নির্ণয়।",
+          "definition_en": "Experimental determination of Young's modulus of a metal wire."
+        }
+      ],
+      "principles": [
+        {
+          "text": "Y=FL/(AΔL), স্থিতিস্থাপক সীমায়।",
+          "pdf_page": 233,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_9_recall01",
+          "question": "তারের ব্যাসে ভুলের প্রভাব বড় কেন?",
+          "answer": "ক্ষেত্রফল ব্যাসের বর্গের ওপর নির্ভর করে।",
+          "source_pdf_page": 233,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0233.webp",
+      "source_pdf_pages": [
+        233,
+        235,
+        236
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_6_9_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            233,
+            234
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0233_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0233_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0234_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0234_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0234_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0236_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0236_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0237_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0238_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0239_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ব্যবহারিক-৫ : ভার্ণিয়ার পদ্ধতি ব্যবহার করে স্থিতিস্থাপকতার ইয়াং এর গুণাঙ্ক নির্ণয়।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.11765,
+              0.15,
+              0.89071,
+              0.22666
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্কেল দুটির নিচে দুটি ভর চাপানোর জন্য দুটি হুক ঝুলানো হয় এবং প্রয়োজনীয় ভর চাপিয়ে তার দুটিক টান টান করে রাখা হয় এই ভরকে প্রারম্ভিক বা শূন্য ভর বলে।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.11765,
+              0.50391,
+              0.88805,
+              0.63586
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে লক্ষ্যণীয় যে, চাপানো ভর যেন অসহ ভরের অর্ধেকের বেশী না হয়।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.14297,
+              0.87071,
+              0.70832,
+              0.88712
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি নির্দিষ্ট আয়তনের কোনো পদার্থেকে বিভিন্ন আকার দেয়া হলো।",
+            "pdf_page": 235,
+            "bbox_normalized": [
+              0.11765,
+              0.71098,
+              0.88793,
+              0.78548
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অসীম বিস্তারের একটি সান্দ্র মাধ্যমে গোলাকাকৃতি একটি বল উপর থেকে ছেড়ে দেয়া হলো।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.11765,
+              0.33788,
+              0.88777,
+              0.39533
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "M এবং M 8 ভরের একই ধাতুর দুটি নিরেট গোলক একই সাথে সান্দ্রতাযুক্ত তরলে ফেললে তাদেও অন্তবেগ v এবং nv হয়।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.11765,
+              0.57878,
+              0.88806,
+              0.63727
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ব্যবহারিক-৫ : ভার্ণিয়ার পদ্ধতি ব্যবহার করে স্থিতিস্থাপকতার ইয়াং এর গুণাঙ্ক নির্ণয়।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.11765,
+              0.15,
+              0.89071,
+              0.22666
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্কেল দুটির নিচে দুটি ভর চাপানোর জন্য দুটি হুক ঝুলানো হয় এবং প্রয়োজনীয় ভর চাপিয়ে তার দুটিক টান টান করে রাখা হয় এই ভরকে প্রারম্ভিক বা শূন্য ভর বলে।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.11765,
+              0.50391,
+              0.88805,
+              0.63586
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে লক্ষ্যণীয় যে, চাপানো ভর যেন অসহ ভরের অর্ধেকের বেশী না হয়।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.14297,
+              0.87071,
+              0.70832,
+              0.88712
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি নির্দিষ্ট আয়তনের কোনো পদার্থেকে বিভিন্ন আকার দেয়া হলো।",
+            "pdf_page": 235,
+            "bbox_normalized": [
+              0.11765,
+              0.71098,
+              0.88793,
+              0.78548
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "স্কেল দুটির নিচে দুটি ভর চাপানোর জন্য দুটি হুক ঝুলানো হয় এবং প্রয়োজনীয় ভর চাপিয়ে তার দুটিক টান টান করে রাখা হয় এই ভরকে প্রারম্ভিক বা শূন্য ভর বলে।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.11765,
+              0.50391,
+              0.88805,
+              0.63586
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি নির্দিষ্ট আয়তনের কোনো পদার্থেকে বিভিন্ন আকার দেয়া হলো।",
+            "pdf_page": 235,
+            "bbox_normalized": [
+              0.11765,
+              0.71098,
+              0.88793,
+              0.78548
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অসীম বিস্তারের একটি সান্দ্র মাধ্যমে গোলাকাকৃতি একটি বল উপর থেকে ছেড়ে দেয়া হলো।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.11765,
+              0.33788,
+              0.88777,
+              0.39533
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "Y=FL/(AΔL), স্থিতিস্থাপক সীমায়।",
+        "ইয়ং গুণাঙ্ক (Practical Y): Y = MgL / (πr²l) [N/m²]"
+      ],
+      "memory_cue": "Y=FL/(AΔL), স্থিতিস্থাপক সীমায়।\nইয়ং গুণাঙ্ক (Practical Y): Y = MgL / (πr²l) [N/m²]",
+      "formula_ids": [
+        "young"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Practical-5: Young's Modulus by Vernier Method",
+      "overview_en": "Measures wire elongation l for load Mg to determine Young's modulus Y = MgL/(πr²l).",
+      "key_elements": [
+        {
+          "label_bn": "ইয়ং গুণাঙ্ক",
+          "label_en": "Practical Y",
+          "value": "Y = MgL / (πr²l)",
+          "unit": "N/m²"
+        }
+      ]
+    }
+  ]
+}

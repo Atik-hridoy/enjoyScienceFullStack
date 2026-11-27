@@ -1,0 +1,1805 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_2_bn_ch02",
+  "number": "2",
+  "title": "চল তড়িৎ",
+  "pdf_page_start": 69,
+  "pdf_page_end": 98,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_physics_paper_2_bn",
+  "lessons": [
+    {
+      "number": "2.1",
+      "title": "রোধের উপর তাপমাত্রার প্রভাব : জুলের তাপীয় ক্রিয়া",
+      "printed_page": 59,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 69,
+      "heading_line": 10,
+      "heading_bbox": [
+        0.12627,
+        0.41188,
+        0.68512,
+        0.43339
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_2_1",
+      "pdf_page_end": 71,
+      "overview": "পরিবাহকের রোধ তাপমাত্রায় বদলাতে পারে।",
+      "description_blocks": [
+        {
+          "text": "সীমিত পরিসরে R=R₀[১+αΔT] সন্নিকর্ষ ব্যবহার হয়। ধাতুতে সাধারণত তাপমাত্রা বাড়লে রোধ বাড়ে; অর্ধপরিবাহকে একই সাধারণ নিয়ম চলে না।",
+          "pdf_page": 69,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "তাপমাত্রা সহগ পদার্থভেদে ভিন্ন।",
+          "pdf_page": 69,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "রোধের উপর তাপমাত্রার প্রভাব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 69
+        },
+        {
+          "text": "রোধের উষ্ণতা সহগ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 69
+        },
+        {
+          "text": "জুলের তাপীয় ক্রিয়া ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 69
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_2_1_recall01",
+          "question": "ওমের সূত্রে তাপমাত্রা স্থির রাখতে হয় কেন?",
+          "answer": "রোধের পরিবর্তন আলাদা রাখতে।",
+          "source_pdf_page": 69,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0069.webp",
+      "source_pdf_pages": [
+        69,
+        70,
+        71
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0070_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0070_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0071_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "রোধের উষ্ণতা সহগ দ্বারা তাপমাত্রার সাথে রোধের সম্পর্ক নির্ধারণ করা হয়।",
+            "pdf_page": 69,
+            "bbox_normalized": [
+              0.11765,
+              0.63418,
+              0.88803,
+              0.70873
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরিবাহীর যে ধর্মের জন্য এর মধ্য দিয়ে তড়িৎ প্রবাহকালে বাধার সৃষ্টি হয় তাকে পরিবাহীর রোধ বলে।",
+            "pdf_page": 69,
+            "bbox_normalized": [
+              0.11765,
+              0.63418,
+              0.88803,
+              0.70873
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরিবাহীর মধ্যে মুক্ত ইলেকট্রনের প্রবাহের দরুণ তড়িৎ প্রবাহ সৃষ্টি হয়।",
+            "pdf_page": 69,
+            "bbox_normalized": [
+              0.11765,
+              0.71903,
+              0.88804,
+              0.83206
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এছাড়া বৈদ্যুতিক হিটার, বৈদ্যুতিক বাতি, ইস্ত্রি ইত্যাদি হচ্ছে তড়িৎ প্রবাহের তাপীয় ক্রিয়ার ব্যবহারিক রূপ।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.11765,
+              0.40448,
+              0.88805,
+              0.47873
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জুলের তাপীয় ক্রিয়া: কোনো পরিবাহীর দুই প্রান্তে বিভব পার্থক্যের কারণে তড়িৎ প্রবাহের সৃষ্টি হয়।",
+            "pdf_page": 71,
+            "bbox_normalized": [
+              0.1251,
+              0.26933,
+              0.87939,
+              0.30813
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তড়িৎ প্রবাহের কিছু তড়িৎ শক্তি পরিবাহীর রোধকে অতিক্রম করার কাজে ব্যয়িত হয়।",
+            "pdf_page": 71,
+            "bbox_normalized": [
+              0.15451,
+              0.31055,
+              0.8794,
+              0.36539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "রোধের উষ্ণতা সহগ দ্বারা তাপমাত্রার সাথে রোধের সম্পর্ক নির্ধারণ করা হয়।",
+            "pdf_page": 69,
+            "bbox_normalized": [
+              0.11765,
+              0.63418,
+              0.88803,
+              0.70873
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরিবাহীর যে ধর্মের জন্য এর মধ্য দিয়ে তড়িৎ প্রবাহকালে বাধার সৃষ্টি হয় তাকে পরিবাহীর রোধ বলে।",
+            "pdf_page": 69,
+            "bbox_normalized": [
+              0.11765,
+              0.63418,
+              0.88803,
+              0.70873
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরিবাহীর মধ্যে মুক্ত ইলেকট্রনের প্রবাহের দরুণ তড়িৎ প্রবাহ সৃষ্টি হয়।",
+            "pdf_page": 69,
+            "bbox_normalized": [
+              0.11765,
+              0.71903,
+              0.88804,
+              0.83206
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এছাড়া বৈদ্যুতিক হিটার, বৈদ্যুতিক বাতি, ইস্ত্রি ইত্যাদি হচ্ছে তড়িৎ প্রবাহের তাপীয় ক্রিয়ার ব্যবহারিক রূপ।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.11765,
+              0.40448,
+              0.88805,
+              0.47873
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পরিবাহীর যে ধর্মের জন্য এর মধ্য দিয়ে তড়িৎ প্রবাহকালে বাধার সৃষ্টি হয় তাকে পরিবাহীর রোধ বলে।",
+            "pdf_page": 69,
+            "bbox_normalized": [
+              0.11765,
+              0.63418,
+              0.88803,
+              0.70873
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এছাড়া বৈদ্যুতিক হিটার, বৈদ্যুতিক বাতি, ইস্ত্রি ইত্যাদি হচ্ছে তড়িৎ প্রবাহের তাপীয় ক্রিয়ার ব্যবহারিক রূপ।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.11765,
+              0.40448,
+              0.88805,
+              0.47873
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "তাপমাত্রা সহগ পদার্থভেদে ভিন্ন।"
+      ],
+      "memory_cue": "তাপমাত্রা সহগ পদার্থভেদে ভিন্ন।",
+      "formula_ids": [
+        "ohms_law",
+        "resistance_temperature"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "2.2",
+      "title": "জুলের তাপ উৎপাদন সূত্র",
+      "printed_page": 61,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 71,
+      "heading_line": 27,
+      "heading_bbox": [
+        0.12235,
+        0.60915,
+        0.22002,
+        0.63067
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_2_2",
+      "pdf_page_end": 76,
+      "overview": "রোধে প্রবাহ গেলে বৈদ্যুতিক শক্তি তাপে রূপান্তরিত হয়।",
+      "description_blocks": [
+        {
+          "text": "ধ্রুব I,R-এ Q=I²Rt। পরিবর্তনশীল রাশিতে সময়জুড়ে power যোগ করতে হয়।",
+          "pdf_page": 71,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "I² প্রভাবের কারণে প্রবাহের ভুল বড় প্রভাব ফেলে।",
+          "pdf_page": 71,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "জুলের তাপ উৎপাদনের সূত্রগুলো বর্ণনা ও ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 71
+        },
+        {
+          "text": "তাপের যান্ত্রিক সমতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 71
+        },
+        {
+          "text": "তড়িৎ প্রবাহের দরুন উৎপন্ন তাপের হিসাব জুল ও ক্যালরি এককে প্রকাশ করতে পারবেন।",
+          "pdf_page": 71
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_2_2_recall01",
+          "question": "I দ্বিগুণ হলে একই R,t-তে তাপ কত গুণ?",
+          "answer": "চার গুণ।",
+          "source_pdf_page": 71,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0071.webp",
+      "source_pdf_pages": [
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_2_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            72
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0071_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0072_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0072_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0073_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0073_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0073_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0074_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0075_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0075_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বিজ্ঞানী জুল বিভিন্ন পরীক্ষা নিরীক্ষা করে পরীক্ষালব্ধ ফলাফল হতে তড়িৎপ্রবাহ ও এর ফলে উদ্ভুত তাপের পরিমাণ নির্ণয়ের জন্য তিনটি সূত্রের প্রবর্তন করেন।",
+            "pdf_page": 72,
+            "bbox_normalized": [
+              0.11765,
+              0.45933,
+              0.88803,
+              0.53358
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সূত্রানুসারে, কোনো নির্দিষ্ট পরিবাহীর মধ্য দিয়ে একই পরিমাণ বিদ্যুৎ প্রবাহ বিভিন্ন সময় ধরে চালনা করা হলো।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.11765,
+              0.16358,
+              0.88804,
+              0.3433
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক গ্রাম (1gm) বিশুদ্ধ পানির তাপমাত্রা 1০C বৃদ্ধি করতে যে পরিমাণ তাপের প্রয়োজন হয়, সেই প্রয়োজনীয় তাপকে এক ক্যালরি (1cal) বলা হয়।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.11765,
+              0.57103,
+              0.88804,
+              0.89937
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ একক তাপ উৎপন্ন করতে যে পরিমাণ কাজ সম্পাদন করতে হয় বা একক তাপ দ্বারা যে পরিমাণ কাজ করা যায়, তাকে তাপের যান্ত্রিক সমতা (J) বলা হয়।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.11765,
+              0.24206,
+              0.88797,
+              0.32815
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাহলে বলা যায় যে, 1 ক্যালরি তাপ দ্বারা 4.2 জুল কাজ করা যায় বা 1 ক্যালরি তাপ উৎপন্ন করতে 4.2 জুল কাজ করতে হয়।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.11765,
+              0.37873,
+              0.88802,
+              0.45601
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরিবাহীতে উৎপন্ন তাপ (H), তড়িৎ প্রবাহের (I) বর্গের সমানুপাতিক হবে।",
+            "pdf_page": 75,
+            "bbox_normalized": [
+              0.15412,
+              0.25327,
+              0.86569,
+              0.26967
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বিজ্ঞানী জুল বিভিন্ন পরীক্ষা নিরীক্ষা করে পরীক্ষালব্ধ ফলাফল হতে তড়িৎপ্রবাহ ও এর ফলে উদ্ভুত তাপের পরিমাণ নির্ণয়ের জন্য তিনটি সূত্রের প্রবর্তন করেন।",
+            "pdf_page": 72,
+            "bbox_normalized": [
+              0.11765,
+              0.45933,
+              0.88803,
+              0.53358
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সূত্রানুসারে, কোনো নির্দিষ্ট পরিবাহীর মধ্য দিয়ে একই পরিমাণ বিদ্যুৎ প্রবাহ বিভিন্ন সময় ধরে চালনা করা হলো।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.11765,
+              0.16358,
+              0.88804,
+              0.3433
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক গ্রাম (1gm) বিশুদ্ধ পানির তাপমাত্রা 1০C বৃদ্ধি করতে যে পরিমাণ তাপের প্রয়োজন হয়, সেই প্রয়োজনীয় তাপকে এক ক্যালরি (1cal) বলা হয়।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.11765,
+              0.57103,
+              0.88804,
+              0.89937
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ একক তাপ উৎপন্ন করতে যে পরিমাণ কাজ সম্পাদন করতে হয় বা একক তাপ দ্বারা যে পরিমাণ কাজ করা যায়, তাকে তাপের যান্ত্রিক সমতা (J) বলা হয়।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.11765,
+              0.24206,
+              0.88797,
+              0.32815
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সূত্রানুসারে, কোনো নির্দিষ্ট পরিবাহীর মধ্য দিয়ে একই পরিমাণ বিদ্যুৎ প্রবাহ বিভিন্ন সময় ধরে চালনা করা হলো।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.11765,
+              0.16358,
+              0.88804,
+              0.3433
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "বিজ্ঞানী জুল বিভিন্ন পরীক্ষা নিরীক্ষা করে পরীক্ষালব্ধ ফলাফল হতে তড়িৎপ্রবাহ ও এর ফলে উদ্ভুত তাপের পরিমাণ নির্ণয়ের জন্য তিনটি সূত্রের প্রবর্তন করেন।",
+            "pdf_page": 72,
+            "bbox_normalized": [
+              0.11765,
+              0.45933,
+              0.88803,
+              0.53358
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সূত্রানুসারে, কোনো নির্দিষ্ট পরিবাহীর মধ্য দিয়ে একই পরিমাণ বিদ্যুৎ প্রবাহ বিভিন্ন সময় ধরে চালনা করা হলো।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.11765,
+              0.16358,
+              0.88804,
+              0.3433
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরিবাহীতে উৎপন্ন তাপ (H), তড়িৎ প্রবাহের (I) বর্গের সমানুপাতিক হবে।",
+            "pdf_page": 75,
+            "bbox_normalized": [
+              0.15412,
+              0.25327,
+              0.86569,
+              0.26967
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "I² প্রভাবের কারণে প্রবাহের ভুল বড় প্রভাব ফেলে।"
+      ],
+      "memory_cue": "I² প্রভাবের কারণে প্রবাহের ভুল বড় প্রভাব ফেলে।",
+      "formula_ids": [
+        "joule_heat"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "2.3",
+      "title": "তড়িৎ কোষ : কোষের সন্নিবেশ",
+      "printed_page": 66,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 76,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12235,
+        0.10552,
+        0.21666,
+        0.12703
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_2_3",
+      "pdf_page_end": 82,
+      "overview": "বাস্তব তড়িৎ কোষে emf ও অভ্যন্তরীণ রোধ থাকে।",
+      "description_blocks": [
+        {
+          "text": "প্রবাহ দেওয়ার সময়ে terminal voltage সাধারণত ε−Ir। কোষের শ্রেণি বা সমান্তরাল সংযোগে সমান কোষের শর্ত স্পষ্ট করো।",
+          "pdf_page": 76,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "emf ও চলমান terminal voltage সব সময় সমান নয়।",
+          "pdf_page": 76,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "তড়িৎ কোষ ও তড়িচ্চালক শক্তি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 76
+        },
+        {
+          "text": "কোষের তড়িচ্চালক শক্তি ও অভ্যন্তরীণ রোধের মধ্যে সম্পর্ক স্থাপন করতে পারবেন।",
+          "pdf_page": 76
+        },
+        {
+          "text": "বর্তণীতে কোষের শ্রেণি ও সমান্তরাল সন্নিবেশে তড়িৎ প্রবাহের রাশিমালা নির্ণয় করতে পারবেন।",
+          "pdf_page": 76
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_2_3_recall01",
+          "question": "খোলা বর্তনীতে I≈০ হলে V কেমন?",
+          "answer": "আদর্শভাবে emf-এর সমান।",
+          "source_pdf_page": 76,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0076.webp",
+      "source_pdf_pages": [
+        76,
+        77,
+        81
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_2_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            77,
+            78,
+            79,
+            82
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0077_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0078_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0079_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0079_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0080_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0080_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0081_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0081_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0082_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0082_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0082_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অন্যভাবে বলা যায়, একক আধানকে তড়িৎ কোষ দ্বারা তৈরী কোনো বর্তনীর এক বিন্দু থেকে সম্পূর্ণ বর্তনী ঘুরিয়ে আবার ঐ বিন্দুতে নিয়ে আসতে যে পরিমাণ কাজ সম্পাদন করতে হয়, তাকে ঐ কোষের তড়িচ্চালক শক্তি বলা হয়।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.11765,
+              0.51261,
+              0.88803,
+              0.71543
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তনীর সংযোগ বিচ্ছিন্ন করে অর্থাৎ যখন তড়িৎ প্রবাহ চলে না তখন কোষের দুই প্রান্তের যে বিভব পার্থক্য সৃষ্টি হয় তার দ্বারা কোষের তড়িচ্চালক শক্তি মাপা হয়।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.11765,
+              0.75539,
+              0.88796,
+              0.79115
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোষের অভ্যন্তরে এই তড়িৎ প্রবাহের দিক ঋণাত্মক থেকে ধনাত্মক পাতের দিকে হয়।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.11139,
+              0.88803,
+              0.20634
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ যখন তড়িৎ প্রবাহ চলে তখন কোষের প্রান্তদ্বয়ের মধ্যে বিভব পার্থক্যই হচ্ছে V।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.6757,
+              0.88803,
+              0.71118
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাথে দ্বিতীয়টির ধনাত্মক পাত, দ্বিতীয়টির ঋণাত্মক পাতের সাথে তৃতীয়টির ধনাত্মক পাত এবং এভাবে বাকিগুলো যুক্ত থাকে তবে তড়িৎ কোষগুলোর এই সমবায়কে শ্রেণি সমবায় বলে।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.12471,
+              0.45479,
+              0.87939,
+              0.51267
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সাধারণ বিন্দুতে এবং ঋণাত্মক পাতগুলো অপর একটি সাধারণ বিন্দুতে যুক্ত থাকে তাহলে কোষগুলোর এই সমবায়কে সমান্তরাল সমবায় বলা হয়।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.15412,
+              0.51509,
+              0.8794,
+              0.55085
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অন্যভাবে বলা যায়, একক আধানকে তড়িৎ কোষ দ্বারা তৈরী কোনো বর্তনীর এক বিন্দু থেকে সম্পূর্ণ বর্তনী ঘুরিয়ে আবার ঐ বিন্দুতে নিয়ে আসতে যে পরিমাণ কাজ সম্পাদন করতে হয়, তাকে ঐ কোষের তড়িচ্চালক শক্তি বলা হয়।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.11765,
+              0.51261,
+              0.88803,
+              0.71543
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তনীর সংযোগ বিচ্ছিন্ন করে অর্থাৎ যখন তড়িৎ প্রবাহ চলে না তখন কোষের দুই প্রান্তের যে বিভব পার্থক্য সৃষ্টি হয় তার দ্বারা কোষের তড়িচ্চালক শক্তি মাপা হয়।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.11765,
+              0.75539,
+              0.88796,
+              0.79115
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোষের অভ্যন্তরে এই তড়িৎ প্রবাহের দিক ঋণাত্মক থেকে ধনাত্মক পাতের দিকে হয়।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.11139,
+              0.88803,
+              0.20634
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ যখন তড়িৎ প্রবাহ চলে তখন কোষের প্রান্তদ্বয়ের মধ্যে বিভব পার্থক্যই হচ্ছে V।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.6757,
+              0.88803,
+              0.71118
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অর্থাৎ যখন তড়িৎ প্রবাহ চলে তখন কোষের প্রান্তদ্বয়ের মধ্যে বিভব পার্থক্যই হচ্ছে V।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.6757,
+              0.88803,
+              0.71118
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাথে দ্বিতীয়টির ধনাত্মক পাত, দ্বিতীয়টির ঋণাত্মক পাতের সাথে তৃতীয়টির ধনাত্মক পাত এবং এভাবে বাকিগুলো যুক্ত থাকে তবে তড়িৎ কোষগুলোর এই সমবায়কে শ্রেণি সমবায় বলে।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.12471,
+              0.45479,
+              0.87939,
+              0.51267
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "emf ও চলমান terminal voltage সব সময় সমান নয়।"
+      ],
+      "memory_cue": "emf ও চলমান terminal voltage সব সময় সমান নয়।",
+      "formula_ids": [
+        "cell_terminal"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "2.4",
+      "title": "কির্শফের সূত্র : হুইটস্টোন ব্রীজ নীতি",
+      "printed_page": 72,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 82,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12235,
+        0.104,
+        0.21626,
+        0.12552
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_2_4",
+      "pdf_page_end": 86,
+      "overview": "কির্শফের সংযোগবিন্দু সূত্র আধান এবং loop সূত্র শক্তির হিসাব অনুসরণ করে।",
+      "description_blocks": [
+        {
+          "text": "ধরা প্রবাহের দিকের চিহ্ন বজায় রাখো। Wheatstone bridge ভারসাম্যে মাঝের শাখায় প্রবাহ শূন্য ও বাহুর অনুপাত মেলে।",
+          "pdf_page": 82,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ঋণাত্মক I মানে আসল দিক অনুমানের বিপরীত।",
+          "pdf_page": 82,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "কির্শফের সূত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 82
+        },
+        {
+          "text": "কির্শফের সূত্রের সাহায্যে রোধ পরিমাপের হুইটস্টোন ব্রীজ নীতি প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 82
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_2_4_recall01",
+          "question": "ব্রিজের null অবস্থায় galvanometer-এ প্রবাহ কত?",
+          "answer": "শূন্য।",
+          "source_pdf_page": 82,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0082.webp",
+      "source_pdf_pages": [
+        82,
+        83,
+        86
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_2_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            82,
+            83,
+            84
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0082_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0082_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0082_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0083_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0084_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0084_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0085_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0085_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0086_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0086_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রথম সূত্র: তড়িৎ বর্তনীর কোনো বিন্দুতে মিলিত প্রবাহসমূহের বীজগাণিতিক যোগফল শূন্য হয়।",
+            "pdf_page": 82,
+            "bbox_normalized": [
+              0.11765,
+              0.41236,
+              0.72451,
+              0.42873
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ২.৫ অনুযায়ী I1, I4 ও I5 প্রবাহ O বিন্দুতে প্রবেশ করছে এবং I2 ও I3 প্রবাহ O বিন্দু হতে নির্গত হচ্ছে।",
+            "pdf_page": 82,
+            "bbox_normalized": [
+              0.11765,
+              0.48448,
+              0.58412,
+              0.61691
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হুইটস্টোন ব্রীজনীতি প্রতিপাদন: চারটি রোধকে শ্রেণিবদ্ধভাবে এমনভাবে সজ্জিত করা হয় যাতে একটি আবদ্ধ লুপ তৈরী হয়।",
+            "pdf_page": 83,
+            "bbox_normalized": [
+              0.11765,
+              0.67267,
+              0.88803,
+              0.74721
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবদ্ধ লুপের যে চারটি সংযোগস্থল তৈরী হয়, তার যেকোনো দুটি বিপরীত সংযোগস্থলের মাঝখানে একটি তড়িৎ কোষ এবং অপর দুটি সংযোগস্থলের মাঝে একটি গ্যালভানোমিটার সংযুক্ত করলে যে বর্তনী তৈরী হয় তাকে হুইটস্টোন ব্রীজ বলা হয়।",
+            "pdf_page": 83,
+            "bbox_normalized": [
+              0.11765,
+              0.67267,
+              0.88803,
+              0.74721
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কির্শফের প্রথম সূত্র: তড়িৎ বর্তনীর কোনো বিন্দুতে মিলিত প্রবাহসমূহের বীজগাণিতীক যোগফল শূন্য হয়।",
+            "pdf_page": 86,
+            "bbox_normalized": [
+              0.12471,
+              0.22085,
+              0.82137,
+              0.23782
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রবাহমাত্রার গুণফলের বীজগাণিতিক সমষ্টি ঐ বর্তনীর অন্তর্ভূক্ত মোট তড়িচ্চালক শক্তির সমান।",
+            "pdf_page": 86,
+            "bbox_normalized": [
+              0.12471,
+              0.28358,
+              0.76216,
+              0.31937
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রথম সূত্র: তড়িৎ বর্তনীর কোনো বিন্দুতে মিলিত প্রবাহসমূহের বীজগাণিতিক যোগফল শূন্য হয়।",
+            "pdf_page": 82,
+            "bbox_normalized": [
+              0.11765,
+              0.41236,
+              0.72451,
+              0.42873
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ২.৫ অনুযায়ী I1, I4 ও I5 প্রবাহ O বিন্দুতে প্রবেশ করছে এবং I2 ও I3 প্রবাহ O বিন্দু হতে নির্গত হচ্ছে।",
+            "pdf_page": 82,
+            "bbox_normalized": [
+              0.11765,
+              0.48448,
+              0.58412,
+              0.61691
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হুইটস্টোন ব্রীজনীতি প্রতিপাদন: চারটি রোধকে শ্রেণিবদ্ধভাবে এমনভাবে সজ্জিত করা হয় যাতে একটি আবদ্ধ লুপ তৈরী হয়।",
+            "pdf_page": 83,
+            "bbox_normalized": [
+              0.11765,
+              0.67267,
+              0.88803,
+              0.74721
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবদ্ধ লুপের যে চারটি সংযোগস্থল তৈরী হয়, তার যেকোনো দুটি বিপরীত সংযোগস্থলের মাঝখানে একটি তড়িৎ কোষ এবং অপর দুটি সংযোগস্থলের মাঝে একটি গ্যালভানোমিটার সংযুক্ত করলে যে বর্তনী তৈরী হয় তাকে হুইটস্টোন ব্রীজ বলা হয়।",
+            "pdf_page": 83,
+            "bbox_normalized": [
+              0.11765,
+              0.67267,
+              0.88803,
+              0.74721
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "চিত্র ২.৫ অনুযায়ী I1, I4 ও I5 প্রবাহ O বিন্দুতে প্রবেশ করছে এবং I2 ও I3 প্রবাহ O বিন্দু হতে নির্গত হচ্ছে।",
+            "pdf_page": 82,
+            "bbox_normalized": [
+              0.11765,
+              0.48448,
+              0.58412,
+              0.61691
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "প্রথম সূত্র: তড়িৎ বর্তনীর কোনো বিন্দুতে মিলিত প্রবাহসমূহের বীজগাণিতিক যোগফল শূন্য হয়।",
+            "pdf_page": 82,
+            "bbox_normalized": [
+              0.11765,
+              0.41236,
+              0.72451,
+              0.42873
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হুইটস্টোন ব্রীজনীতি প্রতিপাদন: চারটি রোধকে শ্রেণিবদ্ধভাবে এমনভাবে সজ্জিত করা হয় যাতে একটি আবদ্ধ লুপ তৈরী হয়।",
+            "pdf_page": 83,
+            "bbox_normalized": [
+              0.11765,
+              0.67267,
+              0.88803,
+              0.74721
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কির্শফের প্রথম সূত্র: তড়িৎ বর্তনীর কোনো বিন্দুতে মিলিত প্রবাহসমূহের বীজগাণিতীক যোগফল শূন্য হয়।",
+            "pdf_page": 86,
+            "bbox_normalized": [
+              0.12471,
+              0.22085,
+              0.82137,
+              0.23782
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "ঋণাত্মক I মানে আসল দিক অনুমানের বিপরীত।"
+      ],
+      "memory_cue": "ঋণাত্মক I মানে আসল দিক অনুমানের বিপরীত।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "2.5",
+      "title": "শান্ট",
+      "printed_page": 76,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 86,
+      "heading_line": 29,
+      "heading_bbox": [
+        0.12118,
+        0.60976,
+        0.21509,
+        0.63127
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_2_5",
+      "pdf_page_end": 89,
+      "overview": "শান্ট গ্যালভানোমিটারের সমান্তরাল কম রোধ দিয়ে অধিকাংশ প্রবাহ সরিয়ে নেয়।",
+      "description_blocks": [
+        {
+          "text": "দুই শাখায় একই V থাকে; IgG=(I−Ig)S থেকে শান্টের মান পাওয়া যায়। এতে যন্ত্রের প্রবাহপরিসর বাড়ে।",
+          "pdf_page": 86,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অ্যামিটার বানাতে সমান্তরাল শান্ট।",
+          "pdf_page": 86,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "শান্ট ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 86
+        },
+        {
+          "text": "বর্তনীতে শান্টের ব্যবহার ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 86
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_2_5_recall01",
+          "question": "শান্টের রোধ বড় না ছোট হওয়া দরকার?",
+          "answer": "তুলনামূলক ছোট।",
+          "source_pdf_page": 86,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0086.webp",
+      "source_pdf_pages": [
+        86,
+        87,
+        88
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_2_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            87,
+            88
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0086_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0086_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0087_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0088_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0088_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0089_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বৈদ্যুতিক যন্ত্রপাতি যেমন গ্যালভানোমিটার, অ্যামমিটার ইত্যাদি অত্যন্ত সুবেদী ও সূক্ষ্ণ যন্ত্র ল্যাবরেটরীতে বিভিন্ন কাজে ব্যবহৃত হয়।",
+            "pdf_page": 86,
+            "bbox_normalized": [
+              0.11765,
+              0.83115,
+              0.88804,
+              0.886
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মূল তড়িৎ প্রবাহের সামান্য অংশ Ig গ্যালভানোমিটারের মধ্য দিয়ে ও বাকি অংশ Is শান্টের মধ্য দিয়ে প্রবাহিত হয়।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.11765,
+              0.23176,
+              0.51628,
+              0.38358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ্যালভানোমিটারের দুই প্রান্ত A ও B এর সাথে স্বল্প মানের রোধ S সমান্তরাল সমবায়ে যুক্ত করা হলো।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.11765,
+              0.23176,
+              0.51628,
+              0.38358
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এজন্য গ্যালভানোমিটারকে এই ধরনের ক্ষতি থেকে রক্ষা করার জন্য একটি স্বল্প মাত্রার রোধ গ্যালভানোমিটারের সাথে সমান্তরাল সংযোগে লাগানো হয়।",
+            "pdf_page": 88,
+            "bbox_normalized": [
+              0.12471,
+              0.80964,
+              0.87941,
+              0.86752
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অ্যামমিটারের সাথে অতিরিক্ত শান্ট ব্যবহার করে এর পাল্লা বৃদ্ধি করা যায়।",
+            "pdf_page": 88,
+            "bbox_normalized": [
+              0.15412,
+              0.86994,
+              0.7849,
+              0.8863
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে যন্ত্রের সাহায্যে বর্তনীর তড়িৎ প্রবাহ সরাসরি অ্যাম্পিয়ার এককে পরিমাপ করা যায়, তাকে অ্যামমিটার বলা হয়।",
+            "pdf_page": 88,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.89388,
+              0.14691
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বৈদ্যুতিক যন্ত্রপাতি যেমন গ্যালভানোমিটার, অ্যামমিটার ইত্যাদি অত্যন্ত সুবেদী ও সূক্ষ্ণ যন্ত্র ল্যাবরেটরীতে বিভিন্ন কাজে ব্যবহৃত হয়।",
+            "pdf_page": 86,
+            "bbox_normalized": [
+              0.11765,
+              0.83115,
+              0.88804,
+              0.886
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মূল তড়িৎ প্রবাহের সামান্য অংশ Ig গ্যালভানোমিটারের মধ্য দিয়ে ও বাকি অংশ Is শান্টের মধ্য দিয়ে প্রবাহিত হয়।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.11765,
+              0.23176,
+              0.51628,
+              0.38358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ্যালভানোমিটারের দুই প্রান্ত A ও B এর সাথে স্বল্প মানের রোধ S সমান্তরাল সমবায়ে যুক্ত করা হলো।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.11765,
+              0.23176,
+              0.51628,
+              0.38358
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এজন্য গ্যালভানোমিটারকে এই ধরনের ক্ষতি থেকে রক্ষা করার জন্য একটি স্বল্প মাত্রার রোধ গ্যালভানোমিটারের সাথে সমান্তরাল সংযোগে লাগানো হয়।",
+            "pdf_page": 88,
+            "bbox_normalized": [
+              0.12471,
+              0.80964,
+              0.87941,
+              0.86752
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "গ্যালভানোমিটারের দুই প্রান্ত A ও B এর সাথে স্বল্প মানের রোধ S সমান্তরাল সমবায়ে যুক্ত করা হলো।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.11765,
+              0.23176,
+              0.51628,
+              0.38358
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অ্যামিটার বানাতে সমান্তরাল শান্ট।"
+      ],
+      "memory_cue": "অ্যামিটার বানাতে সমান্তরাল শান্ট।",
+      "formula_ids": [
+        "shunt_resistance"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "2.6",
+      "title": "মিটার ব্রীজ, পোস্ট অফিস বক্স ও পোটেনশিওমিটার",
+      "printed_page": 79,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 89,
+      "heading_line": 20,
+      "heading_bbox": [
+        0.12235,
+        0.48097,
+        0.21587,
+        0.50248
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_2_6",
+      "pdf_page_end": 94,
+      "overview": "মিটার ব্রিজ, পোস্ট অফিস বক্স ও পোটেনশিওমিটার null পদ্ধতিতে তুলনা করে।",
+      "description_blocks": [
+        {
+          "text": "ব্রিজে রোধের অনুপাত, potentiometer-এ সমজাতীয় তারের দৈর্ঘ্য অনুযায়ী বিভবপতন লাগে। তারের সুষমতা ও স্থির driver current জরুরি।",
+          "pdf_page": 89,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সাম্যপাঠে পরীক্ষিত শাখায় প্রবাহ শূন্য বা নগণ্য।",
+          "pdf_page": 89,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "মিটার ব্রীজের গঠন ও কার্যপ্রণালী ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 89
+        },
+        {
+          "text": "পোস্ট অফিস বাক্সের গঠন ও কার্যপ্রণালী ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 89
+        },
+        {
+          "text": "পোটেনশিওমিটারের গঠন ও কার্যপ্রণালী ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 89
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_2_6_recall01",
+          "question": "পোটেনশিওমিটারে balance length কী নির্দেশ করে?",
+          "answer": "পরীক্ষিত emf বা বিভবের তুলনামূলক মান।",
+          "source_pdf_page": 89,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0089.webp",
+      "source_pdf_pages": [
+        89,
+        90,
+        91,
+        92
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_2_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            90,
+            91,
+            92,
+            93
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0089_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0090_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0091_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0091_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0092_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0092_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0093_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0093_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0094_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "হুইটস্টোন ব্রীজ নীতি প্রয়োগ করে মিটার ব্রীজ তৈরী করা হয়।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.76388,
+              0.88802,
+              0.79964
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি ব্যাটারী E এর একপ্রান্ত X বিন্দুতে এবং অপরপ্রান্ত প্লাগ চাবি k এর মধ্য দিয়ে মিটার ব্রীজের Y বিন্দুর স্ক্রুর সাথে সংযুক্ত করা হয়।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11765,
+              0.34661,
+              0.88806,
+              0.59634
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ বিন্দুকে নিস্পন্দ বিন্দু (Null point) বলা হয় এবং এ অবস্থাকে ব্রীজের সাম্যাবস্থা বলা হয়।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11765,
+              0.34661,
+              0.88806,
+              0.59634
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাম্যাবস্থায় XP অংশের রোধ P এবং PY অংশের রোধ Q ধরে হুইটস্টোন ব্রীজের দুটি বাহু ধরা হয়।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11765,
+              0.63388,
+              0.88803,
+              0.71058
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফলে চাবি K1 এর সাহায্যে মূল বিন্দুর প্রবাহ এবং চাবি K2 এর সাহায্যে গ্যালভানোমিটারে বিদ্যুৎ প্রবাহ নিয়ন্ত্রন করা সম্ভব হয়।",
+            "pdf_page": 91,
+            "bbox_normalized": [
+              0.11765,
+              0.5463,
+              0.88805,
+              0.76785
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র: ২.১২ কার্যপ্রণালী: ধরা যাক, পোটেনশিওমিটার তারের A এবং D প্রান্তের সাথে একটি ব্যাটারী B, একটি চাবি K ও একটি পরিবর্তনশীল রোধ Rh সংযুক্ত করে একটি বর্তনী সম্পন্ন করা হলো।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.11765,
+              0.62267,
+              0.88804,
+              0.69754
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "হুইটস্টোন ব্রীজ নীতি প্রয়োগ করে মিটার ব্রীজ তৈরী করা হয়।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.76388,
+              0.88802,
+              0.79964
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি ব্যাটারী E এর একপ্রান্ত X বিন্দুতে এবং অপরপ্রান্ত প্লাগ চাবি k এর মধ্য দিয়ে মিটার ব্রীজের Y বিন্দুর স্ক্রুর সাথে সংযুক্ত করা হয়।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11765,
+              0.34661,
+              0.88806,
+              0.59634
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ বিন্দুকে নিস্পন্দ বিন্দু (Null point) বলা হয় এবং এ অবস্থাকে ব্রীজের সাম্যাবস্থা বলা হয়।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11765,
+              0.34661,
+              0.88806,
+              0.59634
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাম্যাবস্থায় XP অংশের রোধ P এবং PY অংশের রোধ Q ধরে হুইটস্টোন ব্রীজের দুটি বাহু ধরা হয়।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11765,
+              0.63388,
+              0.88803,
+              0.71058
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "চিত্র: ২.১২ কার্যপ্রণালী: ধরা যাক, পোটেনশিওমিটার তারের A এবং D প্রান্তের সাথে একটি ব্যাটারী B, একটি চাবি K ও একটি পরিবর্তনশীল রোধ Rh সংযুক্ত করে একটি বর্তনী সম্পন্ন করা হলো।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.11765,
+              0.62267,
+              0.88804,
+              0.69754
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "হুইটস্টোন ব্রীজ নীতি প্রয়োগ করে মিটার ব্রীজ তৈরী করা হয়।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.76388,
+              0.88802,
+              0.79964
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "সাম্যপাঠে পরীক্ষিত শাখায় প্রবাহ শূন্য বা নগণ্য।"
+      ],
+      "memory_cue": "সাম্যপাঠে পরীক্ষিত শাখায় প্রবাহ শূন্য বা নগণ্য।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "2.7",
+      "title": "ব্যবহারিক : তাপের যান্ত্রিক সমতা নির্ণয়",
+      "printed_page": 84,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 94,
+      "heading_line": 24,
+      "heading_bbox": [
+        0.12235,
+        0.55309,
+        0.21666,
+        0.57461
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_2_7",
+      "pdf_page_end": 98,
+      "overview": "বৈদ্যুতিক কাজ ও ক্যালরিমেট্রিক তাপ তুলনায় তাপের যান্ত্রিক সমতা নির্ণয় হয়।",
+      "description_blocks": [
+        {
+          "text": "VIt-এর সঙ্গে তরল ও পাত্রের তাপবৃদ্ধির হিসাব করো। বাইরে তাপক্ষয় ও এককপদ্ধতির পার্থক্য সংশোধন করতে হয়।",
+          "pdf_page": 94,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "SI-তে কাজ ও তাপ দুটোই জুল।",
+          "pdf_page": 94,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_2_7_recall01",
+          "question": "একক না মিলালে কী ধরনের ভুল হবে?",
+          "answer": "জুল ও ক্যালরির মানকে একই ধরে ভুল অনুপাত আসবে।",
+          "source_pdf_page": 94,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0094.webp",
+      "source_pdf_pages": [
+        94,
+        95
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_2_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            95
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0094_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0095_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0096_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0097_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0098_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তাপের যান্ত্রিক সমতা নির্ণয়ের জন্য জুলের পদ্ধতিটি নিচে আলোচনা করা হলো।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.11765,
+              0.6117,
+              0.70859,
+              0.63079
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তত্ত্ব: এক ক্যালরি তাপ উৎপন্ন করতে যত জুল কাজ সম্পন্ন করতে হয় তাকে তাপের যান্ত্রিক সমতা বলা হয়।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.11765,
+              0.64473,
+              0.88803,
+              0.72028
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তনী সংযোগ: একটি জুলের ক্যালরিমিটার নিয়ে এর রোধ R এর সাথে একটি ব্যাটারী E, পরিবর্তনশীল রোধ Rh, অ্যামমিটার A, চাবি K শ্রেণিবদ্ধভাবে যুক্ত করা হয়।",
+            "pdf_page": 95,
+            "bbox_normalized": [
+              0.11765,
+              0.30388,
+              0.88804,
+              0.37815
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তনী সংযোগের পূর্বে নাড়ানীসহ জুলের ক্যালরিমিটার ধুয়ে মুছে শুকিয়ে এর ভর পরিমাপ করা হয়।",
+            "pdf_page": 95,
+            "bbox_normalized": [
+              0.14706,
+              0.76782,
+              0.88797,
+              0.80358
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবার ক্যালরিমিটারে কিছু তরল (যেমন তার্পিন তেল) পদার্থ নিয়ে পুনরায় ভর পরিমাপ করা হয়।",
+            "pdf_page": 95,
+            "bbox_normalized": [
+              0.14706,
+              0.76782,
+              0.88797,
+              0.80358
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাহায্যে R এর দুই প্রান্তের বিভব পার্থক্য V দেখে নেয়া হয়।",
+            "pdf_page": 95,
+            "bbox_normalized": [
+              0.17647,
+              0.86691,
+              0.88803,
+              0.88331
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তাপের যান্ত্রিক সমতা নির্ণয়ের জন্য জুলের পদ্ধতিটি নিচে আলোচনা করা হলো।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.11765,
+              0.6117,
+              0.70859,
+              0.63079
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তত্ত্ব: এক ক্যালরি তাপ উৎপন্ন করতে যত জুল কাজ সম্পন্ন করতে হয় তাকে তাপের যান্ত্রিক সমতা বলা হয়।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.11765,
+              0.64473,
+              0.88803,
+              0.72028
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তনী সংযোগ: একটি জুলের ক্যালরিমিটার নিয়ে এর রোধ R এর সাথে একটি ব্যাটারী E, পরিবর্তনশীল রোধ Rh, অ্যামমিটার A, চাবি K শ্রেণিবদ্ধভাবে যুক্ত করা হয়।",
+            "pdf_page": 95,
+            "bbox_normalized": [
+              0.11765,
+              0.30388,
+              0.88804,
+              0.37815
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তনী সংযোগের পূর্বে নাড়ানীসহ জুলের ক্যালরিমিটার ধুয়ে মুছে শুকিয়ে এর ভর পরিমাপ করা হয়।",
+            "pdf_page": 95,
+            "bbox_normalized": [
+              0.14706,
+              0.76782,
+              0.88797,
+              0.80358
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তাপের যান্ত্রিক সমতা নির্ণয়ের জন্য জুলের পদ্ধতিটি নিচে আলোচনা করা হলো।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.11765,
+              0.6117,
+              0.70859,
+              0.63079
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "SI-তে কাজ ও তাপ দুটোই জুল।"
+      ],
+      "memory_cue": "SI-তে কাজ ও তাপ দুটোই জুল।",
+      "formula_ids": [
+        "electric_energy",
+        "specific_heat"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

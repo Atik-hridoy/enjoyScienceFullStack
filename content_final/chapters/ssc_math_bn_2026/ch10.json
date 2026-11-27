@@ -1,0 +1,389 @@
+{
+  "chapter_id": "ssc_math_bn_2026_ch10",
+  "number": "10",
+  "title": "দূরত্ব ও উচ্চতা",
+  "pdf_page_start": 202,
+  "pdf_page_end": 209,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_math_bn_2026_ch10_concept01",
+      "chapter_id": "ssc_math_bn_2026_ch10",
+      "number": "10.1",
+      "title": "উন্নতি ও অবনতি কোণ",
+      "pdf_page_start": 202,
+      "heading_line": 21,
+      "heading_bbox": [
+        0.1,
+        0.80158,
+        0.77655,
+        0.82211
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 209,
+      "overview": "উন্নতি ও অবনতি কোণ পর্যবেক্ষকের অনুভূমিক রেখা থেকে মাপা হয়।",
+      "description_blocks": [
+        {
+          "text": "দৃষ্টিরেখা ওপরে গেলে উন্নতি, নিচে গেলে অবনতি। খাড়া দিক থেকে ভুল করে কোণ মাপলে অনুপাত বদলে যাবে।",
+          "pdf_page": 202,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অনুভূমিক রেখা আগে আঁকো।",
+          "pdf_page": 202,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch10_concept01_recall01",
+          "question": "অবনতি কোণ কোথা থেকে মাপবে?",
+          "answer": "পর্যবেক্ষকের অনুভূমিক রেখা থেকে নিচের দৃষ্টিরেখায়।",
+          "source_pdf_page": 202,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0202.webp",
+      "source_pdf_pages": [
+        202,
+        203,
+        205,
+        206,
+        207,
+        208,
+        209
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0204_01",
+        "ssc_math_bn_2026_eq_p0205_01",
+        "ssc_math_bn_2026_eq_p0205_02",
+        "ssc_math_bn_2026_eq_p0206_01",
+        "ssc_math_bn_2026_eq_p0206_02",
+        "ssc_math_bn_2026_eq_p0207_01",
+        "ssc_math_bn_2026_eq_p0208_01",
+        "ssc_math_bn_2026_eq_p0208_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বিশেষ ভ্রষ্টব্য: এ অধ্যায়ে সমস্যা সমাধানের ক্ষেত্রে আনুমানিক সঠিক চিত্র আবশ্যক।",
+            "pdf_page": 203,
+            "bbox_normalized": [
+              0.09931,
+              0.51474,
+              0.89862,
+              0.56368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ স্থান থেকে 42 মিটার পিছিয়ে গেলে দালানের এঁ বিন্দুর উন্নতি কোণ 45° হয়।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.10207,
+              0.86895,
+              0.89655,
+              0.91158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ৬. একটি খুঁটি এমনভাবে ভেঙে গেল যে, তার অবিচ্ছিন্ন ভাঙা অংশ দণ্ডায়মান অংশের সাথে 30° কোণ উৎপন্ন করে খুঁটির গোড়া থেকে 10 মিটার দূরে মাটি স্পর্শ করে।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.09931,
+              0.56474,
+              0.9,
+              0.63421
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজ: দুইটি কিলোমিটার পোস্টের মধ্যবর্তী কোনো স্থানের উপরে একটি বেলুন উড়ছে।",
+            "pdf_page": 207,
+            "bbox_normalized": [
+              0.11241,
+              0.19,
+              0.88345,
+              0.26158
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এঁ স্থান থেকে 25 মিটার পিছিয়ে গেলে স্তম্ভটির উন্নতি কোণ 30° হয়।",
+            "pdf_page": 208,
+            "bbox_normalized": [
+              0.11655,
+              0.15053,
+              0.89586,
+              0.19789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দৃশ্যকল্প ১:16 মিটার দীর্ঘ একটি মইকে লম্বভাবে দণ্ডায়মান 15 মিটার উঁচু একটি দেওয়ালের শীর্ষবিন্দু থেকে কিছুটা নিচে ঠেস দিয়ে রাখা হলো | মইটি ভূমির সাথে 60° কোণ উৎপন্ন করে।",
+            "pdf_page": 209,
+            "bbox_normalized": [
+              0.15517,
+              0.40842,
+              0.89724,
+              0.52316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বিশেষ ভ্রষ্টব্য: এ অধ্যায়ে সমস্যা সমাধানের ক্ষেত্রে আনুমানিক সঠিক চিত্র আবশ্যক।",
+            "pdf_page": 203,
+            "bbox_normalized": [
+              0.09931,
+              0.51474,
+              0.89862,
+              0.56368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ স্থান থেকে 42 মিটার পিছিয়ে গেলে দালানের এঁ বিন্দুর উন্নতি কোণ 45° হয়।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.10207,
+              0.86895,
+              0.89655,
+              0.91158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ৬. একটি খুঁটি এমনভাবে ভেঙে গেল যে, তার অবিচ্ছিন্ন ভাঙা অংশ দণ্ডায়মান অংশের সাথে 30° কোণ উৎপন্ন করে খুঁটির গোড়া থেকে 10 মিটার দূরে মাটি স্পর্শ করে।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.09931,
+              0.56474,
+              0.9,
+              0.63421
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজ: দুইটি কিলোমিটার পোস্টের মধ্যবর্তী কোনো স্থানের উপরে একটি বেলুন উড়ছে।",
+            "pdf_page": 207,
+            "bbox_normalized": [
+              0.11241,
+              0.19,
+              0.88345,
+              0.26158
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দৃশ্যকল্প ১:16 মিটার দীর্ঘ একটি মইকে লম্বভাবে দণ্ডায়মান 15 মিটার উঁচু একটি দেওয়ালের শীর্ষবিন্দু থেকে কিছুটা নিচে ঠেস দিয়ে রাখা হলো | মইটি ভূমির সাথে 60° কোণ উৎপন্ন করে।",
+            "pdf_page": 209,
+            "bbox_normalized": [
+              0.15517,
+              0.40842,
+              0.89724,
+              0.52316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অনুভূমিক রেখা আগে আঁকো।"
+      ],
+      "memory_cue": "অনুভূমিক রেখা আগে আঁকো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch10_concept02",
+      "chapter_id": "ssc_math_bn_2026_ch10",
+      "number": "10.2",
+      "title": "দূরত্ব ও উচ্চতা নির্ণয়",
+      "pdf_page_start": 202,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.09862,
+        0.21684,
+        0.84897,
+        0.26105
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 209,
+      "overview": "দূরত্ব-উচ্চতার সমস্যাকে সমকোণী ত্রিভুজে রূপান্তর করা হয়।",
+      "description_blocks": [
+        {
+          "text": "জানা ও অজানা বাহু অনুযায়ী অনুপাত বেছে নাও। চোখ বা যন্ত্রের উচ্চতা থাকলে চূড়ান্ত উচ্চতায় তা যোগ বা বিয়োগ লাগে।",
+          "pdf_page": 202,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "চিত্র → অনুপাত → এককসহ উত্তর।",
+          "pdf_page": 202,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "> ভূ-রেখা, উধর্বরেখা, উল্লম্বতল, উন্নতি কোণ ও অবনতি কোণ ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 202
+        },
+        {
+          "text": "৯ ত্রিকোণমিতির সাহায্যে দূরত্ব ও উচ্চতা বিষয়ক গাণিতিক সমস্যা সমাধান করতে পারবে;",
+          "pdf_page": 202
+        },
+        {
+          "text": "> ত্রিকোণমিতির সাহায্যে হাতে-কলমে দূরত্ব ও উচ্চতা বিষয়ক বিভিন্ন পরিমাপ করতে পারবে।",
+          "pdf_page": 202
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch10_concept02_recall01",
+          "question": "ভূমি দূরত্ব ১০ m ও উন্নতি ৪৫° হলে চোখের ওপর উচ্চতা কত?",
+          "answer": "১০ m।",
+          "source_pdf_page": 202,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0202.webp",
+      "source_pdf_pages": [
+        202
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0204_01",
+        "ssc_math_bn_2026_eq_p0205_01",
+        "ssc_math_bn_2026_eq_p0205_02",
+        "ssc_math_bn_2026_eq_p0206_01",
+        "ssc_math_bn_2026_eq_p0206_02",
+        "ssc_math_bn_2026_eq_p0207_01",
+        "ssc_math_bn_2026_eq_p0208_01",
+        "ssc_math_bn_2026_eq_p0208_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "রেখা হচ্ছে উধ্বরেখা এবং ABC তলটি ভূমির উপর লম্ব যা উল্ম্বতল।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.09931,
+              0.74579,
+              0.87448,
+              0.78053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক্ষেত্রে সুক্্মকোণের ভ্রিকোণমিতিক অনুপাতের মান জেনে রাখা প্রয়োজন।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.09931,
+              0.29368,
+              0.89724,
+              0.40947
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "রেখা হচ্ছে উধ্বরেখা এবং ABC তলটি ভূমির উপর লম্ব যা উল্ম্বতল।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.09931,
+              0.74579,
+              0.87448,
+              0.78053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক্ষেত্রে সুক্্মকোণের ভ্রিকোণমিতিক অনুপাতের মান জেনে রাখা প্রয়োজন।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.09931,
+              0.29368,
+              0.89724,
+              0.40947
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "রেখা হচ্ছে উধ্বরেখা এবং ABC তলটি ভূমির উপর লম্ব যা উল্ম্বতল।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.09931,
+              0.74579,
+              0.87448,
+              0.78053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "চিত্র → অনুপাত → এককসহ উত্তর।"
+      ],
+      "memory_cue": "চিত্র → অনুপাত → এককসহ উত্তর।",
+      "formula_ids": [
+        "triangle_height"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

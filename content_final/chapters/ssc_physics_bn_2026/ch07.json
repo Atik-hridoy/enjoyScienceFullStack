@@ -1,0 +1,832 @@
+{
+  "chapter_id": "ssc_physics_bn_2026_ch07",
+  "number": "7",
+  "title": "তরঙ্গ ও শব্দ",
+  "pdf_page_start": 191,
+  "pdf_page_end": 214,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_physics_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_7_1",
+      "chapter_id": "ssc_physics_bn_2026_ch07",
+      "number": "7.1",
+      "title": "সরল স্পন্দন গতি",
+      "pdf_page_start": 193,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10276,
+        0.10947,
+        0.71448,
+        0.13632
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Simple Harmonic Motion",
+      "pdf_page_end": 195,
+      "ocr_title": "সরল স্পন্দন গতি",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "সরল ছন্দিত গতিতে ত্বরণ সরণের বিপরীতমুখী ও সমানুপাতিক।",
+      "description_blocks": [
+        {
+          "text": "সাম্যাবস্থায় দ্রুতি সর্বোচ্চ এবং প্রান্তে শূন্য। ছোট কোণে সরল দোলকের গতি প্রায় SHM; তার সূত্রে ক্ষুদ্র-কোণ শর্ত আছে।",
+          "pdf_page": 193,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মাঝে দ্রুতি বেশি; প্রান্তে পুনঃস্থাপন প্রভাব বেশি।",
+          "pdf_page": 193,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "এখনই দোলনকাল মেপে সেখান থেকে g এর মান বের করতে পারবে । চেষ্টা করে দেখো!",
+          "pdf_page": 194
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_7_1_recall01",
+          "question": "SHM-এর সাম্যাবস্থায় ত্বরণ কত?",
+          "answer": "শূন্য।",
+          "source_pdf_page": 193,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0193.webp",
+      "source_pdf_pages": [
+        193,
+        195
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_7_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            194
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0193_01",
+        "ssc_physics_bn_2026_eq_p0193_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পদার্থবিজ্ঞানের সবচেয়ে গুরুত্বপূর্ণ গতিগুলোর একটি হচ্ছে এই গতি।",
+            "pdf_page": 193,
+            "bbox_normalized": [
+              0.09931,
+              0.40158,
+              0.89862,
+              0.45211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা পূর্ণ স্পন্দন হতে যে সময় নেয় সেটা হচ্ছে পর্যায়কাল বা দোলনকাল।",
+            "pdf_page": 195,
+            "bbox_normalized": [
+              0.09793,
+              0.30684,
+              0.89793,
+              0.41421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কম্পাঙ্ক 7 হচ্ছে প্রতি সেকেন্ড পূর্ণ স্ন্দনের সংখ্যা অর্থাৎ far, এখন পর্যায়কাল ?' যদি সেকেন্ডে প্রকাশ করি, তাহলে f এর একক হার্টজ (Hz) বা 9-1 হবে।",
+            "pdf_page": 195,
+            "bbox_normalized": [
+              0.09793,
+              0.30684,
+              0.89793,
+              0.41421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সরল স্পন্দিত গতিতে সাম্যাবস্থা থেকে উপরে কিংবা নিচে সবচেয়ে বেশি যে সরণ হয়, তাকে বলে বিস্তার (Amplitude)!",
+            "pdf_page": 195,
+            "bbox_normalized": [
+              0.09862,
+              0.43158,
+              0.89517,
+              0.48105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্প্িংয়ে লাগানো ভরটি যখন ওঠানামা করছে, তখন কোনো এক মুহূর্তে যদি ভরটির দিকে তাকাই তাহলে আমরা দেখব সেটি সাম্যাবস্থা থেকে কোনো একটি দূরত্বে কোনো এক দিকে ধাবমান আছে, সেই অবস্থাটি হচ্ছে তার দশা।",
+            "pdf_page": 195,
+            "bbox_normalized": [
+              0.09931,
+              0.5,
+              0.90276,
+              0.65421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মনে রাখতে হবে 2 3 শেষ করে 4 এলেও কিন্তু যে অবস্থান থেকে শুরু করেছে সেই অবস্থানে ফিরে আসবে, এটা পূর্ণ স্পন্দন নয় কারণ প্রথম 2 অবস্থানটিতে ভরটি উপরের দিকে যাচ্ছে এবং পরের 4 অবস্থানটিতে নিচের দিকে যাচ্ছে।",
+            "pdf_page": 195,
+            "bbox_normalized": [
+              0.09655,
+              0.10263,
+              0.89862,
+              0.25421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পদার্থবিজ্ঞানের সবচেয়ে গুরুত্বপূর্ণ গতিগুলোর একটি হচ্ছে এই গতি।",
+            "pdf_page": 193,
+            "bbox_normalized": [
+              0.09931,
+              0.40158,
+              0.89862,
+              0.45211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা পূর্ণ স্পন্দন হতে যে সময় নেয় সেটা হচ্ছে পর্যায়কাল বা দোলনকাল।",
+            "pdf_page": 195,
+            "bbox_normalized": [
+              0.09793,
+              0.30684,
+              0.89793,
+              0.41421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কম্পাঙ্ক 7 হচ্ছে প্রতি সেকেন্ড পূর্ণ স্ন্দনের সংখ্যা অর্থাৎ far, এখন পর্যায়কাল ?' যদি সেকেন্ডে প্রকাশ করি, তাহলে f এর একক হার্টজ (Hz) বা 9-1 হবে।",
+            "pdf_page": 195,
+            "bbox_normalized": [
+              0.09793,
+              0.30684,
+              0.89793,
+              0.41421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সরল স্পন্দিত গতিতে সাম্যাবস্থা থেকে উপরে কিংবা নিচে সবচেয়ে বেশি যে সরণ হয়, তাকে বলে বিস্তার (Amplitude)!",
+            "pdf_page": 195,
+            "bbox_normalized": [
+              0.09862,
+              0.43158,
+              0.89517,
+              0.48105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পদার্থবিজ্ঞানের সবচেয়ে গুরুত্বপূর্ণ গতিগুলোর একটি হচ্ছে এই গতি।",
+            "pdf_page": 193,
+            "bbox_normalized": [
+              0.09931,
+              0.40158,
+              0.89862,
+              0.45211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা পূর্ণ স্পন্দন হতে যে সময় নেয় সেটা হচ্ছে পর্যায়কাল বা দোলনকাল।",
+            "pdf_page": 195,
+            "bbox_normalized": [
+              0.09793,
+              0.30684,
+              0.89793,
+              0.41421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কম্পাঙ্ক 7 হচ্ছে প্রতি সেকেন্ড পূর্ণ স্ন্দনের সংখ্যা অর্থাৎ far, এখন পর্যায়কাল ?' যদি সেকেন্ডে প্রকাশ করি, তাহলে f এর একক হার্টজ (Hz) বা 9-1 হবে।",
+            "pdf_page": 195,
+            "bbox_normalized": [
+              0.09793,
+              0.30684,
+              0.89793,
+              0.41421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সরল স্পন্দিত গতিতে সাম্যাবস্থা থেকে উপরে কিংবা নিচে সবচেয়ে বেশি যে সরণ হয়, তাকে বলে বিস্তার (Amplitude)!",
+            "pdf_page": 195,
+            "bbox_normalized": [
+              0.09862,
+              0.43158,
+              0.89517,
+              0.48105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্প্িংয়ে লাগানো ভরটি যখন ওঠানামা করছে, তখন কোনো এক মুহূর্তে যদি ভরটির দিকে তাকাই তাহলে আমরা দেখব সেটি সাম্যাবস্থা থেকে কোনো একটি দূরত্বে কোনো এক দিকে ধাবমান আছে, সেই অবস্থাটি হচ্ছে তার দশা।",
+            "pdf_page": 195,
+            "bbox_normalized": [
+              0.09931,
+              0.5,
+              0.90276,
+              0.65421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মাঝে দ্রুতি বেশি; প্রান্তে পুনঃস্থাপন প্রভাব বেশি।"
+      ],
+      "memory_cue": "মাঝে দ্রুতি বেশি; প্রান্তে পুনঃস্থাপন প্রভাব বেশি।",
+      "formula_ids": [
+        "shm",
+        "period",
+        "pendulum"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_7_2",
+      "chapter_id": "ssc_physics_bn_2026_ch07",
+      "number": "7.2",
+      "title": "তরঙ্গ",
+      "pdf_page_start": 195,
+      "heading_line": 19,
+      "heading_bbox": [
+        0.10207,
+        0.68632,
+        0.32897,
+        0.70842
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Waves",
+      "pdf_page_end": 203,
+      "ocr_title": "তরঙ্গ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "তরঙ্গ পর্যায়ক্রমিক বিঘ্নের মাধ্যমে শক্তি বহন করতে পারে।",
+      "description_blocks": [
+        {
+          "text": "মাধ্যমের কণার কম্পন ও তরঙ্গের অগ্রসর হওয়া আলাদা। অনুপ্রস্থ ও অনুদৈর্ঘ্য তরঙ্গে কম্পনের দিক তরঙ্গগতির তুলনায় আলাদা।",
+          "pdf_page": 195,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "এক কম্পনে এক তরঙ্গদৈর্ঘ্য অগ্রসর হয়।",
+          "pdf_page": 195,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_7_2_recall01",
+          "question": "কম্পাঙ্ক দ্বিগুণ ও গতি অপরিবর্তিত হলে λ কত হয়?",
+          "answer": "অর্ধেক।",
+          "source_pdf_page": 195,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0195.webp",
+      "source_pdf_pages": [
+        195,
+        197,
+        200
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_7_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0200_01",
+        "ssc_physics_bn_2026_eq_p0202_01",
+        "ssc_physics_bn_2026_eq_p0202_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "(v) তরঙ্গের যতগুলো বৈশিষ্ট্য আছে, তার মাঝে একটি গুরুত্বপূর্ণ বৈশিষ্ট্য হচ্ছে উপরিপাতন।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.09931,
+              0.69316,
+              0.52138,
+              0.92842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ৭.০২: ভিন্ন প্রস্থচ্ছেদের তারের ভেতর একটি wae প্রতিফলিত এবং প্রতিসরিত হচ্ছে।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.11241,
+              0.29632,
+              0.5131,
+              0.39684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আপাতত জেনে রাখো যে এক মাধ্যম থেকে অন্য মাধ্যমে যাবার সময় তরগ্ের খানিকটা বা সবটা প্রথম মাধ্যমে ফিরে আসার ঘটনাকে বলে প্রতিফলন (চিত্র ৭.০২)।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1,
+              0.47684,
+              0.89862,
+              0.57947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সরল স্পন্দন গতিতে আমরা যে সকল রাশির কথা বলেছি,তার সবগুলোই আসলে পর্যায়বৃত্ত তরঙ্গের বেলায় ব্যবহার করতে পারব ।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.10138,
+              0.53474,
+              0.90414,
+              0.63526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তরঙ্গের যেকোনো একটি দশা থেকে তার পরবর্তী একই দশার মাঝে দূরত্ব হচ্ছে তার তরঙ্াদৈতথয (চিত্র ৭.০৪)।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.10276,
+              0.64895,
+              0.90483,
+              0.72632
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতি সেকেন্ডে একটা তরগা যেটুকু দূরত্ব অতিক্রম করে সেটাই হচ্ছে সেই তরঙ্গের বেগ।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.1,
+              0.74053,
+              0.90828,
+              0.81368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "(v) তরঙ্গের যতগুলো বৈশিষ্ট্য আছে, তার মাঝে একটি গুরুত্বপূর্ণ বৈশিষ্ট্য হচ্ছে উপরিপাতন।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.09931,
+              0.69316,
+              0.52138,
+              0.92842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ৭.০২: ভিন্ন প্রস্থচ্ছেদের তারের ভেতর একটি wae প্রতিফলিত এবং প্রতিসরিত হচ্ছে।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.11241,
+              0.29632,
+              0.5131,
+              0.39684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আপাতত জেনে রাখো যে এক মাধ্যম থেকে অন্য মাধ্যমে যাবার সময় তরগ্ের খানিকটা বা সবটা প্রথম মাধ্যমে ফিরে আসার ঘটনাকে বলে প্রতিফলন (চিত্র ৭.০২)।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1,
+              0.47684,
+              0.89862,
+              0.57947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সরল স্পন্দন গতিতে আমরা যে সকল রাশির কথা বলেছি,তার সবগুলোই আসলে পর্যায়বৃত্ত তরঙ্গের বেলায় ব্যবহার করতে পারব ।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.10138,
+              0.53474,
+              0.90414,
+              0.63526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "(v) তরঙ্গের যতগুলো বৈশিষ্ট্য আছে, তার মাঝে একটি গুরুত্বপূর্ণ বৈশিষ্ট্য হচ্ছে উপরিপাতন।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.09931,
+              0.69316,
+              0.52138,
+              0.92842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ৭.০২: ভিন্ন প্রস্থচ্ছেদের তারের ভেতর একটি wae প্রতিফলিত এবং প্রতিসরিত হচ্ছে।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.11241,
+              0.29632,
+              0.5131,
+              0.39684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আপাতত জেনে রাখো যে এক মাধ্যম থেকে অন্য মাধ্যমে যাবার সময় তরগ্ের খানিকটা বা সবটা প্রথম মাধ্যমে ফিরে আসার ঘটনাকে বলে প্রতিফলন (চিত্র ৭.০২)।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1,
+              0.47684,
+              0.89862,
+              0.57947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সরল স্পন্দন গতিতে আমরা যে সকল রাশির কথা বলেছি,তার সবগুলোই আসলে পর্যায়বৃত্ত তরঙ্গের বেলায় ব্যবহার করতে পারব ।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.10138,
+              0.53474,
+              0.90414,
+              0.63526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তরঙ্গের যেকোনো একটি দশা থেকে তার পরবর্তী একই দশার মাঝে দূরত্ব হচ্ছে তার তরঙ্াদৈতথয (চিত্র ৭.০৪)।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.10276,
+              0.64895,
+              0.90483,
+              0.72632
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতি সেকেন্ডে একটা তরগা যেটুকু দূরত্ব অতিক্রম করে সেটাই হচ্ছে সেই তরঙ্গের বেগ।",
+            "pdf_page": 200,
+            "bbox_normalized": [
+              0.1,
+              0.74053,
+              0.90828,
+              0.81368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "এক কম্পনে এক তরঙ্গদৈর্ঘ্য অগ্রসর হয়।"
+      ],
+      "memory_cue": "এক কম্পনে এক তরঙ্গদৈর্ঘ্য অগ্রসর হয়।",
+      "formula_ids": [
+        "wave_speed",
+        "period"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_7_3",
+      "chapter_id": "ssc_physics_bn_2026_ch07",
+      "number": "7.3",
+      "title": "শব্দ তরঙ্গ",
+      "pdf_page_start": 203,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.10345,
+        0.35158,
+        0.46414,
+        0.37316
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Sound Wave",
+      "pdf_page_end": 214,
+      "ocr_title": "শব্দ তরঙ্গ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "শব্দ সাধারণত মাধ্যমে সংকোচন-প্রসারণের অনুদৈর্ঘ্য তরঙ্গ।",
+      "description_blocks": [
+        {
+          "text": "কম্পাঙ্ক তীক্ষ্ণতার এবং তীব্রতা শক্তিপ্রবাহের সঙ্গে সম্পর্কিত। প্রতিধ্বনিতে শব্দের যাওয়া ও ফেরার দুটো পথ ধরতে হয়।",
+          "pdf_page": 203,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শব্দে মাধ্যম লাগে; শূন্যস্থানে চলে না।",
+          "pdf_page": 203,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_7_3_recall01",
+          "question": "প্রতিধ্বনির দূরত্বে ২ দিয়ে ভাগ কেন?",
+          "answer": "সময়টি যাওয়া-আসার মোট সময়।",
+          "source_pdf_page": 203,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0203.webp",
+      "source_pdf_pages": [
+        203,
+        204,
+        205,
+        206
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_7_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            203,
+            204,
+            205,
+            208,
+            209,
+            212
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0206_01",
+        "ssc_physics_bn_2026_eq_p0207_01",
+        "ssc_physics_bn_2026_eq_p0208_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সেখানে যে ভোকাল কর্ড আছে আমরা তার ভেতর দিয়ে বাতাস বের করার সময় সেখানে যে কম্পন হয় সেটা দিয়ে শব্দ তৈরি হয়।",
+            "pdf_page": 203,
+            "bbox_normalized": [
+              0.1,
+              0.40211,
+              0.90069,
+              0.54684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আছে | যেমন, ইলেকক্রনিক স্পিকারে যে কাঁপিয়ে শব্দ তৈরি করা হয়।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.1,
+              0.13053,
+              0.45241,
+              0.30632
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভূমিকম্পের ঠিক আগে এ ধরনের কম কম্পাঙ্কের যে শব্দ তৈরি হয় অনেক সময় পশুপাখি সেই শব্দ শুনে আতঙ্কে ছোটাছুটি করেছে বলে জানা গেছে।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.09862,
+              0.10474,
+              0.89862,
+              0.23053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শব্দ একটি US তরগ্জ কারণ বস্তুকণার কম্পনের ফলে শব্দ তরগা সৃষ্টি হয়, এবং সেটি সঞ্চলনের জন্যও একটি স্থিতিস্থাপক মাধ্যমের দরকার হয়।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.09517,
+              0.28684,
+              0.89517,
+              0.47737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(সুতাটা যেন টান টান থাকে, তা না হলে কিন্তু কথা শোনা যাবে না) আমরা বাতাসে কথা শুনতে শুনতে এত অভ্যস্ত হয়ে গেছি যে ধরেই নিয়েছি শব্দ বুঝি শুধু বাতাসেই সঞ্গালিত হয়।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.10276,
+              0.74947,
+              0.89517,
+              0.92421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দালানের ভেতর দূরত্ব বেশি নয় বলে শব্দটা আলাদাভাবে শুনতে পাই না।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.09862,
+              0.65737,
+              0.90138,
+              0.88632
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সেখানে যে ভোকাল কর্ড আছে আমরা তার ভেতর দিয়ে বাতাস বের করার সময় সেখানে যে কম্পন হয় সেটা দিয়ে শব্দ তৈরি হয়।",
+            "pdf_page": 203,
+            "bbox_normalized": [
+              0.1,
+              0.40211,
+              0.90069,
+              0.54684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আছে | যেমন, ইলেকক্রনিক স্পিকারে যে কাঁপিয়ে শব্দ তৈরি করা হয়।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.1,
+              0.13053,
+              0.45241,
+              0.30632
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভূমিকম্পের ঠিক আগে এ ধরনের কম কম্পাঙ্কের যে শব্দ তৈরি হয় অনেক সময় পশুপাখি সেই শব্দ শুনে আতঙ্কে ছোটাছুটি করেছে বলে জানা গেছে।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.09862,
+              0.10474,
+              0.89862,
+              0.23053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শব্দ একটি US তরগ্জ কারণ বস্তুকণার কম্পনের ফলে শব্দ তরগা সৃষ্টি হয়, এবং সেটি সঞ্চলনের জন্যও একটি স্থিতিস্থাপক মাধ্যমের দরকার হয়।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.09517,
+              0.28684,
+              0.89517,
+              0.47737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ভূমিকম্পের ঠিক আগে এ ধরনের কম কম্পাঙ্কের যে শব্দ তৈরি হয় অনেক সময় পশুপাখি সেই শব্দ শুনে আতঙ্কে ছোটাছুটি করেছে বলে জানা গেছে।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.09862,
+              0.10474,
+              0.89862,
+              0.23053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দালানের ভেতর দূরত্ব বেশি নয় বলে শব্দটা আলাদাভাবে শুনতে পাই না।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.09862,
+              0.65737,
+              0.90138,
+              0.88632
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শব্দে মাধ্যম লাগে; শূন্যস্থানে চলে না।"
+      ],
+      "memory_cue": "শব্দে মাধ্যম লাগে; শূন্যস্থানে চলে না।",
+      "formula_ids": [
+        "echo",
+        "wave_speed"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

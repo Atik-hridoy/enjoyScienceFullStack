@@ -1,0 +1,2519 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_1_bn_ch04",
+  "number": "4",
+  "title": "কাজ, শক্তি ও ক্ষমতা",
+  "pdf_page_start": 128,
+  "pdf_page_end": 160,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Work, Energy and Power",
+  "summary_bn": "ধ্রুব ও পরিবর্তনশীল বলের কাজ, গতিশক্তি ও বিভবশক্তি, স্প্রিং শক্তি, সংরক্ষণশীল বল, যান্ত্রিক শক্তির সংরক্ষণ এবং ক্ষমতা ও কর্মদক্ষতা।",
+  "summary_en": "Work by constant and variable forces, kinetic and potential energy, spring energy, conservative forces, energy conservation, power, and efficiency.",
+  "laws": [
+    {
+      "id": "ch04_law_01",
+      "name_en": "Work-Energy Theorem",
+      "name_bn": "কাজ-শক্তি উপপাদ্য",
+      "statement_en": "The net work done by all forces acting on a body equals the change in its kinetic energy.",
+      "statement_bn": "বস্তুর ওপর ক্রিয়াশীল লব্ধি বল দ্বারা কৃত কাজ বস্তুটির গতিশক্তির পরিবর্তনের সমান।",
+      "formula": "W = ΔEk = ½mv² - ½mu²"
+    },
+    {
+      "id": "ch04_law_02",
+      "name_en": "Conservation of Mechanical Energy",
+      "name_bn": "যান্ত্রিক শক্তির সংরক্ষণ সূত্র",
+      "statement_en": "In a conservative force field, total mechanical energy (Ek + Ep) remains constant.",
+      "statement_bn": "সংরক্ষণশীল বলের ক্ষেত্রে মোট যান্ত্রিক শক্তি (গতিশক্তি + বিভবশক্তি) ধ্রুব থাকে।",
+      "formula": "Ek + Ep = ½mv² + mgh = constant"
+    }
+  ],
+  "key_formulas": [
+    "W = F·s = Fs cos θ (Unit: J)",
+    "Ek = ½mv² = p²/(2m); Ep = mgh",
+    "Wspring = ½kx²",
+    "P = W/t = F·v (Unit: W); η = (Pout/Pin) × 100%"
+  ],
+  "book_id": "hsc_bou_physics_paper_1_bn",
+  "lessons": [
+    {
+      "number": "4.1",
+      "title": "কাজ",
+      "printed_page": 119,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 128,
+      "heading_line": 21,
+      "heading_bbox": [
+        0.12827,
+        0.65606,
+        0.24705,
+        0.67879
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_4_1",
+      "pdf_page_end": 133,
+      "overview": "বল সরণের দিকে উপাংশের মাধ্যমে কাজ করে।",
+      "description_blocks": [
+        {
+          "text": "ধ্রুব বলের কাজ Fs cosθ; সাধারণভাবে কাজ রৈখিক সমাকলন। বলের উপস্থিতি একা কাজ হওয়ার প্রমাণ নয়।",
+          "pdf_page": 128,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "কাজ",
+          "term_en": "Work",
+          "definition_bn": "বল ও বলের দিকে সরণের উপাংশের গুণফলকে কাজ বলে।",
+          "definition_en": "Scalar dot product of force and displacement."
+        }
+      ],
+      "principles": [
+        {
+          "text": "সরণ ও বলের কোণ দেখো।",
+          "pdf_page": 128,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " দৈনন্দিন জীবনের কাজ আর বিজ্ঞানের কাজের মধ্যে পার্থক্য নির্দেশ করতে পারবেন।",
+          "pdf_page": 128
+        },
+        {
+          "text": " ধ্রুব বল দ্বারা কৃত কাজ হিসাব করতে পারবেন।",
+          "pdf_page": 128
+        },
+        {
+          "text": " কাজকে বল ও সরণের স্কেলার গুণফল হিসেবে প্রকাশ করতে পারবেন।",
+          "pdf_page": 128
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_1_recall01",
+          "question": "বল ও সরণ লম্ব হলে কাজ কত?",
+          "answer": "শূন্য।",
+          "source_pdf_page": 128,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0128.webp",
+      "source_pdf_pages": [
+        128,
+        129,
+        131
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_4_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            129,
+            130,
+            133
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0129_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0129_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0129_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0130_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0130_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0131_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0131_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0131_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0132_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0132_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পদার্থবিজ্ঞানে কাজ বলতে কোনো বস্তুর উপর বল প্রয়োগে বস্তুর অবস্থান পরিবর্তন অর্থাৎ সরণ সংক্রান্ত অবস্থাকে বোঝায়।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.125,
+              0.09104,
+              0.88805,
+              0.14596
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানে কাজের সংজ্ঞা হলো : কোনো বস্তুর উপর বল প্রয়োগে যদি বলের প্রভাবে বস্তুটির সরণ ঘটে তা হলে ঐ বল দ্বারা কাজ হয়েছে বলে ধরা হয়।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.125,
+              0.09104,
+              0.88805,
+              0.14596
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক, একটি বস্তুর উপর একটি ধ্রুব বল F প্রয়োগ করা হলো।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.13235,
+              0.15038,
+              0.57762,
+              0.24508
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এতে বলের অভিমুখে সরলরেখা বরাবর বস্তুটির সরণ হলো S (চিত্র ৪.১)।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.13235,
+              0.15038,
+              0.57762,
+              0.24508
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "থাকে তা হলে সেই বল এবং বলের দিকে সরণের উপাংশের গুণফলকে বলের দ্বারা কৃত কাজ বা ধনাত্মক কাজ বলে।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.15441,
+              0.66995,
+              0.87909,
+              0.70593
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিপরীত দিকে সরণের উপাংশ থাকে তা হলে সেই বল এবং বলের বিপরীত দিকে সরণের উপাংশের গুণফলকে বলের বিরুদ্ধে কৃত কাজ বা ঋণাত্মক কাজ বলে।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.12663,
+              0.73182,
+              0.87867,
+              0.81042
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পদার্থবিজ্ঞানে কাজ বলতে কোনো বস্তুর উপর বল প্রয়োগে বস্তুর অবস্থান পরিবর্তন অর্থাৎ সরণ সংক্রান্ত অবস্থাকে বোঝায়।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.125,
+              0.09104,
+              0.88805,
+              0.14596
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানে কাজের সংজ্ঞা হলো : কোনো বস্তুর উপর বল প্রয়োগে যদি বলের প্রভাবে বস্তুটির সরণ ঘটে তা হলে ঐ বল দ্বারা কাজ হয়েছে বলে ধরা হয়।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.125,
+              0.09104,
+              0.88805,
+              0.14596
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক, একটি বস্তুর উপর একটি ধ্রুব বল F প্রয়োগ করা হলো।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.13235,
+              0.15038,
+              0.57762,
+              0.24508
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এতে বলের অভিমুখে সরলরেখা বরাবর বস্তুটির সরণ হলো S (চিত্র ৪.১)।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.13235,
+              0.15038,
+              0.57762,
+              0.24508
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পদার্থবিজ্ঞানে কাজ বলতে কোনো বস্তুর উপর বল প্রয়োগে বস্তুর অবস্থান পরিবর্তন অর্থাৎ সরণ সংক্রান্ত অবস্থাকে বোঝায়।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.125,
+              0.09104,
+              0.88805,
+              0.14596
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানে কাজের সংজ্ঞা হলো : কোনো বস্তুর উপর বল প্রয়োগে যদি বলের প্রভাবে বস্তুটির সরণ ঘটে তা হলে ঐ বল দ্বারা কাজ হয়েছে বলে ধরা হয়।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.125,
+              0.09104,
+              0.88805,
+              0.14596
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক, একটি বস্তুর উপর একটি ধ্রুব বল F প্রয়োগ করা হলো।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.13235,
+              0.15038,
+              0.57762,
+              0.24508
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এতে বলের অভিমুখে সরলরেখা বরাবর বস্তুটির সরণ হলো S (চিত্র ৪.১)।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.13235,
+              0.15038,
+              0.57762,
+              0.24508
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "থাকে তা হলে সেই বল এবং বলের দিকে সরণের উপাংশের গুণফলকে বলের দ্বারা কৃত কাজ বা ধনাত্মক কাজ বলে।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.15441,
+              0.66995,
+              0.87909,
+              0.70593
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিপরীত দিকে সরণের উপাংশ থাকে তা হলে সেই বল এবং বলের বিপরীত দিকে সরণের উপাংশের গুণফলকে বলের বিরুদ্ধে কৃত কাজ বা ঋণাত্মক কাজ বলে।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.12663,
+              0.73182,
+              0.87867,
+              0.81042
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সরণ ও বলের কোণ দেখো।",
+        "কাজ (Work): W = Fs cos θ [J (N·m)]"
+      ],
+      "memory_cue": "সরণ ও বলের কোণ দেখো।\nকাজ (Work): W = Fs cos θ [J (N·m)]",
+      "formula_ids": [
+        "work"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Work",
+      "overview_en": "Work W = F·s = Fs cos θ is positive when θ < 90°, zero at 90°, and negative when θ > 90°.",
+      "key_elements": [
+        {
+          "label_bn": "কাজ",
+          "label_en": "Work",
+          "value": "W = Fs cos θ",
+          "unit": "J (N·m)"
+        }
+      ]
+    },
+    {
+      "number": "4.2",
+      "title": "পরিবর্তনশীল বল দ্বারা কৃত কাজ",
+      "printed_page": 124,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 133,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12582,
+        0.1024,
+        0.24565,
+        0.12513
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_4_2",
+      "pdf_page_end": 139,
+      "overview": "পরিবর্তনশীল বলের কাজ ছোট ছোট অবদানের যোগজ।",
+      "description_blocks": [
+        {
+          "text": "এক অক্ষে W=∫F(x)dx। F–x গ্রাফের নির্দেশিত ক্ষেত্রফল কাজ দেয়; ঋণাত্মক অংশ বাদ দিও না।",
+          "pdf_page": 133,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "পরিবর্তনশীল বল দ্বারা কৃত কাজ",
+          "term_en": "Variable Force Work",
+          "definition_bn": "পরিবর্তনশীল বলের ক্ষেত্রে সরণের ক্ষুদ্র অংশের কাজের সমাকলন করে মোট কাজ নির্ণয় করা হয়।",
+          "definition_en": "Total work equals the area under the Force-Displacement curve."
+        }
+      ],
+      "principles": [
+        {
+          "text": "বল-সরণ গ্রাফ, বল-সময় নয়।",
+          "pdf_page": 133,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " পরিবর্তনশীল বল দ্বারা কৃত কাজ হিসাব করতে পারবেন।",
+          "pdf_page": 133
+        },
+        {
+          "text": "করতে পারবেন।",
+          "pdf_page": 133
+        },
+        {
+          "text": ") বল দ্বারা হিসাব করতে পারবেন।",
+          "pdf_page": 133
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_2_recall01",
+          "question": "F=kx হলে ০ থেকে x পর্যন্ত কাজ কত?",
+          "answer": "½kx²।",
+          "source_pdf_page": 133,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0133.webp",
+      "source_pdf_pages": [
+        133,
+        137,
+        138
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_4_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            133,
+            134,
+            135,
+            136,
+            137
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0134_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0134_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0134_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0135_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0135_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0136_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0136_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0136_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0137_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0138_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0138_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0139_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সেজন্য পরিবর্তনশীল বল বলতে আমরা সময়ের সাথে বলের মান এবং দিক দুইই পরিবর্তন বিবেচনা করব।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.54179,
+              0.88806,
+              0.59672
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই বলের দিক অপরিবর্তি হলেও মান পরিবর্তনশীল বলে এটি পরিবর্তনশীল বল।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.61313,
+              0.8937,
+              0.69015
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হয় বলের মান পরিবর্তন হচ্ছে, না হয় বলের দিক পরিবর্তন হচ্ছে, অথবা দুইই একত্রে ঘটছে।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.37449,
+              0.89907,
+              0.52601
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু কাজ হলো সরণ এবং সরণের দিকে বলের উপাংশের গুণফল (বা বল এবং বলের অভিমুখে সরণের উপাংশের গুণফল)।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.54179,
+              0.88806,
+              0.59672
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই দূরত্ব সৃষ্টি করতে বলের দ্বারা কৃত কাজ Wif উপরিউক্ত সমীকরণের যোগজীকরণ করলে পাওয়া যাবে।",
+            "pdf_page": 137,
+            "bbox_normalized": [
+              0.11765,
+              0.57652,
+              0.88809,
+              0.6327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তু দুটির আদি দূরত্ব এবং rf বস্তু দুটির মধ্যের চূড়ান্ত দূরত্ব।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.15441,
+              0.47008,
+              0.54291,
+              0.48929
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সেজন্য পরিবর্তনশীল বল বলতে আমরা সময়ের সাথে বলের মান এবং দিক দুইই পরিবর্তন বিবেচনা করব।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.54179,
+              0.88806,
+              0.59672
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই বলের দিক অপরিবর্তি হলেও মান পরিবর্তনশীল বলে এটি পরিবর্তনশীল বল।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.61313,
+              0.8937,
+              0.69015
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হয় বলের মান পরিবর্তন হচ্ছে, না হয় বলের দিক পরিবর্তন হচ্ছে, অথবা দুইই একত্রে ঘটছে।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.37449,
+              0.89907,
+              0.52601
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু কাজ হলো সরণ এবং সরণের দিকে বলের উপাংশের গুণফল (বা বল এবং বলের অভিমুখে সরণের উপাংশের গুণফল)।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.54179,
+              0.88806,
+              0.59672
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সেজন্য পরিবর্তনশীল বল বলতে আমরা সময়ের সাথে বলের মান এবং দিক দুইই পরিবর্তন বিবেচনা করব।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.54179,
+              0.88806,
+              0.59672
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই বলের দিক অপরিবর্তি হলেও মান পরিবর্তনশীল বলে এটি পরিবর্তনশীল বল।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.61313,
+              0.8937,
+              0.69015
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হয় বলের মান পরিবর্তন হচ্ছে, না হয় বলের দিক পরিবর্তন হচ্ছে, অথবা দুইই একত্রে ঘটছে।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.37449,
+              0.89907,
+              0.52601
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু কাজ হলো সরণ এবং সরণের দিকে বলের উপাংশের গুণফল (বা বল এবং বলের অভিমুখে সরণের উপাংশের গুণফল)।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.54179,
+              0.88806,
+              0.59672
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই দূরত্ব সৃষ্টি করতে বলের দ্বারা কৃত কাজ Wif উপরিউক্ত সমীকরণের যোগজীকরণ করলে পাওয়া যাবে।",
+            "pdf_page": 137,
+            "bbox_normalized": [
+              0.11765,
+              0.57652,
+              0.88809,
+              0.6327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বল-সরণ গ্রাফ, বল-সময় নয়।",
+        "স্প্রিং কাজ (Spring Work): W = ∫F dx = ½kx² [J]"
+      ],
+      "memory_cue": "বল-সরণ গ্রাফ, বল-সময় নয়।\nস্প্রিং কাজ (Spring Work): W = ∫F dx = ½kx² [J]",
+      "formula_ids": [
+        "spring_energy"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Work Done by Variable Force",
+      "overview_en": "For a varying force like a spring F = kx, work is the integral W = ∫F dx = ½kx².",
+      "key_elements": [
+        {
+          "label_bn": "স্প্রিং কাজ",
+          "label_en": "Spring Work",
+          "value": "W = ∫F dx = ½kx²",
+          "unit": "J"
+        }
+      ]
+    },
+    {
+      "number": "4.3",
+      "title": "গতি শক্তি",
+      "printed_page": 130,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 139,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12663,
+        0.10303,
+        0.24778,
+        0.12576
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_4_3",
+      "pdf_page_end": 143,
+      "overview": "গতিশক্তি বস্তুর গতির সঙ্গে সম্পর্কিত শক্তি।",
+      "description_blocks": [
+        {
+          "text": "অ-আপেক্ষিক চলনে K=½mv²। লব্ধি বলের কাজ গতিশক্তির পরিবর্তনের সমান—কাজ-শক্তি উপপাদ্য।",
+          "pdf_page": 139,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "গতি শক্তি",
+          "term_en": "Kinetic Energy",
+          "definition_bn": "গতির কারণে কোনো বস্তু কাজ করার যে সামর্থ্য লাভ করে তাকে গতিশক্তি বলে।",
+          "definition_en": "Energy of a body by virtue of its motion."
+        }
+      ],
+      "principles": [
+        {
+          "text": "Wnet=ΔK।",
+          "pdf_page": 139,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " গতি শক্তির রাশিমালা প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 139
+        },
+        {
+          "text": " গতি শক্তির সাথে ভরবেগের সম্পর্ক স্থাপন করতে পারবেন।",
+          "pdf_page": 139
+        },
+        {
+          "text": " কাজ-শক্তি উপপাদ্য ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 139
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_3_recall01",
+          "question": "দ্রুতি তিনগুণ হলে K কত গুণ?",
+          "answer": "নয় গুণ।",
+          "source_pdf_page": 139,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0139.webp",
+      "source_pdf_pages": [
+        139,
+        142
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0139_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0140_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0140_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0140_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0141_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0141_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0142_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0142_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0143_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো ব্যক্তি, বস্তু, পদার্থ বা ব্যবস্থার কাজ করার সামর্থ্যকে শক্তি বলে।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.26907,
+              0.88848,
+              0.52094
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তু বা ব্যক্তি সর্ব মোট যতটুকু কাজ করতে পারে তা দিয়েই তার শক্তির পরিমাণ পরিমাপ করা হয়।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.26907,
+              0.88848,
+              0.52094
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শক্তির সংজ্ঞা : কোনো কিছুর কাজ করার সামর্থ্যকে শক্তি বলে।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.26907,
+              0.88848,
+              0.52094
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তা হলো- যান্ত্রিক শক্তি, তাপ শক্তি, শব্দ শক্তি, আলোক শক্তি, চৌম্বক শক্তি, বিদ্যুৎ শক্তি, রাসায়নিক শক্তি, সৌর শক্তি ও পারমাণবিক বা নিউক্লিয় শক্তি।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.55442,
+              0.88809,
+              0.68699
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শক্তির মাত্রা : শক্তির মাত্রা কাজের মাত্রা একই অর্থাৎ কাজের মাত্রা ML2T-2।",
+            "pdf_page": 142,
+            "bbox_normalized": [
+              0.125,
+              0.39091,
+              0.87889,
+              0.49253
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শক্তির একক : শক্তির একক ও কাজের একক একই অর্থাৎ জুল (J)।",
+            "pdf_page": 142,
+            "bbox_normalized": [
+              0.125,
+              0.39091,
+              0.87889,
+              0.49253
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো ব্যক্তি, বস্তু, পদার্থ বা ব্যবস্থার কাজ করার সামর্থ্যকে শক্তি বলে।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.26907,
+              0.88848,
+              0.52094
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তু বা ব্যক্তি সর্ব মোট যতটুকু কাজ করতে পারে তা দিয়েই তার শক্তির পরিমাণ পরিমাপ করা হয়।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.26907,
+              0.88848,
+              0.52094
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শক্তির সংজ্ঞা : কোনো কিছুর কাজ করার সামর্থ্যকে শক্তি বলে।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.26907,
+              0.88848,
+              0.52094
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তা হলো- যান্ত্রিক শক্তি, তাপ শক্তি, শব্দ শক্তি, আলোক শক্তি, চৌম্বক শক্তি, বিদ্যুৎ শক্তি, রাসায়নিক শক্তি, সৌর শক্তি ও পারমাণবিক বা নিউক্লিয় শক্তি।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.55442,
+              0.88809,
+              0.68699
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোনো ব্যক্তি, বস্তু, পদার্থ বা ব্যবস্থার কাজ করার সামর্থ্যকে শক্তি বলে।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.26907,
+              0.88848,
+              0.52094
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শক্তির সংজ্ঞা : কোনো কিছুর কাজ করার সামর্থ্যকে শক্তি বলে।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.26907,
+              0.88848,
+              0.52094
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তা হলো- যান্ত্রিক শক্তি, তাপ শক্তি, শব্দ শক্তি, আলোক শক্তি, চৌম্বক শক্তি, বিদ্যুৎ শক্তি, রাসায়নিক শক্তি, সৌর শক্তি ও পারমাণবিক বা নিউক্লিয় শক্তি।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.55442,
+              0.88809,
+              0.68699
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "Wnet=ΔK।",
+        "গতিশক্তি (Kinetic Energy): Ek = ½mv² = p²/(2m) [J]"
+      ],
+      "memory_cue": "Wnet=ΔK।\nগতিশক্তি (Kinetic Energy): Ek = ½mv² = p²/(2m) [J]",
+      "formula_ids": [
+        "kinetic"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Kinetic Energy",
+      "overview_en": "Energy possessed by a body due to its motion: Ek = ½mv² = p²/(2m).",
+      "key_elements": [
+        {
+          "label_bn": "গতিশক্তি",
+          "label_en": "Kinetic Energy",
+          "value": "Ek = ½mv² = p²/(2m)",
+          "unit": "J"
+        }
+      ]
+    },
+    {
+      "number": "4.4",
+      "title": "বিভব শক্তি",
+      "printed_page": 134,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 143,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.125,
+        0.1024,
+        0.24565,
+        0.12513
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_4_4",
+      "pdf_page_end": 146,
+      "overview": "বিভবশক্তি সংরক্ষণশীল পারস্পরিক ক্রিয়ার বিন্যাসনির্ভর শক্তি।",
+      "description_blocks": [
+        {
+          "text": "পৃষ্ঠের কাছে মহাকর্ষে ΔU=mgΔh। শূন্যস্তর পছন্দসাপেক্ষ, কিন্তু শক্তির পার্থক্য প্রক্রিয়ার হিসাবে মুখ্য।",
+          "pdf_page": 143,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "বিভব শক্তি",
+          "term_en": "Potential Energy",
+          "definition_bn": "অবস্থান বা আকৃতির পরিবর্তনের কারণে বস্তুর মধ্যে সঞ্চিত শক্তিকে বিভবশক্তি বলে।",
+          "definition_en": "Stored energy due to position in a force field or elastic deformation."
+        }
+      ],
+      "principles": [
+        {
+          "text": "U-এর শূন্যস্তর স্পষ্ট করো।",
+          "pdf_page": 143,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " বিভব শক্তি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 143
+        },
+        {
+          "text": " অভিকর্ষজ বিভব শক্তি হিসাব করতে পারবেন।",
+          "pdf_page": 143
+        },
+        {
+          "text": " স্প্রিং এর বিভব শক্তি হিসাব করতে পারবেন।",
+          "pdf_page": 143
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_4_recall01",
+          "question": "উচ্চতা বাড়লে মহাকর্ষীয় বিভবশক্তি কী হয়?",
+          "answer": "পৃথিবীপৃষ্ঠের কাছে বাড়ে।",
+          "source_pdf_page": 143,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0143.webp",
+      "source_pdf_pages": [
+        143,
+        144,
+        145
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_4_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            144,
+            146
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0143_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0144_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0144_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0144_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো বস্তু তার ভৌত অবস্থা বা অবস্থানের আপেক্ষিক পরিবর্তনের ফলে অথবা বস্তুস্থিত কণার পারস্পরিক অবস্থান পরিবর্তনের কারণে যে শক্তি অর্জন করে তাকে ঐ বস্তুর বিভব শক্তি বা স্থিতি শক্তি বলে।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11765,
+              0.30947,
+              0.88884,
+              0.54495
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন কোনো বস্তুকে অভিকর্ষ বলের বিরুদ্ধে উপরে তোলা হয় তখন ঐ বস্তুর মধ্যে যে শক্তি সঞ্চিত হয় তাকে অভিকর্ষজ বিভব শক্তি বলে।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11765,
+              0.57967,
+              0.89349,
+              0.6952
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব দেখা যাচ্ছে কোনো বস্তুর অভিকর্ষজ বিভব শক্তি নির্ভর করে প্রসঙ্গ তলের উপর এবং একই অবস্থানে একই বস্তুর বিভব শক্তি বিভিন্ন হয়।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11765,
+              0.73434,
+              0.88802,
+              0.87197
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ক্ষেত্রে ইটের টুকরোটিকে উপরে উঠানোর জন্য এর মধ্যে শক্তি সঞ্চিত হয়।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11765,
+              0.30947,
+              0.88884,
+              0.54495
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক বাইরের থেকে প্রযুক্তবল F স্প্রিং বলের সমান ও বিপরীত হবে।এই বলের বিরুদ্ধে কৃত কাজই স্প্রিং-এর বিভব শক্তি।",
+            "pdf_page": 144,
+            "bbox_normalized": [
+              0.11765,
+              0.29369,
+              0.5449,
+              0.39207
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পারস্পরিক অবস্থান পরিবর্তনের কারণে যে শক্তি অর্জন করে তাকে ঐ বস্তুর বিভব শক্তি বা স্থিতি শক্তি বলে।",
+            "pdf_page": 145,
+            "bbox_normalized": [
+              0.15441,
+              0.16048,
+              0.84067,
+              0.17689
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো বস্তু তার ভৌত অবস্থা বা অবস্থানের আপেক্ষিক পরিবর্তনের ফলে অথবা বস্তুস্থিত কণার পারস্পরিক অবস্থান পরিবর্তনের কারণে যে শক্তি অর্জন করে তাকে ঐ বস্তুর বিভব শক্তি বা স্থিতি শক্তি বলে।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11765,
+              0.30947,
+              0.88884,
+              0.54495
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন কোনো বস্তুকে অভিকর্ষ বলের বিরুদ্ধে উপরে তোলা হয় তখন ঐ বস্তুর মধ্যে যে শক্তি সঞ্চিত হয় তাকে অভিকর্ষজ বিভব শক্তি বলে।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11765,
+              0.57967,
+              0.89349,
+              0.6952
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব দেখা যাচ্ছে কোনো বস্তুর অভিকর্ষজ বিভব শক্তি নির্ভর করে প্রসঙ্গ তলের উপর এবং একই অবস্থানে একই বস্তুর বিভব শক্তি বিভিন্ন হয়।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11765,
+              0.73434,
+              0.88802,
+              0.87197
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ক্ষেত্রে ইটের টুকরোটিকে উপরে উঠানোর জন্য এর মধ্যে শক্তি সঞ্চিত হয়।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11765,
+              0.30947,
+              0.88884,
+              0.54495
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোনো বস্তু তার ভৌত অবস্থা বা অবস্থানের আপেক্ষিক পরিবর্তনের ফলে অথবা বস্তুস্থিত কণার পারস্পরিক অবস্থান পরিবর্তনের কারণে যে শক্তি অর্জন করে তাকে ঐ বস্তুর বিভব শক্তি বা স্থিতি শক্তি বলে।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11765,
+              0.30947,
+              0.88884,
+              0.54495
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন কোনো বস্তুকে অভিকর্ষ বলের বিরুদ্ধে উপরে তোলা হয় তখন ঐ বস্তুর মধ্যে যে শক্তি সঞ্চিত হয় তাকে অভিকর্ষজ বিভব শক্তি বলে।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11765,
+              0.57967,
+              0.89349,
+              0.6952
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক বাইরের থেকে প্রযুক্তবল F স্প্রিং বলের সমান ও বিপরীত হবে।এই বলের বিরুদ্ধে কৃত কাজই স্প্রিং-এর বিভব শক্তি।",
+            "pdf_page": 144,
+            "bbox_normalized": [
+              0.11765,
+              0.29369,
+              0.5449,
+              0.39207
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পারস্পরিক অবস্থান পরিবর্তনের কারণে যে শক্তি অর্জন করে তাকে ঐ বস্তুর বিভব শক্তি বা স্থিতি শক্তি বলে।",
+            "pdf_page": 145,
+            "bbox_normalized": [
+              0.15441,
+              0.16048,
+              0.84067,
+              0.17689
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "U-এর শূন্যস্তর স্পষ্ট করো।",
+        "বিভবশক্তি (Potential Energy): Ep = mgh; Espring = ½kx² [J]"
+      ],
+      "memory_cue": "U-এর শূন্যস্তর স্পষ্ট করো।\nবিভবশক্তি (Potential Energy): Ep = mgh; Espring = ½kx² [J]",
+      "formula_ids": [
+        "potential"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Potential Energy",
+      "overview_en": "Stored energy due to position or configuration; gravitational Ep = mgh, elastic Ep = ½kx².",
+      "key_elements": [
+        {
+          "label_bn": "বিভবশক্তি",
+          "label_en": "Potential Energy",
+          "value": "Ep = mgh; Espring = ½kx²",
+          "unit": "J"
+        }
+      ]
+    },
+    {
+      "number": "4.5",
+      "title": "সংরক্ষণশীল বল ও অসংরক্ষণশীল বল",
+      "printed_page": 137,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 146,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12582,
+        0.10051,
+        0.24665,
+        0.12323
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_4_5",
+      "pdf_page_end": 149,
+      "overview": "সংরক্ষণশীল বলের কাজ শুধু শুরু-শেষ বিন্যাসে নির্ভর করে।",
+      "description_blocks": [
+        {
+          "text": "বদ্ধ পথে তার মোট কাজ শূন্য এবং বিভবশক্তি সংজ্ঞায়িত করা যায়। ঘর্ষণের মতো অসংরক্ষণশীল বলের কাজ পথনির্ভর হতে পারে।",
+          "pdf_page": 146,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "সংরক্ষণশীল বল ও অসংরক্ষণশীল বল",
+          "term_en": "Conservative Force",
+          "definition_bn": "যে বল দ্বারা কৃত কাজ কেবল প্রান্তবিন্দুর ওপর নির্ভর করে, পথের ওপর নয়, তাকে সংরক্ষণশীল বল বলে।",
+          "definition_en": "A force whose work depends only on initial and final positions, not the path taken."
+        }
+      ],
+      "principles": [
+        {
+          "text": "বদ্ধ পথে W=০—সংরক্ষণশীল বলের বৈশিষ্ট্য।",
+          "pdf_page": 146,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " সংরক্ষণশীল বল ও অসংরক্ষণশীল বল ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 146
+        },
+        {
+          "text": " অভিকর্ষ বল একটি সংরক্ষণশীল বল ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 146
+        },
+        {
+          "text": " ঘর্ষণ বল একটি অসংরক্ষণশীল বল ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 146
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_5_recall01",
+          "question": "মহাকর্ষ কোন ধরনের বল?",
+          "answer": "সংরক্ষণশীল।",
+          "source_pdf_page": 146,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0146.webp",
+      "source_pdf_pages": [
+        146,
+        147
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_4_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            146,
+            147
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0147_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0147_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0147_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0149_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো বস্তু বা কণার উপর যে বল দ্বারা কৃত মোট কাজের পরিমাণ শূন্য হয় না তাকে অসংরক্ষণশীল বল বলা হয়।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.16176,
+              0.6024,
+              0.88804,
+              0.65732
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বস্তু বা কণার উপর যে বল দ্বারা কৃত মোট কাজের পরিমাণ শূন্য হয় তাকে সংরক্ষণশীল বল বলা হয়।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.16176,
+              0.39533,
+              0.89365,
+              0.56073
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অভিকর্ষজ বল, বৈদ্যুতিক বল, চৌম্বক বল, আদর্শ স্প্রিং-এর বিকৃতি প্রতিরোধী বল প্রভৃতি সংরক্ষণশীল বলের উদাহরণ।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.16176,
+              0.39533,
+              0.89365,
+              0.56073
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা যদি একটি বস্তুকে অভিকর্ষ বলের বিরুদ্ধে খাড়া উপরের দিকে নিক্ষেপ করি এটি উপরে উঠবে, নির্দিষ্ট উচ্চতায় গিয়ে এর গতি থেমে যাবে এবং বস্তুটি খাড়া নিচে নেমে আমাদের হাতে ফিরে আসবে।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.16176,
+              0.39533,
+              0.89365,
+              0.56073
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবং অসংরক্ষণশীল বলের ক্রিয়া অভিমুখ বস্তুর গতি অভিমুখের উপর নির্ভরশীল।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.67311,
+              0.88781,
+              0.70871
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংরক্ষণশীল বলের বৈশিষ্ট্য হলো কোনো বস্তুকে এক বিন্দু থেকে অপর কোনো বিন্দুতে নিয়ে যেতে ঐ বল কর্তৃক কৃত কাজ শুধু বিন্দুদ্বয়ের অবস্থানের উপর নির্ভর করে- পথের অবস্থানের উপর নির্ভর করে না।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.26528,
+              0.88794,
+              0.30188
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো বস্তু বা কণার উপর যে বল দ্বারা কৃত মোট কাজের পরিমাণ শূন্য হয় না তাকে অসংরক্ষণশীল বল বলা হয়।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.16176,
+              0.6024,
+              0.88804,
+              0.65732
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বস্তু বা কণার উপর যে বল দ্বারা কৃত মোট কাজের পরিমাণ শূন্য হয় তাকে সংরক্ষণশীল বল বলা হয়।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.16176,
+              0.39533,
+              0.89365,
+              0.56073
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অভিকর্ষজ বল, বৈদ্যুতিক বল, চৌম্বক বল, আদর্শ স্প্রিং-এর বিকৃতি প্রতিরোধী বল প্রভৃতি সংরক্ষণশীল বলের উদাহরণ।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.16176,
+              0.39533,
+              0.89365,
+              0.56073
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা যদি একটি বস্তুকে অভিকর্ষ বলের বিরুদ্ধে খাড়া উপরের দিকে নিক্ষেপ করি এটি উপরে উঠবে, নির্দিষ্ট উচ্চতায় গিয়ে এর গতি থেমে যাবে এবং বস্তুটি খাড়া নিচে নেমে আমাদের হাতে ফিরে আসবে।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.16176,
+              0.39533,
+              0.89365,
+              0.56073
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অভিকর্ষজ বল, বৈদ্যুতিক বল, চৌম্বক বল, আদর্শ স্প্রিং-এর বিকৃতি প্রতিরোধী বল প্রভৃতি সংরক্ষণশীল বলের উদাহরণ।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.16176,
+              0.39533,
+              0.89365,
+              0.56073
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা যদি একটি বস্তুকে অভিকর্ষ বলের বিরুদ্ধে খাড়া উপরের দিকে নিক্ষেপ করি এটি উপরে উঠবে, নির্দিষ্ট উচ্চতায় গিয়ে এর গতি থেমে যাবে এবং বস্তুটি খাড়া নিচে নেমে আমাদের হাতে ফিরে আসবে।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.16176,
+              0.39533,
+              0.89365,
+              0.56073
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবং অসংরক্ষণশীল বলের ক্রিয়া অভিমুখ বস্তুর গতি অভিমুখের উপর নির্ভরশীল।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.67311,
+              0.88781,
+              0.70871
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংরক্ষণশীল বলের বৈশিষ্ট্য হলো কোনো বস্তুকে এক বিন্দু থেকে অপর কোনো বিন্দুতে নিয়ে যেতে ঐ বল কর্তৃক কৃত কাজ শুধু বিন্দুদ্বয়ের অবস্থানের উপর নির্ভর করে- পথের অবস্থানের উপর নির্ভর করে না।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.26528,
+              0.88794,
+              0.30188
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "কোনো বস্তু বা কণার উপর যে বল দ্বারা কৃত মোট কাজের পরিমাণ শূন্য হয় না তাকে অসংরক্ষণশীল বল বলা হয়।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.16176,
+              0.6024,
+              0.88804,
+              0.65732
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বস্তু বা কণার উপর যে বল দ্বারা কৃত মোট কাজের পরিমাণ শূন্য হয় তাকে সংরক্ষণশীল বল বলা হয়।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.16176,
+              0.39533,
+              0.89365,
+              0.56073
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অভিকর্ষজ বল, বৈদ্যুতিক বল, চৌম্বক বল, আদর্শ স্প্রিং-এর বিকৃতি প্রতিরোধী বল প্রভৃতি সংরক্ষণশীল বলের উদাহরণ।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.16176,
+              0.39533,
+              0.89365,
+              0.56073
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবং অসংরক্ষণশীল বলের ক্রিয়া অভিমুখ বস্তুর গতি অভিমুখের উপর নির্ভরশীল।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.67311,
+              0.88781,
+              0.70871
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংরক্ষণশীল বলের বৈশিষ্ট্য হলো কোনো বস্তুকে এক বিন্দু থেকে অপর কোনো বিন্দুতে নিয়ে যেতে ঐ বল কর্তৃক কৃত কাজ শুধু বিন্দুদ্বয়ের অবস্থানের উপর নির্ভর করে- পথের অবস্থানের উপর নির্ভর করে না।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.26528,
+              0.88794,
+              0.30188
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "বদ্ধ পথে W=০—সংরক্ষণশীল বলের বৈশিষ্ট্য।",
+        "শর্ত (Closed Loop): ∮ F·dr = 0 (conservative) [e.g. Gravity, Spring]"
+      ],
+      "memory_cue": "বদ্ধ পথে W=০—সংরক্ষণশীল বলের বৈশিষ্ট্য।\nশর্ত (Closed Loop): ∮ F·dr = 0 (conservative) [e.g. Gravity, Spring]",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Conservative & Non-Conservative Forces",
+      "overview_en": "Work by a conservative force is path-independent (zero in a closed loop); friction is non-conservative.",
+      "key_elements": [
+        {
+          "label_bn": "শর্ত",
+          "label_en": "Closed Loop",
+          "value": "∮ F·dr = 0 (conservative)",
+          "unit": "e.g. Gravity, Spring"
+        }
+      ]
+    },
+    {
+      "number": "4.6",
+      "title": "শক্তির সংরক্ষণ সূত্র",
+      "printed_page": 140,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 149,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12582,
+        0.10303,
+        0.24583,
+        0.12576
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_4_6",
+      "pdf_page_end": 153,
+      "overview": "বিচ্ছিন্ন ব্যবস্থায় মোট শক্তি সংরক্ষিত থাকে।",
+      "description_blocks": [
+        {
+          "text": "শুধু সংরক্ষণশীল বল কাজ করলে যান্ত্রিক K+U স্থির থাকে। ঘর্ষণে যান্ত্রিক অংশ কমলেও অভ্যন্তরীণ শক্তিসহ মোট হিসাব মেলে।",
+          "pdf_page": 149,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "শক্তির সংরক্ষণ সূত্র",
+          "term_en": "Energy Conservation",
+          "definition_bn": "শক্তি অবিনশ্বর; সংরক্ষণশীল বলের প্রভাবে মোট যান্ত্রিক শক্তি Ek + Ep সর্বদা ধ্রুব থাকে।",
+          "definition_en": "Total energy of an isolated system remains constant across transformations."
+        }
+      ],
+      "principles": [
+        {
+          "text": "যান্ত্রিক ও মোট শক্তি আলাদা।",
+          "pdf_page": 149,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " শক্তির সংরক্ষণ সূত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 149
+        },
+        {
+          "text": " যান্ত্রিক শক্তির সংরক্ষণ সূত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 149
+        },
+        {
+          "text": " শক্তির সংরক্ষণ সূত্র ব্যবহার করে উৎক্ষিপ্ত বস্তুর সর্বোচ্চ উচ্চতা নির্ণয় করতে পারবেন।",
+          "pdf_page": 149
+        },
+        {
+          "text": " প্রমাণ করতে পারবেন যে সরল দোলকের গতির ক্ষেত্রে শক্তি সংরক্ষণ সূত্র প্রযোজ্য।",
+          "pdf_page": 149
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_6_recall01",
+          "question": "ঘর্ষণহীন পতনে K+U কেমন?",
+          "answer": "স্থির।",
+          "source_pdf_page": 149,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0149.webp",
+      "source_pdf_pages": [
+        149,
+        150,
+        152
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_4_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            150,
+            151
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0149_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0150_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0150_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0151_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0151_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0152_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0153_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তবে অসংরক্ষণশীল বল যেমন ঘর্ষণ বলের ক্ষেত্রে এই সমীকরণ প্রযোজ্য হয় না।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.3202,
+              0.89364,
+              0.82904
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শক্তি নিয়ত এক রূপ থেকে অন্য রূপে পরিবর্তিত হচ্ছে- যেমন তাপ শক্তি থেকে আলোক শক্তি, গতি শক্তি থেকে বিদ্যুৎ শক্তি, বিভব শক্তি থেকে গতি শক্তি ইত্যাদি।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.3202,
+              0.89364,
+              0.82904
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক t1 সময়ে বস্তুটির B বিন্দু অতিক্রম করল এবং t সময়ে ভূ-পৃষ্ঠের C বিন্দুতে পতিত হলো।",
+            "pdf_page": 150,
+            "bbox_normalized": [
+              0.11765,
+              0.23308,
+              0.66585,
+              0.3101
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শক্তির সংরক্ষণশীলতার নীতি : শক্তির সৃষ্টি বা বিনাশ নেই।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.12582,
+              0.44394,
+              0.87907,
+              0.46097
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "রূপান্তরের আগে ও পরে মোট শক্তির পরিমাণ অপরিবর্তিত থাকে এবং মহাবিশ্বে মোট শক্তির পরিমাণ নির্দিষ্ট ও অপরিবর্তনীয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.12582,
+              0.46288,
+              0.87908,
+              0.52157
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অর্থাৎ গতি শক্তি (K) ও বিভব শক্তির (U) সমষ্টি অপরিবর্তিত বা ধ্রুব থাকে।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.15523,
+              0.52475,
+              0.76714,
+              0.56198
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তবে অসংরক্ষণশীল বল যেমন ঘর্ষণ বলের ক্ষেত্রে এই সমীকরণ প্রযোজ্য হয় না।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.3202,
+              0.89364,
+              0.82904
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শক্তি নিয়ত এক রূপ থেকে অন্য রূপে পরিবর্তিত হচ্ছে- যেমন তাপ শক্তি থেকে আলোক শক্তি, গতি শক্তি থেকে বিদ্যুৎ শক্তি, বিভব শক্তি থেকে গতি শক্তি ইত্যাদি।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.3202,
+              0.89364,
+              0.82904
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক t1 সময়ে বস্তুটির B বিন্দু অতিক্রম করল এবং t সময়ে ভূ-পৃষ্ঠের C বিন্দুতে পতিত হলো।",
+            "pdf_page": 150,
+            "bbox_normalized": [
+              0.11765,
+              0.23308,
+              0.66585,
+              0.3101
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শক্তির সংরক্ষণশীলতার নীতি : শক্তির সৃষ্টি বা বিনাশ নেই।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.12582,
+              0.44394,
+              0.87907,
+              0.46097
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তবে অসংরক্ষণশীল বল যেমন ঘর্ষণ বলের ক্ষেত্রে এই সমীকরণ প্রযোজ্য হয় না।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.3202,
+              0.89364,
+              0.82904
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শক্তি নিয়ত এক রূপ থেকে অন্য রূপে পরিবর্তিত হচ্ছে- যেমন তাপ শক্তি থেকে আলোক শক্তি, গতি শক্তি থেকে বিদ্যুৎ শক্তি, বিভব শক্তি থেকে গতি শক্তি ইত্যাদি।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.3202,
+              0.89364,
+              0.82904
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক t1 সময়ে বস্তুটির B বিন্দু অতিক্রম করল এবং t সময়ে ভূ-পৃষ্ঠের C বিন্দুতে পতিত হলো।",
+            "pdf_page": 150,
+            "bbox_normalized": [
+              0.11765,
+              0.23308,
+              0.66585,
+              0.3101
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "তবে অসংরক্ষণশীল বল যেমন ঘর্ষণ বলের ক্ষেত্রে এই সমীকরণ প্রযোজ্য হয় না।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.3202,
+              0.89364,
+              0.82904
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শক্তির সংরক্ষণশীলতার নীতি : শক্তির সৃষ্টি বা বিনাশ নেই।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.12582,
+              0.44394,
+              0.87907,
+              0.46097
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "যান্ত্রিক ও মোট শক্তি আলাদা।",
+        "যান্ত্রিক শক্তি (Total Energy): Ek + Ep = ½mv² + mgh = const [J]"
+      ],
+      "memory_cue": "যান্ত্রিক ও মোট শক্তি আলাদা।\nযান্ত্রিক শক্তি (Total Energy): Ek + Ep = ½mv² + mgh = const [J]",
+      "formula_ids": [
+        "kinetic",
+        "potential"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Conservation of Energy",
+      "overview_en": "Energy can neither be created nor destroyed; total mechanical energy Ek + Ep remains constant under conservative forces.",
+      "key_elements": [
+        {
+          "label_bn": "যান্ত্রিক শক্তি",
+          "label_en": "Total Energy",
+          "value": "Ek + Ep = ½mv² + mgh = const",
+          "unit": "J"
+        }
+      ]
+    },
+    {
+      "number": "4.7",
+      "title": "ক্ষমতা",
+      "printed_page": 144,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 153,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12418,
+        0.10366,
+        0.24515,
+        0.12639
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_4_7",
+      "pdf_page_end": 156,
+      "overview": "ক্ষমতা কাজ বা শক্তি স্থানান্তরের সময়হার।",
+      "description_blocks": [
+        {
+          "text": "গড় P=W/Δt; তাৎক্ষণিক P=F·v। সময়ের সঙ্গে বল বা বেগ বদলালে গড় ও তাৎক্ষণিক ক্ষমতা আলাদা হতে পারে।",
+          "pdf_page": 153,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "ক্ষমতা",
+          "term_en": "Power",
+          "definition_bn": "কাজ করার হারকে ক্ষমতা বলে; একক সেকেন্ডে ১ জুল কাজকে ১ ওয়াট বলে।",
+          "definition_en": "Rate at which work is done or energy is transferred."
+        }
+      ],
+      "principles": [
+        {
+          "text": "একক ওয়াট=J/s।",
+          "pdf_page": 153,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " ক্ষমতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 153
+        },
+        {
+          "text": " বল ও বেগের সাথে ক্ষমতার সম্পর্ক স্থাপন করতে পারবেন।",
+          "pdf_page": 153
+        },
+        {
+          "text": " কর্মদক্ষতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 153
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_7_recall01",
+          "question": "ধ্রুব F ও v সমান্তরালে P কী?",
+          "answer": "Fv।",
+          "source_pdf_page": 153,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0153.webp",
+      "source_pdf_pages": [
+        153,
+        154
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_4_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            156
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0153_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0154_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0154_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0155_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0155_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0156_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কজের হার সব সময় সমান না হলে, ক্যালকুলাসের নিয়মে তাৎক্ষণিক কাজ নিরুপণ করা হয়।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.11765,
+              0.47424,
+              0.87252,
+              0.49127
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিছুটা শক্তি কাজে ব্যবহৃত হয়, কিছুটা শক্তি অপ্রয়োজনীয় কাজে ব্যয় হয় বা নষ্ট হয়।",
+            "pdf_page": 154,
+            "bbox_normalized": [
+              0.11765,
+              0.22677,
+              0.88808,
+              0.47359
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন মোটর গাড়ির ইঞ্জিনে যতটা পেট্রল ব্যবহার করা হয় তার বেশির ভাগ তাপ উৎপাদন করে, কম অংশ মোটর গাড়ি চালাতে ব্যবহৃত হয়।",
+            "pdf_page": 154,
+            "bbox_normalized": [
+              0.11765,
+              0.22677,
+              0.88808,
+              0.47359
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো যন্ত্রের বা ব্যবস্থার কর্মদক্ষতা হলো ঐ ব্যবস্থায় কার্যকর বা লব্ধ শক্তি এবং প্রদত্ত বা সরবরাহকৃত শক্তির অনুপাত।",
+            "pdf_page": 154,
+            "bbox_normalized": [
+              0.11765,
+              0.22677,
+              0.88808,
+              0.47359
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো যন্ত্রের র্কদক্ষতা 80% বলতে বুঝায় যে, ঐ যন্ত্রে 100 জুল শক্তি সরবরাহ করলে যন্ত্র থেকে লব্ধ বা কার্যকর শক্তি পাওয়া যায় 80 জুল।",
+            "pdf_page": 154,
+            "bbox_normalized": [
+              0.11765,
+              0.60997,
+              0.88804,
+              0.64784
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক, কোনো যন্ত্রে E1 পরিমাণ শক্তি সরবরাহ করা হলো এবং E2 পরিমাণ শক্তি অপচয় হলো।",
+            "pdf_page": 154,
+            "bbox_normalized": [
+              0.11765,
+              0.73119,
+              0.80636,
+              0.74939
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কজের হার সব সময় সমান না হলে, ক্যালকুলাসের নিয়মে তাৎক্ষণিক কাজ নিরুপণ করা হয়।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.11765,
+              0.47424,
+              0.87252,
+              0.49127
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিছুটা শক্তি কাজে ব্যবহৃত হয়, কিছুটা শক্তি অপ্রয়োজনীয় কাজে ব্যয় হয় বা নষ্ট হয়।",
+            "pdf_page": 154,
+            "bbox_normalized": [
+              0.11765,
+              0.22677,
+              0.88808,
+              0.47359
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন মোটর গাড়ির ইঞ্জিনে যতটা পেট্রল ব্যবহার করা হয় তার বেশির ভাগ তাপ উৎপাদন করে, কম অংশ মোটর গাড়ি চালাতে ব্যবহৃত হয়।",
+            "pdf_page": 154,
+            "bbox_normalized": [
+              0.11765,
+              0.22677,
+              0.88808,
+              0.47359
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো যন্ত্রের বা ব্যবস্থার কর্মদক্ষতা হলো ঐ ব্যবস্থায় কার্যকর বা লব্ধ শক্তি এবং প্রদত্ত বা সরবরাহকৃত শক্তির অনুপাত।",
+            "pdf_page": 154,
+            "bbox_normalized": [
+              0.11765,
+              0.22677,
+              0.88808,
+              0.47359
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোনো যন্ত্রের বা ব্যবস্থার কর্মদক্ষতা হলো ঐ ব্যবস্থায় কার্যকর বা লব্ধ শক্তি এবং প্রদত্ত বা সরবরাহকৃত শক্তির অনুপাত।",
+            "pdf_page": 154,
+            "bbox_normalized": [
+              0.11765,
+              0.22677,
+              0.88808,
+              0.47359
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো যন্ত্রের র্কদক্ষতা 80% বলতে বুঝায় যে, ঐ যন্ত্রে 100 জুল শক্তি সরবরাহ করলে যন্ত্র থেকে লব্ধ বা কার্যকর শক্তি পাওয়া যায় 80 জুল।",
+            "pdf_page": 154,
+            "bbox_normalized": [
+              0.11765,
+              0.60997,
+              0.88804,
+              0.64784
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক, কোনো যন্ত্রে E1 পরিমাণ শক্তি সরবরাহ করা হলো এবং E2 পরিমাণ শক্তি অপচয় হলো।",
+            "pdf_page": 154,
+            "bbox_normalized": [
+              0.11765,
+              0.73119,
+              0.80636,
+              0.74939
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "কজের হার সব সময় সমান না হলে, ক্যালকুলাসের নিয়মে তাৎক্ষণিক কাজ নিরুপণ করা হয়।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.11765,
+              0.47424,
+              0.87252,
+              0.49127
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "একক ওয়াট=J/s।",
+        "ক্ষমতা (Power): P = W/t = Fv cos θ [W (1 hp = 746 W)]"
+      ],
+      "memory_cue": "একক ওয়াট=J/s।\nক্ষমতা (Power): P = W/t = Fv cos θ [W (1 hp = 746 W)]",
+      "formula_ids": [
+        "power"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Power & Efficiency",
+      "overview_en": "Power P = W/t = F·v is the rate of doing work; 1 hp = 746 W.",
+      "key_elements": [
+        {
+          "label_bn": "ক্ষমতা",
+          "label_en": "Power",
+          "value": "P = W/t = Fv cos θ",
+          "unit": "W (1 hp = 746 W)"
+        }
+      ]
+    },
+    {
+      "number": "4.8",
+      "title": "ব্যবহারিক-৪ : একটি স্প্রিং এর বিভব শক্তি নির্ণয়",
+      "printed_page": 147,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 156,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12582,
+        0.10303,
+        0.24738,
+        0.12576
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_4_8",
+      "pdf_page_end": 160,
+      "overview": "স্প্রিং টানলে তার স্থিতিস্থাপক বিভবশক্তি বাড়ে।",
+      "description_blocks": [
+        {
+          "text": "হুকের সীমায় F–x গ্রাফ সোজা এবং ক্ষেত্রফল ½kx²। বল ছেড়ে দেওয়ায় শক্তি অন্য রূপে যেতে পারে।",
+          "pdf_page": 156,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "ব্যবহারিক-৪ : একটি স্প্রিং এর বিভব শক্তি নির্ণয়",
+          "term_en": "Spring Potential",
+          "definition_bn": "স্প্রিং-এ বল প্রয়োগে প্রসারণ x মেপে স্প্রিং ধ্রুবক k ও বিভবশক্তি ½kx² নির্ণয়।",
+          "definition_en": "Measuring spring constant and elastic potential energy experimentally."
+        }
+      ],
+      "principles": [
+        {
+          "text": "হুকের সীমা ও শূন্য প্রসারণ থেকে মাপ।",
+          "pdf_page": 156,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " একটি স্প্রিং এর বিভব শক্তি নির্ণয় করতে পারবেন।",
+          "pdf_page": 156
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_8_recall01",
+          "question": "প্রসারণ দ্বিগুণ করলে শক্তি কত গুণ?",
+          "answer": "চার গুণ।",
+          "source_pdf_page": 156,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0156.webp",
+      "source_pdf_pages": [
+        156,
+        157,
+        159,
+        160
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_4_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            156,
+            157
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0156_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0157_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0158_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0159_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "স্প্রিং বলের বিরুদ্ধে এই কৃত কাজের পরিমাণই হবে স্প্রিংটির বিভব শক্তি।",
+            "pdf_page": 156,
+            "bbox_normalized": [
+              0.11765,
+              0.2577,
+              0.88807,
+              0.35427
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্প্রিংটি প্রসারিত হওয়ার ফলে এর স্প্রিং বলের বিরুদ্ধে অভিকর্ষীয় বল দ্বারা কাজ সম্পাদিত হবে।",
+            "pdf_page": 156,
+            "bbox_normalized": [
+              0.11765,
+              0.2577,
+              0.88807,
+              0.35427
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক m ভরটি ঝুলানোর ফলে স্প্রিংটি সাম্যাবস্থান থেকে x পরিমাণ প্রসারিত হলো।",
+            "pdf_page": 156,
+            "bbox_normalized": [
+              0.11765,
+              0.2577,
+              0.88807,
+              0.35427
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্প্রিং এর সম্প্রসারণকে X-অক্ষে এবং বিভব শক্তিকে Y- অক্ষে নিয়ে লেখ চিত্র অঙ্কন করলে একটি মূল বিন্দুগামী পরাবৃত্ত (parabola) পাওয়া যায় (চিত্র ৬.১৩)।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.11765,
+              0.41553,
+              0.88806,
+              0.67753
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজ শক্তি উপপাদ্যটি বিবৃত করুন এবং ধ্রুব বলের জন্য উপপাদ্যটি প্রতিপাদন করুন।",
+            "pdf_page": 159,
+            "bbox_normalized": [
+              0.13971,
+              0.8846,
+              0.72711,
+              0.90101
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দেখান যে অভিকর্ষের প্রভাবে মুক্তভাবে পড়ন্ত বস্তুর যান্ত্রিকশক্তি সংরক্ষিত হয়।",
+            "pdf_page": 160,
+            "bbox_normalized": [
+              0.13971,
+              0.09104,
+              0.69606,
+              0.17689
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "স্প্রিং বলের বিরুদ্ধে এই কৃত কাজের পরিমাণই হবে স্প্রিংটির বিভব শক্তি।",
+            "pdf_page": 156,
+            "bbox_normalized": [
+              0.11765,
+              0.2577,
+              0.88807,
+              0.35427
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্প্রিংটি প্রসারিত হওয়ার ফলে এর স্প্রিং বলের বিরুদ্ধে অভিকর্ষীয় বল দ্বারা কাজ সম্পাদিত হবে।",
+            "pdf_page": 156,
+            "bbox_normalized": [
+              0.11765,
+              0.2577,
+              0.88807,
+              0.35427
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক m ভরটি ঝুলানোর ফলে স্প্রিংটি সাম্যাবস্থান থেকে x পরিমাণ প্রসারিত হলো।",
+            "pdf_page": 156,
+            "bbox_normalized": [
+              0.11765,
+              0.2577,
+              0.88807,
+              0.35427
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্প্রিং এর সম্প্রসারণকে X-অক্ষে এবং বিভব শক্তিকে Y- অক্ষে নিয়ে লেখ চিত্র অঙ্কন করলে একটি মূল বিন্দুগামী পরাবৃত্ত (parabola) পাওয়া যায় (চিত্র ৬.১৩)।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.11765,
+              0.41553,
+              0.88806,
+              0.67753
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "স্প্রিং বলের বিরুদ্ধে এই কৃত কাজের পরিমাণই হবে স্প্রিংটির বিভব শক্তি।",
+            "pdf_page": 156,
+            "bbox_normalized": [
+              0.11765,
+              0.2577,
+              0.88807,
+              0.35427
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্প্রিংটি প্রসারিত হওয়ার ফলে এর স্প্রিং বলের বিরুদ্ধে অভিকর্ষীয় বল দ্বারা কাজ সম্পাদিত হবে।",
+            "pdf_page": 156,
+            "bbox_normalized": [
+              0.11765,
+              0.2577,
+              0.88807,
+              0.35427
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক m ভরটি ঝুলানোর ফলে স্প্রিংটি সাম্যাবস্থান থেকে x পরিমাণ প্রসারিত হলো।",
+            "pdf_page": 156,
+            "bbox_normalized": [
+              0.11765,
+              0.2577,
+              0.88807,
+              0.35427
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজ শক্তি উপপাদ্যটি বিবৃত করুন এবং ধ্রুব বলের জন্য উপপাদ্যটি প্রতিপাদন করুন।",
+            "pdf_page": 159,
+            "bbox_normalized": [
+              0.13971,
+              0.8846,
+              0.72711,
+              0.90101
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "দেখান যে অভিকর্ষের প্রভাবে মুক্তভাবে পড়ন্ত বস্তুর যান্ত্রিকশক্তি সংরক্ষিত হয়।",
+            "pdf_page": 160,
+            "bbox_normalized": [
+              0.13971,
+              0.09104,
+              0.69606,
+              0.17689
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "হুকের সীমা ও শূন্য প্রসারণ থেকে মাপ।",
+        "স্প্রিং বিভব (Spring PE): F = kx; Ep = ½kx² [k in N/m]"
+      ],
+      "memory_cue": "হুকের সীমা ও শূন্য প্রসারণ থেকে মাপ।\nস্প্রিং বিভব (Spring PE): F = kx; Ep = ½kx² [k in N/m]",
+      "formula_ids": [
+        "spring_energy"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Practical-4: Potential Energy of a Spring",
+      "overview_en": "Determines spring constant k = F/x and stored elastic potential energy Ep = ½kx².",
+      "key_elements": [
+        {
+          "label_bn": "স্প্রিং বিভব",
+          "label_en": "Spring PE",
+          "value": "F = kx; Ep = ½kx²",
+          "unit": "k in N/m"
+        }
+      ]
+    }
+  ]
+}

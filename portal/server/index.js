@@ -13,7 +13,7 @@ const port = Number(process.env.PORT || 4000);
 const djangoUrl = (process.env.DJANGO_URL || 'http://127.0.0.1:8000').replace(/\/+$/, '');
 
 app.use(cors());
-app.use(express.json({ limit: '2mb' }));
+app.use(express.json({ limit: '10mb' }));
 
 app.get('/api/portal/health', (_req, res) => {
   res.json({ status: 'ok', service: 'sutro-portal-server' });
@@ -55,6 +55,10 @@ app.use(['/api/v1', '/health'], async (req, res) => {
   } catch (err) {
     res.status(502).json({ message: `Django proxy error: ${err.message}` });
   }
+});
+
+app.use('/api', (_req, res) => {
+  res.status(404).json({ message: 'API route not found. Restart portal/server if recently updated.' });
 });
 
 const clientDist = path.resolve(__dirname, '../client/dist');

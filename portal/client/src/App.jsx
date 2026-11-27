@@ -6,11 +6,11 @@ import {
   FlaskConical,
   LayoutDashboard,
   LogOut,
-  Package,
   RefreshCw,
   Users,
 } from 'lucide-react';
 import { api, clearSession, getStoredUser, getToken, saveSession } from './api.js';
+import BooksTab from './components/BooksTab.jsx';
 import LessonModal from './components/LessonModal.jsx';
 
 const TABS = [
@@ -37,9 +37,13 @@ export default function App() {
 
   const [lessonQuery, setLessonQuery] = useState('');
   const [lessonBook, setLessonBook] = useState('');
+  const [finalJsonModal, setFinalJsonModal] = useState(null);
+  const [finalViewRaw, setFinalViewRaw] = useState(false);
+  const [finalChapterIdx, setFinalChapterIdx] = useState(0);
   const [formulaQuery, setFormulaQuery] = useState('');
   const [userQuery, setUserQuery] = useState('');
   const [editingLesson, setEditingLesson] = useState(null);
+  const [onLessonSavedCb, setOnLessonSavedCb] = useState(null);
 
   async function loadTab(activeTab = tab) {
     setLoading(true);
@@ -97,6 +101,7 @@ export default function App() {
     setLessons((prev) =>
       prev.map((l) => (l.id === id ? { ...l, title: updated.title, data: updated.data } : l)),
     );
+    if (onLessonSavedCb) onLessonSavedCb(updated);
   }
 
   async function patchUser(id, payload) {
@@ -171,69 +176,40 @@ export default function App() {
         )}
 
         {tab === 'books' && (
-          <div className="card">
-            <table>
-              <thead>
-                <tr>
-                  <th>Title</th>
-                  <th>Level</th>
-                  <th>Subject</th>
-                  <th>Chapters / Lessons</th>
-                  <th>Release Pack</th>
-                  <th>Status</th>
-                  <th>Action</th>
-                </tr>
-              </thead>
-              <tbody>
-                {books.map((b) => (
-                  <tr key={b.id}>
-                    <td>
-                      <strong>{b.title}</strong>
-                      <div className="mono" style={{ color: '#6c6b70' }}>
-                        {b.id}
-                      </div>
-                    </td>
-                    <td>
-                      <span className="badge lavender">{b.level}</span>
-                    </td>
-                    <td>
-                      {b.subject}
-                      {b.paper ? ` (Paper ${b.paper})` : ''}
-                    </td>
-                    <td>
-                      {b.chapter_count} ch · {b.lesson_count} lessons
-                    </td>
-                    <td>
-                      {b.release ? (
-                        <div>
-                          <span className="badge yellow">
-                            <Package size={11} style={{ verticalAlign: 'middle' }} />{' '}
-                            {b.release.content_version}
-                          </span>
-                          <div className="mono" style={{ color: '#6c6b70', marginTop: 4 }}>
-                            {(b.release.bytes / (1024 * 1024)).toFixed(1)} MB ·{' '}
-                            {b.release.sha256.slice(0, 12)}...
-                          </div>
-                        </div>
-                      ) : (
-                        <span className="badge muted">No ZIP</span>
-                      )}
-                    </td>
-                    <td>
-                      <span className={`badge ${b.published ? 'lime' : 'coral'}`}>
-                        {b.published ? 'Published' : 'Hidden'}
-                      </span>
-                    </td>
-                    <td>
-                      <button className="btn sm secondary" onClick={() => togglePublished(b)}>
-                        {b.published ? 'Unpublish' : 'Publish'}
-                      </button>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <BooksTab
+            books={books}
+            onBooksChange={setBooks}
+            onTogglePublished={togglePublished}
+            onOpenFinalJson={async (bookId) => {
+              try {
+                setError('');
+                setFinalJsonModal(await api(`/api/admin/books/${bookId}/final-json`));
+              } catch (err) {
+                setError(err.message);
+              }
+            }}
+            onOpenLabJson={async (chapterId) => {
+              try {
+                setError('');
+                const lab = await api(`/api/admin/chapters/${chapterId}/lab-json`);
+                setFinalViewRaw(true);
+                setFinalJsonModal({
+                  subject: { bn: `Visual Lab JSON · ${lab.chapter?.bn || chapterId}` },
+                  curriculum: `${lab.subject?.en || ''} · ${lab.rive_specs?.length || 0} Rive Specs`,
+                  total_chapters: 1,
+                  total_lessons: lab.rive_specs?.length || 0,
+                  ...lab,
+                });
+              } catch (err) {
+                setError(err.message);
+              }
+            }}
+            onEditLesson={(lesson, cb) => {
+              setOnLessonSavedCb(() => cb);
+              setEditingLesson(lesson);
+            }}
+            onError={setError}
+          />
         )}
 
         {tab === 'lessons' && (
@@ -461,6 +437,135 @@ export default function App() {
           onClose={() => setEditingLesson(null)}
           onSave={saveLesson}
         />
+      )}
+      {finalJsonModal && (
+        <div
+          className="modal-backdrop"
+          onClick={() => {
+            setFinalJsonModal(null);
+            setFinalViewRaw(false);
+            setFinalChapterIdx(0);
+          }}
+        >
+          <div className="modal" style={{ maxWidth: 920 }} onClick={(e) => e.stopPropagation()}>
+            <div className="topbar" style={{ marginBottom: 12 }}>
+              <div>
+                <h2>{finalJsonModal.subject?.bn || 'Final Enhanced JSON'}</h2>
+                <div className="mono" style={{ color: '#6c6b70', marginTop: 2 }}>
+                  {finalJsonModal.curriculum} · {finalJsonModal.total_chapters} chapters ·{' '}
+                  {finalJsonModal.total_lessons} lessons
+                </div>
+              </div>
+              <div style={{ display: 'flex', gap: 8 }}>
+                <button
+                  className="btn sm secondary"
+                  onClick={() => setFinalViewRaw((v) => !v)}
+                >
+                  {finalViewRaw ? 'Structured View' : 'Raw JSON'}
+                </button>
+                <button
+                  className="btn sm secondary"
+                  onClick={() => {
+                    setFinalJsonModal(null);
+                    setFinalViewRaw(false);
+                    setFinalChapterIdx(0);
+                  }}
+                >
+                  Close
+                </button>
+              </div>
+            </div>
+
+            {finalViewRaw ? (
+              <pre
+                className="mono"
+                style={{
+                  background: '#f6f3ec',
+                  padding: 14,
+                  borderRadius: 12,
+                  maxHeight: '65vh',
+                  overflow: 'auto',
+                  whiteSpace: 'pre-wrap',
+                }}
+              >
+                {JSON.stringify(finalJsonModal, null, 2)}
+              </pre>
+            ) : (
+              <div>
+                <div className="toolbar" style={{ marginBottom: 12 }}>
+                  <select
+                    className="select"
+                    style={{ width: '100%' }}
+                    value={finalChapterIdx}
+                    onChange={(e) => setFinalChapterIdx(Number(e.target.value))}
+                  >
+                    {(finalJsonModal.chapters || []).map((ch, idx) => (
+                      <option key={ch.chapter_id} value={idx}>
+                        Ch {ch.chapter_number}: {ch.chapter_title_bn} ({ch.chapter_title_en}) —{' '}
+                        {ch.lessons?.length || 0} lessons
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                {(() => {
+                  const ch = (finalJsonModal.chapters || [])[finalChapterIdx];
+                  if (!ch) return null;
+                  return (
+                    <div style={{ maxHeight: '58vh', overflowY: 'auto', paddingRight: 4 }}>
+                      <div className="stat-card" style={{ marginBottom: 14, background: '#f6f3ec' }}>
+                        <strong>{ch.chapter_title_bn}</strong> ({ch.chapter_title_en})
+                        <p style={{ margin: '6px 0', fontSize: 13 }}>{ch.summary_bn}</p>
+                        <p style={{ margin: '4px 0', fontSize: 12, color: '#6c6b70' }}>
+                          {ch.summary_en}
+                        </p>
+                        {ch.key_formulas?.length > 0 && (
+                          <div className="mono" style={{ marginTop: 8 }}>
+                            <strong>Key Formulas:</strong> {ch.key_formulas.join(' | ')}
+                          </div>
+                        )}
+                      </div>
+
+                      {(ch.lessons || []).map((l) => (
+                        <div
+                          key={l.lesson_id}
+                          style={{
+                            border: '1px solid #e4e1d9',
+                            borderRadius: 14,
+                            padding: 12,
+                            marginBottom: 10,
+                          }}
+                        >
+                          <div style={{ display: 'flex', justifyContent: 'space-between', gap: 8 }}>
+                            <strong>
+                              {l.number} {l.title_bn}
+                            </strong>
+                            <span className="badge lavender">{l.title_en}</span>
+                          </div>
+                          <p style={{ margin: '6px 0 4px', fontSize: 13 }}>{l.summary_bn}</p>
+                          <p style={{ margin: '0 0 6px', fontSize: 12, color: '#6c6b70' }}>
+                            {l.summary_en}
+                          </p>
+                          {l.definitions?.[0] && (
+                            <div style={{ fontSize: 12, marginBottom: 6 }}>
+                              <strong>Definition:</strong> {l.definitions[0].definition_bn}
+                            </div>
+                          )}
+                          {l.key_elements?.length > 0 && (
+                            <div className="mono" style={{ fontSize: 12, color: '#18181b' }}>
+                              <strong>Key Element:</strong> {l.key_elements[0].label_bn} ={' '}
+                              {l.key_elements[0].value} [{l.key_elements[0].unit}]
+                            </div>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  );
+                })()}
+              </div>
+            )}
+          </div>
+        </div>
       )}
     </div>
   );

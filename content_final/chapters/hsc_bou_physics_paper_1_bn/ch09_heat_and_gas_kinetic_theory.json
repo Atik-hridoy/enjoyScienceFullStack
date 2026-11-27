@@ -1,0 +1,2115 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_1_bn_ch09",
+  "number": "9",
+  "title": "তাপ ও গ্যাস",
+  "pdf_page_start": 336,
+  "pdf_page_end": 377,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Heat and Gas (Kinetic Theory)",
+  "summary_bn": "বয়েল, চার্লস ও চাপীয় সূত্র, আদর্শ গ্যাস সমীকরণ, গ্যাসের গতিতত্ত্ব ও বর্গমূল গড় বর্গবেগ (RMS), আপেক্ষিক আর্দ্রতা ও তাপ বিকিরণ।",
+  "summary_en": "Boyle's, Charles's, and pressure laws, ideal gas equation, kinetic theory & RMS speed, relative humidity, and thermal radiation.",
+  "laws": [
+    {
+      "id": "ch09_law_01",
+      "name_en": "Ideal Gas & Kinetic Theory",
+      "name_bn": "আদর্শ গ্যাস ও গতিতত্ত্ব সমীকরণ",
+      "statement_en": "PV = nRT relates pressure, volume, and temperature; pressure arises from molecular collisions.",
+      "statement_bn": "আদর্শ গ্যাসের অবস্থা সমীকরণ PV = nRT এবং গতিতত্ত্ব অনুসারে P = ⅓ρc²।",
+      "formula": "PV = nRT; P = ⅓ρc²; c_rms = √(3RT/M)"
+    },
+    {
+      "id": "ch09_law_02",
+      "name_en": "Stefan-Boltzmann Radiation Law",
+      "name_bn": "স্টিফান-বোলৎসমান বিকিরণ সূত্র",
+      "statement_en": "Radiant power emitted per unit area of a blackbody is proportional to T⁴.",
+      "statement_bn": "কৃষ্ণবস্তুর একক ক্ষেত্রফল থেকে বিকিরিত তাপশক্তি পরম তাপমাত্রার চতুর্থ ঘাতের সমানুপাতিক।",
+      "formula": "E = eσT⁴ (σ = 5.67×10⁻⁸ W/m²K⁴)"
+    }
+  ],
+  "key_formulas": [
+    "PV = nRT (R = 8.314 J/mol·K)",
+    "c_rms = √(3RT/M) = √(3kT/m); Ek_avg = (3/2)kT",
+    "RH = (f/F) × 100%",
+    "E = eσT⁴"
+  ],
+  "book_id": "hsc_bou_physics_paper_1_bn",
+  "lessons": [
+    {
+      "number": "9.1",
+      "title": "গ্যাসের সূত্রাবলি",
+      "printed_page": 327,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 336,
+      "heading_line": 24,
+      "heading_bbox": [
+        0.12745,
+        0.66174,
+        0.24542,
+        0.68447
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch09",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_9_1",
+      "pdf_page_end": 342,
+      "overview": "গ্যাসের সূত্রে চাপ, আয়তন ও পরম তাপমাত্রার সম্পর্ক থাকে।",
+      "description_blocks": [
+        {
+          "text": "নির্দিষ্ট ভরে Boyle-এ T, Charles-এ p এবং pressure law-এ V স্থির থাকে। কেলভিন ব্যবহার আবশ্যক।",
+          "pdf_page": 336,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "গ্যাসের সূত্রাবলি",
+          "term_en": "Gas Laws",
+          "definition_bn": "স্থির তাপমাত্রায় P ∝ 1/V (বয়েল), স্থির চাপে V ∝ T (চার্লস) এবং স্থির আয়তনে P ∝ T।",
+          "definition_en": "Boyle's, Charles's, and Gay-Lussac's laws relating P, V, and Kelvin T."
+        }
+      ],
+      "principles": [
+        {
+          "text": "কোনটি স্থির তা সূত্রের অংশ।",
+          "pdf_page": 336,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " গ্যাসের সূত্রাবলি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 336
+        },
+        {
+          "text": " পরম শূন্য তাপমাত্রা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 336
+        },
+        {
+          "text": " প্রমাণ তাপমাত্রা ও চাপ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 336
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_1_recall01",
+          "question": "স্থির T-তে V অর্ধেক হলে p কী হয়?",
+          "answer": "দ্বিগুণ, আদর্শ গ্যাসে।",
+          "source_pdf_page": 336,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0336.webp",
+      "source_pdf_pages": [
+        336,
+        337,
+        339,
+        340
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_9_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            339
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0337_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0337_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0338_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0338_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0338_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0339_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0339_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0340_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0340_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0341_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0342_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0342_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সূত্রটি হলো, তাপমাত্রা স্থির থাকলে কোনো নিদিষ্ট ভরের গ্যাসের আয়তন তার চাপের ব্যস্তানুপাতিক।",
+            "pdf_page": 337,
+            "bbox_normalized": [
+              0.11765,
+              0.15038,
+              0.88768,
+              0.18636
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চার্লসের সূত্র হলো স্থির চাপে নির্দিষ্ট ভরের গ্যাসের আয়তন এর পরম তাপমাত্রার সমানুপাতিক।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.13586,
+              0.88806,
+              0.24957
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রকৃতপক্ষে ঐ নিম্ন তাপমাত্রার বহু পূর্বেই সকল গ্যাস তরল অবস্থা প্রাপ্ত হয়।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.60808,
+              0.88787,
+              0.64848
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই তাপমাত্রাকে শুরু বা শূন্য ধরে প্রতি ডিগ্রি তাপমাত্রার ব্যবধানকে এক ডিগ্রি সেলসিয়াসের সমান ধরে যে তাপমাত্রার স্কেল উদ্ভাবন করা হয়েছে তাকে তাপমাত্রার পরম স্কেল বলে।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.65669,
+              0.88802,
+              0.76968
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লর্ড কেলভিন এই স্কেলের ধারণা দেন বলে একে কেলভিন স্কেলও বলা হয়।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.65669,
+              0.88802,
+              0.76968
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বয়েলের সূত্র : তাপমাত্রা স্থির থাকলে কোনো নিদিষ্ট ভরের গ্যাসের আয়তন তার চাপের ব্যস্তানুপাতিক।",
+            "pdf_page": 340,
+            "bbox_normalized": [
+              0.125,
+              0.84798,
+              0.87902,
+              0.8871
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সূত্রটি হলো, তাপমাত্রা স্থির থাকলে কোনো নিদিষ্ট ভরের গ্যাসের আয়তন তার চাপের ব্যস্তানুপাতিক।",
+            "pdf_page": 337,
+            "bbox_normalized": [
+              0.11765,
+              0.15038,
+              0.88768,
+              0.18636
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চার্লসের সূত্র হলো স্থির চাপে নির্দিষ্ট ভরের গ্যাসের আয়তন এর পরম তাপমাত্রার সমানুপাতিক।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.13586,
+              0.88806,
+              0.24957
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রকৃতপক্ষে ঐ নিম্ন তাপমাত্রার বহু পূর্বেই সকল গ্যাস তরল অবস্থা প্রাপ্ত হয়।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.60808,
+              0.88787,
+              0.64848
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই তাপমাত্রাকে শুরু বা শূন্য ধরে প্রতি ডিগ্রি তাপমাত্রার ব্যবধানকে এক ডিগ্রি সেলসিয়াসের সমান ধরে যে তাপমাত্রার স্কেল উদ্ভাবন করা হয়েছে তাকে তাপমাত্রার পরম স্কেল বলে।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.65669,
+              0.88802,
+              0.76968
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সূত্রটি হলো, তাপমাত্রা স্থির থাকলে কোনো নিদিষ্ট ভরের গ্যাসের আয়তন তার চাপের ব্যস্তানুপাতিক।",
+            "pdf_page": 337,
+            "bbox_normalized": [
+              0.11765,
+              0.15038,
+              0.88768,
+              0.18636
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চার্লসের সূত্র হলো স্থির চাপে নির্দিষ্ট ভরের গ্যাসের আয়তন এর পরম তাপমাত্রার সমানুপাতিক।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.13586,
+              0.88806,
+              0.24957
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই তাপমাত্রাকে শুরু বা শূন্য ধরে প্রতি ডিগ্রি তাপমাত্রার ব্যবধানকে এক ডিগ্রি সেলসিয়াসের সমান ধরে যে তাপমাত্রার স্কেল উদ্ভাবন করা হয়েছে তাকে তাপমাত্রার পরম স্কেল বলে।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.65669,
+              0.88802,
+              0.76968
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লর্ড কেলভিন এই স্কেলের ধারণা দেন বলে একে কেলভিন স্কেলও বলা হয়।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.65669,
+              0.88802,
+              0.76968
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "সূত্রটি হলো, তাপমাত্রা স্থির থাকলে কোনো নিদিষ্ট ভরের গ্যাসের আয়তন তার চাপের ব্যস্তানুপাতিক।",
+            "pdf_page": 337,
+            "bbox_normalized": [
+              0.11765,
+              0.15038,
+              0.88768,
+              0.18636
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চার্লসের সূত্র হলো স্থির চাপে নির্দিষ্ট ভরের গ্যাসের আয়তন এর পরম তাপমাত্রার সমানুপাতিক।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.13586,
+              0.88806,
+              0.24957
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বয়েলের সূত্র : তাপমাত্রা স্থির থাকলে কোনো নিদিষ্ট ভরের গ্যাসের আয়তন তার চাপের ব্যস্তানুপাতিক।",
+            "pdf_page": 340,
+            "bbox_normalized": [
+              0.125,
+              0.84798,
+              0.87902,
+              0.8871
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "কোনটি স্থির তা সূত্রের অংশ।",
+        "গ্যাস সূত্র (Gas Laws): P₁V₁/T₁ = P₂V₂/T₂ [T in Kelvin]"
+      ],
+      "memory_cue": "কোনটি স্থির তা সূত্রের অংশ।\nগ্যাস সূত্র (Gas Laws): P₁V₁/T₁ = P₂V₂/T₂ [T in Kelvin]",
+      "formula_ids": [
+        "ideal_gas"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Gas Laws",
+      "overview_en": "Boyle's law (PV=const at T), Charles's law (V/T=const at P), and Pressure law (P/T=const at V).",
+      "key_elements": [
+        {
+          "label_bn": "গ্যাস সূত্র",
+          "label_en": "Gas Laws",
+          "value": "P₁V₁/T₁ = P₂V₂/T₂",
+          "unit": "T in Kelvin"
+        }
+      ]
+    },
+    {
+      "number": "9.2",
+      "title": "আদর্শ গ্যাস সমীকরণ",
+      "printed_page": 333,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 342,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12745,
+        0.15985,
+        0.24646,
+        0.18258
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch09",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_9_2",
+      "pdf_page_end": 346,
+      "overview": "আদর্শ গ্যাসের সমীকরণ pV=nRT।",
+      "description_blocks": [
+        {
+          "text": "p পরম চাপ, T কেলভিন এবং n মোল। বাস্তব গ্যাস বিশেষ করে উচ্চ চাপ বা ঘনীভবনের কাছে বিচ্যুত হতে পারে।",
+          "pdf_page": 342,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "আদর্শ গ্যাস সমীকরণ",
+          "term_en": "Ideal Gas Law",
+          "definition_bn": "যে গ্যাস সকল তাপমাত্রা ও চাপে বয়েল ও চার্লসের সূত্র তথা PV = nRT মেনে চলে তাকে আদর্শ গ্যাস বলে।",
+          "definition_en": "Equation of state for an ideal gas: PV = nRT."
+        }
+      ],
+      "principles": [
+        {
+          "text": "এককের সঙ্গতি ও আদর্শ মডেলের শর্ত।",
+          "pdf_page": 342,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " আদর্শ গ্যাস সমীকরণ pV =nRT প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 342
+        },
+        {
+          "text": " তাপমাত্রা ও চাপের সাথে গ্যাসের ঘনত্বের পরিবর্তন ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 342
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_2_recall01",
+          "question": "১ mol না ১ kg—n কোনটি?",
+          "answer": "মোল সংখ্যা।",
+          "source_pdf_page": 342,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0342.webp",
+      "source_pdf_pages": [
+        342,
+        343,
+        344
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_9_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            346
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0342_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0342_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0343_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0344_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0344_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0345_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এখানে K একটি ধ্রুবক যার মান গ্যাসের ভর এবং এককের পদ্ধতির উপর নির্ভর করে।",
+            "pdf_page": 342,
+            "bbox_normalized": [
+              0.11765,
+              0.58283,
+              0.88798,
+              0.66164
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা জানি (অ্যাভোগ্যাড্রোর প্রকল্প অনুসারে) এক মোল বা এক গ্রাম অণুর ভরের সকল গ্যাসের আয়তন সমান।",
+            "pdf_page": 342,
+            "bbox_normalized": [
+              0.11765,
+              0.70846,
+              0.88798,
+              0.72487
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৯.১৩) নং সমীকরণটিকে সাধারণত গ্যাসীয় অবস্থার সমীরণ বা আদর্শ গ্যাস সমীকরণ বলা হয়।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.11765,
+              0.39659,
+              0.89376,
+              0.49444
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাস্তবে কোনো গ্যাসই আদর্শ গ্যাসের ন্যায় আচরণ করে না কেবল মাত্র নিম্ন চাপ ও উচ্চ তাপমাত্রায় গ্যাসসমূহ এই সমীকরণ মেনে চলে।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.11765,
+              0.39659,
+              0.89376,
+              0.49444
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আদর্শ গ্যাস : যে সব গ্যাস বয়েলের সূত্র এবং চার্লসের সূত্র মেনে চলে তাদের আদর্শ গ্যাস বলা হয়।",
+            "pdf_page": 344,
+            "bbox_normalized": [
+              0.125,
+              0.8322,
+              0.79247,
+              0.87069
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সার্বজনীন গ্যাস ধ্রুবক বা মোলার গ্যাস ধ্রুবক এর মান আন্তর্জাতিক এককে 8.31 JK-1mol-1।",
+            "pdf_page": 344,
+            "bbox_normalized": [
+              0.125,
+              0.8322,
+              0.79247,
+              0.87069
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এখানে K একটি ধ্রুবক যার মান গ্যাসের ভর এবং এককের পদ্ধতির উপর নির্ভর করে।",
+            "pdf_page": 342,
+            "bbox_normalized": [
+              0.11765,
+              0.58283,
+              0.88798,
+              0.66164
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা জানি (অ্যাভোগ্যাড্রোর প্রকল্প অনুসারে) এক মোল বা এক গ্রাম অণুর ভরের সকল গ্যাসের আয়তন সমান।",
+            "pdf_page": 342,
+            "bbox_normalized": [
+              0.11765,
+              0.70846,
+              0.88798,
+              0.72487
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৯.১৩) নং সমীকরণটিকে সাধারণত গ্যাসীয় অবস্থার সমীরণ বা আদর্শ গ্যাস সমীকরণ বলা হয়।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.11765,
+              0.39659,
+              0.89376,
+              0.49444
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাস্তবে কোনো গ্যাসই আদর্শ গ্যাসের ন্যায় আচরণ করে না কেবল মাত্র নিম্ন চাপ ও উচ্চ তাপমাত্রায় গ্যাসসমূহ এই সমীকরণ মেনে চলে।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.11765,
+              0.39659,
+              0.89376,
+              0.49444
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": [
+          {
+            "text": "আদর্শ গ্যাস : যে সব গ্যাস বয়েলের সূত্র এবং চার্লসের সূত্র মেনে চলে তাদের আদর্শ গ্যাস বলা হয়।",
+            "pdf_page": 344,
+            "bbox_normalized": [
+              0.125,
+              0.8322,
+              0.79247,
+              0.87069
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "এককের সঙ্গতি ও আদর্শ মডেলের শর্ত।",
+        "আদর্শ গ্যাস (Ideal Gas): PV = nRT = (m/M)RT [R = 8.314 J/mol·K]"
+      ],
+      "memory_cue": "এককের সঙ্গতি ও আদর্শ মডেলের শর্ত।\nআদর্শ গ্যাস (Ideal Gas): PV = nRT = (m/M)RT [R = 8.314 J/mol·K]",
+      "formula_ids": [
+        "ideal_gas"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Ideal Gas Equation",
+      "overview_en": "Combines the gas laws into PV = nRT, where R = 8.314 J/(mol·K).",
+      "key_elements": [
+        {
+          "label_bn": "আদর্শ গ্যাস",
+          "label_en": "Ideal Gas",
+          "value": "PV = nRT = (m/M)RT",
+          "unit": "R = 8.314 J/mol·K"
+        }
+      ]
+    },
+    {
+      "number": "9.3",
+      "title": "গ্যাসের গতি তত্ত্ব ও আদর্শ গ্যাসের চাপের রাশিমালা",
+      "printed_page": 337,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 346,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.13072,
+        0.17816,
+        0.25489,
+        0.20088
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch09",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_9_3",
+      "pdf_page_end": 353,
+      "overview": "গ্যাসের চাপ দেয়ালে কণার ভরবেগ স্থানান্তরের ফল।",
+      "description_blocks": [
+        {
+          "text": "আদর্শ মডেলে p=⅓ρ⟨v²⟩ এবং গড় স্থানান্তর গতিশক্তি T-এর সমানুপাতিক। RMS দ্রুতি গড় বেগের সমান নয়।",
+          "pdf_page": 346,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "গ্যাসের গতি তত্ত্ব ও আদর্শ গ্যাসের চাপের রাশিমালা",
+          "term_en": "RMS Speed & KE",
+          "definition_bn": "আদর্শ গ্যাসের অণুগুলোর গড় গতিশক্তি কেবল পরম তাপমাত্রা T-এর সমানুপাতিক।",
+          "definition_en": "Relates macroscopic pressure and temperature to molecular speed and kinetic energy."
+        }
+      ],
+      "principles": [
+        {
+          "text": "এলোমেলো গড়ে বেগ শূন্য হতে পারে, RMS নয়।",
+          "pdf_page": 346,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " গ্যাসের গতি তত্ত্বের মৌলিক স্বীকার্যসমূহ বর্ণনা করতে পারবেন।",
+          "pdf_page": 346
+        },
+        {
+          "text": " আদর্শ গ্যাসের চাপের রাশিমালা প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 346
+        },
+        {
+          "text": " গ্যাসের গতি তত্ত্ব ব্যবহার করে আদর্শ গ্যাসের সূত্রাবলি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 346
+        },
+        {
+          "text": "গ্যাসের ধর্মের তাত্ত্বিক ব্যাখ্যা করতে এই গতি তত্ত্ব সহায়ক",
+          "pdf_page": 346
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_3_recall01",
+          "question": "গড় বেগ শূন্য হলেও গ্যাসের চাপ আছে কেন?",
+          "answer": "কণাগুলোর পৃথক গতি ও সংঘর্ষ থাকে।",
+          "source_pdf_page": 346,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0346.webp",
+      "source_pdf_pages": [
+        346,
+        347,
+        351,
+        352
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_9_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            346,
+            347,
+            348,
+            349
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0348_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0348_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0348_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0349_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0349_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0350_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0350_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0350_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0351_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0351_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0352_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0352_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আধার বা পাত্রের তল বা দেয়ালের সাথে অণুগুলোর ধাক্কার কারণেই গ্যাসের চাপের সৃষ্টি হয়।",
+            "pdf_page": 347,
+            "bbox_normalized": [
+              0.17647,
+              0.32083,
+              0.88773,
+              0.35682
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা জানি যে সব গ্যাস গতি তত্ত্বের মৌলিক স্বীকার্যসমূহ, বয়েলের সূত্র, চার্লসের সূত্র এবং চাপের সূত্রগুলো পুরোপুরি মেনে চলে তাদের আদর্শ গ্যাস বলে।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.33788,
+              0.88799,
+              0.41237
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ্যাসের গতিতত্ত্বের মৌলিক স্বীকার্যসমূহ : • সকল গ্যাসই অতি সূক্ষ্ণ অণু দ্বারা গঠিত।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.12663,
+              0.2274,
+              0.8797,
+              0.26589
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রতিটি অণুর বেগের মান ও দিক দেয়ালের সাথে বা পরস্পরের সাথে সংঘর্ষে পরিবর্তন হয়।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.12663,
+              0.33093,
+              0.7409,
+              0.41299
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গ্যাসের অণুগুলো সব সময় বা বিভিন্ন দিকে অবিরাম এবং বিভিন্ন বেগে গতিশীল।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.12663,
+              0.26843,
+              0.87974,
+              0.32839
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গ্যাসের অণুগুলের মধ্যে কোনো পারস্পরিক আকর্ষণ বা বিকর্ষণ নাই।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.12663,
+              0.33093,
+              0.7409,
+              0.41299
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আধার বা পাত্রের তল বা দেয়ালের সাথে অণুগুলোর ধাক্কার কারণেই গ্যাসের চাপের সৃষ্টি হয়।",
+            "pdf_page": 347,
+            "bbox_normalized": [
+              0.17647,
+              0.32083,
+              0.88773,
+              0.35682
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা জানি যে সব গ্যাস গতি তত্ত্বের মৌলিক স্বীকার্যসমূহ, বয়েলের সূত্র, চার্লসের সূত্র এবং চাপের সূত্রগুলো পুরোপুরি মেনে চলে তাদের আদর্শ গ্যাস বলে।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.33788,
+              0.88799,
+              0.41237
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ্যাসের গতিতত্ত্বের মৌলিক স্বীকার্যসমূহ : • সকল গ্যাসই অতি সূক্ষ্ণ অণু দ্বারা গঠিত।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.12663,
+              0.2274,
+              0.8797,
+              0.26589
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রতিটি অণুর বেগের মান ও দিক দেয়ালের সাথে বা পরস্পরের সাথে সংঘর্ষে পরিবর্তন হয়।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.12663,
+              0.33093,
+              0.7409,
+              0.41299
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আমরা জানি যে সব গ্যাস গতি তত্ত্বের মৌলিক স্বীকার্যসমূহ, বয়েলের সূত্র, চার্লসের সূত্র এবং চাপের সূত্রগুলো পুরোপুরি মেনে চলে তাদের আদর্শ গ্যাস বলে।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.33788,
+              0.88799,
+              0.41237
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "আমরা জানি যে সব গ্যাস গতি তত্ত্বের মৌলিক স্বীকার্যসমূহ, বয়েলের সূত্র, চার্লসের সূত্র এবং চাপের সূত্রগুলো পুরোপুরি মেনে চলে তাদের আদর্শ গ্যাস বলে।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.33788,
+              0.88799,
+              0.41237
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "এলোমেলো গড়ে বেগ শূন্য হতে পারে, RMS নয়।",
+        "গতিতত্ত্ব (Kinetic Theory): P = ⅓ρc²; c_rms = √(3RT/M) [Ek = (3/2)kT]"
+      ],
+      "memory_cue": "এলোমেলো গড়ে বেগ শূন্য হতে পারে, RMS নয়।\nগতিতত্ত্ব (Kinetic Theory): P = ⅓ρc²; c_rms = √(3RT/M) [Ek = (3/2)kT]",
+      "formula_ids": [
+        "rms"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Kinetic Theory of Gases & Pressure",
+      "overview_en": "Derives gas pressure P = ⅓ρc², RMS speed c_rms = √(3RT/M), and mean KE = (3/2)kT.",
+      "key_elements": [
+        {
+          "label_bn": "গতিতত্ত্ব",
+          "label_en": "Kinetic Theory",
+          "value": "P = ⅓ρc²; c_rms = √(3RT/M)",
+          "unit": "Ek = (3/2)kT"
+        }
+      ]
+    },
+    {
+      "number": "9.4",
+      "title": "আর্দ্রতামিতি",
+      "printed_page": 344,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 353,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12582,
+        0.42942,
+        0.24565,
+        0.45215
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch09",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_9_4",
+      "pdf_page_end": 363,
+      "overview": "আর্দ্রতা বায়ুতে জলীয়বাষ্পের উপস্থিতির পরিমাপ।",
+      "description_blocks": [
+        {
+          "text": "আপেক্ষিক আর্দ্রতা একই তাপমাত্রায় প্রকৃত বাষ্পচাপকে সম্পৃক্ত বাষ্পচাপের সঙ্গে তুলনা করে। তাপমাত্রা বদলালে একই বাষ্পের পরিমাণেও অনুপাত বদলায়।",
+          "pdf_page": 353,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "আর্দ্রতামিতি",
+          "term_en": "Relative Humidity",
+          "definition_bn": "কোনো তাপমাত্রায় বায়ুতে উপস্থিত জলীয় বাষ্পচাপ ও ওই তাপমাত্রায় সম্পৃক্ত বাষ্পচাপের অনুপাতকে আপেক্ষিক আর্দ্রতা বলে।",
+          "definition_en": "Ratio of actual vapor pressure at air temperature to saturated vapor pressure at that temperature."
+        }
+      ],
+      "principles": [
+        {
+          "text": "একই T-তে saturation-এর তুলনা।",
+          "pdf_page": 353,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " আর্দ্রতামিতি সংক্রান্ত রাশিগুলো ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 353
+        },
+        {
+          "text": " সিক্ত ও শুষ্ক বালব আর্দ্রতামাপক যন্ত্রের সাহায্যে কোনো স্থানের আপেক্ষিক আর্দ্রতা পরিমাপের পদ্ধতি ব্যাখ্যা করতে",
+          "pdf_page": 353
+        },
+        {
+          "text": "পারবেন।",
+          "pdf_page": 353
+        },
+        {
+          "text": " আর্দ্রতামিতি সংক্রান্ত কয়েকটি দৈনন্দিন সাধারণ ঘটনা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 353
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_4_recall01",
+          "question": "আপেক্ষিক আর্দ্রতা ১০০% মানে কী?",
+          "answer": "ঐ তাপমাত্রায় প্রায় সম্পৃক্ত অবস্থা।",
+          "source_pdf_page": 353,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0353.webp",
+      "source_pdf_pages": [
+        353,
+        362
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_9_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            356
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0358_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0359_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0359_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0361_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0361_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তাই, পদার্থবিজ্ঞানের যে শাখায় নির্দিষ্ট আয়তনের বায়ুতে জলীয় বাষ্পের উপস্থিতির পরিমাণ নির্ণয় ও এর ফলাফল বা বৈশিষ্ট্য নিয়ে আলোচনা করা হয় তাকে আর্দ্রতামিতি বলা হয়।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.84924,
+              0.88766,
+              0.88523
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ থেকেই আবার সৃষ্টি হচ্ছে কুয়াশা, শিশির, মেঘ বৃষ্টি, পর্বত শৃঙ্গে, মেরু অঞ্চলে জমছে বরফ রাশি।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.66742,
+              0.88806,
+              0.83851
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মজার কথা হচ্ছে বায়ু মন্ডলে সব স্থানে এমন কি সব সময় একই স্থানেও জলীয় বাষ্পের পরিমাণ সমান থাকে না।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.66742,
+              0.88806,
+              0.83851
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরম আর্দ্রতা ঃ বায়ুর প্রতি একক আয়তনে উপস্থিত জলীয় বাষ্পের ভরকে ঐ স্থানের বায়ুর পরম আর্দ্রতা বলে।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.12582,
+              0.15669,
+              0.87882,
+              0.21728
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "একই তাপমাত্রায় ঐ আয়তনের বায়ুকে সম্পৃক্ত করতে যে পরিমাণ জলীয়বাষ্পের প্রয়োজন তার অনুপাতকে ঐ স্থানের বায়ুর আপেক্ষিক আর্দ্রতা বলে।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.15523,
+              0.21982,
+              0.87897,
+              0.25518
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অসম্পৃক্ত বাষ্পচাপ : কোনো মুক্ত স্থানে বাষ্প ধারণ ক্ষমতার চেয়ে কম বাষ্প থাকে তখন ঐ বাষ্পকে অসম্পৃক্ত বাষ্প এবং ঐ বাষ্পের চাপকে অসম্পৃক্ত বাষ্পচাপ বলে।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.12582,
+              0.25833,
+              0.87908,
+              0.29369
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তাই, পদার্থবিজ্ঞানের যে শাখায় নির্দিষ্ট আয়তনের বায়ুতে জলীয় বাষ্পের উপস্থিতির পরিমাণ নির্ণয় ও এর ফলাফল বা বৈশিষ্ট্য নিয়ে আলোচনা করা হয় তাকে আর্দ্রতামিতি বলা হয়।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.84924,
+              0.88766,
+              0.88523
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ থেকেই আবার সৃষ্টি হচ্ছে কুয়াশা, শিশির, মেঘ বৃষ্টি, পর্বত শৃঙ্গে, মেরু অঞ্চলে জমছে বরফ রাশি।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.66742,
+              0.88806,
+              0.83851
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মজার কথা হচ্ছে বায়ু মন্ডলে সব স্থানে এমন কি সব সময় একই স্থানেও জলীয় বাষ্পের পরিমাণ সমান থাকে না।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.66742,
+              0.88806,
+              0.83851
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরম আর্দ্রতা ঃ বায়ুর প্রতি একক আয়তনে উপস্থিত জলীয় বাষ্পের ভরকে ঐ স্থানের বায়ুর পরম আর্দ্রতা বলে।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.12582,
+              0.15669,
+              0.87882,
+              0.21728
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এ থেকেই আবার সৃষ্টি হচ্ছে কুয়াশা, শিশির, মেঘ বৃষ্টি, পর্বত শৃঙ্গে, মেরু অঞ্চলে জমছে বরফ রাশি।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.66742,
+              0.88806,
+              0.83851
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মজার কথা হচ্ছে বায়ু মন্ডলে সব স্থানে এমন কি সব সময় একই স্থানেও জলীয় বাষ্পের পরিমাণ সমান থাকে না।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.66742,
+              0.88806,
+              0.83851
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরম আর্দ্রতা ঃ বায়ুর প্রতি একক আয়তনে উপস্থিত জলীয় বাষ্পের ভরকে ঐ স্থানের বায়ুর পরম আর্দ্রতা বলে।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.12582,
+              0.15669,
+              0.87882,
+              0.21728
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "একই তাপমাত্রায় ঐ আয়তনের বায়ুকে সম্পৃক্ত করতে যে পরিমাণ জলীয়বাষ্পের প্রয়োজন তার অনুপাতকে ঐ স্থানের বায়ুর আপেক্ষিক আর্দ্রতা বলে।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.15523,
+              0.21982,
+              0.87897,
+              0.25518
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অসম্পৃক্ত বাষ্পচাপ : কোনো মুক্ত স্থানে বাষ্প ধারণ ক্ষমতার চেয়ে কম বাষ্প থাকে তখন ঐ বাষ্পকে অসম্পৃক্ত বাষ্প এবং ঐ বাষ্পের চাপকে অসম্পৃক্ত বাষ্পচাপ বলে।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.12582,
+              0.25833,
+              0.87908,
+              0.29369
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একই T-তে saturation-এর তুলনা।",
+        "আপেক্ষিক আর্দ্রতা (RH): RH = (f / F) × 100% [%]"
+      ],
+      "memory_cue": "একই T-তে saturation-এর তুলনা।\nআপেক্ষিক আর্দ্রতা (RH): RH = (f / F) × 100% [%]",
+      "formula_ids": [
+        "relative_humidity"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Hygrometry",
+      "overview_en": "Defines dew point, saturated/unsaturated vapor pressure, and relative humidity RH = (f/F)×100%.",
+      "key_elements": [
+        {
+          "label_bn": "আপেক্ষিক আর্দ্রতা",
+          "label_en": "RH",
+          "value": "RH = (f / F) × 100%",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "number": "9.5",
+      "title": "তাপ বিকিরণ",
+      "printed_page": 353,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 363,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12418,
+        0.10303,
+        0.2442,
+        0.12576
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch09",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_9_5",
+      "pdf_page_end": 368,
+      "overview": "তাপ বিকিরণ মাধ্যম ছাড়াই তড়িৎচৌম্বক তরঙ্গে শক্তি বহন করে।",
+      "description_blocks": [
+        {
+          "text": "আদর্শ কৃষ্ণবস্তু সব আপতিত বিকিরণ শোষণ করে। মোট নিঃসরণে পরম তাপমাত্রার চতুর্থ ঘাত গুরুত্বপূর্ণ।",
+          "pdf_page": 363,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "তাপ বিকিরণ",
+          "term_en": "Thermal Radiation",
+          "definition_bn": "তাপ বিকিরণ মাধ্যম ছাড়াই তড়িৎচুম্বকীয় তরঙ্গের মাধ্যমে সঞ্চালিত হয়।",
+          "definition_en": "Emission of electromagnetic energy by matter based on its absolute temperature."
+        }
+      ],
+      "principles": [
+        {
+          "text": "T কেলভিনে; emitted ও net শক্তি আলাদা।",
+          "pdf_page": 363,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " তাপ বিকিরণ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 363
+        },
+        {
+          "text": " ভীনের সূত্র ও গ্রীন হাউস ক্রিয়া ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 363
+        },
+        {
+          "text": " নিউটনের শীতলীকরণ সূত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 363
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_5_recall01",
+          "question": "আদর্শ কৃষ্ণবস্তুর মোট নিঃসরণ কোন সূত্র মানে?",
+          "answer": "স্টেফান-বোল্টজম্যানের সূত্র।",
+          "source_pdf_page": 363,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0363.webp",
+      "source_pdf_pages": [
+        363,
+        364,
+        367
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_9_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            368
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0364_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0364_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0365_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0365_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0366_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0366_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0368_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0368_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যে প্রক্রিয়ায় তাপ কোনো জড় মাধ্যম ছাড়াই অপেক্ষাকৃত উষ্ণতর স্থান থেকে শীতলতর স্থানে সঞ্চালিত হয় সেই প্রক্রিয়াকে তাপের বিকিরণ বলে।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.31199,
+              0.88806,
+              0.71982
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিকিরণ পদ্ধতিতে যে তাপ এক স্থান থেকে অন্য স্খানে সঞ্চালিত হয় তাকে বিকীর্ণ তাপ বলে।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.31199,
+              0.88806,
+              0.71982
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কৃষ্ণবস্তুর প্রধান বৈশিষ্ট্য হলো একে যখন উপযুক্ত তাপমাত্রায় উত্তপ্ত করা হবে তখন এটি থেকে পূর্ণ বিকিরণ নির্গত হবে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.30442,
+              0.88806,
+              0.39848
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কৃষ্ণকায়া : যে বস্তু তার উপর আপতিত বিকীর্ণ তাপের সবটুকু শোষণ করে তাকে আদর্শ কৃষ্ণবস্তু বলে।",
+            "pdf_page": 367,
+            "bbox_normalized": [
+              0.125,
+              0.16048,
+              0.87891,
+              0.22107
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এভাবে ভূ-মন্ডল উত্তপ্ত হওয়ার ঘটনাকে গ্রীন হাউস ক্রিয়া বলে অভিহিত করা হয়।",
+            "pdf_page": 367,
+            "bbox_normalized": [
+              0.125,
+              0.26402,
+              0.87902,
+              0.30314
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তাপ বর্জনের হার বস্তুর তাপমাত্রা এবং পারিপার্শ্বিকের তাপমাত্রার পার্থক্যের সমানুপাতিক।",
+            "pdf_page": 367,
+            "bbox_normalized": [
+              0.15441,
+              0.30505,
+              0.73528,
+              0.32146
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যে প্রক্রিয়ায় তাপ কোনো জড় মাধ্যম ছাড়াই অপেক্ষাকৃত উষ্ণতর স্থান থেকে শীতলতর স্থানে সঞ্চালিত হয় সেই প্রক্রিয়াকে তাপের বিকিরণ বলে।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.31199,
+              0.88806,
+              0.71982
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিকিরণ পদ্ধতিতে যে তাপ এক স্থান থেকে অন্য স্খানে সঞ্চালিত হয় তাকে বিকীর্ণ তাপ বলে।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.31199,
+              0.88806,
+              0.71982
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কৃষ্ণবস্তুর প্রধান বৈশিষ্ট্য হলো একে যখন উপযুক্ত তাপমাত্রায় উত্তপ্ত করা হবে তখন এটি থেকে পূর্ণ বিকিরণ নির্গত হবে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.30442,
+              0.88806,
+              0.39848
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কৃষ্ণকায়া : যে বস্তু তার উপর আপতিত বিকীর্ণ তাপের সবটুকু শোষণ করে তাকে আদর্শ কৃষ্ণবস্তু বলে।",
+            "pdf_page": 367,
+            "bbox_normalized": [
+              0.125,
+              0.16048,
+              0.87891,
+              0.22107
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যে প্রক্রিয়ায় তাপ কোনো জড় মাধ্যম ছাড়াই অপেক্ষাকৃত উষ্ণতর স্থান থেকে শীতলতর স্থানে সঞ্চালিত হয় সেই প্রক্রিয়াকে তাপের বিকিরণ বলে।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.31199,
+              0.88806,
+              0.71982
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিকিরণ পদ্ধতিতে যে তাপ এক স্থান থেকে অন্য স্খানে সঞ্চালিত হয় তাকে বিকীর্ণ তাপ বলে।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.31199,
+              0.88806,
+              0.71982
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কৃষ্ণবস্তুর প্রধান বৈশিষ্ট্য হলো একে যখন উপযুক্ত তাপমাত্রায় উত্তপ্ত করা হবে তখন এটি থেকে পূর্ণ বিকিরণ নির্গত হবে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.30442,
+              0.88806,
+              0.39848
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কৃষ্ণকায়া : যে বস্তু তার উপর আপতিত বিকীর্ণ তাপের সবটুকু শোষণ করে তাকে আদর্শ কৃষ্ণবস্তু বলে।",
+            "pdf_page": 367,
+            "bbox_normalized": [
+              0.125,
+              0.16048,
+              0.87891,
+              0.22107
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এভাবে ভূ-মন্ডল উত্তপ্ত হওয়ার ঘটনাকে গ্রীন হাউস ক্রিয়া বলে অভিহিত করা হয়।",
+            "pdf_page": 367,
+            "bbox_normalized": [
+              0.125,
+              0.26402,
+              0.87902,
+              0.30314
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "তাপ বর্জনের হার বস্তুর তাপমাত্রা এবং পারিপার্শ্বিকের তাপমাত্রার পার্থক্যের সমানুপাতিক।",
+            "pdf_page": 367,
+            "bbox_normalized": [
+              0.15441,
+              0.30505,
+              0.73528,
+              0.32146
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "T কেলভিনে; emitted ও net শক্তি আলাদা।",
+        "বিকিরণ সূত্র (Stefan-Boltzmann): E = eσT⁴ [σ = 5.67×10⁻⁸ W/m²K⁴]"
+      ],
+      "memory_cue": "T কেলভিনে; emitted ও net শক্তি আলাদা।\nবিকিরণ সূত্র (Stefan-Boltzmann): E = eσT⁴ [σ = 5.67×10⁻⁸ W/m²K⁴]",
+      "formula_ids": [
+        "stefan_boltzmann"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Thermal Radiation",
+      "overview_en": "Heat transfer without a medium via electromagnetic waves, governed by Stefan-Boltzmann law E = eσT⁴.",
+      "key_elements": [
+        {
+          "label_bn": "বিকিরণ সূত্র",
+          "label_en": "Stefan-Boltzmann",
+          "value": "E = eσT⁴",
+          "unit": "σ = 5.67×10⁻⁸ W/m²K⁴"
+        }
+      ]
+    },
+    {
+      "number": "9.6",
+      "title": "ব্যবহারিক-৯ : বয়েলের সূত্র যাচাই",
+      "printed_page": 359,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 368,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.125,
+        0.10114,
+        0.24419,
+        0.12386
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch09",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_9_6",
+      "pdf_page_end": 371,
+      "overview": "Boyle-এর সূত্র যাচাইয়ে নির্দিষ্ট গ্যাসে T প্রায় স্থির রেখে p,V মাপা হয়।",
+      "description_blocks": [
+        {
+          "text": "প্রতিটি অবস্থায় সাম্যপাঠ নিয়ে pV তুলনা করো। গেজ চাপের বদলে প্রয়োজনীয় পরম চাপ ব্যবহার করতে হয়।",
+          "pdf_page": 368,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "ব্যবহারিক-৯ : বয়েলের সূত্র যাচাই",
+          "term_en": "Boyle's Verification",
+          "definition_bn": "স্থির তাপমাত্রায় চাপ P ও আয়তন V-এর গুণফল ধ্রুব থাকা যাচাই করা।",
+          "definition_en": "Verifying inverse proportionality between gas pressure and volume at constant T."
+        }
+      ],
+      "principles": [
+        {
+          "text": "মোল স্থির ও তাপমাত্রা প্রায় স্থির।",
+          "pdf_page": 368,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " বয়েলের সূত্রটির সত্যতা যাচাই করতে পারবেন।",
+          "pdf_page": 368
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_6_recall01",
+          "question": "p বনাম ১/V গ্রাফ আদর্শভাবে কেমন?",
+          "answer": "সোজা রেখা।",
+          "source_pdf_page": 368,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0368.webp",
+      "source_pdf_pages": [
+        368
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_9_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            368,
+            369
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0368_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0368_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0369_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0371_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তত্ত্ব (Theory): বয়েলের সূত্রটি হলো তাপমাত্রা স্থির থাকলে কোনো নির্দিষ্ট ভরের গ্যাসের আয়তন তার চাপের ব্যস্তানুপাতিক।",
+            "pdf_page": 368,
+            "bbox_normalized": [
+              0.20261,
+              0.23308,
+              0.88885,
+              0.28801
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ৯. ৬ বয়েলের যন্ত্র ১. পরীক্ষার শুরুতে ব্যারোমিটার থেকে বায়ুমন্ডলের চাপ দেখে নিন এবং রেকর্ড করুন।",
+            "pdf_page": 368,
+            "bbox_normalized": [
+              0.14706,
+              0.79432,
+              0.88776,
+              0.85026
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরীক্ষণে সরাসরি গ্যাসের আয়তন ও চাপ পরিমাপের যন্ত্রপাতির সুবিধা না থাকায় আমরা একটি সুষম নলের মধ্যে আবদ্ধ গ্যাস (বায়ু) নিয়ে যে সব রাশির আয়তন ও চাপের সমানুপাতিক তা মাপতে পারি।",
+            "pdf_page": 368,
+            "bbox_normalized": [
+              0.11765,
+              0.35366,
+              0.88806,
+              0.44899
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যন্ত্রের বর্ণনা : একটি একমুখ বদ্ধ এবং অন্য মুখ খোলা সুষম ব্যাসের একটি U আকৃতি কাচ নল।",
+            "pdf_page": 368,
+            "bbox_normalized": [
+              0.11765,
+              0.65543,
+              0.56696,
+              0.80821
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি কাঠের ফ্রেমের উপর উলম্বভাবে দাঁড় করানো নলের মুক্ত প্রান্ত থেকে বদ্ধ প্রান্তটি অপেক্ষাকৃত নিচু।",
+            "pdf_page": 368,
+            "bbox_normalized": [
+              0.11765,
+              0.65543,
+              0.56696,
+              0.80821
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মুক্ত প্রান্ত দিয়ে পারদ ঢেলে দিলে নলের বদ্ধ প্রান্তে নির্দিষ্ট পরিমাণ (ভরের) বায়ু আবদ্ধ হয়ে যায়।",
+            "pdf_page": 368,
+            "bbox_normalized": [
+              0.11765,
+              0.65543,
+              0.56696,
+              0.80821
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তত্ত্ব (Theory): বয়েলের সূত্রটি হলো তাপমাত্রা স্থির থাকলে কোনো নির্দিষ্ট ভরের গ্যাসের আয়তন তার চাপের ব্যস্তানুপাতিক।",
+            "pdf_page": 368,
+            "bbox_normalized": [
+              0.20261,
+              0.23308,
+              0.88885,
+              0.28801
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ৯. ৬ বয়েলের যন্ত্র ১. পরীক্ষার শুরুতে ব্যারোমিটার থেকে বায়ুমন্ডলের চাপ দেখে নিন এবং রেকর্ড করুন।",
+            "pdf_page": 368,
+            "bbox_normalized": [
+              0.14706,
+              0.79432,
+              0.88776,
+              0.85026
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরীক্ষণে সরাসরি গ্যাসের আয়তন ও চাপ পরিমাপের যন্ত্রপাতির সুবিধা না থাকায় আমরা একটি সুষম নলের মধ্যে আবদ্ধ গ্যাস (বায়ু) নিয়ে যে সব রাশির আয়তন ও চাপের সমানুপাতিক তা মাপতে পারি।",
+            "pdf_page": 368,
+            "bbox_normalized": [
+              0.11765,
+              0.35366,
+              0.88806,
+              0.44899
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যন্ত্রের বর্ণনা : একটি একমুখ বদ্ধ এবং অন্য মুখ খোলা সুষম ব্যাসের একটি U আকৃতি কাচ নল।",
+            "pdf_page": 368,
+            "bbox_normalized": [
+              0.11765,
+              0.65543,
+              0.56696,
+              0.80821
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তত্ত্ব (Theory): বয়েলের সূত্রটি হলো তাপমাত্রা স্থির থাকলে কোনো নির্দিষ্ট ভরের গ্যাসের আয়তন তার চাপের ব্যস্তানুপাতিক।",
+            "pdf_page": 368,
+            "bbox_normalized": [
+              0.20261,
+              0.23308,
+              0.88885,
+              0.28801
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "তত্ত্ব (Theory): বয়েলের সূত্রটি হলো তাপমাত্রা স্থির থাকলে কোনো নির্দিষ্ট ভরের গ্যাসের আয়তন তার চাপের ব্যস্তানুপাতিক।",
+            "pdf_page": 368,
+            "bbox_normalized": [
+              0.20261,
+              0.23308,
+              0.88885,
+              0.28801
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরীক্ষণে সরাসরি গ্যাসের আয়তন ও চাপ পরিমাপের যন্ত্রপাতির সুবিধা না থাকায় আমরা একটি সুষম নলের মধ্যে আবদ্ধ গ্যাস (বায়ু) নিয়ে যে সব রাশির আয়তন ও চাপের সমানুপাতিক তা মাপতে পারি।",
+            "pdf_page": 368,
+            "bbox_normalized": [
+              0.11765,
+              0.35366,
+              0.88806,
+              0.44899
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "মোল স্থির ও তাপমাত্রা প্রায় স্থির।",
+        "বয়েল যাচাই (Boyle's Law): P × V = constant [T = constant]"
+      ],
+      "memory_cue": "মোল স্থির ও তাপমাত্রা প্রায় স্থির।\nবয়েল যাচাই (Boyle's Law): P × V = constant [T = constant]",
+      "formula_ids": [
+        "ideal_gas"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Practical-9: Verification of Boyle's Law",
+      "overview_en": "Plots P vs 1/V at constant temperature to confirm PV = constant.",
+      "key_elements": [
+        {
+          "label_bn": "বয়েল যাচাই",
+          "label_en": "Boyle's Law",
+          "value": "P × V = constant",
+          "unit": "T = constant"
+        }
+      ]
+    },
+    {
+      "number": "9.7",
+      "title": "ব্যবহারিক-১০ : নিউটনের শীতলীকরণ সূত্রের সাহায্যে তরলের আপেক্ষিক তাপ নির্ণয়",
+      "printed_page": 361,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 371,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.13072,
+        0.10177,
+        0.25489,
+        0.12449
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch09",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_9_7",
+      "pdf_page_end": 377,
+      "overview": "শীতলীকরণের হার থেকে পরিচিত ও অজানা তরলের তাপধারণ তুলনা করা যায়।",
+      "description_blocks": [
+        {
+          "text": "একই তাপমাত্রায়, একই পাত্র ও পরিবেশে তাপহ্রাসের হার তুলনীয় ধরে হিসাব হয়। পাত্রের তাপধারণ ও পরিবেশের স্থিরতা বিবেচ্য।",
+          "pdf_page": 371,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "ব্যবহারিক-১০ : নিউটনের শীতলীকরণ সূত্রের সাহায্যে তরলের আপেক্ষিক তাপ নির্ণয়",
+          "term_en": "Newton's Cooling",
+          "definition_bn": "নিউটনের শীতলীকরণ সূত্র অনুযায়ী শীতল হওয়ার হার বস্তু ও পারিপার্শ্বিকের তাপমাত্রার পার্থক্যের সমানুপাতিক।",
+          "definition_en": "Cooling rate is proportional to excess temperature above surroundings."
+        }
+      ],
+      "principles": [
+        {
+          "text": "একই তাপমাত্রার হার তুলনা করো।",
+          "pdf_page": 371,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " নিউটনের শীতলীকরণ সূত্র প্রয়োগ করে একটি তরল পদার্থের আপেক্ষিক তাপ নির্ণয় করতে পারবেন।",
+          "pdf_page": 371
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_7_recall01",
+          "question": "নিউটনের শীতলীকরণ সূত্র কোন পার্থক্যে ভালো সন্নিকর্ষ?",
+          "answer": "ছোট তাপমাত্রা পার্থক্য ও নিয়ন্ত্রিত পরিবেশে।",
+          "source_pdf_page": 371,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0371.webp",
+      "source_pdf_pages": [
+        371,
+        373,
+        375,
+        377
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_9_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            373
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0371_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0372_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0373_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0374_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "িনউটনের শীতলীকরণ সূত্রটি হলো, কোনো বস্তুর তাপ বর্জনের হার বস্তু এবং তার পারিপার্শ্বিকের তাপমাত্রার পার্থক্যের সমানুপাতিক।",
+            "pdf_page": 371,
+            "bbox_normalized": [
+              0.11765,
+              0.31326,
+              0.89214,
+              0.36818
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পারিপার্শ্বিক বলতে উত্তপ্ত তরলের তাপমাত্রা, যে পাত্রে রাখা হয় তরল পদার্থ তার তাপমাত্রা, উপাদান, তরলের তাপ বর্জনের ক্ষেত্রফল, অর্থাৎ তরল পূর্ণ পাত্রের দেয়াল এবং তরলের উপরের মুক্ত তলের ক্ষেত্রফলকে বুঝায়।",
+            "pdf_page": 371,
+            "bbox_normalized": [
+              0.11765,
+              0.38144,
+              0.88806,
+              0.5178
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শীতলীকরণের শর্তাবলী একই থাকায় তরল এবং পানির তাপ বর্জনের হার সমান হবে।",
+            "pdf_page": 371,
+            "bbox_normalized": [
+              0.11765,
+              0.69962,
+              0.71404,
+              0.71604
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি ছক কাগজে সুবিধা মতো একক নিয়ে X-অক্ষে সময় এবং Y-অক্ষে তাপমাত্রা বসিয়ে পানি ও তরলের জন্য দুটি লেখ অঙ্কন করুন।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.125,
+              0.25076,
+              0.48026,
+              0.47414
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু আলো এবং তাপ তাড়িতচৌম্বক তরঙ্গ বলে পৃথিবীতে আসতে কোনো সমস্যা হয় না।",
+            "pdf_page": 375,
+            "bbox_normalized": [
+              0.12745,
+              0.30631,
+              0.87417,
+              0.38207
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো স্থানের আপেক্ষিক আর্দ্রতা কী কী কারণের ওপর নির্ভরশীল।",
+            "pdf_page": 377,
+            "bbox_normalized": [
+              0.14706,
+              0.0923,
+              0.69361,
+              0.21919
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "িনউটনের শীতলীকরণ সূত্রটি হলো, কোনো বস্তুর তাপ বর্জনের হার বস্তু এবং তার পারিপার্শ্বিকের তাপমাত্রার পার্থক্যের সমানুপাতিক।",
+            "pdf_page": 371,
+            "bbox_normalized": [
+              0.11765,
+              0.31326,
+              0.89214,
+              0.36818
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পারিপার্শ্বিক বলতে উত্তপ্ত তরলের তাপমাত্রা, যে পাত্রে রাখা হয় তরল পদার্থ তার তাপমাত্রা, উপাদান, তরলের তাপ বর্জনের ক্ষেত্রফল, অর্থাৎ তরল পূর্ণ পাত্রের দেয়াল এবং তরলের উপরের মুক্ত তলের ক্ষেত্রফলকে বুঝায়।",
+            "pdf_page": 371,
+            "bbox_normalized": [
+              0.11765,
+              0.38144,
+              0.88806,
+              0.5178
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শীতলীকরণের শর্তাবলী একই থাকায় তরল এবং পানির তাপ বর্জনের হার সমান হবে।",
+            "pdf_page": 371,
+            "bbox_normalized": [
+              0.11765,
+              0.69962,
+              0.71404,
+              0.71604
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি ছক কাগজে সুবিধা মতো একক নিয়ে X-অক্ষে সময় এবং Y-অক্ষে তাপমাত্রা বসিয়ে পানি ও তরলের জন্য দুটি লেখ অঙ্কন করুন।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.125,
+              0.25076,
+              0.48026,
+              0.47414
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "িনউটনের শীতলীকরণ সূত্রটি হলো, কোনো বস্তুর তাপ বর্জনের হার বস্তু এবং তার পারিপার্শ্বিকের তাপমাত্রার পার্থক্যের সমানুপাতিক।",
+            "pdf_page": 371,
+            "bbox_normalized": [
+              0.11765,
+              0.31326,
+              0.89214,
+              0.36818
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পারিপার্শ্বিক বলতে উত্তপ্ত তরলের তাপমাত্রা, যে পাত্রে রাখা হয় তরল পদার্থ তার তাপমাত্রা, উপাদান, তরলের তাপ বর্জনের ক্ষেত্রফল, অর্থাৎ তরল পূর্ণ পাত্রের দেয়াল এবং তরলের উপরের মুক্ত তলের ক্ষেত্রফলকে বুঝায়।",
+            "pdf_page": 371,
+            "bbox_normalized": [
+              0.11765,
+              0.38144,
+              0.88806,
+              0.5178
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু আলো এবং তাপ তাড়িতচৌম্বক তরঙ্গ বলে পৃথিবীতে আসতে কোনো সমস্যা হয় না।",
+            "pdf_page": 375,
+            "bbox_normalized": [
+              0.12745,
+              0.30631,
+              0.87417,
+              0.38207
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "িনউটনের শীতলীকরণ সূত্রটি হলো, কোনো বস্তুর তাপ বর্জনের হার বস্তু এবং তার পারিপার্শ্বিকের তাপমাত্রার পার্থক্যের সমানুপাতিক।",
+            "pdf_page": 371,
+            "bbox_normalized": [
+              0.11765,
+              0.31326,
+              0.89214,
+              0.36818
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "একই তাপমাত্রার হার তুলনা করো।",
+        "শীতলীকরণ (Cooling Law): dQ/dt ∝ (T - T₀) [S in J/(kg·K)]"
+      ],
+      "memory_cue": "একই তাপমাত্রার হার তুলনা করো।\nশীতলীকরণ (Cooling Law): dQ/dt ∝ (T - T₀) [S in J/(kg·K)]",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Practical-10: Specific Heat by Newton's Law of Cooling",
+      "overview_en": "Compares cooling times of equal volumes of water and liquid to find specific heat S.",
+      "key_elements": [
+        {
+          "label_bn": "শীতলীকরণ",
+          "label_en": "Cooling Law",
+          "value": "dQ/dt ∝ (T - T₀)",
+          "unit": "S in J/(kg·K)"
+        }
+      ]
+    }
+  ]
+}

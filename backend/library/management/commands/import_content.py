@@ -3,6 +3,7 @@ from pathlib import Path
 from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
+from django.utils import timezone
 from library.models import Book, Chapter, Lesson, Formula, Supplement, Release
 
 
@@ -128,6 +129,25 @@ class Command(BaseCommand):
                 )
             for s in json.loads((root / "supplements.json").read_text()):
                 Supplement.objects.update_or_create(id=s["id"], defaults={"data": s})
+            final_dir = settings.BASE_DIR.parent / "content_final"
+            if final_dir.is_dir():
+                for fp in sorted(final_dir.glob("*.json")):
+                    fd = json.loads(fp.read_text(encoding="utf-8"))
+                    bid = fd.get("book_id")
+                    b = Book.objects.filter(pk=bid).first() if bid else None
+                    if b:
+                        dest = settings.MEDIA_ROOT / "final_content" / fp.name
+                        dest.parent.mkdir(parents=True, exist_ok=True)
+                        if fp.resolve() != dest.resolve():
+                            shutil.copyfile(fp, dest)
+                        b.data["final_enhanced"] = {
+                            "file": f"final_content/{fp.name}",
+                            "chapters": fd.get("total_chapters", len(fd.get("chapters", []))),
+                            "lessons": fd.get("total_lessons", 0),
+                            "bytes": dest.stat().st_size,
+                            "uploaded_at": timezone.now().isoformat(),
+                        }
+                        b.save(update_fields=["data"])
         self.stdout.write(
             self.style.SUCCESS(
                 f"Imported {len(documents)} books and {count} lessons; {Release.objects.count()} downloadable releases."

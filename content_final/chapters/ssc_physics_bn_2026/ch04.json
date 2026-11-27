@@ -1,0 +1,2056 @@
+{
+  "chapter_id": "ssc_physics_bn_2026_ch04",
+  "number": "4",
+  "title": "কাজ, ক্ষমতা ও শক্তি",
+  "pdf_page_start": 103,
+  "pdf_page_end": 131,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_physics_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_4_1",
+      "chapter_id": "ssc_physics_bn_2026_ch04",
+      "number": "4.1",
+      "title": "কাজ",
+      "pdf_page_start": 105,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10552,
+        0.13158,
+        0.30621,
+        0.15316
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Work",
+      "pdf_page_end": 107,
+      "ocr_title": "কাজ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "বল সরণ ঘটালে বলের সরণদিকীয় উপাংশ কাজ করে।",
+      "description_blocks": [
+        {
+          "text": "ধ্রুব বলের কাজ Fs cosθ। বল ও সরণ লম্ব হলে কাজ শূন্য; কাজ ধনাত্মক বা ঋণাত্মক হতে পারে।",
+          "pdf_page": 105,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বল থাকলেই কাজ হয় না—সরণ ও কোণ দেখো।",
+          "pdf_page": 105,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_1_recall01",
+          "question": "মাথায় বোঝা নিয়ে সমতলে চলায় উল্লম্ব ধারণ বলের কাজ কত?",
+          "answer": "আদর্শভাবে শূন্য।",
+          "source_pdf_page": 105,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0105.webp",
+      "source_pdf_pages": [
+        105,
+        106
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_4_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            107
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0105_01",
+        "ssc_physics_bn_2026_eq_p0106_01",
+        "ssc_physics_bn_2026_eq_p0106_02",
+        "ssc_physics_bn_2026_eq_p0106_03",
+        "ssc_physics_bn_2026_eq_p0107_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তোমরা কি লক্ষ করেছ, কাজ করার কথা বলার সময় আমরা বলেছি “বলটি কাজ করেছে ।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.09931,
+              0.60632,
+              0.9,
+              0.71158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একজন দারোয়ান গেটের সামনে একটি টুলে বসে সারা দিন বাসা পাহারা দিয়ে দাবি করতে পারেন তিনি অনেক কাজ করেছেন কিন্তু পদার্থবিজ্ঞানের ভাষায় সেটি কোনো কাজ নয়।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.10207,
+              0.18368,
+              0.90069,
+              0.34263
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানের ভাষায় কাজ কথাটার সুনির্দিষ্ট অর্থ আছে।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.10207,
+              0.18368,
+              0.90069,
+              0.34263
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তুমি যদি উপরে উঠতে চাও তাহলে তোমাকে এই বলের সমান একটা বল উপরের দিকে প্রয়োগ করে নিজেকে উপরে তুলতে হবে।",
+            "pdf_page": 106,
+            "bbox_normalized": [
+              0.09793,
+              0.24842,
+              0.90069,
+              0.32263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিশ্চয়ই লক্ষ করেছ এবারে অতিক্রান্ত দূরত্ব বলের দিকে নয়, বলের বিপরীত দিকে।",
+            "pdf_page": 106,
+            "bbox_normalized": [
+              0.09931,
+              0.46947,
+              0.89931,
+              0.57105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দৈনন্দিন কথাবার্তায় আমরা কাজ এবং অকাজ বলে থাকি; কিন্তু পদার্থবিজ্ঞানের ভাষায় পজিটিভ এবং নেগেটিভ কাজের অর্থ কী?",
+            "pdf_page": 106,
+            "bbox_normalized": [
+              0.09931,
+              0.62842,
+              0.90069,
+              0.70368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তোমরা কি লক্ষ করেছ, কাজ করার কথা বলার সময় আমরা বলেছি “বলটি কাজ করেছে ।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.09931,
+              0.60632,
+              0.9,
+              0.71158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একজন দারোয়ান গেটের সামনে একটি টুলে বসে সারা দিন বাসা পাহারা দিয়ে দাবি করতে পারেন তিনি অনেক কাজ করেছেন কিন্তু পদার্থবিজ্ঞানের ভাষায় সেটি কোনো কাজ নয়।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.10207,
+              0.18368,
+              0.90069,
+              0.34263
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানের ভাষায় কাজ কথাটার সুনির্দিষ্ট অর্থ আছে।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.10207,
+              0.18368,
+              0.90069,
+              0.34263
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তুমি যদি উপরে উঠতে চাও তাহলে তোমাকে এই বলের সমান একটা বল উপরের দিকে প্রয়োগ করে নিজেকে উপরে তুলতে হবে।",
+            "pdf_page": 106,
+            "bbox_normalized": [
+              0.09793,
+              0.24842,
+              0.90069,
+              0.32263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তোমরা কি লক্ষ করেছ, কাজ করার কথা বলার সময় আমরা বলেছি “বলটি কাজ করেছে ।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.09931,
+              0.60632,
+              0.9,
+              0.71158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তুমি যদি উপরে উঠতে চাও তাহলে তোমাকে এই বলের সমান একটা বল উপরের দিকে প্রয়োগ করে নিজেকে উপরে তুলতে হবে।",
+            "pdf_page": 106,
+            "bbox_normalized": [
+              0.09793,
+              0.24842,
+              0.90069,
+              0.32263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিশ্চয়ই লক্ষ করেছ এবারে অতিক্রান্ত দূরত্ব বলের দিকে নয়, বলের বিপরীত দিকে।",
+            "pdf_page": 106,
+            "bbox_normalized": [
+              0.09931,
+              0.46947,
+              0.89931,
+              0.57105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দৈনন্দিন কথাবার্তায় আমরা কাজ এবং অকাজ বলে থাকি; কিন্তু পদার্থবিজ্ঞানের ভাষায় পজিটিভ এবং নেগেটিভ কাজের অর্থ কী?",
+            "pdf_page": 106,
+            "bbox_normalized": [
+              0.09931,
+              0.62842,
+              0.90069,
+              0.70368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বল থাকলেই কাজ হয় না—সরণ ও কোণ দেখো।"
+      ],
+      "memory_cue": "বল থাকলেই কাজ হয় না—সরণ ও কোণ দেখো।",
+      "formula_ids": [
+        "work"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_4_2",
+      "number": "4.2",
+      "title": "শক্তি",
+      "chapter_id": "ssc_physics_bn_2026_ch04",
+      "heading_line": 0,
+      "boundary_status": "editorial_source_page_anchor",
+      "pdf_page_start": 107,
+      "index_title_origin": "editorially_normalized_source_heading",
+      "pdf_page_end": 108,
+      "overview": "শক্তি একটি ব্যবস্থার কাজ করা বা পরিবর্তন ঘটানোর সামর্থ্যের পরিমাপ।",
+      "description_blocks": [
+        {
+          "text": "কাজের মাধ্যমে শক্তি স্থানান্তর হতে পারে। কাজ ও শক্তির SI একক জুল; শক্তি কোনো নির্দেশিত ভেক্টর নয়।",
+          "pdf_page": 107,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কাজ শক্তি স্থানান্তরের একটি পদ্ধতি।",
+          "pdf_page": 107,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_2_recall01",
+          "question": "শক্তির SI একক কী?",
+          "answer": "জুল।",
+          "source_pdf_page": 107,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0107.webp",
+      "source_pdf_pages": [
+        107,
+        108
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_4_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            107,
+            108
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0107_01",
+        "ssc_physics_bn_2026_eq_p0108_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "+E বলতে কী বোঝায় আমাদের সবার মাঝে তার একটা ভাসা ভাসা ধারণা আছে; কারণ আমরা কথাবার্তায় বিদ্যুৎশস্তি, তাপশস্তির কথা বলে থাকি ।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.09931,
+              0.10421,
+              0.9,
+              0.30684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আলোকে শন্তি হিসেবে সেভাবে বলা না হলেও আমরা অনুমান করতে পারি আলোও হচ্ছে এক ধরনের শস্তি।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.09931,
+              0.10421,
+              0.9,
+              0.30684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দৈনন্দিন কথাবার্তায় যে শস্তিটার কথা খুব বেশি বলা হয় না; কিন্তু পদার্থবিজ্ঞানে অসংখ্যবার যে শস্তির কথা বলা হয়, সেটা হচ্ছে গতিশন্তি।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.09931,
+              0.10421,
+              0.9,
+              0.30684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই আমাদের ধারণা হতে পারে প্রকৃতিতে বুঝি অনেক ধরনের শন্তি আছে; কিন্তু মজার ব্যাপার হচ্ছে সব শন্তিই কিন্তু এক এবং আমরা শুধু এক ধরনের শন্তিকে অন্য ধরনের শন্তিতে রূপান্তর করি ।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.09931,
+              0.10421,
+              0.9,
+              0.30684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তুটির মাঝে যতটুকু কাজ করা হয়েছে বস্তুটির মাঝে ততটুকু iS সৃষ্টি হয় এবং যে বল প্রয়োগ করছে তাকে ঠিক সেই পরিমাণ iS দিতে হয়।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.1,
+              0.31947,
+              0.90138,
+              0.42053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঘর্ষণ বলের কারণে শস্তি ক্ষয় হয়েছে, i হয়তো তাপ সৃষ্টি হয়েছে।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.1,
+              0.23158,
+              0.61586,
+              0.30421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "+E বলতে কী বোঝায় আমাদের সবার মাঝে তার একটা ভাসা ভাসা ধারণা আছে; কারণ আমরা কথাবার্তায় বিদ্যুৎশস্তি, তাপশস্তির কথা বলে থাকি ।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.09931,
+              0.10421,
+              0.9,
+              0.30684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আলোকে শন্তি হিসেবে সেভাবে বলা না হলেও আমরা অনুমান করতে পারি আলোও হচ্ছে এক ধরনের শস্তি।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.09931,
+              0.10421,
+              0.9,
+              0.30684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দৈনন্দিন কথাবার্তায় যে শস্তিটার কথা খুব বেশি বলা হয় না; কিন্তু পদার্থবিজ্ঞানে অসংখ্যবার যে শস্তির কথা বলা হয়, সেটা হচ্ছে গতিশন্তি।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.09931,
+              0.10421,
+              0.9,
+              0.30684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই আমাদের ধারণা হতে পারে প্রকৃতিতে বুঝি অনেক ধরনের শন্তি আছে; কিন্তু মজার ব্যাপার হচ্ছে সব শন্তিই কিন্তু এক এবং আমরা শুধু এক ধরনের শন্তিকে অন্য ধরনের শন্তিতে রূপান্তর করি ।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.09931,
+              0.10421,
+              0.9,
+              0.30684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "+E বলতে কী বোঝায় আমাদের সবার মাঝে তার একটা ভাসা ভাসা ধারণা আছে; কারণ আমরা কথাবার্তায় বিদ্যুৎশস্তি, তাপশস্তির কথা বলে থাকি ।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.09931,
+              0.10421,
+              0.9,
+              0.30684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আলোকে শন্তি হিসেবে সেভাবে বলা না হলেও আমরা অনুমান করতে পারি আলোও হচ্ছে এক ধরনের শস্তি।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.09931,
+              0.10421,
+              0.9,
+              0.30684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দৈনন্দিন কথাবার্তায় যে শস্তিটার কথা খুব বেশি বলা হয় না; কিন্তু পদার্থবিজ্ঞানে অসংখ্যবার যে শস্তির কথা বলা হয়, সেটা হচ্ছে গতিশন্তি।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.09931,
+              0.10421,
+              0.9,
+              0.30684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই আমাদের ধারণা হতে পারে প্রকৃতিতে বুঝি অনেক ধরনের শন্তি আছে; কিন্তু মজার ব্যাপার হচ্ছে সব শন্তিই কিন্তু এক এবং আমরা শুধু এক ধরনের শন্তিকে অন্য ধরনের শন্তিতে রূপান্তর করি ।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.09931,
+              0.10421,
+              0.9,
+              0.30684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঘর্ষণ বলের কারণে শস্তি ক্ষয় হয়েছে, i হয়তো তাপ সৃষ্টি হয়েছে।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.1,
+              0.23158,
+              0.61586,
+              0.30421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কাজ শক্তি স্থানান্তরের একটি পদ্ধতি।"
+      ],
+      "memory_cue": "কাজ শক্তি স্থানান্তরের একটি পদ্ধতি।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_4_3",
+      "chapter_id": "ssc_physics_bn_2026_ch04",
+      "number": "4.3",
+      "title": "শক্তির বিভিন্ন রূপ",
+      "pdf_page_start": 108,
+      "heading_line": 11,
+      "heading_bbox": [
+        0.10483,
+        0.39579,
+        0.7269,
+        0.42421
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Different Forms of Energy",
+      "pdf_page_end": 114,
+      "ocr_title": "“ea বিভিন্ন রূপ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "গতিশক্তি গতির সঙ্গে এবং বিভবশক্তি অবস্থান বা বিন্যাসের সঙ্গে সম্পর্কিত।",
+      "description_blocks": [
+        {
+          "text": "একটি বলগত প্রক্রিয়ায় এই দুই রূপের আদানপ্রদান হতে পারে। বিভবশক্তির মান বলতে নির্বাচিত শূন্যস্তর বুঝতে হয়।",
+          "pdf_page": 108,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "গতি → K; অবস্থান/বিন্যাস → U।",
+          "pdf_page": 108,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_3_recall01",
+          "question": "দ্রুতি দ্বিগুণ হলে গতিশক্তি কত গুণ?",
+          "answer": "চার গুণ।",
+          "source_pdf_page": 108,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0108.webp",
+      "source_pdf_pages": [
+        108,
+        109,
+        110
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_4_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            108,
+            111
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0108_01",
+        "ssc_physics_bn_2026_eq_p0109_01",
+        "ssc_physics_bn_2026_eq_p0109_02",
+        "ssc_physics_bn_2026_eq_p0110_01",
+        "ssc_physics_bn_2026_eq_p0110_02",
+        "ssc_physics_bn_2026_eq_p0111_01",
+        "ssc_physics_bn_2026_eq_p0112_01",
+        "ssc_physics_bn_2026_eq_p0113_01",
+        "ssc_physics_bn_2026_eq_p0113_02",
+        "ssc_physics_bn_2026_eq_p0113_03",
+        "ssc_physics_bn_2026_eq_p0114_01",
+        "ssc_physics_bn_2026_eq_p0114_02",
+        "ssc_physics_bn_2026_eq_p0114_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমাদের সভ্যতার ইতিহাসটিই হচ্ছে শস্তি তৈরি করে, সেই শস্তি ব্যবহারের ইতিহাস।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.1,
+              0.61316,
+              0.89931,
+              0.68789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শন্তির সবচেয়ে সাধারণ রূপ হচ্ছে যাত্তিক শস্তি, বস্তুর অবস্থান, আকার এবং গতির কারণে যে শস্তি পাওয়া যায়, তাকেই যাল্রিক AS বলে।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.1,
+              0.70053,
+              0.9,
+              0.75211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অন্য বস্তুকে গতিশীল করে ফেলার অর্থ নিশ্চয়ই সেখানে বল প্রয়োগ হয়েছে এবং সেই বলের জন্য খানিকটা দূরত্ব যাওয়ার অর্থ নিশ্চয়ই সেখানে কাজ হয়েছে।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.1,
+              0.82526,
+              0.89931,
+              0.92895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আগের অধ্যায়ে বলেছি যে, আমরা রাস্তাঘাটে যে ভয়ংকর দুর্ঘটনা ঘটতে দেখি, সেখানে যে ক্ষয়ক্ষতি হয় তার প্রধান কারণ এই গতিশস্তি।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.09931,
+              0.10421,
+              0.90069,
+              0.20474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক F বল প্রয়োগ করে m ভরের একটা বস্তুকে $ দূরত্ব সরানো হলো।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.10069,
+              0.30579,
+              0.89793,
+              0.35474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৮) 10s পর্যন্ত ত্বরণ হবে এর পরে ত্বরণ নেই বলে বেগ অপরিবর্তিত কাজেই 205 পরে গতিশন্তি একই থাকবে।",
+            "pdf_page": 110,
+            "bbox_normalized": [
+              0.10276,
+              0.51211,
+              0.89586,
+              0.65211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমাদের সভ্যতার ইতিহাসটিই হচ্ছে শস্তি তৈরি করে, সেই শস্তি ব্যবহারের ইতিহাস।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.1,
+              0.61316,
+              0.89931,
+              0.68789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শন্তির সবচেয়ে সাধারণ রূপ হচ্ছে যাত্তিক শস্তি, বস্তুর অবস্থান, আকার এবং গতির কারণে যে শস্তি পাওয়া যায়, তাকেই যাল্রিক AS বলে।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.1,
+              0.70053,
+              0.9,
+              0.75211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অন্য বস্তুকে গতিশীল করে ফেলার অর্থ নিশ্চয়ই সেখানে বল প্রয়োগ হয়েছে এবং সেই বলের জন্য খানিকটা দূরত্ব যাওয়ার অর্থ নিশ্চয়ই সেখানে কাজ হয়েছে।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.1,
+              0.82526,
+              0.89931,
+              0.92895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আগের অধ্যায়ে বলেছি যে, আমরা রাস্তাঘাটে যে ভয়ংকর দুর্ঘটনা ঘটতে দেখি, সেখানে যে ক্ষয়ক্ষতি হয় তার প্রধান কারণ এই গতিশস্তি।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.09931,
+              0.10421,
+              0.90069,
+              0.20474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আমাদের সভ্যতার ইতিহাসটিই হচ্ছে শস্তি তৈরি করে, সেই শস্তি ব্যবহারের ইতিহাস।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.1,
+              0.61316,
+              0.89931,
+              0.68789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শন্তির সবচেয়ে সাধারণ রূপ হচ্ছে যাত্তিক শস্তি, বস্তুর অবস্থান, আকার এবং গতির কারণে যে শস্তি পাওয়া যায়, তাকেই যাল্রিক AS বলে।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.1,
+              0.70053,
+              0.9,
+              0.75211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অন্য বস্তুকে গতিশীল করে ফেলার অর্থ নিশ্চয়ই সেখানে বল প্রয়োগ হয়েছে এবং সেই বলের জন্য খানিকটা দূরত্ব যাওয়ার অর্থ নিশ্চয়ই সেখানে কাজ হয়েছে।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.1,
+              0.82526,
+              0.89931,
+              0.92895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আগের অধ্যায়ে বলেছি যে, আমরা রাস্তাঘাটে যে ভয়ংকর দুর্ঘটনা ঘটতে দেখি, সেখানে যে ক্ষয়ক্ষতি হয় তার প্রধান কারণ এই গতিশস্তি।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.09931,
+              0.10421,
+              0.90069,
+              0.20474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক F বল প্রয়োগ করে m ভরের একটা বস্তুকে $ দূরত্ব সরানো হলো।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.10069,
+              0.30579,
+              0.89793,
+              0.35474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৮) 10s পর্যন্ত ত্বরণ হবে এর পরে ত্বরণ নেই বলে বেগ অপরিবর্তিত কাজেই 205 পরে গতিশন্তি একই থাকবে।",
+            "pdf_page": 110,
+            "bbox_normalized": [
+              0.10276,
+              0.51211,
+              0.89586,
+              0.65211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "গতি → K; অবস্থান/বিন্যাস → U।"
+      ],
+      "memory_cue": "গতি → K; অবস্থান/বিন্যাস → U।",
+      "formula_ids": [
+        "kinetic",
+        "potential"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_4_4",
+      "number": "4.4",
+      "title": "শক্তির উৎস",
+      "chapter_id": "ssc_physics_bn_2026_ch04",
+      "heading_line": 0,
+      "boundary_status": "editorial_source_page_anchor",
+      "pdf_page_start": 114,
+      "index_title_origin": "editorially_normalized_source_heading",
+      "pdf_page_end": 119,
+      "overview": "শক্তির উৎসকে পুনর্নবীকরণযোগ্যতা ও ব্যবহারের প্রভাব দিয়ে তুলনা করা যায়।",
+      "description_blocks": [
+        {
+          "text": "সৌর, বায়ু ও জলপ্রবাহ থেকে শক্তি পাওয়া যায়; জীবাশ্ম জ্বালানি সীমিত মজুদ থেকে আসে। শক্তি সংগ্রহ ও রূপান্তরেও দক্ষতা ও পরিবেশগত প্রভাব থাকে।",
+          "pdf_page": 114,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "উৎস নবায়নযোগ্য হলেই সব প্রভাব শূন্য নয়।",
+          "pdf_page": 114,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_4_recall01",
+          "question": "সূর্য ও কয়লার উৎসগত প্রধান পার্থক্য কী?",
+          "answer": "সূর্য পুনর্নবীকরণযোগ্য প্রবাহের উৎস; কয়লা সীমিত সঞ্চয়।",
+          "source_pdf_page": 114,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0114.webp",
+      "source_pdf_pages": [
+        114,
+        116,
+        117
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_4_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            115,
+            119
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0114_01",
+        "ssc_physics_bn_2026_eq_p0114_02",
+        "ssc_physics_bn_2026_eq_p0114_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "নিউক্লিয়ার শস্তি: অনেক দেশ নিউক্লিয়ার শন্তিকে ব্যবহার করছে, সেখানেও একধরনের জ্বালানির দরকার হয়, সেই জ্বালানি হচ্ছে ইউরেনিয়াম ।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.09655,
+              0.10474,
+              0.90414,
+              0.40789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমাদের বুঝতে কোনো অসুবিধা হয় না যে এই শস্তিগুলো বলতে গেলে অফুরন্ত।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.1,
+              0.48316,
+              0.9,
+              0.63579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই মুহূর্তে পৃথিবীর সব মানুষ যে পরিমাণ শস্তি ব্যবহার করে,তার পাঁচ ভাগের এক ভাগ হচ্ছে এই নবায়নযোগ্য শন্তি।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.1,
+              0.64737,
+              0.89724,
+              0.72158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জলবিদ্যুৎ: পৃথিবীর পুরো শন্তির পাঁচ ভাগের এক ভাগ হচ্ছে নবায়নযোগ্য শন্তি।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.09931,
+              0.73526,
+              0.9,
+              0.86316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেই এক ভাগের বেশির ভাগ হচ্ছে জলবিদ্যুৎ, নদীতে বাঁধ দিয়ে বিদ্যুৎ তৈরি করা।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.09931,
+              0.73526,
+              0.9,
+              0.86316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার চেয়ে বেশি জনপ্রিয় পদ্ধতি হচ্ছে সেটাকে সরাসরি বিদ্যুতে রূপান্তর করা।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.09586,
+              0.30526,
+              0.9,
+              0.53368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "নিউক্লিয়ার শস্তি: অনেক দেশ নিউক্লিয়ার শন্তিকে ব্যবহার করছে, সেখানেও একধরনের জ্বালানির দরকার হয়, সেই জ্বালানি হচ্ছে ইউরেনিয়াম ।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.09655,
+              0.10474,
+              0.90414,
+              0.40789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমাদের বুঝতে কোনো অসুবিধা হয় না যে এই শস্তিগুলো বলতে গেলে অফুরন্ত।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.1,
+              0.48316,
+              0.9,
+              0.63579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই মুহূর্তে পৃথিবীর সব মানুষ যে পরিমাণ শস্তি ব্যবহার করে,তার পাঁচ ভাগের এক ভাগ হচ্ছে এই নবায়নযোগ্য শন্তি।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.1,
+              0.64737,
+              0.89724,
+              0.72158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জলবিদ্যুৎ: পৃথিবীর পুরো শন্তির পাঁচ ভাগের এক ভাগ হচ্ছে নবায়নযোগ্য শন্তি।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.09931,
+              0.73526,
+              0.9,
+              0.86316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "নিউক্লিয়ার শস্তি: অনেক দেশ নিউক্লিয়ার শন্তিকে ব্যবহার করছে, সেখানেও একধরনের জ্বালানির দরকার হয়, সেই জ্বালানি হচ্ছে ইউরেনিয়াম ।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.09655,
+              0.10474,
+              0.90414,
+              0.40789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমাদের বুঝতে কোনো অসুবিধা হয় না যে এই শস্তিগুলো বলতে গেলে অফুরন্ত।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.1,
+              0.48316,
+              0.9,
+              0.63579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই মুহূর্তে পৃথিবীর সব মানুষ যে পরিমাণ শস্তি ব্যবহার করে,তার পাঁচ ভাগের এক ভাগ হচ্ছে এই নবায়নযোগ্য শন্তি।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.1,
+              0.64737,
+              0.89724,
+              0.72158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জলবিদ্যুৎ: পৃথিবীর পুরো শন্তির পাঁচ ভাগের এক ভাগ হচ্ছে নবায়নযোগ্য শন্তি।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.09931,
+              0.73526,
+              0.9,
+              0.86316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেই এক ভাগের বেশির ভাগ হচ্ছে জলবিদ্যুৎ, নদীতে বাঁধ দিয়ে বিদ্যুৎ তৈরি করা।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.09931,
+              0.73526,
+              0.9,
+              0.86316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার চেয়ে বেশি জনপ্রিয় পদ্ধতি হচ্ছে সেটাকে সরাসরি বিদ্যুতে রূপান্তর করা।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.09586,
+              0.30526,
+              0.9,
+              0.53368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "উৎস নবায়নযোগ্য হলেই সব প্রভাব শূন্য নয়।"
+      ],
+      "memory_cue": "উৎস নবায়নযোগ্য হলেই সব প্রভাব শূন্য নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_4_5",
+      "chapter_id": "ssc_physics_bn_2026_ch04",
+      "number": "4.5",
+      "title": "শক্তির নিত্যতা এবং রূপান্তর",
+      "pdf_page_start": 119,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.1069,
+        0.10737,
+        0.46483,
+        0.13632
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 123,
+      "ocr_title": "শস্তির নিত্যতা এবং রূপান্তর",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "বিচ্ছিন্ন ব্যবস্থায় মোট শক্তি সংরক্ষিত থাকে।",
+      "description_blocks": [
+        {
+          "text": "ঘর্ষণে যান্ত্রিক শক্তি তাপসহ অন্য রূপে গেলে যান্ত্রিক অংশ কমে। সব রূপ ধরলে শক্তির হিসাব মেলে; শক্তি অদৃশ্য হয়ে যায় না।",
+          "pdf_page": 119,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "যান্ত্রিক শক্তি কমা মানে মোট শক্তি ধ্বংস নয়।",
+          "pdf_page": 119,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_5_recall01",
+          "question": "ঘর্ষণে হারানো গতিশক্তি কোথায় যায়?",
+          "answer": "মূলত অভ্যন্তরীণ শক্তি বা তাপে, কিছু শব্দেও।",
+          "source_pdf_page": 119,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0119.webp",
+      "source_pdf_pages": [
+        119,
+        120,
+        121
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_4_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            119,
+            120,
+            122,
+            123
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মাটি স্পর্শ করার পূর্ব মুহূর্তে পুরো শস্তিটাই গতিশস্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 119,
+            "bbox_normalized": [
+              0.09862,
+              0.24158,
+              0.89862,
+              0.39474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা আমাদের দৈনন্দিন জীবনে বৈদ্যুতিক পাখা বা অন্যান্য মোটরে তড়িৎ বা বৈদ্যুতিক “ers যান্তিক শস্তিতে রূপান্তরিত হতে a (যদিও চৌম্বক শস্তি আসলে বিদ্যুৎ বা তড়িৎশস্তি থেকে ভিন্ন কিছু নয়, তার পরেও আমরা মোটর বা বৈদ্যুতিক পাখার ভেতরে বিদ্যুৎশস্তিকে প্রথমে চৌম্বক শন্তিতে রূপান্তর করে সেখান থেকে যান্দ্রিক শস্তিতে রূপান্তর হতে দেখি।) বৈদ্যুতিক ইস্ত্রি বা হিটারে এটা তাপশস্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 120,
+            "bbox_normalized": [
+              0.09655,
+              0.70421,
+              0.89931,
+              0.93421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তারপরও আমরা বলতে পারি স্পিকারে বিদ্যুৎশন্তি শব্দশন্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 121,
+            "bbox_normalized": [
+              0.09862,
+              0.10474,
+              0.89931,
+              0.20737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা সবাই আমাদের মোবাইলে টেলিফোনের ব্যাটারিকে বিদ্যুৎ দিয়ে চার্জ করি, যেখানে আসলে তড়িৎ aig রাসায়নিক শস্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 121,
+            "bbox_normalized": [
+              0.09862,
+              0.10474,
+              0.89931,
+              0.20737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে আধুনিক প্রযুস্তির যুগে রাসায়নিক “eat রূপান্তরের সবচেয়ে বড় উদাহরণটি হচ্ছে ব্যাটারি, যেখানে এই «ae বৈদ্যুতিক শন্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 121,
+            "bbox_normalized": [
+              0.09931,
+              0.25789,
+              0.9,
+              0.58263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক “isa সবচেয়ে চমকপ্রদ উদাহরণ অবশ্য আমাদের বা জীবন্ত প্রাণির শরীর, যেখানে খাদ্য থেকে রাসায়নিক শস্তি ais কিংবা বিদ্যুৎশস্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 121,
+            "bbox_normalized": [
+              0.09931,
+              0.25789,
+              0.9,
+              0.58263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মাটি স্পর্শ করার পূর্ব মুহূর্তে পুরো শস্তিটাই গতিশস্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 119,
+            "bbox_normalized": [
+              0.09862,
+              0.24158,
+              0.89862,
+              0.39474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা আমাদের দৈনন্দিন জীবনে বৈদ্যুতিক পাখা বা অন্যান্য মোটরে তড়িৎ বা বৈদ্যুতিক “ers যান্তিক শস্তিতে রূপান্তরিত হতে a (যদিও চৌম্বক শস্তি আসলে বিদ্যুৎ বা তড়িৎশস্তি থেকে ভিন্ন কিছু নয়, তার পরেও আমরা মোটর বা বৈদ্যুতিক পাখার ভেতরে বিদ্যুৎশস্তিকে প্রথমে চৌম্বক শন্তিতে রূপান্তর করে সেখান থেকে যান্দ্রিক শস্তিতে রূপান্তর হতে দেখি।) বৈদ্যুতিক ইস্ত্রি বা হিটারে এটা তাপশস্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 120,
+            "bbox_normalized": [
+              0.09655,
+              0.70421,
+              0.89931,
+              0.93421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তারপরও আমরা বলতে পারি স্পিকারে বিদ্যুৎশন্তি শব্দশন্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 121,
+            "bbox_normalized": [
+              0.09862,
+              0.10474,
+              0.89931,
+              0.20737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা সবাই আমাদের মোবাইলে টেলিফোনের ব্যাটারিকে বিদ্যুৎ দিয়ে চার্জ করি, যেখানে আসলে তড়িৎ aig রাসায়নিক শস্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 121,
+            "bbox_normalized": [
+              0.09862,
+              0.10474,
+              0.89931,
+              0.20737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তারপরও আমরা বলতে পারি স্পিকারে বিদ্যুৎশন্তি শব্দশন্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 121,
+            "bbox_normalized": [
+              0.09862,
+              0.10474,
+              0.89931,
+              0.20737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে আধুনিক প্রযুস্তির যুগে রাসায়নিক “eat রূপান্তরের সবচেয়ে বড় উদাহরণটি হচ্ছে ব্যাটারি, যেখানে এই «ae বৈদ্যুতিক শন্তিতে রূপান্তরিত হয়।",
+            "pdf_page": 121,
+            "bbox_normalized": [
+              0.09931,
+              0.25789,
+              0.9,
+              0.58263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "যান্ত্রিক শক্তি কমা মানে মোট শক্তি ধ্বংস নয়।"
+      ],
+      "memory_cue": "যান্ত্রিক শক্তি কমা মানে মোট শক্তি ধ্বংস নয়।",
+      "formula_ids": [
+        "kinetic",
+        "potential"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_4_6",
+      "chapter_id": "ssc_physics_bn_2026_ch04",
+      "number": "4.6",
+      "title": "ভর ও শক্তির সম্পর্ক",
+      "pdf_page_start": 123,
+      "heading_line": 13,
+      "heading_bbox": [
+        0.10276,
+        0.49053,
+        0.87862,
+        0.51737
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Relation between mass and energy",
+      "pdf_page_end": 125,
+      "ocr_title": "ভর ও শত্তির সম্পর্ক",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "ভরের সঙ্গে বিশ্রামশক্তির সম্পর্ক E₀=mc²।",
+      "description_blocks": [
+        {
+          "text": "নিউক্লিয় বিক্রিয়ায় চূড়ান্ত ব্যবস্থার ভর কম হলে সেই পার্থক্যের সমতুল্য শক্তি মুক্ত হতে পারে। c-এর মান বড় বলে অল্প ভরপার্থক্যেও অনেক শক্তি হয়।",
+          "pdf_page": 123,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ভরপার্থক্য × c² → শক্তির পার্থক্য।",
+          "pdf_page": 123,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_6_recall01",
+          "question": "E₀=mc²-এ m কী?",
+          "answer": "বিশ্রামভর।",
+          "source_pdf_page": 123,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0123.webp",
+      "source_pdf_pages": [
+        123,
+        124
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_4_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            123,
+            124
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0125_01",
+        "ssc_physics_bn_2026_eq_p0125_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "নিউক্লিয়ার শন্তিকেন্দ্রে যেসব জ্বালানি ব্যবহার করা হয়,তার একটি হচ্ছে ইউরেনিয়াম 235।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.09517,
+              0.68474,
+              0.90138,
+              0.85421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেটাকে বর্গ করা হলে আরো বড় হয়ে যায়।যার অর্থ অল্প একটু ভরকে শস্তিতে রুপান্তর করতে পারলে আমরা অনেক বেশি শন্তি পেয়ে যাব, নিউক্লিয়ার শস্তিকেন্দ্রে ঠিক এই ব্যাপারটিই ঘটে।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.09931,
+              0.54316,
+              0.89793,
+              0.66842
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার সাথে সাথে আরো তিনটা নিউট্রন বের হয়ে আসে (চিত্র ৪.০৬) যেটা নিচের সমীকরণে দেখানো হয়েছে।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.09517,
+              0.68474,
+              0.90138,
+              0.85421
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে এই নিউক্লিয়ার বিক্রিয়ার পর যে বর্জ পদার্থ তৈরি হয় সেগুলো ভয়ংকর রকম তেজস্কিয়, তাই সেগুলো প্রক্রিয়া করার সময় অনেক রকম সাবধানতা নিতে হয়।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.09931,
+              0.68526,
+              0.89931,
+              0.88842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউক্লিয়ার বিক্রিয়ার পর যে বাড়তি নিউন্রন বের হয় কোনোভাবে সেগুলোকে অন্য কোথাও বিশেষ ধরনের রড নিউক্লিয়ার রি-ত্যাক্টরে থাকে যেগুলোকে বলে কন্ট্রোল রড।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.09931,
+              0.68526,
+              0.89931,
+              0.88842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউক্লিয়ার শস্তিকেন্দ্ে এই কাজটি করা হয়, তাই বের হয়ে আসা নিউন্নগুলোর গতি কমে আসার পর সেগুলো আবার অন্য নিউক্লিয়াসকে ভেঙে দেয় এবং এভাবে চলতেই থাকে ।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.1,
+              0.49579,
+              0.89862,
+              0.64789
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "নিউক্লিয়ার শন্তিকেন্দ্রে যেসব জ্বালানি ব্যবহার করা হয়,তার একটি হচ্ছে ইউরেনিয়াম 235।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.09517,
+              0.68474,
+              0.90138,
+              0.85421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেটাকে বর্গ করা হলে আরো বড় হয়ে যায়।যার অর্থ অল্প একটু ভরকে শস্তিতে রুপান্তর করতে পারলে আমরা অনেক বেশি শন্তি পেয়ে যাব, নিউক্লিয়ার শস্তিকেন্দ্রে ঠিক এই ব্যাপারটিই ঘটে।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.09931,
+              0.54316,
+              0.89793,
+              0.66842
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার সাথে সাথে আরো তিনটা নিউট্রন বের হয়ে আসে (চিত্র ৪.০৬) যেটা নিচের সমীকরণে দেখানো হয়েছে।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.09517,
+              0.68474,
+              0.90138,
+              0.85421
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে এই নিউক্লিয়ার বিক্রিয়ার পর যে বর্জ পদার্থ তৈরি হয় সেগুলো ভয়ংকর রকম তেজস্কিয়, তাই সেগুলো প্রক্রিয়া করার সময় অনেক রকম সাবধানতা নিতে হয়।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.09931,
+              0.68526,
+              0.89931,
+              0.88842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "নিউক্লিয়ার শন্তিকেন্দ্রে যেসব জ্বালানি ব্যবহার করা হয়,তার একটি হচ্ছে ইউরেনিয়াম 235।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.09517,
+              0.68474,
+              0.90138,
+              0.85421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউক্লিয়ার বিক্রিয়ার পর যে বাড়তি নিউন্রন বের হয় কোনোভাবে সেগুলোকে অন্য কোথাও বিশেষ ধরনের রড নিউক্লিয়ার রি-ত্যাক্টরে থাকে যেগুলোকে বলে কন্ট্রোল রড।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.09931,
+              0.68526,
+              0.89931,
+              0.88842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ভরপার্থক্য × c² → শক্তির পার্থক্য।"
+      ],
+      "memory_cue": "ভরপার্থক্য × c² → শক্তির পার্থক্য।",
+      "formula_ids": [
+        "mass_energy"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_4_7",
+      "number": "4.7",
+      "title": "ক্ষমতা",
+      "chapter_id": "ssc_physics_bn_2026_ch04",
+      "heading_line": 0,
+      "boundary_status": "editorial_source_page_anchor",
+      "pdf_page_start": 125,
+      "index_title_origin": "editorially_normalized_source_heading",
+      "pdf_page_end": 131,
+      "overview": "ক্ষমতা কাজ করা বা শক্তি স্থানান্তরের হার।",
+      "description_blocks": [
+        {
+          "text": "একই কাজ কম সময়ে হলে গড় ক্ষমতা বেশি। কাজের একক জুল আর ক্ষমতার একক ওয়াট; ওয়াট একটি হার।",
+          "pdf_page": 125,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কাজ কত, ক্ষমতা কত দ্রুত।",
+          "pdf_page": 125,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_7_recall01",
+          "question": "১ ওয়াট কী বোঝায়?",
+          "answer": "প্রতি সেকেন্ডে ১ জুল শক্তি স্থানান্তর।",
+          "source_pdf_page": 125,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0125.webp",
+      "source_pdf_pages": [
+        125
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_4_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            129
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0125_01",
+        "ssc_physics_bn_2026_eq_p0125_02",
+        "ssc_physics_bn_2026_eq_p0126_01",
+        "ssc_physics_bn_2026_eq_p0126_02",
+        "ssc_physics_bn_2026_eq_p0126_03",
+        "ssc_physics_bn_2026_eq_p0127_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কিন্তু পদার্থবিজ্ঞান ক্ষমতা শব্দটার সুনির্দিষ্ট অর্থ আছে, ক্ষমতা হচ্ছে কাজ করার হার।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09931,
+              0.16105,
+              0.89793,
+              0.23737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই ইচ্ছে করলে আমরা বলতে পারি, ক্ষমতা হচ্ছে শন্তির রূপান্তরের হার।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09793,
+              0.29947,
+              0.89724,
+              0.37368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমাদের দৈনন্দিন জীবনে ক্ষমতা শব্দটা অনেক ব্যবহার হয় এবং সব সময়ই যে শব্দটা ভালো কিছু বোঝানোর জন্য ব্যবহার হয় তা কিন্তু নয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09931,
+              0.16105,
+              0.89793,
+              0.23737
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শস্তির যেহেতু ধ্বংস নেই তাই কাজ করার মাঝে দিয়ে শস্তির রূপান্তর করা হয় মাত্র।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09793,
+              0.29947,
+              0.89724,
+              0.37368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবং চেষ্টা করেছি প্রায় প্রত্যেক ক্ষেত্রে সেই রাশিটির মাত্রা সম্পর্কে জানতে।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.10207,
+              0.41316,
+              0.89586,
+              0.46421
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে এটি আমরা প্রথম জানলেও এর এককটি আমাদের খুব পরিচিত।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09793,
+              0.55053,
+              0.89793,
+              0.67579
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কিন্তু পদার্থবিজ্ঞান ক্ষমতা শব্দটার সুনির্দিষ্ট অর্থ আছে, ক্ষমতা হচ্ছে কাজ করার হার।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09931,
+              0.16105,
+              0.89793,
+              0.23737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই ইচ্ছে করলে আমরা বলতে পারি, ক্ষমতা হচ্ছে শন্তির রূপান্তরের হার।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09793,
+              0.29947,
+              0.89724,
+              0.37368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমাদের দৈনন্দিন জীবনে ক্ষমতা শব্দটা অনেক ব্যবহার হয় এবং সব সময়ই যে শব্দটা ভালো কিছু বোঝানোর জন্য ব্যবহার হয় তা কিন্তু নয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09931,
+              0.16105,
+              0.89793,
+              0.23737
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শস্তির যেহেতু ধ্বংস নেই তাই কাজ করার মাঝে দিয়ে শস্তির রূপান্তর করা হয় মাত্র।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09793,
+              0.29947,
+              0.89724,
+              0.37368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কিন্তু পদার্থবিজ্ঞান ক্ষমতা শব্দটার সুনির্দিষ্ট অর্থ আছে, ক্ষমতা হচ্ছে কাজ করার হার।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09931,
+              0.16105,
+              0.89793,
+              0.23737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই ইচ্ছে করলে আমরা বলতে পারি, ক্ষমতা হচ্ছে শন্তির রূপান্তরের হার।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09793,
+              0.29947,
+              0.89724,
+              0.37368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কাজ কত, ক্ষমতা কত দ্রুত।"
+      ],
+      "memory_cue": "কাজ কত, ক্ষমতা কত দ্রুত।",
+      "formula_ids": [
+        "power"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_4_8",
+      "chapter_id": "ssc_physics_bn_2026_ch04",
+      "number": "4.8",
+      "title": "কর্মদক্ষতা",
+      "pdf_page_start": 125,
+      "heading_line": 20,
+      "heading_bbox": [
+        0.10621,
+        0.70474,
+        0.42,
+        0.73579
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Efficiency",
+      "pdf_page_end": 131,
+      "ocr_title": "কর্মদক্ষতা",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "কর্মদক্ষতা সরবরাহকৃত শক্তির কত অংশ উপযোগী কাজে পাওয়া গেল তা জানায়।",
+      "description_blocks": [
+        {
+          "text": "একই সময়সীমায় উপযোগী বহির্গত শক্তিকে মোট ইনপুট দিয়ে ভাগ করো। তাপ বা শব্দে ছড়িয়ে যাওয়া শক্তি অনেক কাজে অনুপযোগী হতে পারে।",
+          "pdf_page": 125,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "একই ব্যবস্থার input ও useful output তুলনা করো।",
+          "pdf_page": 125,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_8_recall01",
+          "question": "৫০ J ইনপুটে ৩০ J উপযোগী হলে দক্ষতা কত?",
+          "answer": "৬০%।",
+          "source_pdf_page": 125,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0125.webp",
+      "source_pdf_pages": [
+        125,
+        126,
+        127
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_4_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            129
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0125_01",
+        "ssc_physics_bn_2026_eq_p0125_02",
+        "ssc_physics_bn_2026_eq_p0126_01",
+        "ssc_physics_bn_2026_eq_p0126_02",
+        "ssc_physics_bn_2026_eq_p0126_03",
+        "ssc_physics_bn_2026_eq_p0127_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমরা একটু আগে বলেছিলাম যে শন্তিকে এক রূপ থেকে অন্য রুপে রুপান্তরিত করার বেলায় সব সময়ই খানিকটা শস্তির অপচয় হয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09793,
+              0.75947,
+              0.89931,
+              0.91158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই সব সময়ই আমরা যে পরিমাণ কাজ করতে চাই তার সমপরিমাণ শস্তি দিলে হয় না, একটু বেশি শন্তি দিতে হয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09793,
+              0.75947,
+              0.89931,
+              0.91158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সব সময়েই দেখা যায় সেগুলোতে ঘর্ষণ বা অন্যান্য কারণে “SA অপচয় হয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09793,
+              0.75947,
+              0.89931,
+              0.91158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেজন্য প্রায় সময়ই একটি za বা ইঞ্জিন কতটুকু দক্ষতার সাথে “NS ব্যবহার করছে আমাদেরকে তার পরিমাপ করতে হয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09793,
+              0.75947,
+              0.89931,
+              0.91158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা শুনে অবাক হবে একটা বিদ্যুৎকেন্দ্রে বিদ্যুৎ উৎপাদন করার সময় প্রতিটি ধাপেই শন্তির অপচয় হয় এবং সবগুলো অপচয় হিসেবে নেওয়ার পর বিদ্যুৎকেন্দ্রের কর্মদক্ষতা 30% এ নেমে আসতে পারে ।",
+            "pdf_page": 126,
+            "bbox_normalized": [
+              0.09862,
+              0.60105,
+              0.89862,
+              0.67579
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্দেশ্য: শিক্ষার্থীর শারীরিক ক্ষমতা বের করা যন্ত্রপাতি: একটি ঘড়ি এবং রুলার 1, একটি দালান যার সিঁড়ি দিয়ে দোতলা কিংবা তিনতলায় ওঠা সম্ভব।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.13448,
+              0.23579,
+              0.85379,
+              0.53947
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমরা একটু আগে বলেছিলাম যে শন্তিকে এক রূপ থেকে অন্য রুপে রুপান্তরিত করার বেলায় সব সময়ই খানিকটা শস্তির অপচয় হয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09793,
+              0.75947,
+              0.89931,
+              0.91158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই সব সময়ই আমরা যে পরিমাণ কাজ করতে চাই তার সমপরিমাণ শস্তি দিলে হয় না, একটু বেশি শন্তি দিতে হয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09793,
+              0.75947,
+              0.89931,
+              0.91158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সব সময়েই দেখা যায় সেগুলোতে ঘর্ষণ বা অন্যান্য কারণে “SA অপচয় হয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09793,
+              0.75947,
+              0.89931,
+              0.91158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেজন্য প্রায় সময়ই একটি za বা ইঞ্জিন কতটুকু দক্ষতার সাথে “NS ব্যবহার করছে আমাদেরকে তার পরিমাপ করতে হয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09793,
+              0.75947,
+              0.89931,
+              0.91158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আমরা একটু আগে বলেছিলাম যে শন্তিকে এক রূপ থেকে অন্য রুপে রুপান্তরিত করার বেলায় সব সময়ই খানিকটা শস্তির অপচয় হয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.09793,
+              0.75947,
+              0.89931,
+              0.91158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একই ব্যবস্থার input ও useful output তুলনা করো।"
+      ],
+      "memory_cue": "একই ব্যবস্থার input ও useful output তুলনা করো।",
+      "formula_ids": [
+        "efficiency"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

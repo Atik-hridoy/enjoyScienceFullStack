@@ -1,0 +1,310 @@
+{
+  "chapter_id": "ssc_higher_math_bn_2026_ch10",
+  "number": "10",
+  "title": "দ্বিপদী বিস্তৃতি",
+  "pdf_page_start": 228,
+  "pdf_page_end": 243,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_higher_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch10_concept01",
+      "chapter_id": "ssc_higher_math_bn_2026_ch10",
+      "number": "10.1",
+      "title": "দ্বিপদী উপপাদ্য",
+      "pdf_page_start": 240,
+      "heading_line": 18,
+      "heading_bbox": [
+        0.15379,
+        0.55211,
+        0.39172,
+        0.57737
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 243,
+      "overview": "পূর্ণসংখ্যা ঘাতের দ্বিপদী বিস্তৃতির সহগ সমাবেশ দিয়ে পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "বিস্তৃতিতে দুই রাশির ঘাতের যোগ n থাকে। চিহ্নযুক্ত রাশিকে সম্পূর্ণভাবে সংশ্লিষ্ট ঘাতে তুলতে হবে।",
+          "pdf_page": 240,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সহগ nCr, ঘাতের যোগ n।",
+          "pdf_page": 240,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch10_concept01_recall01",
+          "question": "(a+b)³-এর সহগের ক্রম কী?",
+          "answer": "১,৩,৩,১।",
+          "source_pdf_page": 240,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0240.webp",
+      "source_pdf_pages": [
+        240,
+        242
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0240_01",
+        "ssc_higher_math_bn_2026_eq_p0241_01",
+        "ssc_higher_math_bn_2026_eq_p0242_01",
+        "ssc_higher_math_bn_2026_eq_p0242_02",
+        "ssc_higher_math_bn_2026_eq_p0243_01",
+        "ssc_higher_math_bn_2026_eq_p0243_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "(11) এর বিস্ভৃতির তৃতীয় পদের সহগ চতুর্থ পদের সহগের দ্বিগুণ।",
+            "pdf_page": 242,
+            "bbox_normalized": [
+              0.15517,
+              0.32632,
+              0.89379,
+              0.38316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "(11) এর বিস্ভৃতির তৃতীয় পদের সহগ চতুর্থ পদের সহগের দ্বিগুণ।",
+            "pdf_page": 242,
+            "bbox_normalized": [
+              0.15517,
+              0.32632,
+              0.89379,
+              0.38316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সহগ nCr, ঘাতের যোগ n।"
+      ],
+      "memory_cue": "সহগ nCr, ঘাতের যোগ n।",
+      "formula_ids": [
+        "binomial",
+        "combination"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch10_concept02",
+      "chapter_id": "ssc_higher_math_bn_2026_ch10",
+      "number": "10.2",
+      "title": "দ্বিপদী বিস্তৃতির সাধারণ পদ",
+      "pdf_page_start": 233,
+      "heading_line": 20,
+      "heading_bbox": [
+        0.10207,
+        0.63368,
+        0.30828,
+        0.65421
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 243,
+      "overview": "সাধারণ পদ দিয়ে নির্দিষ্ট ঘাতের সহগ ও অবস্থান নির্ণয় করা যায়।",
+      "description_blocks": [
+        {
+          "text": "r+১-তম পদ nCr·aⁿ⁻ʳbʳ। চাওয়া ঘাতের সঙ্গে মিলিয়ে r বের করে পূর্ণসংখ্যা ও সীমা যাচাই করো।",
+          "pdf_page": 233,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পদের নম্বর r+১।",
+          "pdf_page": 233,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch10_concept02_recall01",
+          "question": "সপ্তম পদের জন্য r কত?",
+          "answer": "৬।",
+          "source_pdf_page": 233,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0233.webp",
+      "source_pdf_pages": [
+        233,
+        235,
+        236,
+        237
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0233_01",
+        "ssc_higher_math_bn_2026_eq_p0233_02",
+        "ssc_higher_math_bn_2026_eq_p0233_03",
+        "ssc_higher_math_bn_2026_eq_p0233_04",
+        "ssc_higher_math_bn_2026_eq_p0234_01",
+        "ssc_higher_math_bn_2026_eq_p0236_01",
+        "ssc_higher_math_bn_2026_eq_p0237_01",
+        "ssc_higher_math_bn_2026_eq_p0238_01",
+        "ssc_higher_math_bn_2026_eq_p0239_01",
+        "ssc_higher_math_bn_2026_eq_p0239_02",
+        "ssc_higher_math_bn_2026_eq_p0239_03",
+        "ssc_higher_math_bn_2026_eq_p0240_01",
+        "ssc_higher_math_bn_2026_eq_p0241_01",
+        "ssc_higher_math_bn_2026_eq_p0242_01",
+        "ssc_higher_math_bn_2026_eq_p0242_02",
+        "ssc_higher_math_bn_2026_eq_p0243_01",
+        "ssc_higher_math_bn_2026_eq_p0243_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এবং (1 — 3x) এর বিস্তৃতি থেকে দেখা যাচ্ছে যে, উভয় বিস্তৃতি একই।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.1,
+              0.75895,
+              0.9,
+              0.89632
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই পর্যায়ে আমরা দ্বিপদী বিস্তৃতির সাধারণ আকার (৮+%)\" নিয়ে আলোচনা করব যেখানে ॥ ধনাত্মক APH VT (a + y)” এর বিস্তৃতি সাধারণভাবে দ্বিপদী উপপাদ্য নামে পরিচিত।",
+            "pdf_page": 235,
+            "bbox_normalized": [
+              0.10069,
+              0.60105,
+              0.89517,
+              0.67211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঠিক বিপরীতভাবে y এর ঘাত প্রথম পদে শূন্য থেকে শুরু হয়ে শেষ পদে ॥ হয়েছে।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.09448,
+              0.17684,
+              0.89379,
+              0.27368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ডানদিকের গুণফলসমূহকে আমরা এখন সংক্ষেপে একটি সাংকেতিক চিহ্বের মাধ্যমে প্রকাশ করতে পারি।",
+            "pdf_page": 237,
+            "bbox_normalized": [
+              0.09862,
+              0.59053,
+              0.89862,
+              0.63158
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এবং (1 — 3x) এর বিস্তৃতি থেকে দেখা যাচ্ছে যে, উভয় বিস্তৃতি একই।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.1,
+              0.75895,
+              0.9,
+              0.89632
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই পর্যায়ে আমরা দ্বিপদী বিস্তৃতির সাধারণ আকার (৮+%)\" নিয়ে আলোচনা করব যেখানে ॥ ধনাত্মক APH VT (a + y)” এর বিস্তৃতি সাধারণভাবে দ্বিপদী উপপাদ্য নামে পরিচিত।",
+            "pdf_page": 235,
+            "bbox_normalized": [
+              0.10069,
+              0.60105,
+              0.89517,
+              0.67211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঠিক বিপরীতভাবে y এর ঘাত প্রথম পদে শূন্য থেকে শুরু হয়ে শেষ পদে ॥ হয়েছে।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.09448,
+              0.17684,
+              0.89379,
+              0.27368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ডানদিকের গুণফলসমূহকে আমরা এখন সংক্ষেপে একটি সাংকেতিক চিহ্বের মাধ্যমে প্রকাশ করতে পারি।",
+            "pdf_page": 237,
+            "bbox_normalized": [
+              0.09862,
+              0.59053,
+              0.89862,
+              0.63158
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পদের নম্বর r+১।"
+      ],
+      "memory_cue": "পদের নম্বর r+১।",
+      "formula_ids": [
+        "binomial"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

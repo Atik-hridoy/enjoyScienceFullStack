@@ -1,0 +1,1678 @@
+{
+  "chapter_id": "ssc_physics_bn_2026_ch01",
+  "number": "1",
+  "title": "ভৌত রাশি এবং তাদের পরিমাপ",
+  "pdf_page_start": 6,
+  "pdf_page_end": 36,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_physics_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_1_1",
+      "chapter_id": "ssc_physics_bn_2026_ch01",
+      "number": "1.1",
+      "title": "পদার্থবিজ্ঞান",
+      "pdf_page_start": 8,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.10897,
+        0.16474,
+        0.41379,
+        0.19211
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Physics",
+      "pdf_page_end": 10,
+      "ocr_title": "পদার্থবিজ্ঞান",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "পদার্থবিজ্ঞান পদার্থ, শক্তি, গতি ও তাদের পারস্পরিক ক্রিয়ার নিয়ম অনুসন্ধান করে।",
+      "description_blocks": [
+        {
+          "text": "পর্যবেক্ষণ ও পরীক্ষার ফল থেকে গাণিতিক মডেল তৈরি হয়। নতুন প্রমাণে মডেলের প্রয়োগসীমা যাচাই বা সংশোধন করা যায়।",
+          "pdf_page": 8,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রমাণের সঙ্গে নিয়মের মিলই মুখ্য।",
+          "pdf_page": 8,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_1_recall01",
+          "question": "পদার্থবিজ্ঞানে পরীক্ষার ভূমিকা কী?",
+          "answer": "ধারণার পূর্বানুমান বাস্তব ফলের সঙ্গে মেলানো।",
+          "source_pdf_page": 8,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0008.webp",
+      "source_pdf_pages": [
+        8
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পদার্থবিজ্ঞান বিজ্ঞানের একটা শাখা এবং বলা যেতে পারে এটা হচ্ছে প্রাচীনতম শাখা।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09931,
+              0.22526,
+              0.89793,
+              0.31684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাধারণভাবে আমরা বলতে পারি, বিজ্ঞানের যে শাখা পদার্থ আর শন্তি এবং এ দুইয়ের মাঝে যে মিথস্রিয়া (Interaction) তাকে বোঝার চেষ্টা করে সেটা হচ্ছে পদার্থবিজ্ঞান | তোমরা নিশ্চয়ই অনুমান করতে পেরেছ এখানে পদার্থ বলতে শুধু আমাদের চারপাশের দৃশ্যমান পদার্থ নয়, পদার্থ যা দিয়ে গঠিত হয়েছে, অর্থাৎ অণু-পরমাণু থেকে শুরু করে ইলেকক্রন, প্রোটন, নিউট্রন, কোয়ার্ক বা স্ট্রিং পর্যন্ত হতে পারে।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09931,
+              0.37895,
+              0.89793,
+              0.53263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার AS বলতে আমাদের পরিচিত স্থিতিশস্তি, গতিশস্তি, মাধ্যাকর্ষণ বা বিদ্যুৎ চৌন্বকীয় «fs ছাড়াও সবল কিংবা দুর্বল নিউক্লিয়ার শক্তিও হতে পারে!",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09931,
+              0.37895,
+              0.89793,
+              0.53263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ বিজ্ঞানের অন্যান্য শাখাগুলো দানা বাঁধার অনেক আগেই বিজ্ঞানীরা পদার্থবিজ্ঞানের গুরুত্বপূর্ণ শাখা-জ্যোতির্বিদ্যা চর্চা শুরু করেছিলেন।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09931,
+              0.22526,
+              0.89793,
+              0.31684
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পদার্থবিজ্ঞান বিজ্ঞানের একটা শাখা এবং বলা যেতে পারে এটা হচ্ছে প্রাচীনতম শাখা।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09931,
+              0.22526,
+              0.89793,
+              0.31684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাধারণভাবে আমরা বলতে পারি, বিজ্ঞানের যে শাখা পদার্থ আর শন্তি এবং এ দুইয়ের মাঝে যে মিথস্রিয়া (Interaction) তাকে বোঝার চেষ্টা করে সেটা হচ্ছে পদার্থবিজ্ঞান | তোমরা নিশ্চয়ই অনুমান করতে পেরেছ এখানে পদার্থ বলতে শুধু আমাদের চারপাশের দৃশ্যমান পদার্থ নয়, পদার্থ যা দিয়ে গঠিত হয়েছে, অর্থাৎ অণু-পরমাণু থেকে শুরু করে ইলেকক্রন, প্রোটন, নিউট্রন, কোয়ার্ক বা স্ট্রিং পর্যন্ত হতে পারে।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09931,
+              0.37895,
+              0.89793,
+              0.53263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার AS বলতে আমাদের পরিচিত স্থিতিশস্তি, গতিশস্তি, মাধ্যাকর্ষণ বা বিদ্যুৎ চৌন্বকীয় «fs ছাড়াও সবল কিংবা দুর্বল নিউক্লিয়ার শক্তিও হতে পারে!",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09931,
+              0.37895,
+              0.89793,
+              0.53263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ বিজ্ঞানের অন্যান্য শাখাগুলো দানা বাঁধার অনেক আগেই বিজ্ঞানীরা পদার্থবিজ্ঞানের গুরুত্বপূর্ণ শাখা-জ্যোতির্বিদ্যা চর্চা শুরু করেছিলেন।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09931,
+              0.22526,
+              0.89793,
+              0.31684
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পদার্থবিজ্ঞান বিজ্ঞানের একটা শাখা এবং বলা যেতে পারে এটা হচ্ছে প্রাচীনতম শাখা।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09931,
+              0.22526,
+              0.89793,
+              0.31684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাধারণভাবে আমরা বলতে পারি, বিজ্ঞানের যে শাখা পদার্থ আর শন্তি এবং এ দুইয়ের মাঝে যে মিথস্রিয়া (Interaction) তাকে বোঝার চেষ্টা করে সেটা হচ্ছে পদার্থবিজ্ঞান | তোমরা নিশ্চয়ই অনুমান করতে পেরেছ এখানে পদার্থ বলতে শুধু আমাদের চারপাশের দৃশ্যমান পদার্থ নয়, পদার্থ যা দিয়ে গঠিত হয়েছে, অর্থাৎ অণু-পরমাণু থেকে শুরু করে ইলেকক্রন, প্রোটন, নিউট্রন, কোয়ার্ক বা স্ট্রিং পর্যন্ত হতে পারে।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09931,
+              0.37895,
+              0.89793,
+              0.53263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার AS বলতে আমাদের পরিচিত স্থিতিশস্তি, গতিশস্তি, মাধ্যাকর্ষণ বা বিদ্যুৎ চৌন্বকীয় «fs ছাড়াও সবল কিংবা দুর্বল নিউক্লিয়ার শক্তিও হতে পারে!",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09931,
+              0.37895,
+              0.89793,
+              0.53263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রমাণের সঙ্গে নিয়মের মিলই মুখ্য।"
+      ],
+      "memory_cue": "প্রমাণের সঙ্গে নিয়মের মিলই মুখ্য।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_1_2",
+      "chapter_id": "ssc_physics_bn_2026_ch01",
+      "number": "1.2",
+      "title": "পদার্থবিজ্ঞানের পরিসর",
+      "pdf_page_start": 8,
+      "heading_line": 13,
+      "heading_bbox": [
+        0.10828,
+        0.56368,
+        0.65448,
+        0.59105
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Scope of Physics",
+      "pdf_page_end": 10,
+      "ocr_title": "পদার্থবিজ্ঞানের পরিসর",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "পদার্থবিজ্ঞানের পরিসর ক্ষুদ্র কণা থেকে মহাবিশ্ব পর্যন্ত বিস্তৃত।",
+      "description_blocks": [
+        {
+          "text": "বলবিদ্যা গতি, তাপবিদ্যা তাপ-শক্তি, তড়িৎচুম্বকত্ব আধান-ক্ষেত্র এবং আলোকবিদ্যা আলোর আচরণ নিয়ে কাজ করে। প্রযুক্তিতে এই শাখাগুলো যুক্ত হয়।",
+          "pdf_page": 8,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বস্তুর মাপ বদলালে প্রয়োজনীয় মডেলও বদলাতে পারে।",
+          "pdf_page": 8,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "পর্যন্ত ব্যাখ্যা করতে শিখেছি। এই শেখাটা হয়তো এখনো পূর্ণাঙ্গ নয়-__বিজ্ঞানীরা সেটাকে chet করার",
+          "pdf_page": 9
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_2_recall01",
+          "question": "পরমাণুর আচরণ বুঝতে কোন ক্ষেত্র গুরুত্বপূর্ণ?",
+          "answer": "কোয়ান্টাম ও আধুনিক পদার্থবিজ্ঞান।",
+          "source_pdf_page": 8,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0008.webp",
+      "source_pdf_pages": [
+        8,
+        9
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তাই খুব স্বাভাবিকভাবেই পদার্থবিজ্ঞানের পরিসর অনেক বড়ো।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.10138,
+              0.62316,
+              0.89862,
+              0.92789
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শুধু তা-ই নয়, পদার্থবিজ্ঞানের নানা সুত্রকে ব্যবহার করে নানা ধরনের age গড়ে উঠেছে, সেগুলো আমাদের দৈনন্দিন জীবনে ব্যবহার করি ।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.10138,
+              0.62316,
+              0.89862,
+              0.92789
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞান যেহেতু বিজ্ঞানের প্রাচীনতম শাখা এবং সবচেয়ে মৌলিক শাখা, শুধু তা-ই নয়, বিজ্ঞানের অন্যান্য শাখা কোনো না কোনোভাবে এই শাখাকে ভিত্তি করে গড়ে উঠেছে ।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.10138,
+              0.62316,
+              0.89862,
+              0.92789
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আধুনিক পদার্থবিজ্ঞান: কোয়ান্টাম বলবিজ্ঞান এবং আপেক্ষিক wg ব্যবহার করে যে আধুনিক পদার্থবিজ্ঞান গড়ে উঠেছে, সেগুলো হচ্ছে আণবিক ও পারমাণবিক পদার্থবিজ্ঞান, নিউর্লীয় পদার্থবিজ্ঞান, কঠিন অবস্থার পদার্থবিজ্ঞান এবং কণা পদার্থবিজ্ঞান।",
+            "pdf_page": 9,
+            "bbox_normalized": [
+              0.09931,
+              0.27,
+              0.89586,
+              0.34368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা আগেই বলেছি, পদার্থবিজ্ঞান কিংবা বিজ্ঞানের অন্যান্য শাখাকে ব্যবহার করে পৃথিবীতে নানা ধরনের SYS গড়ে উঠেছে।",
+            "pdf_page": 9,
+            "bbox_normalized": [
+              0.09931,
+              0.35842,
+              0.89931,
+              0.56158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই পদার্থবিজ্ঞানের পরিসর সুবিশাল এবং অনেক গভীর পঠন-পাঠনের সুবিধার জন্য আমরা পদার্থবিজ্ঞানকে দুটি মূল অংশে ভাগ করতে পারি।",
+            "pdf_page": 9,
+            "bbox_normalized": [
+              0.10345,
+              0.11474,
+              0.89724,
+              0.19105
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তাই খুব স্বাভাবিকভাবেই পদার্থবিজ্ঞানের পরিসর অনেক বড়ো।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.10138,
+              0.62316,
+              0.89862,
+              0.92789
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শুধু তা-ই নয়, পদার্থবিজ্ঞানের নানা সুত্রকে ব্যবহার করে নানা ধরনের age গড়ে উঠেছে, সেগুলো আমাদের দৈনন্দিন জীবনে ব্যবহার করি ।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.10138,
+              0.62316,
+              0.89862,
+              0.92789
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞান যেহেতু বিজ্ঞানের প্রাচীনতম শাখা এবং সবচেয়ে মৌলিক শাখা, শুধু তা-ই নয়, বিজ্ঞানের অন্যান্য শাখা কোনো না কোনোভাবে এই শাখাকে ভিত্তি করে গড়ে উঠেছে ।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.10138,
+              0.62316,
+              0.89862,
+              0.92789
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আধুনিক পদার্থবিজ্ঞান: কোয়ান্টাম বলবিজ্ঞান এবং আপেক্ষিক wg ব্যবহার করে যে আধুনিক পদার্থবিজ্ঞান গড়ে উঠেছে, সেগুলো হচ্ছে আণবিক ও পারমাণবিক পদার্থবিজ্ঞান, নিউর্লীয় পদার্থবিজ্ঞান, কঠিন অবস্থার পদার্থবিজ্ঞান এবং কণা পদার্থবিজ্ঞান।",
+            "pdf_page": 9,
+            "bbox_normalized": [
+              0.09931,
+              0.27,
+              0.89586,
+              0.34368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আধুনিক পদার্থবিজ্ঞান: কোয়ান্টাম বলবিজ্ঞান এবং আপেক্ষিক wg ব্যবহার করে যে আধুনিক পদার্থবিজ্ঞান গড়ে উঠেছে, সেগুলো হচ্ছে আণবিক ও পারমাণবিক পদার্থবিজ্ঞান, নিউর্লীয় পদার্থবিজ্ঞান, কঠিন অবস্থার পদার্থবিজ্ঞান এবং কণা পদার্থবিজ্ঞান।",
+            "pdf_page": 9,
+            "bbox_normalized": [
+              0.09931,
+              0.27,
+              0.89586,
+              0.34368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা আগেই বলেছি, পদার্থবিজ্ঞান কিংবা বিজ্ঞানের অন্যান্য শাখাকে ব্যবহার করে পৃথিবীতে নানা ধরনের SYS গড়ে উঠেছে।",
+            "pdf_page": 9,
+            "bbox_normalized": [
+              0.09931,
+              0.35842,
+              0.89931,
+              0.56158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বস্তুর মাপ বদলালে প্রয়োজনীয় মডেলও বদলাতে পারে।"
+      ],
+      "memory_cue": "বস্তুর মাপ বদলালে প্রয়োজনীয় মডেলও বদলাতে পারে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_1_3",
+      "chapter_id": "ssc_physics_bn_2026_ch01",
+      "number": "1.3",
+      "title": "পদার্থবিজ্ঞানের ক্রমবিকাশ",
+      "pdf_page_start": 10,
+      "heading_line": 5,
+      "heading_bbox": [
+        0.1069,
+        0.25368,
+        0.78621,
+        0.28105
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Development of Physics",
+      "pdf_page_end": 16,
+      "ocr_title": "পদার্থবিজ্ঞানের ক্রমবিকাশ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "পদার্থবিজ্ঞানের বিকাশ পর্যবেক্ষণ, পরীক্ষা ও ধারণার ধারাবাহিক পরিবর্তনের ইতিহাস।",
+      "description_blocks": [
+        {
+          "text": "ক্লাসিক্যাল বলবিদ্যা বহু দৈনন্দিন ঘটনা ব্যাখ্যা করে। উচ্চ বেগ ও অতিক্ষুদ্র জগতের ঘটনায় আপেক্ষিকতা ও কোয়ান্টাম তত্ত্ব প্রয়োজন হয়।",
+          "pdf_page": 10,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "নতুন তত্ত্ব পুরোনো মডেলের সীমা পরিষ্কার করে।",
+          "pdf_page": 10,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "পদার্থবিজ্ঞানের ইতিহাসকে আমরা কয়েকটি পর্বে ভাগ করে বর্ণনা করতে পারি।",
+          "pdf_page": 10
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_3_recall01",
+          "question": "নিউটনীয় বলবিদ্যা কি দৈনন্দিন কাজে অকার্যকর?",
+          "answer": "না; তার অনুমোদিত সীমায় খুব কার্যকর।",
+          "source_pdf_page": 10,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0010.webp",
+      "source_pdf_pages": [
+        10,
+        11,
+        14
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_1_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রচলিত বিশ্বাসের বিরুদ্ধে কথা বলতে সাহসের প্রয়োজন ছিল।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.09931,
+              0.30684,
+              0.89931,
+              0.51
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তমানে পদার্থবিজ্ঞান বলতে আমরা যে বিষয়টিকে বোঝাই, প্রাচীনকালে সেটি শুরু হয়েছিল জ্যোতিরবিদ্যা, আলোকবিজ্ঞান, গতিবিদ্যা এবং গণিতের গুরুত্বপূর্ণ শাখা জ্যামিতির সমন্বয়ে।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.09931,
+              0.60737,
+              0.90069,
+              0.92158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে বৈজ্ঞানিক প্রক্রিয়ায় তার ধারণাটি প্রমাণের কোনো সুযোগ ছিল না বলে সেটি সবার কাছে গ্রহণযোগ্য ছিল না।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.09931,
+              0.60737,
+              0.90069,
+              0.92158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ্রিক বিজ্ঞান এবং গণিত তার সর্বোচ্চ শিখরে উঠেছিল সর্বকালের একজন শ্রেষ্ঠ বিজ্ঞানী আর্কিমিডিসের (287 BC) সময় (চিত্র ১.০১) 1 তরল পদার্থে BAA বলের বিষয়টি এখনো ইরাতোস্থিনিস (276 BC), যিনি সেই সময়ে সঠিকভাবে পৃথিবীর ব্যাসার্ধ বের করেছিলেন।",
+            "pdf_page": 11,
+            "bbox_normalized": [
+              0.09931,
+              0.11263,
+              0.9,
+              0.26895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইবনে আল হাইয়াম (965) কে আলোকবিজ্ঞানের স্থপতি হিসেবে বিবেচনা করা হয়।",
+            "pdf_page": 11,
+            "bbox_normalized": [
+              0.09586,
+              0.62263,
+              0.90138,
+              0.91211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঘটনাটিকে তাত্তিক পদার্থবিজ্ঞানের বিরাট সাফল্য হিসেবে ধরা হয়।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.10138,
+              0.90421,
+              0.62276,
+              0.92842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রচলিত বিশ্বাসের বিরুদ্ধে কথা বলতে সাহসের প্রয়োজন ছিল।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.09931,
+              0.30684,
+              0.89931,
+              0.51
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তমানে পদার্থবিজ্ঞান বলতে আমরা যে বিষয়টিকে বোঝাই, প্রাচীনকালে সেটি শুরু হয়েছিল জ্যোতিরবিদ্যা, আলোকবিজ্ঞান, গতিবিদ্যা এবং গণিতের গুরুত্বপূর্ণ শাখা জ্যামিতির সমন্বয়ে।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.09931,
+              0.60737,
+              0.90069,
+              0.92158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে বৈজ্ঞানিক প্রক্রিয়ায় তার ধারণাটি প্রমাণের কোনো সুযোগ ছিল না বলে সেটি সবার কাছে গ্রহণযোগ্য ছিল না।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.09931,
+              0.60737,
+              0.90069,
+              0.92158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ্রিক বিজ্ঞান এবং গণিত তার সর্বোচ্চ শিখরে উঠেছিল সর্বকালের একজন শ্রেষ্ঠ বিজ্ঞানী আর্কিমিডিসের (287 BC) সময় (চিত্র ১.০১) 1 তরল পদার্থে BAA বলের বিষয়টি এখনো ইরাতোস্থিনিস (276 BC), যিনি সেই সময়ে সঠিকভাবে পৃথিবীর ব্যাসার্ধ বের করেছিলেন।",
+            "pdf_page": 11,
+            "bbox_normalized": [
+              0.09931,
+              0.11263,
+              0.9,
+              0.26895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "প্রচলিত বিশ্বাসের বিরুদ্ধে কথা বলতে সাহসের প্রয়োজন ছিল।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.09931,
+              0.30684,
+              0.89931,
+              0.51
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তমানে পদার্থবিজ্ঞান বলতে আমরা যে বিষয়টিকে বোঝাই, প্রাচীনকালে সেটি শুরু হয়েছিল জ্যোতিরবিদ্যা, আলোকবিজ্ঞান, গতিবিদ্যা এবং গণিতের গুরুত্বপূর্ণ শাখা জ্যামিতির সমন্বয়ে।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.09931,
+              0.60737,
+              0.90069,
+              0.92158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে বৈজ্ঞানিক প্রক্রিয়ায় তার ধারণাটি প্রমাণের কোনো সুযোগ ছিল না বলে সেটি সবার কাছে গ্রহণযোগ্য ছিল না।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.09931,
+              0.60737,
+              0.90069,
+              0.92158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ্রিক বিজ্ঞান এবং গণিত তার সর্বোচ্চ শিখরে উঠেছিল সর্বকালের একজন শ্রেষ্ঠ বিজ্ঞানী আর্কিমিডিসের (287 BC) সময় (চিত্র ১.০১) 1 তরল পদার্থে BAA বলের বিষয়টি এখনো ইরাতোস্থিনিস (276 BC), যিনি সেই সময়ে সঠিকভাবে পৃথিবীর ব্যাসার্ধ বের করেছিলেন।",
+            "pdf_page": 11,
+            "bbox_normalized": [
+              0.09931,
+              0.11263,
+              0.9,
+              0.26895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "নতুন তত্ত্ব পুরোনো মডেলের সীমা পরিষ্কার করে।"
+      ],
+      "memory_cue": "নতুন তত্ত্ব পুরোনো মডেলের সীমা পরিষ্কার করে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_1_4",
+      "chapter_id": "ssc_physics_bn_2026_ch01",
+      "number": "1.4",
+      "title": "পদার্থবিজ্ঞানের উদ্দেশ্য",
+      "pdf_page_start": 16,
+      "heading_line": 25,
+      "heading_bbox": [
+        0.11241,
+        0.77895,
+        0.71793,
+        0.80632
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Objectives of Physics",
+      "pdf_page_end": 19,
+      "ocr_title": "পদার্থবিজ্ঞানের উদ্দেশ্য",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "পদার্থবিজ্ঞানের লক্ষ্য প্রকৃতির ঘটনা ব্যাখ্যা ও পরীক্ষাযোগ্য পূর্বানুমান তৈরি করা।",
+      "description_blocks": [
+        {
+          "text": "একই নিয়ম দিয়ে বহু ঘটনা বোঝা গেলে জ্ঞান সংক্ষিপ্ত ও কার্যকর হয়। ব্যাখ্যা এবং সেই জ্ঞানের প্রযুক্তিগত প্রয়োগ আলাদা হলেও সম্পর্কিত।",
+          "pdf_page": 16,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কেন ঘটে + কী ঘটবে—দুই প্রশ্ন।",
+          "pdf_page": 16,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_4_recall01",
+          "question": "একটি মডেলের গ্রহণযোগ্যতা কীভাবে পরীক্ষা হয়?",
+          "answer": "তার পূর্বানুমান পর্যবেক্ষণ বা পরীক্ষার সঙ্গে মেলানো হয়।",
+          "source_pdf_page": 16,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0016.webp",
+      "source_pdf_pages": [
+        16,
+        17,
+        18
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_1_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            16
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যেকোনো জ্ঞানের মতোই থেকে বিশাল বিশ্বত্রক্মান্ডের রহস্য উদ্ঘাটন করাই হচ্ছে পদার্থবিজ্ঞানের উদ্দেশ্য।",
+            "pdf_page": 16,
+            "bbox_normalized": [
+              0.10483,
+              0.82316,
+              0.90414,
+              0.95421
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই বিশেষ ধর্মের নাম দেওয়া হলো ইলেকট্রিসিটি বা বৈদ্যুতিক শস্তি (Electricity)!",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.09655,
+              0.14526,
+              0.90276,
+              0.48
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানীরা পরে দেখালেন বিদ্যুৎ চৌম্বকীয় বল এবং দুর্বল নিউক্লিয় বল একই বলের ভিন্ন ভিন্ন রুপ।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.09655,
+              0.14526,
+              0.90276,
+              0.48
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাদেরকে একত্র করে সেই বলের নাম দেওয়া হলো ইলেকন্রো উইক ফোর্স।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.09655,
+              0.14526,
+              0.90276,
+              0.48
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞান যদি শুধু মাধ্যাকর্ষণ বলের অস্তিত্বের কথা ঘোষণা করে থেমে যায়, তাহলে সেটি মোটেও যথেষ্ট নয়।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.10483,
+              0.73368,
+              0.90414,
+              0.92158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানের একটি শাখা হচ্ছে কঠিন অবস্থার পদার্থবিজ্ঞান এবং সেখানে অর্ধপরিবাহী নিয়ে কাজ করা হয়।",
+            "pdf_page": 18,
+            "bbox_normalized": [
+              0.10828,
+              0.49158,
+              0.90276,
+              0.59
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যেকোনো জ্ঞানের মতোই থেকে বিশাল বিশ্বত্রক্মান্ডের রহস্য উদ্ঘাটন করাই হচ্ছে পদার্থবিজ্ঞানের উদ্দেশ্য।",
+            "pdf_page": 16,
+            "bbox_normalized": [
+              0.10483,
+              0.82316,
+              0.90414,
+              0.95421
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই বিশেষ ধর্মের নাম দেওয়া হলো ইলেকট্রিসিটি বা বৈদ্যুতিক শস্তি (Electricity)!",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.09655,
+              0.14526,
+              0.90276,
+              0.48
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানীরা পরে দেখালেন বিদ্যুৎ চৌম্বকীয় বল এবং দুর্বল নিউক্লিয় বল একই বলের ভিন্ন ভিন্ন রুপ।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.09655,
+              0.14526,
+              0.90276,
+              0.48
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাদেরকে একত্র করে সেই বলের নাম দেওয়া হলো ইলেকন্রো উইক ফোর্স।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.09655,
+              0.14526,
+              0.90276,
+              0.48
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যেকোনো জ্ঞানের মতোই থেকে বিশাল বিশ্বত্রক্মান্ডের রহস্য উদ্ঘাটন করাই হচ্ছে পদার্থবিজ্ঞানের উদ্দেশ্য।",
+            "pdf_page": 16,
+            "bbox_normalized": [
+              0.10483,
+              0.82316,
+              0.90414,
+              0.95421
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই বিশেষ ধর্মের নাম দেওয়া হলো ইলেকট্রিসিটি বা বৈদ্যুতিক শস্তি (Electricity)!",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.09655,
+              0.14526,
+              0.90276,
+              0.48
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানীরা পরে দেখালেন বিদ্যুৎ চৌম্বকীয় বল এবং দুর্বল নিউক্লিয় বল একই বলের ভিন্ন ভিন্ন রুপ।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.09655,
+              0.14526,
+              0.90276,
+              0.48
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাদেরকে একত্র করে সেই বলের নাম দেওয়া হলো ইলেকন্রো উইক ফোর্স।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.09655,
+              0.14526,
+              0.90276,
+              0.48
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞান যদি শুধু মাধ্যাকর্ষণ বলের অস্তিত্বের কথা ঘোষণা করে থেমে যায়, তাহলে সেটি মোটেও যথেষ্ট নয়।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.10483,
+              0.73368,
+              0.90414,
+              0.92158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানের একটি শাখা হচ্ছে কঠিন অবস্থার পদার্থবিজ্ঞান এবং সেখানে অর্ধপরিবাহী নিয়ে কাজ করা হয়।",
+            "pdf_page": 18,
+            "bbox_normalized": [
+              0.10828,
+              0.49158,
+              0.90276,
+              0.59
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কেন ঘটে + কী ঘটবে—দুই প্রশ্ন।"
+      ],
+      "memory_cue": "কেন ঘটে + কী ঘটবে—দুই প্রশ্ন।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_1_5",
+      "chapter_id": "ssc_physics_bn_2026_ch01",
+      "number": "1.5",
+      "title": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "pdf_page_start": 19,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.11103,
+        0.10474,
+        0.51241,
+        0.13421
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 25,
+      "ocr_title": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "ভৌত রাশি সংখ্যামান ও একক দিয়ে প্রকাশযোগ্য বৈশিষ্ট্য।",
+      "description_blocks": [
+        {
+          "text": "মৌলিক রাশি থেকে লব্ধ রাশি তৈরি হয়। একক বদলালে সংখ্যামান বদলালেও একই পরিমাণ বোঝাতে পারে; মাত্রা রাশির মৌলিক গঠন জানায়।",
+          "pdf_page": 19,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সংখ্যা একা নয়—এককও লেখো।",
+          "pdf_page": 19,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_5_recall01",
+          "question": "বেগ মৌলিক না লব্ধ রাশি?",
+          "answer": "লব্ধ; দৈর্ঘ্য ও সময়ের অনুপাত।",
+          "source_pdf_page": 19,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0019.webp",
+      "source_pdf_pages": [
+        19,
+        20,
+        22,
+        23
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_1_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            25
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0020_01",
+        "ssc_physics_bn_2026_eq_p0023_01",
+        "ssc_physics_bn_2026_eq_p0024_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তার অর্থ প্রকৃত বিজ্ঞান করতে হলে সবকিছুর পরিমাপ করতে হয়।",
+            "pdf_page": 19,
+            "bbox_normalized": [
+              0.10552,
+              0.19421,
+              0.90828,
+              0.35
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই ভৌতজগতে অসংখ্য বিষয় রয়েছে, যা পরিমাপ করা ASI উদাহরণ দেওয়ার জন্য বলা যেতে পারে, কোনো কিছুর দৈর্ঘ্য, প্রস্থ, উচ্চতা, আয়তন, ওজন, তাপমাত্রা, রং, কাঠিন্য, তার অবস্থান, বেগ, তার ভেতরকার উপাদান, বিদ্যুৎ পরিবাহিতা, অপরিবাহিতা, স্থিতিস্থাপকতা, তাপ পরিবাহিতা, অপরিবাহিতা, ঘনত্ব, আপেক্ষিক তাপ, চাপ, গলনাঙ্ক, স্ফুটনাঙ্ক ইত্যাদি, অর্থাৎ আমরা বলে শেষ করতে পারব না।",
+            "pdf_page": 19,
+            "bbox_normalized": [
+              0.10414,
+              0.68632,
+              0.90828,
+              0.94737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই সাতটি মৌলিক রাশির আন্তর্জাতিকভাবে স্বীকৃত সাতটি একককে বলে SI একক, (SI এসেছে ফরাসি ভাষার Systeme International d’Unites কথাটি থেকে) এবং সেগুলো 9.09 টেবিলে দেখানো হয়েছে ।১.০২ টেবিলে অনেক বড়ো থেকে অনেক ছোটো কিছু দুরত্ব, ভর এবং সময় দেখানো হয়েছে।",
+            "pdf_page": 20,
+            "bbox_normalized": [
+              0.1069,
+              0.13316,
+              0.90483,
+              0.23632
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিজ্ঞান বা পদার্থবিজ্ঞান চর্চা করার জন্য আমাদের নানা কিছু পরিমাপ করতে হয়।",
+            "pdf_page": 22,
+            "bbox_normalized": [
+              0.10276,
+              0.77632,
+              0.90483,
+              0.90526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা রাশি কোন একক দিয়ে প্রকাশ করা যায়, সেটি আমাদের জানতেই হয়।",
+            "pdf_page": 23,
+            "bbox_normalized": [
+              0.09862,
+              0.51684,
+              0.90069,
+              0.7
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রায়ই রাশিটি কোন কোন মৌলিক রাশি (দৈর্ঘ্য 7, সময় T, ভর M ইত্যাদি) দিয়ে কীভাবে তৈরি হয়েছে, সেটাও জানা থাকতে হয়।",
+            "pdf_page": 23,
+            "bbox_normalized": [
+              0.09862,
+              0.51684,
+              0.90069,
+              0.7
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তার অর্থ প্রকৃত বিজ্ঞান করতে হলে সবকিছুর পরিমাপ করতে হয়।",
+            "pdf_page": 19,
+            "bbox_normalized": [
+              0.10552,
+              0.19421,
+              0.90828,
+              0.35
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই ভৌতজগতে অসংখ্য বিষয় রয়েছে, যা পরিমাপ করা ASI উদাহরণ দেওয়ার জন্য বলা যেতে পারে, কোনো কিছুর দৈর্ঘ্য, প্রস্থ, উচ্চতা, আয়তন, ওজন, তাপমাত্রা, রং, কাঠিন্য, তার অবস্থান, বেগ, তার ভেতরকার উপাদান, বিদ্যুৎ পরিবাহিতা, অপরিবাহিতা, স্থিতিস্থাপকতা, তাপ পরিবাহিতা, অপরিবাহিতা, ঘনত্ব, আপেক্ষিক তাপ, চাপ, গলনাঙ্ক, স্ফুটনাঙ্ক ইত্যাদি, অর্থাৎ আমরা বলে শেষ করতে পারব না।",
+            "pdf_page": 19,
+            "bbox_normalized": [
+              0.10414,
+              0.68632,
+              0.90828,
+              0.94737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই সাতটি মৌলিক রাশির আন্তর্জাতিকভাবে স্বীকৃত সাতটি একককে বলে SI একক, (SI এসেছে ফরাসি ভাষার Systeme International d’Unites কথাটি থেকে) এবং সেগুলো 9.09 টেবিলে দেখানো হয়েছে ।১.০২ টেবিলে অনেক বড়ো থেকে অনেক ছোটো কিছু দুরত্ব, ভর এবং সময় দেখানো হয়েছে।",
+            "pdf_page": 20,
+            "bbox_normalized": [
+              0.1069,
+              0.13316,
+              0.90483,
+              0.23632
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিজ্ঞান বা পদার্থবিজ্ঞান চর্চা করার জন্য আমাদের নানা কিছু পরিমাপ করতে হয়।",
+            "pdf_page": 22,
+            "bbox_normalized": [
+              0.10276,
+              0.77632,
+              0.90483,
+              0.90526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এই ভৌতজগতে অসংখ্য বিষয় রয়েছে, যা পরিমাপ করা ASI উদাহরণ দেওয়ার জন্য বলা যেতে পারে, কোনো কিছুর দৈর্ঘ্য, প্রস্থ, উচ্চতা, আয়তন, ওজন, তাপমাত্রা, রং, কাঠিন্য, তার অবস্থান, বেগ, তার ভেতরকার উপাদান, বিদ্যুৎ পরিবাহিতা, অপরিবাহিতা, স্থিতিস্থাপকতা, তাপ পরিবাহিতা, অপরিবাহিতা, ঘনত্ব, আপেক্ষিক তাপ, চাপ, গলনাঙ্ক, স্ফুটনাঙ্ক ইত্যাদি, অর্থাৎ আমরা বলে শেষ করতে পারব না।",
+            "pdf_page": 19,
+            "bbox_normalized": [
+              0.10414,
+              0.68632,
+              0.90828,
+              0.94737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই সাতটি মৌলিক রাশির আন্তর্জাতিকভাবে স্বীকৃত সাতটি একককে বলে SI একক, (SI এসেছে ফরাসি ভাষার Systeme International d’Unites কথাটি থেকে) এবং সেগুলো 9.09 টেবিলে দেখানো হয়েছে ।১.০২ টেবিলে অনেক বড়ো থেকে অনেক ছোটো কিছু দুরত্ব, ভর এবং সময় দেখানো হয়েছে।",
+            "pdf_page": 20,
+            "bbox_normalized": [
+              0.1069,
+              0.13316,
+              0.90483,
+              0.23632
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সংখ্যা একা নয়—এককও লেখো।"
+      ],
+      "memory_cue": "সংখ্যা একা নয়—এককও লেখো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_1_6",
+      "chapter_id": "ssc_physics_bn_2026_ch01",
+      "number": "1.6",
+      "title": "পরিমাপের যন্ত্রপাতি",
+      "pdf_page_start": 25,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10207,
+        0.10789,
+        0.71724,
+        0.13474
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Measuring Instruments",
+      "pdf_page_end": 31,
+      "ocr_title": "পরিমাপের যন্দ্রপাতি",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "যন্ত্রের ক্ষুদ্রতম পাঠ ও সীমা অনুযায়ী পরিমাপের সূক্ষ্মতা নির্ধারিত হয়।",
+      "description_blocks": [
+        {
+          "text": "স্কেল, ভার্নিয়ার ক্যালিপার্স ও স্ক্রু গেজ ভিন্ন মাপের জন্য উপযোগী। পাঠের সঙ্গে শূন্য সংশোধন ও দৃষ্টির সঠিক অবস্থান বিবেচনা করো।",
+          "pdf_page": 25,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "যন্ত্রের পাঠ + শূন্য সংশোধন = সংশোধিত মাপ।",
+          "pdf_page": 25,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_6_recall01",
+          "question": "শূন্য ত্রুটি থাকলে কী করতে হয়?",
+          "answer": "চিহ্ন অনুযায়ী উপযুক্ত শূন্য সংশোধন প্রয়োগ করতে হয়।",
+          "source_pdf_page": 25,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0025.webp",
+      "source_pdf_pages": [
+        25,
+        26,
+        27
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_1_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            31
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0026_01",
+        "ssc_physics_bn_2026_eq_p0030_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ছোটখাটো দৈর্ঘ্য মাপার জন্য মিটার স্কেল ব্যবহার করা হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.09931,
+              0.34368,
+              0.90138,
+              0.44632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ ভার্নিয়ার স্কেলের প্রত্যেকটা ভাগের দৈর্ঘ্য হচ্ছে — mm, যেটা নাকি এক মিলিমিটার থেকে 7 মিলিমিটার কম।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.09517,
+              0.69211,
+              0.90345,
+              0.93105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো দৈর্ঘ্য মাপার সময় মিলিমিটারের সর্বশেষ দাগ পর্যন্ত মেপে ভার্নিয়ার স্কেলের দিকে তাকাতে হয়।",
+            "pdf_page": 26,
+            "bbox_normalized": [
+              0.09517,
+              0.76895,
+              0.9,
+              0.89947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভার্নিয়ার স্কেলের কোন দাগটি মূল স্কেলের মিলিমিটার দাগের সাথে হুবহু মিলে গেছে বা সমপাতন হয়েছে সেটি বের করে সেই দাগ সংখ্যাকে ভার্নিয়ার Kae দিয়ে গুণ দিতে হয়।",
+            "pdf_page": 26,
+            "bbox_normalized": [
+              0.09517,
+              0.76895,
+              0.9,
+              0.89947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভার্নিয়ার স্কেলের পরিবর্তে একটা স্কুকে ঘুরিয়ে (চিত্র ১.০১) স্কেলকে সামনে-পেছনে নিয়েও স্কু-গেইজ (Screw Gauge) নামে বিশেষ একধরনের স্কেলে দৈর্ঘ্য মাপা হয়।",
+            "pdf_page": 27,
+            "bbox_normalized": [
+              0.09931,
+              0.50053,
+              0.89931,
+              0.62895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে স্কুর ঘাট (thread) অত্যন্ত HH রাখা হয় এবং পুরো একবার ঘোরানোর পর স্কেল লাগানো স্কুটি হয়তো 1 mm অগ্রসর হয়।",
+            "pdf_page": 27,
+            "bbox_normalized": [
+              0.09931,
+              0.50053,
+              0.89931,
+              0.62895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ছোটখাটো দৈর্ঘ্য মাপার জন্য মিটার স্কেল ব্যবহার করা হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.09931,
+              0.34368,
+              0.90138,
+              0.44632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ ভার্নিয়ার স্কেলের প্রত্যেকটা ভাগের দৈর্ঘ্য হচ্ছে — mm, যেটা নাকি এক মিলিমিটার থেকে 7 মিলিমিটার কম।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.09517,
+              0.69211,
+              0.90345,
+              0.93105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো দৈর্ঘ্য মাপার সময় মিলিমিটারের সর্বশেষ দাগ পর্যন্ত মেপে ভার্নিয়ার স্কেলের দিকে তাকাতে হয়।",
+            "pdf_page": 26,
+            "bbox_normalized": [
+              0.09517,
+              0.76895,
+              0.9,
+              0.89947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভার্নিয়ার স্কেলের কোন দাগটি মূল স্কেলের মিলিমিটার দাগের সাথে হুবহু মিলে গেছে বা সমপাতন হয়েছে সেটি বের করে সেই দাগ সংখ্যাকে ভার্নিয়ার Kae দিয়ে গুণ দিতে হয়।",
+            "pdf_page": 26,
+            "bbox_normalized": [
+              0.09517,
+              0.76895,
+              0.9,
+              0.89947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অর্থাৎ ভার্নিয়ার স্কেলের প্রত্যেকটা ভাগের দৈর্ঘ্য হচ্ছে — mm, যেটা নাকি এক মিলিমিটার থেকে 7 মিলিমিটার কম।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.09517,
+              0.69211,
+              0.90345,
+              0.93105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "যন্ত্রের পাঠ + শূন্য সংশোধন = সংশোধিত মাপ।"
+      ],
+      "memory_cue": "যন্ত্রের পাঠ + শূন্য সংশোধন = সংশোধিত মাপ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_1_7",
+      "chapter_id": "ssc_physics_bn_2026_ch01",
+      "number": "1.7",
+      "title": "পরিমাপের ত্রুটি ও নির্ভুলতা",
+      "pdf_page_start": 31,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.1069,
+        0.10737,
+        0.89379,
+        0.13316
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Error and accuracy of measurements",
+      "pdf_page_end": 36,
+      "ocr_title": "পরিমাপের জুটি ও নির্ভুলতা",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "কোনো পরিমাপই সীমাহীন নির্ভুল নয়; অনিশ্চয়তা তার সীমা বোঝায়।",
+      "description_blocks": [
+        {
+          "text": "দৈব বিচ্যুতি বারবার মাপের ছড়ানোতে দেখা যায়; সুশৃঙ্খল ত্রুটি সব পাঠকে একই দিকে সরাতে পারে। শুধু গড় নিলে দ্বিতীয়টি দূর হয় না।",
+          "pdf_page": 31,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "নির্ভুলতা, সূক্ষ্মতা ও অনিশ্চয়তা আলাদা ধারণা।",
+          "pdf_page": 31,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_7_recall01",
+          "question": "একই ভুল শূন্যবিন্দুতে বহুবার মাপলে সমস্যা মেটে?",
+          "answer": "না; যন্ত্রের সুশৃঙ্খল ত্রুটি সংশোধন করতে হবে।",
+          "source_pdf_page": 31,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0031.webp",
+      "source_pdf_pages": [
+        31,
+        32
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_1_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            31,
+            35
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0032_01",
+        "ssc_physics_bn_2026_eq_p0032_02",
+        "ssc_physics_bn_2026_eq_p0032_03",
+        "ssc_physics_bn_2026_eq_p0033_01",
+        "ssc_physics_bn_2026_eq_p0033_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কাজেই কতটুকু নির্ভুলভাবে পরিমাপ করা সম্ভব তার একটি সীমা আছে অর্থাৎ পরিমাপে ত্রুটি থাকা খুবই স্বাভাবিক | তবে পরিমাপ কতটুকু নির্ভুল হয়েছে তারও একটি পরিমাপ থাকতে হয়।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.09862,
+              0.16053,
+              0.9,
+              0.39474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ত্রুটি একটি নেতিবাচক শব্দ এবং “পরিমাপে ত্রুটি, বলা হলে আমাদের মনে হয়, যে মানুষটি পরিমাপ করেছে সে তার দায়িত্ব সঠিকভাবে পালন না করায় একটি ত্রুটি হয়েছে।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.09862,
+              0.16053,
+              0.9,
+              0.39474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে পরিমাপ করছে;তার অবহেলার কারণে কখনো কখনো ত্রুটি হতে পারে কিন্তু আমাদের জানতে হবে যে আমরা যে যন্ত্রপাতি দিয়ে পরিমাপ করি সেগুলো কখনো নির্ভুল নয়।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.09862,
+              0.16053,
+              0.9,
+              0.39474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "Oo cm 1 এবারে আমরা নির্ভুলতা কীভাবে পরিমাপ করা যায় সেটা নিয়ে আলোচনা করতে পারি।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.10069,
+              0.84053,
+              0.85172,
+              0.92895
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই চূড়ান্ত ত্রুটি হিসেবে আমরা সবচেয়ে বেশি সম্ভাব্য ত্রুটিকেই ব্যবহার করি।",
+            "pdf_page": 32,
+            "bbox_normalized": [
+              0.09931,
+              0.11316,
+              0.90069,
+              0.21421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু বস্তুটির আপেক্ষিক ত্রুটি 10% কাজেই তার দৈর্ঘ্য পরিমাপ করা হলে সবচেয়ে কম 9 cm এবং সবচেয়ে বেশি 11cm হতে পারে।",
+            "pdf_page": 32,
+            "bbox_normalized": [
+              0.09931,
+              0.63474,
+              0.89586,
+              0.68526
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কাজেই কতটুকু নির্ভুলভাবে পরিমাপ করা সম্ভব তার একটি সীমা আছে অর্থাৎ পরিমাপে ত্রুটি থাকা খুবই স্বাভাবিক | তবে পরিমাপ কতটুকু নির্ভুল হয়েছে তারও একটি পরিমাপ থাকতে হয়।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.09862,
+              0.16053,
+              0.9,
+              0.39474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ত্রুটি একটি নেতিবাচক শব্দ এবং “পরিমাপে ত্রুটি, বলা হলে আমাদের মনে হয়, যে মানুষটি পরিমাপ করেছে সে তার দায়িত্ব সঠিকভাবে পালন না করায় একটি ত্রুটি হয়েছে।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.09862,
+              0.16053,
+              0.9,
+              0.39474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে পরিমাপ করছে;তার অবহেলার কারণে কখনো কখনো ত্রুটি হতে পারে কিন্তু আমাদের জানতে হবে যে আমরা যে যন্ত্রপাতি দিয়ে পরিমাপ করি সেগুলো কখনো নির্ভুল নয়।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.09862,
+              0.16053,
+              0.9,
+              0.39474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "Oo cm 1 এবারে আমরা নির্ভুলতা কীভাবে পরিমাপ করা যায় সেটা নিয়ে আলোচনা করতে পারি।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.10069,
+              0.84053,
+              0.85172,
+              0.92895
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "নির্ভুলতা, সূক্ষ্মতা ও অনিশ্চয়তা আলাদা ধারণা।"
+      ],
+      "memory_cue": "নির্ভুলতা, সূক্ষ্মতা ও অনিশ্চয়তা আলাদা ধারণা।",
+      "formula_ids": [
+        "mean_error",
+        "relative_error"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

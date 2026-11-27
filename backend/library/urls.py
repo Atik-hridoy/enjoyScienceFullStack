@@ -9,6 +9,7 @@ from .views import (
     ReleaseView,
     UpdatesView,
     DownloadView,
+    LabView,
 )
 
 urlpatterns = [
@@ -17,6 +18,7 @@ urlpatterns = [
     path("books/<slug:book_id>/lessons/", LessonsView.as_view()),
     path("books/<slug:book_id>/release/", ReleaseView.as_view()),
     path("books/<slug:book_id>/download/", DownloadView.as_view()),
+    path("labs/<slug:chapter_id>/", LabView.as_view()),
     path("search/", SearchView.as_view()),
     path("formulas/", FormulaView.as_view()),
     path("supplements/", SupplementView.as_view()),

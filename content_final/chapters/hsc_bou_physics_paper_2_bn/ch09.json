@@ -1,0 +1,1913 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_2_bn_ch09",
+  "number": "9",
+  "title": "নিউক্লিয় পদার্থবিজ্ঞান",
+  "pdf_page_start": 335,
+  "pdf_page_end": 372,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_physics_paper_2_bn",
+  "lessons": [
+    {
+      "number": "9.1",
+      "title": "পরমাণু গঠনের ক্রম বিকাশ",
+      "printed_page": 321,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 335,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch09",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_9_1",
+      "pdf_page_end": 337,
+      "overview": "পরমাণুর মডেল নতুন পরীক্ষার প্রমাণে বদলেছে।",
+      "description_blocks": [
+        {
+          "text": "ইলেকট্রনের সন্ধান, scattering ও রেখাবর্ণালী পৃথক সীমা দেখায়। আধুনিক orbital-কে নির্দিষ্ট গ্রহীয় কক্ষপথ মনে করা যায় না।",
+          "pdf_page": 335,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রমাণ বদলালে মডেলের ব্যাখ্যাও উন্নত হয়।",
+          "pdf_page": 335,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "পরমাণু গঠনের ক্রম বিকাশ বর্ণনা করতে পারবেন।",
+          "pdf_page": 335
+        },
+        {
+          "text": "থমসনের পরমাণু মডেল বর্ণনা ও এর ব্যর্থতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 335
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_1_recall01",
+          "question": "রেখাবর্ণালী কোন ধারণার সঙ্গে সম্পর্কিত?",
+          "answer": "নির্দিষ্ট শক্তিস্তরের মধ্যে শক্তি পরিবর্তন।",
+          "source_pdf_page": 335,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0335.webp",
+      "source_pdf_pages": [
+        335,
+        336
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_9_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            336
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0336_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0337_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সেজন্য পদার্থের এই ক্ষুদ্রতম কণাগুলি অ্যাটম (Atom) বা পরমাণু নামে অভিহিত করা হয়।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.11765,
+              0.70418,
+              0.88842,
+              0.89479
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অধিক প্রোটন বিশিষ্ট নিউক্লিয়াসে স্বত:র্স্ফুত ভাঙ্গন ঘটে এবং তা থেকে বিভিন্ন ধরণের তেজস্ক্রিয় রশ্মি নির্গত হয়।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.11765,
+              0.22533,
+              0.88804,
+              0.51812
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ্রীক দার্শনিক ডেমোক্রিটাস (Democritus) এবং আরো অনেক তৎ-সমসাময়িক বিজ্ঞানীগণ বলেন পদার্থ মাত্রই বিচ্ছিন্ন কণা দিয়ে তৈরি এবং এই কণাগুলো অবিভাজ্য।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.11765,
+              0.70418,
+              0.88842,
+              0.89479
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর থেকে এটি প্রমাণিত হয় যে, মৌলের পরমাণুকে অবিভাজ্য কণা বলা চলে না এবং সব পরমাণুরই অন্যতম উপাদান হলো ইলেকট্রন।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.36297
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন পরমাণুকে উত্তেজিত করা হয় তখন ইলেকট্রনগুলো পরমাণুর মধ্যে অগ্রপশ্চাৎ কম্পিত হতে থাকে এবং সেকারণে অবলোহিত, দৃশ্য এবং অতিবেগুনী রশ্মি নির্গত হয়।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.11765,
+              0.36842,
+              0.88803,
+              0.87236
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শূন্য মাধ্যমে তড়িৎ প্রবাহিত হয় কিনা তা জানার জন্য পরীক্ষা চালানো হলো।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.36297
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সেজন্য পদার্থের এই ক্ষুদ্রতম কণাগুলি অ্যাটম (Atom) বা পরমাণু নামে অভিহিত করা হয়।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.11765,
+              0.70418,
+              0.88842,
+              0.89479
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অধিক প্রোটন বিশিষ্ট নিউক্লিয়াসে স্বত:র্স্ফুত ভাঙ্গন ঘটে এবং তা থেকে বিভিন্ন ধরণের তেজস্ক্রিয় রশ্মি নির্গত হয়।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.11765,
+              0.22533,
+              0.88804,
+              0.51812
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ্রীক দার্শনিক ডেমোক্রিটাস (Democritus) এবং আরো অনেক তৎ-সমসাময়িক বিজ্ঞানীগণ বলেন পদার্থ মাত্রই বিচ্ছিন্ন কণা দিয়ে তৈরি এবং এই কণাগুলো অবিভাজ্য।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.11765,
+              0.70418,
+              0.88842,
+              0.89479
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর থেকে এটি প্রমাণিত হয় যে, মৌলের পরমাণুকে অবিভাজ্য কণা বলা চলে না এবং সব পরমাণুরই অন্যতম উপাদান হলো ইলেকট্রন।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.36297
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "গ্রীক দার্শনিক ডেমোক্রিটাস (Democritus) এবং আরো অনেক তৎ-সমসাময়িক বিজ্ঞানীগণ বলেন পদার্থ মাত্রই বিচ্ছিন্ন কণা দিয়ে তৈরি এবং এই কণাগুলো অবিভাজ্য।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.11765,
+              0.70418,
+              0.88842,
+              0.89479
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর থেকে এটি প্রমাণিত হয় যে, মৌলের পরমাণুকে অবিভাজ্য কণা বলা চলে না এবং সব পরমাণুরই অন্যতম উপাদান হলো ইলেকট্রন।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.36297
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শূন্য মাধ্যমে তড়িৎ প্রবাহিত হয় কিনা তা জানার জন্য পরীক্ষা চালানো হলো।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.36297
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রমাণ বদলালে মডেলের ব্যাখ্যাও উন্নত হয়।"
+      ],
+      "memory_cue": "প্রমাণ বদলালে মডেলের ব্যাখ্যাও উন্নত হয়।",
+      "formula_ids": [
+        "photon"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "9.2",
+      "title": "রাদারফোর্ডের পরমাণু মডেল",
+      "printed_page": 324,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 335,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch09",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_9_2",
+      "pdf_page_end": 337,
+      "overview": "রাদারফোর্ড scattering-এ পরমাণুর ক্ষুদ্র ঘন নিউক্লিয়াসের ধারণা আসে।",
+      "description_blocks": [
+        {
+          "text": "বেশির ভাগ কণা সোজা যায়, অল্প কয়েকটি বড় কোণে বেঁকে যায়। ক্লাসিক্যাল মডেল একা পরমাণুর স্থায়িত্ব পুরো ব্যাখ্যা করতে পারে না।",
+          "pdf_page": 335,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অধিকাংশ স্থান তুলনামূলক ফাঁকা।",
+          "pdf_page": 335,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "পরমাণু গঠনের ক্রম বিকাশ বর্ণনা করতে পারবেন।",
+          "pdf_page": 335
+        },
+        {
+          "text": "থমসনের পরমাণু মডেল বর্ণনা ও এর ব্যর্থতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 335
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_2_recall01",
+          "question": "বড় বিচ্যুতি কী নির্দেশ করে?",
+          "answer": "ক্ষুদ্র অঞ্চলে ঘন ধনাত্মক আধান ও ভর।",
+          "source_pdf_page": 335,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0335.webp",
+      "source_pdf_pages": [
+        335,
+        336
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_9_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            336
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0336_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0337_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সেজন্য পদার্থের এই ক্ষুদ্রতম কণাগুলি অ্যাটম (Atom) বা পরমাণু নামে অভিহিত করা হয়।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.11765,
+              0.70418,
+              0.88842,
+              0.89479
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অধিক প্রোটন বিশিষ্ট নিউক্লিয়াসে স্বত:র্স্ফুত ভাঙ্গন ঘটে এবং তা থেকে বিভিন্ন ধরণের তেজস্ক্রিয় রশ্মি নির্গত হয়।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.11765,
+              0.22533,
+              0.88804,
+              0.51812
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ্রীক দার্শনিক ডেমোক্রিটাস (Democritus) এবং আরো অনেক তৎ-সমসাময়িক বিজ্ঞানীগণ বলেন পদার্থ মাত্রই বিচ্ছিন্ন কণা দিয়ে তৈরি এবং এই কণাগুলো অবিভাজ্য।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.11765,
+              0.70418,
+              0.88842,
+              0.89479
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর থেকে এটি প্রমাণিত হয় যে, মৌলের পরমাণুকে অবিভাজ্য কণা বলা চলে না এবং সব পরমাণুরই অন্যতম উপাদান হলো ইলেকট্রন।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.36297
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্লাম পুডিং মডেল অনুসারে প্রত্যেকটি ইলেকট্রন সুষমভাবে ধনাত্মক চার্জে চার্জিত গোলকের কেন্দ্রের দিকে আকর্ষিত হয়।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.11765,
+              0.36842,
+              0.88803,
+              0.87236
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন পরমাণুকে উত্তেজিত করা হয় তখন ইলেকট্রনগুলো পরমাণুর মধ্যে অগ্রপশ্চাৎ কম্পিত হতে থাকে এবং সেকারণে অবলোহিত, দৃশ্য এবং অতিবেগুনী রশ্মি নির্গত হয়।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.11765,
+              0.36842,
+              0.88803,
+              0.87236
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সেজন্য পদার্থের এই ক্ষুদ্রতম কণাগুলি অ্যাটম (Atom) বা পরমাণু নামে অভিহিত করা হয়।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.11765,
+              0.70418,
+              0.88842,
+              0.89479
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অধিক প্রোটন বিশিষ্ট নিউক্লিয়াসে স্বত:র্স্ফুত ভাঙ্গন ঘটে এবং তা থেকে বিভিন্ন ধরণের তেজস্ক্রিয় রশ্মি নির্গত হয়।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.11765,
+              0.22533,
+              0.88804,
+              0.51812
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ্রীক দার্শনিক ডেমোক্রিটাস (Democritus) এবং আরো অনেক তৎ-সমসাময়িক বিজ্ঞানীগণ বলেন পদার্থ মাত্রই বিচ্ছিন্ন কণা দিয়ে তৈরি এবং এই কণাগুলো অবিভাজ্য।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.11765,
+              0.70418,
+              0.88842,
+              0.89479
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর থেকে এটি প্রমাণিত হয় যে, মৌলের পরমাণুকে অবিভাজ্য কণা বলা চলে না এবং সব পরমাণুরই অন্যতম উপাদান হলো ইলেকট্রন।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.36297
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "গ্রীক দার্শনিক ডেমোক্রিটাস (Democritus) এবং আরো অনেক তৎ-সমসাময়িক বিজ্ঞানীগণ বলেন পদার্থ মাত্রই বিচ্ছিন্ন কণা দিয়ে তৈরি এবং এই কণাগুলো অবিভাজ্য।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.11765,
+              0.70418,
+              0.88842,
+              0.89479
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর থেকে এটি প্রমাণিত হয় যে, মৌলের পরমাণুকে অবিভাজ্য কণা বলা চলে না এবং সব পরমাণুরই অন্যতম উপাদান হলো ইলেকট্রন।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.36297
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অধিকাংশ স্থান তুলনামূলক ফাঁকা।"
+      ],
+      "memory_cue": "অধিকাংশ স্থান তুলনামূলক ফাঁকা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "9.3",
+      "title": "বোরের পরমাণু মডেল",
+      "printed_page": 327,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 337,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch09",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_9_3",
+      "pdf_page_end": 345,
+      "overview": "বোর মডেলে হাইড্রোজেনসদৃশ এক-ইলেকট্রন ব্যবস্থার শক্তিস্তর quantized।",
+      "description_blocks": [
+        {
+          "text": "স্তরান্তরে ফোটনের শক্তি স্তরদ্বয়ের পার্থক্যের সমান। বহু-ইলেকট্রন পরমাণুতে সরল বোর সূত্র সীমিত।",
+          "pdf_page": 337,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "উচ্চ স্তর থেকে নিম্নে গেলে ফোটন নির্গত।",
+          "pdf_page": 337,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_3_recall01",
+          "question": "স্তরান্তরে hf কীসের সমান?",
+          "answer": "শক্তিস্তরের পার্থক্যের মান।",
+          "source_pdf_page": 337,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0337.webp",
+      "source_pdf_pages": [
+        337,
+        340
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_9_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            338,
+            339,
+            345
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0337_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0338_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0339_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0341_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0342_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0343_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0344_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0344_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0345_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "থমসনের পরমাণু মডেল : একটি নিরেট ধনাত্মক গোলক এবং এই গোলকের মধ্যে বিক্ষিপ্তভাবে ইলেকট্রনগুলো ছড়ানো আছে ঠিক যেমন পুডিং এর মধ্যে কিসমিস ছড়ানো থাকে।",
+            "pdf_page": 337,
+            "bbox_normalized": [
+              0.1251,
+              0.32964,
+              0.87787,
+              0.51994
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "একই মৌলিক পদার্থের পরমাণুগুলো একই প্রকারের, কিন্তু বিভিন্ন মৌলিক পদার্থের পরমাণুগুলো বিভিন্ন।",
+            "pdf_page": 337,
+            "bbox_normalized": [
+              0.1251,
+              0.32964,
+              0.87787,
+              0.51994
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যেহেতু প্রতিটি পরমাণু বৈদ্যুতিকভাবে নিরপেক্ষ, সুতরাং এতে কিছু ধনাত্মক চার্জ আছে এবং এর চার্জ ইলেকট্রনগুলোর ঋণাত্মক চার্জের সমান হওয়া অত্যাবশ্যক।",
+            "pdf_page": 337,
+            "bbox_normalized": [
+              0.1251,
+              0.32964,
+              0.87787,
+              0.51994
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ইলেকট্রনগুলো বিচ্ছিন্নভাবে নিউক্লিয়াসের চারিদিকে ছড়িয়ে প্রত্যেকে এমন দূরত্বে থেকে আবর্তন করছে যেন ইলেকট্রনগুলো প্রত্যেকের কেন্দ্রমুখী বল ও নিউক্লিয়াসের সাথে তার কুলম্বীয় বল সমান হয়।",
+            "pdf_page": 340,
+            "bbox_normalized": [
+              0.1251,
+              0.2357,
+              0.87785,
+              0.426
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "রাদারফোর্ড পরমাণু মডেল : নিউক্লিয়াসে অল্প পরিসরে পরমাণুর প্রায় সমস্ত ভর ও ধনাত্মক চার্জ কেন্দ্রীভূত আছে।",
+            "pdf_page": 340,
+            "bbox_normalized": [
+              0.1251,
+              0.2357,
+              0.87785,
+              0.426
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এই ভাবে ক্রমান্বয়ে নিউক্লিয়াসের দিকে এগিয়ে গিয়ে নিউক্লিয়াসকে আঘাত করবে ফলে পরমাণুটি ধ্বংস হয়ে যাবে।",
+            "pdf_page": 340,
+            "bbox_normalized": [
+              0.1251,
+              0.2357,
+              0.87785,
+              0.426
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "থমসনের পরমাণু মডেল : একটি নিরেট ধনাত্মক গোলক এবং এই গোলকের মধ্যে বিক্ষিপ্তভাবে ইলেকট্রনগুলো ছড়ানো আছে ঠিক যেমন পুডিং এর মধ্যে কিসমিস ছড়ানো থাকে।",
+            "pdf_page": 337,
+            "bbox_normalized": [
+              0.1251,
+              0.32964,
+              0.87787,
+              0.51994
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "একই মৌলিক পদার্থের পরমাণুগুলো একই প্রকারের, কিন্তু বিভিন্ন মৌলিক পদার্থের পরমাণুগুলো বিভিন্ন।",
+            "pdf_page": 337,
+            "bbox_normalized": [
+              0.1251,
+              0.32964,
+              0.87787,
+              0.51994
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যেহেতু প্রতিটি পরমাণু বৈদ্যুতিকভাবে নিরপেক্ষ, সুতরাং এতে কিছু ধনাত্মক চার্জ আছে এবং এর চার্জ ইলেকট্রনগুলোর ঋণাত্মক চার্জের সমান হওয়া অত্যাবশ্যক।",
+            "pdf_page": 337,
+            "bbox_normalized": [
+              0.1251,
+              0.32964,
+              0.87787,
+              0.51994
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ইলেকট্রনগুলো বিচ্ছিন্নভাবে নিউক্লিয়াসের চারিদিকে ছড়িয়ে প্রত্যেকে এমন দূরত্বে থেকে আবর্তন করছে যেন ইলেকট্রনগুলো প্রত্যেকের কেন্দ্রমুখী বল ও নিউক্লিয়াসের সাথে তার কুলম্বীয় বল সমান হয়।",
+            "pdf_page": 340,
+            "bbox_normalized": [
+              0.1251,
+              0.2357,
+              0.87785,
+              0.426
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "উচ্চ স্তর থেকে নিম্নে গেলে ফোটন নির্গত।"
+      ],
+      "memory_cue": "উচ্চ স্তর থেকে নিম্নে গেলে ফোটন নির্গত।",
+      "formula_ids": [
+        "bohr_energy",
+        "photon"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "9.4",
+      "title": "নিউক্লিয়াসের গঠন",
+      "printed_page": 335,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 345,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch09",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_9_4",
+      "pdf_page_end": 352,
+      "overview": "নিউক্লিয়াসে প্রোটন ও নিউট্রন থাকে; Z ও A দিয়ে পরিচয় প্রকাশিত হয়।",
+      "description_blocks": [
+        {
+          "text": "বন্ধনশক্তি মুক্ত নিউক্লিয়নের তুলনায় ভরঘাটতির সঙ্গে সম্পর্কিত। স্থায়িত্ব তুলনায় প্রতি নিউক্লিয়ন বন্ধনশক্তি উপযোগী।",
+          "pdf_page": 345,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "A=Z+N।",
+          "pdf_page": 345,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_4_recall01",
+          "question": "আইসোটোপে কোন সংখ্যা একই?",
+          "answer": "Z।",
+          "source_pdf_page": 345,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0345.webp",
+      "source_pdf_pages": [
+        345,
+        348,
+        349,
+        350
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_9_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            345
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0345_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0346_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0347_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0348_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0349_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0350_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0350_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0350_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0351_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0352_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0352_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "শুধু মাত্র সংক্রমণ কালে তড়িৎচৌম্বকীয় বিকিরণ নিংসৃত বা শোষিত হয়।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.1251,
+              0.54539,
+              0.87781,
+              0.61754
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বোরের তত্ত্বের স্বীকার্য : প্রথম স্বীকার্য: কোনো পরমাণুর ইলেকট্রনগুলো কতকগুলি অনুমোদিত কক্ষপথে বৃত্তাকার পথে আবর্তন করে।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.1251,
+              0.43782,
+              0.87784,
+              0.5057
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অনুমোদিত কক্ষপথে আবর্তন কালে ইলেকট্রন কোন শক্তি বিকিরণ বা শোষণ করেনা।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.1251,
+              0.43782,
+              0.87784,
+              0.5057
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বোরের তৃতীয় স্বীকার্য: কোন ইলেকট্রনের এক স্থায়ী কক্ষপথ থেকে অন্য আর এক স্থায়ী কক্ষপথে সংক্রমিত হওয়া সম্ভব।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.1251,
+              0.54539,
+              0.87781,
+              0.61754
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এখানে আরো উল্লেখ্য যে, এই ক্ষয় ক্রিয়ার সাথে অ্যান্টিনিউট্রিনো নামে আরো একটি কণাও নির্গত হয়।",
+            "pdf_page": 349,
+            "bbox_normalized": [
+              0.11765,
+              0.45145,
+              0.88803,
+              0.59481
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এইজন্যই ভর বোঝাতে শক্তির এককে এবং কখনো শক্তি বোঝাতে ভরের একক ব্যবহার করা হয়।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.11765,
+              0.41721,
+              0.88802,
+              0.58361
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "শুধু মাত্র সংক্রমণ কালে তড়িৎচৌম্বকীয় বিকিরণ নিংসৃত বা শোষিত হয়।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.1251,
+              0.54539,
+              0.87781,
+              0.61754
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বোরের তত্ত্বের স্বীকার্য : প্রথম স্বীকার্য: কোনো পরমাণুর ইলেকট্রনগুলো কতকগুলি অনুমোদিত কক্ষপথে বৃত্তাকার পথে আবর্তন করে।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.1251,
+              0.43782,
+              0.87784,
+              0.5057
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অনুমোদিত কক্ষপথে আবর্তন কালে ইলেকট্রন কোন শক্তি বিকিরণ বা শোষণ করেনা।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.1251,
+              0.43782,
+              0.87784,
+              0.5057
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বোরের তৃতীয় স্বীকার্য: কোন ইলেকট্রনের এক স্থায়ী কক্ষপথ থেকে অন্য আর এক স্থায়ী কক্ষপথে সংক্রমিত হওয়া সম্ভব।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.1251,
+              0.54539,
+              0.87781,
+              0.61754
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "A=Z+N।"
+      ],
+      "memory_cue": "A=Z+N।",
+      "formula_ids": [
+        "mass_energy"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "9.5",
+      "title": "তেজস্ক্রিয়তা",
+      "printed_page": 342,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 352,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch09",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_9_5",
+      "pdf_page_end": 358,
+      "overview": "তেজস্ক্রিয় ক্ষয় পৃথক নিউক্লিয়াসে সম্ভাবনাভিত্তিক কিন্তু বড় নমুনায় নিয়মিত আচরণ দেয়।",
+      "description_blocks": [
+        {
+          "text": "N=N₀e⁻λt এবং activity=λN। একাধিক ক্ষয়শৃঙ্খল মিশলে একক exponential সরাসরি নাও চলতে পারে।",
+          "pdf_page": 352,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অর্ধায়ু ব্যক্তিগত নিউক্লিয়াসের নির্দিষ্ট আয়ু নয়।",
+          "pdf_page": 352,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_5_recall01",
+          "question": "এক অর্ধায়ু পরে activity কত হয়?",
+          "answer": "একই একক ক্ষয়ধারায় প্রায় অর্ধেক।",
+          "source_pdf_page": 352,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0352.webp",
+      "source_pdf_pages": [
+        352,
+        354,
+        355
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_9_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            354,
+            356,
+            358
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0352_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0352_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0353_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0353_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0353_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0354_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0354_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0355_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0355_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0356_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0357_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0357_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0358_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যে সব নিউক্লিয়নে বন্ধন শক্তি যত বেশী অর্থাৎ যত নিউক্লিয়নে বন্ধন দৃঢ় তাদের স্থায়িত্ব তত বেশী, অর্থাৎ তাকে ভাঙ্গতে তত বেশী শক্তি প্রয়োগ করতে হয়।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.19448,
+              0.45863,
+              0.61812
+            ],
+            "score": 12,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৯.৭) নং লেখচিত্রে থেকে দেখা যায় যে সব নিউক্লিয়াসের মধ্যে প্রতিটি নিউক্লিয়নে গড় বন্ধন শক্তি MeV 8 এ কাছাকাছি হলে নিউক্লিয়াসের স্থায়িত্ব বাড়ে।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.19448,
+              0.45863,
+              0.61812
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউক্লিয়াসকে একটি তরল বিন্দুর সঙ্গে তুলনা করলে বিষয়টি ভালো বোঝা যায়।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.19448,
+              0.45863,
+              0.61812
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন তরলের ক্ষুদ্র ক্ষুদ্র বিন্দুর একত্রে মিলিত হয়ে একটি বড় বিন্দুতে পরিনত হবার প্রবণতা দেখা যায়, অপর দিকে খুব বড় বিন্দু ভেঙ্গে যাওয়ার প্রবণতা থাকে।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.19448,
+              0.45863,
+              0.61812
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউক্লিয়াসের উপাদান : নিউক্লিয়াস মূলত প্রোটন ও নিউট্রন নামক দুই প্রকার মৌলিক কণা দিয়ে গঠিত।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.1251,
+              0.68024,
+              0.77453,
+              0.69661
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বন্ধন শক্তি : প্রোটন এবং নিউট্রনগুলো যে শক্তির জন্য নিউক্লিয়াসে আবদ্ধ অবস্থায় থাকে তাকে বন্ধন শক্তি বলে।",
+            "pdf_page": 355,
+            "bbox_normalized": [
+              0.1251,
+              0.39236,
+              0.87783,
+              0.42843
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যে সব নিউক্লিয়নে বন্ধন শক্তি যত বেশী অর্থাৎ যত নিউক্লিয়নে বন্ধন দৃঢ় তাদের স্থায়িত্ব তত বেশী, অর্থাৎ তাকে ভাঙ্গতে তত বেশী শক্তি প্রয়োগ করতে হয়।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.19448,
+              0.45863,
+              0.61812
+            ],
+            "score": 12,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৯.৭) নং লেখচিত্রে থেকে দেখা যায় যে সব নিউক্লিয়াসের মধ্যে প্রতিটি নিউক্লিয়নে গড় বন্ধন শক্তি MeV 8 এ কাছাকাছি হলে নিউক্লিয়াসের স্থায়িত্ব বাড়ে।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.19448,
+              0.45863,
+              0.61812
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউক্লিয়াসকে একটি তরল বিন্দুর সঙ্গে তুলনা করলে বিষয়টি ভালো বোঝা যায়।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.19448,
+              0.45863,
+              0.61812
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন তরলের ক্ষুদ্র ক্ষুদ্র বিন্দুর একত্রে মিলিত হয়ে একটি বড় বিন্দুতে পরিনত হবার প্রবণতা দেখা যায়, অপর দিকে খুব বড় বিন্দু ভেঙ্গে যাওয়ার প্রবণতা থাকে।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.19448,
+              0.45863,
+              0.61812
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বন্ধন শক্তি : প্রোটন এবং নিউট্রনগুলো যে শক্তির জন্য নিউক্লিয়াসে আবদ্ধ অবস্থায় থাকে তাকে বন্ধন শক্তি বলে।",
+            "pdf_page": 355,
+            "bbox_normalized": [
+              0.1251,
+              0.39236,
+              0.87783,
+              0.42843
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অর্ধায়ু ব্যক্তিগত নিউক্লিয়াসের নির্দিষ্ট আয়ু নয়।"
+      ],
+      "memory_cue": "অর্ধায়ু ব্যক্তিগত নিউক্লিয়াসের নির্দিষ্ট আয়ু নয়।",
+      "formula_ids": [
+        "decay"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "9.6",
+      "title": "নিউক্লিয় বিক্রিয়া",
+      "printed_page": 348,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 358,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch09",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_9_6",
+      "pdf_page_end": 361,
+      "overview": "নিউক্লিয় বিক্রিয়ায় আধান, নিউক্লিয়ন সংখ্যা ও শক্তি-ভরবেগের হিসাব রাখতে হয়।",
+      "description_blocks": [
+        {
+          "text": "বিক্রিয়ার আগে-পরে মোট ভরপার্থক্যে Q-value নির্ণয় করা যায়। নির্গত কণা ও শক্তি একই এককপদ্ধতিতে ধরো।",
+          "pdf_page": 358,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সমীকরণে উপরের A ও নিচের Z মিলাও।",
+          "pdf_page": 358,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_6_recall01",
+          "question": "Q>০ হলে বিক্রিয়া কী জানায়?",
+          "answer": "শক্তি মুক্তি পেতে পারে।",
+          "source_pdf_page": 358,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0358.webp",
+      "source_pdf_pages": [
+        358
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_9_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            358
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0358_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0359_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0359_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0360_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0361_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0361_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0361_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এর তাৎপর্য হলো বহুসংখ্যক তেজস্ক্রিয় পরমাণুর মধ্য কোনটি আগে বা কোনটি পরে ক্ষয় হবে বা ভাঙ্গবে তা কখনোই বলা সম্ভব নয়।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88801,
+              0.16662
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং, কোনো তেজস্ক্রিয় পদার্থের একটি পরমাণুর একক সময়ে ভেঙ্গে যাওয়ার সম্ভাব্যতাকে ঐ পদার্থের ক্ষয় ধ্রুবক বলে।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.11765,
+              0.30327,
+              0.88802,
+              0.37755
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন তেজস্ক্রিয় পদার্থের প্ররম্ভিক অক্ষত পরমাণুর সংখ্যা অর্ধেক হতে যে সময় লাগে তাকে অর্ধায়ু বলে।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.17647,
+              0.69873,
+              0.78137,
+              0.71509
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কেবল বলা যায় যে, সময়ের সাপেক্ষে তেজস্ক্রিয় পরমাণুগুলোর ভাঙ্গনের হার বা ক্ষয় ঐ সময় উপস্থিত অক্ষত বা অভগ্ন পরমাণুর সংখ্যার সমানুপাতিক।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88801,
+              0.16662
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং, ক্ষয় ধ্রুবক একটি তেজস্ক্রিয় পরমাণুর একক সময়ে ভাঙ্গনের সম্ভাব্যতা নির্দেশ করে।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.11765,
+              0.30327,
+              0.88802,
+              0.37755
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো তেজস্ক্রিয় পদার্থের ক্ষয় ধ্রুবক যত বড় হবে কোনো নির্দিষ্ট সময়ে ঐ পদার্থের একটি পরমাণু ভাঙ্গনের সম্ভাব্যতা তত বেশি হবে।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.11765,
+              0.30327,
+              0.88802,
+              0.37755
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এর তাৎপর্য হলো বহুসংখ্যক তেজস্ক্রিয় পরমাণুর মধ্য কোনটি আগে বা কোনটি পরে ক্ষয় হবে বা ভাঙ্গবে তা কখনোই বলা সম্ভব নয়।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88801,
+              0.16662
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং, কোনো তেজস্ক্রিয় পদার্থের একটি পরমাণুর একক সময়ে ভেঙ্গে যাওয়ার সম্ভাব্যতাকে ঐ পদার্থের ক্ষয় ধ্রুবক বলে।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.11765,
+              0.30327,
+              0.88802,
+              0.37755
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন তেজস্ক্রিয় পদার্থের প্ররম্ভিক অক্ষত পরমাণুর সংখ্যা অর্ধেক হতে যে সময় লাগে তাকে অর্ধায়ু বলে।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.17647,
+              0.69873,
+              0.78137,
+              0.71509
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কেবল বলা যায় যে, সময়ের সাপেক্ষে তেজস্ক্রিয় পরমাণুগুলোর ভাঙ্গনের হার বা ক্ষয় ঐ সময় উপস্থিত অক্ষত বা অভগ্ন পরমাণুর সংখ্যার সমানুপাতিক।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88801,
+              0.16662
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এর তাৎপর্য হলো বহুসংখ্যক তেজস্ক্রিয় পরমাণুর মধ্য কোনটি আগে বা কোনটি পরে ক্ষয় হবে বা ভাঙ্গবে তা কখনোই বলা সম্ভব নয়।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88801,
+              0.16662
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং, কোনো তেজস্ক্রিয় পদার্থের একটি পরমাণুর একক সময়ে ভেঙ্গে যাওয়ার সম্ভাব্যতাকে ঐ পদার্থের ক্ষয় ধ্রুবক বলে।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.11765,
+              0.30327,
+              0.88802,
+              0.37755
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন তেজস্ক্রিয় পদার্থের প্ররম্ভিক অক্ষত পরমাণুর সংখ্যা অর্ধেক হতে যে সময় লাগে তাকে অর্ধায়ু বলে।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.17647,
+              0.69873,
+              0.78137,
+              0.71509
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "কেবল বলা যায় যে, সময়ের সাপেক্ষে তেজস্ক্রিয় পরমাণুগুলোর ভাঙ্গনের হার বা ক্ষয় ঐ সময় উপস্থিত অক্ষত বা অভগ্ন পরমাণুর সংখ্যার সমানুপাতিক।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88801,
+              0.16662
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "সমীকরণে উপরের A ও নিচের Z মিলাও।"
+      ],
+      "memory_cue": "সমীকরণে উপরের A ও নিচের Z মিলাও।",
+      "formula_ids": [
+        "mass_energy"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "9.7",
+      "title": "নিউক্লিয় ফিশন ও নিউক্লিয় ফিউশন",
+      "printed_page": 351,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 361,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch09",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_9_7",
+      "pdf_page_end": 363,
+      "overview": "ফিশনে ভারী নিউক্লিয়াস ভাঙে; ফিউশনে হালকা নিউক্লিয়াস যুক্ত হয়।",
+      "description_blocks": [
+        {
+          "text": "উপযুক্ত প্রক্রিয়ায় প্রতি নিউক্লিয়নের বন্ধনশক্তি বাড়ায় শক্তি মুক্ত হয়। সব ধরনের যোগ বা ভাঙন শক্তি দেবে এমন নয়।",
+          "pdf_page": 361,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বন্ধনশক্তির পার্থক্য মূল।",
+          "pdf_page": 361,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_7_recall01",
+          "question": "নক্ষত্রের দীর্ঘস্থায়ী শক্তির প্রধান প্রক্রিয়া কী?",
+          "answer": "নিউক্লিয় সংযোজন বা fusion।",
+          "source_pdf_page": 361,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0361.webp",
+      "source_pdf_pages": [
+        361,
+        362
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0361_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0361_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0361_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0362_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0363_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0363_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তেজস্ক্রিয় পদার্থের গড় আয়ু : যত সময় পর নিউক্লিয়াস ভেঙ্গে তার আদি পরিমানের চেয়ে 718 .2 অংশ হবে সেই সময়কে পরমাণুর গড় আয়ু বলে।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.1251,
+              0.75055,
+              0.87784,
+              0.90206
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তেজস্ক্রিয়তা : তেজস্ক্রিয় পদার্থ হতে স্বতঃস্ফুর্তভাবে অবিরাম এক রহস্যময়ী কণা এবং রশ্মি নির্গত হয়।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.1251,
+              0.75055,
+              0.87784,
+              0.90206
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উদাহরণ ৯.১০ : একটি তেজস্ক্রিয় মৌলের অর্ধায়ু 0d 2 এবং কোনো এক সময়ে এর পরমাণুর সংখ্যা 10 10 হলে এর সক্রিয়তা বের করুন।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.11765,
+              0.55445,
+              0.88804,
+              0.6124
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেক্ষেত্রে সেই নিউক্লিয়াসটির তেজস্ক্রিয় ক্ষয় ঘটে এবং এবং অন্য কোনো মৌলের নিউক্লিয়াসে পরিনত হয়।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.38491,
+              0.89274,
+              0.77509
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রাকৃতিক তেজস্ক্রিয়তাঃ- কোন পদার্থ হতে স্বতঃস্ফুর্ত ভাবে যে তেজস্ক্রিয়তা ঘটে তাকে প্রাকৃতিক তেজস্ক্রিয়তা বলে।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.38491,
+              0.89274,
+              0.77509
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কৃত্রিম তেজস্ক্রিয়তাঃ- কৃত্রিম উপায়ে প্রাকৃতিক স্থায়ী মৌলের অস্থায়ী আইসোটোপ গঠন ও স্বাভাবিক নিয়মে ঐ আইসোটোপের তেজস্ক্রিয় ক্ষয়কে কৃত্রিম তেজস্ক্রিয়তা বলা হয়।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.38491,
+              0.89274,
+              0.77509
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তেজস্ক্রিয় পদার্থের গড় আয়ু : যত সময় পর নিউক্লিয়াস ভেঙ্গে তার আদি পরিমানের চেয়ে 718 .2 অংশ হবে সেই সময়কে পরমাণুর গড় আয়ু বলে।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.1251,
+              0.75055,
+              0.87784,
+              0.90206
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তেজস্ক্রিয়তা : তেজস্ক্রিয় পদার্থ হতে স্বতঃস্ফুর্তভাবে অবিরাম এক রহস্যময়ী কণা এবং রশ্মি নির্গত হয়।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.1251,
+              0.75055,
+              0.87784,
+              0.90206
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উদাহরণ ৯.১০ : একটি তেজস্ক্রিয় মৌলের অর্ধায়ু 0d 2 এবং কোনো এক সময়ে এর পরমাণুর সংখ্যা 10 10 হলে এর সক্রিয়তা বের করুন।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.11765,
+              0.55445,
+              0.88804,
+              0.6124
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেক্ষেত্রে সেই নিউক্লিয়াসটির তেজস্ক্রিয় ক্ষয় ঘটে এবং এবং অন্য কোনো মৌলের নিউক্লিয়াসে পরিনত হয়।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.38491,
+              0.89274,
+              0.77509
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তেজস্ক্রিয় পদার্থের গড় আয়ু : যত সময় পর নিউক্লিয়াস ভেঙ্গে তার আদি পরিমানের চেয়ে 718 .2 অংশ হবে সেই সময়কে পরমাণুর গড় আয়ু বলে।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.1251,
+              0.75055,
+              0.87784,
+              0.90206
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রাকৃতিক তেজস্ক্রিয়তাঃ- কোন পদার্থ হতে স্বতঃস্ফুর্ত ভাবে যে তেজস্ক্রিয়তা ঘটে তাকে প্রাকৃতিক তেজস্ক্রিয়তা বলে।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.38491,
+              0.89274,
+              0.77509
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "কৃত্রিম তেজস্ক্রিয়তাঃ- কৃত্রিম উপায়ে প্রাকৃতিক স্থায়ী মৌলের অস্থায়ী আইসোটোপ গঠন ও স্বাভাবিক নিয়মে ঐ আইসোটোপের তেজস্ক্রিয় ক্ষয়কে কৃত্রিম তেজস্ক্রিয়তা বলা হয়।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.38491,
+              0.89274,
+              0.77509
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "বন্ধনশক্তির পার্থক্য মূল।"
+      ],
+      "memory_cue": "বন্ধনশক্তির পার্থক্য মূল।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "9.8",
+      "title": "নিউক্লিয় রিঅ্যাকটর",
+      "printed_page": 353,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 363,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch09",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_9_8",
+      "pdf_page_end": 372,
+      "overview": "নিউক্লিয় রিঅ্যাকটরে নিয়ন্ত্রিত chain reaction থেকে তাপ পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "নিউট্রন উৎপাদন, শোষণ ও ক্ষয়ের ভারসাম্য নিয়ন্ত্রণ করা হয়। coolant, control rod ও shielding-এর কাজ আলাদা।",
+          "pdf_page": 363,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শক্তি উৎপাদন, নিয়ন্ত্রণ ও সুরক্ষা পৃথক ব্যবস্থা।",
+          "pdf_page": 363,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_8_recall01",
+          "question": "control rod-এর প্রধান কাজ কী?",
+          "answer": "নিউট্রন শোষণ করে বিক্রিয়ার হার নিয়ন্ত্রণ।",
+          "source_pdf_page": 363,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0363.webp",
+      "source_pdf_pages": [
+        363,
+        364,
+        366,
+        369
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_9_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            364,
+            368
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0363_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0363_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0365_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0366_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0366_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0366_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0367_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0369_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0370_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0370_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0370_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0371_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0371_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0372_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0372_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কিন্তু কৃত্রিম উপায়ে যদি পরমাণুর নিউক্লিয়াসের প্রোটন সংখ্যার পরিবর্তন ঘটানো যায় তাহলে মৌলটি অন্য মৌলে রূপান্তরিত হয়।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.1251,
+              0.46479,
+              0.87784,
+              0.67448
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "নিউক্লিয় বিক্রিয়া : কৃত্রিম উপায়ে পরমাণুর নিউক্লিয়াসের পরিবর্তন ঘটিয়ে নতুন কোনে মৌল গঠনের প্রক্রিয়াকে নিউক্লিয় বিক্রিয়া বলে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.1251,
+              0.46479,
+              0.87784,
+              0.67448
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রাকৃতিক তেজস্ক্রিয়তাঃ- কোন পদার্থ হতে স্বতঃস্ফুর্ত ভাবে যে তেজস্ক্রিয়তা ঘটে তাকে প্রাকৃতিক তেজস্ক্রিয়তা বলে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.1251,
+              0.46479,
+              0.87784,
+              0.67448
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কৃত্রিম তেজস্ক্রিয়তাঃ- কৃত্রিম উপায়ে প্রাকৃতিক স্থায়ী মৌলের অস্থায়ী আইসোটোপ গঠন ও স্বাভাবিক নিয়মে ঐ আইসোটোপের তেজস্ক্রিয় ক্ষয়কে কৃত্রিম তেজস্ক্রিয়তা বলা হয়।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.1251,
+              0.46479,
+              0.87784,
+              0.67448
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "নিউক্লিয় ফিউশন বা সংযোজন : একাধিক হালকা নিউক্লিয়াস একসঙ্গে জুড়ে অপেক্ষাকৃত বড়ো একটি নিউক্লিয়াসে পরিণত হওয়ার ঘটনাকে নিউক্লিয় সংযোজন বলা হয়।",
+            "pdf_page": 366,
+            "bbox_normalized": [
+              0.1251,
+              0.80418,
+              0.87786,
+              0.90539
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শৃঙ্খল বিক্রিয়া বজায় রেখে নিউক্লিয় বিভাজন চালিয়ে যাওয়ার জন্য তেজস্ক্রিয় নমুনাকে যে ন্যূনতম আকারে নিতে হয়, তাকে সন্ধি আকার বলা হয়।",
+            "pdf_page": 369,
+            "bbox_normalized": [
+              0.1251,
+              0.22145,
+              0.87784,
+              0.43482
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কিন্তু কৃত্রিম উপায়ে যদি পরমাণুর নিউক্লিয়াসের প্রোটন সংখ্যার পরিবর্তন ঘটানো যায় তাহলে মৌলটি অন্য মৌলে রূপান্তরিত হয়।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.1251,
+              0.46479,
+              0.87784,
+              0.67448
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "নিউক্লিয় বিক্রিয়া : কৃত্রিম উপায়ে পরমাণুর নিউক্লিয়াসের পরিবর্তন ঘটিয়ে নতুন কোনে মৌল গঠনের প্রক্রিয়াকে নিউক্লিয় বিক্রিয়া বলে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.1251,
+              0.46479,
+              0.87784,
+              0.67448
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রাকৃতিক তেজস্ক্রিয়তাঃ- কোন পদার্থ হতে স্বতঃস্ফুর্ত ভাবে যে তেজস্ক্রিয়তা ঘটে তাকে প্রাকৃতিক তেজস্ক্রিয়তা বলে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.1251,
+              0.46479,
+              0.87784,
+              0.67448
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কৃত্রিম তেজস্ক্রিয়তাঃ- কৃত্রিম উপায়ে প্রাকৃতিক স্থায়ী মৌলের অস্থায়ী আইসোটোপ গঠন ও স্বাভাবিক নিয়মে ঐ আইসোটোপের তেজস্ক্রিয় ক্ষয়কে কৃত্রিম তেজস্ক্রিয়তা বলা হয়।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.1251,
+              0.46479,
+              0.87784,
+              0.67448
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "নিউক্লিয় বিক্রিয়া : কৃত্রিম উপায়ে পরমাণুর নিউক্লিয়াসের পরিবর্তন ঘটিয়ে নতুন কোনে মৌল গঠনের প্রক্রিয়াকে নিউক্লিয় বিক্রিয়া বলে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.1251,
+              0.46479,
+              0.87784,
+              0.67448
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রাকৃতিক তেজস্ক্রিয়তাঃ- কোন পদার্থ হতে স্বতঃস্ফুর্ত ভাবে যে তেজস্ক্রিয়তা ঘটে তাকে প্রাকৃতিক তেজস্ক্রিয়তা বলে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.1251,
+              0.46479,
+              0.87784,
+              0.67448
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "কৃত্রিম তেজস্ক্রিয়তাঃ- কৃত্রিম উপায়ে প্রাকৃতিক স্থায়ী মৌলের অস্থায়ী আইসোটোপ গঠন ও স্বাভাবিক নিয়মে ঐ আইসোটোপের তেজস্ক্রিয় ক্ষয়কে কৃত্রিম তেজস্ক্রিয়তা বলা হয়।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.1251,
+              0.46479,
+              0.87784,
+              0.67448
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "শক্তি উৎপাদন, নিয়ন্ত্রণ ও সুরক্ষা পৃথক ব্যবস্থা।"
+      ],
+      "memory_cue": "শক্তি উৎপাদন, নিয়ন্ত্রণ ও সুরক্ষা পৃথক ব্যবস্থা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

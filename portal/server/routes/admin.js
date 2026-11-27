@@ -1,6 +1,10 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { Router } from 'express';
 import { dbMode, execute, parseJson, queryAll, queryOne } from '../db.js';
 
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const router = Router();
 
 router.get('/overview', async (_req, res) => {
@@ -95,6 +99,65 @@ router.patch('/books/:id', async (req, res) => {
   res.json({ id: req.params.id, published });
 });
 
+router.get('/books/:id/final-json', async (req, res) => {
+  const row = await queryOne('SELECT id, data FROM library_book WHERE id = ?', [req.params.id]);
+  if (!row) return res.status(404).json({ message: 'Book not found' });
+  const data = parseJson(row.data);
+  const relFile = data?.final_enhanced?.file;
+  if (!relFile) return res.status(404).json({ message: 'No final enhanced JSON attached' });
+  const mediaRoot = path.resolve(__dirname, '../../../backend/media');
+  const fullPath = path.resolve(mediaRoot, relFile);
+  if (!fullPath.startsWith(mediaRoot) || !fs.existsSync(fullPath)) {
+    return res.status(404).json({ message: 'Final JSON file not found on disk' });
+  }
+  res.json(JSON.parse(fs.readFileSync(fullPath, 'utf-8')));
+});
+
+router.post('/books/:id/upload-json', async (req, res) => {
+  const row = await queryOne('SELECT id, data FROM library_book WHERE id = ?', [req.params.id]);
+  if (!row) return res.status(404).json({ message: 'Book not found' });
+
+  const { filename, content } = req.body || {};
+  if (!content || typeof content !== 'object' || Array.isArray(content)) {
+    return res.status(400).json({ message: 'Valid JSON object is required in content' });
+  }
+
+  const safeName = `${req.params.id}_final_enhanced.json`;
+  const contentFinalDir = path.resolve(__dirname, '../../../content_final');
+  const mediaFinalDir = path.resolve(__dirname, '../../../backend/media/final_content');
+  fs.mkdirSync(contentFinalDir, { recursive: true });
+  fs.mkdirSync(mediaFinalDir, { recursive: true });
+
+  const jsonText = JSON.stringify(content, null, 2) + '\n';
+  fs.writeFileSync(path.join(contentFinalDir, safeName), jsonText, 'utf-8');
+  const mediaPath = path.join(mediaFinalDir, safeName);
+  fs.writeFileSync(mediaPath, jsonText, 'utf-8');
+
+  const chaptersList = Array.isArray(content.chapters) ? content.chapters : [];
+  const lessonCount =
+    typeof content.total_lessons === 'number'
+      ? content.total_lessons
+      : Array.isArray(content.lessons)
+        ? content.lessons.length
+        : chaptersList.reduce((acc, c) => acc + (Array.isArray(c.lessons) ? c.lessons.length : 0), 0);
+
+  const data = parseJson(row.data);
+  data.final_enhanced = {
+    file: `final_content/${safeName}`,
+    original_filename: typeof filename === 'string' ? filename : safeName,
+    chapters: content.total_chapters ?? chaptersList.length,
+    lessons: lessonCount,
+    bytes: Buffer.byteLength(jsonText, 'utf-8'),
+    uploaded_at: new Date().toISOString(),
+  };
+
+  await execute('UPDATE library_book SET data = ? WHERE id = ?', [
+    JSON.stringify(data),
+    req.params.id,
+  ]);
+  res.json({ id: req.params.id, final_enhanced: data.final_enhanced });
+});
+
 router.get('/chapters', async (req, res) => {
   const { book_id: bookId } = req.query;
   const rows = bookId
@@ -105,7 +168,205 @@ router.get('/chapters', async (req, res) => {
     : await queryAll(
         'SELECT id, book_id, title, sort_order, data FROM library_chapter ORDER BY book_id, sort_order',
       );
-  res.json(rows.map((r) => ({ ...r, data: parseJson(r.data) })));
+  const labsDir = path.resolve(__dirname, '../../../backend/media/labs');
+  res.json(
+    rows.map((r) => ({
+      ...r,
+      data: parseJson(r.data),
+      has_lab: fs.existsSync(path.join(labsDir, `${r.id}.json`)),
+    })),
+  );
+});
+
+router.get('/chapters/:id/lab-json', async (req, res) => {
+  const safeId = path.basename(req.params.id);
+  const labPath = path.resolve(__dirname, '../../../backend/media/labs', `${safeId}.json`);
+  if (!fs.existsSync(labPath)) {
+    return res.status(404).json({ message: 'No lab JSON found for this chapter' });
+  }
+  res.json(JSON.parse(fs.readFileSync(labPath, 'utf-8')));
+});
+
+router.post('/chapters/:id/upload-lab', async (req, res) => {
+  const safeId = path.basename(req.params.id);
+  const content = req.body?.content;
+  if (!content || typeof content !== 'object' || Array.isArray(content)) {
+    return res.status(400).json({ message: 'Valid Lab JSON object is required' });
+  }
+  const labsDir = path.resolve(__dirname, '../../../backend/media/labs');
+  fs.mkdirSync(labsDir, { recursive: true });
+  const labPath = path.join(labsDir, `${safeId}.json`);
+  fs.writeFileSync(labPath, JSON.stringify(content, null, 2) + '\n', 'utf-8');
+  const count = Array.isArray(content.rive_specs) ? content.rive_specs.length : 1;
+  res.json({ id: safeId, has_lab: true, specs_count: count });
+});
+
+router.post('/chapters/:id/upload-json', async (req, res) => {
+  const chRow = await queryOne('SELECT id, book_id, title, sort_order, data FROM library_chapter WHERE id = ?', [
+    req.params.id,
+  ]);
+  if (!chRow) return res.status(404).json({ message: 'Chapter not found' });
+
+  const incoming = req.body?.content;
+  if (!incoming || typeof incoming !== 'object' || Array.isArray(incoming)) {
+    return res.status(400).json({ message: 'Valid JSON object is required' });
+  }
+
+  const chData = parseJson(chRow.data);
+  const nextTitle =
+    (typeof incoming.chapter_title_bn === 'string' && incoming.chapter_title_bn.trim()) ||
+    (typeof incoming.chapter?.bn === 'string' && incoming.chapter.bn.trim()) ||
+    (typeof incoming.title === 'string' && incoming.title.trim()) ||
+    chRow.title;
+
+  const mergedCh = { ...chData, ...incoming, chapter_id: chRow.id, title: nextTitle };
+  if (typeof incoming.chapter_title_en === 'string') mergedCh.title_en = incoming.chapter_title_en;
+  else if (typeof incoming.chapter?.en === 'string') mergedCh.title_en = incoming.chapter.en;
+  delete mergedCh.lessons;
+
+  await execute('UPDATE library_chapter SET title = ?, data = ? WHERE id = ?', [
+    nextTitle,
+    JSON.stringify(mergedCh),
+    chRow.id,
+  ]);
+
+  let updatedLessons = 0;
+  let createdLessons = 0;
+  const incomingLessons = Array.isArray(incoming.lessons)
+    ? incoming.lessons
+    : Array.isArray(incoming.topics)
+      ? incoming.topics
+      : [];
+
+  if (incomingLessons.length > 0) {
+    const dbLessons = await queryAll(
+      'SELECT id, title, sort_order, data FROM library_lesson WHERE chapter_id = ? ORDER BY sort_order',
+      [chRow.id],
+    );
+    const byId = new Map(dbLessons.map((l) => [l.id, l]));
+    const keptIds = new Set();
+
+    for (let i = 0; i < incomingLessons.length; i++) {
+      const item = incomingLessons[i];
+      if (!item || typeof item !== 'object') continue;
+      const target = (item.lesson_id && byId.get(item.lesson_id)) || dbLessons[i];
+      const targetId =
+        target?.id ||
+        (typeof item.lesson_id === 'string' && item.lesson_id.trim()) ||
+        `${chRow.book_id}_lesson_${chData.number || chRow.sort_order + 1}_${i + 1}`;
+      keptIds.add(targetId);
+
+      // Build clean normalized lesson object (supports Schema 3.0.0, bilingual *_en, and vector_lessons format)
+      const normalized = {
+        ...item,
+        lesson_id: targetId,
+        chapter_id: chRow.id,
+        sort_order: i,
+      };
+
+      // Title (BN + EN)
+      if (item.topic && typeof item.topic === 'object') {
+        if (typeof item.topic.bn === 'string' && item.topic.bn.trim()) normalized.title = item.topic.bn.trim();
+        if (typeof item.topic.en === 'string' && item.topic.en.trim()) normalized.title_en = item.topic.en.trim();
+      }
+      if (typeof item.title_bn === 'string' && item.title_bn.trim()) normalized.title = item.title_bn.trim();
+      if (typeof item.title_en === 'string' && item.title_en.trim()) normalized.title_en = item.title_en.trim();
+
+      // Overview / Definition (BN + EN)
+      if (item.definition && typeof item.definition === 'object') {
+        if (typeof item.definition.bn === 'string') normalized.overview = item.definition.bn;
+        if (typeof item.definition.en === 'string') normalized.overview_en = item.definition.en;
+      }
+      if (typeof item.summary_bn === 'string') normalized.overview = item.summary_bn;
+      if (typeof item.summary_en === 'string') normalized.overview_en = item.summary_en;
+
+      // Description blocks (BN + EN)
+      const toBlocks = (arr) =>
+        arr.map((t) =>
+          typeof t === 'string' ? { text: t, origin: 'admin_chapter_upload' } : t,
+        );
+      if (item.explanation && typeof item.explanation === 'object') {
+        if (Array.isArray(item.explanation.bn)) normalized.description_blocks = toBlocks(item.explanation.bn);
+        if (Array.isArray(item.explanation.en)) normalized.description_blocks_en = toBlocks(item.explanation.en);
+      }
+      if (Array.isArray(item.explanation_bn)) {
+        normalized.description_blocks = toBlocks(item.explanation_bn);
+      }
+      if (Array.isArray(item.explanation_en)) {
+        normalized.description_blocks_en = toBlocks(item.explanation_en);
+      }
+      if (Array.isArray(item.description_blocks)) {
+        normalized.description_blocks = toBlocks(item.description_blocks);
+      }
+      if (Array.isArray(item.description_blocks_en)) {
+        normalized.description_blocks_en = toBlocks(item.description_blocks_en);
+      }
+
+      // Memory cue / Tips (BN + EN)
+      if (item.tips && typeof item.tips === 'object') {
+        if (typeof item.tips.bn === 'string') normalized.memory_cue = item.tips.bn;
+        if (typeof item.tips.en === 'string') normalized.memory_cue_en = item.tips.en;
+      }
+
+      // Recall questions (BN + EN)
+      if (Array.isArray(item.recall_qa)) {
+        normalized.recall_questions = item.recall_qa.map((q, idx) => ({
+          question_id: q.question_id || `${targetId}_recall${String(idx + 1).padStart(2, '0')}`,
+          question: q.question || '',
+          answer: q.answer || '',
+        }));
+      }
+
+      const lTitle =
+        (typeof normalized.title === 'string' && normalized.title.trim()) ||
+        target?.title ||
+        `Lesson ${i + 1}`;
+      normalized.title = lTitle;
+
+      if (target) {
+        await execute('UPDATE library_lesson SET title = ?, sort_order = ?, data = ? WHERE id = ?', [
+          lTitle,
+          i,
+          JSON.stringify(normalized),
+          target.id,
+        ]);
+        updatedLessons++;
+      } else {
+        await execute(
+          'INSERT INTO library_lesson (id, book_id, chapter_id, title, sort_order, data) VALUES (?, ?, ?, ?, ?, ?)',
+          [targetId, chRow.book_id, chRow.id, lTitle, i, JSON.stringify(normalized)],
+        );
+        createdLessons++;
+      }
+    }
+
+    // Delete any stale lessons in this chapter that are not part of the new upload
+    let deletedLessons = 0;
+    for (const oldRow of dbLessons) {
+      if (!keptIds.has(oldRow.id)) {
+        await execute('DELETE FROM library_lesson WHERE id = ?', [oldRow.id]);
+        deletedLessons++;
+      }
+    }
+
+    return res.json({
+      id: chRow.id,
+      title: nextTitle,
+      data: mergedCh,
+      updated_lessons: updatedLessons,
+      created_lessons: createdLessons,
+      deleted_lessons: deletedLessons,
+    });
+  }
+
+  res.json({
+    id: chRow.id,
+    title: nextTitle,
+    data: mergedCh,
+    updated_lessons: updatedLessons,
+    created_lessons: createdLessons,
+    deleted_lessons: 0,
+  });
 });
 
 router.get('/lessons', async (req, res) => {
@@ -159,6 +420,55 @@ router.patch('/lessons/:id', async (req, res) => {
     req.params.id,
   ]);
   res.json({ id: req.params.id, title, data });
+});
+
+router.post('/lessons/:id/upload-json', async (req, res) => {
+  const row = await queryOne('SELECT id, book_id, chapter_id, title, data FROM library_lesson WHERE id = ?', [
+    req.params.id,
+  ]);
+  if (!row) return res.status(404).json({ message: 'Lesson not found' });
+
+  const incoming = req.body?.content;
+  if (!incoming || typeof incoming !== 'object' || Array.isArray(incoming)) {
+    return res.status(400).json({ message: 'Valid JSON object is required' });
+  }
+
+  const existing = parseJson(row.data);
+  const merged = { ...existing, ...incoming };
+  merged.lesson_id = row.id;
+  merged.chapter_id = existing.chapter_id || row.chapter_id;
+
+  if (typeof incoming.title_bn === 'string' && incoming.title_bn.trim()) {
+    merged.title = incoming.title_bn.trim();
+  }
+  if (typeof incoming.summary_bn === 'string') {
+    merged.overview = incoming.summary_bn;
+  }
+  if (typeof incoming.summary_en === 'string') {
+    merged.overview_en = incoming.summary_en;
+  }
+  if (Array.isArray(incoming.explanation_bn)) {
+    merged.description_blocks = incoming.explanation_bn.map((t) =>
+      typeof t === 'string' ? { text: t, origin: 'admin_json_upload' } : t,
+    );
+  }
+  if (Array.isArray(incoming.recall_qa)) {
+    merged.recall_questions = incoming.recall_qa.map((q, idx) => ({
+      question_id: q.question_id || `${row.id}_recall${String(idx + 1).padStart(2, '0')}`,
+      question: q.question || '',
+      answer: q.answer || '',
+    }));
+  }
+
+  const nextTitle = (typeof merged.title === 'string' && merged.title.trim()) || row.title;
+  merged.title = nextTitle;
+
+  await execute('UPDATE library_lesson SET title = ?, data = ? WHERE id = ?', [
+    nextTitle,
+    JSON.stringify(merged),
+    row.id,
+  ]);
+  res.json({ id: row.id, title: nextTitle, data: merged });
 });
 
 router.get('/formulas', async (req, res) => {

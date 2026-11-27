@@ -1,10 +1,12 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:dio/dio.dart';
 import 'package:flutter/services.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite/sqflite.dart';
 
+import '../core/api_client.dart';
 import '../core/models.dart';
 
 class ContentRepository {
@@ -159,5 +161,54 @@ class ContentRepository {
         await tx.insert('installed', installation, conflictAlgorithm: ConflictAlgorithm.replace);
       }
     });
+  }
+
+  Future<bool> syncBook(ApiClient api, String bookId) async {
+    if (api.dio.options.baseUrl.isEmpty) return false;
+    try {
+      final opts = Options(extra: {'public': true});
+      final res = await Future.wait([
+        api.dio.get<dynamic>('books/$bookId/chapters/', options: opts),
+        api.dio.get<dynamic>('books/$bookId/lessons/', options: opts),
+      ]);
+      final chList = maps(res[0].data);
+      final lsList = maps(res[1].data);
+      await db.transaction((tx) async {
+        for (final c in chList) {
+          await tx.insert('chapters', {
+            'id': c['chapter_id'],
+            'book_id': bookId,
+            'title': c['title'],
+            'json': jsonEncode(c),
+          }, conflictAlgorithm: ConflictAlgorithm.replace);
+        }
+        await tx.delete('lessons', where: 'book_id=?', whereArgs: [bookId]);
+        await tx.delete('search_index', where: 'book_id=?', whereArgs: [bookId]);
+        for (final e in lsList) {
+          await tx.insert('lessons', {
+            'id': e['lesson_id'],
+            'book_id': bookId,
+            'chapter_id': e['chapter_id'],
+            'title': e['title'],
+            'overview': e['overview'] ?? '',
+            'json': jsonEncode(e),
+          });
+          await tx.insert('search_index', {
+            'id': e['lesson_id'],
+            'book_id': bookId,
+            'kind': 'lesson',
+            'title': e['title'],
+            'body': [
+              e['overview'] ?? '',
+              ...maps(e['description_blocks']).map((d) => d['text']),
+              e['memory_cue'] ?? '',
+            ].join(' '),
+          });
+        }
+      });
+      return true;
+    } catch (_) {
+      return false;
+    }
   }
 }

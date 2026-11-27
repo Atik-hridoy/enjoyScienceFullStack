@@ -1,0 +1,2466 @@
+{
+  "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch07",
+  "number": "7",
+  "title": "কর্মমুখী রসায়ন",
+  "pdf_page_start": 273,
+  "pdf_page_end": 322,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_chemistry_paper_1_bn",
+  "lessons": [
+    {
+      "number": "7.1",
+      "title": "খাদ্য নিরাপত্তা ও রসায়ন",
+      "printed_page": 264,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 274,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12582,
+        0.10051,
+        0.2446,
+        0.12323
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_1",
+      "pdf_page_end": 278,
+      "overview": "খাদ্য নিরাপত্তায় রাসায়নিক গঠন, দূষণ ও সংরক্ষণের অবস্থা গুরুত্বপূর্ণ।",
+      "description_blocks": [
+        {
+          "text": "পুষ্টিমান, বিশুদ্ধতা ও অণুজীবগত নিরাপত্তা ভিন্ন বিষয়। চেহারা ভালো দেখালেই খাদ্যের সব মান নিশ্চিত নয়।",
+          "pdf_page": 274,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মান যাচাইয়ের একাধিক দিক।",
+          "pdf_page": 274,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• খাদ্যের পর্যাপ্ততার গুরুত্ব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 274
+        },
+        {
+          "text": "• খাদ্যের সহজলভ্যতার গুরুত্ব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 274
+        },
+        {
+          "text": "• খাদ্যের সঠিক ব্যবহারের গুরুত্ব বর্ণনা করতে পারবেন।",
+          "pdf_page": 274
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_1_recall01",
+          "question": "শুধু রং দেখে খাদ্য নিরাপদ বলা যায়?",
+          "answer": "না।",
+          "source_pdf_page": 274,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0274.webp",
+      "source_pdf_pages": [
+        274,
+        276
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0274_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "খাদ্যের উৎপাদন বৃদ্ধি করে এবং উৎপাদিত খাদ্যকে দীর্ঘকাল সংরক্ষণ করে খাদ্যের নিরাপত্তা সুরক্ষিত করা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.125,
+              0.59899,
+              0.87864,
+              0.67342
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ ব্যবস্থার মাধ্যমে রান্না করা অথবা কাঁচা উভয় প্রকার খাদ্যদ্রব্যকে সংরক্ষণ করা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.125,
+              0.67601,
+              0.87863,
+              0.74728
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "খাদ্য সংরক্ষণের ক্ষেত্রে বিভিন্ন ধরনের প্রিজারভেটিভস্‌ ব্যবহার করা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.125,
+              0.67601,
+              0.87863,
+              0.74728
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "না, খাদ্যবস্তু রক্ষিত থাকে, এদেরকে ফুড প্রিজারভেটিভস বা প্রিজারভেটিভস বলা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.15441,
+              0.82689,
+              0.65113,
+              0.84205
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "টক্সিন : জীবাণু থেকে নিঃসৃত ফুড পয়জনিং-এর বিষাক্ত উপাদানকে টক্সিন বলা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.125,
+              0.74987,
+              0.87866,
+              0.8246
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "থেকে যোগান থাকে যা তাদের সুস্থ থাকার জন্য প্রয়োজনীয় দৈনন্দিন খাদ্যের চাহিদা পূরণ করবে, তখনই বলা যাবে মানুষের খাদ্য নিরাপত্তা বিদ্যমান।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.125,
+              0.74987,
+              0.87866,
+              0.8246
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "খাদ্যের উৎপাদন বৃদ্ধি করে এবং উৎপাদিত খাদ্যকে দীর্ঘকাল সংরক্ষণ করে খাদ্যের নিরাপত্তা সুরক্ষিত করা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.125,
+              0.59899,
+              0.87864,
+              0.67342
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ ব্যবস্থার মাধ্যমে রান্না করা অথবা কাঁচা উভয় প্রকার খাদ্যদ্রব্যকে সংরক্ষণ করা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.125,
+              0.67601,
+              0.87863,
+              0.74728
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "খাদ্য সংরক্ষণের ক্ষেত্রে বিভিন্ন ধরনের প্রিজারভেটিভস্‌ ব্যবহার করা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.125,
+              0.67601,
+              0.87863,
+              0.74728
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "না, খাদ্যবস্তু রক্ষিত থাকে, এদেরকে ফুড প্রিজারভেটিভস বা প্রিজারভেটিভস বলা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.15441,
+              0.82689,
+              0.65113,
+              0.84205
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": [
+          {
+            "text": "খাদ্যের উৎপাদন বৃদ্ধি করে এবং উৎপাদিত খাদ্যকে দীর্ঘকাল সংরক্ষণ করে খাদ্যের নিরাপত্তা সুরক্ষিত করা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.125,
+              0.59899,
+              0.87864,
+              0.67342
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ ব্যবস্থার মাধ্যমে রান্না করা অথবা কাঁচা উভয় প্রকার খাদ্যদ্রব্যকে সংরক্ষণ করা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.125,
+              0.67601,
+              0.87863,
+              0.74728
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "খাদ্য সংরক্ষণের ক্ষেত্রে বিভিন্ন ধরনের প্রিজারভেটিভস্‌ ব্যবহার করা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.125,
+              0.67601,
+              0.87863,
+              0.74728
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "মান যাচাইয়ের একাধিক দিক।"
+      ],
+      "memory_cue": "মান যাচাইয়ের একাধিক দিক।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.2",
+      "title": "প্রিজার্ভেটিভস ও এর খাদ্য সংরক্ষণ কৌশল",
+      "printed_page": 268,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 278,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.125,
+        0.09798,
+        0.24486,
+        0.12071
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_2",
+      "pdf_page_end": 283,
+      "overview": "সংরক্ষণে জীবাণুর বৃদ্ধি ও রাসায়নিক অবক্ষয় কমানো হয়।",
+      "description_blocks": [
+        {
+          "text": "তাপ, শীতলীকরণ, পানির প্রাপ্যতা ও অনুমোদিত সংরক্ষক ভিন্নভাবে কাজ করে। পদার্থের উপযোগী মাত্রা ও প্রয়োগ নির্দিষ্ট।",
+          "pdf_page": 278,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পচন ধীর করা বনাম জীবাণু ধ্বংস আলাদা।",
+          "pdf_page": 278,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• প্রিজারভেটিভস সম্পর্কে ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 278
+        },
+        {
+          "text": "• প্রিজারভেটিভস এর গুরুত্ব বর্ণণা করতে পারবেন।",
+          "pdf_page": 278
+        },
+        {
+          "text": "• খাদ্যে প্রিজারভেটিভস ব্যবহারের সুবিধা ও অসুবিধাসমূহ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 278
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_2_recall01",
+          "question": "লবণ বা চিনি কীভাবে সাহায্য করতে পারে?",
+          "answer": "ব্যবহারযোগ্য পানি কমিয়ে কিছু জীবাণুর বৃদ্ধি ধীর করে।",
+          "source_pdf_page": 278,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0278.webp",
+      "source_pdf_pages": [
+        278,
+        281
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0281_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0282_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0283_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উপযুক্ত প্রিজারভেটিভস্‌ নির্বাচন করেই খাদ্যকে সংরক্ষণ করা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.125,
+              0.53018,
+              0.87863,
+              0.60151
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফুড অ্যাডিটিভস : খাদ্য সংরক্ষণের সময় যোগ করা প্রিজারভেটিভসের সাথে তৃতীয় অপর একটি উপাদান যোগ করা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.125,
+              0.53018,
+              0.87863,
+              0.60151
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যা খাদ্যের স্বাদ, বর্ণ ও গন্ধ উন্নত করে তাকে ফুড অ্যাডিটিভস বলা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.125,
+              0.60404,
+              0.87865,
+              0.67595
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যেসব প্রিজারভেটিভস্‌ খাদ্যদ্রব্যের জারণ প্রক্রিয়ার পথকে বিচ্যুত করে জারণ ক্রিয়াকে প্রতিহত করে তাকে অ্যান্টি অক্সিডেন্ট বলা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.125,
+              0.6779,
+              0.87864,
+              0.78736
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "খাদ্যদ্রব্য জারিত হয়ে বিনষ্ট হয় এবং খাওয়ার অনুপযুক্ত হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.125,
+              0.6779,
+              0.87864,
+              0.78736
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ময়দা, আচার, জুস, পাউরুটি, বিস্কুট, কেক, জ্যাম, জেলি প্রভৃতি সংরক্ষণে এ ধরনের প্রিজারভেটিভস্‌কে ব্যবহার করা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.15441,
+              0.78965,
+              0.8785,
+              0.86092
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উপযুক্ত প্রিজারভেটিভস্‌ নির্বাচন করেই খাদ্যকে সংরক্ষণ করা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.125,
+              0.53018,
+              0.87863,
+              0.60151
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফুড অ্যাডিটিভস : খাদ্য সংরক্ষণের সময় যোগ করা প্রিজারভেটিভসের সাথে তৃতীয় অপর একটি উপাদান যোগ করা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.125,
+              0.53018,
+              0.87863,
+              0.60151
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যা খাদ্যের স্বাদ, বর্ণ ও গন্ধ উন্নত করে তাকে ফুড অ্যাডিটিভস বলা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.125,
+              0.60404,
+              0.87865,
+              0.67595
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যেসব প্রিজারভেটিভস্‌ খাদ্যদ্রব্যের জারণ প্রক্রিয়ার পথকে বিচ্যুত করে জারণ ক্রিয়াকে প্রতিহত করে তাকে অ্যান্টি অক্সিডেন্ট বলা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.125,
+              0.6779,
+              0.87864,
+              0.78736
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": [
+          {
+            "text": "উপযুক্ত প্রিজারভেটিভস্‌ নির্বাচন করেই খাদ্যকে সংরক্ষণ করা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.125,
+              0.53018,
+              0.87863,
+              0.60151
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফুড অ্যাডিটিভস : খাদ্য সংরক্ষণের সময় যোগ করা প্রিজারভেটিভসের সাথে তৃতীয় অপর একটি উপাদান যোগ করা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.125,
+              0.53018,
+              0.87863,
+              0.60151
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ময়দা, আচার, জুস, পাউরুটি, বিস্কুট, কেক, জ্যাম, জেলি প্রভৃতি সংরক্ষণে এ ধরনের প্রিজারভেটিভস্‌কে ব্যবহার করা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.15441,
+              0.78965,
+              0.8785,
+              0.86092
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "পচন ধীর করা বনাম জীবাণু ধ্বংস আলাদা।"
+      ],
+      "memory_cue": "পচন ধীর করা বনাম জীবাণু ধ্বংস আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.3",
+      "title": "কৌটাজাতকরণ (দেশি ফল ও সবজির কৌটাজাতকরণ)",
+      "printed_page": 273,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 283,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12418,
+        0.09672,
+        0.24613,
+        0.11944
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_3",
+      "pdf_page_end": 289,
+      "overview": "ফল-সবজির canning-এ উপযুক্ত heat processing ও sealed packaging একসঙ্গে লাগে।",
+      "description_blocks": [
+        {
+          "text": "খাদ্যের অম্লতা ও গঠন প্রক্রিয়ার শর্ত নির্ধারণ করে। শুধু কৌটা বন্ধ করলেই নিরাপদ সংরক্ষণ নিশ্চিত হয় না।",
+          "pdf_page": 283,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "খাদ্যভেদে validated প্রক্রিয়া।",
+          "pdf_page": 283,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• খাদ্য কৌটাজাতকরণের গুরুত্ব বর্ণণা করতে পারবেন।",
+          "pdf_page": 283
+        },
+        {
+          "text": "• বিভিন্ন দেশি ফলে কৌটাজাত করতে পারবেন।",
+          "pdf_page": 283
+        },
+        {
+          "text": "• বিভিন্ন সবজি কৌটাজাত করতে পারবেন।",
+          "pdf_page": 283
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_3_recall01",
+          "question": "কেন সব খাদ্যে একই canning শর্ত নয়?",
+          "answer": "অম্লতা, তাপপ্রবেশ ও জীবাণুর ঝুঁকি ভিন্ন।",
+          "source_pdf_page": 283,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0283.webp",
+      "source_pdf_pages": [
+        283,
+        287
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            284,
+            285,
+            286,
+            289
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0283_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0286_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0289_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কাঁঠাল রক্তের সুগারের পরিমাণ নিয়ন্ত্রণ করে বলে এটি ডায়াবেটিস রোগের জন্যও কার্যকরী।",
+            "pdf_page": 287,
+            "bbox_normalized": [
+              0.125,
+              0.21136,
+              0.87854,
+              0.26496
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ প্রক্রিয়াকে স্টেরিলাইজিং বা রিটর্টিং বা নির্জীবকরণ বলা হয়।",
+            "pdf_page": 287,
+            "bbox_normalized": [
+              0.125,
+              0.37929,
+              0.87861,
+              0.45183
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ পর্যায়ে খাদ্যদ্রব্যের রান্নার কাজ অনেকটাই সম্পন্ন হয়।",
+            "pdf_page": 287,
+            "bbox_normalized": [
+              0.125,
+              0.45442,
+              0.87867,
+              0.50738
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কিউরিং : খাদ্যদ্রব্যকে খাবার লবণ বা এর নির্দিষ্টি ঘনমাত্রার দ্রবণ দ্বারা সংরক্ষণের প্রক্রিয়াকে কিউরিং বলা হয়।",
+            "pdf_page": 287,
+            "bbox_normalized": [
+              0.125,
+              0.45442,
+              0.87867,
+              0.50738
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কিউরিং করা মাছ, মাংস, ফলমূল, সবজি, চা-পাতা ইত্যাদি স্মোকিং করে সংরক্ষণ করা হয়।",
+            "pdf_page": 287,
+            "bbox_normalized": [
+              0.125,
+              0.58447,
+              0.87861,
+              0.63807
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এছাড়া বিভিন্ন অ্যান্টিমাইক্রোবিয়াল এজেন্ট বিশেষ করে ধাতব নাইট্রাইট, নাইট্রেট, সালফেট ও সালফার ডাইঅক্সাইড দ্বারাও এ কাজটি সম্পন্ন করা হয়।",
+            "pdf_page": 287,
+            "bbox_normalized": [
+              0.15441,
+              0.64066,
+              0.87862,
+              0.69179
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কাঁঠাল রক্তের সুগারের পরিমাণ নিয়ন্ত্রণ করে বলে এটি ডায়াবেটিস রোগের জন্যও কার্যকরী।",
+            "pdf_page": 287,
+            "bbox_normalized": [
+              0.125,
+              0.21136,
+              0.87854,
+              0.26496
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ প্রক্রিয়াকে স্টেরিলাইজিং বা রিটর্টিং বা নির্জীবকরণ বলা হয়।",
+            "pdf_page": 287,
+            "bbox_normalized": [
+              0.125,
+              0.37929,
+              0.87861,
+              0.45183
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ পর্যায়ে খাদ্যদ্রব্যের রান্নার কাজ অনেকটাই সম্পন্ন হয়।",
+            "pdf_page": 287,
+            "bbox_normalized": [
+              0.125,
+              0.45442,
+              0.87867,
+              0.50738
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কিউরিং : খাদ্যদ্রব্যকে খাবার লবণ বা এর নির্দিষ্টি ঘনমাত্রার দ্রবণ দ্বারা সংরক্ষণের প্রক্রিয়াকে কিউরিং বলা হয়।",
+            "pdf_page": 287,
+            "bbox_normalized": [
+              0.125,
+              0.45442,
+              0.87867,
+              0.50738
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কাঁঠাল রক্তের সুগারের পরিমাণ নিয়ন্ত্রণ করে বলে এটি ডায়াবেটিস রোগের জন্যও কার্যকরী।",
+            "pdf_page": 287,
+            "bbox_normalized": [
+              0.125,
+              0.21136,
+              0.87854,
+              0.26496
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "কিউরিং : খাদ্যদ্রব্যকে খাবার লবণ বা এর নির্দিষ্টি ঘনমাত্রার দ্রবণ দ্বারা সংরক্ষণের প্রক্রিয়াকে কিউরিং বলা হয়।",
+            "pdf_page": 287,
+            "bbox_normalized": [
+              0.125,
+              0.45442,
+              0.87867,
+              0.50738
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কিউরিং করা মাছ, মাংস, ফলমূল, সবজি, চা-পাতা ইত্যাদি স্মোকিং করে সংরক্ষণ করা হয়।",
+            "pdf_page": 287,
+            "bbox_normalized": [
+              0.125,
+              0.58447,
+              0.87861,
+              0.63807
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "খাদ্যভেদে validated প্রক্রিয়া।"
+      ],
+      "memory_cue": "খাদ্যভেদে validated প্রক্রিয়া।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.4",
+      "title": "কৌটাজাতকরণ (মাছ ও মাংস কৌটাজাতকরণ)",
+      "printed_page": 279,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 289,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.125,
+        0.09735,
+        0.24568,
+        0.12008
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_4",
+      "pdf_page_end": 293,
+      "overview": "মাছ-মাংসের কৌটাজাতে অণুজীব নিয়ন্ত্রণ ও heat penetration বিশেষ গুরুত্বপূর্ণ।",
+      "description_blocks": [
+        {
+          "text": "প্রোটিনসমৃদ্ধ স্বল্পঅম্ল খাদ্যের শর্ত ফলের মতো ধরে নেওয়া যায় না। প্রক্রিয়াজাতকরণ ও প্যাকেট অক্ষুণ্ণ থাকা দুটোই দরকার।",
+          "pdf_page": 289,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বদ্ধ পাত্র একা নিরাপত্তার প্রমাণ নয়।",
+          "pdf_page": 289,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বিভিন্ন ধরনের দেশিমাছ কৌটাজাত করতে পারবেন।",
+          "pdf_page": 289
+        },
+        {
+          "text": "• মাংস কৌটাজাত করতে পারবেন।",
+          "pdf_page": 289
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_4_recall01",
+          "question": "প্যাকের সিল কেন গুরুত্বপূর্ণ?",
+          "answer": "প্রক্রিয়ার পর পুনরায় দূষণ রোধে।",
+          "source_pdf_page": 289,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0289.webp",
+      "source_pdf_pages": [
+        289,
+        290,
+        291,
+        292
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            289,
+            290,
+            291
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0289_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0292_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কৌটাজাতকরণ পদ্ধতি : মাছ কৌটাজাতকরণের ক্ষেত্রে মিটাপানির ছোট মাছ অপেক্ষা বড় আকারের মাছ এবং সামুদ্রিক মাছ হলে অপেক্ষাকৃত ভালো হয়।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.11765,
+              0.53838,
+              0.8875,
+              0.82058
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মাংস কৌটাজাতকরণ (Canning of Meat) : মাংস বলতে গরু, মহিষ, ছাগল, ভেড়া প্রভৃতির মাংসকে বোঝানো হয়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.11765,
+              0.65631,
+              0.88754,
+              0.71256
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদ্ধতি : সুস্থ, সবল এবং মাঝারি বয়সের পশুকে জবাই করে চামড়া পৃথক করা হয় এবং মাংসকে সাইজমতো টুকরা করা হয়।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.13939,
+              0.88764,
+              0.37045
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হাড়, কলিজা, ফুসফুস, মস্তক, চর্বি এবং অন্যান্য বস্তুগুলোকে আলাদা করে শুধু মাংসের টুকরাগুলোকে নির্বাচন করতে হয়।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.13939,
+              0.88764,
+              0.37045
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "টুকরাকৃত মাংসকে পরিষ্কার নলকূপের পানি দ্বারা অথবা দূষিত নয় এমন পানি ব্যবহার করে ধুয়ে নেওয়া হয়।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.13939,
+              0.88764,
+              0.37045
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লিপিড পানিতে অদ্রবণীয় হলেও ক্লোরোফর্ম, পেট্রোল, ইথার, বেনজিন প্রভৃতি দ্রাবকে দ্রবণীয়।",
+            "pdf_page": 292,
+            "bbox_normalized": [
+              0.15441,
+              0.15455,
+              0.87865,
+              0.18737
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কৌটাজাতকরণ পদ্ধতি : মাছ কৌটাজাতকরণের ক্ষেত্রে মিটাপানির ছোট মাছ অপেক্ষা বড় আকারের মাছ এবং সামুদ্রিক মাছ হলে অপেক্ষাকৃত ভালো হয়।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.11765,
+              0.53838,
+              0.8875,
+              0.82058
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মাংস কৌটাজাতকরণ (Canning of Meat) : মাংস বলতে গরু, মহিষ, ছাগল, ভেড়া প্রভৃতির মাংসকে বোঝানো হয়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.11765,
+              0.65631,
+              0.88754,
+              0.71256
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদ্ধতি : সুস্থ, সবল এবং মাঝারি বয়সের পশুকে জবাই করে চামড়া পৃথক করা হয় এবং মাংসকে সাইজমতো টুকরা করা হয়।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.13939,
+              0.88764,
+              0.37045
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হাড়, কলিজা, ফুসফুস, মস্তক, চর্বি এবং অন্যান্য বস্তুগুলোকে আলাদা করে শুধু মাংসের টুকরাগুলোকে নির্বাচন করতে হয়।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.13939,
+              0.88764,
+              0.37045
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "মাংস কৌটাজাতকরণ (Canning of Meat) : মাংস বলতে গরু, মহিষ, ছাগল, ভেড়া প্রভৃতির মাংসকে বোঝানো হয়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.11765,
+              0.65631,
+              0.88754,
+              0.71256
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বদ্ধ পাত্র একা নিরাপত্তার প্রমাণ নয়।"
+      ],
+      "memory_cue": "বদ্ধ পাত্র একা নিরাপত্তার প্রমাণ নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.5",
+      "title": "দুধ ও দুধ থেকে বিভিন্ন খাদ্য দ্রব্য প্রস্তুতি এবং সংরক্ষণ",
+      "printed_page": 283,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 293,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.125,
+        0.10051,
+        0.24586,
+        0.12323
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_5",
+      "pdf_page_end": 300,
+      "overview": "দুধে প্রোটিন, চর্বি, শর্করা ও পানি মিশ্র/colloidal গঠন তৈরি করে।",
+      "description_blocks": [
+        {
+          "text": "দইয়ে fermentation, ঘিতে প্রধানত চর্বি পৃথকীকরণ ও cheese-এ protein coagulation ব্যবহৃত হয়। pasteurization ও sterilization একই প্রক্রিয়া নয়।",
+          "pdf_page": 293,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "উপাদান ও পদ্ধতির সম্পর্ক বোঝো।",
+          "pdf_page": 293,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• সাসপেনশন ও কোয়াগুলেশন সম্পর্কে বর্ণনা করতে পারবেন।",
+          "pdf_page": 293
+        },
+        {
+          "text": "• দুধের শতকরা সংযুক্তি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 293
+        },
+        {
+          "text": "• দুধ থেকে মাখন পৃথক করতে পারবেন।",
+          "pdf_page": 293
+        },
+        {
+          "text": "• মাখন থেকে পানি মুক্ত করতে পারবেন।",
+          "pdf_page": 293
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_5_recall01",
+          "question": "দই তৈরিতে lactose-এর কী হয়?",
+          "answer": "অণুজীবের মাধ্যমে প্রধানত lactic acid-এ রূপান্তরিত হয়।",
+          "source_pdf_page": 293,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0293.webp",
+      "source_pdf_pages": [
+        293,
+        299
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            295,
+            296,
+            298,
+            300
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0295_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0299_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0299_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পাস্তুরায়ন : তাপ প্রয়োগ করে দুধকে জীবাণুমুক্ত করার প্রক্রিয়াকে পাস্তুরায়ন বলা হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.125,
+              0.1375,
+              0.87835,
+              0.15322
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ইথিলিন ডাইঅ্যামিন (H2N CH2 CH2 NH2) কিলেটিং এজেন্ট হিসেবে ব্যবহৃত হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.125,
+              0.21326,
+              0.8788,
+              0.28579
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মন্থন বা চার্নিং : দুধকে সেন্ট্রিফিউস করে তা হতে ক্রিম ও ঘোলকে পৃথক করার প্রক্রিয়াকে মন্থন বা চার্নিং বলা হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.125,
+              0.21326,
+              0.8788,
+              0.28579
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দুধকে তীব্রভাবে আলোড়ন করে দুধের ক্রিমকে বড় আকৃতির মাখন কণায় পরিণত করা হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.125,
+              0.28775,
+              0.87864,
+              0.35903
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ প্রক্রিয়ায় ক্রিমের চারদিকের লিপোপ্রোটিন দ্বারা গঠিত আবরণটি ভেঙে ফেলা হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.125,
+              0.28775,
+              0.87864,
+              0.35903
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ প্রক্রিয়ায় তাপমাত্রাকে এমনভাবে নিয়ন্ত্রণ করা হয় যেন ঈস্ট ও মোল্ড সম্পূর্ণভাবে ধ্বংসপ্রাপ্ত হয় এবং বিভিন্ন এনজাইম ও ব্যাকটেরিয়া সম্পূর্ণভাবে তাদের কার্যক্ষমতা বিনষ্ট করে দেয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.125,
+              0.15581,
+              0.87843,
+              0.20941
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পাস্তুরায়ন : তাপ প্রয়োগ করে দুধকে জীবাণুমুক্ত করার প্রক্রিয়াকে পাস্তুরায়ন বলা হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.125,
+              0.1375,
+              0.87835,
+              0.15322
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ইথিলিন ডাইঅ্যামিন (H2N CH2 CH2 NH2) কিলেটিং এজেন্ট হিসেবে ব্যবহৃত হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.125,
+              0.21326,
+              0.8788,
+              0.28579
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মন্থন বা চার্নিং : দুধকে সেন্ট্রিফিউস করে তা হতে ক্রিম ও ঘোলকে পৃথক করার প্রক্রিয়াকে মন্থন বা চার্নিং বলা হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.125,
+              0.21326,
+              0.8788,
+              0.28579
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দুধকে তীব্রভাবে আলোড়ন করে দুধের ক্রিমকে বড় আকৃতির মাখন কণায় পরিণত করা হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.125,
+              0.28775,
+              0.87864,
+              0.35903
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "উপাদান ও পদ্ধতির সম্পর্ক বোঝো।"
+      ],
+      "memory_cue": "উপাদান ও পদ্ধতির সম্পর্ক বোঝো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.6",
+      "title": "টয়লেট্রিজ ও পারফিউমারি: গোলাপ জল, হেয়ার অয়েল, টেলকম পাউডার প্রস্তুতির পদ্ধতি",
+      "printed_page": 290,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 300,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.125,
+        0.10051,
+        0.24504,
+        0.12323
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_6",
+      "pdf_page_end": 304,
+      "overview": "গোলাপজল, তেল ও powder-এ উপাদান সংগ্রহ ও মিশ্রণের ভিন্ন কৌশল লাগে।",
+      "description_blocks": [
+        {
+          "text": "উদ্বায়ী সুগন্ধে distillation এবং তৈলভিত্তিক পণ্যে দ্রাব্যতা গুরুত্বপূর্ণ। cosmetic পণ্যকে ভোজ্য বা ওষুধ ধরে নেওয়া যাবে না।",
+          "pdf_page": 300,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সুগন্ধ, বাহক ও স্থায়িত্বের কাজ আলাদা।",
+          "pdf_page": 300,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• টয়লেট্রিজ ও পারফিউমারি সম্পর্কে ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 300
+        },
+        {
+          "text": "• গোলাপজল প্রস্তুত করতে পারবেন।",
+          "pdf_page": 300
+        },
+        {
+          "text": "• হেয়ার অয়েল প্রস্তুত করতে পারবেন।",
+          "pdf_page": 300
+        },
+        {
+          "text": "• টেলকম পাউডার প্রস্তুত করতে পারবেন।",
+          "pdf_page": 300
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_6_recall01",
+          "question": "গোলাপের উদ্বায়ী সুগন্ধ সংগ্রহে কোন কৌশল উপযোগী?",
+          "answer": "উপযুক্ত পাতন বা steam distillation।",
+          "source_pdf_page": 300,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0300.webp",
+      "source_pdf_pages": [
+        300,
+        302,
+        303
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            300,
+            301,
+            304
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0304_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "চুল, ত্বক, নখ, চোখ ইত্যাদির পরিচ্ছন্নতা রক্ষা ও সৌন্দর্য বৃদ্ধির উদ্দেশ্যে বিভিন্ন উপাদানের প্রলেপ দেওয়া হয়।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.125,
+              0.60593,
+              0.87838,
+              0.66023
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "একে পারফিউম, লোশন ও খাদ্যের সুগন্ধী হিসেবে ব্যবহার করা হয়।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.125,
+              0.66275,
+              0.87867,
+              0.73592
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এদের বৈশিষ্ট্য হলো এরা না পানিতে দ্রবণীয় না তেলে দ্রবণীয়।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.125,
+              0.09394,
+              0.87855,
+              0.10966
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "রঞ্জকের আরও একটি বিশেষ গুণ হলো এরা শরীরের মিউকাস পর্দার উপর কোনো প্রকার বিরূপ প্রতিক্রিয়ার সৃষ্টি করে না।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.15441,
+              0.11225,
+              0.87866,
+              0.18358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিভিন্ন উপাদানের বর্ণ নির্ধারণের জন্য বিভিন্ন ধরনের রঞ্জক পদার্থকে ব্যবহার করা হয়।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.15441,
+              0.11225,
+              0.87866,
+              0.18358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "রঞ্জকের উজ্জ্বলতা বাড়ানোর জন্য এর সাথে TiO2 ব্যবহার করা হয়।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.15441,
+              0.11225,
+              0.87866,
+              0.18358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "চুল, ত্বক, নখ, চোখ ইত্যাদির পরিচ্ছন্নতা রক্ষা ও সৌন্দর্য বৃদ্ধির উদ্দেশ্যে বিভিন্ন উপাদানের প্রলেপ দেওয়া হয়।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.125,
+              0.60593,
+              0.87838,
+              0.66023
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "একে পারফিউম, লোশন ও খাদ্যের সুগন্ধী হিসেবে ব্যবহার করা হয়।",
+            "pdf_page": 302,
+            "bbox_normalized": [
+              0.125,
+              0.66275,
+              0.87867,
+              0.73592
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এদের বৈশিষ্ট্য হলো এরা না পানিতে দ্রবণীয় না তেলে দ্রবণীয়।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.125,
+              0.09394,
+              0.87855,
+              0.10966
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "রঞ্জকের আরও একটি বিশেষ গুণ হলো এরা শরীরের মিউকাস পর্দার উপর কোনো প্রকার বিরূপ প্রতিক্রিয়ার সৃষ্টি করে না।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.15441,
+              0.11225,
+              0.87866,
+              0.18358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এদের বৈশিষ্ট্য হলো এরা না পানিতে দ্রবণীয় না তেলে দ্রবণীয়।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.125,
+              0.09394,
+              0.87855,
+              0.10966
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "রঞ্জকের আরও একটি বিশেষ গুণ হলো এরা শরীরের মিউকাস পর্দার উপর কোনো প্রকার বিরূপ প্রতিক্রিয়ার সৃষ্টি করে না।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.15441,
+              0.11225,
+              0.87866,
+              0.18358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সুগন্ধ, বাহক ও স্থায়িত্বের কাজ আলাদা।"
+      ],
+      "memory_cue": "সুগন্ধ, বাহক ও স্থায়িত্বের কাজ আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.7",
+      "title": "টয়লেট্রিজ ও পারফিউমারি: স্নো, কোল্ড ক্রিম, লিপস্টিক প্রস্তুতির পদ্ধতি",
+      "printed_page": 294,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 304,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.125,
+        0.10051,
+        0.24599,
+        0.12323
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_7",
+      "pdf_page_end": 308,
+      "overview": "ক্রিম ও lipstick-এ তেল, wax, পানি ও অন্যান্য উপাদানের বিন্যাস গুরুত্বপূর্ণ।",
+      "description_blocks": [
+        {
+          "text": "emulsion-এ এক তরল অন্যটিতে ক্ষুদ্র কণায় ছড়ানো থাকে। emulsion স্থিতিশীলতায় emulsifier কাজ করে।",
+          "pdf_page": 304,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দুই অমিশ্র তরলকে স্থিতিশীলভাবে ছড়ানো।",
+          "pdf_page": 304,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ঘরে বসে স্নো তৈরি করতে পারবেন।",
+          "pdf_page": 304
+        },
+        {
+          "text": "• ঘরে বসে কোল্ড ক্রীম তৈরি করতে পারবেন।",
+          "pdf_page": 304
+        },
+        {
+          "text": "• ঘরে বসে লিপস্টিক তৈরি করতে পারবেন।",
+          "pdf_page": 304
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_7_recall01",
+          "question": "cold cream প্রকৃত molecular solution না emulsion হতে পারে?",
+          "answer": "Emulsion।",
+          "source_pdf_page": 304,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0304.webp",
+      "source_pdf_pages": [
+        304,
+        305,
+        307
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            304,
+            305,
+            306,
+            308
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0304_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0305_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0306_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "লিপস্টিক প্রস্তুতির প্রাথমিক উপাদান হচ্ছে মোম, তেল, অ্যালকোহল পিগমেন্ট এবং রং।",
+            "pdf_page": 305,
+            "bbox_normalized": [
+              0.11765,
+              0.66705,
+              0.88763,
+              0.87235
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লিপস্টিক প্রস্তুতি প্রসাধন সামগ্রী হিসেবে লিপস্টিক ব্যবহৃত হয়।",
+            "pdf_page": 305,
+            "bbox_normalized": [
+              0.11765,
+              0.66705,
+              0.88763,
+              0.87235
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন জলীয় পদার্থের মধ্যে তেল বা তেল জাতীয় পদার্থ ইমালশন তৈরি করে এবং সাধারণ কক্ষ তাপমাত্রায় ইমালশনের কঠিন পদার্থ স্থায়ী হয় তখন স্নো বা ক্রিম তৈরি হয়।",
+            "pdf_page": 307,
+            "bbox_normalized": [
+              0.125,
+              0.15455,
+              0.87857,
+              0.20814
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্নো তৈরির দুটি মৌলিক উপাদান হচ্ছে তেল জাতীয় পদার্থ এবং জলীয় পদার্থ।",
+            "pdf_page": 307,
+            "bbox_normalized": [
+              0.125,
+              0.13523,
+              0.87831,
+              0.15196
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোল্ড ক্রিম : কোল্ড ক্রিম মূলত তেলের মধ্যে পানির ইমালশন।",
+            "pdf_page": 307,
+            "bbox_normalized": [
+              0.125,
+              0.15455,
+              0.87857,
+              0.20814
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ত্বককে অতিরিক্ত শুষ্কতার হাত থেকে রক্ষা করে ফলে ত্বককে সজীব, মসৃণ এবং আকর্ষণীয় করে তোলে।",
+            "pdf_page": 307,
+            "bbox_normalized": [
+              0.125,
+              0.21136,
+              0.87863,
+              0.24821
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "লিপস্টিক প্রস্তুতির প্রাথমিক উপাদান হচ্ছে মোম, তেল, অ্যালকোহল পিগমেন্ট এবং রং।",
+            "pdf_page": 305,
+            "bbox_normalized": [
+              0.11765,
+              0.66705,
+              0.88763,
+              0.87235
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লিপস্টিক প্রস্তুতি প্রসাধন সামগ্রী হিসেবে লিপস্টিক ব্যবহৃত হয়।",
+            "pdf_page": 305,
+            "bbox_normalized": [
+              0.11765,
+              0.66705,
+              0.88763,
+              0.87235
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন জলীয় পদার্থের মধ্যে তেল বা তেল জাতীয় পদার্থ ইমালশন তৈরি করে এবং সাধারণ কক্ষ তাপমাত্রায় ইমালশনের কঠিন পদার্থ স্থায়ী হয় তখন স্নো বা ক্রিম তৈরি হয়।",
+            "pdf_page": 307,
+            "bbox_normalized": [
+              0.125,
+              0.15455,
+              0.87857,
+              0.20814
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্নো তৈরির দুটি মৌলিক উপাদান হচ্ছে তেল জাতীয় পদার্থ এবং জলীয় পদার্থ।",
+            "pdf_page": 307,
+            "bbox_normalized": [
+              0.125,
+              0.13523,
+              0.87831,
+              0.15196
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "লিপস্টিক প্রস্তুতির প্রাথমিক উপাদান হচ্ছে মোম, তেল, অ্যালকোহল পিগমেন্ট এবং রং।",
+            "pdf_page": 305,
+            "bbox_normalized": [
+              0.11765,
+              0.66705,
+              0.88763,
+              0.87235
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্নো তৈরির দুটি মৌলিক উপাদান হচ্ছে তেল জাতীয় পদার্থ এবং জলীয় পদার্থ।",
+            "pdf_page": 307,
+            "bbox_normalized": [
+              0.125,
+              0.13523,
+              0.87831,
+              0.15196
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "দুই অমিশ্র তরলকে স্থিতিশীলভাবে ছড়ানো।"
+      ],
+      "memory_cue": "দুই অমিশ্র তরলকে স্থিতিশীলভাবে ছড়ানো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.8",
+      "title": "টয়লেট্রিজ ও পারফিউমারি: আফটারসেভ, মেহেদি প্রস্তুতির পদ্ধতি",
+      "printed_page": 298,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 308,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12418,
+        0.10051,
+        0.24577,
+        0.12323
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_8",
+      "pdf_page_end": 312,
+      "overview": "আফটারশেভ ও মেহেদির পণ্য ভিন্ন দ্রবণ ও রঙের chemistry ব্যবহার করে।",
+      "description_blocks": [
+        {
+          "text": "দ্রাবক, সুগন্ধ ও রঞ্জক আলাদা কাজ করে। প্রাকৃতিক উৎস হলেই সব উপাদান সর্বাবস্থায় নিরাপদ—এ ধারণা সঠিক নয়।",
+          "pdf_page": 308,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "উপাদানভেদে ধর্ম ও প্রভাব আলাদা।",
+          "pdf_page": 308,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• আফটারসেভ লোশন প্রস্তুত করতে পারবেন।",
+          "pdf_page": 308
+        },
+        {
+          "text": "• মেহেদী প্রস্তুত করার পদ্ধতি বর্ণনা করতে পারবেন।",
+          "pdf_page": 308
+        },
+        {
+          "text": "• টুথপেস্ট প্রস্তুত করতে পারবেন।",
+          "pdf_page": 308
+        },
+        {
+          "text": "• ভেনিশিং ক্রিম ও লোমনাশক ক্রিম প্রস্তুত করতে পারবেন।",
+          "pdf_page": 308
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_8_recall01",
+          "question": "মেহেদির প্রধান রঞ্জক হিসেবে কোনটি পরিচিত?",
+          "answer": "Lawsone।",
+          "source_pdf_page": 308,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0308.webp",
+      "source_pdf_pages": [
+        308,
+        309,
+        311
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            308,
+            309,
+            312
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0310_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0310_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0311_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এছাড়া এন্টিসেপটিক পদার্থের জ্বালা (burning Sensation) দূর করার জন্য কিছু আফটারসেভ এ সুগন্ধি পদার্থ বা এসেনসিয়াল অয়েল ব্যবহার করা হয়।",
+            "pdf_page": 308,
+            "bbox_normalized": [
+              0.11765,
+              0.39381,
+              0.88762,
+              0.71768
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাদা চুলে বা দাড়িতে মেহেদি লাগিয়ে মানুষ চমৎকার সাজে সজ্জিত হয়।",
+            "pdf_page": 309,
+            "bbox_normalized": [
+              0.11765,
+              0.66654,
+              0.88763,
+              0.72083
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এদের বৈশিষ্ট্য হলো এরা না পানিতে দ্রবণীয় না তেলে দ্রবণীয়।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.125,
+              0.39318,
+              0.87855,
+              0.4089
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "রঞ্জকের উজ্জ্বলতা বাড়ানোর জন্য এর সাথে TiO2 ব্যবহার করা হয়।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.125,
+              0.41149,
+              0.8784,
+              0.46635
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সাধারণত মাইকা থেকে রঞ্জক তৈরি করা হয় এবং এর উপর TiO2 এর প্রলেপ দেওয়া হয়।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.125,
+              0.41149,
+              0.8784,
+              0.46635
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "হেনা পাউডারের মধ্যে প্রাকৃতিক রঞ্জক পদার্থ লসোন বর্তমান থাকে।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.15441,
+              0.46894,
+              0.82553,
+              0.48409
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এছাড়া এন্টিসেপটিক পদার্থের জ্বালা (burning Sensation) দূর করার জন্য কিছু আফটারসেভ এ সুগন্ধি পদার্থ বা এসেনসিয়াল অয়েল ব্যবহার করা হয়।",
+            "pdf_page": 308,
+            "bbox_normalized": [
+              0.11765,
+              0.39381,
+              0.88762,
+              0.71768
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাদা চুলে বা দাড়িতে মেহেদি লাগিয়ে মানুষ চমৎকার সাজে সজ্জিত হয়।",
+            "pdf_page": 309,
+            "bbox_normalized": [
+              0.11765,
+              0.66654,
+              0.88763,
+              0.72083
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এদের বৈশিষ্ট্য হলো এরা না পানিতে দ্রবণীয় না তেলে দ্রবণীয়।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.125,
+              0.39318,
+              0.87855,
+              0.4089
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "রঞ্জকের উজ্জ্বলতা বাড়ানোর জন্য এর সাথে TiO2 ব্যবহার করা হয়।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.125,
+              0.41149,
+              0.8784,
+              0.46635
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এদের বৈশিষ্ট্য হলো এরা না পানিতে দ্রবণীয় না তেলে দ্রবণীয়।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.125,
+              0.39318,
+              0.87855,
+              0.4089
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "উপাদানভেদে ধর্ম ও প্রভাব আলাদা।"
+      ],
+      "memory_cue": "উপাদানভেদে ধর্ম ও প্রভাব আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "7.9",
+      "title": "গ্লাস ক্লিনার ও টয়লেট ক্লিনার",
+      "printed_page": 302,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 312,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.125,
+        0.10051,
+        0.24499,
+        0.12323
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_9",
+      "pdf_page_end": 317,
+      "overview": "গ্লাস ও টয়লেট cleaner-এর রাসায়নিক প্রকৃতি আলাদা হতে পারে।",
+      "description_blocks": [
+        {
+          "text": "কিছু glass cleaner-এ ammonia এবং toilet cleaner-এ acid থাকে। bleach বা অন্যান্য cleaner নির্বিচারে মিশালে বিষাক্ত গ্যাস তৈরি হতে পারে।",
+          "pdf_page": 312,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পণ্যের নির্ধারিত ব্যবহার ও লেবেল মানো।",
+          "pdf_page": 312,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• গ্লাস ক্লিনার প্রস্তুত করতে পারবেন।",
+          "pdf_page": 312
+        },
+        {
+          "text": "• টয়লেট ক্লিনার প্রস্তুত করতে পারবেন।",
+          "pdf_page": 312
+        },
+        {
+          "text": "• গ্লাস ক্লিনার ও টয়লেট ক্লিনার পরিস্কার করার কৌশল ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 312
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_9_recall01",
+          "question": "bleach ও ammonia মেশানো ঠিক?",
+          "answer": "না; বিপজ্জনক chloramine-জাতীয় গ্যাস হতে পারে।",
+          "source_pdf_page": 312,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0312.webp",
+      "source_pdf_pages": [
+        312,
+        315,
+        316
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_9_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            312,
+            313,
+            315
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0314_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0315_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0315_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যে পরিষ্কারককে ব্যবহার করা হয় তাকে গ্লাস ক্লিনার বলা হয়।",
+            "pdf_page": 315,
+            "bbox_normalized": [
+              0.15441,
+              0.82121,
+              0.87825,
+              0.83763
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "| CH CH3), 30 35% পানি ও সামান্য পরিমাণ রঞ্জক পদার্থ যোগ করা হয়।",
+            "pdf_page": 315,
+            "bbox_normalized": [
+              0.15441,
+              0.85336,
+              0.87843,
+              0.90139
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কাচের উপরিতলে লেগে থাকা তেল, গ্রিজ, ময়লা, ধুলাবালি অতি সহজেই অ্যামোনিয়াতে দ্রবীভূত হয়।",
+            "pdf_page": 315,
+            "bbox_normalized": [
+              0.15441,
+              0.85336,
+              0.87843,
+              0.90139
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "করার জন্য কস্টিক সোডা (NaOH) ভিত্তিক যে ক্লিনার ব্যবহার করা হয় তাকে টয়লেট ক্লিনার বলা হয়।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.125,
+              0.13056,
+              0.87863,
+              0.25865
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "টয়লেটের দুর্গন্ধ দূর করার ক্ষেত্রে ব্লিচিং এজেন্ট হিসেবে ক্যালসিয়াম হাইপোক্লোরাইট এবং জীবাণুনাশক হিসেবে ফেনলকে ব্যবহার করা হয়।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.125,
+              0.13056,
+              0.87863,
+              0.25865
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ডিটারজেন্ট : উন্নত গুণসম্পন্ন পৃষ্ঠতল সক্রিয় পরিষ্কারককে ডিটারজেন্ট বলা হয়।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.125,
+              0.13056,
+              0.87863,
+              0.25865
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যে পরিষ্কারককে ব্যবহার করা হয় তাকে গ্লাস ক্লিনার বলা হয়।",
+            "pdf_page": 315,
+            "bbox_normalized": [
+              0.15441,
+              0.82121,
+              0.87825,
+              0.83763
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "| CH CH3), 30 35% পানি ও সামান্য পরিমাণ রঞ্জক পদার্থ যোগ করা হয়।",
+            "pdf_page": 315,
+            "bbox_normalized": [
+              0.15441,
+              0.85336,
+              0.87843,
+              0.90139
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কাচের উপরিতলে লেগে থাকা তেল, গ্রিজ, ময়লা, ধুলাবালি অতি সহজেই অ্যামোনিয়াতে দ্রবীভূত হয়।",
+            "pdf_page": 315,
+            "bbox_normalized": [
+              0.15441,
+              0.85336,
+              0.87843,
+              0.90139
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "করার জন্য কস্টিক সোডা (NaOH) ভিত্তিক যে ক্লিনার ব্যবহার করা হয় তাকে টয়লেট ক্লিনার বলা হয়।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.125,
+              0.13056,
+              0.87863,
+              0.25865
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পণ্যের নির্ধারিত ব্যবহার ও লেবেল মানো।"
+      ],
+      "memory_cue": "পণ্যের নির্ধারিত ব্যবহার ও লেবেল মানো।",
+      "formula_ids": [],
+      "external_reference_ids": [
+        "cdc_cleaners"
+      ]
+    },
+    {
+      "number": "7.10",
+      "title": "খাদ্যদ্রব্য সংরক্ষণে ভিনেগার",
+      "printed_page": 307,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 317,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12827,
+        0.10051,
+        0.27246,
+        0.12323
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch07",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_10",
+      "pdf_page_end": 322,
+      "overview": "ভিনেগারে পাতলা অ্যাসিটিক এসিড খাদ্যের pH কমাতে সাহায্য করে।",
+      "description_blocks": [
+        {
+          "text": "অম্লতা কিছু জীবাণুর বৃদ্ধিকে বাধা দিতে পারে। সংরক্ষণের কার্যকারিতা খাদ্য ও প্রক্রিয়ানির্ভর; শুধু ভিনেগার দিলেই সব ঝুঁকি দূর নয়।",
+          "pdf_page": 317,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "pH কমানো একটি নিয়ন্ত্রণপদ্ধতি।",
+          "pdf_page": 317,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ভিনেগার প্রস্তুত করতে পারবেন।",
+          "pdf_page": 317
+        },
+        {
+          "text": "• খাদ্য সংরক্ষণে ভিনেগারের গুরুত্ব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 317
+        },
+        {
+          "text": "• ভিনেগার কিভাবে খাদ্য সংরক্ষণ করে তা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 317
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_10_recall01",
+          "question": "ভিনেগারের প্রধান acid কী?",
+          "answer": "ইথানয়িক বা অ্যাসিটিক এসিড।",
+          "source_pdf_page": 317,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0317.webp",
+      "source_pdf_pages": [
+        317,
+        320,
+        321
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_10_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            318
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0318_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0318_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0319_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0320_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0321_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0322_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0322_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ভিনেগারের প্রকারভেদ : উৎপাদনের উৎসের উপর ভিত্তি করে ভিনেগারকে পাঁচ ভাগে ভাগ করা হয়।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.11765,
+              0.39571,
+              0.88762,
+              0.58952
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যালকোহলিক গাঁজন প্রক্রিয়ার মাধ্যমে এ ধরনের ভিনেগার প্রস্তুত করা হয়।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.14706,
+              0.70947,
+              0.88748,
+              0.7423
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভিনেগার দ্বারা খাদ্য সংরক্ষণের সময় যদি খাদ্যদ্রব্যের মধ্যে পরিমাণমতো খাদ্য লবণ (NaCl) ও চিনি যোগ করা হয়, তবে সেক্ষেত্রে ভিনেগারের কার্যকারিতা আরও অধিক হয়।",
+            "pdf_page": 320,
+            "bbox_normalized": [
+              0.11765,
+              0.09141,
+              0.88766,
+              0.18139
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফলে ভিনেগারের উপস্থিতিতে খাদ্যদ্রব্য অম্লীয় পরিবেশ সৃষ্টি হয়।",
+            "pdf_page": 320,
+            "bbox_normalized": [
+              0.11765,
+              0.58258,
+              0.88762,
+              0.77955
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ব্যবস্থার মাধ্যমে রান্না করা অথবা কাঁচা উভয় প্রকার খাদ্যদ্রব্যকে সংরক্ষণ করা হয়।",
+            "pdf_page": 321,
+            "bbox_normalized": [
+              0.12582,
+              0.40518,
+              0.87863,
+              0.45877
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ইত্যাদি খাদ্য দ্রব্যকে খাদ্যগুণ ও পুষ্টিগুণ অপরিবর্তিত রেখে স্বাভাবিক অবস্থায় দীর্ঘ সময় রাখার ব্যবস্থা।",
+            "pdf_page": 321,
+            "bbox_normalized": [
+              0.12582,
+              0.40518,
+              0.87863,
+              0.45877
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ভিনেগারের প্রকারভেদ : উৎপাদনের উৎসের উপর ভিত্তি করে ভিনেগারকে পাঁচ ভাগে ভাগ করা হয়।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.11765,
+              0.39571,
+              0.88762,
+              0.58952
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যালকোহলিক গাঁজন প্রক্রিয়ার মাধ্যমে এ ধরনের ভিনেগার প্রস্তুত করা হয়।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.14706,
+              0.70947,
+              0.88748,
+              0.7423
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভিনেগার দ্বারা খাদ্য সংরক্ষণের সময় যদি খাদ্যদ্রব্যের মধ্যে পরিমাণমতো খাদ্য লবণ (NaCl) ও চিনি যোগ করা হয়, তবে সেক্ষেত্রে ভিনেগারের কার্যকারিতা আরও অধিক হয়।",
+            "pdf_page": 320,
+            "bbox_normalized": [
+              0.11765,
+              0.09141,
+              0.88766,
+              0.18139
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফলে ভিনেগারের উপস্থিতিতে খাদ্যদ্রব্য অম্লীয় পরিবেশ সৃষ্টি হয়।",
+            "pdf_page": 320,
+            "bbox_normalized": [
+              0.11765,
+              0.58258,
+              0.88762,
+              0.77955
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": [
+          {
+            "text": "ভিনেগার দ্বারা খাদ্য সংরক্ষণের সময় যদি খাদ্যদ্রব্যের মধ্যে পরিমাণমতো খাদ্য লবণ (NaCl) ও চিনি যোগ করা হয়, তবে সেক্ষেত্রে ভিনেগারের কার্যকারিতা আরও অধিক হয়।",
+            "pdf_page": 320,
+            "bbox_normalized": [
+              0.11765,
+              0.09141,
+              0.88766,
+              0.18139
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ব্যবস্থার মাধ্যমে রান্না করা অথবা কাঁচা উভয় প্রকার খাদ্যদ্রব্যকে সংরক্ষণ করা হয়।",
+            "pdf_page": 321,
+            "bbox_normalized": [
+              0.12582,
+              0.40518,
+              0.87863,
+              0.45877
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "pH কমানো একটি নিয়ন্ত্রণপদ্ধতি।"
+      ],
+      "memory_cue": "pH কমানো একটি নিয়ন্ত্রণপদ্ধতি।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

@@ -1,4 +1,6 @@
+import json
 from pathlib import Path
+from django.conf import settings
 from django.db.models import Q
 from django.http import FileResponse, Http404
 from rest_framework.views import APIView
@@ -113,3 +115,38 @@ class DownloadView(PublicView):
         response["ETag"] = '"' + r.sha256 + '"'
         response["X-Content-SHA256"] = r.sha256
         return response
+
+
+class LabView(PublicView):
+    def get(self, request, chapter_id):
+        safe_id = Path(chapter_id).name
+        lab_file = settings.MEDIA_ROOT / "labs" / f"{safe_id}.json"
+        if not lab_file.is_file():
+            return Response({"message": "Lab spec not available for this chapter."}, status=404)
+        spec = json.loads(lab_file.read_text(encoding="utf-8"))
+        lesson_param = request.query_params.get("lesson")
+        if lesson_param:
+            try:
+                lid = int(lesson_param)
+            except ValueError:
+                lid = None
+            if lid is not None:
+                specs = spec.get("rive_specs", [])
+                match = next(
+                    (
+                        s
+                        for s in specs
+                        if s.get("lesson_id") == lid
+                        or str(s.get("lesson_id", "")).endswith(f"_{lid}")
+                    ),
+                    specs[lid - 1] if 1 <= lid <= len(specs) else None,
+                )
+                if match:
+                    return Response(
+                        {
+                            "subject": spec.get("subject"),
+                            "chapter": spec.get("chapter") or spec.get("chapter_title"),
+                            "spec": match,
+                        }
+                    )
+        return Response(spec)

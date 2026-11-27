@@ -1,0 +1,1225 @@
+{
+  "chapter_id": "ssc_chemistry_bn_2026_ch06",
+  "number": "6",
+  "title": "মোলের ধারণা ও রাসায়নিক গণনা",
+  "pdf_page_start": 114,
+  "pdf_page_end": 146,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_chemistry_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_6_1",
+      "chapter_id": "ssc_chemistry_bn_2026_ch06",
+      "number": "6.1",
+      "title": "মোল",
+      "pdf_page_start": 116,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.10207,
+        0.11211,
+        0.30276,
+        0.13368
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Mole",
+      "pdf_page_end": 124,
+      "ocr_title": "মোল",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "এক মোল পদার্থে ঠিক ৬.০২২১৪০৭৬×১০²³টি নির্দিষ্ট কণা থাকে।",
+      "description_blocks": [
+        {
+          "text": "কণাটি পরমাণু, অণু না আয়ন তা বলতে হবে। ভরকে মোলার ভর দিয়ে ভাগ করে মোল এবং মোল থেকে কণাসংখ্যা নির্ণয় করো।",
+          "pdf_page": 116,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ভর → মোল → কণাসংখ্যা।",
+          "pdf_page": 116,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_6_1_recall01",
+          "question": "১ mol H₂O-তে কত mol H পরমাণু থাকে?",
+          "answer": "২ mol।",
+          "source_pdf_page": 116,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0116.webp",
+      "source_pdf_pages": [
+        116,
+        119,
+        120
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_chemistry_bn_2026_lesson_6_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            120
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_chemistry_bn_2026_eq_p0116_01",
+        "ssc_chemistry_bn_2026_eq_p0116_02",
+        "ssc_chemistry_bn_2026_eq_p0116_03",
+        "ssc_chemistry_bn_2026_eq_p0117_01",
+        "ssc_chemistry_bn_2026_eq_p0117_02",
+        "ssc_chemistry_bn_2026_eq_p0118_01",
+        "ssc_chemistry_bn_2026_eq_p0118_02",
+        "ssc_chemistry_bn_2026_eq_p0118_03",
+        "ssc_chemistry_bn_2026_eq_p0119_01",
+        "ssc_chemistry_bn_2026_eq_p0120_01",
+        "ssc_chemistry_bn_2026_eq_p0122_01",
+        "ssc_chemistry_bn_2026_eq_p0122_02",
+        "ssc_chemistry_bn_2026_eq_p0122_03",
+        "ssc_chemistry_bn_2026_eq_p0123_01",
+        "ssc_chemistry_bn_2026_eq_p0123_02",
+        "ssc_chemistry_bn_2026_eq_p0123_03",
+        "ssc_chemistry_bn_2026_eq_p0124_01",
+        "ssc_chemistry_bn_2026_eq_p0124_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অতএব, 6.023 x 105 সংখ্যাটি পরমাণু, অণু, আয়ন ইত্যাদি সকল ক্ষেত্রেই ব্যবহার করা হয়।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.10276,
+              0.41632,
+              0.89655,
+              0.46053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো পদার্থের যে পরিমাণের মধ্যে 6.023 x 10টি পরমাণু, অণু বা আয়ন থাকে সেই পরিমাণকে এ পদার্থের মোল বলা হয়।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.10207,
+              0.47842,
+              0.89793,
+              0.52842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক পদার্থের (পরমাণুর ক্ষেত্রে) পারমাণবিক ভর অথবা (অণুর ক্ষেত্রে) আণবিক ভরকে গ্রাম এককে প্রকাশ করলে যে পরিমাণ পাওয়া যায় তাকে এ পদার্থের এক মোল বলা হয়।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.10276,
+              0.55105,
+              0.89931,
+              0.6
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো পদার্থের আণবিক সংকেত থেকে প্রাপ্ত আণবিক ভরকে গ্রামে প্রকাশিত করলে যে পরিমাণ পাওয়া যায় সেই পরিমাণকে এ পদার্থের 1 মোল বলা হয়।",
+            "pdf_page": 119,
+            "bbox_normalized": [
+              0.09862,
+              0.55895,
+              0.89655,
+              0.68316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "HO আণবিক সংকেত থেকে যে যে তথ্য পাওয়া যায় তা নিচে উল্লেখ করা হলো।",
+            "pdf_page": 119,
+            "bbox_normalized": [
+              0.10138,
+              0.70053,
+              0.74138,
+              0.76211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি নির্দিষ্ট তাপমাত্রায় 1 লিটার দ্রবণের মধ্যে যদি এক মোল দ্রব দ্রবীভূত থাকে তবে এঁ দ্রবণকে মোলার দ্রবণ বলে বা এক মোলার দ্রবণ বলা হয়।",
+            "pdf_page": 120,
+            "bbox_normalized": [
+              0.09862,
+              0.26526,
+              0.89862,
+              0.34474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অতএব, 6.023 x 105 সংখ্যাটি পরমাণু, অণু, আয়ন ইত্যাদি সকল ক্ষেত্রেই ব্যবহার করা হয়।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.10276,
+              0.41632,
+              0.89655,
+              0.46053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো পদার্থের যে পরিমাণের মধ্যে 6.023 x 10টি পরমাণু, অণু বা আয়ন থাকে সেই পরিমাণকে এ পদার্থের মোল বলা হয়।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.10207,
+              0.47842,
+              0.89793,
+              0.52842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক পদার্থের (পরমাণুর ক্ষেত্রে) পারমাণবিক ভর অথবা (অণুর ক্ষেত্রে) আণবিক ভরকে গ্রাম এককে প্রকাশ করলে যে পরিমাণ পাওয়া যায় তাকে এ পদার্থের এক মোল বলা হয়।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.10276,
+              0.55105,
+              0.89931,
+              0.6
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো পদার্থের আণবিক সংকেত থেকে প্রাপ্ত আণবিক ভরকে গ্রামে প্রকাশিত করলে যে পরিমাণ পাওয়া যায় সেই পরিমাণকে এ পদার্থের 1 মোল বলা হয়।",
+            "pdf_page": 119,
+            "bbox_normalized": [
+              0.09862,
+              0.55895,
+              0.89655,
+              0.68316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "HO আণবিক সংকেত থেকে যে যে তথ্য পাওয়া যায় তা নিচে উল্লেখ করা হলো।",
+            "pdf_page": 119,
+            "bbox_normalized": [
+              0.10138,
+              0.70053,
+              0.74138,
+              0.76211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি নির্দিষ্ট তাপমাত্রায় 1 লিটার দ্রবণের মধ্যে যদি এক মোল দ্রব দ্রবীভূত থাকে তবে এঁ দ্রবণকে মোলার দ্রবণ বলে বা এক মোলার দ্রবণ বলা হয়।",
+            "pdf_page": 120,
+            "bbox_normalized": [
+              0.09862,
+              0.26526,
+              0.89862,
+              0.34474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ভর → মোল → কণাসংখ্যা।"
+      ],
+      "memory_cue": "ভর → মোল → কণাসংখ্যা।",
+      "formula_ids": [
+        "moles",
+        "particles"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_6_2",
+      "chapter_id": "ssc_chemistry_bn_2026_ch06",
+      "number": "6.2",
+      "title": "যৌগে মৌলের শতকরা সংযুতি",
+      "pdf_page_start": 124,
+      "heading_line": 20,
+      "heading_bbox": [
+        0.10138,
+        0.62737,
+        0.48966,
+        0.65526
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 130,
+      "ocr_title": "যৌগে মৌলের শতকরা Aho",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "শতকরা সংযুতি যৌগের মোট ভরের কত অংশ একটি মৌল তা জানায়।",
+      "description_blocks": [
+        {
+          "text": "মৌলের অবদানকে যৌগের মোলার ভর দিয়ে ভাগ করে ১০০ গুণ করো। ভর-শতকরা ও পরমাণুসংখ্যার অনুপাত এক নয়।",
+          "pdf_page": 124,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অংশের ভর/মোট ভর ×১০০।",
+          "pdf_page": 124,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_6_2_recall01",
+          "question": "H₂O-তে O-এর ভরভাগ প্রায় কত?",
+          "answer": "১৬/১৮ বা প্রায় ৮৮.৯%।",
+          "source_pdf_page": 124,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0124.webp",
+      "source_pdf_pages": [
+        124,
+        126,
+        127,
+        129
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_chemistry_bn_2026_eq_p0124_01",
+        "ssc_chemistry_bn_2026_eq_p0124_02",
+        "ssc_chemistry_bn_2026_eq_p0125_01",
+        "ssc_chemistry_bn_2026_eq_p0125_02",
+        "ssc_chemistry_bn_2026_eq_p0126_01",
+        "ssc_chemistry_bn_2026_eq_p0127_01",
+        "ssc_chemistry_bn_2026_eq_p0127_02",
+        "ssc_chemistry_bn_2026_eq_p0128_01",
+        "ssc_chemistry_bn_2026_eq_p0128_02",
+        "ssc_chemistry_bn_2026_eq_p0129_01",
+        "ssc_chemistry_bn_2026_eq_p0129_02",
+        "ssc_chemistry_bn_2026_eq_p0130_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো যৌগের 100 গ্রামের মধ্যে কোনো মৌল যত গ্রাম থাকে তাকে এ মৌলের শতকরা সংযুতি বলে।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.10138,
+              0.71842,
+              0.90207,
+              0.79211
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যৌগের আণবিক সংকেত থেকে এ যৌগে বিদ্যমান মৌলসমূহের শতকরা সংযুতি বের করা যায়।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.10138,
+              0.71842,
+              0.90207,
+              0.79211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই তোমরা বুঝতে পারছো আমরা যদি কোনো যৌগের ভেতরকার মৌলগুলোর শতকরা সংযুতি এবং আপেক্ষিক পারমাণবিক ভর বা পারমাণবিক ভর জানি তাহলে খুব সহজেই যৌগটির স্থুল সংকেত বের করতে পারব।",
+            "pdf_page": 126,
+            "bbox_normalized": [
+              0.09931,
+              0.71632,
+              0.90069,
+              0.79211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক কোনো যৌগ কার্বনের সংযুতি 92.31% এবং হাইড্রোজেনের সংযুতি 7.69%, যৌগটির স্থুল সংকেত বের করতে হবে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.10069,
+              0.29368,
+              0.89448,
+              0.33684
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই মানগুলো এবং মৌলের প্রতীক দিয়ে সংকেত আকারে লিখলেই স্থুল সংকেত পাওয়া যাবে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.1,
+              0.57105,
+              0.84621,
+              0.61684
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো যৌগের আণবিক সংকেত বের করার জন্য যৌগের শতকরা সংযুতি থেকে প্রথমে স্থূল সংকেত বের করতে হবে।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.09862,
+              0.14053,
+              0.89931,
+              0.27053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো যৌগের 100 গ্রামের মধ্যে কোনো মৌল যত গ্রাম থাকে তাকে এ মৌলের শতকরা সংযুতি বলে।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.10138,
+              0.71842,
+              0.90207,
+              0.79211
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যৌগের আণবিক সংকেত থেকে এ যৌগে বিদ্যমান মৌলসমূহের শতকরা সংযুতি বের করা যায়।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.10138,
+              0.71842,
+              0.90207,
+              0.79211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই তোমরা বুঝতে পারছো আমরা যদি কোনো যৌগের ভেতরকার মৌলগুলোর শতকরা সংযুতি এবং আপেক্ষিক পারমাণবিক ভর বা পারমাণবিক ভর জানি তাহলে খুব সহজেই যৌগটির স্থুল সংকেত বের করতে পারব।",
+            "pdf_page": 126,
+            "bbox_normalized": [
+              0.09931,
+              0.71632,
+              0.90069,
+              0.79211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক কোনো যৌগ কার্বনের সংযুতি 92.31% এবং হাইড্রোজেনের সংযুতি 7.69%, যৌগটির স্থুল সংকেত বের করতে হবে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.10069,
+              0.29368,
+              0.89448,
+              0.33684
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোনো যৌগের 100 গ্রামের মধ্যে কোনো মৌল যত গ্রাম থাকে তাকে এ মৌলের শতকরা সংযুতি বলে।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.10138,
+              0.71842,
+              0.90207,
+              0.79211
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অংশের ভর/মোট ভর ×১০০।"
+      ],
+      "memory_cue": "অংশের ভর/মোট ভর ×১০০।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_6_3",
+      "chapter_id": "ssc_chemistry_bn_2026_ch06",
+      "number": "6.3",
+      "title": "রাসায়নিক বিক্রিয়া ও রাসায়নিক সমীকরণ",
+      "pdf_page_start": 130,
+      "heading_line": 15,
+      "heading_bbox": [
+        0.09862,
+        0.53368,
+        0.60759,
+        0.56737
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 137,
+      "ocr_title": "রাসায়নিক বিক্রিয়া ও রাসায়নিক সমীকরণ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "সমতা করা রাসায়নিক সমীকরণ পরমাণুর হিসাব ও মোলের অনুপাত দেয়।",
+      "description_blocks": [
+        {
+          "text": "সহগ বদলে প্রতিটি মৌলের সংখ্যা মিলাও; সংকেতের ভেতরের সূচক নয়। আধানযুক্ত সমীকরণে মোট আধানও মিলতে হবে।",
+          "pdf_page": 130,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পরমাণু ও আধান সংরক্ষণ।",
+          "pdf_page": 130,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_6_3_recall01",
+          "question": "২H₂+O₂→২H₂O-তে H₂:O₂ মোল অনুপাত কত?",
+          "answer": "২:১।",
+          "source_pdf_page": 130,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0130.webp",
+      "source_pdf_pages": [
+        130,
+        131,
+        132
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_chemistry_bn_2026_eq_p0130_01",
+        "ssc_chemistry_bn_2026_eq_p0131_01",
+        "ssc_chemistry_bn_2026_eq_p0134_01",
+        "ssc_chemistry_bn_2026_eq_p0134_02",
+        "ssc_chemistry_bn_2026_eq_p0135_01",
+        "ssc_chemistry_bn_2026_eq_p0135_02",
+        "ssc_chemistry_bn_2026_eq_p0135_03",
+        "ssc_chemistry_bn_2026_eq_p0136_01",
+        "ssc_chemistry_bn_2026_eq_p0137_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "রাসায়নিক সমীকরণকে প্রকাশ করার জন্য প্রতীক, সংকেত এবং নানা রকম চিহ্ন ব্যবহার করা হয়।",
+            "pdf_page": 130,
+            "bbox_normalized": [
+              0.10069,
+              0.77053,
+              0.88138,
+              0.79368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে প্রক্রিয়ায় সমীকরণের বাম পাশের বিভিন্ন মৌলের পরমাণুর সংখ্যা এবং ডান পাশের এ একই মৌলের পরমাণুর সংখ্যা সমান করা হয়।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.13379,
+              0.28632,
+              0.89448,
+              0.33579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনেক সময় বিক্রিয়ক এবং উৎপাদের ভৌত অবস্থা উল্লেখ করেও রাসায়নিক সমীকরণ লেখা হয়।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.13172,
+              0.50263,
+              0.89655,
+              0.71158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক সমীকরণ এর উদ্দেশ্য হচ্ছে কোন কোন পদার্থ বিক্রিয়া করে কোন কোন পদার্থ হয়েছে সেটি দেখানো।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.13172,
+              0.76263,
+              0.89586,
+              0.81263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক বিক্রিয়াকে সংক্ষিপ্তরূপে রাসায়নিক সমীকরণের সাহায্যে প্রকাশ করা হয়।",
+            "pdf_page": 132,
+            "bbox_normalized": [
+              0.09793,
+              0.56684,
+              0.89862,
+              0.72421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক সমীকরণের তির চিহ্ন বা সমান চিহ্বের বাম পাশে কোনো মৌলের যে কয়টি পরমাণু থাকে তির foe বা সমান চিহ্ের ডান পাশে মৌলের সেই কয়টি পরমাণু থাকলে আমরা এ রাসায়নিক সমীকরণ সমতাকরণ হয়েছে বলে বুঝে থাকি।",
+            "pdf_page": 132,
+            "bbox_normalized": [
+              0.09793,
+              0.56684,
+              0.89862,
+              0.72421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "রাসায়নিক সমীকরণকে প্রকাশ করার জন্য প্রতীক, সংকেত এবং নানা রকম চিহ্ন ব্যবহার করা হয়।",
+            "pdf_page": 130,
+            "bbox_normalized": [
+              0.10069,
+              0.77053,
+              0.88138,
+              0.79368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে প্রক্রিয়ায় সমীকরণের বাম পাশের বিভিন্ন মৌলের পরমাণুর সংখ্যা এবং ডান পাশের এ একই মৌলের পরমাণুর সংখ্যা সমান করা হয়।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.13379,
+              0.28632,
+              0.89448,
+              0.33579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনেক সময় বিক্রিয়ক এবং উৎপাদের ভৌত অবস্থা উল্লেখ করেও রাসায়নিক সমীকরণ লেখা হয়।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.13172,
+              0.50263,
+              0.89655,
+              0.71158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক সমীকরণ এর উদ্দেশ্য হচ্ছে কোন কোন পদার্থ বিক্রিয়া করে কোন কোন পদার্থ হয়েছে সেটি দেখানো।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.13172,
+              0.76263,
+              0.89586,
+              0.81263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "রাসায়নিক সমীকরণ এর উদ্দেশ্য হচ্ছে কোন কোন পদার্থ বিক্রিয়া করে কোন কোন পদার্থ হয়েছে সেটি দেখানো।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.13172,
+              0.76263,
+              0.89586,
+              0.81263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক সমীকরণের তির চিহ্ন বা সমান চিহ্বের বাম পাশে কোনো মৌলের যে কয়টি পরমাণু থাকে তির foe বা সমান চিহ্ের ডান পাশে মৌলের সেই কয়টি পরমাণু থাকলে আমরা এ রাসায়নিক সমীকরণ সমতাকরণ হয়েছে বলে বুঝে থাকি।",
+            "pdf_page": 132,
+            "bbox_normalized": [
+              0.09793,
+              0.56684,
+              0.89862,
+              0.72421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পরমাণু ও আধান সংরক্ষণ।"
+      ],
+      "memory_cue": "পরমাণু ও আধান সংরক্ষণ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_6_4",
+      "chapter_id": "ssc_chemistry_bn_2026_ch06",
+      "number": "6.4",
+      "title": "লিমিটিং বিক্রিয়ক",
+      "pdf_page_start": 137,
+      "heading_line": 18,
+      "heading_bbox": [
+        0.09793,
+        0.70158,
+        0.60828,
+        0.72842
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Limiting Reactant",
+      "pdf_page_end": 139,
+      "ocr_title": "লিমিটিং বিক্িয়ক",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "লিমিটিং বিক্রিয়ক শেষ হয়ে সম্ভাব্য উৎপাদের সর্বোচ্চ পরিমাণ সীমিত করে।",
+      "description_blocks": [
+        {
+          "text": "প্রতিটি বিক্রিয়কের মোলকে সমীকরণের নিজ সহগ দিয়ে ভাগ করে তুলনা করো। যার অনুপাত কম, সেটি সীমাকারী।",
+          "pdf_page": 137,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মোল কম হলেই লিমিটিং নয়—সহগও ধরো।",
+          "pdf_page": 137,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_6_4_recall01",
+          "question": "২ mol H₂ ও ২ mol O₂-এ পানির জন্য লিমিটিং কোনটি?",
+          "answer": "H₂।",
+          "source_pdf_page": 137,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0137.webp",
+      "source_pdf_pages": [
+        137,
+        138
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_chemistry_bn_2026_lesson_6_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            138
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_chemistry_bn_2026_eq_p0137_01",
+        "ssc_chemistry_bn_2026_eq_p0139_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "একাধিক বিক্রিয়কের মধ্যে যে বিক্রিয়কটির পরিমাণ স্টয়কিওমিতি পরিমাণ থেকে কম থাকে তাকে লিমিটিং বিক্রিয়ক বলে ।",
+            "pdf_page": 137,
+            "bbox_normalized": [
+              0.09793,
+              0.75842,
+              0.89931,
+              0.89105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন বিক্রিয়ক কতটুকু বিক্রিয়া করবে, কতটুকু অবশিষ্ট থাকবে এবং কোন উৎপাদ কতটুকু উৎপন্ন হবে ইত্যাদি বিষয় লিমিটিং বিক্রিয়কের পরিমাণ থেকে হিসাব করে বের করা হয়।",
+            "pdf_page": 137,
+            "bbox_normalized": [
+              0.09793,
+              0.75842,
+              0.89931,
+              0.89105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক বিক্রিয়ায় যে সকল পদার্থ অংশগ্রহণ করে তাদেরকে বিক্রিয়ক বলে এবং যে সকল পদার্থ উৎপন্ন হয় তাদেরকে উৎপাদ বলে ।",
+            "pdf_page": 137,
+            "bbox_normalized": [
+              0.09793,
+              0.75842,
+              0.89931,
+              0.89105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক বিক্িয়ায় যে বিক্রিয়ক বিক্রিয়া করে শেষ হয়ে যায় সেই বিক্রিয়কটি লিমিটিং বিক্রিয়ক হবে ।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.09793,
+              0.63947,
+              0.89724,
+              0.79737
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে ম্যাগনেসিয়াম বিক্রিয়া করে শেষ হয়ে গেছে কাজেই ম্যাগনেসিয়াম লিমিটিং বিক্রিয়ক।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.09793,
+              0.63947,
+              0.89724,
+              0.79737
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপরের সমীকরণ থেকে আমরা দেখতে পাচ্ছি যে প্রতি 2টি Mg ধাতব পরমাণুর সাথে বিক্রিয়া করার জন্য প্রয়োজন 1টি 0, অণু।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.09793,
+              0.63947,
+              0.89724,
+              0.79737
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "একাধিক বিক্রিয়কের মধ্যে যে বিক্রিয়কটির পরিমাণ স্টয়কিওমিতি পরিমাণ থেকে কম থাকে তাকে লিমিটিং বিক্রিয়ক বলে ।",
+            "pdf_page": 137,
+            "bbox_normalized": [
+              0.09793,
+              0.75842,
+              0.89931,
+              0.89105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন বিক্রিয়ক কতটুকু বিক্রিয়া করবে, কতটুকু অবশিষ্ট থাকবে এবং কোন উৎপাদ কতটুকু উৎপন্ন হবে ইত্যাদি বিষয় লিমিটিং বিক্রিয়কের পরিমাণ থেকে হিসাব করে বের করা হয়।",
+            "pdf_page": 137,
+            "bbox_normalized": [
+              0.09793,
+              0.75842,
+              0.89931,
+              0.89105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক বিক্রিয়ায় যে সকল পদার্থ অংশগ্রহণ করে তাদেরকে বিক্রিয়ক বলে এবং যে সকল পদার্থ উৎপন্ন হয় তাদেরকে উৎপাদ বলে ।",
+            "pdf_page": 137,
+            "bbox_normalized": [
+              0.09793,
+              0.75842,
+              0.89931,
+              0.89105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক বিক্িয়ায় যে বিক্রিয়ক বিক্রিয়া করে শেষ হয়ে যায় সেই বিক্রিয়কটি লিমিটিং বিক্রিয়ক হবে ।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.09793,
+              0.63947,
+              0.89724,
+              0.79737
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "একাধিক বিক্রিয়কের মধ্যে যে বিক্রিয়কটির পরিমাণ স্টয়কিওমিতি পরিমাণ থেকে কম থাকে তাকে লিমিটিং বিক্রিয়ক বলে ।",
+            "pdf_page": 137,
+            "bbox_normalized": [
+              0.09793,
+              0.75842,
+              0.89931,
+              0.89105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাসায়নিক বিক্রিয়ায় যে সকল পদার্থ অংশগ্রহণ করে তাদেরকে বিক্রিয়ক বলে এবং যে সকল পদার্থ উৎপন্ন হয় তাদেরকে উৎপাদ বলে ।",
+            "pdf_page": 137,
+            "bbox_normalized": [
+              0.09793,
+              0.75842,
+              0.89931,
+              0.89105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মোল কম হলেই লিমিটিং নয়—সহগও ধরো।"
+      ],
+      "memory_cue": "মোল কম হলেই লিমিটিং নয়—সহগও ধরো।",
+      "formula_ids": [
+        "moles"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_chemistry_bn_2026_lesson_6_5",
+      "chapter_id": "ssc_chemistry_bn_2026_ch06",
+      "number": "6.5",
+      "title": "উৎপাদের শতকরা পরিমাণ হিসাব",
+      "pdf_page_start": 139,
+      "heading_line": 14,
+      "heading_bbox": [
+        0.1,
+        0.65105,
+        0.52,
+        0.67368
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 146,
+      "ocr_title": "উৎপাদের শতকরা পরিমাণ হিসাব",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "শতকরা উৎপাদ প্রকৃত উৎপাদকে তাত্ত্বিক উৎপাদের সঙ্গে তুলনা করে।",
+      "description_blocks": [
+        {
+          "text": "তাত্ত্বিক উৎপাদ লিমিটিং বিক্রিয়ক ও সমতা করা সমীকরণ থেকে বের হয়। অপূর্ণ বিক্রিয়া ও সংগ্রহে ক্ষতির কারণে প্রকৃত পরিমাণ কমতে পারে।",
+          "pdf_page": 139,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রকৃত/তাত্ত্বিক ×১০০।",
+          "pdf_page": 139,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_6_5_recall01",
+          "question": "তাত্ত্বিক ১০ g, প্রকৃত ৮ g হলে উৎপাদ কত?",
+          "answer": "৮০%।",
+          "source_pdf_page": 139,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_chemistry_bn_2026_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0139.webp",
+      "source_pdf_pages": [
+        139,
+        140,
+        142
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_chemistry_bn_2026_lesson_6_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            142,
+            143
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_chemistry_bn_2026_eq_p0139_01",
+        "ssc_chemistry_bn_2026_eq_p0140_01",
+        "ssc_chemistry_bn_2026_eq_p0141_01",
+        "ssc_chemistry_bn_2026_eq_p0141_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যে বিক্রিয়ক সবচেয়ে বেশি বিশুদ্ধ তাকে ত্যানালার বা ত্যানালার গ্রেড পদার্থ বলে।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.09793,
+              0.73947,
+              0.89724,
+              0.78842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি কোনো পদার্থকে 99% বিশুদ্ধ করা যায় এবং এর চেয়ে আর বেশি বিশুদধ করা সম্ভব না হয় তখন এই 99% বিশুদ্ধ পদার্থকেই আ্যানালার বলে।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.09862,
+              0.79579,
+              0.89724,
+              0.89737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো অবিশুদ্ধ পদার্থকে বিশুদ্ধ করার জন্য কেলাসন, পাতন, আংশিক পাতন, ক্োমাটোগ্রাফি ইত্যাদি ব্যবহার করা হয়।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.09862,
+              0.79579,
+              0.89724,
+              0.89737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিক্রিয়ক 100% বিশুদ্ধ না হলে লিমিটিং বিক্রিয়ক থেকে হিসাব করে যে পরিমাণ উৎপাদ হবার কথা রাসায়নিক বিক্রিয়ায় তার চেয়ে কম পরিমাণে উৎপাদ তৈরি হয়।",
+            "pdf_page": 140,
+            "bbox_normalized": [
+              0.09793,
+              0.10632,
+              0.89586,
+              0.18211
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্ধেক পানি ঢালার পর আয়তনিক ফ্লাস্কের মুখের ছিপি আটকিয়ে আয়তনিক ফ্লাস্ক ঝাঁকিয়ে সোডিয়াম কার্বনেটকে সম্পূর্ণভাবে দ্রবীভূত করা হলো।",
+            "pdf_page": 142,
+            "bbox_normalized": [
+              0.13103,
+              0.23737,
+              0.84345,
+              0.34
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এরপর আরো পানি যোগ করে আয়তনিক ফ্লাস্কের 250 mL দাগ পর্যন্ত পানি দ্বারা পূর্ণ করা হলো।",
+            "pdf_page": 142,
+            "bbox_normalized": [
+              0.13103,
+              0.23737,
+              0.84345,
+              0.34
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যে বিক্রিয়ক সবচেয়ে বেশি বিশুদ্ধ তাকে ত্যানালার বা ত্যানালার গ্রেড পদার্থ বলে।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.09793,
+              0.73947,
+              0.89724,
+              0.78842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি কোনো পদার্থকে 99% বিশুদ্ধ করা যায় এবং এর চেয়ে আর বেশি বিশুদধ করা সম্ভব না হয় তখন এই 99% বিশুদ্ধ পদার্থকেই আ্যানালার বলে।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.09862,
+              0.79579,
+              0.89724,
+              0.89737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো অবিশুদ্ধ পদার্থকে বিশুদ্ধ করার জন্য কেলাসন, পাতন, আংশিক পাতন, ক্োমাটোগ্রাফি ইত্যাদি ব্যবহার করা হয়।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.09862,
+              0.79579,
+              0.89724,
+              0.89737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিক্রিয়ক 100% বিশুদ্ধ না হলে লিমিটিং বিক্রিয়ক থেকে হিসাব করে যে পরিমাণ উৎপাদ হবার কথা রাসায়নিক বিক্রিয়ায় তার চেয়ে কম পরিমাণে উৎপাদ তৈরি হয়।",
+            "pdf_page": 140,
+            "bbox_normalized": [
+              0.09793,
+              0.10632,
+              0.89586,
+              0.18211
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যে বিক্রিয়ক সবচেয়ে বেশি বিশুদ্ধ তাকে ত্যানালার বা ত্যানালার গ্রেড পদার্থ বলে।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.09793,
+              0.73947,
+              0.89724,
+              0.78842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি কোনো পদার্থকে 99% বিশুদ্ধ করা যায় এবং এর চেয়ে আর বেশি বিশুদধ করা সম্ভব না হয় তখন এই 99% বিশুদ্ধ পদার্থকেই আ্যানালার বলে।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.09862,
+              0.79579,
+              0.89724,
+              0.89737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্ধেক পানি ঢালার পর আয়তনিক ফ্লাস্কের মুখের ছিপি আটকিয়ে আয়তনিক ফ্লাস্ক ঝাঁকিয়ে সোডিয়াম কার্বনেটকে সম্পূর্ণভাবে দ্রবীভূত করা হলো।",
+            "pdf_page": 142,
+            "bbox_normalized": [
+              0.13103,
+              0.23737,
+              0.84345,
+              0.34
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এরপর আরো পানি যোগ করে আয়তনিক ফ্লাস্কের 250 mL দাগ পর্যন্ত পানি দ্বারা পূর্ণ করা হলো।",
+            "pdf_page": 142,
+            "bbox_normalized": [
+              0.13103,
+              0.23737,
+              0.84345,
+              0.34
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রকৃত/তাত্ত্বিক ×১০০।"
+      ],
+      "memory_cue": "প্রকৃত/তাত্ত্বিক ×১০০।",
+      "formula_ids": [
+        "yield"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

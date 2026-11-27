@@ -1,0 +1,2037 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_1_bn_ch08",
+  "number": "8",
+  "title": "তরঙ্গ ও শব্দ",
+  "pdf_page_start": 290,
+  "pdf_page_end": 335,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Waves and Sound",
+  "summary_bn": "আড় ও দীঘল তরঙ্গ, অগ্রগামী ও স্থির তরঙ্গ, শব্দের তীব্রতা ও ডেসিবেল লেভেল, বিট, টান দেওয়া তারের কম্পন ও হারমোনিক।",
+  "summary_en": "Transverse & longitudinal waves, progressive & standing waves, sound intensity & dB level, beats, vibrating strings, and harmonics.",
+  "laws": [
+    {
+      "id": "ch08_law_01",
+      "name_en": "Wave & Intensity Laws",
+      "name_bn": "তরঙ্গ বেগ ও তীব্রতা লেভেল সূত্র",
+      "statement_en": "Wave speed equals frequency times wavelength; sound level in decibels is logarithmic.",
+      "statement_bn": "তরঙ্গ বেগ v = fλ এবং তীব্রতা লেভেল β = 10 log₁₀(I/I₀) dB।",
+      "formula": "v = fλ; β = 10 log₁₀(I/I₀)"
+    },
+    {
+      "id": "ch08_law_02",
+      "name_en": "Laws of Vibrating Strings",
+      "name_bn": "টান দেওয়া তারের কম্পন সূত্র",
+      "statement_en": "Fundamental frequency is inversely proportional to length, proportional to √T, and inversely proportional to √μ.",
+      "statement_bn": "মৌলিক কম্পাঙ্ক দৈর্ঘ্যের ব্যস্তানুপাতিক, টানের বর্গমূলের সমানুপাতিক ও একক দৈর্ঘ্যের ভরের বর্গমূলের ব্যস্তানুপাতিক।",
+      "formula": "f = (1/2L)√(T/μ); N = |f₁ - f₂|"
+    }
+  ],
+  "key_formulas": [
+    "v = fλ; y = A sin(ωt - kx)",
+    "β = 10 log₁₀(I/I₀) dB (I₀ = 10⁻¹² W/m²)",
+    "Nbeat = |f₁ - f₂|",
+    "fn = (n/2L)√(T/μ)"
+  ],
+  "book_id": "hsc_bou_physics_paper_1_bn",
+  "lessons": [
+    {
+      "number": "8.1",
+      "title": "তরঙ্গ : আড় তরঙ্গ ও দীঘল তরঙ্গ",
+      "printed_page": 281,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 290,
+      "heading_line": 20,
+      "heading_bbox": [
+        0.12745,
+        0.61566,
+        0.24705,
+        0.63838
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_8_1",
+      "pdf_page_end": 298,
+      "overview": "আড় বা অনুপ্রস্থে কম্পন তরঙ্গগতির লম্ব; দীঘল বা অনুদৈর্ঘ্যে সমান্তরাল।",
+      "description_blocks": [
+        {
+          "text": "মাধ্যমের কণার দোলন ও তরঙ্গের ছড়িয়ে যাওয়া আলাদা বিষয়। শব্দের সাধারণ বায়বীয় তরঙ্গ অনুদৈর্ঘ্য।",
+          "pdf_page": 290,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "তরঙ্গ : আড় তরঙ্গ ও দীঘল তরঙ্গ",
+          "term_en": "Transverse vs Longitudinal",
+          "definition_bn": "আড় তরঙ্গে কণাগুলো তরঙ্গ প্রবাহের লম্বভাবে এবং দীঘল তরঙ্গে সমান্তরালে কম্পিত হয়।",
+          "definition_en": "Transverse oscillation is perpendicular to wave travel; longitudinal is parallel."
+        }
+      ],
+      "principles": [
+        {
+          "text": "কম্পনের দিক বনাম অগ্রগতির দিক।",
+          "pdf_page": 290,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " তরঙ্গের উৎপত্তি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 290
+        },
+        {
+          "text": " তরঙ্গ সংশ্লিষ্ট বিভিন্ন রাশি বর্ণনা করত পারবেন।",
+          "pdf_page": 290
+        },
+        {
+          "text": " আড় তরঙ্গ ও দীঘল তরঙ্গের বৈশিষ্ট্য ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 290
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_1_recall01",
+          "question": "টানা তারের আড় কম্পন কোন ধরন?",
+          "answer": "অনুপ্রস্থ।",
+          "source_pdf_page": 290,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0290.webp",
+      "source_pdf_pages": [
+        290,
+        291,
+        292,
+        295
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_8_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            291,
+            292,
+            293,
+            295,
+            298
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0293_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0294_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0296_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0296_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0297_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এভাবে পানির কণার উঠা নামা থেকেই পানি তলের ওঠা নামা তথা ঢেউ বা তরঙ্গ সৃষ্টি হয়।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.28611,
+              0.88785,
+              0.34104
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জড় মাধ্যমের কণাগুলোর স্পন্দনের ফলে সৃষ্ট যে পর্যাবৃত্ত আন্দোলন ঐ মাধ্যমের এক স্থান থেকে অন্য স্থানে শক্তি সঞ্চারিত করে কিন্তু মাধ্যমের কণাগুলো স্থানান্তরিত হয় না, সেই পর্যাবৃত্ত আন্দোলনকে তরঙ্গ বলে।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.65732,
+              0.88809,
+              0.82841
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আলো, তাপ মাধ্যম ছাড়াই বিশেষ ধরণের তরঙ্গ আকারে সঞ্চারিত হয়।",
+            "pdf_page": 292,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88807,
+              0.26251
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ৮.৭ দীঘল তরঙ্গ নিজ অবস্থানের থেকে সামনে পেছেনে আন্দোলিত বা স্পন্দিত হচ্ছে কিন্তু কম্পন এক প্রান্ত থেকে অন্য প্রান্তে সঞ্চারিত হচ্ছে।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11765,
+              0.66932,
+              0.88804,
+              0.86753
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই যে তরঙ্গ মাধ্যমের কণাগুলোর স্পন্দনের দিকের সাথে সমান্তরালে অগ্রসর হয়, সেই তরঙ্গকে অনুদৈর্ঘ্য তরঙ্গ বা দীঘল তরঙ্গ বলে।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11765,
+              0.66932,
+              0.88804,
+              0.86753
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দীঘল তরঙ্গ মাধ্যমের কণাগুলোর সংকোচন ও প্রসারণের মাধ্যমে অগ্রসর হয়।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11765,
+              0.66932,
+              0.88804,
+              0.86753
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এভাবে পানির কণার উঠা নামা থেকেই পানি তলের ওঠা নামা তথা ঢেউ বা তরঙ্গ সৃষ্টি হয়।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.28611,
+              0.88785,
+              0.34104
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জড় মাধ্যমের কণাগুলোর স্পন্দনের ফলে সৃষ্ট যে পর্যাবৃত্ত আন্দোলন ঐ মাধ্যমের এক স্থান থেকে অন্য স্থানে শক্তি সঞ্চারিত করে কিন্তু মাধ্যমের কণাগুলো স্থানান্তরিত হয় না, সেই পর্যাবৃত্ত আন্দোলনকে তরঙ্গ বলে।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.65732,
+              0.88809,
+              0.82841
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আলো, তাপ মাধ্যম ছাড়াই বিশেষ ধরণের তরঙ্গ আকারে সঞ্চারিত হয়।",
+            "pdf_page": 292,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88807,
+              0.26251
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ৮.৭ দীঘল তরঙ্গ নিজ অবস্থানের থেকে সামনে পেছেনে আন্দোলিত বা স্পন্দিত হচ্ছে কিন্তু কম্পন এক প্রান্ত থেকে অন্য প্রান্তে সঞ্চারিত হচ্ছে।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11765,
+              0.66932,
+              0.88804,
+              0.86753
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "জড় মাধ্যমের কণাগুলোর স্পন্দনের ফলে সৃষ্ট যে পর্যাবৃত্ত আন্দোলন ঐ মাধ্যমের এক স্থান থেকে অন্য স্থানে শক্তি সঞ্চারিত করে কিন্তু মাধ্যমের কণাগুলো স্থানান্তরিত হয় না, সেই পর্যাবৃত্ত আন্দোলনকে তরঙ্গ বলে।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.65732,
+              0.88809,
+              0.82841
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ৮.৭ দীঘল তরঙ্গ নিজ অবস্থানের থেকে সামনে পেছেনে আন্দোলিত বা স্পন্দিত হচ্ছে কিন্তু কম্পন এক প্রান্ত থেকে অন্য প্রান্তে সঞ্চারিত হচ্ছে।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11765,
+              0.66932,
+              0.88804,
+              0.86753
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই যে তরঙ্গ মাধ্যমের কণাগুলোর স্পন্দনের দিকের সাথে সমান্তরালে অগ্রসর হয়, সেই তরঙ্গকে অনুদৈর্ঘ্য তরঙ্গ বা দীঘল তরঙ্গ বলে।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.11765,
+              0.66932,
+              0.88804,
+              0.86753
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কম্পনের দিক বনাম অগ্রগতির দিক।",
+        "তরঙ্গ বেগ (Wave Speed): v = fλ [m/s]"
+      ],
+      "memory_cue": "কম্পনের দিক বনাম অগ্রগতির দিক।\nতরঙ্গ বেগ (Wave Speed): v = fλ [m/s]",
+      "formula_ids": [
+        "wave_speed"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Waves: Transverse & Longitudinal",
+      "overview_en": "Transverse waves vibrate perpendicular to propagation (crests/troughs); longitudinal waves vibrate parallel (compressions/rarefactions).",
+      "key_elements": [
+        {
+          "label_bn": "তরঙ্গ বেগ",
+          "label_en": "Wave Speed",
+          "value": "v = fλ",
+          "unit": "m/s"
+        }
+      ]
+    },
+    {
+      "number": "8.2",
+      "title": "অগ্রগামী তরঙ্গ ও স্থির তরঙ্গ",
+      "printed_page": 289,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 298,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12582,
+        0.10366,
+        0.24646,
+        0.12639
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_8_2",
+      "pdf_page_end": 305,
+      "overview": "অগ্রগামী তরঙ্গ শক্তি বহন করে; স্থির তরঙ্গে নোড-অ্যান্টিনোডের বিন্যাস স্থির থাকে।",
+      "description_blocks": [
+        {
+          "text": "সমমানের বিপরীতগামী সুসঙ্গত তরঙ্গ superpose করে আদর্শ স্থির তরঙ্গ তৈরি হতে পারে। নোডে কম্পনের বিস্তার শূন্য।",
+          "pdf_page": 298,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "অগ্রগামী তরঙ্গ ও স্থির তরঙ্গ",
+          "term_en": "Progressive vs Standing Wave",
+          "definition_bn": "অগ্রগামী তরঙ্গ শক্তি বহন করে; বিপরীতমুখী দুটি সমান তরঙ্গের উপরিপাতনে স্থির তরঙ্গ সৃষ্টি হয়।",
+          "definition_en": "Standing waves arise from interference of two identical opposing waves, forming nodes and antinodes."
+        }
+      ],
+      "principles": [
+        {
+          "text": "পাশাপাশি নোডের দূরত্ব λ/২।",
+          "pdf_page": 298,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " অগ্রগামী তরঙ্গের সমীকরণ প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 298
+        },
+        {
+          "text": " স্থির তরঙ্গের সমীকরণ প্রতিপাদন করে সুস্পন্দ বিন্দু ও নিস্পন্দ বিন্দুর অবস্থান চিহ্নিত করতে পারবেন।",
+          "pdf_page": 298
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_2_recall01",
+          "question": "নোড থেকে নিকটতম অ্যান্টিনোডের দূরত্ব কত?",
+          "answer": "λ/৪।",
+          "source_pdf_page": 298,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0298.webp",
+      "source_pdf_pages": [
+        298,
+        299,
+        301,
+        303
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_8_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            298,
+            299,
+            301,
+            305
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0299_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0299_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0300_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0301_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0302_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0302_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0302_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0303_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0303_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0304_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "[৮.২.১ অগ্রগামী তরঙ্গ ও স্থির তরঙ্গ (Progressive wave and Stationary wave) অগ্রগামী তরঙ্গ যখন কোনো মাধ্যমের ভিতর দিয়ে আন্দোলন এক স্তর থেকে অন্য স্তরে তরঙ্গ আকারে সঞ্চারিত হতে হতে নির্দিষ্ট বেগে কেবল সামনের দিকে অগ্রসর হয় তখন তাকে অগ্রগামী তরঙ্গ বলে।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11765,
+              0.28258,
+              0.89373,
+              0.37891
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্থির তরঙ্গ একই রকম দুটি অগ্রগামী তরঙ্গ বিপরীত দিক থেকে সমভাবে অগ্রসর হয়ে একে অপরের উপর আপতিত হলে যে তরঙ্গের উদ্ভব হয় তাকে স্থির তরঙ্গ বলে।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11765,
+              0.58535,
+              0.88198,
+              0.87565
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গীটার, একতারা, সেতার ইত্যাদি বাদ্য যন্ত্রের তারে স্থির তরঙ্গ উৎপন্ন হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.11765,
+              0.0923,
+              0.88806,
+              0.16932
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন কোনো মাধ্যমের ভিতর আন্দোলন এক স্তর থেকে অন্য স্তরে তরঙ্গ আকারে সঞ্চারিত হতে হতে নির্দিষ্ট বেগে কেবল সামনের দিকে অগ্রসর হয় তথন তাকে অগ্রগামী তরঙ্গ বলে।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.11765,
+              0.20846,
+              0.88874,
+              0.3524
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই রকম দুটি অগ্রগামী তরঙ্গ বিপরীত দিক থেকে সমভাবে অগ্রসর হয়ে একে অপরের উপর আপতিত হলে যে তরঙ্গের উদ্ভব হয় তাকে স্থির তরঙ্গ বলে।",
+            "pdf_page": 301,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88198,
+              0.12763
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হতে নির্দিষ্ট বেগে কেবল সামনের দিকে অগ্রসর হয় তখন তাকে অগ্রগামী তরঙ্গ বলে।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.125,
+              0.61187,
+              0.87882,
+              0.65099
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "[৮.২.১ অগ্রগামী তরঙ্গ ও স্থির তরঙ্গ (Progressive wave and Stationary wave) অগ্রগামী তরঙ্গ যখন কোনো মাধ্যমের ভিতর দিয়ে আন্দোলন এক স্তর থেকে অন্য স্তরে তরঙ্গ আকারে সঞ্চারিত হতে হতে নির্দিষ্ট বেগে কেবল সামনের দিকে অগ্রসর হয় তখন তাকে অগ্রগামী তরঙ্গ বলে।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11765,
+              0.28258,
+              0.89373,
+              0.37891
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্থির তরঙ্গ একই রকম দুটি অগ্রগামী তরঙ্গ বিপরীত দিক থেকে সমভাবে অগ্রসর হয়ে একে অপরের উপর আপতিত হলে যে তরঙ্গের উদ্ভব হয় তাকে স্থির তরঙ্গ বলে।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11765,
+              0.58535,
+              0.88198,
+              0.87565
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গীটার, একতারা, সেতার ইত্যাদি বাদ্য যন্ত্রের তারে স্থির তরঙ্গ উৎপন্ন হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.11765,
+              0.0923,
+              0.88806,
+              0.16932
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন কোনো মাধ্যমের ভিতর আন্দোলন এক স্তর থেকে অন্য স্তরে তরঙ্গ আকারে সঞ্চারিত হতে হতে নির্দিষ্ট বেগে কেবল সামনের দিকে অগ্রসর হয় তথন তাকে অগ্রগামী তরঙ্গ বলে।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.11765,
+              0.20846,
+              0.88874,
+              0.3524
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "[৮.২.১ অগ্রগামী তরঙ্গ ও স্থির তরঙ্গ (Progressive wave and Stationary wave) অগ্রগামী তরঙ্গ যখন কোনো মাধ্যমের ভিতর দিয়ে আন্দোলন এক স্তর থেকে অন্য স্তরে তরঙ্গ আকারে সঞ্চারিত হতে হতে নির্দিষ্ট বেগে কেবল সামনের দিকে অগ্রসর হয় তখন তাকে অগ্রগামী তরঙ্গ বলে।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11765,
+              0.28258,
+              0.89373,
+              0.37891
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্থির তরঙ্গ একই রকম দুটি অগ্রগামী তরঙ্গ বিপরীত দিক থেকে সমভাবে অগ্রসর হয়ে একে অপরের উপর আপতিত হলে যে তরঙ্গের উদ্ভব হয় তাকে স্থির তরঙ্গ বলে।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11765,
+              0.58535,
+              0.88198,
+              0.87565
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন কোনো মাধ্যমের ভিতর আন্দোলন এক স্তর থেকে অন্য স্তরে তরঙ্গ আকারে সঞ্চারিত হতে হতে নির্দিষ্ট বেগে কেবল সামনের দিকে অগ্রসর হয় তথন তাকে অগ্রগামী তরঙ্গ বলে।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.11765,
+              0.20846,
+              0.88874,
+              0.3524
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই রকম দুটি অগ্রগামী তরঙ্গ বিপরীত দিক থেকে সমভাবে অগ্রসর হয়ে একে অপরের উপর আপতিত হলে যে তরঙ্গের উদ্ভব হয় তাকে স্থির তরঙ্গ বলে।",
+            "pdf_page": 301,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88198,
+              0.12763
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হতে নির্দিষ্ট বেগে কেবল সামনের দিকে অগ্রসর হয় তখন তাকে অগ্রগামী তরঙ্গ বলে।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.125,
+              0.61187,
+              0.87882,
+              0.65099
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পাশাপাশি নোডের দূরত্ব λ/২।",
+        "সমীকরণ (Wave Equations): y=A sin(ωt-kx); y=2A cos(kx)sin(ωt) [Node spacing = λ/2]"
+      ],
+      "memory_cue": "পাশাপাশি নোডের দূরত্ব λ/২।\nসমীকরণ (Wave Equations): y=A sin(ωt-kx); y=2A cos(kx)sin(ωt) [Node spacing = λ/2]",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Progressive & Standing Waves",
+      "overview_en": "Progressive waves transfer energy; standing waves form from two identical opposite waves with fixed nodes and antinodes.",
+      "key_elements": [
+        {
+          "label_bn": "সমীকরণ",
+          "label_en": "Wave Equations",
+          "value": "y=A sin(ωt-kx); y=2A cos(kx)sin(ωt)",
+          "unit": "Node spacing = λ/2"
+        }
+      ]
+    },
+    {
+      "number": "8.3",
+      "title": "শব্দ, শব্দের তীব্রতা ও তীব্রতার লেভেল",
+      "printed_page": 296,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 305,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12745,
+        0.12765,
+        0.24942,
+        0.15038
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_8_3",
+      "pdf_page_end": 311,
+      "overview": "শব্দের তীব্রতা ক্ষেত্রফলপ্রতি শক্তিপ্রবাহের হার।",
+      "description_blocks": [
+        {
+          "text": "তীব্রতার লেভেল logarithmic স্কেলে ১০log₁₀(I/I₀) dB। তীক্ষ্ণতা কম্পাঙ্কের সঙ্গে সম্পর্কিত, শুধু তীব্রতার সঙ্গে নয়।",
+          "pdf_page": 305,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "শব্দ, শব্দের তীব্রতা ও তীব্রতার লেভেল",
+          "term_en": "Sound Intensity Level",
+          "definition_bn": "প্রতি একক ক্ষেত্রফলের মধ্য দিয়ে লম্বভাবে প্রবাহিত শব্দশক্তিকে তীব্রতা বলে; তীব্রতা লেভেলের একক ডেসিবেল।",
+          "definition_en": "Intensity is power per unit area; intensity level is measured logarithmically in dB."
+        }
+      ],
+      "principles": [
+        {
+          "text": "dB পার্থক্যে অনুপাত লগারিদমিক।",
+          "pdf_page": 305,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " শব্দের উৎপত্তি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 305
+        },
+        {
+          "text": " শব্দ যে একটি অগ্রগামী দীঘল তরঙ্গ তা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 305
+        },
+        {
+          "text": " শব্দের তীব্রতা ও তীব্রতার লেভেল ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 305
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_3_recall01",
+          "question": "তীব্রতা দশগুণে লেভেল কত বাড়ে?",
+          "answer": "১০ dB।",
+          "source_pdf_page": 305,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0305.webp",
+      "source_pdf_pages": [
+        305,
+        306,
+        308,
+        309,
+        310
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_8_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            305,
+            311
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0307_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0307_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0307_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0308_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0308_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0309_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0310_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0310_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অর্থাৎ শব্দের প্রাবল্য বা তীব্রতা বলতে শব্দ কতটা জোরে হচ্ছে তা বুঝায়।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.11765,
+              0.54242,
+              0.88806,
+              0.65543
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শব্দের তীব্রতার লেভেল বা স্তরের এই সংজ্ঞা অনুসারে বেল এককে তীব্রতার স্তর পরিমাপ করা হয়।",
+            "pdf_page": 308,
+            "bbox_normalized": [
+              0.11765,
+              0.24066,
+              0.79321,
+              0.25707
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কানের জন্য পীড়াদায়ক বা শ্রবণ যন্ত্রে যন্ত্রণা দায়ক শব্দের তীব্রতার সূচনা সীমা হচ্ছে 1 Wm-2।",
+            "pdf_page": 308,
+            "bbox_normalized": [
+              0.11765,
+              0.53602,
+              0.88803,
+              0.55566
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শব্দের তীব্রতার একক : Js-1m-2 ( জুল/ সেকেন্ড-বর্গ মিটার) বা Wm-2 (ওয়াট/বর্গমিটার )।",
+            "pdf_page": 309,
+            "bbox_normalized": [
+              0.12582,
+              0.81821,
+              0.76714,
+              0.83786
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মাধ্যমে শব্দের বেগ, শব্দ উৎসের আকার ও ধরন, শ্রোতা ও মাধ্যমের গতি প্রকৃতি শব্দের তধব্রতার নিয়ামক।",
+            "pdf_page": 309,
+            "bbox_normalized": [
+              0.15441,
+              0.86629,
+              0.84067,
+              0.8827
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শব্দের তীব্রতার লেভেলের একক : বেল (B) এবং ব্যবহারিক একক ডেসিবেল (dB)।",
+            "pdf_page": 310,
+            "bbox_normalized": [
+              0.12582,
+              0.20619,
+              0.71693,
+              0.22452
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অর্থাৎ শব্দের প্রাবল্য বা তীব্রতা বলতে শব্দ কতটা জোরে হচ্ছে তা বুঝায়।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.11765,
+              0.54242,
+              0.88806,
+              0.65543
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শব্দের তীব্রতার লেভেল বা স্তরের এই সংজ্ঞা অনুসারে বেল এককে তীব্রতার স্তর পরিমাপ করা হয়।",
+            "pdf_page": 308,
+            "bbox_normalized": [
+              0.11765,
+              0.24066,
+              0.79321,
+              0.25707
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কানের জন্য পীড়াদায়ক বা শ্রবণ যন্ত্রে যন্ত্রণা দায়ক শব্দের তীব্রতার সূচনা সীমা হচ্ছে 1 Wm-2।",
+            "pdf_page": 308,
+            "bbox_normalized": [
+              0.11765,
+              0.53602,
+              0.88803,
+              0.55566
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শব্দের তীব্রতার একক : Js-1m-2 ( জুল/ সেকেন্ড-বর্গ মিটার) বা Wm-2 (ওয়াট/বর্গমিটার )।",
+            "pdf_page": 309,
+            "bbox_normalized": [
+              0.12582,
+              0.81821,
+              0.76714,
+              0.83786
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অর্থাৎ শব্দের প্রাবল্য বা তীব্রতা বলতে শব্দ কতটা জোরে হচ্ছে তা বুঝায়।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.11765,
+              0.54242,
+              0.88806,
+              0.65543
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কানের জন্য পীড়াদায়ক বা শ্রবণ যন্ত্রে যন্ত্রণা দায়ক শব্দের তীব্রতার সূচনা সীমা হচ্ছে 1 Wm-2।",
+            "pdf_page": 308,
+            "bbox_normalized": [
+              0.11765,
+              0.53602,
+              0.88803,
+              0.55566
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "dB পার্থক্যে অনুপাত লগারিদমিক।",
+        "তীব্রতা লেভেল (Decibel Level): β = 10 log₁₀(I/I₀) [dB (I₀=10⁻¹² W/m²)]"
+      ],
+      "memory_cue": "dB পার্থক্যে অনুপাত লগারিদমিক।\nতীব্রতা লেভেল (Decibel Level): β = 10 log₁₀(I/I₀) [dB (I₀=10⁻¹² W/m²)]",
+      "formula_ids": [
+        "sound_level"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Sound, Intensity & Intensity Level",
+      "overview_en": "Sound intensity I = P/(4πr²) and decibel level β = 10 log₁₀(I/I₀) with threshold I₀ = 10⁻¹² W/m².",
+      "key_elements": [
+        {
+          "label_bn": "তীব্রতা লেভেল",
+          "label_en": "Decibel Level",
+          "value": "β = 10 log₁₀(I/I₀)",
+          "unit": "dB (I₀=10⁻¹² W/m²)"
+        }
+      ]
+    },
+    {
+      "number": "8.4",
+      "title": "বিট",
+      "printed_page": 302,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 311,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12827,
+        0.1024,
+        0.25408,
+        0.12513
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_8_4",
+      "pdf_page_end": 316,
+      "overview": "কাছাকাছি কম্পাঙ্কের দুটি তরঙ্গ মিলে তীব্রতার পর্যায়ক্রমিক ওঠানামা বা বিট তৈরি করে।",
+      "description_blocks": [
+        {
+          "text": "বিট কম্পাঙ্ক abs(f₁−f₂)। সুর মেলাতে পার্থক্য শূন্যের দিকে কমানো হয়।",
+          "pdf_page": 311,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "বিট",
+          "term_en": "Beat Frequency",
+          "definition_bn": "প্রায় সমান কম্পাঙ্কের দুটি শব্দ তরঙ্গের উপরিপাতনে সৃষ্ট শব্দের পর্যায়ক্রমিক হ্রাস-বৃদ্ধিকে বিট বলে।",
+          "definition_en": "Beat frequency equals the absolute difference between the two frequencies."
+        }
+      ],
+      "principles": [
+        {
+          "text": "বিটে পার্থক্য, গড় নয়।",
+          "pdf_page": 311,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " বিট কী ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 311
+        },
+        {
+          "text": " গাণিতিক বিশ্লেষণের মাধ্যমে বিট সৃষ্টি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 311
+        },
+        {
+          "text": " কয়েকটি ক্ষেত্রে বিটের ব্যবহারিক প্রয়োগ বর্ণনা করতে পারবেন।",
+          "pdf_page": 311
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_4_recall01",
+          "question": "২৫৬ Hz ও ২৬০ Hz-এ বিট কম্পাঙ্ক কত?",
+          "answer": "৪ Hz।",
+          "source_pdf_page": 311,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0311.webp",
+      "source_pdf_pages": [
+        311,
+        315
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_8_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            311
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0312_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0312_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0313_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0313_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0314_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0314_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0315_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0315_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0315_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মাধ্যমের কণাগুলির স্পন্দন বা তরঙ্গের কম্পাঙ্ক ও বিস্তারের উপর শব্দের বা তরঙ্গের তীব্রতা কম বেশি হয়।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.11765,
+              0.2798,
+              0.88804,
+              0.40354
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মাধ্যমের যে বিন্দুতে তরঙ্গ দুটি একই দশায় মিলিত হয় সেখানে উপরিপাতনের ফলে লব্ধি তরঙ্গের বিস্তার আদি তরঙ্গদ্বয়ের বিস্তারের যোগফলের সমান হয়।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.11765,
+              0.69646,
+              0.88804,
+              0.82904
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শব্দের তীব্রতার এরূপ পর্যায়ক্রমিক হ্রাস বৃদ্ধিকে স্বরকম্প বা বীট বলে।",
+            "pdf_page": 315,
+            "bbox_normalized": [
+              0.12582,
+              0.3827,
+              0.87904,
+              0.46034
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এবং বাদ্য যন্ত্রের সুর মিলানো কাজে বিটের প্রয়োগ করা হয়।",
+            "pdf_page": 315,
+            "bbox_normalized": [
+              0.15523,
+              0.5048,
+              0.55026,
+              0.52247
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অগ্রসর হলে এরা পরস্পরের সাথে মিলে একটি লব্ধি শব্দ তরঙ্গ সৃষ্টি করে।",
+            "pdf_page": 315,
+            "bbox_normalized": [
+              0.12582,
+              0.3827,
+              0.87904,
+              0.46034
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এই লব্ধি তরঙ্গ বা শব্দের তীব্রতা কোনো মুহূর্তে হ্রাস পায় আবার পরবর্তী মুহূর্তে বৃদ্ধি পায়।",
+            "pdf_page": 315,
+            "bbox_normalized": [
+              0.12582,
+              0.3827,
+              0.87904,
+              0.46034
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মাধ্যমের কণাগুলির স্পন্দন বা তরঙ্গের কম্পাঙ্ক ও বিস্তারের উপর শব্দের বা তরঙ্গের তীব্রতা কম বেশি হয়।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.11765,
+              0.2798,
+              0.88804,
+              0.40354
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মাধ্যমের যে বিন্দুতে তরঙ্গ দুটি একই দশায় মিলিত হয় সেখানে উপরিপাতনের ফলে লব্ধি তরঙ্গের বিস্তার আদি তরঙ্গদ্বয়ের বিস্তারের যোগফলের সমান হয়।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.11765,
+              0.69646,
+              0.88804,
+              0.82904
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শব্দের তীব্রতার এরূপ পর্যায়ক্রমিক হ্রাস বৃদ্ধিকে স্বরকম্প বা বীট বলে।",
+            "pdf_page": 315,
+            "bbox_normalized": [
+              0.12582,
+              0.3827,
+              0.87904,
+              0.46034
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এবং বাদ্য যন্ত্রের সুর মিলানো কাজে বিটের প্রয়োগ করা হয়।",
+            "pdf_page": 315,
+            "bbox_normalized": [
+              0.15523,
+              0.5048,
+              0.55026,
+              0.52247
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "শব্দের তীব্রতার এরূপ পর্যায়ক্রমিক হ্রাস বৃদ্ধিকে স্বরকম্প বা বীট বলে।",
+            "pdf_page": 315,
+            "bbox_normalized": [
+              0.12582,
+              0.3827,
+              0.87904,
+              0.46034
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বিটে পার্থক্য, গড় নয়।",
+        "বিট সংখ্যা (Beat Freq.): N = |f₁ - f₂| [beats/s (Hz)]"
+      ],
+      "memory_cue": "বিটে পার্থক্য, গড় নয়।\nবিট সংখ্যা (Beat Freq.): N = |f₁ - f₂| [beats/s (Hz)]",
+      "formula_ids": [
+        "beat_frequency"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Beats",
+      "overview_en": "Periodic waxing and waning of sound when two slightly different frequencies interfere: N = |f₁ - f₂|.",
+      "key_elements": [
+        {
+          "label_bn": "বিট সংখ্যা",
+          "label_en": "Beat Freq.",
+          "value": "N = |f₁ - f₂|",
+          "unit": "beats/s (Hz)"
+        }
+      ]
+    },
+    {
+      "number": "8.5",
+      "title": "তারের কম্পন",
+      "printed_page": 307,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 316,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12582,
+        0.10303,
+        0.24746,
+        0.12576
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_8_5",
+      "pdf_page_end": 323,
+      "overview": "টানা তারের অনুমোদিত স্থির তরঙ্গের কম্পাঙ্ক দৈর্ঘ্য, টান ও দৈর্ঘ্যপ্রতি ভরে নির্ভর করে।",
+      "description_blocks": [
+        {
+          "text": "দুই প্রান্ত স্থির হলে fₙ=n/(২L)√(T/μ)। সব টানে বা উপকরণে একই দৈর্ঘ্যে একই সুর হয় না।",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "তারের কম্পন",
+          "term_en": "Stretched String",
+          "definition_bn": "টান দেওয়া তারের কম্পনের মৌলিক কম্পাঙ্ক দৈর্ঘ্য, টান ও একক দৈর্ঘ্যের ভরের ওপর নির্ভর করে।",
+          "definition_en": "Frequency of a vibrating string increases with tension and decreases with length and linear mass density."
+        }
+      ],
+      "principles": [
+        {
+          "text": "টান বাড়লে f বাড়ে; দৈর্ঘ্য বাড়লে কমে।",
+          "pdf_page": 316,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " মুক্ত কম্পন, পরবশ কম্পন ও অনুনাদ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 316
+        },
+        {
+          "text": " টানা তারের আড় কম্পনের সূত্রাবলি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 316
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_5_recall01",
+          "question": "দৈর্ঘ্য দ্বিগুণ করলে মৌলিক কম্পাঙ্ক কী হয়?",
+          "answer": "অর্ধেক, অন্য রাশি স্থির থাকলে।",
+          "source_pdf_page": 316,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0316.webp",
+      "source_pdf_pages": [
+        316,
+        321
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_8_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            317,
+            318
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0319_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0319_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0320_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0320_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0321_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আবার তারটিকে দৈর্ঘ্য বরাবর ভেজা ফ্লানেল (তুলটে কাপড়) বা নরম চামড়ায় রজন লাগিয়ে ঘর্ষণ করলেও তারের দৈর্ঘ্য বরাবর কম্পন সৃষ্টি হয় ফলে শব্দ উৎপন্ন হয়।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.32083,
+              0.88801,
+              0.43384
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেসব বস্তুর কম্পনে শব্দের সৃষ্টি হয় তাদের শব্দের উৎস বলে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.32083,
+              0.88801,
+              0.43384
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ধরণের কম্পন স্বাভাবিকভাবে সম্পন্ন হয় বলে এদের মুক্ত কম্পন বলা হয়।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.47614,
+              0.8937,
+              0.7053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ, যে কোনো আকার, গঠন বা আকৃতির বস্তুকে আন্দোলিত করলে তা একটি নির্দিষ্ট নিজস্ব কম্পাঙ্কে কম্পিত বা স্পন্দিত হয়, এই কম্পনকে মুক্ত কম্পন বলে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.47614,
+              0.8937,
+              0.7053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরবশ কম্পন (Forced Vibration) কোনো বস্তুকে বাইরের থেকে নিদিষ্ট সময়ের ব্যবধানে বা পর্যায়ক্রমিকভাবে আঘাত করলে বা বল প্রয়োগ করতে থাকলে বস্তুটি প্রথমে তার নিজস্ব স্বাভাবিক (মুক্ত) কম্পাঙ্কে কম্পিত হবার চেষ্টা করে, কিন্তু ধীরে ধীরে দেখা যায় বস্তুটি পর্যাবৃত্ত বলের কম্পাঙ্ক অনুযায়ী স্পন্দিত হচ্ছে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.72109,
+              0.88806,
+              0.85808
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ধরণের স্পন্দন বা কম্পনকে আরোপিত কম্পন বা পরবশ কম্পন বলে।",
+            "pdf_page": 321,
+            "bbox_normalized": [
+              0.12582,
+              0.51654,
+              0.87867,
+              0.55566
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আবার তারটিকে দৈর্ঘ্য বরাবর ভেজা ফ্লানেল (তুলটে কাপড়) বা নরম চামড়ায় রজন লাগিয়ে ঘর্ষণ করলেও তারের দৈর্ঘ্য বরাবর কম্পন সৃষ্টি হয় ফলে শব্দ উৎপন্ন হয়।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.32083,
+              0.88801,
+              0.43384
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেসব বস্তুর কম্পনে শব্দের সৃষ্টি হয় তাদের শব্দের উৎস বলে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.32083,
+              0.88801,
+              0.43384
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ধরণের কম্পন স্বাভাবিকভাবে সম্পন্ন হয় বলে এদের মুক্ত কম্পন বলা হয়।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.47614,
+              0.8937,
+              0.7053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ, যে কোনো আকার, গঠন বা আকৃতির বস্তুকে আন্দোলিত করলে তা একটি নির্দিষ্ট নিজস্ব কম্পাঙ্কে কম্পিত বা স্পন্দিত হয়, এই কম্পনকে মুক্ত কম্পন বলে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.47614,
+              0.8937,
+              0.7053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যেসব বস্তুর কম্পনে শব্দের সৃষ্টি হয় তাদের শব্দের উৎস বলে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.32083,
+              0.88801,
+              0.43384
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ধরণের কম্পন স্বাভাবিকভাবে সম্পন্ন হয় বলে এদের মুক্ত কম্পন বলা হয়।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.47614,
+              0.8937,
+              0.7053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ, যে কোনো আকার, গঠন বা আকৃতির বস্তুকে আন্দোলিত করলে তা একটি নির্দিষ্ট নিজস্ব কম্পাঙ্কে কম্পিত বা স্পন্দিত হয়, এই কম্পনকে মুক্ত কম্পন বলে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.47614,
+              0.8937,
+              0.7053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরবশ কম্পন (Forced Vibration) কোনো বস্তুকে বাইরের থেকে নিদিষ্ট সময়ের ব্যবধানে বা পর্যায়ক্রমিকভাবে আঘাত করলে বা বল প্রয়োগ করতে থাকলে বস্তুটি প্রথমে তার নিজস্ব স্বাভাবিক (মুক্ত) কম্পাঙ্কে কম্পিত হবার চেষ্টা করে, কিন্তু ধীরে ধীরে দেখা যায় বস্তুটি পর্যাবৃত্ত বলের কম্পাঙ্ক অনুযায়ী স্পন্দিত হচ্ছে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.72109,
+              0.88806,
+              0.85808
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ধরণের স্পন্দন বা কম্পনকে আরোপিত কম্পন বা পরবশ কম্পন বলে।",
+            "pdf_page": 321,
+            "bbox_normalized": [
+              0.12582,
+              0.51654,
+              0.87867,
+              0.55566
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "টান বাড়লে f বাড়ে; দৈর্ঘ্য বাড়লে কমে।",
+        "তারের কম্পাঙ্ক (String Freq.): f = (1/2L)√(T/μ) [Hz]"
+      ],
+      "memory_cue": "টান বাড়লে f বাড়ে; দৈর্ঘ্য বাড়লে কমে।\nতারের কম্পাঙ্ক (String Freq.): f = (1/2L)√(T/μ) [Hz]",
+      "formula_ids": [
+        "string_frequency"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Vibration of Stretched Strings",
+      "overview_en": "Wave speed on a string is v = √(T/μ) and fundamental frequency f = (1/2L)√(T/μ).",
+      "key_elements": [
+        {
+          "label_bn": "তারের কম্পাঙ্ক",
+          "label_en": "String Freq.",
+          "value": "f = (1/2L)√(T/μ)",
+          "unit": "Hz"
+        }
+      ]
+    },
+    {
+      "number": "8.6",
+      "title": "হারমোনিক ও স্বরগ্রাম",
+      "printed_page": 314,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 323,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12745,
+        0.1024,
+        0.24828,
+        0.12513
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_8_6",
+      "pdf_page_end": 329,
+      "overview": "হারমোনিক মৌলিক কম্পাঙ্কের পূর্ণগুণিতক; overtone গণনা আলাদা।",
+      "description_blocks": [
+        {
+          "text": "প্রথম overtone মানে মৌলিকের পরের অনুমোদিত সুর। সব ব্যবস্থায় সব হারমোনিক অনুমোদিত নয়।",
+          "pdf_page": 323,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "হারমোনিক ও স্বরগ্রাম",
+          "term_en": "Harmonics & Overtones",
+          "definition_bn": "মূলসুরের পূর্ণগুণিতক কম্পাঙ্কের সুরগুলোকে হারমোনিক বা উপসুর বলে।",
+          "definition_en": "Harmonics are integer multiples of the fundamental frequency."
+        }
+      ],
+      "principles": [
+        {
+          "text": "হারমোনিক নম্বর ও overtone নম্বর এক নয়।",
+          "pdf_page": 323,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " হারমোনিক ও স্বরগ্রাম ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 323
+        },
+        {
+          "text": " সঙ্গীতগুণ বিশ্লেষণে পদার্থবিজ্ঞানের অবদান ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 323
+        },
+        {
+          "text": " দৈনন্দিন জীবনে সোরগোল ও সঙ্গীতগুণের প্রভাব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 323
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_6_recall01",
+          "question": "দুই প্রান্ত স্থির তারের দ্বিতীয় হারমোনিক কত?",
+          "answer": "মৌলিক কম্পাঙ্কের দ্বিগুণ।",
+          "source_pdf_page": 323,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0323.webp",
+      "source_pdf_pages": [
+        323,
+        328
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_8_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            327,
+            329
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0324_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0325_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0325_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0329_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সুর ও স্বর : যদি কোনো উৎস থেকে উৎপন্ন শব্দের একটি মাত্র কম্পাঙ্ক থাকে, তবে তাকে সুর বলে।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.125,
+              0.24823,
+              0.87907,
+              0.26526
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শব্দের মধ্যে যদি একাধিক কম্পাঙ্ক থাকে তবে তাকে স্বর বলে।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.125,
+              0.26717,
+              0.87873,
+              0.3063
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অষ্টক : উপসুরগুলোর কোনোটির কম্পাঙ্ক মূল সুরের কম্পাঙ্কের দ্বিগুণ হলে তাকে অষ্টক বলে।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.125,
+              0.34924,
+              0.87896,
+              0.41139
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এই কম্পাঙ্কগুলি যদি পরস্পর সরল গুণিতক হয় তা হলে এদের দ্বারা উৎপন্ন শব্দ আমাদের কানে শ্রুতি মধুর বা সঙ্গীতগুণ সম্পন্ন হয়।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.15441,
+              0.41301,
+              0.87888,
+              0.46818
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আর সমন্বিত সুর বা কম্পাঙ্কগুলি যদি পরস্পরের সাথে কোন সরল অনুপাতে সম্পর্কিত না হয় তা হলে সৃষ্ট শব্দ শুনতে কষ্ট হয়, আমাদের কাছে এগুলো নয়েজ বা কোলাহল বলে গণ্য হয়।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.15441,
+              0.41301,
+              0.87888,
+              0.46818
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সঙ্গীত গুণ শব্দ ও কোলাহল : আমরা অর্থবহ যে সব শব্দ শুনি তা আসলে অনেকগুলো সুর বা কম্পাঙ্কের সমষ্টি।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.125,
+              0.34924,
+              0.87896,
+              0.41139
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সুর ও স্বর : যদি কোনো উৎস থেকে উৎপন্ন শব্দের একটি মাত্র কম্পাঙ্ক থাকে, তবে তাকে সুর বলে।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.125,
+              0.24823,
+              0.87907,
+              0.26526
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শব্দের মধ্যে যদি একাধিক কম্পাঙ্ক থাকে তবে তাকে স্বর বলে।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.125,
+              0.26717,
+              0.87873,
+              0.3063
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অষ্টক : উপসুরগুলোর কোনোটির কম্পাঙ্ক মূল সুরের কম্পাঙ্কের দ্বিগুণ হলে তাকে অষ্টক বলে।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.125,
+              0.34924,
+              0.87896,
+              0.41139
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এই কম্পাঙ্কগুলি যদি পরস্পর সরল গুণিতক হয় তা হলে এদের দ্বারা উৎপন্ন শব্দ আমাদের কানে শ্রুতি মধুর বা সঙ্গীতগুণ সম্পন্ন হয়।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.15441,
+              0.41301,
+              0.87888,
+              0.46818
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সুর ও স্বর : যদি কোনো উৎস থেকে উৎপন্ন শব্দের একটি মাত্র কম্পাঙ্ক থাকে, তবে তাকে সুর বলে।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.125,
+              0.24823,
+              0.87907,
+              0.26526
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শব্দের মধ্যে যদি একাধিক কম্পাঙ্ক থাকে তবে তাকে স্বর বলে।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.125,
+              0.26717,
+              0.87873,
+              0.3063
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অষ্টক : উপসুরগুলোর কোনোটির কম্পাঙ্ক মূল সুরের কম্পাঙ্কের দ্বিগুণ হলে তাকে অষ্টক বলে।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.125,
+              0.34924,
+              0.87896,
+              0.41139
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আর সমন্বিত সুর বা কম্পাঙ্কগুলি যদি পরস্পরের সাথে কোন সরল অনুপাতে সম্পর্কিত না হয় তা হলে সৃষ্ট শব্দ শুনতে কষ্ট হয়, আমাদের কাছে এগুলো নয়েজ বা কোলাহল বলে গণ্য হয়।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.15441,
+              0.41301,
+              0.87888,
+              0.46818
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "হারমোনিক নম্বর ও overtone নম্বর এক নয়।",
+        "হারমোনিক (n-th Harmonic): fn = n·f₁ = (n/2L)√(T/μ) [n = 1, 2, 3...]"
+      ],
+      "memory_cue": "হারমোনিক নম্বর ও overtone নম্বর এক নয়।\nহারমোনিক (n-th Harmonic): fn = n·f₁ = (n/2L)√(T/μ) [n = 1, 2, 3...]",
+      "formula_ids": [
+        "string_frequency"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Harmonics and Musical Scale",
+      "overview_en": "Integral multiples of the fundamental frequency form harmonics (f, 2f, 3f...); overtones shape timbre.",
+      "key_elements": [
+        {
+          "label_bn": "হারমোনিক",
+          "label_en": "n-th Harmonic",
+          "value": "fn = n·f₁ = (n/2L)√(T/μ)",
+          "unit": "n = 1, 2, 3..."
+        }
+      ]
+    },
+    {
+      "number": "8.7",
+      "title": "ব্যবহারিক ৮ : মেলডির পরীক্ষার সাহায্যে সুর শলাকার কম্পাঙ্ক নির্ণয়",
+      "printed_page": 320,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 329,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12337,
+        0.09924,
+        0.24515,
+        0.12197
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_8_7",
+      "pdf_page_end": 335,
+      "overview": "মেলডির পরীক্ষায় অনুনাদী তারের স্থির তরঙ্গ থেকে কম্পাঙ্ক নির্ণয় করা হয়।",
+      "description_blocks": [
+        {
+          "text": "দৈর্ঘ্য, টান ও দৈর্ঘ্যপ্রতি ভর মেপে সঠিক mode শনাক্ত করো। সুরশলাকার চালনার দিক অনুযায়ী চালক ও তারের কম্পাঙ্কের সম্পর্ক যাচাই করতে হয়।",
+          "pdf_page": 329,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "ব্যবহারিক ৮ : মেলডির পরীক্ষার সাহায্যে সুর শলাকার কম্পাঙ্ক নির্ণয়",
+          "term_en": "Melde's Experiment",
+          "definition_bn": "মেলডির পরীক্ষায় সুতার লুপ সংখ্যা ও টান মেপে সুর শলাকার কম্পাঙ্ক নির্ণয়।",
+          "definition_en": "Measuring tuning fork frequency using standing waves in Melde's apparatus."
+        }
+      ],
+      "principles": [
+        {
+          "text": "উত্তেজনার বিন্যাস না দেখে factor বসিয়ো না।",
+          "pdf_page": 329,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " মেলডির যন্ত্র ব্যবহার করে সুরশলাকার কম্পাঙ্ক নির্ণয় করতে পারবেন।",
+          "pdf_page": 329
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_7_recall01",
+          "question": "তারটির দৈর্ঘ্যপ্রতি ভর কেন মাপে?",
+          "answer": "তরঙ্গের গতি √(T/μ) নির্ণয়ের জন্য।",
+          "source_pdf_page": 329,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0329.webp",
+      "source_pdf_pages": [
+        329,
+        330,
+        333
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_8_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            329,
+            330
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0329_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0330_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0331_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0331_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0332_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তত্ব : একটি সুর শলাকার একটি বাহুর সাথে একগাছি সরু সুতো টান টান তো বেধে সুর শলাকাটিকে স্পন্দিত করলে সুতোর মধ্য কম্পন সৃষ্টি হয় এবং এর মধ্য দিয়ে তরঙ্গ প্রবাহিত হয়।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.19363,
+              0.23813,
+              0.89351,
+              0.27412
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতার এক প্রান্ত সুরশলাকার সাথে বাধা থাকে, অন্য প্রান্ত একটি পুলির উপর দিয়ে নিয়ে একটি ওজন পাল্লার প্যানের সাথে বেধে দেয়া হয়।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.11765,
+              0.61376,
+              0.88806,
+              0.67309
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক্ষেত্রে যে সময়ে সুরশলাকা একটি পূর্ণ কম্পন সম্পন্ন করবে সে সময়ে সুতাটির অর্ধেক কম্পন হবে বা সুতার কম্পাঙ্ক সুরশলাকার কম্পাঙ্কের দ্বিগুণ হবে।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.11765,
+              0.82235,
+              0.88805,
+              0.90288
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আলোচিত যেকোনো একটি ব্যবস্থায় পরীক্ষণ প্রাপ্ত ডেটা সংশ্লিষ্ট সমীকরণে বসিয়ে সুরশলাকার অজানা কম্পাঙ্ক গণনা করা যায়।",
+            "pdf_page": 330,
+            "bbox_normalized": [
+              0.11765,
+              0.22992,
+              0.88796,
+              0.26591
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই সুরগুলির মধ্যে সমসঙ্গতি বজায় থাকে বলে এরা সঙ্গীত গুণ সম্পন্ন হয়।",
+            "pdf_page": 333,
+            "bbox_normalized": [
+              0.125,
+              0.14091,
+              0.87401,
+              0.1971
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই বা ততোধিক বাদ্য যন্ত্র থেকে এক সাথে সমতান সৃষ্টি করা হয় তখন তাকে কী বলে ?",
+            "pdf_page": 333,
+            "bbox_normalized": [
+              0.11765,
+              0.33598,
+              0.73855,
+              0.37576
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তত্ব : একটি সুর শলাকার একটি বাহুর সাথে একগাছি সরু সুতো টান টান তো বেধে সুর শলাকাটিকে স্পন্দিত করলে সুতোর মধ্য কম্পন সৃষ্টি হয় এবং এর মধ্য দিয়ে তরঙ্গ প্রবাহিত হয়।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.19363,
+              0.23813,
+              0.89351,
+              0.27412
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতার এক প্রান্ত সুরশলাকার সাথে বাধা থাকে, অন্য প্রান্ত একটি পুলির উপর দিয়ে নিয়ে একটি ওজন পাল্লার প্যানের সাথে বেধে দেয়া হয়।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.11765,
+              0.61376,
+              0.88806,
+              0.67309
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক্ষেত্রে যে সময়ে সুরশলাকা একটি পূর্ণ কম্পন সম্পন্ন করবে সে সময়ে সুতাটির অর্ধেক কম্পন হবে বা সুতার কম্পাঙ্ক সুরশলাকার কম্পাঙ্কের দ্বিগুণ হবে।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.11765,
+              0.82235,
+              0.88805,
+              0.90288
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আলোচিত যেকোনো একটি ব্যবস্থায় পরীক্ষণ প্রাপ্ত ডেটা সংশ্লিষ্ট সমীকরণে বসিয়ে সুরশলাকার অজানা কম্পাঙ্ক গণনা করা যায়।",
+            "pdf_page": 330,
+            "bbox_normalized": [
+              0.11765,
+              0.22992,
+              0.88796,
+              0.26591
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এই সুরগুলির মধ্যে সমসঙ্গতি বজায় থাকে বলে এরা সঙ্গীত গুণ সম্পন্ন হয়।",
+            "pdf_page": 333,
+            "bbox_normalized": [
+              0.125,
+              0.14091,
+              0.87401,
+              0.1971
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই বা ততোধিক বাদ্য যন্ত্র থেকে এক সাথে সমতান সৃষ্টি করা হয় তখন তাকে কী বলে ?",
+            "pdf_page": 333,
+            "bbox_normalized": [
+              0.11765,
+              0.33598,
+              0.73855,
+              0.37576
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "উত্তেজনার বিন্যাস না দেখে factor বসিয়ো না।",
+        "মেলডির সূত্র (Melde's Eq.): f = (p/2L)√(T/μ) (transverse) [Hz]"
+      ],
+      "memory_cue": "উত্তেজনার বিন্যাস না দেখে factor বসিয়ো না।\nমেলডির সূত্র (Melde's Eq.): f = (p/2L)√(T/μ) (transverse) [Hz]",
+      "formula_ids": [
+        "string_frequency"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Practical-8: Frequency of Tuning Fork by Melde's Method",
+      "overview_en": "Measures tuning fork frequency from standing wave loops p on a string: f = (p/2L)√(T/μ).",
+      "key_elements": [
+        {
+          "label_bn": "মেলডির সূত্র",
+          "label_en": "Melde's Eq.",
+          "value": "f = (p/2L)√(T/μ) (transverse)",
+          "unit": "Hz"
+        }
+      ]
+    }
+  ]
+}

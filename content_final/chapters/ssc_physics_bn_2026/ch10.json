@@ -1,0 +1,1919 @@
+{
+  "chapter_id": "ssc_physics_bn_2026_ch10",
+  "number": "10",
+  "title": "স্থির বিদ্যুৎ",
+  "pdf_page_start": 275,
+  "pdf_page_end": 302,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_physics_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_10_1",
+      "chapter_id": "ssc_physics_bn_2026_ch10",
+      "number": "10.1",
+      "title": "আধান বা চার্জ",
+      "pdf_page_start": 277,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10483,
+        0.09789,
+        0.44897,
+        0.12474
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Charge",
+      "pdf_page_end": 279,
+      "ocr_title": "আধান বা চার্জ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "তড়িৎ আধান ধনাত্মক বা ঋণাত্মক বৈশিষ্ট্য, যা বৈদ্যুতিক ক্রিয়া ঘটায়।",
+      "description_blocks": [
+        {
+          "text": "নিরপেক্ষ বস্তুর মোট ধনাত্মক ও ঋণাত্মক আধান সমান। সাধারণ ঘর্ষণ বা পরিবহনে ইলেকট্রন স্থানান্তর হয়; মোট আধান সংরক্ষিত থাকে।",
+          "pdf_page": 277,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সমআধান বিকর্ষণ, বিপরীত আধান আকর্ষণ।",
+          "pdf_page": 277,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_1_recall01",
+          "question": "নিরপেক্ষ মানে কি আধানবাহী কণা নেই?",
+          "answer": "না; নিট আধান শূন্য।",
+          "source_pdf_page": 277,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0277.webp",
+      "source_pdf_pages": [
+        277,
+        278
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_10_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            278,
+            279
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "একটা পরমাণুর নিউক্লিয়াসে যে কয়টা প্রোটন থাকে তার বাইরে ঠিক সেই কয়টা ইলেকক্ন বিচরণশীল থাকে তাই পরমাণুর সম্মিলিত চার্জ শূন্য, অর্থাৎ পরমাণু হচ্ছে বিদ্যুৎ নিরপেক্ষ বা নিস্তড়িৎ বা নিউন্রলাল।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09862,
+              0.64053,
+              0.89862,
+              0.91947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সবচেয়ে সহজ পরমাণু হচ্ছে হাইড্রোজেন,তার নিউক্লিয়াসটা হচ্ছে শুধু একটা প্রোটন, তাকে ঘিরে বিচরণশীল একটা ইলেকট্রন | এরপরের মৌল হচ্ছে হিলিয়ামের নিউক্লিয়াসে আছে দুটো প্রোটন (এবং চার্জবিহীন দুটো নিউট্রন) আর বাইরে আছে দুটো ইলেকট্রন।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09862,
+              0.64053,
+              0.89862,
+              0.91947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা অক্সিজেন পরমাণুর সাথে দুটো হাইড্রোজেন পরমাণু FS হয়ে পানি, একটা সোডিয়াম পরমাণুর সাথে একটা ক্লোরিন পরমাণু YS হয়ে লবণ, একটা কার্বন পরমাণুর সাথে চারটা হাইড্রোজেন পরমাণু দিয়ে মিথেন গ্যাস, ইত্যাদি গঠিত হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09862,
+              0.41263,
+              0.89862,
+              0.56737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরমাণু হচ্ছে সবকিছুর গাঠনিক একক বা বিল্ডিং ব্লক (Building Block) ।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09931,
+              0.58842,
+              0.89586,
+              0.65737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শুধু বলে রাখি কখনো কখনো শেষ কক্ষপথে একটি-দুটি ইলেকট্রন প্রায় মুক্ত পারে।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.09724,
+              0.66158,
+              0.9,
+              0.86211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার কিছু কিছু পদার্থে ছোটাছুটি করার মতো মুক্ত BIS নেই, যে কয়টি আছে খুব শন্তঙাবে আবদ্ধ সেগুলো হচ্ছে বিদ্যুৎ অপরিবাহী।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.09724,
+              0.66158,
+              0.9,
+              0.86211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "একটা পরমাণুর নিউক্লিয়াসে যে কয়টা প্রোটন থাকে তার বাইরে ঠিক সেই কয়টা ইলেকক্ন বিচরণশীল থাকে তাই পরমাণুর সম্মিলিত চার্জ শূন্য, অর্থাৎ পরমাণু হচ্ছে বিদ্যুৎ নিরপেক্ষ বা নিস্তড়িৎ বা নিউন্রলাল।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09862,
+              0.64053,
+              0.89862,
+              0.91947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সবচেয়ে সহজ পরমাণু হচ্ছে হাইড্রোজেন,তার নিউক্লিয়াসটা হচ্ছে শুধু একটা প্রোটন, তাকে ঘিরে বিচরণশীল একটা ইলেকট্রন | এরপরের মৌল হচ্ছে হিলিয়ামের নিউক্লিয়াসে আছে দুটো প্রোটন (এবং চার্জবিহীন দুটো নিউট্রন) আর বাইরে আছে দুটো ইলেকট্রন।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09862,
+              0.64053,
+              0.89862,
+              0.91947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা অক্সিজেন পরমাণুর সাথে দুটো হাইড্রোজেন পরমাণু FS হয়ে পানি, একটা সোডিয়াম পরমাণুর সাথে একটা ক্লোরিন পরমাণু YS হয়ে লবণ, একটা কার্বন পরমাণুর সাথে চারটা হাইড্রোজেন পরমাণু দিয়ে মিথেন গ্যাস, ইত্যাদি গঠিত হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09862,
+              0.41263,
+              0.89862,
+              0.56737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরমাণু হচ্ছে সবকিছুর গাঠনিক একক বা বিল্ডিং ব্লক (Building Block) ।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09931,
+              0.58842,
+              0.89586,
+              0.65737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "একটা পরমাণুর নিউক্লিয়াসে যে কয়টা প্রোটন থাকে তার বাইরে ঠিক সেই কয়টা ইলেকক্ন বিচরণশীল থাকে তাই পরমাণুর সম্মিলিত চার্জ শূন্য, অর্থাৎ পরমাণু হচ্ছে বিদ্যুৎ নিরপেক্ষ বা নিস্তড়িৎ বা নিউন্রলাল।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09862,
+              0.64053,
+              0.89862,
+              0.91947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সবচেয়ে সহজ পরমাণু হচ্ছে হাইড্রোজেন,তার নিউক্লিয়াসটা হচ্ছে শুধু একটা প্রোটন, তাকে ঘিরে বিচরণশীল একটা ইলেকট্রন | এরপরের মৌল হচ্ছে হিলিয়ামের নিউক্লিয়াসে আছে দুটো প্রোটন (এবং চার্জবিহীন দুটো নিউট্রন) আর বাইরে আছে দুটো ইলেকট্রন।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09862,
+              0.64053,
+              0.89862,
+              0.91947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরমাণু হচ্ছে সবকিছুর গাঠনিক একক বা বিল্ডিং ব্লক (Building Block) ।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09931,
+              0.58842,
+              0.89586,
+              0.65737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শুধু বলে রাখি কখনো কখনো শেষ কক্ষপথে একটি-দুটি ইলেকট্রন প্রায় মুক্ত পারে।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.09724,
+              0.66158,
+              0.9,
+              0.86211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার কিছু কিছু পদার্থে ছোটাছুটি করার মতো মুক্ত BIS নেই, যে কয়টি আছে খুব শন্তঙাবে আবদ্ধ সেগুলো হচ্ছে বিদ্যুৎ অপরিবাহী।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.09724,
+              0.66158,
+              0.9,
+              0.86211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সমআধান বিকর্ষণ, বিপরীত আধান আকর্ষণ।"
+      ],
+      "memory_cue": "সমআধান বিকর্ষণ, বিপরীত আধান আকর্ষণ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_10_2",
+      "chapter_id": "ssc_physics_bn_2026_ch10",
+      "number": "10.2",
+      "title": "ঘর্ষণে স্থির বিদ্যুৎ তৈরি",
+      "pdf_page_start": 279,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10345,
+        0.10474,
+        0.42828,
+        0.13789
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 281,
+      "ocr_title": "ঘর্ষণে স্থির বিদ্যুৎ তৈরি",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "ঘর্ষণে ইলেকট্রন স্থানান্তরের ফলে বস্তুতে নিট স্থির আধান জমতে পারে।",
+      "description_blocks": [
+        {
+          "text": "একটি বস্তু ইলেকট্রন হারালে ধনাত্মক এবং অন্যটি পেলে ঋণাত্মক হয়। ঘর্ষণ নতুন মোট আধান সৃষ্টি করে না।",
+          "pdf_page": 279,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ইলেকট্রন গেল কোথায়, তা দিয়ে চিহ্ন বোঝো।",
+          "pdf_page": 279,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_2_recall01",
+          "question": "ইলেকট্রন গ্রহণ করলে বস্তু কী আধান পায়?",
+          "answer": "ঋণাত্মক।",
+          "source_pdf_page": 279,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0279.webp",
+      "source_pdf_pages": [
+        279,
+        280
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_10_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            279,
+            280,
+            281
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এখন একটাকে যদি সাবধানে একটা বিদ্যুৎ কাচের টুকরোটি বিকর্ষিত হয়ে সরে যাচ্ছে।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09862,
+              0.63316,
+              0.89793,
+              0.73263
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ১০.০২: কাচকে সিল্ক দিয়ে এবং প্লাস্টিককে ফ্লানেল দিয়ে ঘষে পজিটিভ ও নেগেটিভ চার্জ গঠন করা যায়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.13931,
+              0.48316,
+              0.87034,
+              0.53053
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ ইলেকক্নের জন্য প্লাস্টিকের আকর্ষণ ফ্লানেল থেকে বেশি।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09862,
+              0.54632,
+              0.89793,
+              0.61579
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতা দিয়ে বেঁধে ঝুলিয়ে দিই এবং অন্যটা তার কাছে নিয়ে আসি তাহলে আমরা দেখব, একটা আরেকটাকে বিকর্ষণ করছে।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09931,
+              0.77,
+              0.90069,
+              0.84421
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবারে যদি প্লাস্টিকের দণ্ডটা যখন ঝুলে আছে তখন তার কাছে পজিটিভ চার্জে আহিত কাচের দণ্ডটা নিয়ে আসি তখন দেখব একটা আরেকটাকে আকর্ষণ করছে।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09931,
+              0.77,
+              0.90069,
+              0.84421
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিষয়টা বোঝানোর জন্য ১০.০৪ চিত্রটিতে একটা ধাতব গোলক দেখানো হয়েছে, এটাকে রাখা হয়েছে বিদ্যুৎ অপরিবাহী স্ট্যান্ডের ওপর।",
+            "pdf_page": 280,
+            "bbox_normalized": [
+              0.09931,
+              0.72684,
+              0.89931,
+              0.92947
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এখন একটাকে যদি সাবধানে একটা বিদ্যুৎ কাচের টুকরোটি বিকর্ষিত হয়ে সরে যাচ্ছে।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09862,
+              0.63316,
+              0.89793,
+              0.73263
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ১০.০২: কাচকে সিল্ক দিয়ে এবং প্লাস্টিককে ফ্লানেল দিয়ে ঘষে পজিটিভ ও নেগেটিভ চার্জ গঠন করা যায়।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.13931,
+              0.48316,
+              0.87034,
+              0.53053
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ ইলেকক্নের জন্য প্লাস্টিকের আকর্ষণ ফ্লানেল থেকে বেশি।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09862,
+              0.54632,
+              0.89793,
+              0.61579
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতা দিয়ে বেঁধে ঝুলিয়ে দিই এবং অন্যটা তার কাছে নিয়ে আসি তাহলে আমরা দেখব, একটা আরেকটাকে বিকর্ষণ করছে।",
+            "pdf_page": 279,
+            "bbox_normalized": [
+              0.09931,
+              0.77,
+              0.90069,
+              0.84421
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ইলেকট্রন গেল কোথায়, তা দিয়ে চিহ্ন বোঝো।"
+      ],
+      "memory_cue": "ইলেকট্রন গেল কোথায়, তা দিয়ে চিহ্ন বোঝো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_10_3",
+      "number": "10.3",
+      "title": "তড়িৎ আবেশ",
+      "chapter_id": "ssc_physics_bn_2026_ch10",
+      "heading_line": 0,
+      "boundary_status": "editorial_source_page_anchor",
+      "pdf_page_start": 281,
+      "index_title_origin": "editorially_normalized_source_heading",
+      "pdf_page_end": 285,
+      "overview": "বাইরের আধানের প্রভাবে পরিবাহকের ভেতরের আধান পুনর্বিন্যস্ত হওয়াই তড়িৎ আবেশ।",
+      "description_blocks": [
+        {
+          "text": "স্পর্শ ছাড়াই কাছের ও দূরের অংশে আধানের ভারসাম্য বদলায়। আর্থিংসহ উপযুক্ত ধাপে স্থায়ী নিট আধানও দেওয়া যায়।",
+          "pdf_page": 281,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পুনর্বিন্যাস আর নিট আধান পাওয়া এক নয়।",
+          "pdf_page": 281,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "বজ্রপাতের বিষয়টাও ব্যাখ্যা করতে পারব। মেঘের সাথে মেঘের ঘর্ষণে সেখানে চার্জ আলাদা হয়ে",
+          "pdf_page": 282
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_3_recall01",
+          "question": "আবেশ ঘটাতে অবশ্যই স্পর্শ লাগে?",
+          "answer": "না।",
+          "source_pdf_page": 281,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0281.webp",
+      "source_pdf_pages": [
+        281,
+        282
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_10_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            281,
+            282,
+            283,
+            284,
+            285
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0285_01",
+        "ssc_physics_bn_2026_eq_p0285_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "চিত্র ১০.০৪: চার্জবিহীন বস্তুর কাছে চার্জসহ বস্তু আনা হলে বিপরীত চার্জ আবেশিত হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.16828,
+              0.41053,
+              0.82069,
+              0.43316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর কারণটাও নিশ্চয়ই তোমরা বুঝতে পারছ, কাগজের টুকরোটা যদি আকর্ষিত হয়ে চিরুনির গায়ে লেগে যায় তাহলে সেটার আর আবেশিত থাকতে হয় না।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.09931,
+              0.72316,
+              0.89931,
+              0.85263
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই অধ্যায়ের শুরুতে আমরা তিনটি ভিন্ন ভিন্ন ঘটনার কথা বলেছিলাম।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.1,
+              0.66526,
+              0.9,
+              0.89316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ১০.০৬: দুটি ধাতব গোলককে একসাথে রেখে তাদের ভেতরে ভিন্ন চার্জ আবেশিত করা সম্ভব।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.14414,
+              0.52526,
+              0.85793,
+              0.54737
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উত্তর: হ্যাঁ ১০.০৬ চিত্রটিতে যেভাবে দেখানো হয়েছে,সেভাবে দুটো গোলকে ভিন্ন চার্জ আবেশিত করে আলাদা করা সম্ভব।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.09931,
+              0.56526,
+              0.89931,
+              0.61421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আকাশের মেঘে যখন বিপুল পরিমাণ চার্জ জমা হয় তখন সেটা নিচে বিপরীত চার্জের আবেশ তৈরি করে এবং মাঝে মাঝে সেটা এত বেশি হয় যে বাতাস ভেদ করে সেটা মেঘের সাথে যুক্ত হয়ে যায়, যেটাকে আমরা বজ্রপাত বলি।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.1,
+              0.66526,
+              0.9,
+              0.89316
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "চিত্র ১০.০৪: চার্জবিহীন বস্তুর কাছে চার্জসহ বস্তু আনা হলে বিপরীত চার্জ আবেশিত হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.16828,
+              0.41053,
+              0.82069,
+              0.43316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর কারণটাও নিশ্চয়ই তোমরা বুঝতে পারছ, কাগজের টুকরোটা যদি আকর্ষিত হয়ে চিরুনির গায়ে লেগে যায় তাহলে সেটার আর আবেশিত থাকতে হয় না।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.09931,
+              0.72316,
+              0.89931,
+              0.85263
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই অধ্যায়ের শুরুতে আমরা তিনটি ভিন্ন ভিন্ন ঘটনার কথা বলেছিলাম।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.1,
+              0.66526,
+              0.9,
+              0.89316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ১০.০৬: দুটি ধাতব গোলককে একসাথে রেখে তাদের ভেতরে ভিন্ন চার্জ আবেশিত করা সম্ভব।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.14414,
+              0.52526,
+              0.85793,
+              0.54737
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এই অধ্যায়ের শুরুতে আমরা তিনটি ভিন্ন ভিন্ন ঘটনার কথা বলেছিলাম।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.1,
+              0.66526,
+              0.9,
+              0.89316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পুনর্বিন্যাস আর নিট আধান পাওয়া এক নয়।"
+      ],
+      "memory_cue": "পুনর্বিন্যাস আর নিট আধান পাওয়া এক নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_10_4",
+      "number": "10.4",
+      "title": "কুলম্বের সূত্র",
+      "chapter_id": "ssc_physics_bn_2026_ch10",
+      "heading_line": 0,
+      "boundary_status": "editorial_source_page_anchor",
+      "pdf_page_start": 285,
+      "index_title_origin": "editorially_normalized_source_heading",
+      "pdf_page_end": 288,
+      "overview": "কুলম্বের সূত্র স্থির বিন্দু আধানের মধ্যকার বলের মান দেয়।",
+      "description_blocks": [
+        {
+          "text": "বল আধানদ্বয়ের গুণফলের সমানুপাতিক ও দূরত্বের বর্গের ব্যস্তানুপাতিক। দিক নির্ধারণে আধানের চিহ্ন আলাদা করে বিবেচনা করো।",
+          "pdf_page": 285,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দূরত্ব দ্বিগুণ → বল এক-চতুর্থাংশ।",
+          "pdf_page": 285,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_4_recall01",
+          "question": "দুটি আধানই দ্বিগুণ করলে একই দূরত্বে বল কত গুণ?",
+          "answer": "চার গুণ।",
+          "source_pdf_page": 285,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0285.webp",
+      "source_pdf_pages": [
+        285,
+        287
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_10_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            285,
+            286
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0285_01",
+        "ssc_physics_bn_2026_eq_p0285_02",
+        "ssc_physics_bn_2026_eq_p0286_01",
+        "ssc_physics_bn_2026_eq_p0286_02",
+        "ssc_physics_bn_2026_eq_p0286_03",
+        "ssc_physics_bn_2026_eq_p0287_01",
+        "ssc_physics_bn_2026_eq_p0287_02",
+        "ssc_physics_bn_2026_eq_p0288_01",
+        "ssc_physics_bn_2026_eq_p0288_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মজার ব্যাপার হচ্ছে, ভর m, আর 72 কে চার্জ gq, আর gq, দিয়ে পরিবর্তন করে দিলেই আমরা কুলন্বের সূত্র পেয়ে যাব।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09862,
+              0.10421,
+              0.89862,
+              0.20158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মহাকর্ষ বলের জন্য ধুবটি ছিল G, এবারে ধুবটির জন্য আমরা k ব্যবহার করব এইটুকুই পার্থক্য ।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09862,
+              0.10421,
+              0.89862,
+              0.20158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বা দূরত্বের একক হচ্ছে 7৮, কাজেই k এর একক আমরা বলতে পারি Nm2/C?",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.10345,
+              0.27105,
+              0.89586,
+              0.32105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কুলম্ব হচ্ছে চার্জের একক, আমরা পরের অধ্যায়েই দেখব চার্জের প্রবাহ হচ্ছে বৈদ্যুতিক প্রবাহ বা কারেন্ট এবং কারেন্টের একক হচ্ছে ত্যাম্পিয়ার।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09862,
+              0.36684,
+              0.89724,
+              0.44158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি একটা পজিটিভ আর অন্যটি নেগেটিভ হয় তাহলে / এর মান হবে নেগেটিভ, যার অর্থ বলের দিক পরিবর্তন হলো অর্থাৎ চার্জ দুটি একটা আরেকটিকে আকর্ষণ করবে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1,
+              0.57474,
+              0.89793,
+              0.67632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলের খণাত্মক মান প্রকাশ করে যে প্রোটন এবং ইলেন্ট্রনৈের মধ্যে আকর্ষণ বল বিদ্যমান।",
+            "pdf_page": 287,
+            "bbox_normalized": [
+              0.10414,
+              0.47211,
+              0.80069,
+              0.49579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মজার ব্যাপার হচ্ছে, ভর m, আর 72 কে চার্জ gq, আর gq, দিয়ে পরিবর্তন করে দিলেই আমরা কুলন্বের সূত্র পেয়ে যাব।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09862,
+              0.10421,
+              0.89862,
+              0.20158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মহাকর্ষ বলের জন্য ধুবটি ছিল G, এবারে ধুবটির জন্য আমরা k ব্যবহার করব এইটুকুই পার্থক্য ।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09862,
+              0.10421,
+              0.89862,
+              0.20158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বা দূরত্বের একক হচ্ছে 7৮, কাজেই k এর একক আমরা বলতে পারি Nm2/C?",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.10345,
+              0.27105,
+              0.89586,
+              0.32105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কুলম্ব হচ্ছে চার্জের একক, আমরা পরের অধ্যায়েই দেখব চার্জের প্রবাহ হচ্ছে বৈদ্যুতিক প্রবাহ বা কারেন্ট এবং কারেন্টের একক হচ্ছে ত্যাম্পিয়ার।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09862,
+              0.36684,
+              0.89724,
+              0.44158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "মজার ব্যাপার হচ্ছে, ভর m, আর 72 কে চার্জ gq, আর gq, দিয়ে পরিবর্তন করে দিলেই আমরা কুলন্বের সূত্র পেয়ে যাব।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09862,
+              0.10421,
+              0.89862,
+              0.20158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মহাকর্ষ বলের জন্য ধুবটি ছিল G, এবারে ধুবটির জন্য আমরা k ব্যবহার করব এইটুকুই পার্থক্য ।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09862,
+              0.10421,
+              0.89862,
+              0.20158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বা দূরত্বের একক হচ্ছে 7৮, কাজেই k এর একক আমরা বলতে পারি Nm2/C?",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.10345,
+              0.27105,
+              0.89586,
+              0.32105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কুলম্ব হচ্ছে চার্জের একক, আমরা পরের অধ্যায়েই দেখব চার্জের প্রবাহ হচ্ছে বৈদ্যুতিক প্রবাহ বা কারেন্ট এবং কারেন্টের একক হচ্ছে ত্যাম্পিয়ার।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09862,
+              0.36684,
+              0.89724,
+              0.44158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি একটা পজিটিভ আর অন্যটি নেগেটিভ হয় তাহলে / এর মান হবে নেগেটিভ, যার অর্থ বলের দিক পরিবর্তন হলো অর্থাৎ চার্জ দুটি একটা আরেকটিকে আকর্ষণ করবে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.1,
+              0.57474,
+              0.89793,
+              0.67632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলের খণাত্মক মান প্রকাশ করে যে প্রোটন এবং ইলেন্ট্রনৈের মধ্যে আকর্ষণ বল বিদ্যমান।",
+            "pdf_page": 287,
+            "bbox_normalized": [
+              0.10414,
+              0.47211,
+              0.80069,
+              0.49579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "মজার ব্যাপার হচ্ছে, ভর m, আর 72 কে চার্জ gq, আর gq, দিয়ে পরিবর্তন করে দিলেই আমরা কুলন্বের সূত্র পেয়ে যাব।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09862,
+              0.10421,
+              0.89862,
+              0.20158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "দূরত্ব দ্বিগুণ → বল এক-চতুর্থাংশ।"
+      ],
+      "memory_cue": "দূরত্ব দ্বিগুণ → বল এক-চতুর্থাংশ।",
+      "formula_ids": [
+        "coulomb"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_10_5",
+      "chapter_id": "ssc_physics_bn_2026_ch10",
+      "number": "10.5",
+      "title": "তড়িৎ ক্ষেত্র",
+      "pdf_page_start": 288,
+      "heading_line": 18,
+      "heading_bbox": [
+        0.10621,
+        0.62842,
+        0.50414,
+        0.65316
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Electric Field",
+      "pdf_page_end": 292,
+      "ocr_title": "তড়িৎ ক্ষেত্র",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "বৈদ্যুতিক ক্ষেত্র একক ধনাত্মক পরীক্ষণ আধানে বলের পরিমাপ।",
+      "description_blocks": [
+        {
+          "text": "ক্ষেত্রের দিক ধনাত্মক পরীক্ষণ আধানের বলের দিক। ঋণাত্মক আধানে বল ক্ষেত্রের বিপরীত দিকে হয়।",
+          "pdf_page": 288,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ক্ষেত্রের দিক ও আধানের চিহ্ন আলাদা রাখো।",
+          "pdf_page": 288,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_5_recall01",
+          "question": "ঋণাত্মক q-এ E ডানে হলে বল কোন দিকে?",
+          "answer": "বামে।",
+          "source_pdf_page": 288,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0288.webp",
+      "source_pdf_pages": [
+        288,
+        289,
+        290
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_10_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            289,
+            290,
+            292
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0288_01",
+        "ssc_physics_bn_2026_eq_p0288_02",
+        "ssc_physics_bn_2026_eq_p0289_01",
+        "ssc_physics_bn_2026_eq_p0291_01",
+        "ssc_physics_bn_2026_eq_p0291_02",
+        "ssc_physics_bn_2026_eq_p0292_01",
+        "ssc_physics_bn_2026_eq_p0292_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তড়িৎ বলের বেলাতেও আমরা সেটা করতে পারি, আমরা তড়িৎ ক্ষেত্র বলে একটা নতুন রাশি সংজ্ঞায়িত করতে পারি, তার সাথে চার্জ ৫ গুণ করলেই আমরা সেই চার্জের ওপর আরোপিত বল F পেয়ে যাব।",
+            "pdf_page": 288,
+            "bbox_normalized": [
+              0.09793,
+              0.76947,
+              0.89931,
+              0.87053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আছে মাধ্যাকর্ষণ বলের জন্য প্রত্যেকবারই আলাদা করে মহাকর্ষ বল থেকে শুরু না করে আমরা মাধ্যাকর্ষণজনিত ত্বরণ বের করে নিয়েছিলাম।",
+            "pdf_page": 288,
+            "bbox_normalized": [
+              0.09931,
+              0.70684,
+              0.89655,
+              0.75579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা নির্দিষ্ট বিন্দুতে বলরেখার স্পর্শকের দিক হচ্ছে তড়িৎ ক্ষেত্রের দিক।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.15655,
+              0.73105,
+              0.89793,
+              0.80526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ১০.১১: পজিটিভ চার্জ থেকে বলরেখা চারদিকে ছড়িয়ে পড়ে এবং নেগেটিভ চার্জের দিকে বলরেখা কেন্দ্রীভূত হয়।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.28276,
+              0.58526,
+              0.71241,
+              0.63526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তড়িৎ ক্ষেত্র দেখা যায় না কিন্তু কাউকে বোঝানোর জন্য অনেক সময় তড়িৎ বলরেখা নামে পুরোপুরি কাল্পনিক এক ধরনের রেখা এঁকে কাল্পনিক এক ধরনের রেখা এঁকে দেখানো হয় (মাইকেল ফ্যারাডে প্রথম সেটা করেছিলেন |) আমাদের পরিচিত জগতত্রিমাত্রিক কাজেই বলরেখাগুলো চারদিকেই ছড়িয়ে পড়বে।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.1,
+              0.27263,
+              0.89586,
+              0.40579
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শুধু তাই নয় চিত্রটি দেখলে দুটো চার্জ একটা আরেকটাকে টানছে এ রকম একটা অনুভূতি হয়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09655,
+              0.14263,
+              0.9,
+              0.40789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তড়িৎ বলের বেলাতেও আমরা সেটা করতে পারি, আমরা তড়িৎ ক্ষেত্র বলে একটা নতুন রাশি সংজ্ঞায়িত করতে পারি, তার সাথে চার্জ ৫ গুণ করলেই আমরা সেই চার্জের ওপর আরোপিত বল F পেয়ে যাব।",
+            "pdf_page": 288,
+            "bbox_normalized": [
+              0.09793,
+              0.76947,
+              0.89931,
+              0.87053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আছে মাধ্যাকর্ষণ বলের জন্য প্রত্যেকবারই আলাদা করে মহাকর্ষ বল থেকে শুরু না করে আমরা মাধ্যাকর্ষণজনিত ত্বরণ বের করে নিয়েছিলাম।",
+            "pdf_page": 288,
+            "bbox_normalized": [
+              0.09931,
+              0.70684,
+              0.89655,
+              0.75579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা নির্দিষ্ট বিন্দুতে বলরেখার স্পর্শকের দিক হচ্ছে তড়িৎ ক্ষেত্রের দিক।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.15655,
+              0.73105,
+              0.89793,
+              0.80526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ১০.১১: পজিটিভ চার্জ থেকে বলরেখা চারদিকে ছড়িয়ে পড়ে এবং নেগেটিভ চার্জের দিকে বলরেখা কেন্দ্রীভূত হয়।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.28276,
+              0.58526,
+              0.71241,
+              0.63526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তড়িৎ বলের বেলাতেও আমরা সেটা করতে পারি, আমরা তড়িৎ ক্ষেত্র বলে একটা নতুন রাশি সংজ্ঞায়িত করতে পারি, তার সাথে চার্জ ৫ গুণ করলেই আমরা সেই চার্জের ওপর আরোপিত বল F পেয়ে যাব।",
+            "pdf_page": 288,
+            "bbox_normalized": [
+              0.09793,
+              0.76947,
+              0.89931,
+              0.87053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আছে মাধ্যাকর্ষণ বলের জন্য প্রত্যেকবারই আলাদা করে মহাকর্ষ বল থেকে শুরু না করে আমরা মাধ্যাকর্ষণজনিত ত্বরণ বের করে নিয়েছিলাম।",
+            "pdf_page": 288,
+            "bbox_normalized": [
+              0.09931,
+              0.70684,
+              0.89655,
+              0.75579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটা নির্দিষ্ট বিন্দুতে বলরেখার স্পর্শকের দিক হচ্ছে তড়িৎ ক্ষেত্রের দিক।",
+            "pdf_page": 289,
+            "bbox_normalized": [
+              0.15655,
+              0.73105,
+              0.89793,
+              0.80526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ক্ষেত্রের দিক ও আধানের চিহ্ন আলাদা রাখো।"
+      ],
+      "memory_cue": "ক্ষেত্রের দিক ও আধানের চিহ্ন আলাদা রাখো।",
+      "formula_ids": [
+        "electric_field"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_10_6",
+      "chapter_id": "ssc_physics_bn_2026_ch10",
+      "number": "10.6",
+      "title": "তড়িৎ বিভব",
+      "pdf_page_start": 292,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.10414,
+        0.10789,
+        0.6069,
+        0.13895
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Electric Potential ",
+      "pdf_page_end": 294,
+      "ocr_title": "তড়িৎ বিভব",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "তড়িৎ বিভব একক আধানের বৈদ্যুতিক বিভবশক্তির সঙ্গে সম্পর্কিত।",
+      "description_blocks": [
+        {
+          "text": "দুই বিন্দুর বিভব পার্থক্য আধান সরানোর শক্তির পার্থক্য জানায়। বিভব স্কেলার; ক্ষেত্র ও বিভব এক রাশি নয়।",
+          "pdf_page": 292,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ক্ষেত্র বলে বল/আধান; বিভব বলে শক্তি/আধান।",
+          "pdf_page": 292,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_6_recall01",
+          "question": "ভোল্টের সমতুল্য একক কী?",
+          "answer": "জুল প্রতি কুলম্ব।",
+          "source_pdf_page": 292,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0292.webp",
+      "source_pdf_pages": [
+        292,
+        293,
+        294
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_10_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            292
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0292_01",
+        "ssc_physics_bn_2026_eq_p0292_02",
+        "ssc_physics_bn_2026_eq_p0293_01",
+        "ssc_physics_bn_2026_eq_p0293_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তোমরা সবাই ইলেকদ্রিক লাইনের গায়ে নানা রকম সতর্কবাণী দেখেছ, যেমন, “বিপজ্জনক দশ হাজার ভোল্ট।” তোমরা সবাই জানো ইলেকট্রিক শক বলে একটা বিষয় আছে, এটি খুব বিপঙ্জনক।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.09724,
+              0.44,
+              0.9,
+              0.64053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা যদি বিভব বিষয়টা বুঝে থাক তাহলে নিশ্চয়ই এখন অনুমান করতে পারছ আসলে কী ঘটে ।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.09724,
+              0.44,
+              0.9,
+              0.64053
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোথাও যদি বিভব বা পটেনশিয়াল বেশি থাকে এবং তুমি যদি সেটা স্পর্শ করো, তোমার শরীরের পটেনশিয়াল যেহেতু কতটুকু তার ওপর নির্ভর করে তোমার ভেতরে অনেক কিছু হতে পারে।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.09724,
+              0.44,
+              0.9,
+              0.64053
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই সেটাকে শূন্য বিভব ধরে সবকিছু তার সাপেক্ষে মাপা হয়।",
+            "pdf_page": 294,
+            "bbox_normalized": [
+              0.09862,
+              0.18737,
+              0.90345,
+              0.37895
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা নিশ্চয়ই লক্ষ করে থাকবে ভারী বৈদ্যুতিক যন্ত্রপাতি সব সময় খুব ভালো করে ভূমির সাথে লাগানো (Earthing) হয়।",
+            "pdf_page": 294,
+            "bbox_normalized": [
+              0.09862,
+              0.18737,
+              0.90345,
+              0.37895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যার অর্থ কোনো দুর্ঘটনায় হঠাৎ করে কোনো কারণে যদি প্রচুর চার্জ চলে আসে তাহলে সেটা যেন দ্রুত এবং নিরাপদে পৃথিবীর মাটিতে চলে যেতে পারে, যারা আশপাশে আছে তাদের যেন কোনো ক্ষতি না হয়।",
+            "pdf_page": 294,
+            "bbox_normalized": [
+              0.09862,
+              0.18737,
+              0.90345,
+              0.37895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তোমরা সবাই ইলেকদ্রিক লাইনের গায়ে নানা রকম সতর্কবাণী দেখেছ, যেমন, “বিপজ্জনক দশ হাজার ভোল্ট।” তোমরা সবাই জানো ইলেকট্রিক শক বলে একটা বিষয় আছে, এটি খুব বিপঙ্জনক।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.09724,
+              0.44,
+              0.9,
+              0.64053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা যদি বিভব বিষয়টা বুঝে থাক তাহলে নিশ্চয়ই এখন অনুমান করতে পারছ আসলে কী ঘটে ।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.09724,
+              0.44,
+              0.9,
+              0.64053
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোথাও যদি বিভব বা পটেনশিয়াল বেশি থাকে এবং তুমি যদি সেটা স্পর্শ করো, তোমার শরীরের পটেনশিয়াল যেহেতু কতটুকু তার ওপর নির্ভর করে তোমার ভেতরে অনেক কিছু হতে পারে।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.09724,
+              0.44,
+              0.9,
+              0.64053
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই সেটাকে শূন্য বিভব ধরে সবকিছু তার সাপেক্ষে মাপা হয়।",
+            "pdf_page": 294,
+            "bbox_normalized": [
+              0.09862,
+              0.18737,
+              0.90345,
+              0.37895
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তোমরা সবাই ইলেকদ্রিক লাইনের গায়ে নানা রকম সতর্কবাণী দেখেছ, যেমন, “বিপজ্জনক দশ হাজার ভোল্ট।” তোমরা সবাই জানো ইলেকট্রিক শক বলে একটা বিষয় আছে, এটি খুব বিপঙ্জনক।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.09724,
+              0.44,
+              0.9,
+              0.64053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ক্ষেত্র বলে বল/আধান; বিভব বলে শক্তি/আধান।"
+      ],
+      "memory_cue": "ক্ষেত্র বলে বল/আধান; বিভব বলে শক্তি/আধান।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_10_7",
+      "chapter_id": "ssc_physics_bn_2026_ch10",
+      "number": "10.7",
+      "title": "ধারক",
+      "pdf_page_start": 294,
+      "heading_line": 11,
+      "heading_bbox": [
+        0.11586,
+        0.43789,
+        0.39793,
+        0.46158
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Capacitor",
+      "pdf_page_end": 296,
+      "ocr_title": "ধারক",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "ধারক বিপরীত আধান আলাদা রেখে বৈদ্যুতিক শক্তি সঞ্চয় করে।",
+      "description_blocks": [
+        {
+          "text": "ধারকত্ব Q/V দিয়ে প্রকাশ করা হয়। গঠন ও মধ্যবর্তী মাধ্যম বদলালে ধারকত্ব বদলাতে পারে।",
+          "pdf_page": 294,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ধারকত্বের একক ফ্যারাড।",
+          "pdf_page": 294,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_7_recall01",
+          "question": "একই ধারকত্বে V দ্বিগুণ করলে Q কী হয়?",
+          "answer": "দ্বিগুণ।",
+          "source_pdf_page": 294,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0294.webp",
+      "source_pdf_pages": [
+        294,
+        295
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_10_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            295,
+            296
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0295_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমরা জানি ধাতু বা পরিবাহীতে চার্জ বা আধান দেওয়া হলে তা চার্জিত বা আহিত হয় এবং এটি সমবিভব ( Equipotential ) প্রাপ্ত হয়।",
+            "pdf_page": 294,
+            "bbox_normalized": [
+              0.09517,
+              0.49947,
+              0.90483,
+              0.82842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার একটি ধাতুর আশপাশে অন্য চার্জিত বস্তু আনলে ধাতু বা পরিবাহী বস্তুটিতে আবিষ্ট চার্জ তৈরি হয়।",
+            "pdf_page": 294,
+            "bbox_normalized": [
+              0.09517,
+              0.49947,
+              0.90483,
+              0.82842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধারকত্বের একক ফ্যারাড (F) 1 কোন ধারকের ধারকত্ব বেশি হলে অনেক চার্জ দেওয়া হলেও তার বিভব বাড়বে অল্প একটু, আবার ধারকত্ব কম হলে অল্প চার্জ দিলেই বিভব অনেক বেড়ে যায়।",
+            "pdf_page": 294,
+            "bbox_normalized": [
+              0.09517,
+              0.49947,
+              0.90483,
+              0.82842
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরিবাহী দিয়ে তৈরি একটি বস্তুর বিভব,তাই এর আশপাশে অবস্থিত অন্য বস্তুর উপরও নির্ভর করে।",
+            "pdf_page": 294,
+            "bbox_normalized": [
+              0.09517,
+              0.49947,
+              0.90483,
+              0.82842
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো পদার্থে তাপ দেওয়া হলে তার তাপমাত্রা কত বাড়বে সেটা পদার্থের তাপ ধারণ ক্ষমতার ওপর নির্ভর করে।",
+            "pdf_page": 294,
+            "bbox_normalized": [
+              0.09517,
+              0.49947,
+              0.90483,
+              0.82842
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে সবচেয়ে পরিচিত সহজ এবং কার্যকর ধারক তৈরি করা হয় দুটো ধাতব পাত পাশাপাশি রেখে (চিত্র ১০.১৫)।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.09793,
+              0.34632,
+              0.89448,
+              0.43421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমরা জানি ধাতু বা পরিবাহীতে চার্জ বা আধান দেওয়া হলে তা চার্জিত বা আহিত হয় এবং এটি সমবিভব ( Equipotential ) প্রাপ্ত হয়।",
+            "pdf_page": 294,
+            "bbox_normalized": [
+              0.09517,
+              0.49947,
+              0.90483,
+              0.82842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার একটি ধাতুর আশপাশে অন্য চার্জিত বস্তু আনলে ধাতু বা পরিবাহী বস্তুটিতে আবিষ্ট চার্জ তৈরি হয়।",
+            "pdf_page": 294,
+            "bbox_normalized": [
+              0.09517,
+              0.49947,
+              0.90483,
+              0.82842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধারকত্বের একক ফ্যারাড (F) 1 কোন ধারকের ধারকত্ব বেশি হলে অনেক চার্জ দেওয়া হলেও তার বিভব বাড়বে অল্প একটু, আবার ধারকত্ব কম হলে অল্প চার্জ দিলেই বিভব অনেক বেড়ে যায়।",
+            "pdf_page": 294,
+            "bbox_normalized": [
+              0.09517,
+              0.49947,
+              0.90483,
+              0.82842
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরিবাহী দিয়ে তৈরি একটি বস্তুর বিভব,তাই এর আশপাশে অবস্থিত অন্য বস্তুর উপরও নির্ভর করে।",
+            "pdf_page": 294,
+            "bbox_normalized": [
+              0.09517,
+              0.49947,
+              0.90483,
+              0.82842
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ধারকত্বের একক ফ্যারাড।"
+      ],
+      "memory_cue": "ধারকত্বের একক ফ্যারাড।",
+      "formula_ids": [
+        "capacitance"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_10_8",
+      "chapter_id": "ssc_physics_bn_2026_ch10",
+      "number": "10.8",
+      "title": "স্থির বিদ্যুতের ব্যবহার",
+      "pdf_page_start": 296,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.10483,
+        0.10789,
+        0.77862,
+        0.13474
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Uses of Static Electricity",
+      "pdf_page_end": 302,
+      "ocr_title": "স্থির বিদ্যুতের ব্যবহার",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "স্থির আধানের আকর্ষণ-বিকর্ষণ কাজে লাগিয়ে কণা ও বস্তুকে নিয়ন্ত্রণ করা যায়।",
+      "description_blocks": [
+        {
+          "text": "ফটোকপি ও বৈদ্যুতিক ধূলি অপসারণে আধানের বিন্যাস গুরুত্বপূর্ণ। শুষ্ক পরিবেশে অনাকাঙ্ক্ষিত আধান জমে স্ফুলিঙ্গও হতে পারে।",
+          "pdf_page": 296,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কণা আহিত করো, ক্ষেত্র দিয়ে সরাও।",
+          "pdf_page": 296,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_8_recall01",
+          "question": "ইলেকট্রোস্ট্যাটিক ধূলি সংগ্রহে কণাকে আহিত করা হয় কেন?",
+          "answer": "ক্ষেত্রের সাহায্যে সংগ্রাহকের দিকে আকর্ষণ করতে।",
+          "source_pdf_page": 296,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0296.webp",
+      "source_pdf_pages": [
+        296,
+        297,
+        298
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_10_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            296,
+            301,
+            302
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0301_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এখানে কাগজের লেখার ওপর আলো ফেলে তার একটি প্রতিচ্ছবি একটি বিশেষ ধরনের রোলারে ফেলা হয় এবং সেই রোলারে কাগজের লেখাটির মতো করে স্থির চার্জ তৈরি করা হয়।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.09931,
+              0.30211,
+              0.89931,
+              0.47947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তারপর নতুন একটা সাদা কাগজের ওপর ছাপ দিয়ে এই কালিটি বসিয়ে দেওয়া হয়।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.09931,
+              0.30211,
+              0.89931,
+              0.47947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কালিটি যেন লেপ্টে না যায় সেজন্য তাপ দিয়ে কালিটিকে আরো ভালো করে কাগজে YE করে প্রক্রিয়াটি শেষ করা হয়।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.09931,
+              0.30211,
+              0.89931,
+              0.47947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা জানি চার্জ সব সময়ই বেশি থেকে কম বিভবে প্রবাহিত হয়।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.09931,
+              0.53526,
+              0.83034,
+              0.88842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইলেকট্রনিকসের কাজ করার সময় নানা ধরনের আইসি ব্যবহার করতে হয়।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.1,
+              0.33474,
+              0.89862,
+              0.51211
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গাড়ি, সাইকেল, স্টিলের আলমারি বা অন্যান্য ধাতব জিনিস রং করার জন্য আজকাল স্থির বৈদ্যুতিক রং স্প্রে ব্যবহার করা হয়।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.10138,
+              0.83105,
+              0.89931,
+              0.93105
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এখানে কাগজের লেখার ওপর আলো ফেলে তার একটি প্রতিচ্ছবি একটি বিশেষ ধরনের রোলারে ফেলা হয় এবং সেই রোলারে কাগজের লেখাটির মতো করে স্থির চার্জ তৈরি করা হয়।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.09931,
+              0.30211,
+              0.89931,
+              0.47947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তারপর নতুন একটা সাদা কাগজের ওপর ছাপ দিয়ে এই কালিটি বসিয়ে দেওয়া হয়।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.09931,
+              0.30211,
+              0.89931,
+              0.47947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কালিটি যেন লেপ্টে না যায় সেজন্য তাপ দিয়ে কালিটিকে আরো ভালো করে কাগজে YE করে প্রক্রিয়াটি শেষ করা হয়।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.09931,
+              0.30211,
+              0.89931,
+              0.47947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা জানি চার্জ সব সময়ই বেশি থেকে কম বিভবে প্রবাহিত হয়।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.09931,
+              0.53526,
+              0.83034,
+              0.88842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কণা আহিত করো, ক্ষেত্র দিয়ে সরাও।"
+      ],
+      "memory_cue": "কণা আহিত করো, ক্ষেত্র দিয়ে সরাও।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

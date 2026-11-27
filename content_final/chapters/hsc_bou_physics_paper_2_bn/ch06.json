@@ -1,0 +1,3650 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
+  "number": "6",
+  "title": "জ্যামিতিক আলোক বিজ্ঞান",
+  "pdf_page_start": 193,
+  "pdf_page_end": 256,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_physics_paper_2_bn",
+  "lessons": [
+    {
+      "number": "6.1",
+      "title": "আলোর প্রতিফলন ও প্রতিসরণের সূত্রাবলি",
+      "printed_page": 183,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 193,
+      "heading_line": 18,
+      "heading_bbox": [
+        0.11765,
+        0.57194,
+        0.54117,
+        0.59224
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_6_1",
+      "pdf_page_end": 198,
+      "overview": "প্রতিফলন ও প্রতিসরণের নিয়ম অভিলম্ব থেকে কোণ মাপে।",
+      "description_blocks": [
+        {
+          "text": "প্রতিফলনে i=r; প্রতিসরণে মাধ্যমের প্রতিসরণাঙ্ক প্রয়োজন। মাধ্যম বদলালে কম্পাঙ্ক একই থাকে।",
+          "pdf_page": 193,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "একই normal থেকে সব কোণ।",
+          "pdf_page": 193,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "আলোর প্রতিফলন এবং এর সূত্রাবলি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 193
+        },
+        {
+          "text": "আলোর প্রতিসরণ এবং এর সূত্রাবলি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 193
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_1_recall01",
+          "question": "প্রতিসরণে কোনটি সাধারণত অপরিবর্তিত—গতি না কম্পাঙ্ক?",
+          "answer": "কম্পাঙ্ক।",
+          "source_pdf_page": 193,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0193.webp",
+      "source_pdf_pages": [
+        193,
+        197
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_6_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            194,
+            195,
+            196,
+            198
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0194_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0195_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0195_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0195_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0196_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0196_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0197_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0198_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0198_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রতিফলিত রশ্মিঃ কোনো আলোক রশ্মি প্রতিফলনের পর প্রতিফলকতল থেকে যে রশ্মি পূর্বের মাধ্যম ফিরে আসে তাকে প্রতিফলিত রশ্মি বলে।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.55418
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রতিফলন কোণ : প্রতিফলিত রশ্মি ও অভিলম্বে মধ্যবর্তী কোণকে প্রতিফলন কোণ বলে।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.55418
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রতিফলনের দ্বিতীয় সূত্র : আপতিত কোণ একং প্রতিফলন কোণ সর্বদা সমান হয়।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.55418
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আপতিত রশ্মিঃ কোনো প্রতিফলকতলে যে আলোক রশ্মি পতিত হয় তাকে আপতিত রশ্মি বলে।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.55418
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আপতন বিন্দুঃ কোনো প্রতিফলকতলের যে বিন্দুতে রশ্মি আপতিত হয় সেই বিন্দুকে আপতন বিন্দু বলে।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.55418
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অভিলম্বঃ আপতন বিন্দুতে প্রতিফলকতলের অঙ্কিত অভিলম্বকে আলোক-বিজ্ঞানে অভিলম্ব বিবেচনা করা হয়।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.55418
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রতিফলিত রশ্মিঃ কোনো আলোক রশ্মি প্রতিফলনের পর প্রতিফলকতল থেকে যে রশ্মি পূর্বের মাধ্যম ফিরে আসে তাকে প্রতিফলিত রশ্মি বলে।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.55418
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রতিফলন কোণ : প্রতিফলিত রশ্মি ও অভিলম্বে মধ্যবর্তী কোণকে প্রতিফলন কোণ বলে।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.55418
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রতিফলনের দ্বিতীয় সূত্র : আপতিত কোণ একং প্রতিফলন কোণ সর্বদা সমান হয়।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.55418
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আপতিত রশ্মিঃ কোনো প্রতিফলকতলে যে আলোক রশ্মি পতিত হয় তাকে আপতিত রশ্মি বলে।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.55418
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "প্রতিফলিত রশ্মিঃ কোনো আলোক রশ্মি প্রতিফলনের পর প্রতিফলকতল থেকে যে রশ্মি পূর্বের মাধ্যম ফিরে আসে তাকে প্রতিফলিত রশ্মি বলে।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.55418
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রতিফলন কোণ : প্রতিফলিত রশ্মি ও অভিলম্বে মধ্যবর্তী কোণকে প্রতিফলন কোণ বলে।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.55418
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আপতিত রশ্মিঃ কোনো প্রতিফলকতলে যে আলোক রশ্মি পতিত হয় তাকে আপতিত রশ্মি বলে।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.55418
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আপতন বিন্দুঃ কোনো প্রতিফলকতলের যে বিন্দুতে রশ্মি আপতিত হয় সেই বিন্দুকে আপতন বিন্দু বলে।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.55418
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "প্রতিফলনের দ্বিতীয় সূত্র : আপতিত কোণ একং প্রতিফলন কোণ সর্বদা সমান হয়।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.55418
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "একই normal থেকে সব কোণ।"
+      ],
+      "memory_cue": "একই normal থেকে সব কোণ।",
+      "formula_ids": [
+        "snell"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.2",
+      "title": "প্রতিসরণাঙ্ক ও স্নেলের সূত্রের সাধারণ রূপ",
+      "printed_page": 188,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 198,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.11765,
+        0.09194,
+        0.53333,
+        0.11224
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_6_2",
+      "pdf_page_end": 203,
+      "overview": "স্নেলের সাধারণ রূপ n₁sin i=n₂sin r।",
+      "description_blocks": [
+        {
+          "text": "n=c/v নির্দিষ্ট frequency-তে নেওয়া হয়। দুই মাধ্যমের আপেক্ষিক প্রতিসরণাঙ্ক তাদের পরম সূচকের অনুপাত।",
+          "pdf_page": 198,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সূচক ও কোণের জোড়া ঠিক করো।",
+          "pdf_page": 198,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "আপেক্ষিক ও পরম প্রতিসরণাঙ্ক ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 198
+        },
+        {
+          "text": "স্নেলের সূত্রের সাধারণ রূপ প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 198
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_2_recall01",
+          "question": "n₂>n₁ হলে তির্যক আলো কোন দিকে বেঁকে যায়?",
+          "answer": "অভিলম্বের দিকে।",
+          "source_pdf_page": 198,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0198.webp",
+      "source_pdf_pages": [
+        198,
+        202
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_6_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            198,
+            199,
+            200
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0198_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0198_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0199_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0199_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0199_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0199_04",
+        "hsc_bou_physics_paper_2_bn_eq_p0200_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0201_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0201_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0202_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0203_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0203_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এই ধ্রুব সংখ্যাকে প্রথম মাধ্যমের সাপেক্ষে দ্বিতীয় মাধ্যমের প্রতিসরণাঙ্ক বলে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.1251,
+              0.59812,
+              0.87783,
+              0.87206
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরম প্রতিসরণাঙ্কঃ শূন্য মাধ্যমের সাপেক্ষে কোন স্বচ্ছ সমসত্ব মাধ্যমের প্রতিসরণাঙ্ককে ঐ মাধ্যমের পরম প্রতিসরণাঙ্ক বলে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.1251,
+              0.59812,
+              0.87783,
+              0.87206
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আপেক্ষিক প্রতিসরণাঙ্কঃ এক স্বচ্ছ সমসত্ব মাধ্যমের সাপেক্ষে অপর কোন স্বচ্ছ সমসত্ব মাধ্যমের প্রতিসরণাঙ্ককে প্রথম মাধ্যমের সাপেক্ষে দ্বিতীয় মাধ্যমের আপেক্ষিক প্রতিসরণাঙ্ক বলে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.1251,
+              0.59812,
+              0.87783,
+              0.87206
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সংকট কোণঃ এক জোড়া নির্দিষ্ট স্বচছ সমসত্ব মাধ্যমের একটি নির্দিষ্ট বর্ণের আলোক রশ্মি ঘন মাধ্যমে অভিলম্বের সাথে যে কোণে অপতিত হলে প্রতিসরিত রশ্মি বিভেদ তল দ্বারা গমন করে, ঘন মাধ্যমের সেই কোণকে সংকট কোণ বলে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.1251,
+              0.59812,
+              0.87783,
+              0.87206
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পূর্ণ অভ্যন্তরীণ প্রতিফলনঃ এক জোড়া নির্দিষ্ট স্বচছ সমসত্ব মাধ্যমে একটি নির্দিষ্ট বর্ণের আলোক রশ্মি ঘন মাধ্যম থেকে হালকা মাধ্যমে যাবার সময় যদি দুই মাধ্যমের বিভেদ তলে সংকট কোণের চেয়ে বড় কোণে আপতিত হয় তবে আলোক রশ্মি হালকা মাধ্যমে বিন্দুমাত্র প্রতিসৃত না হয়ে সম্পূর্ণরূপে বিভেদ তল দ্বারা ঘন মাধ্যমে প্রতিফলিত হয়।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.1251,
+              0.59812,
+              0.87783,
+              0.87206
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রতিসরণাঙ্কঃ এক জোড়া নির্দিষ্ট স্বচ্ছ সমসত্ব মাধ্যম এবং তীর্যক ভাবে আপতিত নির্দিষ্ট বর্ণের একটি আলোকরশ্মির জন্য আপাতন কোণের সাইন ও প্রতিসরণ কোণের সাইনের অনুপাত একটি ধ্রুব সংখ্যা।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.1251,
+              0.59812,
+              0.87783,
+              0.87206
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এই ধ্রুব সংখ্যাকে প্রথম মাধ্যমের সাপেক্ষে দ্বিতীয় মাধ্যমের প্রতিসরণাঙ্ক বলে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.1251,
+              0.59812,
+              0.87783,
+              0.87206
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরম প্রতিসরণাঙ্কঃ শূন্য মাধ্যমের সাপেক্ষে কোন স্বচ্ছ সমসত্ব মাধ্যমের প্রতিসরণাঙ্ককে ঐ মাধ্যমের পরম প্রতিসরণাঙ্ক বলে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.1251,
+              0.59812,
+              0.87783,
+              0.87206
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আপেক্ষিক প্রতিসরণাঙ্কঃ এক স্বচ্ছ সমসত্ব মাধ্যমের সাপেক্ষে অপর কোন স্বচ্ছ সমসত্ব মাধ্যমের প্রতিসরণাঙ্ককে প্রথম মাধ্যমের সাপেক্ষে দ্বিতীয় মাধ্যমের আপেক্ষিক প্রতিসরণাঙ্ক বলে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.1251,
+              0.59812,
+              0.87783,
+              0.87206
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সংকট কোণঃ এক জোড়া নির্দিষ্ট স্বচছ সমসত্ব মাধ্যমের একটি নির্দিষ্ট বর্ণের আলোক রশ্মি ঘন মাধ্যমে অভিলম্বের সাথে যে কোণে অপতিত হলে প্রতিসরিত রশ্মি বিভেদ তল দ্বারা গমন করে, ঘন মাধ্যমের সেই কোণকে সংকট কোণ বলে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.1251,
+              0.59812,
+              0.87783,
+              0.87206
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এই ধ্রুব সংখ্যাকে প্রথম মাধ্যমের সাপেক্ষে দ্বিতীয় মাধ্যমের প্রতিসরণাঙ্ক বলে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.1251,
+              0.59812,
+              0.87783,
+              0.87206
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরম প্রতিসরণাঙ্কঃ শূন্য মাধ্যমের সাপেক্ষে কোন স্বচ্ছ সমসত্ব মাধ্যমের প্রতিসরণাঙ্ককে ঐ মাধ্যমের পরম প্রতিসরণাঙ্ক বলে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.1251,
+              0.59812,
+              0.87783,
+              0.87206
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আপেক্ষিক প্রতিসরণাঙ্কঃ এক স্বচ্ছ সমসত্ব মাধ্যমের সাপেক্ষে অপর কোন স্বচ্ছ সমসত্ব মাধ্যমের প্রতিসরণাঙ্ককে প্রথম মাধ্যমের সাপেক্ষে দ্বিতীয় মাধ্যমের আপেক্ষিক প্রতিসরণাঙ্ক বলে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.1251,
+              0.59812,
+              0.87783,
+              0.87206
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সংকট কোণঃ এক জোড়া নির্দিষ্ট স্বচছ সমসত্ব মাধ্যমের একটি নির্দিষ্ট বর্ণের আলোক রশ্মি ঘন মাধ্যমে অভিলম্বের সাথে যে কোণে অপতিত হলে প্রতিসরিত রশ্মি বিভেদ তল দ্বারা গমন করে, ঘন মাধ্যমের সেই কোণকে সংকট কোণ বলে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.1251,
+              0.59812,
+              0.87783,
+              0.87206
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সূচক ও কোণের জোড়া ঠিক করো।"
+      ],
+      "memory_cue": "সূচক ও কোণের জোড়া ঠিক করো।",
+      "formula_ids": [
+        "snell",
+        "refractive_index"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.3",
+      "title": "ফার্মাটের নীতি ও আলোর প্রতিফলন ও প্রতিসরণ",
+      "printed_page": 193,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 203,
+      "heading_line": 41,
+      "heading_bbox": [
+        0.11765,
+        0.36042,
+        0.60274,
+        0.38073
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_6_3",
+      "pdf_page_end": 208,
+      "overview": "ফার্মাটের নীতিতে আলোর পথ যাত্রাকালের স্থিতিমান শর্ত পূরণ করে।",
+      "description_blocks": [
+        {
+          "text": "নিকটবর্তী অনুমোদিত পথের তুলনায় প্রথম-ক্রম পরিবর্তন শূন্য হয়; বহু সাধারণ ক্ষেত্রে সময় সর্বনিম্ন। এ নীতি থেকে প্রতিফলন ও প্রতিসরণ সম্পর্ক পাওয়া যায়।",
+          "pdf_page": 203,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সব পরিস্থিতিতে সর্বনিম্ন বলার চেয়ে stationary বলা যথাযথ।",
+          "pdf_page": 203,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "ফার্মাটের নীতি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 203
+        },
+        {
+          "text": "ফার্মাটের নীতির সাহায্যে আলোর প্রতিফলনের সূত্র বিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 203
+        },
+        {
+          "text": "ফার্মাটের নীতির সাহায্যে আলোর প্রতিসরণের সূত্র বিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 203
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_3_recall01",
+          "question": "আলোর পথ কি সব মাধ্যমে জ্যামিতিকভাবে সবচেয়ে ছোট দূরত্ব?",
+          "answer": "না; সময় ও মাধ্যমের গতি গুরুত্বপূর্ণ।",
+          "source_pdf_page": 203,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0203.webp",
+      "source_pdf_pages": [
+        203,
+        204,
+        206,
+        207
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_6_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            204,
+            205,
+            206,
+            208
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0203_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0203_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0204_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0204_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0205_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0206_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0206_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0207_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0208_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0208_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এখন ধরা যাক, AO আলোক রশ্মি AO পথে আপতিত না হয়ে AO` পথে আপতিত হয়ে O` পথে প্রতিফলিত হলো।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.64418,
+              0.88803,
+              0.8924
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ যেহেতু মাধ্যম একই সেহেতু আলোর বেগ অপরিবর্তিত থাকবে।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.26412,
+              0.89155,
+              0.63206
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিসরণের সূত্র প্রমাণ: (৬.১২ নং) চিত্রে আলোর প্রতিসরণ দেখানো হলো।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.11765,
+              0.54933,
+              0.71353,
+              0.77903
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই মাধ্যমের বিভেদ তলে আলোকরশ্মির এই দিক পরিবর্তনকে আলোকের প্রতিসরণ বলে।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.11765,
+              0.33873,
+              0.88803,
+              0.41297
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একে প্রথম মাধ্যমের সাপেক্ষে দ্বিতীয় মাধ্যমের প্রতিসরণাঙ্ক বলে।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.11765,
+              0.47994,
+              0.88802,
+              0.53813
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফার্মাট নীতি : আলোক রশ্মি এক বিন্দু থেকে অন্য বিন্দুতে যাবার সময় সম্ভাব্য সকল পথের মধ্যে সেই পথ অনুসরণ করে যে পথ সর্বনিম্ন সময়ে অতিক্রম করা যায়।",
+            "pdf_page": 207,
+            "bbox_normalized": [
+              0.1251,
+              0.80661,
+              0.87779,
+              0.84206
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এখন ধরা যাক, AO আলোক রশ্মি AO পথে আপতিত না হয়ে AO` পথে আপতিত হয়ে O` পথে প্রতিফলিত হলো।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.64418,
+              0.88803,
+              0.8924
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ যেহেতু মাধ্যম একই সেহেতু আলোর বেগ অপরিবর্তিত থাকবে।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.26412,
+              0.89155,
+              0.63206
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিসরণের সূত্র প্রমাণ: (৬.১২ নং) চিত্রে আলোর প্রতিসরণ দেখানো হলো।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.11765,
+              0.54933,
+              0.71353,
+              0.77903
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই মাধ্যমের বিভেদ তলে আলোকরশ্মির এই দিক পরিবর্তনকে আলোকের প্রতিসরণ বলে।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.11765,
+              0.33873,
+              0.88803,
+              0.41297
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এখন ধরা যাক, AO আলোক রশ্মি AO পথে আপতিত না হয়ে AO` পথে আপতিত হয়ে O` পথে প্রতিফলিত হলো।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.64418,
+              0.88803,
+              0.8924
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিসরণের সূত্র প্রমাণ: (৬.১২ নং) চিত্রে আলোর প্রতিসরণ দেখানো হলো।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.11765,
+              0.54933,
+              0.71353,
+              0.77903
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই মাধ্যমের বিভেদ তলে আলোকরশ্মির এই দিক পরিবর্তনকে আলোকের প্রতিসরণ বলে।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.11765,
+              0.33873,
+              0.88803,
+              0.41297
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একে প্রথম মাধ্যমের সাপেক্ষে দ্বিতীয় মাধ্যমের প্রতিসরণাঙ্ক বলে।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.11765,
+              0.47994,
+              0.88802,
+              0.53813
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "প্রতিসরণের সূত্র প্রমাণ: (৬.১২ নং) চিত্রে আলোর প্রতিসরণ দেখানো হলো।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.11765,
+              0.54933,
+              0.71353,
+              0.77903
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফার্মাট নীতি : আলোক রশ্মি এক বিন্দু থেকে অন্য বিন্দুতে যাবার সময় সম্ভাব্য সকল পথের মধ্যে সেই পথ অনুসরণ করে যে পথ সর্বনিম্ন সময়ে অতিক্রম করা যায়।",
+            "pdf_page": 207,
+            "bbox_normalized": [
+              0.1251,
+              0.80661,
+              0.87779,
+              0.84206
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "সব পরিস্থিতিতে সর্বনিম্ন বলার চেয়ে stationary বলা যথাযথ।"
+      ],
+      "memory_cue": "সব পরিস্থিতিতে সর্বনিম্ন বলার চেয়ে stationary বলা যথাযথ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.4",
+      "title": "প্রিজমে আলোর প্রতিসরণ",
+      "printed_page": 198,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 208,
+      "heading_line": 56,
+      "heading_bbox": [
+        0.11765,
+        0.32103,
+        0.42666,
+        0.34133
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_6_4",
+      "pdf_page_end": 213,
+      "overview": "প্রিজমে দুটি পৃষ্ঠে প্রতিসরণে আলো বিচ্যুত হয়।",
+      "description_blocks": [
+        {
+          "text": "প্রিজম কোণ A ও minimum deviation Dm দিয়ে নির্দিষ্ট পরিবেশে n নির্ণয় করা যায়। minimum অবস্থায় symmetric path হয়।",
+          "pdf_page": 208,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সাধারণ বিচ্যুতি আর minimum বিচ্যুতি আলাদা।",
+          "pdf_page": 208,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "প্রিজমে আলোর প্রতিসরণ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 208
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_4_recall01",
+          "question": "minimum deviation-এ আপতন ও নির্গমন কোণ কেমন?",
+          "answer": "সমান।",
+          "source_pdf_page": 208,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0208.webp",
+      "source_pdf_pages": [
+        208,
+        210,
+        213
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_6_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            208,
+            209,
+            210
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0208_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0208_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0209_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0209_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0210_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0210_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0211_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0213_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0213_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সরু প্রিজমের আলোক রশ্মি যে কোন প্রতিসারক তলে প্রায় অভিলম্ব বরাবর আপতিত হয় অর্থাৎ আপতন কোণ i1 অত্যন্ত ক্ষুদ্র হয় ফলে প্রতিসরণ কোণ r1 ও r2 খুব ক্ষুদ্র হয়।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.11765,
+              0.3257,
+              0.88684,
+              0.48123
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সর্বনিম্ন বিচ্যুতি: আপাতন কোণ খুব ছোট হলে বিচ্যুতি কোণ বড় হয়।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.1251,
+              0.14509,
+              0.87784,
+              0.21933
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিচ্যুতি কোণের এই সর্বনিম্ন মানকে সর্বনিম্ন বিচ্যুতি বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.1251,
+              0.14509,
+              0.87784,
+              0.21933
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "একটি সমদ্বিবাহু ও সমকোণী প্রিজমের অতিভূজ ছাড়া অন্য যে কোনো প্রতিসারক তলে একটি আলোক রশ্মি লম্ব ভাবে আপতিত হলে অপর প্রতিসারক তল দিয়ে কত কোণে নির্গত হবে?",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.38782,
+              0.88804,
+              0.48388
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিচ্যুতি কোণের মান আপতন কোণের সাপেক্ষে কমতে কমতে একটি সর্বনিম্ন মানে পৌছানোর পর আপতন কোণ বৃদ্ধির সাথে সাথে বিচ্যুতি কোণ বাড়তে শুরু করে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.1251,
+              0.14509,
+              0.87784,
+              0.21933
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "নীচের কোন লেখটি আপাতন কোণ ও বিচ্যুতি কোণের সম্পর্ক নির্দেশ করে?",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.38782,
+              0.88804,
+              0.48388
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সরু প্রিজমের আলোক রশ্মি যে কোন প্রতিসারক তলে প্রায় অভিলম্ব বরাবর আপতিত হয় অর্থাৎ আপতন কোণ i1 অত্যন্ত ক্ষুদ্র হয় ফলে প্রতিসরণ কোণ r1 ও r2 খুব ক্ষুদ্র হয়।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.11765,
+              0.3257,
+              0.88684,
+              0.48123
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সর্বনিম্ন বিচ্যুতি: আপাতন কোণ খুব ছোট হলে বিচ্যুতি কোণ বড় হয়।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.1251,
+              0.14509,
+              0.87784,
+              0.21933
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিচ্যুতি কোণের এই সর্বনিম্ন মানকে সর্বনিম্ন বিচ্যুতি বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.1251,
+              0.14509,
+              0.87784,
+              0.21933
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "একটি সমদ্বিবাহু ও সমকোণী প্রিজমের অতিভূজ ছাড়া অন্য যে কোনো প্রতিসারক তলে একটি আলোক রশ্মি লম্ব ভাবে আপতিত হলে অপর প্রতিসারক তল দিয়ে কত কোণে নির্গত হবে?",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.11765,
+              0.38782,
+              0.88804,
+              0.48388
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বিচ্যুতি কোণের এই সর্বনিম্ন মানকে সর্বনিম্ন বিচ্যুতি বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.1251,
+              0.14509,
+              0.87784,
+              0.21933
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সাধারণ বিচ্যুতি আর minimum বিচ্যুতি আলাদা।"
+      ],
+      "memory_cue": "সাধারণ বিচ্যুতি আর minimum বিচ্যুতি আলাদা।",
+      "formula_ids": [
+        "prism_minimum"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.5",
+      "title": "প্রিজমে আলোর বিচ্ছুরণ",
+      "printed_page": 202,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 213,
+      "heading_line": 53,
+      "heading_bbox": [
+        0.11765,
+        0.58376,
+        0.40235,
+        0.60406
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_6_5",
+      "pdf_page_end": 217,
+      "overview": "বিচ্ছুরণে বিভিন্ন তরঙ্গদৈর্ঘ্যের আলো ভিন্ন প্রতিসরণ পায়।",
+      "description_blocks": [
+        {
+          "text": "সাধারণ কাচে দৃশ্যমান বেগুনি আলো লাল থেকে বেশি বেঁকে যায়। সাদা আলোর বর্ণবিভাজন এবং আলো উৎপাদন আলাদা ঘটনা।",
+          "pdf_page": 213,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "n তরঙ্গদৈর্ঘ্যনির্ভর।",
+          "pdf_page": 213,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " প্রিজমে আলোর বিচ্ছুরণ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 213
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_5_recall01",
+          "question": "সাধারণ কাচের প্রিজমে কোনটি বেশি বেঁকে যায়—লাল না বেগুনি?",
+          "answer": "বেগুনি।",
+          "source_pdf_page": 213,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0213.webp",
+      "source_pdf_pages": [
+        213,
+        214,
+        216
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_6_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            214,
+            217
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0213_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0213_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0214_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0214_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0215_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0216_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0216_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বহুবর্ণী বা মিশ্র আলোর বিভিন্ন বলে বিভাজিত হওয়ার ঘটনাকে আলোর বিচ্ছুরণ (Dispersion) বলা হয়।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.34327,
+              0.88803,
+              0.48482
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আলোর বিচ্ছুরণ: বহুবর্ণী বা মিশ্র আলোর বিভিন্ন বর্ণে বিভাজিত হওয়ার ঘটনাকে আলোর বিচ্ছুরণ বলা হয়।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.1251,
+              0.72691,
+              0.87784,
+              0.90418
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিচ্ছুরক মাধ্যম: কোনো মাধ্যমে আলোর বেগ বিভিন্ন হলে তবেই ঐ মাধ্যমে মিশ্র আলোর বিচ্ছুরণ ঘটে এবং সেইজন্য ঐ মাধ্যমকে বিচ্ছুরক মাধ্যম বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.1251,
+              0.72691,
+              0.87784,
+              0.90418
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিচ্ছুরণ ক্ষমতা: বেগুনী ও লাল বর্ণের আলোকরশ্মির বিচ্যুতির অন্তরফল এবং মধ্য (অর্থাৎ হলুদ) রশ্মিবিচ্যুতির অনুপাতকে প্রতিসারক মাধৎ্যমের বিচ্ছুরণ ক্ষমতা বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.1251,
+              0.72691,
+              0.87784,
+              0.90418
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কৌণিক বিচ্যুতি: প্রতিসরণের ফলে দুটি ভিন্ন বর্ণের আলোকরশ্মির যে বিচ্যুতি ঘটে তাদের অন্তরফলকে ঐ দুই বর্ণের সাপেক্ষে আপতিত আলোকরশ্মির কৌণিক বিচ্যুতি বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.1251,
+              0.72691,
+              0.87784,
+              0.90418
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বর্ণালী: একটি সূক্ষ্ণ রেখাছিদ্র S এর মধ্য দিয়ে সাদা আলোকরশ্মি একটি কাচের প্রিজম P -এর উপর আপতিত হলে প্রিজমের অপর পার্শ্বে রাখা একটি সাদা পর্দায় বিভিন্ন বর্ণ বিশিষ্ট সাতটি বর্ণের আলোর একটি পাট্টি দেখা যায়।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.1251,
+              0.72691,
+              0.87784,
+              0.90418
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বহুবর্ণী বা মিশ্র আলোর বিভিন্ন বলে বিভাজিত হওয়ার ঘটনাকে আলোর বিচ্ছুরণ (Dispersion) বলা হয়।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.34327,
+              0.88803,
+              0.48482
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আলোর বিচ্ছুরণ: বহুবর্ণী বা মিশ্র আলোর বিভিন্ন বর্ণে বিভাজিত হওয়ার ঘটনাকে আলোর বিচ্ছুরণ বলা হয়।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.1251,
+              0.72691,
+              0.87784,
+              0.90418
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিচ্ছুরক মাধ্যম: কোনো মাধ্যমে আলোর বেগ বিভিন্ন হলে তবেই ঐ মাধ্যমে মিশ্র আলোর বিচ্ছুরণ ঘটে এবং সেইজন্য ঐ মাধ্যমকে বিচ্ছুরক মাধ্যম বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.1251,
+              0.72691,
+              0.87784,
+              0.90418
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিচ্ছুরণ ক্ষমতা: বেগুনী ও লাল বর্ণের আলোকরশ্মির বিচ্যুতির অন্তরফল এবং মধ্য (অর্থাৎ হলুদ) রশ্মিবিচ্যুতির অনুপাতকে প্রতিসারক মাধৎ্যমের বিচ্ছুরণ ক্ষমতা বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.1251,
+              0.72691,
+              0.87784,
+              0.90418
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বহুবর্ণী বা মিশ্র আলোর বিভিন্ন বলে বিভাজিত হওয়ার ঘটনাকে আলোর বিচ্ছুরণ (Dispersion) বলা হয়।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.34327,
+              0.88803,
+              0.48482
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিচ্ছুরক মাধ্যম: কোনো মাধ্যমে আলোর বেগ বিভিন্ন হলে তবেই ঐ মাধ্যমে মিশ্র আলোর বিচ্ছুরণ ঘটে এবং সেইজন্য ঐ মাধ্যমকে বিচ্ছুরক মাধ্যম বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.1251,
+              0.72691,
+              0.87784,
+              0.90418
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিচ্ছুরণ ক্ষমতা: বেগুনী ও লাল বর্ণের আলোকরশ্মির বিচ্যুতির অন্তরফল এবং মধ্য (অর্থাৎ হলুদ) রশ্মিবিচ্যুতির অনুপাতকে প্রতিসারক মাধৎ্যমের বিচ্ছুরণ ক্ষমতা বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.1251,
+              0.72691,
+              0.87784,
+              0.90418
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কৌণিক বিচ্যুতি: প্রতিসরণের ফলে দুটি ভিন্ন বর্ণের আলোকরশ্মির যে বিচ্যুতি ঘটে তাদের অন্তরফলকে ঐ দুই বর্ণের সাপেক্ষে আপতিত আলোকরশ্মির কৌণিক বিচ্যুতি বলে।",
+            "pdf_page": 216,
+            "bbox_normalized": [
+              0.1251,
+              0.72691,
+              0.87784,
+              0.90418
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "n তরঙ্গদৈর্ঘ্যনির্ভর।"
+      ],
+      "memory_cue": "n তরঙ্গদৈর্ঘ্যনির্ভর।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.6",
+      "title": "গোলীয় পৃষ্ঠে আলোর প্রতিসরণ",
+      "printed_page": 206,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 217,
+      "heading_line": 13,
+      "heading_bbox": [
+        0.11765,
+        0.26952,
+        0.45588,
+        0.28982
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_6_6",
+      "pdf_page_end": 220,
+      "overview": "গোলীয় সীমানায় প্রতিসরণে প্রতিবিম্বের অবস্থান ও বক্রতার সম্পর্ক থাকে।",
+      "description_blocks": [
+        {
+          "text": "প্যারাক্সিয়াল রশ্মি ও সামঞ্জস্যপূর্ণ Cartesian sign convention দরকার। দুই পাশে মাধ্যমের সূচক আলাদা রাখা হয়।",
+          "pdf_page": 217,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "চিহ্নরীতি না মিশিয়ে ব্যবহার।",
+          "pdf_page": 217,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "গোলীয় পৃষ্ঠে আলোর প্রতিসরণ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 217
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_6_recall01",
+          "question": "পৃষ্ঠ সমতল হলে বক্রতার ব্যাসার্ধের বিপরীত মান কী?",
+          "answer": "শূন্য, সীমা হিসেবে।",
+          "source_pdf_page": 217,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0217.webp",
+      "source_pdf_pages": [
+        217,
+        219
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_6_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            217,
+            220
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0218_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0219_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0219_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0219_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0219_04",
+        "hsc_bou_physics_paper_2_bn_eq_p0220_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এ সব ক্ষেত্রে লক্ষ্যবস্তু থেকে আলো নিঃসৃত হয়ে প্রতিফলন বা প্রতিসরণের পর গঠিত বিম্ব লক্ষ্যবস্তুর দূরত্ব, বিম্বের দূরত্ব, তলের বক্রতার ব্যাসার্ধ, দর্পণ বা লেন্সের ফোকাস দূরত্ব প্রভৃতির মধ্যকার বিভিন্ন সম্পর্কে কয়েকটি সমীকরণের সাহায্যে প্রকাশ করা হয়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.38988,
+              0.88841,
+              0.62691
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই বইয়ে চি হ্ন নির্ণয়ের যে প্রথা ব্যবহার করা হয়েছে তাকে বাস্তব ধনাত্মক প্রথা বলা হয়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.38988,
+              0.88841,
+              0.62691
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাস্তব দূরত্ব বলতে আলোক রশ্মি প্রকৃতপক্ষে যে দূরত্ব অতিক্রম করে সেই দূরত্বকে বোঝায়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.38988,
+              0.88841,
+              0.62691
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অবাস্তব দূরত্ব বলতে আলোকে রশ্মি দূরত্ব প্রকৃতপক্ষে অতিক্রম করে না- অতিক্রম করেছে বলে মনে হয় সেই দূরত্বকে বোঝায়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.38988,
+              0.88841,
+              0.62691
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই প্রথা অনুসারে বাস্তব লক্ষ্যবস্তু, বাস্তব বিম্ব বা বাস্তব ফোকাস দূরত্বকে ধনাত্মক ধরা হয়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.38988,
+              0.88841,
+              0.62691
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই ক্ষেত্রে আলো হালকা মাধ্যম থেকে ঘন মাধ্যমে আপতিত হলো না ঘন মাধ্যম থেকে হালকা মাধ্যমে আপতিত হলো, উত্তল পৃষ্ঠে আপতিত হলো না অবতল পৃষ্ঠে আপতিত হলো, বিম্ব বাস্তব হলো না অবাস্তব হলো, সোজা হলো না উল্টা হলো তাতে কিছুই যায় আসে না।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.11765,
+              0.31388,
+              0.88802,
+              0.38995
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এ সব ক্ষেত্রে লক্ষ্যবস্তু থেকে আলো নিঃসৃত হয়ে প্রতিফলন বা প্রতিসরণের পর গঠিত বিম্ব লক্ষ্যবস্তুর দূরত্ব, বিম্বের দূরত্ব, তলের বক্রতার ব্যাসার্ধ, দর্পণ বা লেন্সের ফোকাস দূরত্ব প্রভৃতির মধ্যকার বিভিন্ন সম্পর্কে কয়েকটি সমীকরণের সাহায্যে প্রকাশ করা হয়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.38988,
+              0.88841,
+              0.62691
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই বইয়ে চি হ্ন নির্ণয়ের যে প্রথা ব্যবহার করা হয়েছে তাকে বাস্তব ধনাত্মক প্রথা বলা হয়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.38988,
+              0.88841,
+              0.62691
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাস্তব দূরত্ব বলতে আলোক রশ্মি প্রকৃতপক্ষে যে দূরত্ব অতিক্রম করে সেই দূরত্বকে বোঝায়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.38988,
+              0.88841,
+              0.62691
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অবাস্তব দূরত্ব বলতে আলোকে রশ্মি দূরত্ব প্রকৃতপক্ষে অতিক্রম করে না- অতিক্রম করেছে বলে মনে হয় সেই দূরত্বকে বোঝায়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.38988,
+              0.88841,
+              0.62691
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বাস্তব দূরত্ব বলতে আলোক রশ্মি প্রকৃতপক্ষে যে দূরত্ব অতিক্রম করে সেই দূরত্বকে বোঝায়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.38988,
+              0.88841,
+              0.62691
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অবাস্তব দূরত্ব বলতে আলোকে রশ্মি দূরত্ব প্রকৃতপক্ষে অতিক্রম করে না- অতিক্রম করেছে বলে মনে হয় সেই দূরত্বকে বোঝায়।",
+            "pdf_page": 217,
+            "bbox_normalized": [
+              0.11765,
+              0.38988,
+              0.88841,
+              0.62691
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই ক্ষেত্রে আলো হালকা মাধ্যম থেকে ঘন মাধ্যমে আপতিত হলো না ঘন মাধ্যম থেকে হালকা মাধ্যমে আপতিত হলো, উত্তল পৃষ্ঠে আপতিত হলো না অবতল পৃষ্ঠে আপতিত হলো, বিম্ব বাস্তব হলো না অবাস্তব হলো, সোজা হলো না উল্টা হলো তাতে কিছুই যায় আসে না।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.11765,
+              0.31388,
+              0.88802,
+              0.38995
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "চিহ্নরীতি না মিশিয়ে ব্যবহার।"
+      ],
+      "memory_cue": "চিহ্নরীতি না মিশিয়ে ব্যবহার।",
+      "formula_ids": [
+        "spherical_refraction"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.7",
+      "title": "লেন্স",
+      "printed_page": 209,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 220,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.11765,
+        0.09194,
+        0.25078,
+        0.11224
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_6_7",
+      "pdf_page_end": 225,
+      "overview": "লেন্সের দুই প্রতিসরক পৃষ্ঠ আলোকে সমবেত বা অপসারিত করে।",
+      "description_blocks": [
+        {
+          "text": "পুরুত্ব, বক্রতা ও আশপাশের মাধ্যম ফল নির্ধারণ করে। সাধারণ thin-lens মডেল যথাযথ সীমায় ব্যবহার করো।",
+          "pdf_page": 220,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "লেন্সের আকৃতি ও আপেক্ষিক সূচক দুটো দেখো।",
+          "pdf_page": 220,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "বিভিন্ন প্রকার লেন্সের ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 220
+        },
+        {
+          "text": "লেন্স সংক্রান্ত বিভিন্ন রাশি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 220
+        },
+        {
+          "text": "লেন্সে রশ্মিচিত্র আঁকার নিয়ম এবং বিম্ব সৃষ্টি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 220
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_7_recall01",
+          "question": "বাতাসে সাধারণ কাচের অবতল লেন্স কেমন?",
+          "answer": "অপসারী।",
+          "source_pdf_page": 220,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0220.webp",
+      "source_pdf_pages": [
+        220,
+        225
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_6_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            220,
+            221,
+            223,
+            224,
+            225
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0220_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রধান অক্ষ : যে সরল রেখা লেন্সের তলদ্বয়ের বক্রতা কেন্দ্রের মধ্য দিয়ে যায় তাকে লেন্সের প্রধান অক্ষ বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আলোক কেন্দ্র: লেন্সের যে বিন্দু দিয়ে আলোক রশ্মি গমন করলে আলোক রশ্মির বিচ্যুতি ঘটে না সেই বিন্দুকে আলোক কেন্দ্র বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রধান ফোকাস: প্রধান অক্ষের সমান্তরাল অলোক রশ্মি লেন্স দিয়ে প্রতিসরিত হবার পর প্রধান অক্ষের যে বিন্দুতে মিলিত হয় বা যে বিন্দু থেকে অপসৃত হচ্ছে বলে মনে হয় তাকে প্রধান ফোকাস বা দ্বিতীয় প্রধান ফোকাস বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফোকাস দূরত্ব: লেন্সের আলোক কেন্দ্র থেকে প্রধান ফোকাস পর্যন্ত দূরত্বকে ফোকাস দূরত্ব বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফোকাস তল: কেনো লেন্সের প্রধান ফোকাসের মধ্য দিয়ে প্রধান অক্ষের উপর লম্ব ভাবে যে তল কল্পনা করা হয় তাকে ফোকাস তল বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বক্রতা ব্যাসার্ধ: লেন্সের কোনো তল (বা উভয় তল) যে গোলকের অংশ বিশেষ ঐ গোলকের ব্যাসার্ধকে লেন্সের বা ঐ তলের বক্রতার ব্যাসার্ধ বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রধান অক্ষ : যে সরল রেখা লেন্সের তলদ্বয়ের বক্রতা কেন্দ্রের মধ্য দিয়ে যায় তাকে লেন্সের প্রধান অক্ষ বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আলোক কেন্দ্র: লেন্সের যে বিন্দু দিয়ে আলোক রশ্মি গমন করলে আলোক রশ্মির বিচ্যুতি ঘটে না সেই বিন্দুকে আলোক কেন্দ্র বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রধান ফোকাস: প্রধান অক্ষের সমান্তরাল অলোক রশ্মি লেন্স দিয়ে প্রতিসরিত হবার পর প্রধান অক্ষের যে বিন্দুতে মিলিত হয় বা যে বিন্দু থেকে অপসৃত হচ্ছে বলে মনে হয় তাকে প্রধান ফোকাস বা দ্বিতীয় প্রধান ফোকাস বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফোকাস দূরত্ব: লেন্সের আলোক কেন্দ্র থেকে প্রধান ফোকাস পর্যন্ত দূরত্বকে ফোকাস দূরত্ব বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "প্রধান অক্ষ : যে সরল রেখা লেন্সের তলদ্বয়ের বক্রতা কেন্দ্রের মধ্য দিয়ে যায় তাকে লেন্সের প্রধান অক্ষ বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আলোক কেন্দ্র: লেন্সের যে বিন্দু দিয়ে আলোক রশ্মি গমন করলে আলোক রশ্মির বিচ্যুতি ঘটে না সেই বিন্দুকে আলোক কেন্দ্র বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রধান ফোকাস: প্রধান অক্ষের সমান্তরাল অলোক রশ্মি লেন্স দিয়ে প্রতিসরিত হবার পর প্রধান অক্ষের যে বিন্দুতে মিলিত হয় বা যে বিন্দু থেকে অপসৃত হচ্ছে বলে মনে হয় তাকে প্রধান ফোকাস বা দ্বিতীয় প্রধান ফোকাস বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফোকাস দূরত্ব: লেন্সের আলোক কেন্দ্র থেকে প্রধান ফোকাস পর্যন্ত দূরত্বকে ফোকাস দূরত্ব বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফোকাস তল: কেনো লেন্সের প্রধান ফোকাসের মধ্য দিয়ে প্রধান অক্ষের উপর লম্ব ভাবে যে তল কল্পনা করা হয় তাকে ফোকাস তল বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বক্রতা ব্যাসার্ধ: লেন্সের কোনো তল (বা উভয় তল) যে গোলকের অংশ বিশেষ ঐ গোলকের ব্যাসার্ধকে লেন্সের বা ঐ তলের বক্রতার ব্যাসার্ধ বলে।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.1251,
+              0.15964,
+              0.87784,
+              0.406
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "লেন্সের আকৃতি ও আপেক্ষিক সূচক দুটো দেখো।"
+      ],
+      "memory_cue": "লেন্সের আকৃতি ও আপেক্ষিক সূচক দুটো দেখো।",
+      "formula_ids": [
+        "lens_power"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.8",
+      "title": "লেন্স তৈরির সমীকরণ",
+      "printed_page": 214,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 225,
+      "heading_line": 27,
+      "heading_bbox": [
+        0.11765,
+        0.62467,
+        0.38431,
+        0.64497
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_6_8",
+      "pdf_page_end": 228,
+      "overview": "lensmaker সমীকরণ বক্রতার ব্যাসার্ধ ও আপেক্ষিক সূচককে ফোকাসের সঙ্গে যুক্ত করে।",
+      "description_blocks": [
+        {
+          "text": "পাতলা লেন্স ও প্যারাক্সিয়াল সীমার সূত্র ব্যবহার করো। প্রথম ও দ্বিতীয় পৃষ্ঠের R-এর চিহ্ন নির্বাচিত নিয়মে নির্ধারিত।",
+          "pdf_page": 225,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দুই R-কে একই অচিহ্নিত দৈর্ঘ্য ধরে বসিয়ো না।",
+          "pdf_page": 225,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "লেন্স প্রস্তুতকারকের গাণিতিক সমীকরণ প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 225
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_8_recall01",
+          "question": "মাধ্যমের সূচক বদলালে একই লেন্সের f বদলায়?",
+          "answer": "হ্যাঁ।",
+          "source_pdf_page": 225,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0225.webp",
+      "source_pdf_pages": [
+        225,
+        226,
+        227
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_6_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            225,
+            226
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0226_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0227_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0228_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0228_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো প্রতিসারক মাধ্যম দুটি গোলীয় পৃষ্ঠ দ্বারা সীমাবদ্ধ হলে লেন্স গঠিত হয়।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.11765,
+              0.78297,
+              0.88804,
+              0.89995
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং লেন্সের মধ্য দিয়ে আলোক রশ্মি গমনের সময় দুবার প্রতিসরিত হয়।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.11765,
+              0.78297,
+              0.88804,
+              0.89995
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "P বস্তু থেকে নিঃসৃত একটি আলোক রশ্মি প্রধান অক্ষ PO বরাবর M বিন্দুতে আপতিত হয়ে সোজাসুজি প্রতিসরিত হয়।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.11765,
+              0.78297,
+              0.88804,
+              0.89995
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রশ্মি দুটি দ্বিতীয় পৃষ্ঠে প্রতিসরণের পর N বিন্দুতে প্রকৃতপক্ষে মিলিত হয়।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.16964
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং Q হচ্ছে P বিন্দুর চূড়ান্ত বাস্তব বিম্ব [চিত্র ৬.৩৫]।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.16964
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লেন্স তৈরির কাজে এই সমীকরণ ব্যবহার করা হয় বলে একে লেন্স তৈরির সমীকরণ বা প্রস্তুতকারকের সমীকরণও বলা হয়।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.27691,
+              0.88797,
+              0.33665
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো প্রতিসারক মাধ্যম দুটি গোলীয় পৃষ্ঠ দ্বারা সীমাবদ্ধ হলে লেন্স গঠিত হয়।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.11765,
+              0.78297,
+              0.88804,
+              0.89995
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং লেন্সের মধ্য দিয়ে আলোক রশ্মি গমনের সময় দুবার প্রতিসরিত হয়।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.11765,
+              0.78297,
+              0.88804,
+              0.89995
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "P বস্তু থেকে নিঃসৃত একটি আলোক রশ্মি প্রধান অক্ষ PO বরাবর M বিন্দুতে আপতিত হয়ে সোজাসুজি প্রতিসরিত হয়।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.11765,
+              0.78297,
+              0.88804,
+              0.89995
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রশ্মি দুটি দ্বিতীয় পৃষ্ঠে প্রতিসরণের পর N বিন্দুতে প্রকৃতপক্ষে মিলিত হয়।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.16964
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সুতরাং Q হচ্ছে P বিন্দুর চূড়ান্ত বাস্তব বিম্ব [চিত্র ৬.৩৫]।",
+            "pdf_page": 226,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.16964
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লেন্স তৈরির কাজে এই সমীকরণ ব্যবহার করা হয় বলে একে লেন্স তৈরির সমীকরণ বা প্রস্তুতকারকের সমীকরণও বলা হয়।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.27691,
+              0.88797,
+              0.33665
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "দুই R-কে একই অচিহ্নিত দৈর্ঘ্য ধরে বসিয়ো না।"
+      ],
+      "memory_cue": "দুই R-কে একই অচিহ্নিত দৈর্ঘ্য ধরে বসিয়ো না।",
+      "formula_ids": [
+        "lensmaker"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.9",
+      "title": "লেন্সের সাধারণ সমীকরণ : বিবর্ধন",
+      "printed_page": 217,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 228,
+      "heading_line": 164,
+      "heading_bbox": [
+        0.11765,
+        0.71588,
+        0.4847,
+        0.73618
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_6_9",
+      "pdf_page_end": 233,
+      "overview": "লেন্সের সমীকরণ বস্তু, প্রতিবিম্ব ও ফোকাসকে যুক্ত করে।",
+      "description_blocks": [
+        {
+          "text": "Cartesian রীতিতে ১/f=১/v−১/u এবং m=v/u। অন্য রীতির অচিহ্নিত দূরত্বের সূত্রের সঙ্গে মিশিয়ো না।",
+          "pdf_page": 228,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রথমে চিহ্নরীতি লেখো।",
+          "pdf_page": 228,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_9_recall01",
+          "question": "অবাস্তব প্রতিবিম্ব কি পর্দায় সরাসরি ধরা যায়?",
+          "answer": "না।",
+          "source_pdf_page": 228,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0228.webp",
+      "source_pdf_pages": [
+        228,
+        229,
+        231,
+        232,
+        233
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_6_9_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            229,
+            230,
+            233
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0228_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0228_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0229_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0230_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0230_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0231_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0232_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0233_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0233_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0233_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0233_04"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "লেন্সের ক্ষেত্রে বিবর্ধনের রাশিমালা প্রতিপাদন করতে পাবেন।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.14706,
+              0.86448,
+              0.56569,
+              0.88085
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবং এদের সমন্বয়ে যে সমীকরণ পাওয়া যায় তাকে লেন্সের সাধারণ সমীকরণ বলে।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88802,
+              0.28608
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিহ্নের নিয়ম অনুসারে, প্রতিবিম্ব উল্টা অর্থাৎ অবশীর্ষ হলে বিবর্ধন ঋণাত্মক হয় এবং সোজা অর্থাৎ সমশীর্ষ হলে বিবর্ধন ধনাত্মক হয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.11765,
+              0.79418,
+              0.88796,
+              0.82994
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৬.৫০), (৬.৫১) এবং (৬.৫৬) নং সমীকরণ থেকে এটাই প্রমাণিত হয় যে, প্রতিাবম্ব বাস্তব হোক বা অবান্তব হোক, লেন্স উত্তল হোক বা অবতল হোক সকল ক্ষেত্রেই লেন্সের জন্য একটাই সাধারণ সমীকরণ।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.11765,
+              0.45236,
+              0.88807,
+              0.52661
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ৬.১২: cm 15 ফোকাস দূরত্বের একটি লেন্স থেকে cm 45 দূরে cm 2 দৈর্ঘ্যের একটি বস্তু রাখা হলো।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.11765,
+              0.15024,
+              0.88801,
+              0.20691
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি সম দ্বি-উত্তল লেন্সের বক্রতার ব্যাসার্ধ R এবং মাধ্যমের প্রতিসরণাঙ্ক 5.1 ।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.11765,
+              0.46448,
+              0.82804,
+              0.54025
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "লেন্সের ক্ষেত্রে বিবর্ধনের রাশিমালা প্রতিপাদন করতে পাবেন।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.14706,
+              0.86448,
+              0.56569,
+              0.88085
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবং এদের সমন্বয়ে যে সমীকরণ পাওয়া যায় তাকে লেন্সের সাধারণ সমীকরণ বলে।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88802,
+              0.28608
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিহ্নের নিয়ম অনুসারে, প্রতিবিম্ব উল্টা অর্থাৎ অবশীর্ষ হলে বিবর্ধন ঋণাত্মক হয় এবং সোজা অর্থাৎ সমশীর্ষ হলে বিবর্ধন ধনাত্মক হয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.11765,
+              0.79418,
+              0.88796,
+              0.82994
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৬.৫০), (৬.৫১) এবং (৬.৫৬) নং সমীকরণ থেকে এটাই প্রমাণিত হয় যে, প্রতিাবম্ব বাস্তব হোক বা অবান্তব হোক, লেন্স উত্তল হোক বা অবতল হোক সকল ক্ষেত্রেই লেন্সের জন্য একটাই সাধারণ সমীকরণ।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.11765,
+              0.45236,
+              0.88807,
+              0.52661
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এবং এদের সমন্বয়ে যে সমীকরণ পাওয়া যায় তাকে লেন্সের সাধারণ সমীকরণ বলে।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88802,
+              0.28608
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ৬.১২: cm 15 ফোকাস দূরত্বের একটি লেন্স থেকে cm 45 দূরে cm 2 দৈর্ঘ্যের একটি বস্তু রাখা হলো।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.11765,
+              0.15024,
+              0.88801,
+              0.20691
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "চিহ্নের নিয়ম অনুসারে, প্রতিবিম্ব উল্টা অর্থাৎ অবশীর্ষ হলে বিবর্ধন ঋণাত্মক হয় এবং সোজা অর্থাৎ সমশীর্ষ হলে বিবর্ধন ধনাত্মক হয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.11765,
+              0.79418,
+              0.88796,
+              0.82994
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "প্রথমে চিহ্নরীতি লেখো।"
+      ],
+      "memory_cue": "প্রথমে চিহ্নরীতি লেখো।",
+      "formula_ids": [
+        "thin_lens"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.10",
+      "title": "লেন্সের ক্ষমতা : লেন্সের সন্নিবেশ",
+      "printed_page": 222,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 233,
+      "heading_line": 81,
+      "heading_bbox": [
+        0.11765,
+        0.56679,
+        0.48509,
+        0.58709
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_6_10",
+      "pdf_page_end": 236,
+      "overview": "লেন্সের ক্ষমতা ১/f এবং সংলগ্ন পাতলা লেন্সে ক্ষমতা যোগ হয়।",
+      "description_blocks": [
+        {
+          "text": "f মিটারে নিলে D একক পাওয়া যায়। লেন্সদ্বয়ের দূরত্ব উল্লেখযোগ্য হলে সরল যোগ যথেষ্ট নয়।",
+          "pdf_page": 233,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ক্ষমতার যোগে contact/নিকট সংযোগের শর্ত।",
+          "pdf_page": 233,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "লেন্সের ক্ষমতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 233
+        },
+        {
+          "text": "লেন্সের সন্নিবেশ ও তুল্য লেন্সের ফোকাস দূরত্ব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 233
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_10_recall01",
+          "question": "+২ D ও −১ D সংলগ্ন লেন্সের তুল্য ক্ষমতা কত?",
+          "answer": "+১ D।",
+          "source_pdf_page": 233,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0233.webp",
+      "source_pdf_pages": [
+        233,
+        234,
+        236
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_6_10_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            233,
+            234
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0233_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0233_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0233_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0233_04",
+        "hsc_bou_physics_paper_2_bn_eq_p0234_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0234_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0234_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0235_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0236_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0236_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "লেন্সের অভিসারিতা ও অপসারিতা সামর্থকে লেন্সের ক্ষমতা বলে।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.11765,
+              0.77964,
+              0.78904,
+              0.87481
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ যে লেন্স আলোক রশ্মি যত বিচ্যুতি করতে পারে সে লেন্সের ক্ষমতা যত বেশী।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.11765,
+              0.77964,
+              0.78904,
+              0.87481
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে লেন্সের ফোকাস দূরত্ব 1 মিটার (1m), সেই লেন্সের ক্ষমতাকে 1 ডায়াপটার (1D) ধরা হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.18206,
+              0.8002,
+              0.21752
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লেন্সের ক্ষমতার একক ডায়পটার (Diopter) একে সংক্ষেপে D দিয়ে প্রকাশ করা হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.30509,
+              0.88605,
+              0.32335
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমন্বয় অবস্থায় লেন্স কোনো বস্তুর যে প্রতিবিম্ব গঠন করে, বস্তু থেকে একই দূরে সমন্বয় লেন্সের পরিবর্তে একটি লেন্স দিয়ে যদি ঐ প্রতিবিম্ব গঠন করা যায় সেই লেন্সকে ঐ সমন্বয় লেন্সের সমতূল্য বা তূল্য লেন্স বলে।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.45897,
+              0.88805,
+              0.73055
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লেন্সের ক্ষমতা: লেন্সের ক্ষমতা তার ফোকাস দূরত্বের বিপরীত সংখ্যামানের সমান।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.1251,
+              0.37328,
+              0.74432,
+              0.40997
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "লেন্সের অভিসারিতা ও অপসারিতা সামর্থকে লেন্সের ক্ষমতা বলে।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.11765,
+              0.77964,
+              0.78904,
+              0.87481
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ যে লেন্স আলোক রশ্মি যত বিচ্যুতি করতে পারে সে লেন্সের ক্ষমতা যত বেশী।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.11765,
+              0.77964,
+              0.78904,
+              0.87481
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে লেন্সের ফোকাস দূরত্ব 1 মিটার (1m), সেই লেন্সের ক্ষমতাকে 1 ডায়াপটার (1D) ধরা হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.18206,
+              0.8002,
+              0.21752
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লেন্সের ক্ষমতার একক ডায়পটার (Diopter) একে সংক্ষেপে D দিয়ে প্রকাশ করা হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.30509,
+              0.88605,
+              0.32335
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "লেন্সের অভিসারিতা ও অপসারিতা সামর্থকে লেন্সের ক্ষমতা বলে।",
+            "pdf_page": 233,
+            "bbox_normalized": [
+              0.11765,
+              0.77964,
+              0.78904,
+              0.87481
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমন্বয় অবস্থায় লেন্স কোনো বস্তুর যে প্রতিবিম্ব গঠন করে, বস্তু থেকে একই দূরে সমন্বয় লেন্সের পরিবর্তে একটি লেন্স দিয়ে যদি ঐ প্রতিবিম্ব গঠন করা যায় সেই লেন্সকে ঐ সমন্বয় লেন্সের সমতূল্য বা তূল্য লেন্স বলে।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.45897,
+              0.88805,
+              0.73055
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ক্ষমতার যোগে contact/নিকট সংযোগের শর্ত।"
+      ],
+      "memory_cue": "ক্ষমতার যোগে contact/নিকট সংযোগের শর্ত।",
+      "formula_ids": [
+        "lens_power"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.11",
+      "title": "অণুবীক্ষণ যন্ত্র : সরল ও যৌগিক অণুবীক্ষণ যন্ত্র",
+      "printed_page": 225,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 236,
+      "heading_line": 110,
+      "heading_bbox": [
+        0.11765,
+        0.72982,
+        0.59137,
+        0.75012
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_6_11",
+      "pdf_page_end": 241,
+      "overview": "অণুবীক্ষণ যন্ত্র ছোট বস্তুর বড় কৌণিক দৃশ্য দেয়।",
+      "description_blocks": [
+        {
+          "text": "যৌগিক যন্ত্রে objective প্রথম বাস্তব বড় প্রতিবিম্ব তৈরি করে, eyepiece তা আরও বড় করে দেখায়। final image কোথায় রাখা হয়েছে তার ওপর magnification সূত্র বদলায়।",
+          "pdf_page": 236,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "objective ও eyepiece-এর কাজ আলাদা।",
+          "pdf_page": 236,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "একটি সরল অণুবীক্ষণ যন্ত্রের গঠন ও কার্যপ্রণালী ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 236
+        },
+        {
+          "text": "একটি যৌগিক অণুবীক্ষণ যন্ত্রের গঠন ও কার্যপ্রণালী ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 236
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_11_recall01",
+          "question": "যৌগিক microscope-এর objective সাধারণত কেমন f-এর?",
+          "answer": "ছোট focal length-এর।",
+          "source_pdf_page": 236,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0236.webp",
+      "source_pdf_pages": [
+        236,
+        237,
+        238,
+        239,
+        240
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_6_11_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            237,
+            238
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0236_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0236_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0237_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0237_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0238_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0239_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0240_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0241_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0241_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0241_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মূলত: অতি ক্ষুদ্র বস্তুকে বড় করে দেখার জন্য অণুবীক্ষণ যন্ত্র ব্যবহার করা হয়।",
+            "pdf_page": 237,
+            "bbox_normalized": [
+              0.11765,
+              0.45236,
+              0.88796,
+              0.58331
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বস্তুর আলোক যন্ত্র দিয়ে গঠিত প্রতিবিম্বের বীক্ষণ কোণ এবং বস্তুটি সরাসরি দেখলে এর যে বীক্ষণ কোণ উৎপন্ন করে তা অপেক্ষা অনেক বড় হয়।",
+            "pdf_page": 237,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88809,
+              0.43812
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই অতিক্ষুদ্র বস্তুকে খুঁটিনাটিসহ দেখতে হলে উপযুক্ত আলোক যন্ত্র যেমন বিবর্ধক কাচ বা অণুবীক্ষণ যন্ত্র ব্যবহার করা প্রয়োজন।",
+            "pdf_page": 237,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88809,
+              0.43812
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আরো বেশী বিবর্ধনের জন্য যৌগিক অণুবীক্ষণ যন্ত্র ব্যবহার করা হয়।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.11765,
+              0.50133,
+              0.88805,
+              0.6415
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং যৌগিক অণুবীক্ষণ যন্ত্রে বিবর্ধন দুই ধাপে সংঘটিত হয়।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.11765,
+              0.15964,
+              0.87897,
+              0.17845
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা জানি, অণুবীক্ষণ যন্ত্রের সর্বশেষ প্রতিবিম্ব স্পষ্ট দর্শণের ন্যূনতম দূরত্বে গঠিত করা হয়।",
+            "pdf_page": 240,
+            "bbox_normalized": [
+              0.11765,
+              0.56358,
+              0.88802,
+              0.59968
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মূলত: অতি ক্ষুদ্র বস্তুকে বড় করে দেখার জন্য অণুবীক্ষণ যন্ত্র ব্যবহার করা হয়।",
+            "pdf_page": 237,
+            "bbox_normalized": [
+              0.11765,
+              0.45236,
+              0.88796,
+              0.58331
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বস্তুর আলোক যন্ত্র দিয়ে গঠিত প্রতিবিম্বের বীক্ষণ কোণ এবং বস্তুটি সরাসরি দেখলে এর যে বীক্ষণ কোণ উৎপন্ন করে তা অপেক্ষা অনেক বড় হয়।",
+            "pdf_page": 237,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88809,
+              0.43812
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই অতিক্ষুদ্র বস্তুকে খুঁটিনাটিসহ দেখতে হলে উপযুক্ত আলোক যন্ত্র যেমন বিবর্ধক কাচ বা অণুবীক্ষণ যন্ত্র ব্যবহার করা প্রয়োজন।",
+            "pdf_page": 237,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88809,
+              0.43812
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আরো বেশী বিবর্ধনের জন্য যৌগিক অণুবীক্ষণ যন্ত্র ব্যবহার করা হয়।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.11765,
+              0.50133,
+              0.88805,
+              0.6415
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "objective ও eyepiece-এর কাজ আলাদা।"
+      ],
+      "memory_cue": "objective ও eyepiece-এর কাজ আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.12",
+      "title": "দূরবীক্ষণ যন্ত্র : প্রতিসারক ও প্রতিফলক দূরবীক্ষণ যন্ত্র",
+      "printed_page": 230,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 241,
+      "heading_line": 77,
+      "heading_bbox": [
+        0.11765,
+        0.54861,
+        0.65843,
+        0.56891
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_6_12",
+      "pdf_page_end": 246,
+      "overview": "দূরবীক্ষণ দূরের বস্তুর কৌণিক দৃশ্য বড় করে।",
+      "description_blocks": [
+        {
+          "text": "দূরের প্রায় সমান্তরাল আলো objective সংগ্রহ করে এবং eyepiece দৃশ্য বড় করে। প্রতিফলক দূরবীক্ষণে প্রধান সংগ্রাহক দর্পণ।",
+          "pdf_page": 241,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আলোকসংগ্রহ ও কৌণিক বিবর্ধন ভিন্ন।",
+          "pdf_page": 241,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "একটি প্রতিসারক নভো দূরবীক্ষণ যন্ত্রের গঠন ও কার্যপ্রণালী ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 241
+        },
+        {
+          "text": "একটি প্রতিফলক নভো দূরবীক্ষণ যন্ত্রের গঠন ও কার্যপ্রণালী ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 241
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_12_recall01",
+          "question": "reflecting telescope-এর প্রধান সুবিধার একটি কী?",
+          "answer": "প্রধান দর্পণে refractive chromatic aberration থাকে না।",
+          "source_pdf_page": 241,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0241.webp",
+      "source_pdf_pages": [
+        241,
+        242,
+        244
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_6_12_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            242,
+            243,
+            244,
+            245,
+            246
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0241_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0241_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0241_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0242_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0243_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0244_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0245_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0245_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0246_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0246_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0246_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো দূরবর্তী বস্তুকে বড় এবং স্পষ্ট দেখবার জন্য দূরবীক্ষণ যন্ত্র ব্যবহার করা হয়।",
+            "pdf_page": 241,
+            "bbox_normalized": [
+              0.11765,
+              0.70782,
+              0.8884,
+              0.82085
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রকৃত পক্ষে বহু দূরের বস্তুকে দেখার জন্য দূরবীক্ষণ যন্ত্র ব্যবহার করা হয়।",
+            "pdf_page": 241,
+            "bbox_normalized": [
+              0.11765,
+              0.70782,
+              0.8884,
+              0.82085
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিসারক দূরবীক্ষণ যন্ত্রে অভিলক্ষ্যে একটিমাত্র লেন্স বা একাধিক লেন্সের সমন্বয়ে গঠিত হয়।",
+            "pdf_page": 242,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.90567,
+              0.89388
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অপর দিকে প্রতিফলক দূরবীক্ষণ যন্ত্রে অভিলক্ষ্য হিসাবে একটি বৃহৎ অবতল দর্পণ বা অধিবৃত্তীয় দর্পণ ব্যবহার করা হয়।",
+            "pdf_page": 242,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.90567,
+              0.89388
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই দূরবীক্ষণ যন্ত্রকে মহাকাশ গবেষণার ক্ষেত্রে ব্যবহার করা হয়।",
+            "pdf_page": 242,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.90567,
+              0.89388
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এটিই হলো গ্রেগরীয় প্রতিফলক অভিলক্ষ্য ধারণ প্রয়োগ করে প্রথম ব্যবহারযোগ্য প্রতিফলক দূরবীক্ষণ যন্ত্র।",
+            "pdf_page": 244,
+            "bbox_normalized": [
+              0.11765,
+              0.4657,
+              0.88803,
+              0.8563
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো দূরবর্তী বস্তুকে বড় এবং স্পষ্ট দেখবার জন্য দূরবীক্ষণ যন্ত্র ব্যবহার করা হয়।",
+            "pdf_page": 241,
+            "bbox_normalized": [
+              0.11765,
+              0.70782,
+              0.8884,
+              0.82085
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রকৃত পক্ষে বহু দূরের বস্তুকে দেখার জন্য দূরবীক্ষণ যন্ত্র ব্যবহার করা হয়।",
+            "pdf_page": 241,
+            "bbox_normalized": [
+              0.11765,
+              0.70782,
+              0.8884,
+              0.82085
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিসারক দূরবীক্ষণ যন্ত্রে অভিলক্ষ্যে একটিমাত্র লেন্স বা একাধিক লেন্সের সমন্বয়ে গঠিত হয়।",
+            "pdf_page": 242,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.90567,
+              0.89388
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অপর দিকে প্রতিফলক দূরবীক্ষণ যন্ত্রে অভিলক্ষ্য হিসাবে একটি বৃহৎ অবতল দর্পণ বা অধিবৃত্তীয় দর্পণ ব্যবহার করা হয়।",
+            "pdf_page": 242,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.90567,
+              0.89388
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এটিই হলো গ্রেগরীয় প্রতিফলক অভিলক্ষ্য ধারণ প্রয়োগ করে প্রথম ব্যবহারযোগ্য প্রতিফলক দূরবীক্ষণ যন্ত্র।",
+            "pdf_page": 244,
+            "bbox_normalized": [
+              0.11765,
+              0.4657,
+              0.88803,
+              0.8563
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আলোকসংগ্রহ ও কৌণিক বিবর্ধন ভিন্ন।"
+      ],
+      "memory_cue": "আলোকসংগ্রহ ও কৌণিক বিবর্ধন ভিন্ন।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.13",
+      "title": "ব্যবহারিক-৫ : দর্পণ ও উত্তল লেন্স ব্যবহার করে তরলের প্রতিসরণাঙ্ক নির্ণয়",
+      "printed_page": 235,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 246,
+      "heading_line": 106,
+      "heading_bbox": [
+        0.11765,
+        0.64242,
+        0.83078,
+        0.66515
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_6_13",
+      "pdf_page_end": 248,
+      "overview": "উত্তল লেন্স ও সমতল দর্পণের auto-collimation দিয়ে তরলের optical effect মাপা যায়।",
+      "description_blocks": [
+        {
+          "text": "খালি ও তরলসহ ব্যবস্থার সাম্য ফোকাস পাঠ তুলনা করা হয়। সঠিক বিন্যাসের lens equation ব্যবহার করো; তরল যোগে গঠন বদলায়।",
+          "pdf_page": 246,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সুস্পষ্ট no-parallax অবস্থান খুঁজো।",
+          "pdf_page": 246,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_13_recall01",
+          "question": "parallax না থাকা মানে কী?",
+          "answer": "চোখ সরালে তুলনীয় চিত্র ও সূচকের আপেক্ষিক সরে যাওয়া দেখা না যাওয়া।",
+          "source_pdf_page": 246,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0246.webp",
+      "source_pdf_pages": [
+        246,
+        247
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_6_13_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            246,
+            247,
+            248
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0246_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0246_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0246_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0247_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0247_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0248_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0248_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পাঠ-৬.১৩ : ব্যবহারিক-৫ : দর্পণ ও উত্তল লেন্স ব্যবহার করে তরলের প্রতিসরণাঙ্ক নির্ণয়।",
+            "pdf_page": 246,
+            "bbox_normalized": [
+              0.11765,
+              0.64242,
+              0.83078,
+              0.66515
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ব্যবহারিক: পরীক্ষণের নাম: দর্পণ ও উত্তল লেন্স ব্যবহার করে তরলের প্রতিসরণাঙ্ক নির্ণয়।",
+            "pdf_page": 246,
+            "bbox_normalized": [
+              0.11765,
+              0.68594,
+              0.61431,
+              0.72297
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তত্ত্ব: ধরি পরীক্ষায় ব্যবহৃত উত্তল লেন্সের ফোকাস দূরত্ব f1 এবং যে পৃষ্ঠ দর্পণের উপর রাখা হয়েছে সে পৃষ্ঠের বক্রতার ব্যাসার্ধ r।",
+            "pdf_page": 246,
+            "bbox_normalized": [
+              0.20118,
+              0.76752,
+              0.5492,
+              0.8227
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবার স্ট্যান্ডের পাটাতলে সমতল দর্পণ রেখে তার উপর উত্তল লেন্স রাখা হয়।",
+            "pdf_page": 247,
+            "bbox_normalized": [
+              0.11765,
+              0.33964,
+              0.88804,
+              0.39145
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যন্ত্রপাতি: চলমান সূচকসহ একটি স্ট্যান্ড, একটি সমতল দর্পণ, একটি উত্তল লেন্স, একটি স্ফেরোমিটার, একটি মিটার স্কেল এবং পরীক্ষণীয় তরল।",
+            "pdf_page": 247,
+            "bbox_normalized": [
+              0.11765,
+              0.17206,
+              0.88804,
+              0.30297
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং সূচক কাঁটা বেশী নড়লে তাকে ধীরে ধীরে নীচে নামাতে হয়।",
+            "pdf_page": 247,
+            "bbox_normalized": [
+              0.11765,
+              0.4457,
+              0.88804,
+              0.49752
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পাঠ-৬.১৩ : ব্যবহারিক-৫ : দর্পণ ও উত্তল লেন্স ব্যবহার করে তরলের প্রতিসরণাঙ্ক নির্ণয়।",
+            "pdf_page": 246,
+            "bbox_normalized": [
+              0.11765,
+              0.64242,
+              0.83078,
+              0.66515
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ব্যবহারিক: পরীক্ষণের নাম: দর্পণ ও উত্তল লেন্স ব্যবহার করে তরলের প্রতিসরণাঙ্ক নির্ণয়।",
+            "pdf_page": 246,
+            "bbox_normalized": [
+              0.11765,
+              0.68594,
+              0.61431,
+              0.72297
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তত্ত্ব: ধরি পরীক্ষায় ব্যবহৃত উত্তল লেন্সের ফোকাস দূরত্ব f1 এবং যে পৃষ্ঠ দর্পণের উপর রাখা হয়েছে সে পৃষ্ঠের বক্রতার ব্যাসার্ধ r।",
+            "pdf_page": 246,
+            "bbox_normalized": [
+              0.20118,
+              0.76752,
+              0.5492,
+              0.8227
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবার স্ট্যান্ডের পাটাতলে সমতল দর্পণ রেখে তার উপর উত্তল লেন্স রাখা হয়।",
+            "pdf_page": 247,
+            "bbox_normalized": [
+              0.11765,
+              0.33964,
+              0.88804,
+              0.39145
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সুস্পষ্ট no-parallax অবস্থান খুঁজো।"
+      ],
+      "memory_cue": "সুস্পষ্ট no-parallax অবস্থান খুঁজো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "6.14",
+      "title": "ব্যবহারিক-২ : লেন্সের ফোকাস দূরত্ব ও ক্ষমতা নির্ণয়",
+      "printed_page": 237,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 248,
+      "heading_line": 75,
+      "heading_bbox": [
+        0.11765,
+        0.62618,
+        0.65137,
+        0.64648
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_6_14",
+      "pdf_page_end": 256,
+      "overview": "ফোকাস দূরত্ব মাপলে লেন্সের ক্ষমতা নির্ণয় করা যায়।",
+      "description_blocks": [
+        {
+          "text": "বাস্তব প্রতিবিম্বে u,v পাঠ নিয়ে উপযুক্ত সূত্রে f বের করো এবং কয়েকটি পাঠ মেলাও। f-কে মিটারে রূপান্তর ছাড়া D পাওয়া যাবে না।",
+          "pdf_page": 248,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মাপের একক রূপান্তর করো।",
+          "pdf_page": 248,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_14_recall01",
+          "question": "২০ cm f-এর অভিসারী লেন্সের ক্ষমতা কত?",
+          "answer": "+৫ D।",
+          "source_pdf_page": 248,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0248.webp",
+      "source_pdf_pages": [
+        248,
+        249,
+        254
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_6_14_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            248,
+            249
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0248_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0248_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0249_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0250_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0250_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0253_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0254_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0254_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0255_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পাঠ-৬.১৪ : ব্যবহারিক-২ : লেন্সের ফোকাস দূরত্ব ও ক্ষমতা নির্ণয়।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.11765,
+              0.62618,
+              0.65137,
+              0.64648
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তত্ত্ব: লেন্সের আলোক কেন্দ্র থেকে প্রধান ফোকাস পর্যন্ত দূরত্বকে ফোকাস দূরত্ব বলে।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.20118,
+              0.70024,
+              0.88842,
+              0.736
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উত্তল লেন্সের ফোকাস দূরত্বের বাইরে বস্তু স্থাপন করলে সর্বদা বাস্তব প্রতিবিম্ব পাওয়া যায়।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.20118,
+              0.70024,
+              0.88842,
+              0.736
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং পিনের মাথা বেশী নড়লে তাকে ধীরে ধীরে লেন্সের দিকে নিতে হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.27994,
+              0.88804,
+              0.85539
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই অবস্থায় বস্তুর অবস্থান, লেন্সের অবস্থান এবং প্রতিবিম্বের অবস্থান ছকে লিপিবদ্ধ করতে হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.27994,
+              0.88804,
+              0.85539
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লেন্সের ক্ষমতা ও ফোকাস দূরত্বের মধ্যে সম্পর্ক স্থাপন করুন।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11765,
+              0.26055,
+              0.85667,
+              0.54695
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পাঠ-৬.১৪ : ব্যবহারিক-২ : লেন্সের ফোকাস দূরত্ব ও ক্ষমতা নির্ণয়।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.11765,
+              0.62618,
+              0.65137,
+              0.64648
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তত্ত্ব: লেন্সের আলোক কেন্দ্র থেকে প্রধান ফোকাস পর্যন্ত দূরত্বকে ফোকাস দূরত্ব বলে।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.20118,
+              0.70024,
+              0.88842,
+              0.736
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উত্তল লেন্সের ফোকাস দূরত্বের বাইরে বস্তু স্থাপন করলে সর্বদা বাস্তব প্রতিবিম্ব পাওয়া যায়।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.20118,
+              0.70024,
+              0.88842,
+              0.736
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং পিনের মাথা বেশী নড়লে তাকে ধীরে ধীরে লেন্সের দিকে নিতে হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.27994,
+              0.88804,
+              0.85539
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তত্ত্ব: লেন্সের আলোক কেন্দ্র থেকে প্রধান ফোকাস পর্যন্ত দূরত্বকে ফোকাস দূরত্ব বলে।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.20118,
+              0.70024,
+              0.88842,
+              0.736
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মাপের একক রূপান্তর করো।"
+      ],
+      "memory_cue": "মাপের একক রূপান্তর করো।",
+      "formula_ids": [
+        "lens_power",
+        "thin_lens"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

@@ -1,0 +1,2850 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_1_bn_ch03",
+  "number": "3",
+  "title": "বলবিদ্যা",
+  "pdf_page_start": 84,
+  "pdf_page_end": 127,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Dynamics (Mechanics)",
+  "summary_bn": "নিউটনের গতিসূত্র, বলের ঘাত, রৈখিক ও কৌণিক ভরবেগের সংরক্ষণ, সংঘর্ষ, জড়তার ভ্রামক, টর্ক ও কেন্দ্রমুখী বলের মূল সূত্রসমূহ।",
+  "summary_en": "Newton's laws of motion, impulse, conservation of linear and angular momentum, collisions, moment of inertia, torque, and centripetal force.",
+  "laws": [
+    {
+      "id": "ch03_law_01",
+      "name_en": "Newton's Three Laws of Motion",
+      "name_bn": "নিউটনের গতির তিনটি সূত্র",
+      "statement_en": "1st: Law of inertia. 2nd: F = dp/dt = ma. 3rd: Every action has an equal and opposite reaction.",
+      "statement_bn": "১ম: জড়তার সূত্র। ২য়: বল ভরবেগের পরিবর্তনের হারের সমানুপাতিক (F = ma)। ৩য়: প্রত্যেক ক্রিয়ার সমান ও বিপরীত প্রতিক্রিয়া আছে।",
+      "formula": "F = ma = Δp/Δt; F₁₂ = -F₂₁"
+    },
+    {
+      "id": "ch03_law_02",
+      "name_en": "Conservation of Momentum",
+      "name_bn": "ভরবেগের সংরক্ষণ সূত্র",
+      "statement_en": "Total linear momentum (or angular momentum) of an isolated system remains constant when net external force (or torque) is zero.",
+      "statement_bn": "বাহ্যিক বল বা টর্ক শূন্য হলে সিস্টেমের মোট রৈখিক বা কৌণিক ভরবেগ সংরক্ষিত থাকে।",
+      "formula": "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂; L = Iω = const"
+    }
+  ],
+  "key_formulas": [
+    "F = ma (Unit: N)",
+    "J = F·Δt = Δp = m(v - u)",
+    "I = Σmr² = MK²; τ = Iα = r×F",
+    "L = r×p = Iω; Fc = mv²/r = mω²r"
+  ],
+  "book_id": "hsc_bou_physics_paper_1_bn",
+  "lessons": [
+    {
+      "number": "3.1",
+      "title": "বল",
+      "printed_page": null,
+      "toc_pdf_page": null,
+      "pdf_page_start": 84,
+      "heading_line": 22,
+      "heading_bbox": [
+        0.12745,
+        0.63775,
+        0.24623,
+        0.66048
+      ],
+      "boundary_status": "editorial_verified_missing_body_heading",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_3_1",
+      "pdf_page_end": 88,
+      "overview": "লব্ধি বল জড় কাঠামোয় বস্তুর ভরবেগ পরিবর্তন করে।",
+      "description_blocks": [
+        {
+          "text": "জড়তা গতি বা স্থিতির অবস্থা বজায় রাখার প্রবণতা; ভর তার পরিমাপক। বল প্রয়োগে গতি বদলাতে পারে, জড়তা বদলাতেই হবে এমন নয়।",
+          "pdf_page": 84,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "বল",
+          "term_en": "Force & Inertia",
+          "definition_bn": "যা স্থির বস্তুকে গতিশীল বা গতিশীল বস্তুর বেগের পরিবর্তন ঘটায় তাকে বল বলে; বস্তুর অবস্থা ধরে রাখার প্রবণতাই জড়তা।",
+          "definition_en": "Force changes or tends to change state of motion; inertia is the resistance to that change."
+        }
+      ],
+      "principles": [
+        {
+          "text": "বল বদলায় ভরবেগ; জড়তা নির্ভর করে ভরে।",
+          "pdf_page": 84,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_1_recall01",
+          "question": "বাহ্যিক লব্ধি বল শূন্য হলে কী হয়?",
+          "answer": "ভরবেগ অপরিবর্তিত থাকে।",
+          "source_pdf_page": 84,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0084.webp",
+      "source_pdf_pages": [
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0088_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0088_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বল বদলায় ভরবেগ; জড়তা নির্ভর করে ভরে।",
+        "বল (Force): F = ma [N (kg·m/s²)]"
+      ],
+      "memory_cue": "বল বদলায় ভরবেগ; জড়তা নির্ভর করে ভরে।\nবল (Force): F = ma [N (kg·m/s²)]",
+      "formula_ids": [
+        "newton2"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Force",
+      "overview_en": "Force is an external agency that changes or tends to change a body's state of rest or uniform motion.",
+      "key_elements": [
+        {
+          "label_bn": "বল",
+          "label_en": "Force",
+          "value": "F = ma",
+          "unit": "N (kg·m/s²)"
+        }
+      ]
+    },
+    {
+      "number": "3.2",
+      "title": "বলের পরিমাপ",
+      "printed_page": 79,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 88,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12582,
+        0.10114,
+        0.24567,
+        0.12386
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_3_2",
+      "pdf_page_end": 92,
+      "overview": "বলের পরিমাপ ভরবেগের পরিবর্তনের হারের সঙ্গে যুক্ত।",
+      "description_blocks": [
+        {
+          "text": "ধ্রুব ভরে Fnet=ma। একই বস্তুর সব বাহ্যিক বল যোগ করে লব্ধি নির্ণয় করো।",
+          "pdf_page": 88,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "বলের পরিমাপ",
+          "term_en": "Newton's Second Law",
+          "definition_bn": "বস্তুর ভরবেগের পরিবর্তনের হার প্রযুক্ত বলের সমানুপাতিক এবং বলের দিকেই ঘটে।",
+          "definition_en": "Rate of change of momentum is proportional to applied net force."
+        }
+      ],
+      "principles": [
+        {
+          "text": "লব্ধি, একটিমাত্র ইচ্ছামতো বল নয়।",
+          "pdf_page": 88,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " ভরবেগ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 88
+        },
+        {
+          "text": " নিউটনের গতির দ্বিতীয় সূত্র বর্ণনা করতে পারবেন।",
+          "pdf_page": 88
+        },
+        {
+          "text": "করতে পারবেন।",
+          "pdf_page": 88
+        },
+        {
+          "text": " নিউটনের গতির দ্বিতীয় সূত্র থেকে ১ম সূত্র প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 88
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_2_recall01",
+          "question": "১ N কী?",
+          "answer": "১ kg ভরে ১ m s⁻² ত্বরণ সৃষ্টি করা লব্ধি বল।",
+          "source_pdf_page": 88,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0088.webp",
+      "source_pdf_pages": [
+        88,
+        89,
+        91
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_3_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            92
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0088_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0088_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0089_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0089_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0090_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0090_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0090_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0091_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0091_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0092_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0092_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "নিউটনের দ্বিতীয় সূত্র হতে ভরবেগের পরিবর্তন, বলের অভিমুখ, বলের পরিমাপ, বল ও ত্বরণের মধ্যে সম্পর্ক এবং বলের একক সম্পর্কে ধারণা পাওয়া যায়।",
+            "pdf_page": 88,
+            "bbox_normalized": [
+              0.11765,
+              0.75025,
+              0.88806,
+              0.8726
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই ভাবে সমবেগে গতিশীল ভারি বস্তুকে থামাতে হালকা বস্তুর চেয়ে বেশি প্রতিরোধকারী বলের প্রয়োজন।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.08662,
+              0.88806,
+              0.44172
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউটনের দ্বিতীয় সূত্রটি হল - \"বস্তুর ভরবেগের পরিবর্তনের হার এর উপর প্রযুক্ত বলের সমানুপাতিক এবং বল যে দিকে ক্রিয়া করে বস্তুর ভরবেগের পরিবর্তনও সেদিকে ঘটে\"।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.08662,
+              0.88806,
+              0.44172
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউটনের দ্বিতীয় সূত্রকে বল পরিমাপের এবং প্রকৃতি নির্দেশের সূত্র বলা হয়।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.08662,
+              0.88806,
+              0.44172
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি বস্তুর উপর একটি বলের পরিবর্তে একাধিক বল ক্রিয়া করে তবে লব্ধি বলের জন্য বস্তুটির ত্বরণ হবে।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.63685,
+              0.88802,
+              0.75993
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্দীপকে বর্ণিত উপায় অবলম্বন না করে হাত স্থির রাখলে- i) বলের ভরবেগের পরিবর্তনের হার বিরাট মানের হতো।",
+            "pdf_page": 91,
+            "bbox_normalized": [
+              0.11765,
+              0.45274,
+              0.72629,
+              0.70655
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "নিউটনের দ্বিতীয় সূত্র হতে ভরবেগের পরিবর্তন, বলের অভিমুখ, বলের পরিমাপ, বল ও ত্বরণের মধ্যে সম্পর্ক এবং বলের একক সম্পর্কে ধারণা পাওয়া যায়।",
+            "pdf_page": 88,
+            "bbox_normalized": [
+              0.11765,
+              0.75025,
+              0.88806,
+              0.8726
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই ভাবে সমবেগে গতিশীল ভারি বস্তুকে থামাতে হালকা বস্তুর চেয়ে বেশি প্রতিরোধকারী বলের প্রয়োজন।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.08662,
+              0.88806,
+              0.44172
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউটনের দ্বিতীয় সূত্রটি হল - \"বস্তুর ভরবেগের পরিবর্তনের হার এর উপর প্রযুক্ত বলের সমানুপাতিক এবং বল যে দিকে ক্রিয়া করে বস্তুর ভরবেগের পরিবর্তনও সেদিকে ঘটে\"।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.08662,
+              0.88806,
+              0.44172
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউটনের দ্বিতীয় সূত্রকে বল পরিমাপের এবং প্রকৃতি নির্দেশের সূত্র বলা হয়।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.08662,
+              0.88806,
+              0.44172
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "নিউটনের দ্বিতীয় সূত্র হতে ভরবেগের পরিবর্তন, বলের অভিমুখ, বলের পরিমাপ, বল ও ত্বরণের মধ্যে সম্পর্ক এবং বলের একক সম্পর্কে ধারণা পাওয়া যায়।",
+            "pdf_page": 88,
+            "bbox_normalized": [
+              0.11765,
+              0.75025,
+              0.88806,
+              0.8726
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই ভাবে সমবেগে গতিশীল ভারি বস্তুকে থামাতে হালকা বস্তুর চেয়ে বেশি প্রতিরোধকারী বলের প্রয়োজন।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.08662,
+              0.88806,
+              0.44172
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউটনের দ্বিতীয় সূত্রটি হল - \"বস্তুর ভরবেগের পরিবর্তনের হার এর উপর প্রযুক্ত বলের সমানুপাতিক এবং বল যে দিকে ক্রিয়া করে বস্তুর ভরবেগের পরিবর্তনও সেদিকে ঘটে\"।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.08662,
+              0.88806,
+              0.44172
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি বস্তুর উপর একটি বলের পরিবর্তে একাধিক বল ক্রিয়া করে তবে লব্ধি বলের জন্য বস্তুটির ত্বরণ হবে।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.63685,
+              0.88802,
+              0.75993
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্দীপকে বর্ণিত উপায় অবলম্বন না করে হাত স্থির রাখলে- i) বলের ভরবেগের পরিবর্তনের হার বিরাট মানের হতো।",
+            "pdf_page": 91,
+            "bbox_normalized": [
+              0.11765,
+              0.45274,
+              0.72629,
+              0.70655
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "নিউটনের দ্বিতীয় সূত্র হতে ভরবেগের পরিবর্তন, বলের অভিমুখ, বলের পরিমাপ, বল ও ত্বরণের মধ্যে সম্পর্ক এবং বলের একক সম্পর্কে ধারণা পাওয়া যায়।",
+            "pdf_page": 88,
+            "bbox_normalized": [
+              0.11765,
+              0.75025,
+              0.88806,
+              0.8726
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউটনের দ্বিতীয় সূত্রটি হল - \"বস্তুর ভরবেগের পরিবর্তনের হার এর উপর প্রযুক্ত বলের সমানুপাতিক এবং বল যে দিকে ক্রিয়া করে বস্তুর ভরবেগের পরিবর্তনও সেদিকে ঘটে\"।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.08662,
+              0.88806,
+              0.44172
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউটনের দ্বিতীয় সূত্রকে বল পরিমাপের এবং প্রকৃতি নির্দেশের সূত্র বলা হয়।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.08662,
+              0.88806,
+              0.44172
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "লব্ধি, একটিমাত্র ইচ্ছামতো বল নয়।",
+        "নিউটনের ২য় সূত্র (Newton's 2nd): F = dp/dt = ma [1 N = 10⁵ dyne]"
+      ],
+      "memory_cue": "লব্ধি, একটিমাত্র ইচ্ছামতো বল নয়।\nনিউটনের ২য় সূত্র (Newton's 2nd): F = dp/dt = ma [1 N = 10⁵ dyne]",
+      "formula_ids": [
+        "newton2"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Measurement of Force",
+      "overview_en": "By Newton's 2nd law, force equals the rate of change of linear momentum, F = ma.",
+      "key_elements": [
+        {
+          "label_bn": "নিউটনের ২য় সূত্র",
+          "label_en": "Newton's 2nd",
+          "value": "F = dp/dt = ma",
+          "unit": "1 N = 10⁵ dyne"
+        }
+      ]
+    },
+    {
+      "number": "3.3",
+      "title": "ক্রিয়া ও প্রতিক্রিয়া বল",
+      "printed_page": 83,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 92,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12663,
+        0.10177,
+        0.24858,
+        0.12449
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_3_3",
+      "pdf_page_end": 96,
+      "overview": "ক্রিয়া-প্রতিক্রিয়া সমমানের বিপরীত বল, ভিন্ন বস্তুর ওপর কাজ করে।",
+      "description_blocks": [
+        {
+          "text": "তারা একই মিথস্ক্রিয়ার দুটি দিক এবং একই সময়ে থাকে। একটি বস্তুর সাম্য হিসাব করতে ভিন্ন বস্তুর বল একত্রে বাতিল করা যায় না।",
+          "pdf_page": 92,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "ক্রিয়া ও প্রতিক্রিয়া বল",
+          "term_en": "Newton's Third Law",
+          "definition_bn": "প্রত্যেক ক্রিয়ারই একটি সমান ও বিপরীত প্রতিক্রিয়া আছে এবং এরা দুটি ভিন্ন বস্তুর ওপর ক্রিয়া করে।",
+          "definition_en": "Forces always occur in equal and opposite pairs acting on different bodies."
+        }
+      ],
+      "principles": [
+        {
+          "text": "দুই বল, দুই বস্তু।",
+          "pdf_page": 92,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " নিউটনের গতির তৃতীয় সূত্র বর্ণনা করতে পারবেন।",
+          "pdf_page": 92
+        },
+        {
+          "text": " নিউটনের গতির তৃতীয় সূত্র ব্যবহার করে ক্রিয়া ও প্রতিক্রিয়া বল ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 92
+        },
+        {
+          "text": " নিউটনের গতির তৃতীয় সূত্রের সাহায্যে কয়েকটি সুপরিচিত ঘটনা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 92
+        },
+        {
+          "text": " নিউটনের গতিসূত্রের সীমাবদ্ধতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 92
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_3_recall01",
+          "question": "তৃতীয় সূত্রের বলজোড়া কি একই বস্তুর সাম্য ঘটায়?",
+          "answer": "সরাসরি নয়।",
+          "source_pdf_page": 92,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0092.webp",
+      "source_pdf_pages": [
+        92,
+        94
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_3_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            92,
+            93,
+            96
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0092_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0092_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0093_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0094_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0094_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0094_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0096_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0096_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "নিউটনের গতির ৩য় সূত্র: প্রত্যেক ক্রিয়ার একটি সমান ও বিপরীত প্রতিক্রিয়া আছে।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.125,
+              0.79874,
+              0.69034,
+              0.81577
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোনো বস্তুর বেগ যদি আলোর বেগের কাছাকছি বা আলোর বেগের সাথে তুলনীয় হয়, তখন বস্তুর ভরকে আর ধ্রুব গণ্য করা যায় না।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.11765,
+              0.37639,
+              0.88805,
+              0.56872
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ সম্পর্কটি শুধু স্থির ভরের কণার গতির ক্ষেত্রে প্রযোজ্য।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.11765,
+              0.37639,
+              0.88805,
+              0.56872
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিস্তু আপেক্ষিকতার বিশেষ তত্ত্ব অনুযায়ী বস্তুর বেগ বৃদ্ধির সাথে সাথে ভর বৃদ্ধি পায়।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.11765,
+              0.37639,
+              0.88805,
+              0.56872
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এজন্য আপেক্ষিক তত্ত্বের ক্ষেত্রে নিউটনের সূত্র খাটে না।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.11765,
+              0.37639,
+              0.88805,
+              0.56872
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইলেকট্রন, প্রোটন, নিউট্রনের মতো অতিক্ষুদ্র বস্তুর ক্ষেত্রে সূত্রগুলো প্রযোজ্য নয়।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.11765,
+              0.37639,
+              0.88805,
+              0.56872
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "নিউটনের গতির ৩য় সূত্র: প্রত্যেক ক্রিয়ার একটি সমান ও বিপরীত প্রতিক্রিয়া আছে।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.125,
+              0.79874,
+              0.69034,
+              0.81577
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোনো বস্তুর বেগ যদি আলোর বেগের কাছাকছি বা আলোর বেগের সাথে তুলনীয় হয়, তখন বস্তুর ভরকে আর ধ্রুব গণ্য করা যায় না।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.11765,
+              0.37639,
+              0.88805,
+              0.56872
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ সম্পর্কটি শুধু স্থির ভরের কণার গতির ক্ষেত্রে প্রযোজ্য।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.11765,
+              0.37639,
+              0.88805,
+              0.56872
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিস্তু আপেক্ষিকতার বিশেষ তত্ত্ব অনুযায়ী বস্তুর বেগ বৃদ্ধির সাথে সাথে ভর বৃদ্ধি পায়।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.11765,
+              0.37639,
+              0.88805,
+              0.56872
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": [
+          {
+            "text": "নিউটনের গতির ৩য় সূত্র: প্রত্যেক ক্রিয়ার একটি সমান ও বিপরীত প্রতিক্রিয়া আছে।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.125,
+              0.79874,
+              0.69034,
+              0.81577
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এজন্য আপেক্ষিক তত্ত্বের ক্ষেত্রে নিউটনের সূত্র খাটে না।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.11765,
+              0.37639,
+              0.88805,
+              0.56872
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইলেকট্রন, প্রোটন, নিউট্রনের মতো অতিক্ষুদ্র বস্তুর ক্ষেত্রে সূত্রগুলো প্রযোজ্য নয়।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.11765,
+              0.37639,
+              0.88805,
+              0.56872
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "দুই বল, দুই বস্তু।",
+        "৩য় সূত্র (Newton's 3rd): F₁₂ = -F₂₁ [N]"
+      ],
+      "memory_cue": "দুই বল, দুই বস্তু।\n৩য় সূত্র (Newton's 3rd): F₁₂ = -F₂₁ [N]",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Action and Reaction Forces",
+      "overview_en": "Action and reaction are equal in magnitude, opposite in direction, and act on two different bodies.",
+      "key_elements": [
+        {
+          "label_bn": "৩য় সূত্র",
+          "label_en": "Newton's 3rd",
+          "value": "F₁₂ = -F₂₁",
+          "unit": "N"
+        }
+      ]
+    },
+    {
+      "number": "3.4",
+      "title": "ভরবেগের সংরক্ষণ সূত্র",
+      "printed_page": 87,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 96,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12745,
+        0.10366,
+        0.24813,
+        0.12639
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_3_4",
+      "pdf_page_end": 100,
+      "overview": "বাহ্যিক মোট ঘাত উপেক্ষণীয় হলে ব্যবস্থার মোট ভরবেগ সংরক্ষিত হয়।",
+      "description_blocks": [
+        {
+          "text": "ভেতরের পারস্পরিক বল মোট ব্যবস্থার ভরবেগ পরিবর্তন করে না। ভেক্টর বা উপাংশ ধরে শুরু ও শেষের যোগফল সমান করো।",
+          "pdf_page": 96,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "ভরবেগের সংরক্ষণ সূত্র",
+          "term_en": "Momentum & Impulse",
+          "definition_bn": "বাহ্যিক বল না থাকলে মোট ভরবেগ ধ্রুব থাকে; বল ও সময়ের গুণফল হলো ঘাত।",
+          "definition_en": "Impulse equals change in momentum; total momentum is conserved in isolated systems."
+        }
+      ],
+      "principles": [
+        {
+          "text": "ব্যবস্থা নির্বাচন ও বাহ্যিক ঘাতের শর্ত।",
+          "pdf_page": 96,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " ভরবেগের সংরক্ষণ সূত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 96
+        },
+        {
+          "text": " নিউটনের তৃতীয় গতি সূত্রের সাহায্যে ভরবেগের সংরক্ষণ সূত্র প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 96
+        },
+        {
+          "text": " নিউটনের গতির তৃতীয় সূত্রের সাহায্যে কয়েকটি সুপরিচিত ঘটনা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 96
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_4_recall01",
+          "question": "বন্দুকের পশ্চাদপসরণে কোন নীতি কাজ করে?",
+          "answer": "মোট ভরবেগ সংরক্ষণ।",
+          "source_pdf_page": 96,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0096.webp",
+      "source_pdf_pages": [
+        96,
+        97,
+        98
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_3_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            96
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0096_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0096_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0097_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0097_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0097_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0098_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0098_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0098_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0100_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কাজেই বস্তু দু'টির উপর ক্রিয়া ও প্রতিক্রিয়া বলের জন্য বস্তু দু'টিতে ত্বরণ বা মন্দনের সৃষ্টি হবে।",
+            "pdf_page": 96,
+            "bbox_normalized": [
+              0.11765,
+              0.28157,
+              0.88807,
+              0.47499
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভরবেগের নিত্যতা সূত্রানুযায়ী বন্দুকও পিছনের দিকে গুলির সমান ভরবেগ প্রাপ্ত হয়।",
+            "pdf_page": 97,
+            "bbox_normalized": [
+              0.11765,
+              0.51439,
+              0.88794,
+              0.66995
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং দুটি ব¯Íুর মধ্যে ক্রিয়া ও প্রতিক্রিয়াজনিত বলের ফলে মোট ভরবেগের কোনো পরিবর্তন হয় না।",
+            "pdf_page": 97,
+            "bbox_normalized": [
+              0.11765,
+              0.38902,
+              0.88804,
+              0.49003
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিস্ফোরণের ফলে গুলি বেগ প্রাপ্ত হয়ে সম্মুখদিকে এগিয়ে যায় অর্থাৎ, সম্মুখদিকে ভরবেগ প্রাপ্ত হয়।",
+            "pdf_page": 97,
+            "bbox_normalized": [
+              0.11765,
+              0.51439,
+              0.88794,
+              0.66995
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু বস্তুকণা দুটির ভরবেগের পরিবর্তনের হার (অর্থাৎ ক্রিয়া বল ও প্রতিক্রিয়া বল) সমান ও বিপরীত।",
+            "pdf_page": 97,
+            "bbox_normalized": [
+              0.11765,
+              0.23371,
+              0.77123,
+              0.29564
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুধাবন ৩.৯: নৌকা থেকে লাফ দেয়ার সময় নৌকা পিছনের দিকে গতিশীল হয় কেন?",
+            "pdf_page": 98,
+            "bbox_normalized": [
+              0.11765,
+              0.16364,
+              0.88796,
+              0.29811
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কাজেই বস্তু দু'টির উপর ক্রিয়া ও প্রতিক্রিয়া বলের জন্য বস্তু দু'টিতে ত্বরণ বা মন্দনের সৃষ্টি হবে।",
+            "pdf_page": 96,
+            "bbox_normalized": [
+              0.11765,
+              0.28157,
+              0.88807,
+              0.47499
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভরবেগের নিত্যতা সূত্রানুযায়ী বন্দুকও পিছনের দিকে গুলির সমান ভরবেগ প্রাপ্ত হয়।",
+            "pdf_page": 97,
+            "bbox_normalized": [
+              0.11765,
+              0.51439,
+              0.88794,
+              0.66995
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং দুটি ব¯Íুর মধ্যে ক্রিয়া ও প্রতিক্রিয়াজনিত বলের ফলে মোট ভরবেগের কোনো পরিবর্তন হয় না।",
+            "pdf_page": 97,
+            "bbox_normalized": [
+              0.11765,
+              0.38902,
+              0.88804,
+              0.49003
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিস্ফোরণের ফলে গুলি বেগ প্রাপ্ত হয়ে সম্মুখদিকে এগিয়ে যায় অর্থাৎ, সম্মুখদিকে ভরবেগ প্রাপ্ত হয়।",
+            "pdf_page": 97,
+            "bbox_normalized": [
+              0.11765,
+              0.51439,
+              0.88794,
+              0.66995
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কাজেই বস্তু দু'টির উপর ক্রিয়া ও প্রতিক্রিয়া বলের জন্য বস্তু দু'টিতে ত্বরণ বা মন্দনের সৃষ্টি হবে।",
+            "pdf_page": 96,
+            "bbox_normalized": [
+              0.11765,
+              0.28157,
+              0.88807,
+              0.47499
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং দুটি ব¯Íুর মধ্যে ক্রিয়া ও প্রতিক্রিয়াজনিত বলের ফলে মোট ভরবেগের কোনো পরিবর্তন হয় না।",
+            "pdf_page": 97,
+            "bbox_normalized": [
+              0.11765,
+              0.38902,
+              0.88804,
+              0.49003
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "ভরবেগের নিত্যতা সূত্রানুযায়ী বন্দুকও পিছনের দিকে গুলির সমান ভরবেগ প্রাপ্ত হয়।",
+            "pdf_page": 97,
+            "bbox_normalized": [
+              0.11765,
+              0.51439,
+              0.88794,
+              0.66995
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "ব্যবস্থা নির্বাচন ও বাহ্যিক ঘাতের শর্ত।",
+        "ভরবেগ ও ঘাত (p & J): p = mv; J = FΔt = m(v-u) [kg·m/s (N·s)]"
+      ],
+      "memory_cue": "ব্যবস্থা নির্বাচন ও বাহ্যিক ঘাতের শর্ত।\nভরবেগ ও ঘাত (p & J): p = mv; J = FΔt = m(v-u) [kg·m/s (N·s)]",
+      "formula_ids": [
+        "momentum",
+        "impulse"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Conservation of Momentum & Impulse",
+      "overview_en": "Without net external force, total momentum is conserved; impulse J = FΔt equals Δp.",
+      "key_elements": [
+        {
+          "label_bn": "ভরবেগ ও ঘাত",
+          "label_en": "p & J",
+          "value": "p = mv; J = FΔt = m(v-u)",
+          "unit": "kg·m/s (N·s)"
+        }
+      ]
+    },
+    {
+      "number": "3.5",
+      "title": "সংঘর্ষ",
+      "printed_page": 91,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 100,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12582,
+        0.10114,
+        0.24745,
+        0.12386
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_3_5",
+      "pdf_page_end": 105,
+      "overview": "সংঘর্ষে ভরবেগের আদানপ্রদান ও শক্তির রূপান্তর হয়।",
+      "description_blocks": [
+        {
+          "text": "বিচ্ছিন্ন মডেলে সব সংঘর্ষে মোট ভরবেগ সংরক্ষিত; কেবল স্থিতিস্থাপকে মোট গতিশক্তিও সংরক্ষিত। পুনঃপ্রতিষ্ঠা সহগে আপেক্ষিক বেগের দিক ঠিক করো।",
+          "pdf_page": 100,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "সংঘর্ষ",
+          "term_en": "Elastic vs Inelastic",
+          "definition_bn": "স্থিতিস্থাপক সংঘর্ষে ভরবেগ ও গতিশক্তি উভয়ই সংরক্ষিত থাকে; অস্থিতিস্থাপক সংঘর্ষে কেবল ভরবেগ সংরক্ষিত থাকে।",
+          "definition_en": "Both momentum and KE are conserved in elastic collisions; only momentum in inelastic ones."
+        }
+      ],
+      "principles": [
+        {
+          "text": "ভরবেগ ও গতিশক্তির শর্ত আলাদা।",
+          "pdf_page": 100,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " ঘাতবল ও বলের ঘাত ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 100
+        },
+        {
+          "text": " স্থিতিস্থাপক সংঘর্ষ ও অস্থিতিস্থাপক সংঘর্ষ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 100
+        },
+        {
+          "text": " দুটির ব¯Íুর মধ্যে একমাত্রিক স্থিতিস্থাপক সংঘর্ষের সমস্যার সমাধান করতে পারবেন।",
+          "pdf_page": 100
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_5_recall01",
+          "question": "বস্তুদ্বয় লেগে চললে সংঘর্ষ কেমন?",
+          "answer": "সম্পূর্ণ অস্থিতিস্থাপক।",
+          "source_pdf_page": 100,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0100.webp",
+      "source_pdf_pages": [
+        100,
+        101,
+        104
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_3_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            102,
+            103,
+            105
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0100_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0102_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0103_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0103_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0104_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0104_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0104_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0105_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0105_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এক্ষেত্রে স্থির তড়িৎ বিকর্ষণজনিত ঘাত বলের সৃষ্টি হয় এবং সংঘর্ষ ঘটে।",
+            "pdf_page": 101,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88809,
+              0.4654
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ যখন একটি গতিশীল ব¯Íু অন্য একটি স্থির বা গতিশীল ব¯Íুকে ধাক্কা দেয়, তখন ব¯Íু দুটির মধ্যে সংঘর্ষ হয়েছে বলা হয়।",
+            "pdf_page": 101,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88809,
+              0.4654
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা : দুটি ব¯Íু অতি অল্প সময়ের জন্য কাছাকাছি আসলে যখন একে অপরের ওপর বৃহৎ বল প্রয়োগ করে এবং এদের গতির হঠাৎ ও ব্যাপক পরিবর্তন ঘটে, তখন এই ঘটনাকে সংঘর্ষ বলে।",
+            "pdf_page": 101,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88809,
+              0.4654
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্থিতিস্থাপক সংঘর্ষ: যে সংঘর্ষে ভরবেগ ও গতিশক্তি উভয়ই সংরক্ষিত থাকে, তাকে স্থিতিস্থাপক সংঘর্ষ বলে।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.125,
+              0.37765,
+              0.87891,
+              0.43824
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ঘাত বল: খুব অল্প সময়ের জন্য খুব বড় মানের যে বল প্রযুক্ত হয় তাকে ঘাত বল বলে।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.125,
+              0.29242,
+              0.87902,
+              0.33092
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বলের ঘাত: কোনো বল ও বলের ক্রিয়াকালের গুণফলকে ঐ বলের ঘাত বলে।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.125,
+              0.29242,
+              0.87902,
+              0.33092
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এক্ষেত্রে স্থির তড়িৎ বিকর্ষণজনিত ঘাত বলের সৃষ্টি হয় এবং সংঘর্ষ ঘটে।",
+            "pdf_page": 101,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88809,
+              0.4654
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ যখন একটি গতিশীল ব¯Íু অন্য একটি স্থির বা গতিশীল ব¯Íুকে ধাক্কা দেয়, তখন ব¯Íু দুটির মধ্যে সংঘর্ষ হয়েছে বলা হয়।",
+            "pdf_page": 101,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88809,
+              0.4654
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা : দুটি ব¯Íু অতি অল্প সময়ের জন্য কাছাকাছি আসলে যখন একে অপরের ওপর বৃহৎ বল প্রয়োগ করে এবং এদের গতির হঠাৎ ও ব্যাপক পরিবর্তন ঘটে, তখন এই ঘটনাকে সংঘর্ষ বলে।",
+            "pdf_page": 101,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88809,
+              0.4654
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্থিতিস্থাপক সংঘর্ষ: যে সংঘর্ষে ভরবেগ ও গতিশক্তি উভয়ই সংরক্ষিত থাকে, তাকে স্থিতিস্থাপক সংঘর্ষ বলে।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.125,
+              0.37765,
+              0.87891,
+              0.43824
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এক্ষেত্রে স্থির তড়িৎ বিকর্ষণজনিত ঘাত বলের সৃষ্টি হয় এবং সংঘর্ষ ঘটে।",
+            "pdf_page": 101,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88809,
+              0.4654
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা : দুটি ব¯Íু অতি অল্প সময়ের জন্য কাছাকাছি আসলে যখন একে অপরের ওপর বৃহৎ বল প্রয়োগ করে এবং এদের গতির হঠাৎ ও ব্যাপক পরিবর্তন ঘটে, তখন এই ঘটনাকে সংঘর্ষ বলে।",
+            "pdf_page": 101,
+            "bbox_normalized": [
+              0.11765,
+              0.09104,
+              0.88809,
+              0.4654
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্থিতিস্থাপক সংঘর্ষ: যে সংঘর্ষে ভরবেগ ও গতিশক্তি উভয়ই সংরক্ষিত থাকে, তাকে স্থিতিস্থাপক সংঘর্ষ বলে।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.125,
+              0.37765,
+              0.87891,
+              0.43824
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ঘাত বল: খুব অল্প সময়ের জন্য খুব বড় মানের যে বল প্রযুক্ত হয় তাকে ঘাত বল বলে।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.125,
+              0.29242,
+              0.87902,
+              0.33092
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বলের ঘাত: কোনো বল ও বলের ক্রিয়াকালের গুণফলকে ঐ বলের ঘাত বলে।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.125,
+              0.29242,
+              0.87902,
+              0.33092
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "স্থিতিস্থাপক সংঘর্ষ: যে সংঘর্ষে ভরবেগ ও গতিশক্তি উভয়ই সংরক্ষিত থাকে, তাকে স্থিতিস্থাপক সংঘর্ষ বলে।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.125,
+              0.37765,
+              0.87891,
+              0.43824
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "ভরবেগ ও গতিশক্তির শর্ত আলাদা।",
+        "সংঘর্ষ (Collision): m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ [e = (v₂-v₁)/(u₁-u₂)]"
+      ],
+      "memory_cue": "ভরবেগ ও গতিশক্তির শর্ত আলাদা।\nসংঘর্ষ (Collision): m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ [e = (v₂-v₁)/(u₁-u₂)]",
+      "formula_ids": [
+        "momentum",
+        "kinetic"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Collisions",
+      "overview_en": "Momentum is conserved in all collisions; kinetic energy is conserved only in elastic collisions.",
+      "key_elements": [
+        {
+          "label_bn": "সংঘর্ষ",
+          "label_en": "Collision",
+          "value": "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂",
+          "unit": "e = (v₂-v₁)/(u₁-u₂)"
+        }
+      ]
+    },
+    {
+      "number": "3.6",
+      "title": "জড়তার ভ্রামক",
+      "printed_page": 96,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 105,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12745,
+        0.1024,
+        0.24826,
+        0.12513
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_3_6",
+      "pdf_page_end": 109,
+      "overview": "জড়তার ভ্রামক নির্বাচিত অক্ষের চারপাশে ঘূর্ণন পরিবর্তনের বাধার পরিমাপ।",
+      "description_blocks": [
+        {
+          "text": "বিন্দুসমষ্টিতে I=Σmr²। একই ভর অক্ষ থেকে দূরে সরালে I বাড়ে; তাই অক্ষ না বলে I সম্পূর্ণ নির্দিষ্ট নয়।",
+          "pdf_page": 105,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "জড়তার ভ্রামক",
+          "term_en": "Moment of Inertia",
+          "definition_bn": "ঘূর্ণন অক্ষের সাপেক্ষে বস্তুর কণাগুলোর ভর ও দূরত্বের বর্গের গুণফলের সমষ্টিকে জড়তার ভ্রামক বলে।",
+          "definition_en": "Rotational inertia measuring resistance to angular acceleration about an axis."
+        }
+      ],
+      "principles": [
+        {
+          "text": "ভরবণ্টন ও অক্ষ দুটোই গুরুত্বপূর্ণ।",
+          "pdf_page": 105,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " জড়তার ভ্রামক ও চক্রগতির ব্যাসার্ধ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 105
+        },
+        {
+          "text": " কয়েকটি সরল ক্ষেত্রে জড়তার ভ্রামক ও চক্রগতির ব্যসার্ধ নির্ণয় করতে পারবেন।",
+          "pdf_page": 105
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_6_recall01",
+          "question": "I-এর SI একক কী?",
+          "answer": "kg m²।",
+          "source_pdf_page": 105,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0105.webp",
+      "source_pdf_pages": [
+        105,
+        106
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_3_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            105,
+            106,
+            107,
+            109
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0105_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0105_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0106_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0106_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0107_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0107_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0107_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0108_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0109_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0109_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0109_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ব¯Íু মধ্যস্থিত সবগুলো কণার জড়তার ভ্রামকের সমষ্টিকে উক্ত বস্তুর জড়তার ভ্রামক বলে।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.11765,
+              0.26477,
+              0.88805,
+              0.42311
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা : ঘূর্ণন অক্ষ হতে এমন একটি দূরত্ব আছে যেখানে বস্তুর সমস্ত ভর কেন্দ্রীভূত আছে বলে মনে করলে জড়তার ভ্রামক পরিবর্তিত হয় না।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.11765,
+              0.67301,
+              0.88803,
+              0.75076
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কৌণিক বেগ কম বা বেশি হলে কৌণিক ভরবেগ ও গতিশক্তি কম বা বেশি হবে কি¯Íু ঘূর্ণন অক্ষ সাপেক্ষে একটি ব¯Íুর জড়তার ভ্রামক অপরিবর্তিত থাকবে।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.11765,
+              0.42824,
+              0.71732,
+              0.52348
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) লম্ব অক্ষসূহের উপপাদ্য : কোনো সুষম সমতল পাতের তলে পরস্পর লম্বভাবে অবস্থিত দুটি অক্ষের সাপেক্ষে পাতটির জড়তার ভ্রামকদ্বয়ের সমষ্টি অক্ষ দুইটির ছেদ বিন্দুতে অংকিত লম্ব অক্ষ সাপেক্ষে পাতটির জড়তার ভ্রামকের সমান।",
+            "pdf_page": 106,
+            "bbox_normalized": [
+              0.11765,
+              0.44583,
+              0.88806,
+              0.52187
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(খ) সমাšÍরাল অক্ষসমূহের উপপাদ্য : যেকোনো অক্ষ সাপেক্ষে একটি সমতল পাতের জড়তার ভ্রামক ঐ অক্ষের সমাšÍরাল এবং পাতের ভারকেন্দ্রগামী অপর একটি অক্ষ সাপেক্ষে পাতের জড়তার ভ্রামক এবং অক্ষদ্বয়ের অšÍবর্তী দূরত্বের বর্গ ও পাতের ভরের গুণফল এই দুইয়ের সমষ্টির সমান।",
+            "pdf_page": 106,
+            "bbox_normalized": [
+              0.11765,
+              0.60871,
+              0.84965,
+              0.70626
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরি, AB অক্ষ সাপেক্ষে M ভরের একটি পাতলা সমতল Aপাতের জড়তার ভ্রামক I।",
+            "pdf_page": 106,
+            "bbox_normalized": [
+              0.11765,
+              0.60871,
+              0.84965,
+              0.70626
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ব¯Íু মধ্যস্থিত সবগুলো কণার জড়তার ভ্রামকের সমষ্টিকে উক্ত বস্তুর জড়তার ভ্রামক বলে।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.11765,
+              0.26477,
+              0.88805,
+              0.42311
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা : ঘূর্ণন অক্ষ হতে এমন একটি দূরত্ব আছে যেখানে বস্তুর সমস্ত ভর কেন্দ্রীভূত আছে বলে মনে করলে জড়তার ভ্রামক পরিবর্তিত হয় না।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.11765,
+              0.67301,
+              0.88803,
+              0.75076
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কৌণিক বেগ কম বা বেশি হলে কৌণিক ভরবেগ ও গতিশক্তি কম বা বেশি হবে কি¯Íু ঘূর্ণন অক্ষ সাপেক্ষে একটি ব¯Íুর জড়তার ভ্রামক অপরিবর্তিত থাকবে।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.11765,
+              0.42824,
+              0.71732,
+              0.52348
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) লম্ব অক্ষসূহের উপপাদ্য : কোনো সুষম সমতল পাতের তলে পরস্পর লম্বভাবে অবস্থিত দুটি অক্ষের সাপেক্ষে পাতটির জড়তার ভ্রামকদ্বয়ের সমষ্টি অক্ষ দুইটির ছেদ বিন্দুতে অংকিত লম্ব অক্ষ সাপেক্ষে পাতটির জড়তার ভ্রামকের সমান।",
+            "pdf_page": 106,
+            "bbox_normalized": [
+              0.11765,
+              0.44583,
+              0.88806,
+              0.52187
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ব¯Íু মধ্যস্থিত সবগুলো কণার জড়তার ভ্রামকের সমষ্টিকে উক্ত বস্তুর জড়তার ভ্রামক বলে।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.11765,
+              0.26477,
+              0.88805,
+              0.42311
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা : ঘূর্ণন অক্ষ হতে এমন একটি দূরত্ব আছে যেখানে বস্তুর সমস্ত ভর কেন্দ্রীভূত আছে বলে মনে করলে জড়তার ভ্রামক পরিবর্তিত হয় না।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.11765,
+              0.67301,
+              0.88803,
+              0.75076
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ভরবণ্টন ও অক্ষ দুটোই গুরুত্বপূর্ণ।",
+        "জড়তার ভ্রামক (Moment of Inertia): I = Σmr² = MK² [kg·m²]"
+      ],
+      "memory_cue": "ভরবণ্টন ও অক্ষ দুটোই গুরুত্বপূর্ণ।\nজড়তার ভ্রামক (Moment of Inertia): I = Σmr² = MK² [kg·m²]",
+      "formula_ids": [
+        "moment_inertia"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Moment of Inertia",
+      "overview_en": "Rotational analogue of mass: I = Σmr² = MK², where K is the radius of gyration.",
+      "key_elements": [
+        {
+          "label_bn": "জড়তার ভ্রামক",
+          "label_en": "Moment of Inertia",
+          "value": "I = Σmr² = MK²",
+          "unit": "kg·m²"
+        }
+      ]
+    },
+    {
+      "number": "3.7",
+      "title": "কৌণিক ভরবেগ",
+      "printed_page": 100,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 109,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12663,
+        0.10745,
+        0.2484,
+        0.13018
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_3_7",
+      "pdf_page_end": 113,
+      "overview": "কৌণিক ভরবেগ অবস্থানভেক্টর ও রেখীয় ভরবেগের ক্রস গুণফল।",
+      "description_blocks": [
+        {
+          "text": "L=r×p; নির্দিষ্ট অক্ষের উপযুক্ত দৃঢ় ঘূর্ণনে L=Iω। লব্ধি বাহ্যিক টর্ক শূন্য হলে কৌণিক ভরবেগ সংরক্ষিত।",
+          "pdf_page": 109,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "কৌণিক ভরবেগ",
+          "term_en": "Angular Momentum",
+          "definition_bn": "ঘূর্ণায়মান বস্তুর অবস্থান ভেক্টর ও রৈখিক ভরবেগের ভেক্টর গুণফলকে কৌণিক ভরবেগ বলে।",
+          "definition_en": "Product of position vector and linear momentum, or Iω; conserved if net torque is zero."
+        }
+      ],
+      "principles": [
+        {
+          "text": "অক্ষ ও মূলবিন্দু নির্দিষ্ট রাখো।",
+          "pdf_page": 109,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " কৌণিক ভরবেগ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 109
+        },
+        {
+          "text": " কৌণিক বেগের সাথে কৌণিক ভরবেগের সম্পর্ক স্থাপন করতে পারবেন।",
+          "pdf_page": 109
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_7_recall01",
+          "question": "একই L-এ I কমলে ω কী হয়?",
+          "answer": "বাড়ে।",
+          "source_pdf_page": 109,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0109.webp",
+      "source_pdf_pages": [
+        109,
+        110,
+        111,
+        112
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_3_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            109,
+            110,
+            113
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0109_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0109_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0109_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0110_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0110_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0111_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0112_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0112_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0113_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অতএব, কোনো বস্তুকণার ভরবেগ ও ঘূর্ণন কেন্দ্র হতে ভরবেগের ক্রিয়া রেখার লম্ব দূরত্বের গুণফল কৌণিক ভরবেগের মান নির্দেশ করে।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.11765,
+              0.38371,
+              0.64857,
+              0.53232
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং কোনো বস্তyর কৌণিক ভরবেগ বস্তুটির জড়তার ভ্রামক ও কৌণিক বেগের গুণফলের সমান।",
+            "pdf_page": 110,
+            "bbox_normalized": [
+              0.11765,
+              0.40951,
+              0.88803,
+              0.57445
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রৈখিক গতির ক্ষেত্রে ভরের যে ভূমিকা কৌণিক গতির ক্ষেত্রে জড়তার ভ্রামকের সে ভূমিকা।",
+            "pdf_page": 110,
+            "bbox_normalized": [
+              0.11765,
+              0.40951,
+              0.88803,
+              0.57445
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এটিকে 2 m দীর্ঘ একটি সুতার একপ্রান্তে বেঁধে প্রতি সেকেন্ডে 4 বার ঘূরানো হচ্ছে।",
+            "pdf_page": 111,
+            "bbox_normalized": [
+              0.11765,
+              0.67689,
+              0.88795,
+              0.73182
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কৌণিক ভরবেগ: ঘূর্ণায়মান কোনো কণার অবস্থান ভেক্টর এবং ভরবেগের ভেক্টর গুণফলকে কৌণিক ভরবেগ বলে।",
+            "pdf_page": 112,
+            "bbox_normalized": [
+              0.12582,
+              0.13649,
+              0.87577,
+              0.15352
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ঘূর্ণনরত কোনো কণার কৌণিক গতিবেগ পরিবর্তিত হওয়া সত্ত্বেও কোনটি অপরিবর্তিত থাকবে?",
+            "pdf_page": 112,
+            "bbox_normalized": [
+              0.11765,
+              0.42689,
+              0.74263,
+              0.48182
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অতএব, কোনো বস্তুকণার ভরবেগ ও ঘূর্ণন কেন্দ্র হতে ভরবেগের ক্রিয়া রেখার লম্ব দূরত্বের গুণফল কৌণিক ভরবেগের মান নির্দেশ করে।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.11765,
+              0.38371,
+              0.64857,
+              0.53232
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং কোনো বস্তyর কৌণিক ভরবেগ বস্তুটির জড়তার ভ্রামক ও কৌণিক বেগের গুণফলের সমান।",
+            "pdf_page": 110,
+            "bbox_normalized": [
+              0.11765,
+              0.40951,
+              0.88803,
+              0.57445
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রৈখিক গতির ক্ষেত্রে ভরের যে ভূমিকা কৌণিক গতির ক্ষেত্রে জড়তার ভ্রামকের সে ভূমিকা।",
+            "pdf_page": 110,
+            "bbox_normalized": [
+              0.11765,
+              0.40951,
+              0.88803,
+              0.57445
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এটিকে 2 m দীর্ঘ একটি সুতার একপ্রান্তে বেঁধে প্রতি সেকেন্ডে 4 বার ঘূরানো হচ্ছে।",
+            "pdf_page": 111,
+            "bbox_normalized": [
+              0.11765,
+              0.67689,
+              0.88795,
+              0.73182
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এটিকে 2 m দীর্ঘ একটি সুতার একপ্রান্তে বেঁধে প্রতি সেকেন্ডে 4 বার ঘূরানো হচ্ছে।",
+            "pdf_page": 111,
+            "bbox_normalized": [
+              0.11765,
+              0.67689,
+              0.88795,
+              0.73182
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কৌণিক ভরবেগ: ঘূর্ণায়মান কোনো কণার অবস্থান ভেক্টর এবং ভরবেগের ভেক্টর গুণফলকে কৌণিক ভরবেগ বলে।",
+            "pdf_page": 112,
+            "bbox_normalized": [
+              0.12582,
+              0.13649,
+              0.87577,
+              0.15352
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অক্ষ ও মূলবিন্দু নির্দিষ্ট রাখো।",
+        "কৌণিক ভরবেগ (Angular Momentum): L = r×p = Iω [kg·m²/s]"
+      ],
+      "memory_cue": "অক্ষ ও মূলবিন্দু নির্দিষ্ট রাখো।\nকৌণিক ভরবেগ (Angular Momentum): L = r×p = Iω [kg·m²/s]",
+      "formula_ids": [
+        "angular_momentum"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Angular Momentum",
+      "overview_en": "Angular momentum L = r × p = Iω is conserved when net external torque is zero.",
+      "key_elements": [
+        {
+          "label_bn": "কৌণিক ভরবেগ",
+          "label_en": "Angular Momentum",
+          "value": "L = r×p = Iω",
+          "unit": "kg·m²/s"
+        }
+      ]
+    },
+    {
+      "number": "3.8",
+      "title": "টর্ক",
+      "printed_page": 104,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 113,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12663,
+        0.10051,
+        0.24822,
+        0.12323
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_3_8",
+      "pdf_page_end": 117,
+      "overview": "টর্ক বলের ঘূর্ণনপ্রভাব।",
+      "description_blocks": [
+        {
+          "text": "τ=r×F এবং মান rF sinθ। বাহু হলো বলের ক্রিয়ারেখা থেকে অক্ষের লম্ব দূরত্ব; সরাসরি রেডিয়াল দূরত্ব নয়।",
+          "pdf_page": 113,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "টর্ক",
+          "term_en": "Torque",
+          "definition_bn": "ঘূর্ণায়মান বস্তুর ওপর প্রযুক্ত বলের ঘূর্ণন প্রবণতাকে টর্ক বা বলের ভ্রামক বলে।",
+          "definition_en": "Turning effect of a force about an axis of rotation."
+        }
+      ],
+      "principles": [
+        {
+          "text": "লম্ব বাহু × বল।",
+          "pdf_page": 113,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " টর্ক ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 113
+        },
+        {
+          "text": " কৌণিক ত্বরণের সাথে টর্কের সম্পর্ক স্থাপন করতে পারবেন।",
+          "pdf_page": 113
+        },
+        {
+          "text": " ঘূর্ণন গতির ক্ষেত্রে নিউটনের গতিসূত্র সমূহ লিখতে পারবেন।",
+          "pdf_page": 113
+        },
+        {
+          "text": " কৌণিক ভরবেগের সংরক্ষণ সূত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 113
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_8_recall01",
+          "question": "ক্রিয়ারেখা অক্ষ দিয়ে গেলে টর্ক কত?",
+          "answer": "শূন্য।",
+          "source_pdf_page": 113,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0113.webp",
+      "source_pdf_pages": [
+        113,
+        114,
+        116
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_3_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            113,
+            114,
+            117
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0113_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0114_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0114_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0115_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0115_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0115_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0116_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0117_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ঘূর্ণন গতিতে কোনো বস্তুর কৌণিক ত্বরণ সৃষ্টির জন্য সংশ্লিষ্ট বা যুক্ত যে রাশি তা হলো টর্ক বা বলের ভ্রামক।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.66755,
+              0.8856,
+              0.9026
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং টর্ক হচ্ছে ঘূর্ণন গতির ক্ষেত্রে বলের সমতুল্য রাশি।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.66755,
+              0.8856,
+              0.9026
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তুটির A ও B বিন্দুতে দুটি সমান, সমান্তরাল ও বিপরীতমুখী বল প্রয়োগ করা হলো।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.29785,
+              0.88051,
+              0.41584
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলদ্বয়ের ক্রিয়ারেখার মধ্যবর্তী লম্ব দূরত্বকে দ্বন্দ্বের বাহু (arm of the couple) বলে।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.29785,
+              0.88051,
+              0.41584
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা : ঘূর্ণায়মান কোনো বস্তুকণার অবস্থান ভেক্টর এবং কণাটির ওপর প্রযুক্ত বলের ভেক্টর গুণফল বা ক্রস গুণফলকে টর্ক বলে।",
+            "pdf_page": 114,
+            "bbox_normalized": [
+              0.11765,
+              0.11818,
+              0.88792,
+              0.19755
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "টর্ক: ঘূর্ণায়মান কোনো বস্তুকণার অবস্থান ভেক্টর এবং কণাটির ওপর প্রযুক্ত বলের ভেক্টর গুণফলকে টর্ক বলে।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.125,
+              0.1529,
+              0.87898,
+              0.19203
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ঘূর্ণন গতিতে কোনো বস্তুর কৌণিক ত্বরণ সৃষ্টির জন্য সংশ্লিষ্ট বা যুক্ত যে রাশি তা হলো টর্ক বা বলের ভ্রামক।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.66755,
+              0.8856,
+              0.9026
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং টর্ক হচ্ছে ঘূর্ণন গতির ক্ষেত্রে বলের সমতুল্য রাশি।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.66755,
+              0.8856,
+              0.9026
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তুটির A ও B বিন্দুতে দুটি সমান, সমান্তরাল ও বিপরীতমুখী বল প্রয়োগ করা হলো।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.29785,
+              0.88051,
+              0.41584
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলদ্বয়ের ক্রিয়ারেখার মধ্যবর্তী লম্ব দূরত্বকে দ্বন্দ্বের বাহু (arm of the couple) বলে।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.29785,
+              0.88051,
+              0.41584
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ঘূর্ণন গতিতে কোনো বস্তুর কৌণিক ত্বরণ সৃষ্টির জন্য সংশ্লিষ্ট বা যুক্ত যে রাশি তা হলো টর্ক বা বলের ভ্রামক।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.66755,
+              0.8856,
+              0.9026
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং টর্ক হচ্ছে ঘূর্ণন গতির ক্ষেত্রে বলের সমতুল্য রাশি।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.66755,
+              0.8856,
+              0.9026
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তুটির A ও B বিন্দুতে দুটি সমান, সমান্তরাল ও বিপরীতমুখী বল প্রয়োগ করা হলো।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.29785,
+              0.88051,
+              0.41584
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলদ্বয়ের ক্রিয়ারেখার মধ্যবর্তী লম্ব দূরত্বকে দ্বন্দ্বের বাহু (arm of the couple) বলে।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.29785,
+              0.88051,
+              0.41584
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা : ঘূর্ণায়মান কোনো বস্তুকণার অবস্থান ভেক্টর এবং কণাটির ওপর প্রযুক্ত বলের ভেক্টর গুণফল বা ক্রস গুণফলকে টর্ক বলে।",
+            "pdf_page": 114,
+            "bbox_normalized": [
+              0.11765,
+              0.11818,
+              0.88792,
+              0.19755
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "টর্ক: ঘূর্ণায়মান কোনো বস্তুকণার অবস্থান ভেক্টর এবং কণাটির ওপর প্রযুক্ত বলের ভেক্টর গুণফলকে টর্ক বলে।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.125,
+              0.1529,
+              0.87898,
+              0.19203
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "লম্ব বাহু × বল।",
+        "টর্ক (Torque): τ = rF sin θ = Iα [N·m]"
+      ],
+      "memory_cue": "লম্ব বাহু × বল।\nটর্ক (Torque): τ = rF sin θ = Iα [N·m]",
+      "formula_ids": [
+        "moment"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Torque",
+      "overview_en": "Torque τ = r × F = Iα is the rotational analogue of force.",
+      "key_elements": [
+        {
+          "label_bn": "টর্ক",
+          "label_en": "Torque",
+          "value": "τ = rF sin θ = Iα",
+          "unit": "N·m"
+        }
+      ]
+    },
+    {
+      "number": "3.9",
+      "title": "কেন্দ্রমুখী বল",
+      "printed_page": 108,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 117,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12663,
+        0.1024,
+        0.24663,
+        0.12513
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_3_9",
+      "pdf_page_end": 122,
+      "overview": "বৃত্তীয় গতি বজায় রাখতে কেন্দ্রের দিকে লব্ধি বল লাগে।",
+      "description_blocks": [
+        {
+          "text": "মান mv²/r। টান, ঘর্ষণ বা মহাকর্ষ পরিস্থিতি অনুযায়ী এই লব্ধি দিতে পারে।",
+          "pdf_page": 117,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "কেন্দ্রমুখী বল",
+          "term_en": "Centripetal Force",
+          "definition_bn": "বৃত্তাকার পথে গতিশীল রাখতে কেন্দ্রের দিকে যে বল ক্রিয়া করে তাকে কেন্দ্রমুখী বল বলে।",
+          "definition_en": "Net radial inward force required to maintain circular motion."
+        }
+      ],
+      "principles": [
+        {
+          "text": "কেন্দ্রমুখী বল নামটি কাজের ভূমিকা বোঝায়।",
+          "pdf_page": 117,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " কেন্দ্রমুখী ও কেন্দ্রবিমুখী প্রতিক্রিয়া ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 117
+        },
+        {
+          "text": " কেন্দ্রমুখী বলের রাশিমালা প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 117
+        },
+        {
+          "text": " রা¯Íার বাঁকে ঢাল দেয়ার প্রয়োজনীয়তা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 117
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_9_recall01",
+          "question": "উপগ্রহের কেন্দ্রমুখী বল কে দেয়?",
+          "answer": "মহাকর্ষ।",
+          "source_pdf_page": 117,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0117.webp",
+      "source_pdf_pages": [
+        117,
+        121
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_3_9_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            117,
+            118,
+            119,
+            120
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0117_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0118_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0119_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0119_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0120_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0120_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0121_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0122_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কেন্দ্রমুখী বলের কারণে বৃত্তের ব্যাসার্ধ কেন্দ্রের দিকে যে ত্বরণ সৃষ্টি হয় তাই কেন্দ্রমুখী ত্বরণ।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.11765,
+              0.28434,
+              0.88806,
+              0.61503
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বৃত্তাকার পথে ঘুরাবার জন্য বস্তুর উপর কেন্দ্রমুখী বল প্রয়োগ করতে হয়।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.11765,
+              0.28434,
+              0.88806,
+              0.61503
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কেন্দ্রবিমুখী বল কেন্দ্রমুখী বলের সমান ও বিপরীত মুখী, কেন্দ্রমুখী বল ও কেন্দ্রবিমুখী বল দুটি ভিন্ন ব¯Íyর উপর প্রযুক্ত হয়।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.11765,
+              0.6226,
+              0.67966,
+              0.73561
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বৃত্তাকার পথে ঘুরবার সময় ব¯Íyর উপর বেগের দিকের সাথে লম্ব বরাবর প্রতিনিয়ত বল প্রযুক্ত হয়।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.11765,
+              0.28434,
+              0.88806,
+              0.61503
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ বলের প্রতিক্রিয়া স্বরূপ একটি বল বৃত্তের কেন্দ্রের উপর ব্যাসার্ধ বরাবর কেন্দ্রের বাইরের দিকে ক্রিয়া করে।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.11765,
+              0.28434,
+              0.88806,
+              0.61503
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) কেন্দ্রবিমুখী বলের যোগান দেয়ার জন্য (খ) কৌণিক বেগ বাড়ানোর জন্য (গ) রৈখিক বেগ বাড়ানোর জন্য (ঘ) কেন্দ্রমুখী বল যোগান দেয়ার জন্য ৪।",
+            "pdf_page": 121,
+            "bbox_normalized": [
+              0.11765,
+              0.42058,
+              0.83822,
+              0.63444
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কেন্দ্রমুখী বলের কারণে বৃত্তের ব্যাসার্ধ কেন্দ্রের দিকে যে ত্বরণ সৃষ্টি হয় তাই কেন্দ্রমুখী ত্বরণ।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.11765,
+              0.28434,
+              0.88806,
+              0.61503
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বৃত্তাকার পথে ঘুরাবার জন্য বস্তুর উপর কেন্দ্রমুখী বল প্রয়োগ করতে হয়।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.11765,
+              0.28434,
+              0.88806,
+              0.61503
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কেন্দ্রবিমুখী বল কেন্দ্রমুখী বলের সমান ও বিপরীত মুখী, কেন্দ্রমুখী বল ও কেন্দ্রবিমুখী বল দুটি ভিন্ন ব¯Íyর উপর প্রযুক্ত হয়।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.11765,
+              0.6226,
+              0.67966,
+              0.73561
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বৃত্তাকার পথে ঘুরবার সময় ব¯Íyর উপর বেগের দিকের সাথে লম্ব বরাবর প্রতিনিয়ত বল প্রযুক্ত হয়।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.11765,
+              0.28434,
+              0.88806,
+              0.61503
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কেন্দ্রমুখী বলের কারণে বৃত্তের ব্যাসার্ধ কেন্দ্রের দিকে যে ত্বরণ সৃষ্টি হয় তাই কেন্দ্রমুখী ত্বরণ।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.11765,
+              0.28434,
+              0.88806,
+              0.61503
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কেন্দ্রবিমুখী বল কেন্দ্রমুখী বলের সমান ও বিপরীত মুখী, কেন্দ্রমুখী বল ও কেন্দ্রবিমুখী বল দুটি ভিন্ন ব¯Íyর উপর প্রযুক্ত হয়।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.11765,
+              0.6226,
+              0.67966,
+              0.73561
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ বলের প্রতিক্রিয়া স্বরূপ একটি বল বৃত্তের কেন্দ্রের উপর ব্যাসার্ধ বরাবর কেন্দ্রের বাইরের দিকে ক্রিয়া করে।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.11765,
+              0.28434,
+              0.88806,
+              0.61503
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) কেন্দ্রবিমুখী বলের যোগান দেয়ার জন্য (খ) কৌণিক বেগ বাড়ানোর জন্য (গ) রৈখিক বেগ বাড়ানোর জন্য (ঘ) কেন্দ্রমুখী বল যোগান দেয়ার জন্য ৪।",
+            "pdf_page": 121,
+            "bbox_normalized": [
+              0.11765,
+              0.42058,
+              0.83822,
+              0.63444
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কেন্দ্রমুখী বল নামটি কাজের ভূমিকা বোঝায়।",
+        "কেন্দ্রমুখী বল (Centripetal Force): Fc = mv²/r = mω²r; tan θ = v²/(rg) [N]"
+      ],
+      "memory_cue": "কেন্দ্রমুখী বল নামটি কাজের ভূমিকা বোঝায়।\nকেন্দ্রমুখী বল (Centripetal Force): Fc = mv²/r = mω²r; tan θ = v²/(rg) [N]",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Centripetal Force",
+      "overview_en": "Inward net force Fc = mv²/r = mω²r keeps an object moving in a circular path; banking prevents skidding.",
+      "key_elements": [
+        {
+          "label_bn": "কেন্দ্রমুখী বল",
+          "label_en": "Centripetal Force",
+          "value": "Fc = mv²/r = mω²r; tan θ = v²/(rg)",
+          "unit": "N"
+        }
+      ]
+    },
+    {
+      "number": "3.10",
+      "title": "ব্যবহারিক-৩ : একটি ফ্লাই হুইলের জড়তার ভ্রামক নির্ণয়",
+      "printed_page": 113,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 122,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12827,
+        0.10177,
+        0.26871,
+        0.12449
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_3_10",
+      "pdf_page_end": 127,
+      "overview": "ফ্লাইহুইলে কাজ ও ঘূর্ণনশক্তির হিসাব থেকে জড়তার ভ্রামক নির্ণয় করা যায়।",
+      "description_blocks": [
+        {
+          "text": "পতনশীল ভরের শক্তি চাকা, ভর ও ঘর্ষণে ভাগ হয়। ভর বিচ্ছিন্ন হওয়ার পর ঘূর্ণন গণনায় ঘর্ষণের প্রভাব মূল্যায়ন করা হয়।",
+          "pdf_page": 122,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "ব্যবহারিক-৩ : একটি ফ্লাই হুইলের জড়তার ভ্রামক নির্ণয়",
+          "term_en": "Flywheel Formula",
+          "definition_bn": "পড়ন্ত ভরের স্থিতিশক্তি ও ফ্লাই হুইলের ঘূর্ণন গতিশক্তি থেকে জড়তার ভ্রামক নির্ণয়।",
+          "definition_en": "Finding moment of inertia of a flywheel from a falling mass experiment."
+        }
+      ],
+      "principles": [
+        {
+          "text": "mgh-এর সবটুকু শুধু চাকার গতিশক্তি নয়।",
+          "pdf_page": 122,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " ফ্লাই হুইলের জড়তার ভ্রামক নির্ণয় করতে পারবেন।",
+          "pdf_page": 122
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_10_recall01",
+          "question": "ঘর্ষণ বাদ দিলে পরীক্ষায় ভুল হতে পারে কেন?",
+          "answer": "শক্তির একটি অংশ ঘর্ষণে যায়।",
+          "source_pdf_page": 122,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0122.webp",
+      "source_pdf_pages": [
+        122,
+        123,
+        125,
+        126
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_3_10_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            126
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0122_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0123_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0123_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0124_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0125_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0126_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0126_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ফ্লাই হুইল হলো এমন একটি ভারি চাকা, যা কোনো অক্ষ দ-ের সাথে সংযুক্ত থেকে তার চারদিকে ঘুরতে পারে।",
+            "pdf_page": 122,
+            "bbox_normalized": [
+              0.11765,
+              0.27222,
+              0.88798,
+              0.32715
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি রশির এক প্রান্ত অক্ষ দন্ডের একটি পেরেক এর সাথে আটকিয়ে অক্ষ দন্ডে কয়েক পাক পেঁচিয়ে অপর প্রান্তে হুকের সাহায্যে ওজন ঝুলানো হয়।",
+            "pdf_page": 122,
+            "bbox_normalized": [
+              0.11765,
+              0.27222,
+              0.88798,
+              0.32715
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রশির প্রান্তে সংযুক্ত ভর m কে h উচ্চতা হতে স্বাধীনভাবে পড়তে দিলে বস্তুটির স্থিতিশক্তি চাকার ঘূর্ণন জনিত শক্তিতে, পড়ন্ত বস্তুর গতিশক্তিতে এবং ঘর্ষণের প্রতিকূলে সম্পন্ন কাজে রূপান্তরিত হয়।",
+            "pdf_page": 122,
+            "bbox_normalized": [
+              0.11765,
+              0.3423,
+              0.88808,
+              0.37765
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিন্দু B চিহ্নিত করতে হবে, সেখান থেকে ভরযুক্ত বস্তুটির রশি ঝুলন বিন্দু হতে মুক্ত হয়।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.14706,
+              0.48434,
+              0.88809,
+              0.53966
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউক্লিয়নের মধ্যে কোন কণার পারস্পরিক বিনিময়ের দ্বারা সবল নিউক্লিয় বলের উৎপত্তি হয়?",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.25896,
+              0.73855,
+              0.27538
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমদ্রুতিতে বৃত্তাকার পথে আবর্তনরত কোন বস্তুর ওপর ক্রিয়াশীল কেন্দ্রমুখী বলের রাশিমালা প্রতিপাদন করুন।",
+            "pdf_page": 126,
+            "bbox_normalized": [
+              0.11765,
+              0.84482,
+              0.84557,
+              0.88081
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ফ্লাই হুইল হলো এমন একটি ভারি চাকা, যা কোনো অক্ষ দ-ের সাথে সংযুক্ত থেকে তার চারদিকে ঘুরতে পারে।",
+            "pdf_page": 122,
+            "bbox_normalized": [
+              0.11765,
+              0.27222,
+              0.88798,
+              0.32715
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি রশির এক প্রান্ত অক্ষ দন্ডের একটি পেরেক এর সাথে আটকিয়ে অক্ষ দন্ডে কয়েক পাক পেঁচিয়ে অপর প্রান্তে হুকের সাহায্যে ওজন ঝুলানো হয়।",
+            "pdf_page": 122,
+            "bbox_normalized": [
+              0.11765,
+              0.27222,
+              0.88798,
+              0.32715
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রশির প্রান্তে সংযুক্ত ভর m কে h উচ্চতা হতে স্বাধীনভাবে পড়তে দিলে বস্তুটির স্থিতিশক্তি চাকার ঘূর্ণন জনিত শক্তিতে, পড়ন্ত বস্তুর গতিশক্তিতে এবং ঘর্ষণের প্রতিকূলে সম্পন্ন কাজে রূপান্তরিত হয়।",
+            "pdf_page": 122,
+            "bbox_normalized": [
+              0.11765,
+              0.3423,
+              0.88808,
+              0.37765
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিন্দু B চিহ্নিত করতে হবে, সেখান থেকে ভরযুক্ত বস্তুটির রশি ঝুলন বিন্দু হতে মুক্ত হয়।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.14706,
+              0.48434,
+              0.88809,
+              0.53966
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ফ্লাই হুইল হলো এমন একটি ভারি চাকা, যা কোনো অক্ষ দ-ের সাথে সংযুক্ত থেকে তার চারদিকে ঘুরতে পারে।",
+            "pdf_page": 122,
+            "bbox_normalized": [
+              0.11765,
+              0.27222,
+              0.88798,
+              0.32715
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউক্লিয়নের মধ্যে কোন কণার পারস্পরিক বিনিময়ের দ্বারা সবল নিউক্লিয় বলের উৎপত্তি হয়?",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.25896,
+              0.73855,
+              0.27538
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমদ্রুতিতে বৃত্তাকার পথে আবর্তনরত কোন বস্তুর ওপর ক্রিয়াশীল কেন্দ্রমুখী বলের রাশিমালা প্রতিপাদন করুন।",
+            "pdf_page": 126,
+            "bbox_normalized": [
+              0.11765,
+              0.84482,
+              0.84557,
+              0.88081
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "mgh-এর সবটুকু শুধু চাকার গতিশক্তি নয়।",
+        "ঘূর্ণন শক্তি (Rotational KE): Ek = ½Iω² [J]"
+      ],
+      "memory_cue": "mgh-এর সবটুকু শুধু চাকার গতিশক্তি নয়।\nঘূর্ণন শক্তি (Rotational KE): Ek = ½Iω² [J]",
+      "formula_ids": [
+        "rotational_energy"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Practical-3: Moment of Inertia of a Flywheel",
+      "overview_en": "Determines flywheel moment of inertia using falling mass potential energy and rotational energy.",
+      "key_elements": [
+        {
+          "label_bn": "ঘূর্ণন শক্তি",
+          "label_en": "Rotational KE",
+          "value": "Ek = ½Iω²",
+          "unit": "J"
+        }
+      ]
+    }
+  ]
+}

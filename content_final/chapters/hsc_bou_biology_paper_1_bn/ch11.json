@@ -1,0 +1,3522 @@
+{
+  "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+  "number": "11",
+  "title": "উদ্ভিদ শারীরতত্ত্ব",
+  "pdf_page_start": 201,
+  "pdf_page_end": 245,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_biology_paper_1_bn",
+  "lessons": [
+    {
+      "number": "11.1",
+      "title": "উদ্ভিদের খনিজ লবণ পরিশোষণ প্রক্রিয়া",
+      "printed_page": 190,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 202,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.13098,
+        0.10515,
+        0.26421,
+        0.12788
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_11_1",
+      "pdf_page_end": 204,
+      "overview": "মূল মাটি থেকে mineral ion নির্বাচনীভাবে গ্রহণ করে।",
+      "description_blocks": [
+        {
+          "text": "পানি ও খনিজ শোষণ সম্পর্কিত হলেও এক প্রক্রিয়া নয়। membrane transporter ও electrochemical gradient গুরুত্বপূর্ণ।",
+          "pdf_page": 202,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ion uptake আর osmosis আলাদা।",
+          "pdf_page": 202,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• উদ্ভিদের খনিজ লবণ পরিশোষণ প্রক্রিয়া ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 202
+        },
+        {
+          "text": "• উদ্ভিদের খনিজ লবণ পরিশোষণের অঙ্গ এবং প্রকারভেদ উল্লেখ করতে পারবেন।",
+          "pdf_page": 202
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_1_recall01",
+          "question": "অভিস্রবণ প্রধানত কোন পদার্থের চলন?",
+          "answer": "পানির।",
+          "source_pdf_page": 202,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0202.webp",
+      "source_pdf_pages": [
+        202
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উদ্ভিদের বৃদ্ধি ও গঠনের জন্য প্রয়োজনীয় মৌলিক পদার্থের কতগুলো মাটিস্থ খনিজ লবণ থেকে আয়নাকারে শোষণ করে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.12627,
+              0.80115,
+              0.87896,
+              0.83754
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উদ্ভিদের খনিজ লবণ পরিশোষণ প্রক্রিয়া : বহুকাল পূর্ব হতেই প্রচলিত আছে যে, উদ্ভিদের বৃদ্ধি ও গঠনের জন্য বেশ কিছু মৌলিক পদার্থ প্রয়োজন।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.11765,
+              0.28024,
+              0.88806,
+              0.3939
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ি চ ত্র ১১.১ : উদ্ভিদের খনিজ লবণ পরিশোষণ অঙ্গ প্রকারভেদ : লবণ পরিশোষণ একটি জটিল প্রক্রিয়া।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.11765,
+              0.53145,
+              0.88804,
+              0.64448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্ভিদের খনিজ লবণ পরিশোষণের অঙ্গ : মূলের অগ্রভাগের কোষ বিভাজন অঞ্চলের নতুন সৃষ্ট কোষগুলোই লবণ পরিশোষণে অধিক সক্রিয়।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.11765,
+              0.37694,
+              0.88762,
+              0.50933
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্ভিদ নিজের জন্য প্রয়োজনীয় মৌলিক পদার্থের বেশিরভাগ মাটিস্থ খনিজ লবণ থেকে আয়নাকারে শোষণ করে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.11765,
+              0.28024,
+              0.88806,
+              0.3939
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে C, H, O প্রভৃতি মৌলিক উপাদানগুলো উদ্ভিদ বায়ু ও পানি হতে সংগ্রহ করে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.11765,
+              0.28024,
+              0.88806,
+              0.3939
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উদ্ভিদের বৃদ্ধি ও গঠনের জন্য প্রয়োজনীয় মৌলিক পদার্থের কতগুলো মাটিস্থ খনিজ লবণ থেকে আয়নাকারে শোষণ করে।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.12627,
+              0.80115,
+              0.87896,
+              0.83754
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উদ্ভিদের খনিজ লবণ পরিশোষণ প্রক্রিয়া : বহুকাল পূর্ব হতেই প্রচলিত আছে যে, উদ্ভিদের বৃদ্ধি ও গঠনের জন্য বেশ কিছু মৌলিক পদার্থ প্রয়োজন।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.11765,
+              0.28024,
+              0.88806,
+              0.3939
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ি চ ত্র ১১.১ : উদ্ভিদের খনিজ লবণ পরিশোষণ অঙ্গ প্রকারভেদ : লবণ পরিশোষণ একটি জটিল প্রক্রিয়া।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.11765,
+              0.53145,
+              0.88804,
+              0.64448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্ভিদের খনিজ লবণ পরিশোষণের অঙ্গ : মূলের অগ্রভাগের কোষ বিভাজন অঞ্চলের নতুন সৃষ্ট কোষগুলোই লবণ পরিশোষণে অধিক সক্রিয়।",
+            "pdf_page": 202,
+            "bbox_normalized": [
+              0.11765,
+              0.37694,
+              0.88762,
+              0.50933
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ion uptake আর osmosis আলাদা।"
+      ],
+      "memory_cue": "ion uptake আর osmosis আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.2",
+      "title": "আধুনিক মতবাদসহ সক্রিয় ও নিষ্ক্রিয় পরিশোষণ প্রক্রিয়া",
+      "printed_page": 192,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 204,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12157,
+        0.1003,
+        0.25698,
+        0.12303
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_11_2",
+      "pdf_page_end": 206,
+      "overview": "নিষ্ক্রিয় পরিবহনে অনুকূল gradient, সক্রিয়তে শক্তিনির্ভর বিপরীত gradient পরিবহন হতে পারে।",
+      "description_blocks": [
+        {
+          "text": "active transport সরাসরি ATP বা পরোক্ষ coupling ব্যবহার করতে পারে। channel ও carrier-এর ভূমিকা আলাদা হতে পারে।",
+          "pdf_page": 204,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শক্তি ও gradient-এর দিক দেখো।",
+          "pdf_page": 204,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• নিষ্ক্রিয় ও সক্রিয় লবণ পরিশোষণ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 204
+        },
+        {
+          "text": "• নিষ্ক্রিয় ও সক্রিয় লবণ পরিশোষণের মতবাদগুলো উল্লেখ করতে পারবেন।",
+          "pdf_page": 204
+        },
+        {
+          "text": "• সক্রিয় লবণ পরিশোষণের আধুনিক মতবাদগুলো বর্ণনা করতে পারবেন।",
+          "pdf_page": 204
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_2_recall01",
+          "question": "gradient-এর বিরুদ্ধে ion জমাতে কী লাগে?",
+          "answer": "উপযুক্ত শক্তিসংযুক্ত transport।",
+          "source_pdf_page": 204,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0204.webp",
+      "source_pdf_pages": [
+        204,
+        205
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_11_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            205
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যৌগ, বহিঃস্থ দ্রবণ নিষ্ক্রিয় লবণ পরিশোষণ : এ শোষণ প্রক্রিয়ায় কোন বিপাকীয় শক্তি বা ATP এর প্রয়োজন হয় না বলে একে নিষ্ক্রিয় পরিশোষণ বলা হয়।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.28448,
+              0.88804,
+              0.90212
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লবণ পরিশোষণের যে প্রক্রিয়ায় কোন বিপাকীয় শক্তি বা ATP এর প্রয়োজন হয় না তাকে নিষ্ক্রিয় লবণ পরিশোষণ বলা হয়।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.12627,
+              0.47842,
+              0.87902,
+              0.59145
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "লবণ পরিশোষণের যে প্রক্রিয়ায় বিপাকীয় শক্তি বা ATP এর প্রয়োজন হয় তাকে সক্রিয় লবণ পরিশোষণ বলা হয়।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.12627,
+              0.47842,
+              0.87902,
+              0.59145
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "নিষ্ক্রিয় লবণ পরিশোষণের মতবাদগুলো হলো- (১) ব্যাপন মতবাদ, (২) আয়ন বিনিময় মতবাদ, (৩) মাস ফ্লো মতবাদ এবং (৪) ডোন্যান ইকুইলিব্রিয়াম মতবাদ।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.12627,
+              0.47842,
+              0.87902,
+              0.59145
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সক্রিয় লবণ পরিশোষণের মতবাদগুলো হলো- (১) আয়ন বাহক মতবাদ, (২) সাইটোক্রোম-পাম্প বা অ্যানায়ন শ্বসন মতবাদ এবং (৩) প্রোটন-অ্যানায়ন কো-ট্রান্সপোর্ট মতবাদ।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.12627,
+              0.47842,
+              0.87902,
+              0.59145
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ প্রক্রিয়ায় উদ্ভিদের খনিজ লবণ শোষণ ব্যাপন প্রক্রিয়ায় ঘটে।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.12627,
+              0.47842,
+              0.87902,
+              0.59145
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যৌগ, বহিঃস্থ দ্রবণ নিষ্ক্রিয় লবণ পরিশোষণ : এ শোষণ প্রক্রিয়ায় কোন বিপাকীয় শক্তি বা ATP এর প্রয়োজন হয় না বলে একে নিষ্ক্রিয় পরিশোষণ বলা হয়।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.28448,
+              0.88804,
+              0.90212
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লবণ পরিশোষণের যে প্রক্রিয়ায় কোন বিপাকীয় শক্তি বা ATP এর প্রয়োজন হয় না তাকে নিষ্ক্রিয় লবণ পরিশোষণ বলা হয়।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.12627,
+              0.47842,
+              0.87902,
+              0.59145
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "লবণ পরিশোষণের যে প্রক্রিয়ায় বিপাকীয় শক্তি বা ATP এর প্রয়োজন হয় তাকে সক্রিয় লবণ পরিশোষণ বলা হয়।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.12627,
+              0.47842,
+              0.87902,
+              0.59145
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "নিষ্ক্রিয় লবণ পরিশোষণের মতবাদগুলো হলো- (১) ব্যাপন মতবাদ, (২) আয়ন বিনিময় মতবাদ, (৩) মাস ফ্লো মতবাদ এবং (৪) ডোন্যান ইকুইলিব্রিয়াম মতবাদ।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.12627,
+              0.47842,
+              0.87902,
+              0.59145
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যৌগ, বহিঃস্থ দ্রবণ নিষ্ক্রিয় লবণ পরিশোষণ : এ শোষণ প্রক্রিয়ায় কোন বিপাকীয় শক্তি বা ATP এর প্রয়োজন হয় না বলে একে নিষ্ক্রিয় পরিশোষণ বলা হয়।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.28448,
+              0.88804,
+              0.90212
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিষ্ক্রিয় লবণ পরিশোষণের মতবাদগুলো হলো- (১) ব্যাপন মতবাদ, (২) আয়ন বিনিময় মতবাদ, (৩) মাস ফ্লো মতবাদ এবং (৪) ডোন্যান ইকুইলিব্রিয়াম মতবাদ।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.12627,
+              0.47842,
+              0.87902,
+              0.59145
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সক্রিয় লবণ পরিশোষণের মতবাদগুলো হলো- (১) আয়ন বাহক মতবাদ, (২) সাইটোক্রোম-পাম্প বা অ্যানায়ন শ্বসন মতবাদ এবং (৩) প্রোটন-অ্যানায়ন কো-ট্রান্সপোর্ট মতবাদ।",
+            "pdf_page": 205,
+            "bbox_normalized": [
+              0.12627,
+              0.47842,
+              0.87902,
+              0.59145
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শক্তি ও gradient-এর দিক দেখো।"
+      ],
+      "memory_cue": "শক্তি ও gradient-এর দিক দেখো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.3",
+      "title": "সক্রিয় ও নিষ্ক্রিয় লবণ পরিশোষণ প্রক্রিয়ার মধ্যে তুলনা",
+      "printed_page": 194,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 206,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12118,
+        0.11061,
+        0.25748,
+        0.13333
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_11_3",
+      "pdf_page_end": 208,
+      "overview": "সক্রিয় ও নিষ্ক্রিয় শোষণের পার্থক্য শক্তিনির্ভরতা ও gradient-এ।",
+      "description_blocks": [
+        {
+          "text": "সব membrane transport-কে সরল diffusion বলা যায় না। respiratory inhibition active uptake-কে প্রভাবিত করতে পারে।",
+          "pdf_page": 206,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পরিবহনের পথ ও চালক আলাদা করে পড়ো।",
+          "pdf_page": 206,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• সক্রিয় এবং নিষ্ক্রিয় লবণ পরিশোষণের মধ্যে সাদৃশ্য উল্লেখ করতে পারবেন।",
+          "pdf_page": 206
+        },
+        {
+          "text": "• সক্রিয় এবং নিষ্ক্রিয় লবণ পরিশোষণের মধ্যে বৈসাদৃশ্য তুলে ধরতে পারবেন।",
+          "pdf_page": 206
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_3_recall01",
+          "question": "facilitated diffusion কি ATP-নির্ভর uphill transport?",
+          "answer": "না; অনুকূল gradient-এ চলে।",
+          "source_pdf_page": 206,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0206.webp",
+      "source_pdf_pages": [
+        206,
+        207
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_11_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            208
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সক্রিয় এবং নিষ্ক্রিয় লবণ পরিশোষণের মধ্যে লবণ পরিশোষণ প্রক্রিয়া এবং আয়নের দ্রবণের ক্ষেত্রে সাদৃশ্য দেখা যায়।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.12627,
+              0.83024,
+              0.87893,
+              0.88539
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অপরদিকে বিপাকীয় শক্তি, শ্বসন হার, ক্যাটায়ন ও অ্যানায়ন শোষণ, আয়ন বাহক এবং এনজাইমের ক্ষেত্রে বৈসাদৃশ্য পরিলক্ষিত হয়।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.12627,
+              0.83024,
+              0.87893,
+              0.88539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "লবণ পরিশোষণ প্রক্রিয়া এ প্রক্রিয়ায় লবণ আয়ন হিসেবে পরিশোষিত হয়।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.11765,
+              0.38812,
+              0.83305,
+              0.44358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাদৃশ্যের বিষয় সক্রিয় লবণ পরিশোষণ নিষ্ক্রিয় লবণ পরিশোষণ ১।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.11765,
+              0.38812,
+              0.83305,
+              0.44358
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বৈসাদৃশ্যের বিষয় সক্রিয় লবণ পরিশোষণ নিষ্ক্রিয় লবণ পরিশোষণ ১।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.12627,
+              0.5363,
+              0.87898,
+              0.67176
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(খ) সক্রিয় লবণ পরিশোষণে ক্যাটায়ন ও অ্যানায়ন শোষণ একই সাথে সংঘটিত হয়।",
+            "pdf_page": 207,
+            "bbox_normalized": [
+              0.11765,
+              0.13145,
+              0.78725,
+              0.24752
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সক্রিয় এবং নিষ্ক্রিয় লবণ পরিশোষণের মধ্যে লবণ পরিশোষণ প্রক্রিয়া এবং আয়নের দ্রবণের ক্ষেত্রে সাদৃশ্য দেখা যায়।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.12627,
+              0.83024,
+              0.87893,
+              0.88539
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অপরদিকে বিপাকীয় শক্তি, শ্বসন হার, ক্যাটায়ন ও অ্যানায়ন শোষণ, আয়ন বাহক এবং এনজাইমের ক্ষেত্রে বৈসাদৃশ্য পরিলক্ষিত হয়।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.12627,
+              0.83024,
+              0.87893,
+              0.88539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "লবণ পরিশোষণ প্রক্রিয়া এ প্রক্রিয়ায় লবণ আয়ন হিসেবে পরিশোষিত হয়।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.11765,
+              0.38812,
+              0.83305,
+              0.44358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাদৃশ্যের বিষয় সক্রিয় লবণ পরিশোষণ নিষ্ক্রিয় লবণ পরিশোষণ ১।",
+            "pdf_page": 206,
+            "bbox_normalized": [
+              0.11765,
+              0.38812,
+              0.83305,
+              0.44358
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পরিবহনের পথ ও চালক আলাদা করে পড়ো।"
+      ],
+      "memory_cue": "পরিবহনের পথ ও চালক আলাদা করে পড়ো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.4",
+      "title": "পত্ররন্ধ্র",
+      "printed_page": 196,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 208,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12118,
+        0.11576,
+        0.25739,
+        0.13848
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_11_4",
+      "pdf_page_end": 210,
+      "overview": "পত্ররন্ধ্র epidermis-এর pore, যা guard cell ঘিরে রাখে।",
+      "description_blocks": [
+        {
+          "text": "গ্যাসীয় বিনিময় ও transpiration-এর প্রধান নিয়ন্ত্রিত পথ। guard cell-এর গঠন ও turgor pore-এর আকার বদলায়।",
+          "pdf_page": 208,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "pore ও guard cell আলাদা অংশ।",
+          "pdf_page": 208,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পত্ররন্ধ্র সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 208
+        },
+        {
+          "text": "• একটি পত্ররন্ধ্রের চিহ্নিত চিত্র অঙ্কন করতে পারবেন।",
+          "pdf_page": 208
+        },
+        {
+          "text": "• একটি পত্ররন্ধ্রের গঠন ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 208
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_4_recall01",
+          "question": "stoma-এর দুই পাশের কোষ কী?",
+          "answer": "Guard cell।",
+          "source_pdf_page": 208,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0208.webp",
+      "source_pdf_pages": [
+        208,
+        209
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_11_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            208,
+            210
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মরুজ ও লবণাক্ত মাটির উদ্ভিদের পত্ররন্ধ্র সাধারণত পাতার ত্বকীয় অঞ্চল থেকে বেশ ভেতরের দিকে লুকিয়ে অবস্থান করে, এ জাতীয় পত্ররন্ধ্রকে বলে লুক্কায়িত পত্ররন্ধ্র।",
+            "pdf_page": 208,
+            "bbox_normalized": [
+              0.11765,
+              0.31842,
+              0.88807,
+              0.56691
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পত্ররন্ধ্র (Stomata) : পত্ররন্ধ্র উদ্ভিদের এক প্রকার গ্যাসীয় বিনিময় অঙ্গ।",
+            "pdf_page": 208,
+            "bbox_normalized": [
+              0.11765,
+              0.31842,
+              0.88807,
+              0.56691
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিষমপৃষ্ঠ পাতার নিম্ন ত্বকে, ভাসমান জলজ উদ্ভিদের উর্ধ্ব ত্বকে, সমদ্বিপৃষ্ঠ পাতার উভয় ত্বকে পত্ররন্ধ্র থাকে।",
+            "pdf_page": 208,
+            "bbox_normalized": [
+              0.11765,
+              0.31842,
+              0.88807,
+              0.56691
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্ভিদের কচি কান্ড এবং পাতার ঊর্ধ্ব ও নিম্নতলের বহিঃত্বকে অবস্থিত দুটি রক্ষীকোষ দিয়ে পরিবেষ্টিত সূক্ষ্ণ রন্ধ্রকে পত্ররন্ধ্র বলে।",
+            "pdf_page": 209,
+            "bbox_normalized": [
+              0.12627,
+              0.13873,
+              0.87897,
+              0.21327
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অধিকাংশ উদ্ভিদের পত্ররন্ধ্র সকাল ১০-১১টা এবং বিকাল ২-৩টায় পূর্ণ খোলা থাকে।",
+            "pdf_page": 209,
+            "bbox_normalized": [
+              0.12627,
+              0.13873,
+              0.87897,
+              0.21327
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অন্যান্য সময় আংশিক খোলা থাকে এবং রাত্রে সাধারণত বন্ধ থাকে।",
+            "pdf_page": 209,
+            "bbox_normalized": [
+              0.12627,
+              0.13873,
+              0.87897,
+              0.21327
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মরুজ ও লবণাক্ত মাটির উদ্ভিদের পত্ররন্ধ্র সাধারণত পাতার ত্বকীয় অঞ্চল থেকে বেশ ভেতরের দিকে লুকিয়ে অবস্থান করে, এ জাতীয় পত্ররন্ধ্রকে বলে লুক্কায়িত পত্ররন্ধ্র।",
+            "pdf_page": 208,
+            "bbox_normalized": [
+              0.11765,
+              0.31842,
+              0.88807,
+              0.56691
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পত্ররন্ধ্র (Stomata) : পত্ররন্ধ্র উদ্ভিদের এক প্রকার গ্যাসীয় বিনিময় অঙ্গ।",
+            "pdf_page": 208,
+            "bbox_normalized": [
+              0.11765,
+              0.31842,
+              0.88807,
+              0.56691
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিষমপৃষ্ঠ পাতার নিম্ন ত্বকে, ভাসমান জলজ উদ্ভিদের উর্ধ্ব ত্বকে, সমদ্বিপৃষ্ঠ পাতার উভয় ত্বকে পত্ররন্ধ্র থাকে।",
+            "pdf_page": 208,
+            "bbox_normalized": [
+              0.11765,
+              0.31842,
+              0.88807,
+              0.56691
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্ভিদের কচি কান্ড এবং পাতার ঊর্ধ্ব ও নিম্নতলের বহিঃত্বকে অবস্থিত দুটি রক্ষীকোষ দিয়ে পরিবেষ্টিত সূক্ষ্ণ রন্ধ্রকে পত্ররন্ধ্র বলে।",
+            "pdf_page": 209,
+            "bbox_normalized": [
+              0.12627,
+              0.13873,
+              0.87897,
+              0.21327
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "মরুজ ও লবণাক্ত মাটির উদ্ভিদের পত্ররন্ধ্র সাধারণত পাতার ত্বকীয় অঞ্চল থেকে বেশ ভেতরের দিকে লুকিয়ে অবস্থান করে, এ জাতীয় পত্ররন্ধ্রকে বলে লুক্কায়িত পত্ররন্ধ্র।",
+            "pdf_page": 208,
+            "bbox_normalized": [
+              0.11765,
+              0.31842,
+              0.88807,
+              0.56691
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্ভিদের কচি কান্ড এবং পাতার ঊর্ধ্ব ও নিম্নতলের বহিঃত্বকে অবস্থিত দুটি রক্ষীকোষ দিয়ে পরিবেষ্টিত সূক্ষ্ণ রন্ধ্রকে পত্ররন্ধ্র বলে।",
+            "pdf_page": 209,
+            "bbox_normalized": [
+              0.12627,
+              0.13873,
+              0.87897,
+              0.21327
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "pore ও guard cell আলাদা অংশ।"
+      ],
+      "memory_cue": "pore ও guard cell আলাদা অংশ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.5",
+      "title": "পত্ররন্ধ্র উন্মুক্ত ও বন্ধ হওয়ার কৌশল",
+      "printed_page": 198,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 210,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12118,
+        0.11727,
+        0.25746,
+        0.14
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_11_5",
+      "pdf_page_end": 212,
+      "overview": "guard cell-এর জলীয় অবস্থা ও ion পরিবর্তনে stomata খোলে-বন্ধ হয়।",
+      "description_blocks": [
+        {
+          "text": "solute বাড়লে জলগ্রহণ ও turgor বাড়তে পারে। পরিবেশ ও signal pathway এ প্রক্রিয়া নিয়ন্ত্রণ করে; শুধু আলো থাকলেই সবসময় খোলা নয়।",
+          "pdf_page": 210,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ion movement → water movement → turgor।",
+          "pdf_page": 210,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পত্ররন্ধ্র খোলা ও বন্ধ হওয়ার কৌশল ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 210
+        },
+        {
+          "text": "• পত্ররন্ধ্র খোলা ও বন্ধ হওয়ার মতবাদগুলো উল্লেখ করতে পারবেন।",
+          "pdf_page": 210
+        },
+        {
+          "text": "• পত্ররন্ধ্র খোলা ও বন্ধ হওয়ার আধুনিক মতবাদ বর্ণনা করতে পারবেন।",
+          "pdf_page": 210
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_5_recall01",
+          "question": "জলাভাবের signal কী ফল দিতে পারে?",
+          "answer": "Stomatal closure।",
+          "source_pdf_page": 210,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0210.webp",
+      "source_pdf_pages": [
+        210,
+        211
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_11_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            210,
+            212
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কী কী কারণে পত্ররন্ধ্র খোলে ও বন্ধ হয় তার কিছু মতবাদ উল্লেখ করা হলো- (ক) অভিস্রবণীয় মতবাদ, (খ) স্টার্চ-গ্লুকোজ পরস্পর রূপান্তর মতবাদ এবং (গ) প্রোটন প্রবাহ মতবাদ বা আয়ন প্রবাহ মতবাদ ইত্যাদি।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.11765,
+              0.32752,
+              0.88804,
+              0.86967
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ মতবাদ অনুসারে পত্ররন্ধ্র বন্ধ এবং খোলা রাখার বিষয়ে পটাসিয়াম আয়ন (K+) কে দায়ী করা হয়।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.11765,
+              0.32752,
+              0.88804,
+              0.86967
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পত্ররন্ধ্রের খোলা ও বন্ধ হওয়ার মতবাদগুলো হলো- অভিস্রবণীয় মতবাদ, স্টার্চ-গ্লুকোজ পরস্পর রূপান্তর মতবাদ, প্রোটন প্রবাহ মতবাদ বা আয়ন প্রবাহ মতবাদ ইত্যাদি।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12627,
+              0.256,
+              0.87891,
+              0.33058
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পত্ররন্ধ্র বন্ধ এবং খোলা রাখার বিষয়ে পটাসিয়াম আয়ন (K+) কে দায়ী করা হয়।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12627,
+              0.256,
+              0.87891,
+              0.33058
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পত্ররন্ধ্রের খোলা ও বন্ধ হওয়া রক্ষীকোষদ্বয়ের গঠন ও স্ফীতির উপর নির্ভরশীল।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12627,
+              0.256,
+              0.87891,
+              0.33058
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এর ফলে পানি রক্ষী কোষ থেকে বের হয়ে আসে এবং পত্ররন্ধ্র বন্ধ হয়।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.11765,
+              0.09145,
+              0.888,
+              0.12721
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কী কী কারণে পত্ররন্ধ্র খোলে ও বন্ধ হয় তার কিছু মতবাদ উল্লেখ করা হলো- (ক) অভিস্রবণীয় মতবাদ, (খ) স্টার্চ-গ্লুকোজ পরস্পর রূপান্তর মতবাদ এবং (গ) প্রোটন প্রবাহ মতবাদ বা আয়ন প্রবাহ মতবাদ ইত্যাদি।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.11765,
+              0.32752,
+              0.88804,
+              0.86967
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ মতবাদ অনুসারে পত্ররন্ধ্র বন্ধ এবং খোলা রাখার বিষয়ে পটাসিয়াম আয়ন (K+) কে দায়ী করা হয়।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.11765,
+              0.32752,
+              0.88804,
+              0.86967
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পত্ররন্ধ্রের খোলা ও বন্ধ হওয়ার মতবাদগুলো হলো- অভিস্রবণীয় মতবাদ, স্টার্চ-গ্লুকোজ পরস্পর রূপান্তর মতবাদ, প্রোটন প্রবাহ মতবাদ বা আয়ন প্রবাহ মতবাদ ইত্যাদি।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12627,
+              0.256,
+              0.87891,
+              0.33058
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পত্ররন্ধ্র বন্ধ এবং খোলা রাখার বিষয়ে পটাসিয়াম আয়ন (K+) কে দায়ী করা হয়।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12627,
+              0.256,
+              0.87891,
+              0.33058
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কী কী কারণে পত্ররন্ধ্র খোলে ও বন্ধ হয় তার কিছু মতবাদ উল্লেখ করা হলো- (ক) অভিস্রবণীয় মতবাদ, (খ) স্টার্চ-গ্লুকোজ পরস্পর রূপান্তর মতবাদ এবং (গ) প্রোটন প্রবাহ মতবাদ বা আয়ন প্রবাহ মতবাদ ইত্যাদি।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.11765,
+              0.32752,
+              0.88804,
+              0.86967
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পত্ররন্ধ্রের খোলা ও বন্ধ হওয়ার মতবাদগুলো হলো- অভিস্রবণীয় মতবাদ, স্টার্চ-গ্লুকোজ পরস্পর রূপান্তর মতবাদ, প্রোটন প্রবাহ মতবাদ বা আয়ন প্রবাহ মতবাদ ইত্যাদি।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.12627,
+              0.256,
+              0.87891,
+              0.33058
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ion movement → water movement → turgor।"
+      ],
+      "memory_cue": "ion movement → water movement → turgor।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.6",
+      "title": "পত্ররন্ধ্রীয় প্রস্বেদন প্রক্রিয়া",
+      "printed_page": 200,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 212,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12157,
+        0.12606,
+        0.25717,
+        0.14879
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_11_6",
+      "pdf_page_end": 214,
+      "overview": "পত্ররন্ধ্র দিয়ে জলীয়বাষ্প বের হওয়া stomatal transpiration।",
+      "description_blocks": [
+        {
+          "text": "পাতার সিক্ত ভেতর ও বাইরের বাতাসের gradient-এ vapor যায়। তাপ,বায়ু,আর্দ্রতা ও pore opening হার প্রভাবিত করে।",
+          "pdf_page": 212,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "জলীয়বাষ্পের gradient মুখ্য।",
+          "pdf_page": 212,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• প্রস্বেদন সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 212
+        },
+        {
+          "text": "• প্রস্বেদনের প্রকারভেদ উল্লেখ করতে পারবেন।",
+          "pdf_page": 212
+        },
+        {
+          "text": "• পত্ররন্ধ্রীয় প্রস্বেদন প্রক্রিয়া বর্ণনা করতে পারবেন।",
+          "pdf_page": 212
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_6_recall01",
+          "question": "বাইরের আর্দ্রতা বাড়লে সাধারণত transpiration কী হয়?",
+          "answer": "কমতে পারে, অন্যান্য শর্ত একই হলে।",
+          "source_pdf_page": 212,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0212.webp",
+      "source_pdf_pages": [
+        212,
+        213
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_11_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            212,
+            213,
+            214
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যে শারীরতাত্ত্বিক প্রক্রিয়ায় উদ্ভিদদেহ থেকে পানি বাষ্পাকারে বের হয়ে যায় তাকে প্রস্বেদন বলে।",
+            "pdf_page": 212,
+            "bbox_normalized": [
+              0.11765,
+              0.33933,
+              0.88803,
+              0.6663
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পত্ররন্ধ্রের মধ্য দিয়ে সংঘটিত প্রস্বেদনকে পত্ররন্ধ্রীয় প্রস্বেদন বলা হয়।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.12627,
+              0.51145,
+              0.87902,
+              0.60509
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উদ্ভিদের দেহ থেকে পানি বাষ্পাকারে বের হয়ে যাওয়াকে প্রস্বেদন বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.12627,
+              0.51145,
+              0.87902,
+              0.60509
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উদ্ভিদের কান্ড এবং পাতার বহিঃত্বকের উপর কিউটিন (কিউটিকল বলে) এর ভেতর দিয়ে সংঘটিত প্রস্বেদন হলো ত্বকীয় প্রস্বেদন।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.12627,
+              0.51145,
+              0.87902,
+              0.60509
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "লেন্টিসেলের মধ্য দিয়ে ভেতরের টিস্যু থেকে পানি বাষ্পাকারে বের হয়ে যাওয়াকে লেন্টিকুলার প্রস্বেদন বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.12627,
+              0.51145,
+              0.87902,
+              0.60509
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যথা- (ক) পত্ররন্ধ্রীয় প্রস্বেদন, (খ) ত্বকীয় প্রস্বেদন এবং (গ) লেন্টিকুলার প্রস্বেদন।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.12627,
+              0.51145,
+              0.87902,
+              0.60509
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যে শারীরতাত্ত্বিক প্রক্রিয়ায় উদ্ভিদদেহ থেকে পানি বাষ্পাকারে বের হয়ে যায় তাকে প্রস্বেদন বলে।",
+            "pdf_page": 212,
+            "bbox_normalized": [
+              0.11765,
+              0.33933,
+              0.88803,
+              0.6663
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পত্ররন্ধ্রের মধ্য দিয়ে সংঘটিত প্রস্বেদনকে পত্ররন্ধ্রীয় প্রস্বেদন বলা হয়।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.12627,
+              0.51145,
+              0.87902,
+              0.60509
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উদ্ভিদের দেহ থেকে পানি বাষ্পাকারে বের হয়ে যাওয়াকে প্রস্বেদন বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.12627,
+              0.51145,
+              0.87902,
+              0.60509
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উদ্ভিদের কান্ড এবং পাতার বহিঃত্বকের উপর কিউটিন (কিউটিকল বলে) এর ভেতর দিয়ে সংঘটিত প্রস্বেদন হলো ত্বকীয় প্রস্বেদন।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.12627,
+              0.51145,
+              0.87902,
+              0.60509
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যে শারীরতাত্ত্বিক প্রক্রিয়ায় উদ্ভিদদেহ থেকে পানি বাষ্পাকারে বের হয়ে যায় তাকে প্রস্বেদন বলে।",
+            "pdf_page": 212,
+            "bbox_normalized": [
+              0.11765,
+              0.33933,
+              0.88803,
+              0.6663
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্ভিদের দেহ থেকে পানি বাষ্পাকারে বের হয়ে যাওয়াকে প্রস্বেদন বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.12627,
+              0.51145,
+              0.87902,
+              0.60509
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "উদ্ভিদের কান্ড এবং পাতার বহিঃত্বকের উপর কিউটিন (কিউটিকল বলে) এর ভেতর দিয়ে সংঘটিত প্রস্বেদন হলো ত্বকীয় প্রস্বেদন।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.12627,
+              0.51145,
+              0.87902,
+              0.60509
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "লেন্টিসেলের মধ্য দিয়ে ভেতরের টিস্যু থেকে পানি বাষ্পাকারে বের হয়ে যাওয়াকে লেন্টিকুলার প্রস্বেদন বলে।",
+            "pdf_page": 213,
+            "bbox_normalized": [
+              0.12627,
+              0.51145,
+              0.87902,
+              0.60509
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "জলীয়বাষ্পের gradient মুখ্য।"
+      ],
+      "memory_cue": "জলীয়বাষ্পের gradient মুখ্য।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.7",
+      "title": "ব্যবহারিক- পত্ররন্ধ্রের চিত্র অঙ্কন করে বিভিন্ন অংশ চিহ্নিতকরণ",
+      "printed_page": 202,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 214,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12392,
+        0.09939,
+        0.26034,
+        0.12212
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_11_7",
+      "pdf_page_end": 215,
+      "overview": "stomatal চিত্রে guard cell,pore ও epidermal cell দেখাতে হয়।",
+      "description_blocks": [
+        {
+          "text": "স্থায়ী slide বা উপযুক্ত epidermal preparation-এ যা দেখা যায় তা পর্যবেক্ষণ করো। diagram-এ অংশের অনুপাত ও label পরিষ্কার রাখো।",
+          "pdf_page": 214,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "চিত্র গঠনের সম্পর্ক দেখায়।",
+          "pdf_page": 214,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "একটি পত্ররন্ধ্রের চিত্র এঁকে এর বিভিন্ন অংশ চিহ্নিত করতে পারবেন।",
+          "pdf_page": 214
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_7_recall01",
+          "question": "guard cell কোন কাজ করে?",
+          "answer": "Pore-এর opening নিয়ন্ত্রণ।",
+          "source_pdf_page": 214,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0214.webp",
+      "source_pdf_pages": [
+        214
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_11_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            214
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "একটি পত্ররন্ধ্র পর্যবেক্ষণ করলে রন্ধ্র, ক্লোরোপ্লাস্ট, রক্ষী কোষ ইত্যাদি অংশ দেখা যাবে।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.12627,
+              0.76085,
+              0.87897,
+              0.79964
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এছাড়াও পাতার ত্বকে রক্ষীকোষের পাশে সহকারি কোষ দেখা যায়।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.12627,
+              0.76085,
+              0.87897,
+              0.79964
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চিত্র ১১.৭ : পত্ররন্ধ্র পর্যবেক্ষণ পর্যবেক্ষণ : পত্ররন্ধ্রের গঠন সুন্দরভাবে দেখা যাবে এবং দেখে দেখে পত্ররন্ধ্রের একটি চিত্র অঙ্কন করুন।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.61024,
+              0.88801,
+              0.66661
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রয়োজনীয় উপকরণ : গাছ হতে আনা একটি পাতা (পাতা মসৃণ হলে ভাল কারণ রোমশ হলে পিল নিতে অসুবিধা হয়), চিমটা, কাঁচের বাটি, পানি, আলোক অণুবীক্ষণযন্ত্র, গ্লিসারিন, স্লাইড এবং কভার স্লিপ।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.26479,
+              0.98686,
+              0.38327
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কার্যপদ্ধতি : চিমটার সাহায্যে পাতার নিচের পৃষ্ঠ থেকে পিলের ন্যায় করে ত্বকের আস্তর উঠিয়ে কাঁচের বাটিতে রাখা পানিতে রাখুন।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.26479,
+              0.98686,
+              0.38327
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরে একটি কাঁচের স্লাইডে এক ফোঁটা পানি নিয়ে তাতে ঐ পিলটা রাখুন।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.26479,
+              0.98686,
+              0.38327
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "একটি পত্ররন্ধ্র পর্যবেক্ষণ করলে রন্ধ্র, ক্লোরোপ্লাস্ট, রক্ষী কোষ ইত্যাদি অংশ দেখা যাবে।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.12627,
+              0.76085,
+              0.87897,
+              0.79964
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এছাড়াও পাতার ত্বকে রক্ষীকোষের পাশে সহকারি কোষ দেখা যায়।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.12627,
+              0.76085,
+              0.87897,
+              0.79964
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চিত্র ১১.৭ : পত্ররন্ধ্র পর্যবেক্ষণ পর্যবেক্ষণ : পত্ররন্ধ্রের গঠন সুন্দরভাবে দেখা যাবে এবং দেখে দেখে পত্ররন্ধ্রের একটি চিত্র অঙ্কন করুন।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.61024,
+              0.88801,
+              0.66661
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রয়োজনীয় উপকরণ : গাছ হতে আনা একটি পাতা (পাতা মসৃণ হলে ভাল কারণ রোমশ হলে পিল নিতে অসুবিধা হয়), চিমটা, কাঁচের বাটি, পানি, আলোক অণুবীক্ষণযন্ত্র, গ্লিসারিন, স্লাইড এবং কভার স্লিপ।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.11765,
+              0.26479,
+              0.98686,
+              0.38327
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "চিত্র গঠনের সম্পর্ক দেখায়।"
+      ],
+      "memory_cue": "চিত্র গঠনের সম্পর্ক দেখায়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.8",
+      "title": "সালোকসংশ্লেষণ",
+      "printed_page": 203,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 215,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12078,
+        0.1003,
+        0.25748,
+        0.12303
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_11_8",
+      "pdf_page_end": 220,
+      "overview": "সালোকসংশ্লেষণে আলোকশক্তি রাসায়নিক শক্তিতে রূপান্তরিত হয়।",
+      "description_blocks": [
+        {
+          "text": "light reaction ATP,NADPH ও O₂ সরবরাহে যুক্ত। Calvin cycle সেই শক্তি ও reducing power দিয়ে CO₂ স্থিতিকরণে কাজ করে।",
+          "pdf_page": 215,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আলোধাপ ও carbon fixation পরস্পরনির্ভর।",
+          "pdf_page": 215,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• সালোকসংশ্লেষণ সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 215
+        },
+        {
+          "text": "• সালোকসংশ্লেষণের প্রকারভেদ উল্লেখ করতে পারবেন।",
+          "pdf_page": 215
+        },
+        {
+          "text": "• সালোকসংশ্লেষণের আলোক রাসায়নিক বিক্রিয়া সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 215
+        },
+        {
+          "text": "• ফটোফসফোরাইলেশন ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 215
+        },
+        {
+          "text": "• চক্রীয় ও অচক্রীয় ফটোফসফোরাইলেশন বর্ণনা করতে পারবেন।",
+          "pdf_page": 215
+        },
+        {
+          "text": "• চক্রীয় ও অচক্রীয় ফটোফসফোরাইলেশনের মধ্যে পার্থক্য নির্ণয় করতে পারবেন।",
+          "pdf_page": 215
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_8_recall01",
+          "question": "নির্গত O₂-এর উৎস কী?",
+          "answer": "পানি।",
+          "source_pdf_page": 215,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0215.webp",
+      "source_pdf_pages": [
+        215,
+        219
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_11_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            217,
+            218
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "শ্বসনে উৎপন্ন কার্বন ডাইঅক্সাইডও সালোকসংশ্লেষণে ব্যবহৃত হয়।",
+            "pdf_page": 215,
+            "bbox_normalized": [
+              0.11765,
+              0.39267,
+              0.88809,
+              0.84964
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্ভিদের শোষণকৃত পানির মাত্র ০.০১% সালোকসংশ্লেষণের কাজে ব্যবহৃত হয়।",
+            "pdf_page": 215,
+            "bbox_normalized": [
+              0.11765,
+              0.39267,
+              0.88809,
+              0.84964
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে প্রক্রিয়ায় সবুজ উদ্ভিদ নিজস্ব ক্লোরোফিলের সাহায্যে সূর্যের আলোক শক্তিকে রাসায়নিক শক্তিতে রূপান্তরিত করে এবং ঐ রাসায়নিক শক্তি দিয়ে কার্বন ডাইঅক্সাইডকে বিজারিত করে শর্করা জাতীয় খাদ্য তৈরি করে তাকে সালোকসংশ্লেষণ বলে।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.12627,
+              0.27539,
+              0.87905,
+              0.42721
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সালোকসংশ্লেষণের সময় সূর্যালোকের শক্তি ব্যবহার করে ADP এর সাথে অজৈব ফসফেট (Pi) যুক্ত হয়ে ATP তৈরির প্রক্রিয়াকে ফটোফসফোরাইলেশন বলে।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.12627,
+              0.27539,
+              0.87905,
+              0.42721
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সালোকসংশ্লেষণের সময় যে ফটোফসফোরাইলেশন হয় তা দু'প্রকারের।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.12627,
+              0.27539,
+              0.87905,
+              0.42721
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যথা- (ক) আলোক নির্ভর পর্যায় এবং (খ) আলোক নিরপেক্ষ পর্যায়।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.12627,
+              0.27539,
+              0.87905,
+              0.42721
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "শ্বসনে উৎপন্ন কার্বন ডাইঅক্সাইডও সালোকসংশ্লেষণে ব্যবহৃত হয়।",
+            "pdf_page": 215,
+            "bbox_normalized": [
+              0.11765,
+              0.39267,
+              0.88809,
+              0.84964
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্ভিদের শোষণকৃত পানির মাত্র ০.০১% সালোকসংশ্লেষণের কাজে ব্যবহৃত হয়।",
+            "pdf_page": 215,
+            "bbox_normalized": [
+              0.11765,
+              0.39267,
+              0.88809,
+              0.84964
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে প্রক্রিয়ায় সবুজ উদ্ভিদ নিজস্ব ক্লোরোফিলের সাহায্যে সূর্যের আলোক শক্তিকে রাসায়নিক শক্তিতে রূপান্তরিত করে এবং ঐ রাসায়নিক শক্তি দিয়ে কার্বন ডাইঅক্সাইডকে বিজারিত করে শর্করা জাতীয় খাদ্য তৈরি করে তাকে সালোকসংশ্লেষণ বলে।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.12627,
+              0.27539,
+              0.87905,
+              0.42721
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সালোকসংশ্লেষণের সময় সূর্যালোকের শক্তি ব্যবহার করে ADP এর সাথে অজৈব ফসফেট (Pi) যুক্ত হয়ে ATP তৈরির প্রক্রিয়াকে ফটোফসফোরাইলেশন বলে।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.12627,
+              0.27539,
+              0.87905,
+              0.42721
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যে প্রক্রিয়ায় সবুজ উদ্ভিদ নিজস্ব ক্লোরোফিলের সাহায্যে সূর্যের আলোক শক্তিকে রাসায়নিক শক্তিতে রূপান্তরিত করে এবং ঐ রাসায়নিক শক্তি দিয়ে কার্বন ডাইঅক্সাইডকে বিজারিত করে শর্করা জাতীয় খাদ্য তৈরি করে তাকে সালোকসংশ্লেষণ বলে।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.12627,
+              0.27539,
+              0.87905,
+              0.42721
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সালোকসংশ্লেষণের সময় সূর্যালোকের শক্তি ব্যবহার করে ADP এর সাথে অজৈব ফসফেট (Pi) যুক্ত হয়ে ATP তৈরির প্রক্রিয়াকে ফটোফসফোরাইলেশন বলে।",
+            "pdf_page": 219,
+            "bbox_normalized": [
+              0.12627,
+              0.27539,
+              0.87905,
+              0.42721
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আলোধাপ ও carbon fixation পরস্পরনির্ভর।"
+      ],
+      "memory_cue": "আলোধাপ ও carbon fixation পরস্পরনির্ভর।",
+      "formula_ids": [
+        "photosynthesis"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.9",
+      "title": "সালোকসংশ্লেষণের ক্যালভিন চক্র ও হ্যাচ এন্ড স্ল্যাক চক্র",
+      "printed_page": 208,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 220,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12157,
+        0.20727,
+        0.25674,
+        0.23
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_11_9",
+      "pdf_page_end": 225,
+      "overview": "Calvin cycle-এ CO₂ থেকে জৈব carbon এবং C₄ পথে অতিরিক্ত carbon concentration হয়।",
+      "description_blocks": [
+        {
+          "text": "Hatch–Slack pathway প্রথমে চার-carbon যৌগ তৈরি করে। C₄ উদ্ভিদেও Calvin cycle চলে।",
+          "pdf_page": 220,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "C₄ মানে Calvin cycle নেই নয়।",
+          "pdf_page": 220,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• আলোক নিরপেক্ষ পর্যায় সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 220
+        },
+        {
+          "text": "• ক্যালভিন চক্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 220
+        },
+        {
+          "text": "• হ্যাচ এন্ড স্ল্যাক চক্র বর্ণনা করতে পারবেন।",
+          "pdf_page": 220
+        },
+        {
+          "text": "• ক্যালভিন চক্র ও হ্যাচ এন্ড স্ল্যাক চক্রের পার্থক্যগুলো উল্লেখ করতে পারবেন।",
+          "pdf_page": 220
+        },
+        {
+          "text": "• সালোসংশ্লেষণে উৎপন্ন অক্‌ি্রজেনের উৎস সম্পর্কে ধারণা করতে পারবেন।",
+          "pdf_page": 220
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_9_recall01",
+          "question": "C₄-এ প্রথম স্থায়ী fixation product সাধারণত কত carbon-এর?",
+          "answer": "চার।",
+          "source_pdf_page": 220,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0220.webp",
+      "source_pdf_pages": [
+        220,
+        222,
+        224
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_11_9_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            221,
+            222
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ক্যালভিন চক্রের প্রথম স্থায়ী পদার্থ ৩-কার্বনবিশিষ্ট তাই এ চক্রকে C3 চক্রও বলা হয়।",
+            "pdf_page": 220,
+            "bbox_normalized": [
+              0.11765,
+              0.45933,
+              0.88804,
+              0.74994
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাদের নাম অনুযায়ী সালোকসংশ্লেষণের এ চক্রকে হ্যাচ এন্ড স্ল্যাক চক্র বলা হয়।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.11765,
+              0.19691,
+              0.88804,
+              0.52426
+            ],
+            "score": 12,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু এ উদ্ভিদে প্রথম স্থায়ী পদার্থ চার কার্বনবিশিষ্ট সেহেতু হ্যাচ এন্ড স্ল্যাক চক্রকে C4 চক্রও বলা হয় এবং যে সব উদ্ভিদে এ চক্র চলে তাদেরকে C4 উদ্ভিদ বলা হয়।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.11765,
+              0.19691,
+              0.88804,
+              0.52426
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হ্যাচ এন্ড স্ল্যাক চক্রের পর্যায়ক্রমিক বর্ণনা নিম্নে দেয়া হলো ১।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.11765,
+              0.19691,
+              0.88804,
+              0.52426
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "C3 উদ্ভিদে ক্যালভিন চক্র চলে যার প্রথম স্থায়ী পদার্থ হলো ৩-কার্বনবিশিষ্ট যৌগ যার নাম ৩-ফসফোগ্লিার্সাযাল্ডিহাইড।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.12627,
+              0.3763,
+              0.88804,
+              0.46994
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আবার C4 উদ্ভিদে হ্যাচ এন্ড স্ল্যাক চক্র চলে যার প্রথম স্থায়ী পদার্থ চার কার্বনবিশিষ্ট অক্সালো অ্যাসিটিক অ্যাসিড।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.12627,
+              0.3763,
+              0.88804,
+              0.46994
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ক্যালভিন চক্রের প্রথম স্থায়ী পদার্থ ৩-কার্বনবিশিষ্ট তাই এ চক্রকে C3 চক্রও বলা হয়।",
+            "pdf_page": 220,
+            "bbox_normalized": [
+              0.11765,
+              0.45933,
+              0.88804,
+              0.74994
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাদের নাম অনুযায়ী সালোকসংশ্লেষণের এ চক্রকে হ্যাচ এন্ড স্ল্যাক চক্র বলা হয়।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.11765,
+              0.19691,
+              0.88804,
+              0.52426
+            ],
+            "score": 12,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু এ উদ্ভিদে প্রথম স্থায়ী পদার্থ চার কার্বনবিশিষ্ট সেহেতু হ্যাচ এন্ড স্ল্যাক চক্রকে C4 চক্রও বলা হয় এবং যে সব উদ্ভিদে এ চক্র চলে তাদেরকে C4 উদ্ভিদ বলা হয়।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.11765,
+              0.19691,
+              0.88804,
+              0.52426
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হ্যাচ এন্ড স্ল্যাক চক্রের পর্যায়ক্রমিক বর্ণনা নিম্নে দেয়া হলো ১।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.11765,
+              0.19691,
+              0.88804,
+              0.52426
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "হ্যাচ এন্ড স্ল্যাক চক্রের পর্যায়ক্রমিক বর্ণনা নিম্নে দেয়া হলো ১।",
+            "pdf_page": 222,
+            "bbox_normalized": [
+              0.11765,
+              0.19691,
+              0.88804,
+              0.52426
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "C3 উদ্ভিদে ক্যালভিন চক্র চলে যার প্রথম স্থায়ী পদার্থ হলো ৩-কার্বনবিশিষ্ট যৌগ যার নাম ৩-ফসফোগ্লিার্সাযাল্ডিহাইড।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.12627,
+              0.3763,
+              0.88804,
+              0.46994
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "C₄ মানে Calvin cycle নেই নয়।"
+      ],
+      "memory_cue": "C₄ মানে Calvin cycle নেই নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.10",
+      "title": "ক্যালভিন চক্র ও হ্যাচ এন্ড স্ল্যাক চক্রের মধ্যে তুলনা",
+      "printed_page": 213,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 225,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12706,
+        0.13788,
+        0.28262,
+        0.16061
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_11_10",
+      "pdf_page_end": 227,
+      "overview": "C₃ ও C₄ carbon fixation-এ প্রথম acceptor,স্থান ও photorespiration-এর প্রভাব আলাদা।",
+      "description_blocks": [
+        {
+          "text": "C₄-এ প্রাথমিক fixation ও Calvin reaction-এর স্থানিক পৃথকীকরণ থাকে। এ ব্যবস্থা CO₂ concentration বাড়িয়ে Rubisco-র oxygenation কমাতে সাহায্য করে।",
+          "pdf_page": 225,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "C₄ অতিরিক্ত ব্যবস্থা, Calvin-এর বিকল্পহীন বাদ নয়।",
+          "pdf_page": 225,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ক্যালভিন চক্র ও হ্যাচ এন্ড স্ল্যাক চক্রের পার্থক্যগুলো উল্লেখ করতে পারবেন।",
+          "pdf_page": 225
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_10_recall01",
+          "question": "C₄-তে Calvin cycle হয় কি?",
+          "answer": "হ্যাঁ।",
+          "source_pdf_page": 225,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0225.webp",
+      "source_pdf_pages": [
+        225
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_11_10_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            227
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ক্যালভিন চক্র ও হ্যাচ এন্ড স্ল্যাক চক্রের মধ্যে CO2 এর প্রথম গ্রাহক, উৎপন্ন অস্থায়ী যৌগ, প্রথম স্থায়ী পদার্থ, ক্লোরোপ্লাস্ট এর গঠন, অনুকূল তাপমাত্রা, আলোর প্রখরতা ইত্যাদি বিষয়ে পার্থক্য পরিলক্ষিত হয়।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.12627,
+              0.83782,
+              0.88793,
+              0.87358
+            ],
+            "score": 19,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রথম স্থায়ী পদার্থ ৩-কার্বনবিশিষ্ট ৩- ফসফোগ্লিসারিকঅ্যাসিড।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.12471,
+              0.45145,
+              0.49057,
+              0.48721
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ্রানাযুক্ত মেসোফিল ক্লোরোপ্লাস্ট এবং (খ) গ্রানাবিহীন বান্ডল সীথ ক্লোরোপ্লাস্ট।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.53647,
+              0.51509,
+              0.88645,
+              0.55115
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ক্যালভিন চক্র ও হ্যাচ এন্ড স্ল্যাক চক্রের মধ্যে CO2 এর প্রথম গ্রাহক, উৎপন্ন অস্থায়ী যৌগ, প্রথম স্থায়ী পদার্থ, ক্লোরোপ্লাস্ট এর গঠন, অনুকূল তাপমাত্রা, আলোর প্রখরতা ইত্যাদি বিষয়ে পার্থক্য পরিলক্ষিত হয়।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.12627,
+              0.83782,
+              0.88793,
+              0.87358
+            ],
+            "score": 19,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রথম স্থায়ী পদার্থ ৩-কার্বনবিশিষ্ট ৩- ফসফোগ্লিসারিকঅ্যাসিড।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.12471,
+              0.45145,
+              0.49057,
+              0.48721
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ্রানাযুক্ত মেসোফিল ক্লোরোপ্লাস্ট এবং (খ) গ্রানাবিহীন বান্ডল সীথ ক্লোরোপ্লাস্ট।",
+            "pdf_page": 225,
+            "bbox_normalized": [
+              0.53647,
+              0.51509,
+              0.88645,
+              0.55115
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "C₄ অতিরিক্ত ব্যবস্থা, Calvin-এর বিকল্পহীন বাদ নয়।"
+      ],
+      "memory_cue": "C₄ অতিরিক্ত ব্যবস্থা, Calvin-এর বিকল্পহীন বাদ নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.11",
+      "title": "ব্যবহারিক- সালোকসংশ্লেষণে কার্বন ডাইঅক্সাইড গ্যাসের অপরিহার্যতা পরীক্ষণ",
+      "printed_page": 215,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 227,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12863,
+        0.1003,
+        0.28144,
+        0.12303
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_11_11",
+      "pdf_page_end": 229,
+      "overview": "CO₂-এর প্রয়োজনীয়তা পরীক্ষায় CO₂-উপস্থিত ও অপসারিত অবস্থা তুলনা করা হয়।",
+      "description_blocks": [
+        {
+          "text": "পাতাকে পূর্বে starchমুক্ত ও আলো-পানি সমান রেখে নিয়ন্ত্রণ সাজাতে হয়। পরে starch test-এর ফল তুলনা করে সিদ্ধান্ত দাও।",
+          "pdf_page": 227,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "একটি চলক বদল, অন্যগুলো নিয়ন্ত্রিত।",
+          "pdf_page": 227,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "পারবেন।",
+          "pdf_page": 227
+        },
+        {
+          "text": "• সালোকসংশ্লেষণে কার্বন ডাইঅক্সাইড গ্যাসের অপরিহার্যতার পরীক্ষার কর্মপদ্ধতি বর্ণনা করতে পারবেন।",
+          "pdf_page": 227
+        },
+        {
+          "text": "পারবেন।",
+          "pdf_page": 227
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_11_recall01",
+          "question": "control পাতার কাজ কী?",
+          "answer": "একই অন্যান্য শর্তে CO₂ থাকার ফল দেখানো।",
+          "source_pdf_page": 227,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0227.webp",
+      "source_pdf_pages": [
+        227,
+        228
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_11_11_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            227
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দ্রবণ, শ্বেতসার পরীক্ষার নাম : সালোকসংশ্লেষণে কার্বন ডাইঅক্সাইড গ্যাসের অপরিহার্যতা পরীক্ষা।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.34412,
+              0.8938,
+              0.61661
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ১১.১১ : সালোকসংশ্লেষণে কার্বন ডাইঅক্সাইড গ্যাসের অপরিহার্যতার পরীক্ষা সিদ্ধান্ত: আমরা জানি, কষ্টিক পটাশ কার্বন ডাইঅক্সাইড শোষণ করে, অ্যালকোহলে পাতার সবুজ ক্লোরোফিল দ্রবীভূত হয় এবং আয়োডিন দ্রবণে স্টার্চ ডুবালে তা নীলবর্ণ ধারণ করে।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.83236,
+              0.88798,
+              0.88721
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এটি পরীক্ষণের জন্য উদ্ভিদের পাতাকে এমনভাবে ব্যবহার করতে হবে যাতে এর একাংশে কার্বন ডাইঅক্সাইড না পৌঁছাতে পারে এবং অপর অংশে সহজেই গ্যাসটি পৌঁছায়।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.12627,
+              0.36903,
+              0.88797,
+              0.42388
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দেখা যাবে যে অংশে কার্বন ডাইঅক্সাইডযুক্ত বায়ু আছে সেখানে এ প্রক্রিয়ায় উৎপন্ন শর্করা জাতীয় খাদ্য প্রস্তুত হয়েছে।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.12627,
+              0.36903,
+              0.88797,
+              0.42388
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সুতরাং পরীক্ষা থেকে প্রতীয়মান হয় যে, সালোকসংশ্লেষণের জন্য কার্বন ডাইঅক্সাইড অপরিহার্য।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.11765,
+              0.09145,
+              0.88807,
+              0.20448
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বোতলটি বায়ুরোধী থাকায় ভেতরে কোন কার্বন ডাইঅক্সাইড প্রবেশ করতে পারেনি।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.11765,
+              0.09145,
+              0.88807,
+              0.20448
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দ্রবণ, শ্বেতসার পরীক্ষার নাম : সালোকসংশ্লেষণে কার্বন ডাইঅক্সাইড গ্যাসের অপরিহার্যতা পরীক্ষা।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.34412,
+              0.8938,
+              0.61661
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্র ১১.১১ : সালোকসংশ্লেষণে কার্বন ডাইঅক্সাইড গ্যাসের অপরিহার্যতার পরীক্ষা সিদ্ধান্ত: আমরা জানি, কষ্টিক পটাশ কার্বন ডাইঅক্সাইড শোষণ করে, অ্যালকোহলে পাতার সবুজ ক্লোরোফিল দ্রবীভূত হয় এবং আয়োডিন দ্রবণে স্টার্চ ডুবালে তা নীলবর্ণ ধারণ করে।",
+            "pdf_page": 227,
+            "bbox_normalized": [
+              0.11765,
+              0.83236,
+              0.88798,
+              0.88721
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এটি পরীক্ষণের জন্য উদ্ভিদের পাতাকে এমনভাবে ব্যবহার করতে হবে যাতে এর একাংশে কার্বন ডাইঅক্সাইড না পৌঁছাতে পারে এবং অপর অংশে সহজেই গ্যাসটি পৌঁছায়।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.12627,
+              0.36903,
+              0.88797,
+              0.42388
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দেখা যাবে যে অংশে কার্বন ডাইঅক্সাইডযুক্ত বায়ু আছে সেখানে এ প্রক্রিয়ায় উৎপন্ন শর্করা জাতীয় খাদ্য প্রস্তুত হয়েছে।",
+            "pdf_page": 228,
+            "bbox_normalized": [
+              0.12627,
+              0.36903,
+              0.88797,
+              0.42388
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একটি চলক বদল, অন্যগুলো নিয়ন্ত্রিত।"
+      ],
+      "memory_cue": "একটি চলক বদল, অন্যগুলো নিয়ন্ত্রিত।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.12",
+      "title": "সবাত শ্বসন প্রক্রিয়া",
+      "printed_page": 217,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 229,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12784,
+        0.11879,
+        0.28245,
+        0.14152
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_11_12",
+      "pdf_page_end": 237,
+      "overview": "বায়বীয় শ্বসনে glycolysis,Krebs ও electron transport পর্যায়ক্রমে শক্তি রূপান্তর করে।",
+      "description_blocks": [
+        {
+          "text": "অক্সিজেন শেষ electron acceptor হিসেবে ভূমিকা রাখে। ATP-এর মোট yield মডেল ও কোষীয় অবস্থাননির্ভর, এক চিরস্থায়ী সংখ্যা নয়।",
+          "pdf_page": 229,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রতিটি ধাপের স্থান ও product আলাদা করো।",
+          "pdf_page": 229,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• শ্বসন সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 229
+        },
+        {
+          "text": "• শ্বসনের প্রকারভেদ উল্লেখ করতে পারবেন।",
+          "pdf_page": 229
+        },
+        {
+          "text": "• সবাত শ্বসনের ধাপগুলো বর্ণনা করতে পারবেন।",
+          "pdf_page": 229
+        },
+        {
+          "text": "• সবাত শ্বসনে উৎপাদিত শক্তির পরিমাণ হিসাব করতে পারবেন।",
+          "pdf_page": 229
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_12_recall01",
+          "question": "glycolysis-এ glucose থেকে প্রধান carbon product কী?",
+          "answer": "দুটি pyruvate।",
+          "source_pdf_page": 229,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0229.webp",
+      "source_pdf_pages": [
+        229,
+        236
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_11_12_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            230,
+            234,
+            235
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_biology_paper_1_bn_eq_p0235_01",
+        "hsc_bou_biology_paper_1_bn_eq_p0236_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সবাত শ্বসন (Aerobic respiration) : যে শ্বসন প্রক্রিয়ায় অক্সিজেনের প্রয়োজন হয় এবং শ্বসনিক বস্তু সম্পূর্ণভাবে জারিত হয়ে CO2, H2O এবং বিপুল পরিমাণে শক্তি উৎপন্ন করে তাকে সবাত শ্বসন বলে।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.11765,
+              0.69509,
+              0.88791,
+              0.81116
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সবাত শ্বসন প্রক্রিয়াটি ৪টি পর্যায়ক্রমিক ধাপে সম্পন্ন হয়।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.12627,
+              0.44752,
+              0.87898,
+              0.54119
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে জৈব রাসায়নিক প্রক্রিয়ায় জীবদেহের কোষে অবস্থিত জটিল খাদ্যদ্রব্য জারিত হয়ে সরল দ্রব্যে পরিণত হয় এবং সঞ্চিত স্থিতিশক্তি রূপান্তরিত হয়ে গতিশক্তিতে পরিণত হয় তাকে শ্বসন বলে।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.12627,
+              0.44752,
+              0.87898,
+              0.54119
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ প্রক্রিয়ায় কার্বন ডাইঅক্সাইড, পানি ও শক্তি উৎপন্ন হয়।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.12627,
+              0.44752,
+              0.87898,
+              0.54119
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "একে দুটি ভাগে ভাগ করা হয়েছে, যথা- সবাত শ্বসন এবং অবাত শ্বসন।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.12627,
+              0.44752,
+              0.87898,
+              0.54119
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যথা- গ্লাইকোলাইসিস, অ্যাসিটাইল কো-এ সৃষ্টি, ক্রেবস চক্র এবং ইলেকট্রন ট্রান্সপোর্ট সিস্টেম।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.12627,
+              0.44752,
+              0.87898,
+              0.54119
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সবাত শ্বসন (Aerobic respiration) : যে শ্বসন প্রক্রিয়ায় অক্সিজেনের প্রয়োজন হয় এবং শ্বসনিক বস্তু সম্পূর্ণভাবে জারিত হয়ে CO2, H2O এবং বিপুল পরিমাণে শক্তি উৎপন্ন করে তাকে সবাত শ্বসন বলে।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.11765,
+              0.69509,
+              0.88791,
+              0.81116
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সবাত শ্বসন প্রক্রিয়াটি ৪টি পর্যায়ক্রমিক ধাপে সম্পন্ন হয়।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.12627,
+              0.44752,
+              0.87898,
+              0.54119
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে জৈব রাসায়নিক প্রক্রিয়ায় জীবদেহের কোষে অবস্থিত জটিল খাদ্যদ্রব্য জারিত হয়ে সরল দ্রব্যে পরিণত হয় এবং সঞ্চিত স্থিতিশক্তি রূপান্তরিত হয়ে গতিশক্তিতে পরিণত হয় তাকে শ্বসন বলে।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.12627,
+              0.44752,
+              0.87898,
+              0.54119
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ প্রক্রিয়ায় কার্বন ডাইঅক্সাইড, পানি ও শক্তি উৎপন্ন হয়।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.12627,
+              0.44752,
+              0.87898,
+              0.54119
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সবাত শ্বসন (Aerobic respiration) : যে শ্বসন প্রক্রিয়ায় অক্সিজেনের প্রয়োজন হয় এবং শ্বসনিক বস্তু সম্পূর্ণভাবে জারিত হয়ে CO2, H2O এবং বিপুল পরিমাণে শক্তি উৎপন্ন করে তাকে সবাত শ্বসন বলে।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.11765,
+              0.69509,
+              0.88791,
+              0.81116
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে জৈব রাসায়নিক প্রক্রিয়ায় জীবদেহের কোষে অবস্থিত জটিল খাদ্যদ্রব্য জারিত হয়ে সরল দ্রব্যে পরিণত হয় এবং সঞ্চিত স্থিতিশক্তি রূপান্তরিত হয়ে গতিশক্তিতে পরিণত হয় তাকে শ্বসন বলে।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.12627,
+              0.44752,
+              0.87898,
+              0.54119
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রতিটি ধাপের স্থান ও product আলাদা করো।"
+      ],
+      "memory_cue": "প্রতিটি ধাপের স্থান ও product আলাদা করো।",
+      "formula_ids": [
+        "respiration"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.13",
+      "title": "অবাত শ্বসন প্রক্রিয়া এবং শিল্পে অবাত শ্বসনের ব্যবহার",
+      "printed_page": 225,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 237,
+      "heading_line": 7,
+      "heading_bbox": [
+        0.12706,
+        0.19697,
+        0.28293,
+        0.2197
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_11_13",
+      "pdf_page_end": 240,
+      "overview": "অক্সিজেনহীন অবস্থায় fermentation-এ NAD⁺ পুনরুদ্ধার করে glycolysis চলতে পারে।",
+      "description_blocks": [
+        {
+          "text": "yeast-এ ethanol ও CO₂ এবং কিছু কোষে lactate তৈরি হয়। শিল্পে fermentation-এর পণ্যভেদে জীব ও শর্ত বেছে নেওয়া হয়।",
+          "pdf_page": 237,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "fermentation-এর ATP প্রধানত glycolysis থেকে।",
+          "pdf_page": 237,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অবাত শ্বসন সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 237
+        },
+        {
+          "text": "• অবাত শ্বসনের ধাপগুলো বর্ণনা করতে পারবেন।",
+          "pdf_page": 237
+        },
+        {
+          "text": "• শিল্পে অবাত শ্বসন তথা ফার্মেন্টেশনের ব্যবহার উল্লেখ করতে পারবেন।",
+          "pdf_page": 237
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_13_recall01",
+          "question": "yeast fermentation-এ পরিচিত gas কী?",
+          "answer": "CO₂।",
+          "source_pdf_page": 237,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0237.webp",
+      "source_pdf_pages": [
+        237,
+        238,
+        239
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অর্থাৎ যে শ্বসন প্রক্রিয়ায় কোন শ্বসনিক বস্তু অক্সিজেনের সাহায্য ছাড়াই কোষ মধ্যস্থ এনজাইমের সাহায্যে আংশিকভাবে জারিত হয়ে ইথাইল অ্যালকোহল ও কার্বন ডাইঅক্সাইড অথবা শুধু ল্যাকটিক অ্যাসিড ও সামান্য পরিমাণ শক্তি উৎপন্ন করে তাকে অবাত শ্বসন বলে।",
+            "pdf_page": 237,
+            "bbox_normalized": [
+              0.11765,
+              0.40358,
+              0.88804,
+              0.69058
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে শ্বসন অক্সিজেনের অনুপস্থিতে ঘটে তাকে অবাত শ্বসন বলে।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.12627,
+              0.86024,
+              0.87897,
+              0.896
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জীবন্তউদ্ভিদ ও প্রাণীকোষে অক্সিজেনের অনুপস্থিতিতে স্বল্প সময়ের জন্য এ শ্বসন প্রক্রিয়া চলতে পারে।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.12627,
+              0.86024,
+              0.87897,
+              0.896
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিভিন্ন শিল্পক্ষেত্রে অবাত শ্বসন তথা ফার্মেন্টেশন সম্পর্কিত জীবের ব্যবহার নিচে আলোচনা করা হলো- ১।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.11765,
+              0.18055,
+              0.88804,
+              0.71966
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মদ্য শিল্পে : ঈস্টের অবাত শ্বসন তথা ফার্মেন্টেশনকে কাজে লাগিয়ে মদ তৈরি করা হয়।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.11765,
+              0.18055,
+              0.88804,
+              0.71966
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে প্রক্রিয়ায় কিছু সংখ্যক ছত্রাক এবং অবায়বীয় ব্যাকটেরিয়া তাদের দেহ থেকে নিঃসৃত এনজাইমের সাহায্যে হেক্সোজ জাতীয় শর্করাকে অসম্পূর্ণ জারিত করে ইথাইল অ্যালকোহল ও কার্বন ডাইঅক্সাইড অথবা শুধু ল্যাকটিক অ্যাসিড উৎপন্ন করে তাকে ফার্মেন্টেশন বা গাঁজন বলে।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.12627,
+              0.09206,
+              0.87901,
+              0.16661
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অর্থাৎ যে শ্বসন প্রক্রিয়ায় কোন শ্বসনিক বস্তু অক্সিজেনের সাহায্য ছাড়াই কোষ মধ্যস্থ এনজাইমের সাহায্যে আংশিকভাবে জারিত হয়ে ইথাইল অ্যালকোহল ও কার্বন ডাইঅক্সাইড অথবা শুধু ল্যাকটিক অ্যাসিড ও সামান্য পরিমাণ শক্তি উৎপন্ন করে তাকে অবাত শ্বসন বলে।",
+            "pdf_page": 237,
+            "bbox_normalized": [
+              0.11765,
+              0.40358,
+              0.88804,
+              0.69058
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে শ্বসন অক্সিজেনের অনুপস্থিতে ঘটে তাকে অবাত শ্বসন বলে।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.12627,
+              0.86024,
+              0.87897,
+              0.896
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জীবন্তউদ্ভিদ ও প্রাণীকোষে অক্সিজেনের অনুপস্থিতিতে স্বল্প সময়ের জন্য এ শ্বসন প্রক্রিয়া চলতে পারে।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.12627,
+              0.86024,
+              0.87897,
+              0.896
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিভিন্ন শিল্পক্ষেত্রে অবাত শ্বসন তথা ফার্মেন্টেশন সম্পর্কিত জীবের ব্যবহার নিচে আলোচনা করা হলো- ১।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.11765,
+              0.18055,
+              0.88804,
+              0.71966
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অর্থাৎ যে শ্বসন প্রক্রিয়ায় কোন শ্বসনিক বস্তু অক্সিজেনের সাহায্য ছাড়াই কোষ মধ্যস্থ এনজাইমের সাহায্যে আংশিকভাবে জারিত হয়ে ইথাইল অ্যালকোহল ও কার্বন ডাইঅক্সাইড অথবা শুধু ল্যাকটিক অ্যাসিড ও সামান্য পরিমাণ শক্তি উৎপন্ন করে তাকে অবাত শ্বসন বলে।",
+            "pdf_page": 237,
+            "bbox_normalized": [
+              0.11765,
+              0.40358,
+              0.88804,
+              0.69058
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে শ্বসন অক্সিজেনের অনুপস্থিতে ঘটে তাকে অবাত শ্বসন বলে।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.12627,
+              0.86024,
+              0.87897,
+              0.896
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিভিন্ন শিল্পক্ষেত্রে অবাত শ্বসন তথা ফার্মেন্টেশন সম্পর্কিত জীবের ব্যবহার নিচে আলোচনা করা হলো- ১।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.11765,
+              0.18055,
+              0.88804,
+              0.71966
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে প্রক্রিয়ায় কিছু সংখ্যক ছত্রাক এবং অবায়বীয় ব্যাকটেরিয়া তাদের দেহ থেকে নিঃসৃত এনজাইমের সাহায্যে হেক্সোজ জাতীয় শর্করাকে অসম্পূর্ণ জারিত করে ইথাইল অ্যালকোহল ও কার্বন ডাইঅক্সাইড অথবা শুধু ল্যাকটিক অ্যাসিড উৎপন্ন করে তাকে ফার্মেন্টেশন বা গাঁজন বলে।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.12627,
+              0.09206,
+              0.87901,
+              0.16661
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "fermentation-এর ATP প্রধানত glycolysis থেকে।"
+      ],
+      "memory_cue": "fermentation-এর ATP প্রধানত glycolysis থেকে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.14",
+      "title": "শ্বসনের প্রভাবকসমূহ",
+      "printed_page": 228,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 240,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12745,
+        0.17606,
+        0.28284,
+        0.19879
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_11_14",
+      "pdf_page_end": 242,
+      "overview": "শ্বসনের হার substrate,temperature,oxygen ও কোষীয় প্রয়োজন দ্বারা প্রভাবিত হয়।",
+      "description_blocks": [
+        {
+          "text": "enzymatic process হওয়ায় তাপের একটি সীমা ও উপযুক্ত পরিসর আছে। temperature বাড়লেই অসীমভাবে rate বাড়ে না।",
+          "pdf_page": 240,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শর্ত ও জীবন্ত enzyme-এর সীমা।",
+          "pdf_page": 240,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• শ্বসনের বাহ্যিক প্রভাবকসমূহ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 240
+        },
+        {
+          "text": "• শ্বসনের অভ্যন্তরীণ প্রভাবকসমূহ বর্ণনা করতে পারবেন।",
+          "pdf_page": 240
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_14_recall01",
+          "question": "খুব বেশি তাপে respiration কমে যেতে পারে কেন?",
+          "answer": "Enzyme ও কোষীয় গঠন ক্ষতিগ্রস্ত হতে পারে।",
+          "source_pdf_page": 240,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0240.webp",
+      "source_pdf_pages": [
+        240,
+        241
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_11_14_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            242
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "(ক) বাহ্যিক প্রভাবক : বাহ্যিক প্রভাবকসমূহের বর্ণনা নিচে দেয়া হলো- ১।",
+            "pdf_page": 240,
+            "bbox_normalized": [
+              0.11765,
+              0.36691,
+              0.888,
+              0.44721
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বেশির ভাগ উদ্ভিদের পত্ররন্ধ্র আলোর উপস্থিতিতে খোলা থাকে এবং তার ফলে পত্ররন্ধ্রের মাধ্যমে বাতাস হতে O2 পত্রের অভ্যন্তরে প্রবেশ করে এবং শ্বসনের উপজাত CO2 পত্ররন্ধ্রের মাধ্যমে নির্গত হয়।",
+            "pdf_page": 240,
+            "bbox_normalized": [
+              0.11765,
+              0.51691,
+              0.88807,
+              0.70721
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাহ্যিক প্রভাবকগুলো হলো- তাপমাত্রা, অক্সিজেন, আলো, কার্বন ডাইঅক্সাইড, পানি এবং অজৈব লবণ।",
+            "pdf_page": 241,
+            "bbox_normalized": [
+              0.12627,
+              0.20933,
+              0.87902,
+              0.28388
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যথা- (ক) বাহ্যিক প্রভাবকসমূহ এবং (খ) অভ্যন্তরীণ প্রভাবকসমূহ।",
+            "pdf_page": 241,
+            "bbox_normalized": [
+              0.12627,
+              0.20933,
+              0.87902,
+              0.28388
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিভিন্ন শারীরবৃত্তীয় কার্যের ন্যায় শ্বসন প্রক্রিয়াও বিভিন্ন প্রকার প্রভাবকের উপর নির্ভরশীল।",
+            "pdf_page": 241,
+            "bbox_normalized": [
+              0.12627,
+              0.20933,
+              0.87902,
+              0.28388
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অভ্যন্তরীণ প্রভাবকগুলোর মধ্যে রয়েছে-শ্বসনিক বস্তু, এনজাইম, কোষের বয়স, কোষ মধ্যস্থ পানি এবং টিস্যুর ক্ষতস্থান।",
+            "pdf_page": 241,
+            "bbox_normalized": [
+              0.12627,
+              0.20933,
+              0.87902,
+              0.28388
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "(ক) বাহ্যিক প্রভাবক : বাহ্যিক প্রভাবকসমূহের বর্ণনা নিচে দেয়া হলো- ১।",
+            "pdf_page": 240,
+            "bbox_normalized": [
+              0.11765,
+              0.36691,
+              0.888,
+              0.44721
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বেশির ভাগ উদ্ভিদের পত্ররন্ধ্র আলোর উপস্থিতিতে খোলা থাকে এবং তার ফলে পত্ররন্ধ্রের মাধ্যমে বাতাস হতে O2 পত্রের অভ্যন্তরে প্রবেশ করে এবং শ্বসনের উপজাত CO2 পত্ররন্ধ্রের মাধ্যমে নির্গত হয়।",
+            "pdf_page": 240,
+            "bbox_normalized": [
+              0.11765,
+              0.51691,
+              0.88807,
+              0.70721
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাহ্যিক প্রভাবকগুলো হলো- তাপমাত্রা, অক্সিজেন, আলো, কার্বন ডাইঅক্সাইড, পানি এবং অজৈব লবণ।",
+            "pdf_page": 241,
+            "bbox_normalized": [
+              0.12627,
+              0.20933,
+              0.87902,
+              0.28388
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যথা- (ক) বাহ্যিক প্রভাবকসমূহ এবং (খ) অভ্যন্তরীণ প্রভাবকসমূহ।",
+            "pdf_page": 241,
+            "bbox_normalized": [
+              0.12627,
+              0.20933,
+              0.87902,
+              0.28388
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "(ক) বাহ্যিক প্রভাবক : বাহ্যিক প্রভাবকসমূহের বর্ণনা নিচে দেয়া হলো- ১।",
+            "pdf_page": 240,
+            "bbox_normalized": [
+              0.11765,
+              0.36691,
+              0.888,
+              0.44721
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাহ্যিক প্রভাবকগুলো হলো- তাপমাত্রা, অক্সিজেন, আলো, কার্বন ডাইঅক্সাইড, পানি এবং অজৈব লবণ।",
+            "pdf_page": 241,
+            "bbox_normalized": [
+              0.12627,
+              0.20933,
+              0.87902,
+              0.28388
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শর্ত ও জীবন্ত enzyme-এর সীমা।"
+      ],
+      "memory_cue": "শর্ত ও জীবন্ত enzyme-এর সীমা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.15",
+      "title": "ব্যবহারিক- অবাত শ্বসন প্রক্রিয়াটি পরীক্ষণ",
+      "printed_page": 230,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 242,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12706,
+        0.20121,
+        0.28262,
+        0.22394
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_11_15",
+      "pdf_page_end": 245,
+      "overview": "fermentation পরীক্ষায় উপযুক্ত জৈব substrate ও জীবের উৎপন্ন product দেখা হয়।",
+      "description_blocks": [
+        {
+          "text": "oxygen availability ও control তুলনা দরকার। gas দেখা একা সব molecular pathway নিশ্চিত করে না।",
+          "pdf_page": 242,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পর্যবেক্ষণ ও chemical confirmation আলাদা।",
+          "pdf_page": 242,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অবাত শ্বসন প্রক্রিয়াটি পরীক্ষণের প্রয়োজনীয় উপকরণের নাম উল্লেখ করতে পারবেন।",
+          "pdf_page": 242
+        },
+        {
+          "text": "• অবাত শ্বসন প্রক্রিয়াটি পরীক্ষণের কর্মপদ্ধতি বর্ণনা করতে পারবেন।",
+          "pdf_page": 242
+        },
+        {
+          "text": "• অবাত শ্বসন প্রক্রিয়াটি পর্যবেক্ষণ শেষে সিদ্ধান্তবিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 242
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_15_recall01",
+          "question": "CO₂ নিশ্চিত করতে কোন পরিচিত দ্রবণ ব্যবহৃত হয়?",
+          "answer": "চুনপানি; উপযুক্ত পরীক্ষায় দুধের মতো হতে পারে।",
+          "source_pdf_page": 242,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0242.webp",
+      "source_pdf_pages": [
+        242,
+        243
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_11_15_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            242
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অবাত শ্বসন প্রক্রিয়া বায়ু বা অক্সিজেনের অনুপস্থিতিতে ঘটে এবং কার্বন ডাইঅক্সাইড উৎপন্ন হয়।",
+            "pdf_page": 243,
+            "bbox_normalized": [
+              0.12627,
+              0.366,
+              0.87902,
+              0.44024
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এটি জানার জন্য ছোলা বীজগুলোকে এমনভাবে ব্যবহার করতে হবে যাতে এটি বায়ুহীন অবস্থায় থাকে।",
+            "pdf_page": 243,
+            "bbox_normalized": [
+              0.12627,
+              0.366,
+              0.87902,
+              0.44024
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ পরীক্ষায় ছোলাবীজের মধ্যে পারদ ব্যবহার করা হয়েছে যা বায়ু অপসারণ করে।",
+            "pdf_page": 243,
+            "bbox_normalized": [
+              0.12627,
+              0.366,
+              0.87902,
+              0.44024
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তারপরও দেখা গেছে ছোলা বীজগুলো কার্বন ডাইঅক্সাইড উৎপন্ন করে।",
+            "pdf_page": 243,
+            "bbox_normalized": [
+              0.12627,
+              0.366,
+              0.87902,
+              0.44024
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সুতরাং অবায়বীয় প্রক্রিয়ায় বীজগুলো উক্ত গ্যাসটি উৎপন্ন করেছে।",
+            "pdf_page": 243,
+            "bbox_normalized": [
+              0.12627,
+              0.366,
+              0.87902,
+              0.44024
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অবাত শ্বসনের পরীক্ষায় বিকারে কোন তরল ব্যবহার করা হয়েছে?",
+            "pdf_page": 243,
+            "bbox_normalized": [
+              0.11765,
+              0.50721,
+              0.87196,
+              0.61439
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অবাত শ্বসন প্রক্রিয়া বায়ু বা অক্সিজেনের অনুপস্থিতিতে ঘটে এবং কার্বন ডাইঅক্সাইড উৎপন্ন হয়।",
+            "pdf_page": 243,
+            "bbox_normalized": [
+              0.12627,
+              0.366,
+              0.87902,
+              0.44024
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এটি জানার জন্য ছোলা বীজগুলোকে এমনভাবে ব্যবহার করতে হবে যাতে এটি বায়ুহীন অবস্থায় থাকে।",
+            "pdf_page": 243,
+            "bbox_normalized": [
+              0.12627,
+              0.366,
+              0.87902,
+              0.44024
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ পরীক্ষায় ছোলাবীজের মধ্যে পারদ ব্যবহার করা হয়েছে যা বায়ু অপসারণ করে।",
+            "pdf_page": 243,
+            "bbox_normalized": [
+              0.12627,
+              0.366,
+              0.87902,
+              0.44024
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তারপরও দেখা গেছে ছোলা বীজগুলো কার্বন ডাইঅক্সাইড উৎপন্ন করে।",
+            "pdf_page": 243,
+            "bbox_normalized": [
+              0.12627,
+              0.366,
+              0.87902,
+              0.44024
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পর্যবেক্ষণ ও chemical confirmation আলাদা।"
+      ],
+      "memory_cue": "পর্যবেক্ষণ ও chemical confirmation আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

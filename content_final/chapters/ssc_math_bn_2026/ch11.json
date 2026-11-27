@@ -1,0 +1,791 @@
+{
+  "chapter_id": "ssc_math_bn_2026_ch11",
+  "number": "11",
+  "title": "বীজগাণিতিক অনুপাত ও সমানুপাত",
+  "pdf_page_start": 210,
+  "pdf_page_end": 228,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_math_bn_2026_ch11_concept01",
+      "chapter_id": "ssc_math_bn_2026_ch11",
+      "number": "11.1",
+      "title": "অনুপাত ও সমানুপাত",
+      "pdf_page_start": 210,
+      "heading_line": 15,
+      "heading_bbox": [
+        0.09931,
+        0.66632,
+        0.66897,
+        0.69263
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 211,
+      "overview": "অনুপাত তুলনা এবং সমানুপাত দুই অনুপাতের সমতা।",
+      "description_blocks": [
+        {
+          "text": "তুলনার আগে একই একক করো। a:b=c:d-তে অনুমোদিত অশূন্য হরের ক্ষেত্রে ad=bc।",
+          "pdf_page": 210,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "একক মিলিয়ে আড়গুণ।",
+          "pdf_page": 210,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch11_concept01_recall01",
+          "question": "২ m:৫০ cm কত?",
+          "answer": "৪:১।",
+          "source_pdf_page": 210,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0210.webp",
+      "source_pdf_pages": [
+        210,
+        211
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0211_01",
+        "ssc_math_bn_2026_eq_p0211_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অনেক সময় আনুমানিক পরিমাপ করতেও আমরা অনুপাত ব্যবহার করি।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.09793,
+              0.88211,
+              0.89655,
+              0.95158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ক্ষেত্রে অনুপাত নির্ণয়ে গাড়ির প্রকৃত সংখ্যা জানার প্রয়োজন হয় না।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.09793,
+              0.88211,
+              0.89655,
+              0.95158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই এককে সমজাতীয় দুইটি রাশির পরিমাণের একটি অপরটির কত গুণ বা কত অংশ তা একটি ভগ্নাংশ দ্বারা প্রকাশ করা যায়।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.10069,
+              0.75947,
+              0.89655,
+              0.80789
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "p ও q রাশি দুইটি সমজাতীয় ও একই ৫ এককে প্রকাশিত হতে হবে।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.09793,
+              0.81316,
+              0.89448,
+              0.87474
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি চারটি রাশি এরূপ হয় যে, প্রথম ও দ্বিতীয় রাশির অনুপাত তৃতীয় ও চতুর্থ রাশির অনুপাতের সমান হয়, তবে এ চারটি রাশি নিয়ে একটি সমানুপাত উৎপন্ন হয়।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.09793,
+              0.19211,
+              0.89793,
+              0.28737
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমানুপাতের চারটি রাশিই একজাতীয় হওয়ার প্রয়োজন হয় না।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.09793,
+              0.19211,
+              0.89793,
+              0.28737
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অনেক সময় আনুমানিক পরিমাপ করতেও আমরা অনুপাত ব্যবহার করি।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.09793,
+              0.88211,
+              0.89655,
+              0.95158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ক্ষেত্রে অনুপাত নির্ণয়ে গাড়ির প্রকৃত সংখ্যা জানার প্রয়োজন হয় না।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.09793,
+              0.88211,
+              0.89655,
+              0.95158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই এককে সমজাতীয় দুইটি রাশির পরিমাণের একটি অপরটির কত গুণ বা কত অংশ তা একটি ভগ্নাংশ দ্বারা প্রকাশ করা যায়।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.10069,
+              0.75947,
+              0.89655,
+              0.80789
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "p ও q রাশি দুইটি সমজাতীয় ও একই ৫ এককে প্রকাশিত হতে হবে।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.09793,
+              0.81316,
+              0.89448,
+              0.87474
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": [
+          {
+            "text": "যদি চারটি রাশি এরূপ হয় যে, প্রথম ও দ্বিতীয় রাশির অনুপাত তৃতীয় ও চতুর্থ রাশির অনুপাতের সমান হয়, তবে এ চারটি রাশি নিয়ে একটি সমানুপাত উৎপন্ন হয়।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.09793,
+              0.19211,
+              0.89793,
+              0.28737
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমানুপাতের চারটি রাশিই একজাতীয় হওয়ার প্রয়োজন হয় না।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.09793,
+              0.19211,
+              0.89793,
+              0.28737
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "একক মিলিয়ে আড়গুণ।"
+      ],
+      "memory_cue": "একক মিলিয়ে আড়গুণ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch11_concept02",
+      "chapter_id": "ssc_math_bn_2026_ch11",
+      "number": "11.2",
+      "title": "ক্রমিক সমানুপাত",
+      "pdf_page_start": 211,
+      "heading_line": 16,
+      "heading_bbox": [
+        0.1,
+        0.61579,
+        0.47448,
+        0.63684
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 228,
+      "overview": "ক্রমিক সমানুপাতে a:b=b:c সম্পর্ক থাকে।",
+      "description_blocks": [
+        {
+          "text": "তখন b²=ac। ধনাত্মক রাশিতে b হলো a ও c-এর গুণোত্তর মধ্যক; চিহ্ন ও ডোমেনের শর্ত দেখতে হয়।",
+          "pdf_page": 211,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মধ্য রাশি দুই অনুপাতে পুনরাবৃত্ত।",
+          "pdf_page": 211,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch11_concept02_recall01",
+          "question": "৪ ও ৯-এর ধনাত্মক ক্রমিক সমানুপাতিক মধ্যক কত?",
+          "answer": "৬।",
+          "source_pdf_page": 211,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0211.webp",
+      "source_pdf_pages": [
+        211,
+        214,
+        224
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0211_01",
+        "ssc_math_bn_2026_eq_p0211_02",
+        "ssc_math_bn_2026_eq_p0212_01",
+        "ssc_math_bn_2026_eq_p0212_02",
+        "ssc_math_bn_2026_eq_p0212_03",
+        "ssc_math_bn_2026_eq_p0213_01",
+        "ssc_math_bn_2026_eq_p0213_02",
+        "ssc_math_bn_2026_eq_p0214_01",
+        "ssc_math_bn_2026_eq_p0215_01",
+        "ssc_math_bn_2026_eq_p0216_01",
+        "ssc_math_bn_2026_eq_p0217_01",
+        "ssc_math_bn_2026_eq_p0218_01",
+        "ssc_math_bn_2026_eq_p0219_01",
+        "ssc_math_bn_2026_eq_p0219_02",
+        "ssc_math_bn_2026_eq_p0219_03",
+        "ssc_math_bn_2026_eq_p0220_01",
+        "ssc_math_bn_2026_eq_p0222_01",
+        "ssc_math_bn_2026_eq_p0222_02",
+        "ssc_math_bn_2026_eq_p0223_01",
+        "ssc_math_bn_2026_eq_p0224_01",
+        "ssc_math_bn_2026_eq_p0224_02",
+        "ssc_math_bn_2026_eq_p0225_01",
+        "ssc_math_bn_2026_eq_p0225_02",
+        "ssc_math_bn_2026_eq_p0226_01",
+        "ssc_math_bn_2026_eq_p0226_02",
+        "ssc_math_bn_2026_eq_p0226_03",
+        "ssc_math_bn_2026_eq_p0226_04",
+        "ssc_math_bn_2026_eq_p0227_01",
+        "ssc_math_bn_2026_eq_p0228_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ক্রমিক সমানুপাতের ক্ষেত্রে সবগুলো রাশি এক জাতীয় হতে হবে।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.09793,
+              0.68053,
+              0.89724,
+              0.75263
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ১. .4 ও 4) নির্দিষ্ট পথ অতিক্রম করে যথাক্রমে 11 এবং ty মিনিটে ।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.10069,
+              0.75842,
+              0.89724,
+              0.80684
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাধান: মনে করি, AS 13 এর গড় গতিবেগ প্রতি মিনিটে যথাক্রমে 21 মিটার ও vy মিটার।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.09793,
+              0.82316,
+              0.89448,
+              0.87105
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মিটার উচ্চতা বিশিষ্ট এক ব্যক্তির ছায়ার দৈর্ঘ্য 9 মিটার।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.14138,
+              0.18474,
+              0.88345,
+              0.23211
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাধান: মনে করি, পিতার বর্তমান বয়স « বছর এবং পুত্রের বর্তমান বয়স ॥ বছর।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.10207,
+              0.32474,
+              0.76276,
+              0.37947
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো রাশিকে নির্দিষ্ট অনুপাতে ভাগ করাকে সমানুপাতিক ভাগ বলা হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.09862,
+              0.45947,
+              0.89862,
+              0.53053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ক্রমিক সমানুপাতের ক্ষেত্রে সবগুলো রাশি এক জাতীয় হতে হবে।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.09793,
+              0.68053,
+              0.89724,
+              0.75263
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ১. .4 ও 4) নির্দিষ্ট পথ অতিক্রম করে যথাক্রমে 11 এবং ty মিনিটে ।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.10069,
+              0.75842,
+              0.89724,
+              0.80684
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাধান: মনে করি, AS 13 এর গড় গতিবেগ প্রতি মিনিটে যথাক্রমে 21 মিটার ও vy মিটার।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.09793,
+              0.82316,
+              0.89448,
+              0.87105
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মিটার উচ্চতা বিশিষ্ট এক ব্যক্তির ছায়ার দৈর্ঘ্য 9 মিটার।",
+            "pdf_page": 214,
+            "bbox_normalized": [
+              0.14138,
+              0.18474,
+              0.88345,
+              0.23211
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": [
+          {
+            "text": "ক্রমিক সমানুপাতের ক্ষেত্রে সবগুলো রাশি এক জাতীয় হতে হবে।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.09793,
+              0.68053,
+              0.89724,
+              0.75263
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো রাশিকে নির্দিষ্ট অনুপাতে ভাগ করাকে সমানুপাতিক ভাগ বলা হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.09862,
+              0.45947,
+              0.89862,
+              0.53053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "মধ্য রাশি দুই অনুপাতে পুনরাবৃত্ত।"
+      ],
+      "memory_cue": "মধ্য রাশি দুই অনুপাতে পুনরাবৃত্ত।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch11_concept03",
+      "chapter_id": "ssc_math_bn_2026_ch11",
+      "number": "11.3",
+      "title": "অনুপাতের রূপান্তর",
+      "pdf_page_start": 210,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 228,
+      "overview": "সমানুপাত থেকে যোগ-বিয়োগ বা বিপরীত অনুপাতের নতুন সম্পর্ক পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "হরের রাশি শূন্য হচ্ছে কি না প্রতিটি রূপান্তরে পরীক্ষা করো। চিহ্ন ও পদের একই ক্রম ধরে রাখো।",
+          "pdf_page": 210,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "রূপান্তরের বৈধতা হরের শর্তে নির্ভর করে।",
+          "pdf_page": 210,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "> বীজগণিতীয় অনুপাত ও সমানুপাত ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 210
+        },
+        {
+          "text": "৯ সমানুপাত সংক্রান্ত বিভিন্ন রূপান্তর বিধি প্রয়োগ করতে পারবে;",
+          "pdf_page": 210
+        },
+        {
+          "text": "৯ ধারাবাহিক অনুপাত বর্ণনা করতে পারবে;",
+          "pdf_page": 210
+        },
+        {
+          "text": "৯ বাস্তব সমস্যা সমাধানে অনুপাত, সমানুপাত ও ধারাবাহিক অনুপাত ব্যবহার করতে পারবে।",
+          "pdf_page": 210
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch11_concept03_recall01",
+          "question": "a/b=c/d হলে (a+b)/b কী?",
+          "answer": "c/d+১, যেখানে হর অশূন্য।",
+          "source_pdf_page": 210,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0210.webp",
+      "source_pdf_pages": [
+        210,
+        211,
+        224
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0211_01",
+        "ssc_math_bn_2026_eq_p0211_02",
+        "ssc_math_bn_2026_eq_p0212_01",
+        "ssc_math_bn_2026_eq_p0212_02",
+        "ssc_math_bn_2026_eq_p0212_03",
+        "ssc_math_bn_2026_eq_p0213_01",
+        "ssc_math_bn_2026_eq_p0213_02",
+        "ssc_math_bn_2026_eq_p0214_01",
+        "ssc_math_bn_2026_eq_p0215_01",
+        "ssc_math_bn_2026_eq_p0216_01",
+        "ssc_math_bn_2026_eq_p0217_01",
+        "ssc_math_bn_2026_eq_p0218_01",
+        "ssc_math_bn_2026_eq_p0219_01",
+        "ssc_math_bn_2026_eq_p0219_02",
+        "ssc_math_bn_2026_eq_p0219_03",
+        "ssc_math_bn_2026_eq_p0220_01",
+        "ssc_math_bn_2026_eq_p0222_01",
+        "ssc_math_bn_2026_eq_p0222_02",
+        "ssc_math_bn_2026_eq_p0223_01",
+        "ssc_math_bn_2026_eq_p0224_01",
+        "ssc_math_bn_2026_eq_p0224_02",
+        "ssc_math_bn_2026_eq_p0225_01",
+        "ssc_math_bn_2026_eq_p0225_02",
+        "ssc_math_bn_2026_eq_p0226_01",
+        "ssc_math_bn_2026_eq_p0226_02",
+        "ssc_math_bn_2026_eq_p0226_03",
+        "ssc_math_bn_2026_eq_p0226_04",
+        "ssc_math_bn_2026_eq_p0227_01",
+        "ssc_math_bn_2026_eq_p0228_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অনুপাত ও সমানুপাতের ধারণা থাকা আমাদের জন্য খুবই গুরুত্বপূর্ণ ।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.10069,
+              0.33421,
+              0.89793,
+              0.47
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সপ্তম শ্রেণিতে পাটিগণিতীয় অনুপাত ও সমানুপাত বিশদভাবে আলোচনা করা হয়েছে।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.10069,
+              0.33421,
+              0.89793,
+              0.47
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ অধ্যায়ে আমরা বীজগণিতীয় অনুপাত ও সমানুপাত সম্পর্কে আলোচনা করবো।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.10069,
+              0.33421,
+              0.89793,
+              0.47
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা প্রতিনিয়তই নির্মাণ সামগ্রী ও বিভিন্ন প্রকার খাদ্য সামগ্রী তৈরিতে, ভোগ্যপণ্য উৎপাদনে, জমিতে সার প্রয়োগে, কোনো কিছুর আকার-আয়তন দৃষ্টিনন্দন করতে এবং দৈনন্দিন কার্যক্রমের আরও অনেক ক্ষেত্রে অনুপাত ও সমানুপাতের ধারণা প্রয়োগ করে থাকি।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.10069,
+              0.33421,
+              0.89793,
+              0.47
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি চারটি রাশি এরূপ হয় যে, প্রথম ও দ্বিতীয় রাশির অনুপাত তৃতীয় ও চতুর্থ রাশির অনুপাতের সমান হয়, তবে এ চারটি রাশি নিয়ে একটি সমানুপাত উৎপন্ন হয়।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.09793,
+              0.19211,
+              0.89793,
+              0.28737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো রাশিকে নির্দিষ্ট অনুপাতে ভাগ করাকে সমানুপাতিক ভাগ বলা হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.09862,
+              0.45947,
+              0.89862,
+              0.53053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অনুপাত ও সমানুপাতের ধারণা থাকা আমাদের জন্য খুবই গুরুত্বপূর্ণ ।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.10069,
+              0.33421,
+              0.89793,
+              0.47
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সপ্তম শ্রেণিতে পাটিগণিতীয় অনুপাত ও সমানুপাত বিশদভাবে আলোচনা করা হয়েছে।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.10069,
+              0.33421,
+              0.89793,
+              0.47
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ অধ্যায়ে আমরা বীজগণিতীয় অনুপাত ও সমানুপাত সম্পর্কে আলোচনা করবো।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.10069,
+              0.33421,
+              0.89793,
+              0.47
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা প্রতিনিয়তই নির্মাণ সামগ্রী ও বিভিন্ন প্রকার খাদ্য সামগ্রী তৈরিতে, ভোগ্যপণ্য উৎপাদনে, জমিতে সার প্রয়োগে, কোনো কিছুর আকার-আয়তন দৃষ্টিনন্দন করতে এবং দৈনন্দিন কার্যক্রমের আরও অনেক ক্ষেত্রে অনুপাত ও সমানুপাতের ধারণা প্রয়োগ করে থাকি।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.10069,
+              0.33421,
+              0.89793,
+              0.47
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": [
+          {
+            "text": "অনুপাত ও সমানুপাতের ধারণা থাকা আমাদের জন্য খুবই গুরুত্বপূর্ণ ।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.10069,
+              0.33421,
+              0.89793,
+              0.47
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সপ্তম শ্রেণিতে পাটিগণিতীয় অনুপাত ও সমানুপাত বিশদভাবে আলোচনা করা হয়েছে।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.10069,
+              0.33421,
+              0.89793,
+              0.47
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ অধ্যায়ে আমরা বীজগণিতীয় অনুপাত ও সমানুপাত সম্পর্কে আলোচনা করবো।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.10069,
+              0.33421,
+              0.89793,
+              0.47
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা প্রতিনিয়তই নির্মাণ সামগ্রী ও বিভিন্ন প্রকার খাদ্য সামগ্রী তৈরিতে, ভোগ্যপণ্য উৎপাদনে, জমিতে সার প্রয়োগে, কোনো কিছুর আকার-আয়তন দৃষ্টিনন্দন করতে এবং দৈনন্দিন কার্যক্রমের আরও অনেক ক্ষেত্রে অনুপাত ও সমানুপাতের ধারণা প্রয়োগ করে থাকি।",
+            "pdf_page": 210,
+            "bbox_normalized": [
+              0.10069,
+              0.33421,
+              0.89793,
+              0.47
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি চারটি রাশি এরূপ হয় যে, প্রথম ও দ্বিতীয় রাশির অনুপাত তৃতীয় ও চতুর্থ রাশির অনুপাতের সমান হয়, তবে এ চারটি রাশি নিয়ে একটি সমানুপাত উৎপন্ন হয়।",
+            "pdf_page": 211,
+            "bbox_normalized": [
+              0.09793,
+              0.19211,
+              0.89793,
+              0.28737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো রাশিকে নির্দিষ্ট অনুপাতে ভাগ করাকে সমানুপাতিক ভাগ বলা হয়।",
+            "pdf_page": 224,
+            "bbox_normalized": [
+              0.09862,
+              0.45947,
+              0.89862,
+              0.53053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "রূপান্তরের বৈধতা হরের শর্তে নির্ভর করে।"
+      ],
+      "memory_cue": "রূপান্তরের বৈধতা হরের শর্তে নির্ভর করে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

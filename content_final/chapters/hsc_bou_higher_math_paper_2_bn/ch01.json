@@ -1,0 +1,1399 @@
+{
+  "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch01",
+  "number": "1",
+  "title": "বাস্তব সংখ্যা ও অসমতা",
+  "pdf_page_start": 11,
+  "pdf_page_end": 41,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_higher_math_paper_2_bn",
+  "lessons": [
+    {
+      "number": "1.1",
+      "title": "বাস্তব সংখ্যা ও বাস্তব সংখ্যার উপসেট",
+      "printed_page": 2,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 13,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12118,
+        0.10679,
+        0.22025,
+        0.12709
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch01",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_1_1",
+      "pdf_page_end": 15,
+      "overview": "বাস্তব সংখ্যা মূলদ ও অমূলদের সমষ্টি; এর মধ্যে বিভিন্ন উপসেট রয়েছে।",
+      "description_blocks": [
+        {
+          "text": "স্বাভাবিক, পূর্ণ, মূলদ ও অমূলদ সেটের অন্তর্ভুক্তি বুঝে সংখ্যা শ্রেণিবিন্যাস করো। দশমিক অসীম হলেই অমূলদ নয়।",
+          "pdf_page": 13,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সসীম বা আবৃত্ত দশমিক মূলদ।",
+          "pdf_page": 13,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বাস্তব সংখ্যা কী তা ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 13
+        },
+        {
+          "text": "• মূলদ ও অমূলদ সংখ্যা বর্ণনা করতে পারবেন,",
+          "pdf_page": 13
+        },
+        {
+          "text": "• মূলদ ও অমূলদ সংখ্যার সেট ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 13
+        },
+        {
+          "text": "• মৌলিক সংখ্যার সেট বর্ণনা করতে পারবেন।",
+          "pdf_page": 13
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_1_1_recall01",
+          "question": "π কোন ধরনের বাস্তব সংখ্যা?",
+          "answer": "অমূলদ।",
+          "source_pdf_page": 13,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0013.webp",
+      "source_pdf_pages": [
+        13,
+        14
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0013_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0014_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0015_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0015_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পূর্ণসংখ্যা (Integer): সকল ধনাত্মক পূর্ণসংখ্যা, ঋণাত্মক পূর্ণসংখ্যা ও শূন্য মিলে যে নতুন সংখ্যা গোষ্ঠী পাওয়া যায় তাকে পুর্ণসংখ্যার সেট (set of Integers) বলা হয়।",
+            "pdf_page": 13,
+            "bbox_normalized": [
+              0.11765,
+              0.38448,
+              0.88805,
+              0.5427
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মৌলিক সংখ্যা (Prime Number): 1 ব্যতিত যে সকল স্বাভাবিক সংখ্যা কেবলমাত্র ঐ সংখ্যা ও 1 দ্বারা বিভাজ্য সে সকল সংখ্যাকে মৌলিক সংখ্যা বলা হয়।",
+            "pdf_page": 13,
+            "bbox_normalized": [
+              0.11765,
+              0.55448,
+              0.88804,
+              0.65361
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঋণাত্মক পূর্ণ সংখ্যা (NegativeInteger): শূন্য (0)অপেক্ষা ছোট পূর্ণ সংখ্যাকে ঋণাত্মক পূর্ণসংখ্যা বলা হয়।",
+            "pdf_page": 13,
+            "bbox_normalized": [
+              0.11765,
+              0.73509,
+              0.88797,
+              0.77088
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংখ্যার ভাগফলরূপে প্রকাশ করা যায় না তাকে অমূলদ সংখ্যা বলে।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.15922,
+              0.76685,
+              0.59317,
+              0.78442
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এবং অমূলদ সংখ্যা নিয়ে গঠিত সেটকে বাস্তব সংখ্যার সেট (Set of real numbers) বলা হয়।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.11765,
+              0.346,
+              0.88804,
+              0.42024
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অমূলদ সংখ্যা (Irrational Number) যে সকল সংখ্যাকে দুইটি পূর্ণসংখ্যার ভাগফলরূপে প্রকাশ করা যায় না, তাকে অমূলদ সংখ্যা বলে।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.888,
+              0.12752
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পূর্ণসংখ্যা (Integer): সকল ধনাত্মক পূর্ণসংখ্যা, ঋণাত্মক পূর্ণসংখ্যা ও শূন্য মিলে যে নতুন সংখ্যা গোষ্ঠী পাওয়া যায় তাকে পুর্ণসংখ্যার সেট (set of Integers) বলা হয়।",
+            "pdf_page": 13,
+            "bbox_normalized": [
+              0.11765,
+              0.38448,
+              0.88805,
+              0.5427
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মৌলিক সংখ্যা (Prime Number): 1 ব্যতিত যে সকল স্বাভাবিক সংখ্যা কেবলমাত্র ঐ সংখ্যা ও 1 দ্বারা বিভাজ্য সে সকল সংখ্যাকে মৌলিক সংখ্যা বলা হয়।",
+            "pdf_page": 13,
+            "bbox_normalized": [
+              0.11765,
+              0.55448,
+              0.88804,
+              0.65361
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঋণাত্মক পূর্ণ সংখ্যা (NegativeInteger): শূন্য (0)অপেক্ষা ছোট পূর্ণ সংখ্যাকে ঋণাত্মক পূর্ণসংখ্যা বলা হয়।",
+            "pdf_page": 13,
+            "bbox_normalized": [
+              0.11765,
+              0.73509,
+              0.88797,
+              0.77088
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংখ্যার ভাগফলরূপে প্রকাশ করা যায় না তাকে অমূলদ সংখ্যা বলে।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.15922,
+              0.76685,
+              0.59317,
+              0.78442
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সংখ্যার ভাগফলরূপে প্রকাশ করা যায় না তাকে অমূলদ সংখ্যা বলে।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.15922,
+              0.76685,
+              0.59317,
+              0.78442
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অমূলদ সংখ্যা (Irrational Number) যে সকল সংখ্যাকে দুইটি পূর্ণসংখ্যার ভাগফলরূপে প্রকাশ করা যায় না, তাকে অমূলদ সংখ্যা বলে।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.888,
+              0.12752
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সসীম বা আবৃত্ত দশমিক মূলদ।"
+      ],
+      "memory_cue": "সসীম বা আবৃত্ত দশমিক মূলদ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "1.2",
+      "title": "বাস্তব সংখ্যার জ্যামিতিক প্রতিরূপ, ব্যবধি ও সংখ্যারেখা",
+      "printed_page": 4,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 15,
+      "heading_line": 26,
+      "heading_bbox": [
+        0.12039,
+        0.38588,
+        0.22107,
+        0.40618
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch01",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_1_2",
+      "pdf_page_end": 18,
+      "overview": "সংখ্যারেখায় প্রতিটি বাস্তব সংখ্যা একটি বিন্দু নির্দেশ করে।",
+      "description_blocks": [
+        {
+          "text": "ব্যবধানের খোলা বা বন্ধ প্রান্ত সীমাবিন্দু অন্তর্ভুক্তি জানায়। অসীম কোনো বাস্তব প্রান্তবিন্দু নয়, তাই অসীমের পাশে বন্ধ বন্ধনী হয় না।",
+          "pdf_page": 15,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কঠোর অসমতায় খোলা প্রান্ত।",
+          "pdf_page": 15,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বাস্তব সংখ্যার জ্যামিতিক প্রতিরূপ ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 15
+        },
+        {
+          "text": "• বাস্তব সংখ্যার ব্যবধি কী তা বর্ণনা করতে পারবেন,",
+          "pdf_page": 15
+        },
+        {
+          "text": "• সংখ্যারেখা কী তা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 15
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_1_2_recall01",
+          "question": "x≥২ ব্যবধান কী?",
+          "answer": "[২,∞)।",
+          "source_pdf_page": 15,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0015.webp",
+      "source_pdf_pages": [
+        15,
+        16
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0015_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0015_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0016_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0016_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0016_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0017_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0017_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0018_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0018_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এখানে মূলদ ও অমূলদ এ দুই প্রকার সংখ্যার জ্যামিতিক প্রকাশ দেখানো হলো।",
+            "pdf_page": 15,
+            "bbox_normalized": [
+              0.11765,
+              0.64206,
+              0.88805,
+              0.7163
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাস্তব সংখ্যার একটি উল্লেখযোগ্য ধর্ম হচ্ছে, বাস্তব সংখ্যাসমূহ একটি সরলরেখার বিভিন্ন বিন্দু দিয়ে চিহ্নিত করা যায়।",
+            "pdf_page": 15,
+            "bbox_normalized": [
+              0.11765,
+              0.64206,
+              0.88805,
+              0.7163
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মূল বিন্দুর ডানদিকে যেকোনো দূরত্বকে একক ধরে সমান সমান ঐ দূরত্ব নিয়ে 1, 2, 3, ............সূচিত করা হয়।",
+            "pdf_page": 15,
+            "bbox_normalized": [
+              0.11765,
+              0.79691,
+              0.88804,
+              0.8324
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ নির্দিষ্ট রেখাটিকে সংখ্যারেখা বা বাস্তব রেখা(Realline) বলা হয়।",
+            "pdf_page": 16,
+            "bbox_normalized": [
+              0.11765,
+              0.28377,
+              0.88802,
+              0.41695
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাস্তব সংখ্যার ব্যবধি (Interval): বাস্তব সংখ্যার সেটের বিশেষ ধরনের উপসেটকে ব্যবধি বলা হয়।",
+            "pdf_page": 16,
+            "bbox_normalized": [
+              0.11765,
+              0.46752,
+              0.88796,
+              0.89145
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংখ্যারেখা (Numberline): সকল বাস্তব সংখ্যাই অসীম দৈর্ঘ্য বিশিষ্ট একটি নির্দিষ্ট সরলরেখার উপর অবস্থিত।",
+            "pdf_page": 16,
+            "bbox_normalized": [
+              0.11765,
+              0.28377,
+              0.88802,
+              0.41695
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এখানে মূলদ ও অমূলদ এ দুই প্রকার সংখ্যার জ্যামিতিক প্রকাশ দেখানো হলো।",
+            "pdf_page": 15,
+            "bbox_normalized": [
+              0.11765,
+              0.64206,
+              0.88805,
+              0.7163
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাস্তব সংখ্যার একটি উল্লেখযোগ্য ধর্ম হচ্ছে, বাস্তব সংখ্যাসমূহ একটি সরলরেখার বিভিন্ন বিন্দু দিয়ে চিহ্নিত করা যায়।",
+            "pdf_page": 15,
+            "bbox_normalized": [
+              0.11765,
+              0.64206,
+              0.88805,
+              0.7163
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মূল বিন্দুর ডানদিকে যেকোনো দূরত্বকে একক ধরে সমান সমান ঐ দূরত্ব নিয়ে 1, 2, 3, ............সূচিত করা হয়।",
+            "pdf_page": 15,
+            "bbox_normalized": [
+              0.11765,
+              0.79691,
+              0.88804,
+              0.8324
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ নির্দিষ্ট রেখাটিকে সংখ্যারেখা বা বাস্তব রেখা(Realline) বলা হয়।",
+            "pdf_page": 16,
+            "bbox_normalized": [
+              0.11765,
+              0.28377,
+              0.88802,
+              0.41695
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এখানে মূলদ ও অমূলদ এ দুই প্রকার সংখ্যার জ্যামিতিক প্রকাশ দেখানো হলো।",
+            "pdf_page": 15,
+            "bbox_normalized": [
+              0.11765,
+              0.64206,
+              0.88805,
+              0.7163
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাস্তব সংখ্যার একটি উল্লেখযোগ্য ধর্ম হচ্ছে, বাস্তব সংখ্যাসমূহ একটি সরলরেখার বিভিন্ন বিন্দু দিয়ে চিহ্নিত করা যায়।",
+            "pdf_page": 15,
+            "bbox_normalized": [
+              0.11765,
+              0.64206,
+              0.88805,
+              0.7163
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কঠোর অসমতায় খোলা প্রান্ত।"
+      ],
+      "memory_cue": "কঠোর অসমতায় খোলা প্রান্ত।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "1.3",
+      "title": "বাস্তব সংখ্যার বীজগণিতীয় স্বীকার্য",
+      "printed_page": 7,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 18,
+      "heading_line": 12,
+      "heading_bbox": [
+        0.12,
+        0.31527,
+        0.22181,
+        0.33558
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch01",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_1_3",
+      "pdf_page_end": 23,
+      "overview": "বাস্তব সংখ্যার বীজগাণিতিক স্বীকার্য যোগ ও গুণের মৌলিক নিয়ম নির্ধারণ করে।",
+      "description_blocks": [
+        {
+          "text": "বিনিময়, সংযোগ, বণ্টন, নিরপেক্ষ ও বিপরীত উপাদান এসব নিয়মের অংশ। শূন্যের গুণাত্মক বিপরীত থাকে না।",
+          "pdf_page": 18,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "স্বীকার্য থেকে আরও ফল প্রমাণিত হয়।",
+          "pdf_page": 18,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বাস্তব সংখ্যার বীজগণিতীয় স্বীকার্য কী বর্ণনা করতে পারবেন,",
+          "pdf_page": 18
+        },
+        {
+          "text": "• আবদ্ধতা ধর্ম ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 18
+        },
+        {
+          "text": "• অভেদক উপাদানের অস্তিত্ব ও বিপরীত উপাদানের অস্তিত্ব কী তা বর্ণনা করতে পারবেন,",
+          "pdf_page": 18
+        },
+        {
+          "text": "• সংযোগ বিধি, বন্টন বিধি ও বিনিময় বিধি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 18
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_1_3_recall01",
+          "question": "যোগের নিরপেক্ষ উপাদান কী?",
+          "answer": "০।",
+          "source_pdf_page": 18,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0018.webp",
+      "source_pdf_pages": [
+        18
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0018_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0018_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0019_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0020_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0021_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0021_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0022_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0023_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0023_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যথা (i) বীজগণিতীয় স্বীকার্য ((ii) বাস্তব সংখ্যার ক্রম স্বীকার্য।",
+            "pdf_page": 18,
+            "bbox_normalized": [
+              0.11765,
+              0.61085,
+              0.88794,
+              0.66604
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যথা (i) বীজগণিতীয় স্বীকার্য ((ii) বাস্তব সংখ্যার ক্রম স্বীকার্য।",
+            "pdf_page": 18,
+            "bbox_normalized": [
+              0.11765,
+              0.61085,
+              0.88794,
+              0.66604
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "স্বীকার্য থেকে আরও ফল প্রমাণিত হয়।"
+      ],
+      "memory_cue": "স্বীকার্য থেকে আরও ফল প্রমাণিত হয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "1.4",
+      "title": "বাস্তব সংখ্যার স্বীকার্য ভিত্তিক বর্ণনা",
+      "printed_page": 12,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 23,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12,
+        0.10679,
+        0.22138,
+        0.12709
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch01",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_1_4",
+      "pdf_page_end": 27,
+      "overview": "বাস্তব সংখ্যায় ক্রম ও পূর্ণতার ধারণা মূলদ সংখ্যার চেয়ে বিস্তৃত কাঠামো দেয়।",
+      "description_blocks": [
+        {
+          "text": "ঊর্ধ্বসীমাযুক্ত অশূন্য বাস্তব সেটের ক্ষুদ্রতম ঊর্ধ্বসীমা থাকে। এই পূর্ণতা সীমা ও অমূলদ সংখ্যা বুঝতে গুরুত্বপূর্ণ।",
+          "pdf_page": 23,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ঊর্ধ্বসীমা আর সেটের বৃহত্তম সদস্য এক নয়।",
+          "pdf_page": 23,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অসমতা কী তা বর্ণনা করতে পারবেন,",
+          "pdf_page": 23
+        },
+        {
+          "text": "• অসমতা সম্পর্কিত স্বীকার্য সমূহ ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 23
+        },
+        {
+          "text": "• অসমতা সম্পর্কিত মৌলিক স্বীকার্যের প্রমাণ করতে পারবেন,",
+          "pdf_page": 23
+        },
+        {
+          "text": "• বাস্তব সংখ্যার ক্ষেত্রে সম্পূর্ণতা স্বীকার্য কী তা বর্ণনা করতে পারবেন,",
+          "pdf_page": 23
+        },
+        {
+          "text": "• বাস্তব সংখ্যার সম্পূর্ণতা স্বীকার্য ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 23
+        },
+        {
+          "text": "• বাস্তব সংখ্যার সম্পূর্ণতা স্বীকার্য সম্পর্কিত সমস্যার সমাধান করতে পারবেন।",
+          "pdf_page": 23
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_1_4_recall01",
+          "question": "(০,১)-এর supremum কত?",
+          "answer": "১; তবে সেটে ১ নেই।",
+          "source_pdf_page": 23,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0023.webp",
+      "source_pdf_pages": [
+        23,
+        25,
+        26
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0023_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0023_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0024_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0024_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0025_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0026_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0026_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0027_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0027_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অর্থাৎ নির্দিষ্ট সেটে বা অঞ্চলে বিদ্যমান সকল মানের জন্য অসমতা সিদ্ধ হয়।",
+            "pdf_page": 23,
+            "bbox_normalized": [
+              0.11765,
+              0.42782,
+              0.88804,
+              0.50206
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সীমিত সেট (Bounded set):বাস্তব সংখ্যার কোনো সেট Sকে সীমিত সেট (bounded set) বলা হয় যদি S উর্ধ্বসীমিত এবং নিম্নসীমিত হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11765,
+              0.40964,
+              0.88805,
+              0.68785
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুপ্রিমাম (Supremum):উর্ধ্বসীমিত বাস্তব সংখ্যার কোনো সেট S এর একটি ক্ষুদ্রতম উর্ধ্বসীমা থাকলে তাকে সেট Sএর সুপ্রিমান বা লঘিষ্ট উধ্বসীমা বলা হয় এবং একে supSদ্বারা সূচিত করা হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11765,
+              0.40964,
+              0.88805,
+              0.68785
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইনফিমাম(Infimum):নিম্নসীমিত বাস্তব সংখ্যার কোনো সেট Sএর একটি বৃহত্তম নিম্নসীমা থাকলে তাকে সেট Sএর ইনফিমাম বা গরিষ্ট নিম্নসীমা বলা হয় এবং একে infSদ্বারা সূচিত করা হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11765,
+              0.40964,
+              0.88805,
+              0.68785
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লঘিষ্ট ঊর্ধ্বসীমা বলা হয় এবং একে sup Sদ্বারা সূচিত করা হয়।",
+            "pdf_page": 26,
+            "bbox_normalized": [
+              0.17529,
+              0.50539,
+              0.57779,
+              0.52197
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গরিষ্ঠ নিম্নসীমা বলা হয় এবং একেinf Sদ্বারা সূচিত করা হয়।",
+            "pdf_page": 26,
+            "bbox_normalized": [
+              0.17529,
+              0.54291,
+              0.56454,
+              0.56048
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অর্থাৎ নির্দিষ্ট সেটে বা অঞ্চলে বিদ্যমান সকল মানের জন্য অসমতা সিদ্ধ হয়।",
+            "pdf_page": 23,
+            "bbox_normalized": [
+              0.11765,
+              0.42782,
+              0.88804,
+              0.50206
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সীমিত সেট (Bounded set):বাস্তব সংখ্যার কোনো সেট Sকে সীমিত সেট (bounded set) বলা হয় যদি S উর্ধ্বসীমিত এবং নিম্নসীমিত হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11765,
+              0.40964,
+              0.88805,
+              0.68785
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুপ্রিমাম (Supremum):উর্ধ্বসীমিত বাস্তব সংখ্যার কোনো সেট S এর একটি ক্ষুদ্রতম উর্ধ্বসীমা থাকলে তাকে সেট Sএর সুপ্রিমান বা লঘিষ্ট উধ্বসীমা বলা হয় এবং একে supSদ্বারা সূচিত করা হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11765,
+              0.40964,
+              0.88805,
+              0.68785
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইনফিমাম(Infimum):নিম্নসীমিত বাস্তব সংখ্যার কোনো সেট Sএর একটি বৃহত্তম নিম্নসীমা থাকলে তাকে সেট Sএর ইনফিমাম বা গরিষ্ট নিম্নসীমা বলা হয় এবং একে infSদ্বারা সূচিত করা হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11765,
+              0.40964,
+              0.88805,
+              0.68785
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ঊর্ধ্বসীমা আর সেটের বৃহত্তম সদস্য এক নয়।"
+      ],
+      "memory_cue": "ঊর্ধ্বসীমা আর সেটের বৃহত্তম সদস্য এক নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "1.5",
+      "title": "পরমমান",
+      "printed_page": 16,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 27,
+      "heading_line": 11,
+      "heading_bbox": [
+        0.12,
+        0.27588,
+        0.22154,
+        0.29618
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch01",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_1_5",
+      "pdf_page_end": 31,
+      "overview": "পরমমান সংখ্যারেখায় শূন্য থেকে দূরত্ব।",
+      "description_blocks": [
+        {
+          "text": "abs(x) অঋণাত্মক; x ধনাত্মক বা শূন্য হলে x, ঋণাত্মক হলে −x। দুই সংখ্যার দূরত্ব abs(x−y)।",
+          "pdf_page": 27,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দূরত্বে দিক নেই।",
+          "pdf_page": 27,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পরমমান কী তা ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 27
+        },
+        {
+          "text": "• পরমমানের ধর্ম বর্ণনা করতে পারবেন,",
+          "pdf_page": 27
+        },
+        {
+          "text": "• পরমমানের ধর্মসমূহ প্রমাণ করতে পারবেন।",
+          "pdf_page": 27
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_1_5_recall01",
+          "question": "abs(−৫) কত?",
+          "answer": "৫।",
+          "source_pdf_page": 27,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0027.webp",
+      "source_pdf_pages": [
+        27
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0027_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0027_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0028_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0029_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0029_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0029_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0030_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পরমমান (Absolute Value): কোনো বাস্তব সংখার পরমমান বলতে তার সংখ্যা মানকে বোঝায়।",
+            "pdf_page": 27,
+            "bbox_normalized": [
+              0.11765,
+              0.53206,
+              0.88805,
+              0.89488
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ সংখ্যারেখার মূল বিন্দু এবং সংখ্যা নির্দেশক বিন্দুর মধ্যবর্তী দূরত্বকে সংখ্যাটির পরমমান বলা হয়।",
+            "pdf_page": 27,
+            "bbox_normalized": [
+              0.11765,
+              0.53206,
+              0.88805,
+              0.89488
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পরমমান (Absolute Value): কোনো বাস্তব সংখার পরমমান বলতে তার সংখ্যা মানকে বোঝায়।",
+            "pdf_page": 27,
+            "bbox_normalized": [
+              0.11765,
+              0.53206,
+              0.88805,
+              0.89488
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ সংখ্যারেখার মূল বিন্দু এবং সংখ্যা নির্দেশক বিন্দুর মধ্যবর্তী দূরত্বকে সংখ্যাটির পরমমান বলা হয়।",
+            "pdf_page": 27,
+            "bbox_normalized": [
+              0.11765,
+              0.53206,
+              0.88805,
+              0.89488
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পরমমান (Absolute Value): কোনো বাস্তব সংখার পরমমান বলতে তার সংখ্যা মানকে বোঝায়।",
+            "pdf_page": 27,
+            "bbox_normalized": [
+              0.11765,
+              0.53206,
+              0.88805,
+              0.89488
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "দূরত্বে দিক নেই।"
+      ],
+      "memory_cue": "দূরত্বে দিক নেই।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "1.6",
+      "title": "এক চলক সম্বলিত অসমতা",
+      "printed_page": 20,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 31,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12039,
+        0.10073,
+        0.22122,
+        0.12103
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch01",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_1_6",
+      "pdf_page_end": 35,
+      "overview": "এক চলকের অসমতার সমাধান মানের একটি সেট।",
+      "description_blocks": [
+        {
+          "text": "ঋণাত্মক সংখ্যা দিয়ে গুণ-ভাগে দিক উল্টাও। মূলদ অসমতায় শূন্যবিন্দু ও নিষিদ্ধ হর দিয়ে সংখ্যারেখা ভাগ করে চিহ্ন পরীক্ষা করো।",
+          "pdf_page": 31,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "হর অশূন্য ও চিহ্ন—দুটি শর্ত।",
+          "pdf_page": 31,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• এক চলক সম্বলিত অসমতা কী তা ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 31
+        },
+        {
+          "text": "• এক চলক সম্বলিত অসমতার সমাধান করতে পারবেন,",
+          "pdf_page": 31
+        },
+        {
+          "text": "• সমাধান সেট সংখ্যারেখায় প্রকাশ করতে পারবেন।",
+          "pdf_page": 31
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_1_6_recall01",
+          "question": "১/x>০ হলে x কেমন?",
+          "answer": "x>০।",
+          "source_pdf_page": 31,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0031.webp",
+      "source_pdf_pages": [
+        31,
+        32
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0032_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0032_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0033_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0033_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0033_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0034_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0034_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0035_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "রৈখিকঅসমতা (Linear Inequalities): এক অথবা একাধিক চলক সম্বলিত একঘাতিক অসমতাকে রৈখিক অসমতা বলা হয়।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.11765,
+              0.60145,
+              0.88806,
+              0.69509
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু এক ঘাত এক চলক সম্বলিত অসমতার অসংখ্য সমাধান থাকে।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.11765,
+              0.35691,
+              0.88805,
+              0.46998
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো অসমতার উভয় পক্ষে কোন বাস্তব সংখ্যা যোগ বা বিয়োগ করলে অসমতাটি অপরিবর্তিত থাকে।",
+            "pdf_page": 32,
+            "bbox_normalized": [
+              0.11765,
+              0.09418,
+              0.88797,
+              0.15449
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো অসমতার উভয় পক্ষে কোনো বাস্তব ধনাত্মক সংখ্যা দ্বারা গুণ বা ভাগ করলে অসমতাটি অপরিবর্তিত থাকে।",
+            "pdf_page": 32,
+            "bbox_normalized": [
+              0.11765,
+              0.09418,
+              0.88797,
+              0.15449
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "রৈখিকঅসমতা (Linear Inequalities): এক অথবা একাধিক চলক সম্বলিত একঘাতিক অসমতাকে রৈখিক অসমতা বলা হয়।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.11765,
+              0.60145,
+              0.88806,
+              0.69509
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু এক ঘাত এক চলক সম্বলিত অসমতার অসংখ্য সমাধান থাকে।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.11765,
+              0.35691,
+              0.88805,
+              0.46998
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো অসমতার উভয় পক্ষে কোন বাস্তব সংখ্যা যোগ বা বিয়োগ করলে অসমতাটি অপরিবর্তিত থাকে।",
+            "pdf_page": 32,
+            "bbox_normalized": [
+              0.11765,
+              0.09418,
+              0.88797,
+              0.15449
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো অসমতার উভয় পক্ষে কোনো বাস্তব ধনাত্মক সংখ্যা দ্বারা গুণ বা ভাগ করলে অসমতাটি অপরিবর্তিত থাকে।",
+            "pdf_page": 32,
+            "bbox_normalized": [
+              0.11765,
+              0.09418,
+              0.88797,
+              0.15449
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "হর অশূন্য ও চিহ্ন—দুটি শর্ত।"
+      ],
+      "memory_cue": "হর অশূন্য ও চিহ্ন—দুটি শর্ত।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "1.7",
+      "title": "পরমমান সম্বলিত অসমতা",
+      "printed_page": 24,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 35,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12,
+        0.10073,
+        0.22165,
+        0.12103
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch01",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_1_7",
+      "pdf_page_end": 41,
+      "overview": "পরমমানের অসমতা দূরত্বের সীমা প্রকাশ করে।",
+      "description_blocks": [
+        {
+          "text": "a>০ হলে abs(x)<a মানে −a<x<a। abs(x)>a-তে বাইরের দুই ব্যবধান নিতে হয়।",
+          "pdf_page": 35,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ভেতরের দূরত্বে এবং, বাইরের দূরত্বে অথবা।",
+          "pdf_page": 35,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পরমমান সম্বলিত অসমতা কী তা ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 35
+        },
+        {
+          "text": "• পরমমান পারস্পারিক অসমতার সমাধান করতে পারবেন,",
+          "pdf_page": 35
+        },
+        {
+          "text": "• পরমমান সম্বলিত অসমতার সমাধান সংখ্যারেখায় প্রকাশ করতে পারবেন।",
+          "pdf_page": 35
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_1_7_recall01",
+          "question": "abs(x−২)≤৩-এর সমাধান কী?",
+          "answer": "−১≤x≤৫।",
+          "source_pdf_page": 35,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0035.webp",
+      "source_pdf_pages": [
+        35
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0035_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0036_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0036_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0037_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0037_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0038_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0038_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0038_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0039_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0040_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0040_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0041_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো বাস্তব সংখ্যার পরমমান বলতে তার সংখ্যা মানকে বোঝায়।",
+            "pdf_page": 35,
+            "bbox_normalized": [
+              0.11765,
+              0.35661,
+              0.88804,
+              0.50846
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বাস্তব সংখ্যা xএর পরমমানকে |x| দ্বারা নির্দেশ করা হয়।",
+            "pdf_page": 35,
+            "bbox_normalized": [
+              0.11765,
+              0.35661,
+              0.88804,
+              0.50846
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জ্যামিতিকভাবে,xএর পরমমান হচ্ছে সংখ্যারেখায় Oবিন্দু থেকে xএর প্রতিরূপী বিন্দুর দূরত্ব।",
+            "pdf_page": 35,
+            "bbox_normalized": [
+              0.11765,
+              0.35661,
+              0.88804,
+              0.50846
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো বাস্তব সংখ্যার পরমমান বলতে তার সংখ্যা মানকে বোঝায়।",
+            "pdf_page": 35,
+            "bbox_normalized": [
+              0.11765,
+              0.35661,
+              0.88804,
+              0.50846
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বাস্তব সংখ্যা xএর পরমমানকে |x| দ্বারা নির্দেশ করা হয়।",
+            "pdf_page": 35,
+            "bbox_normalized": [
+              0.11765,
+              0.35661,
+              0.88804,
+              0.50846
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জ্যামিতিকভাবে,xএর পরমমান হচ্ছে সংখ্যারেখায় Oবিন্দু থেকে xএর প্রতিরূপী বিন্দুর দূরত্ব।",
+            "pdf_page": 35,
+            "bbox_normalized": [
+              0.11765,
+              0.35661,
+              0.88804,
+              0.50846
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোনো বাস্তব সংখ্যার পরমমান বলতে তার সংখ্যা মানকে বোঝায়।",
+            "pdf_page": 35,
+            "bbox_normalized": [
+              0.11765,
+              0.35661,
+              0.88804,
+              0.50846
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জ্যামিতিকভাবে,xএর পরমমান হচ্ছে সংখ্যারেখায় Oবিন্দু থেকে xএর প্রতিরূপী বিন্দুর দূরত্ব।",
+            "pdf_page": 35,
+            "bbox_normalized": [
+              0.11765,
+              0.35661,
+              0.88804,
+              0.50846
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ভেতরের দূরত্বে এবং, বাইরের দূরত্বে অথবা।"
+      ],
+      "memory_cue": "ভেতরের দূরত্বে এবং, বাইরের দূরত্বে অথবা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

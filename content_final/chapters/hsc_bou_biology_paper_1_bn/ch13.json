@@ -1,0 +1,679 @@
+{
+  "chapter_id": "hsc_bou_biology_paper_1_bn_ch13",
+  "number": "13",
+  "title": "জীবপ্রযুক্তি",
+  "pdf_page_start": 264,
+  "pdf_page_end": 275,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_biology_paper_1_bn",
+  "lessons": [
+    {
+      "number": "13.1",
+      "title": "টিস্যুকালচার প্রযুক্তির ধাপসমূহ",
+      "printed_page": 251,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 264,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch13",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_13_1",
+      "pdf_page_end": 268,
+      "overview": "tissue culture-এ ছোট explant থেকে নিয়ন্ত্রিত মাধ্যমে উদ্ভিদ তৈরি করা হয়।",
+      "description_blocks": [
+        {
+          "text": "নির্বীজীকরণ,culture,shoot-root development ও acclimatization পৃথক ধাপ। বাইরে স্থানান্তরে পরিবেশের সঙ্গে খাপ খাওয়ানো লাগে।",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "sterile culture থেকে স্বাভাবিক পরিবেশে ধীরে অভিযোজন।",
+          "pdf_page": 264,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_13_1_recall01",
+          "question": "acclimatization কেন প্রয়োজন?",
+          "answer": "নিয়ন্ত্রিত culture থেকে বাইরের পরিবেশে মানিয়ে নিতে।",
+          "source_pdf_page": 264,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch13_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0264.webp",
+      "source_pdf_pages": [
+        264
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_13_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            266
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_biology_paper_1_bn_eq_p0266_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "জীবনের প্রায় সকল ক্ষেত্রেই জীবপ্রযুক্তি শব্দটি ব্যবহৃত হচ্ছে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.11765,
+              0.19624,
+              0.888,
+              0.31176
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাস্তব জগতে শাখাটি বিজ্ঞানের বিভিন্ন শাখায় নতুন দিগন্ত উম্মোচন করেছে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.11765,
+              0.19624,
+              0.888,
+              0.31176
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মানুষের কল্যাণে জীবপ্রযুক্তি ব্যাপক সম্ভাবনার দ্বার খুলে দিয়েছে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.11765,
+              0.19624,
+              0.888,
+              0.31176
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর মধ্যে টিস্যু কালচার এবং জেনেটিক উঞ্জিনিয়ারিং মানুষের জীবনে বেশি অবদান রাখছে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.11765,
+              0.19624,
+              0.888,
+              0.31176
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ইউনিটে জীবপ্রযুক্তি এবং জেনেটিক ইঞ্জিনিয়ারিং সম্পর্কে আলোচনা করা হবে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.11765,
+              0.19624,
+              0.888,
+              0.31176
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "জীবনের প্রায় সকল ক্ষেত্রেই জীবপ্রযুক্তি শব্দটি ব্যবহৃত হচ্ছে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.11765,
+              0.19624,
+              0.888,
+              0.31176
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাস্তব জগতে শাখাটি বিজ্ঞানের বিভিন্ন শাখায় নতুন দিগন্ত উম্মোচন করেছে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.11765,
+              0.19624,
+              0.888,
+              0.31176
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মানুষের কল্যাণে জীবপ্রযুক্তি ব্যাপক সম্ভাবনার দ্বার খুলে দিয়েছে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.11765,
+              0.19624,
+              0.888,
+              0.31176
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর মধ্যে টিস্যু কালচার এবং জেনেটিক উঞ্জিনিয়ারিং মানুষের জীবনে বেশি অবদান রাখছে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.11765,
+              0.19624,
+              0.888,
+              0.31176
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "জীবনের প্রায় সকল ক্ষেত্রেই জীবপ্রযুক্তি শব্দটি ব্যবহৃত হচ্ছে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.11765,
+              0.19624,
+              0.888,
+              0.31176
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "sterile culture থেকে স্বাভাবিক পরিবেশে ধীরে অভিযোজন।"
+      ],
+      "memory_cue": "sterile culture থেকে স্বাভাবিক পরিবেশে ধীরে অভিযোজন।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "13.2",
+      "title": "জেনেটিক ইঞ্জিনিয়ারিং এর ধাপসমূহ",
+      "printed_page": 255,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 264,
+      "heading_line": 15,
+      "heading_bbox": [
+        0.12627,
+        0.78115,
+        0.44725,
+        0.79752
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch13",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_13_2",
+      "pdf_page_end": 268,
+      "overview": "জিনপ্রকৌশলে DNA পরিবর্তন ও তার ফল যাচাই করা হয়।",
+      "description_blocks": [
+        {
+          "text": "gene সংগ্রহ,উপযুক্ত vector/পদ্ধতিতে transfer,selection ও expression analysis ধারণাগত ধাপ। marker উপস্থিতিই সবসময় কাঙ্ক্ষিত function-এর পূর্ণ প্রমাণ নয়।",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "transfer,expression ও কার্যকারিতা আলাদা যাচাই।",
+          "pdf_page": 264,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• টিস্যু কালচার সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 265
+        },
+        {
+          "text": "• টিস্যু কালচার এর প্রকারভেদ উল্লেখ করতে পারবেন।",
+          "pdf_page": 265
+        },
+        {
+          "text": "• টিস্যু কালচার পদ্ধতি বা প্রযুক্তি বর্ণনা করতে পারবেন।",
+          "pdf_page": 265
+        },
+        {
+          "text": "• টিস্যু কালচার এর ব্যবহার ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 265
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_13_2_recall01",
+          "question": "vector-এর ভূমিকা কী?",
+          "answer": "DNA বহন বা স্থানান্তরে সাহায্য।",
+          "source_pdf_page": 264,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch13_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0264.webp",
+      "source_pdf_pages": [
+        264,
+        265
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_13_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            266
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_biology_paper_1_bn_eq_p0266_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "টিস্যু কালচার : জীবদেহের গঠন ও কার্যকারিতার একককে কোষ বলা হয়।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.18667,
+              0.35418,
+              0.8879,
+              0.38994
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ টিস্যুকে জীবাণু মুক্ত কোন পুষ্টিযুক্ত মাধ্যমে চাষ ও বৃদ্ধি করাকে সংক্ষেপে টিস্যু আবাদ (Tissue Culture) বা কোষকলা আবাদ বলা হয়।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.40176,
+              0.88809,
+              0.88391
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্ভিদের যে কোনো বিভাজনক্ষম অঙ্গ থেকে (যেমন- শীর্ষমুকুল, কক্ষমুকুল, কচিপাতা, পত্রবৃন্ত, পরাগধানী, ভ্রূণ, ডিম্বক ইত্যাদি) বিচ্ছিন্ন কোন টিস্যু সম্পূর্ণ জীবাণুমুক্ত পুষ্টিবর্ধক মাধ্যমে আবাদ করাকে টিস্যু কালচার বলা হয়।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.40176,
+              0.88809,
+              0.88391
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তমানে বিভিন্ন প্রকার উদ্ভিদের টিস্যু কালচার পদ্ধতি নিয়ে ব্যাপক গবেষণা চলছে এবং এসব গবেষণালব্ধ ফলাফল মানব কল্যাণে ব্যবহৃত হচ্ছে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.40176,
+              0.88809,
+              0.88391
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "টিস্যু কালচার পদ্ধতি : টিস্যু কালচার পদ্ধতি কয়েকটি ধাপে সম্পন্ন করা হয়।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.40176,
+              0.88809,
+              0.88391
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক্‌্রপ্লান্ট নির্বাচন : টিস্যু কালচারের উদ্দেশ্যে উদ্ভিদের যে সকল অংশ পৃথক করে ব্যবহার করা হয় তাকে এক্‌্রপ্লান্ট বলা হয়।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.40176,
+              0.88809,
+              0.88391
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "টিস্যু কালচার : জীবদেহের গঠন ও কার্যকারিতার একককে কোষ বলা হয়।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.18667,
+              0.35418,
+              0.8879,
+              0.38994
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ টিস্যুকে জীবাণু মুক্ত কোন পুষ্টিযুক্ত মাধ্যমে চাষ ও বৃদ্ধি করাকে সংক্ষেপে টিস্যু আবাদ (Tissue Culture) বা কোষকলা আবাদ বলা হয়।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.40176,
+              0.88809,
+              0.88391
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্ভিদের যে কোনো বিভাজনক্ষম অঙ্গ থেকে (যেমন- শীর্ষমুকুল, কক্ষমুকুল, কচিপাতা, পত্রবৃন্ত, পরাগধানী, ভ্রূণ, ডিম্বক ইত্যাদি) বিচ্ছিন্ন কোন টিস্যু সম্পূর্ণ জীবাণুমুক্ত পুষ্টিবর্ধক মাধ্যমে আবাদ করাকে টিস্যু কালচার বলা হয়।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.40176,
+              0.88809,
+              0.88391
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তমানে বিভিন্ন প্রকার উদ্ভিদের টিস্যু কালচার পদ্ধতি নিয়ে ব্যাপক গবেষণা চলছে এবং এসব গবেষণালব্ধ ফলাফল মানব কল্যাণে ব্যবহৃত হচ্ছে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.40176,
+              0.88809,
+              0.88391
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বর্তমানে বিভিন্ন প্রকার উদ্ভিদের টিস্যু কালচার পদ্ধতি নিয়ে ব্যাপক গবেষণা চলছে এবং এসব গবেষণালব্ধ ফলাফল মানব কল্যাণে ব্যবহৃত হচ্ছে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.40176,
+              0.88809,
+              0.88391
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "transfer,expression ও কার্যকারিতা আলাদা যাচাই।"
+      ],
+      "memory_cue": "transfer,expression ও কার্যকারিতা আলাদা যাচাই।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "13.3",
+      "title": "ইনসুলিন এবং Bt-বেগুন প্রস্তুতিতে রিকম্বিনেন্ট ডিএনএ প্রযুক্তি",
+      "printed_page": 259,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 268,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_biology_paper_1_bn_ch13",
+      "lesson_id": "hsc_bou_biology_paper_1_bn_lesson_13_3",
+      "pdf_page_end": 275,
+      "overview": "recombinant DNA দিয়ে নির্দিষ্ট protein বা বৈশিষ্ট্য প্রকাশ করানো যায়।",
+      "description_blocks": [
+        {
+          "text": "insulin উৎপাদনে উপযুক্ত host-এ gene expression ও purification লাগে। Bt-বেগুনে bacterial উৎসের নির্দিষ্ট gene থেকে target pest-এর বিরুদ্ধে protein প্রকাশ করা হয়।",
+          "pdf_page": 268,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "gene-এর উৎস ও সম্পূর্ণ জীব স্থানান্তর এক নয়।",
+          "pdf_page": 268,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_13_3_recall01",
+          "question": "Bt-এর পূর্ণ উৎস-নাম কী?",
+          "answer": "Bacillus thuringiensis।",
+          "source_pdf_page": 268,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_1_bn_ch13_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0268.webp",
+      "source_pdf_pages": [
+        268,
+        271,
+        275
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_1_bn_lesson_13_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            271,
+            273
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উদ্ভিদের যে কোনো বিভাজনক্ষম অঙ্গ থেকে (যেমন- শীর্ষমুকুল, কক্ষমুকুল, কচিপাতা, পত্রবৃন্ত, পরাগধানী, ভ্রূণ, ডিম্বক ইত্যাদি) বিচ্ছিন্ন কোন টিস্যু সম্পূর্ণ জীবাণুমুক্ত পুষ্টিবর্ধক মাধ্যমে আবাদ করাকে টিস্যু কালচার বলা হয়।",
+            "pdf_page": 268,
+            "bbox_normalized": [
+              0.12627,
+              0.13873,
+              0.879,
+              0.27115
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জেনেটিক ইঞ্জিনিয়ারিংয়ের ধাপগুলো হলো- (ক) প্রত্যাশিত DNA নির্বাচন ও পৃথকিকরণ, (খ) বাহক নির্বাচন, গ) প্রত্যাশিত DNA অণুকে ছেদন, (ঘ) ছেদনকৃত প্রত্যাশিত DNA অণুকে বাহক প্লাজমিডে সংযোজন এবং (ঙ) পোষক নির্বাচন ও রিকম্বিনেন্ট DNA কে পোষকে স্থাপন।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.12627,
+              0.7663,
+              0.87904,
+              0.82119
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বংশগতির যে শাখা জিনের পৃথকিকরণ, সংযোজন ও সংম্লেষণ করে তাকে জেনেটিক ইঞ্জিনিয়ারিং বলা হয়।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.12627,
+              0.71024,
+              0.87886,
+              0.72661
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোন কারণে অগ্ন্যাশয় থেকে ইনসুলিন নিঃসৃত না হলে বা কম নিঃসৃত হলে অথবা নিঃসৃত ইনসুলিন অকার্যকর হলে রক্তে গ্লুকোজের মাত্রা বেড়ে যায় অর্থাৎ ডায়াবেটিস রোগ হয়।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.12627,
+              0.20782,
+              0.87902,
+              0.42115
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সাধারণ বেগুন ও Bt-বেগুনের মধ্যে পার্থক্য হলো এক প্রকার পোকা সাধারণ বেগুন গাছের কচি ডগা ও ফল ছিদ্র করে নষ্ট করে ফেলে যার ফলে ফলন দারুণভাবে হ্রাস পায়।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.12627,
+              0.20782,
+              0.87902,
+              0.42115
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পোকার আক্রমণ থেকে ফসল রক্ষা করার জন্য কৃষককে প্রতি সিজন এ ৬০-১৮০ বার পোকানাশক ওষুধ স্প্রে করতে হয়।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.12627,
+              0.20782,
+              0.87902,
+              0.42115
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উদ্ভিদের যে কোনো বিভাজনক্ষম অঙ্গ থেকে (যেমন- শীর্ষমুকুল, কক্ষমুকুল, কচিপাতা, পত্রবৃন্ত, পরাগধানী, ভ্রূণ, ডিম্বক ইত্যাদি) বিচ্ছিন্ন কোন টিস্যু সম্পূর্ণ জীবাণুমুক্ত পুষ্টিবর্ধক মাধ্যমে আবাদ করাকে টিস্যু কালচার বলা হয়।",
+            "pdf_page": 268,
+            "bbox_normalized": [
+              0.12627,
+              0.13873,
+              0.879,
+              0.27115
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জেনেটিক ইঞ্জিনিয়ারিংয়ের ধাপগুলো হলো- (ক) প্রত্যাশিত DNA নির্বাচন ও পৃথকিকরণ, (খ) বাহক নির্বাচন, গ) প্রত্যাশিত DNA অণুকে ছেদন, (ঘ) ছেদনকৃত প্রত্যাশিত DNA অণুকে বাহক প্লাজমিডে সংযোজন এবং (ঙ) পোষক নির্বাচন ও রিকম্বিনেন্ট DNA কে পোষকে স্থাপন।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.12627,
+              0.7663,
+              0.87904,
+              0.82119
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বংশগতির যে শাখা জিনের পৃথকিকরণ, সংযোজন ও সংম্লেষণ করে তাকে জেনেটিক ইঞ্জিনিয়ারিং বলা হয়।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.12627,
+              0.71024,
+              0.87886,
+              0.72661
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোন কারণে অগ্ন্যাশয় থেকে ইনসুলিন নিঃসৃত না হলে বা কম নিঃসৃত হলে অথবা নিঃসৃত ইনসুলিন অকার্যকর হলে রক্তে গ্লুকোজের মাত্রা বেড়ে যায় অর্থাৎ ডায়াবেটিস রোগ হয়।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.12627,
+              0.20782,
+              0.87902,
+              0.42115
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "জেনেটিক ইঞ্জিনিয়ারিংয়ের ধাপগুলো হলো- (ক) প্রত্যাশিত DNA নির্বাচন ও পৃথকিকরণ, (খ) বাহক নির্বাচন, গ) প্রত্যাশিত DNA অণুকে ছেদন, (ঘ) ছেদনকৃত প্রত্যাশিত DNA অণুকে বাহক প্লাজমিডে সংযোজন এবং (ঙ) পোষক নির্বাচন ও রিকম্বিনেন্ট DNA কে পোষকে স্থাপন।",
+            "pdf_page": 271,
+            "bbox_normalized": [
+              0.12627,
+              0.7663,
+              0.87904,
+              0.82119
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সাধারণ বেগুন ও Bt-বেগুনের মধ্যে পার্থক্য হলো এক প্রকার পোকা সাধারণ বেগুন গাছের কচি ডগা ও ফল ছিদ্র করে নষ্ট করে ফেলে যার ফলে ফলন দারুণভাবে হ্রাস পায়।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.12627,
+              0.20782,
+              0.87902,
+              0.42115
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "gene-এর উৎস ও সম্পূর্ণ জীব স্থানান্তর এক নয়।"
+      ],
+      "memory_cue": "gene-এর উৎস ও সম্পূর্ণ জীব স্থানান্তর এক নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

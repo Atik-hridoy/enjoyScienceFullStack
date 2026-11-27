@@ -1,0 +1,1909 @@
+{
+  "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch10",
+  "number": "10",
+  "title": "বিস্তার পরিমাপ ও সম্ভাবনা",
+  "pdf_page_start": 339,
+  "pdf_page_end": 374,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_higher_math_paper_2_bn",
+  "lessons": [
+    {
+      "number": "10.1",
+      "title": "উপাত্তের বিস্তার এবং বিস্তার পরিমাপ",
+      "printed_page": 324,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 339,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_1",
+      "pdf_page_end": 343,
+      "overview": "বিস্তার পরিমাপে উপাত্ত কেন্দ্রের চারপাশে কতটা ছড়ানো তা জানা যায়।",
+      "description_blocks": [
+        {
+          "text": "পরিসর শুধু সর্বোচ্চ-সর্বনিম্ন ব্যবহার করে; অন্যান্য বিচ্যুতি পরিমাপ বেশি মান বিবেচনা করে। সমান গড়ে ভিন্ন বিস্তার থাকতে পারে।",
+          "pdf_page": 339,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কেন্দ্র ও বিস্তার একসঙ্গে বর্ণনা করো।",
+          "pdf_page": 339,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• উপাত্তের বিস্তার কী ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 339
+        },
+        {
+          "text": "• উপাত্তের বিস্তার পরিমাপগুলো ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 339
+        },
+        {
+          "text": "• শ্রেণিকৃত ও অশ্রেণিকৃত তথ্যের ক্ষেত্রে পরিমিত ব্যবধান ও ভেদাঙ্ক নির্ণয় করতে পারবেন,",
+          "pdf_page": 339
+        },
+        {
+          "text": "• সম্ভাবনার ধারণা ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 339
+        },
+        {
+          "text": "ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 339
+        },
+        {
+          "text": "• একই ঘটনার পুনরাবৃত্তি ঘটলে সম্ভাব্য ফলাফল নির্ণয় করতে পারবেন,",
+          "pdf_page": 339
+        },
+        {
+          "text": "• পরস্পর বর্জনশীল ও অবর্জনশীল ঘটনার জন্য সম্ভাবনার যোগসূত্রের প্রমাণ ও প্রয়োগ করতে পারবেন,",
+          "pdf_page": 339
+        },
+        {
+          "text": "• অনির্ভরশীল ও নির্ভরশীল ঘটনার জন্য সম্ভাবনার গুণনসূত্রসমূহ ব্যাখ্যা ও প্রয়োগ করতে পারবেন,",
+          "pdf_page": 339
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_1_recall01",
+          "question": "২,২,২ উপাত্তের পরিসর কত?",
+          "answer": "০।",
+          "source_pdf_page": 339,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0339.webp",
+      "source_pdf_pages": [
+        339
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0342_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0342_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0343_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0343_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "গণিতে কোন ঘটনা ঘটার নিশ্চয়তার মাত্রাকেই তার সম্ভাবনা বলা হয়।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.21503,
+              0.88803,
+              0.36812
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভূমিকা দুই বা ততোধিক তথ্যসেটের সংখ্যাগুলোর মধ্যক মান একই হলেও মধ্যক মানের উভয় পাশে সংখ্যাগুলোর দূরত্বের পার্থক্য থাকতে পারে।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.21503,
+              0.88803,
+              0.36812
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রথম ও দ্বিতীয় ক্ষেত্রে ঘটনাটির ভবিষ্যৎ সম্পর্কে নিশ্চিতভাবে জানা যায়, কিন্তু তৃতীয় ক্ষেত্রে তা অনিশ্চিত।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.21503,
+              0.88803,
+              0.36812
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে এ অনিশ্চয়তার মাত্রা কতখানি তা বিভিন্ন বিষয়ের ভিত্তিতে সর্বদাই নির্ধারণ করা যায়।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.21503,
+              0.88803,
+              0.36812
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনিশ্চয়তার মাত্রা খুব বেশি হলে ধরা হয় ঘটনাটি ঘটার সম্ভাবনা ক্ষীণ।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.21503,
+              0.88803,
+              0.36812
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পক্ষান্তরে ঘটনাটি ঘটার নিশ্চয়তার মাত্রা বেশি হলে বলা হয় তা ঘটার সম্ভাবনা অনেক।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.21503,
+              0.88803,
+              0.36812
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "গণিতে কোন ঘটনা ঘটার নিশ্চয়তার মাত্রাকেই তার সম্ভাবনা বলা হয়।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.21503,
+              0.88803,
+              0.36812
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভূমিকা দুই বা ততোধিক তথ্যসেটের সংখ্যাগুলোর মধ্যক মান একই হলেও মধ্যক মানের উভয় পাশে সংখ্যাগুলোর দূরত্বের পার্থক্য থাকতে পারে।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.21503,
+              0.88803,
+              0.36812
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রথম ও দ্বিতীয় ক্ষেত্রে ঘটনাটির ভবিষ্যৎ সম্পর্কে নিশ্চিতভাবে জানা যায়, কিন্তু তৃতীয় ক্ষেত্রে তা অনিশ্চিত।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.21503,
+              0.88803,
+              0.36812
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে এ অনিশ্চয়তার মাত্রা কতখানি তা বিভিন্ন বিষয়ের ভিত্তিতে সর্বদাই নির্ধারণ করা যায়।",
+            "pdf_page": 339,
+            "bbox_normalized": [
+              0.11765,
+              0.21503,
+              0.88803,
+              0.36812
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কেন্দ্র ও বিস্তার একসঙ্গে বর্ণনা করো।"
+      ],
+      "memory_cue": "কেন্দ্র ও বিস্তার একসঙ্গে বর্ণনা করো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "10.2",
+      "title": "পরিমিত ব্যবধান ও ভেদাঙ্ক",
+      "printed_page": 328,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 339,
+      "heading_line": 27,
+      "heading_bbox": [
+        0.2851,
+        0.73782,
+        0.53706,
+        0.75418
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_2",
+      "pdf_page_end": 343,
+      "overview": "ভেদাঙ্ক বর্গ বিচ্যুতির গড় এবং পরিমিত ব্যবধান তার বর্গমূল।",
+      "description_blocks": [
+        {
+          "text": "জনসংখ্যা ও নমুনার নিরপেক্ষ অনুমানের হর ভিন্ন হতে পারে। পরিমিত ব্যবধানের একক মূল উপাত্তের একক।",
+          "pdf_page": 339,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ভেদাঙ্কে বর্গ একক, SD-তে মূল একক।",
+          "pdf_page": 339,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• উপাত্তের বিস্তার কী ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 340
+        },
+        {
+          "text": "• উপাত্তের বিস্তার পরিমাপগুলো ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 340
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_2_recall01",
+          "question": "সব মানের সঙ্গে ৫ যোগে SD বদলায়?",
+          "answer": "না।",
+          "source_pdf_page": 339,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0339.webp",
+      "source_pdf_pages": [
+        339,
+        340,
+        341,
+        342
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0342_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0342_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0343_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0343_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সুতরাং অনুসন্ধানের মাধ্যমে আমরা যা পাই তাই হলো তথ্য বা উপাত্ত।",
+            "pdf_page": 340,
+            "bbox_normalized": [
+              0.11765,
+              0.39418,
+              0.88806,
+              0.55933
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিস্তারের সংজ্ঞা(Definition of Dispersion) বিস্তার হলো একটি ব্যবধিতে উপাত্তসমূহের ছড়িয়ে ছিটিয়ে থাকার প্রবণতা।",
+            "pdf_page": 340,
+            "bbox_normalized": [
+              0.11765,
+              0.57752,
+              0.88803,
+              0.67876
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিস্তার সম্পর্কে কয়েকজন বিশিষ্ট পরিসংখ্যানবিদের মন্তব্য নিম্নরূপ- i. বিস্তার হলো কোনো চলকের কেন্দ্রিয়মান থেকে এর অন্যান্য মানের বিক্ষিপ্ততা বা ভেদের পরিমাপ।",
+            "pdf_page": 340,
+            "bbox_normalized": [
+              0.11765,
+              0.69358,
+              0.88685,
+              0.82852
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপরের উদাহরণটি বিশ্লেষণে দেখা যায় বিস্তার বলতে কেন্দ্রিয়মান (এক্ষেত্রে গড়) হতে তথ্যসেটের অন্যান্য মানগুলোর দূরত্বকে বুঝানো হয়।",
+            "pdf_page": 341,
+            "bbox_normalized": [
+              0.11765,
+              0.39842,
+              0.88804,
+              0.56933
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো তথ্যসেট বা নিবেশনের তথ্যবিন্দুগুলোর পারস্পরিক বিস্তৃতির মাত্রার বা কেন্দ্রিয় মান হতে তথ্যবিন্দুগুলোর বিস্তৃতির মাত্রার সংখ্যাসূচক পরিমাপকে বিস্তার পরিমাপ বলা হয়।",
+            "pdf_page": 341,
+            "bbox_normalized": [
+              0.11765,
+              0.60145,
+              0.88803,
+              0.63721
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "iii. গড় ব্যবধান (Mean Deviation):কোনো তথ্যসেটের প্রতিটি তথ্যবিন্দু হতে কেন্দ্রিয় মানের ব্যবধানের পরমমানের সমষ্টিকে মোট তথ্যবিন্দুর সংখ্যা দ্বারা ভাগ করলে যে মান পাওয়া যায় তাকে গড় ব্যবধান বলে।",
+            "pdf_page": 342,
+            "bbox_normalized": [
+              0.11765,
+              0.64085,
+              0.88801,
+              0.6763
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সুতরাং অনুসন্ধানের মাধ্যমে আমরা যা পাই তাই হলো তথ্য বা উপাত্ত।",
+            "pdf_page": 340,
+            "bbox_normalized": [
+              0.11765,
+              0.39418,
+              0.88806,
+              0.55933
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিস্তারের সংজ্ঞা(Definition of Dispersion) বিস্তার হলো একটি ব্যবধিতে উপাত্তসমূহের ছড়িয়ে ছিটিয়ে থাকার প্রবণতা।",
+            "pdf_page": 340,
+            "bbox_normalized": [
+              0.11765,
+              0.57752,
+              0.88803,
+              0.67876
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিস্তার সম্পর্কে কয়েকজন বিশিষ্ট পরিসংখ্যানবিদের মন্তব্য নিম্নরূপ- i. বিস্তার হলো কোনো চলকের কেন্দ্রিয়মান থেকে এর অন্যান্য মানের বিক্ষিপ্ততা বা ভেদের পরিমাপ।",
+            "pdf_page": 340,
+            "bbox_normalized": [
+              0.11765,
+              0.69358,
+              0.88685,
+              0.82852
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপরের উদাহরণটি বিশ্লেষণে দেখা যায় বিস্তার বলতে কেন্দ্রিয়মান (এক্ষেত্রে গড়) হতে তথ্যসেটের অন্যান্য মানগুলোর দূরত্বকে বুঝানো হয়।",
+            "pdf_page": 341,
+            "bbox_normalized": [
+              0.11765,
+              0.39842,
+              0.88804,
+              0.56933
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সুতরাং অনুসন্ধানের মাধ্যমে আমরা যা পাই তাই হলো তথ্য বা উপাত্ত।",
+            "pdf_page": 340,
+            "bbox_normalized": [
+              0.11765,
+              0.39418,
+              0.88806,
+              0.55933
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিস্তারের সংজ্ঞা(Definition of Dispersion) বিস্তার হলো একটি ব্যবধিতে উপাত্তসমূহের ছড়িয়ে ছিটিয়ে থাকার প্রবণতা।",
+            "pdf_page": 340,
+            "bbox_normalized": [
+              0.11765,
+              0.57752,
+              0.88803,
+              0.67876
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিস্তার সম্পর্কে কয়েকজন বিশিষ্ট পরিসংখ্যানবিদের মন্তব্য নিম্নরূপ- i. বিস্তার হলো কোনো চলকের কেন্দ্রিয়মান থেকে এর অন্যান্য মানের বিক্ষিপ্ততা বা ভেদের পরিমাপ।",
+            "pdf_page": 340,
+            "bbox_normalized": [
+              0.11765,
+              0.69358,
+              0.88685,
+              0.82852
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপরের উদাহরণটি বিশ্লেষণে দেখা যায় বিস্তার বলতে কেন্দ্রিয়মান (এক্ষেত্রে গড়) হতে তথ্যসেটের অন্যান্য মানগুলোর দূরত্বকে বুঝানো হয়।",
+            "pdf_page": 341,
+            "bbox_normalized": [
+              0.11765,
+              0.39842,
+              0.88804,
+              0.56933
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "iii. গড় ব্যবধান (Mean Deviation):কোনো তথ্যসেটের প্রতিটি তথ্যবিন্দু হতে কেন্দ্রিয় মানের ব্যবধানের পরমমানের সমষ্টিকে মোট তথ্যবিন্দুর সংখ্যা দ্বারা ভাগ করলে যে মান পাওয়া যায় তাকে গড় ব্যবধান বলে।",
+            "pdf_page": 342,
+            "bbox_normalized": [
+              0.11765,
+              0.64085,
+              0.88801,
+              0.6763
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ভেদাঙ্কে বর্গ একক, SD-তে মূল একক।"
+      ],
+      "memory_cue": "ভেদাঙ্কে বর্গ একক, SD-তে মূল একক।",
+      "formula_ids": [
+        "variance"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "10.3",
+      "title": "সম্ভাবনা এবং সম্ভাবনার প্রয়োজনীয় ধারণা",
+      "printed_page": 333,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 343,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_3",
+      "pdf_page_end": 348,
+      "overview": "সম্ভাবনায় ঘটনা ও নমুনাক্ষেত্রের সঙ্গে অনিশ্চয়তা পরিমাপ করা হয়।",
+      "description_blocks": [
+        {
+          "text": "সমসম্ভাব্য সসীম ফলে অনুকূল/মোট সূত্র চলে। পরিপূরক, শর্তাধীনতা ও স্বাধীনতা আলাদা ধারণা।",
+          "pdf_page": 343,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সম্ভাবনা ০ থেকে ১।",
+          "pdf_page": 343,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_3_recall01",
+          "question": "P(Aᶜ) কত?",
+          "answer": "১−P(A)।",
+          "source_pdf_page": 343,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0343.webp",
+      "source_pdf_pages": [
+        343,
+        344
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0343_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0343_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0344_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0345_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0346_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0346_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0347_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0348_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0348_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "iv. ভেদাঙ্ক (Variance):তথ্যবিন্দুগুলো হতে গাণিতিক গড়ের ব্যবধানগুলোর বর্গের গাণিতিক গড়কে ভেদাঙ্ক বলা হয়।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.11765,
+              0.13933,
+              0.88801,
+              0.17715
+            ],
+            "score": 12,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তথ্যবিন্দুগুলোর বিস্তৃতির মাত্রার সংখ্যাসূচক পরিমাপকে বিস্তার পরিমাপ বলা হয়।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.15922,
+              0.40867,
+              0.67944,
+              0.42624
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সংখ্যা দ্বারা ভাগ করলে যে মান পাওয়া যায় তাকে গড় ব্যবধান বলে।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.15922,
+              0.59024,
+              0.73047,
+              0.61756
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বি:দ্র: তথ্যসেটের প্রতিটি তথ্যবিন্দু হতে গাণিতিক গড়ের ব্যবধানগুলোর সমষ্টি সর্বদা শূন্য হয়।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88802,
+              0.12752
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গণসংখ্যা নিবেশন (Frequency Distribution): উপাত্তের মানগুলোকে যখন পরিমাণগত বৈশিষ্ট্যের আলোকে কতগুলো শ্রেণিতে বিভক্ত করে প্রতিটি শ্রেণির বিপরীতে গণসংখ্যা দেখিয়ে উপস্থাপন করা হয় তখন তাকে গণসংখ্যা নিবেশন বলে।",
+            "pdf_page": 344,
+            "bbox_normalized": [
+              0.11765,
+              0.48024,
+              0.88804,
+              0.53793
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নতুন ছাত্র ভর্তি হলে তাদের গড় বয়স ও পরিমিত ব্যবধান কত হবে?",
+            "pdf_page": 344,
+            "bbox_normalized": [
+              0.14706,
+              0.11115,
+              0.58412,
+              0.12752
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "iv. ভেদাঙ্ক (Variance):তথ্যবিন্দুগুলো হতে গাণিতিক গড়ের ব্যবধানগুলোর বর্গের গাণিতিক গড়কে ভেদাঙ্ক বলা হয়।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.11765,
+              0.13933,
+              0.88801,
+              0.17715
+            ],
+            "score": 12,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তথ্যবিন্দুগুলোর বিস্তৃতির মাত্রার সংখ্যাসূচক পরিমাপকে বিস্তার পরিমাপ বলা হয়।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.15922,
+              0.40867,
+              0.67944,
+              0.42624
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সংখ্যা দ্বারা ভাগ করলে যে মান পাওয়া যায় তাকে গড় ব্যবধান বলে।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.15922,
+              0.59024,
+              0.73047,
+              0.61756
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বি:দ্র: তথ্যসেটের প্রতিটি তথ্যবিন্দু হতে গাণিতিক গড়ের ব্যবধানগুলোর সমষ্টি সর্বদা শূন্য হয়।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88802,
+              0.12752
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সংখ্যা দ্বারা ভাগ করলে যে মান পাওয়া যায় তাকে গড় ব্যবধান বলে।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.15922,
+              0.59024,
+              0.73047,
+              0.61756
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গণসংখ্যা নিবেশন (Frequency Distribution): উপাত্তের মানগুলোকে যখন পরিমাণগত বৈশিষ্ট্যের আলোকে কতগুলো শ্রেণিতে বিভক্ত করে প্রতিটি শ্রেণির বিপরীতে গণসংখ্যা দেখিয়ে উপস্থাপন করা হয় তখন তাকে গণসংখ্যা নিবেশন বলে।",
+            "pdf_page": 344,
+            "bbox_normalized": [
+              0.11765,
+              0.48024,
+              0.88804,
+              0.53793
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সম্ভাবনা ০ থেকে ১।"
+      ],
+      "memory_cue": "সম্ভাবনা ০ থেকে ১।",
+      "formula_ids": [
+        "probability",
+        "conditional"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "10.4",
+      "title": "একই ঘটনার পুনরাবৃত্তি ঘটলে সম্ভাবনা নির্ণয়",
+      "printed_page": 338,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 348,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_4",
+      "pdf_page_end": 350,
+      "overview": "স্বাধীন পুনরাবৃত্ত পরীক্ষায় একই সাফল্যের সম্ভাবনা ধরে দ্বিপদী মডেল ব্যবহার করা যায়।",
+      "description_blocks": [
+        {
+          "text": "nটি স্বাধীন trial-এ ঠিক r সাফল্যের সম্ভাবনা nCr pʳ(১−p)ⁿ⁻ʳ। p অপরিবর্তিত ও দুটি ফলের মডেল হওয়া জরুরি।",
+          "pdf_page": 348,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "স্বাধীনতা ও একই p ছাড়া সূত্র নয়।",
+          "pdf_page": 348,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_4_recall01",
+          "question": "দুই সুষম মুদ্রাক্ষেপে ঠিক এক হেডের সম্ভাবনা কত?",
+          "answer": "১/২।",
+          "source_pdf_page": 348,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0348.webp",
+      "source_pdf_pages": [
+        348,
+        349
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0348_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0348_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0350_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0350_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0350_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বিপরীতে গণসংখ্যা দেখিয়ে উপস্থাপন করা হয় তখন তাকে গণসংখ্যা নিবেশন বলে।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.15922,
+              0.20873,
+              0.6998,
+              0.22509
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সম্ভাবনার প্রয়োজনীয় ধারণা পরীক্ষণ (Experiment): কোনো নির্দিষ্ট শর্তের অধীনে বা অবস্থায় পূর্ব হতে জানা ফলাফলগুলোর অভীষ্ট ফলাফলের যে কোনোটি লাভের উদ্দেশ্যে কোনো কাজ বার বার করাকে পরীক্ষণ বলে।",
+            "pdf_page": 349,
+            "bbox_normalized": [
+              0.11765,
+              0.61594,
+              0.88802,
+              0.71392
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চেষ্টা (Trial): কোনো পরীক্ষণ একবার সম্পন্ন করাকে একটি চেষ্টা বলে।",
+            "pdf_page": 349,
+            "bbox_normalized": [
+              0.11765,
+              0.726,
+              0.58216,
+              0.74246
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দৈব পরীক্ষণ (Random Experiment): যদি কোনো পরীক্ষণের ফলাফলগুলোর মধ্য হতে কোন চেষ্টায় কী ফলাফল হবে তা নিশ্চিত করে বলা না যায় তবে তাকে দৈব পরীক্ষণ বলে।",
+            "pdf_page": 349,
+            "bbox_normalized": [
+              0.11765,
+              0.75418,
+              0.88805,
+              0.82842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নমুনা বিন্দু (Sample Point): কোনো পরীক্ষণের প্রতিটি চেষ্টা হতে যে ফলাফল পাওয়া যায় তার প্রত্যেকটিকে একটি নমুনা বিন্দু বলে।",
+            "pdf_page": 349,
+            "bbox_normalized": [
+              0.11765,
+              0.84055,
+              0.88802,
+              0.89539
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তিনি একটি ঘটনার অনুকূল ফলাফল (Outcomes) সংখ্যাকে সকল সম্ভাব্য ফলাফল (Number of all Possible Outcomes) সংখ্যা দিয়ে ভাগ করে সম্ভাবনাকে সংখ্যা দিয়ে প্রকাশ করেন।",
+            "pdf_page": 349,
+            "bbox_normalized": [
+              0.11765,
+              0.35812,
+              0.88804,
+              0.52937
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বিপরীতে গণসংখ্যা দেখিয়ে উপস্থাপন করা হয় তখন তাকে গণসংখ্যা নিবেশন বলে।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.15922,
+              0.20873,
+              0.6998,
+              0.22509
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সম্ভাবনার প্রয়োজনীয় ধারণা পরীক্ষণ (Experiment): কোনো নির্দিষ্ট শর্তের অধীনে বা অবস্থায় পূর্ব হতে জানা ফলাফলগুলোর অভীষ্ট ফলাফলের যে কোনোটি লাভের উদ্দেশ্যে কোনো কাজ বার বার করাকে পরীক্ষণ বলে।",
+            "pdf_page": 349,
+            "bbox_normalized": [
+              0.11765,
+              0.61594,
+              0.88802,
+              0.71392
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চেষ্টা (Trial): কোনো পরীক্ষণ একবার সম্পন্ন করাকে একটি চেষ্টা বলে।",
+            "pdf_page": 349,
+            "bbox_normalized": [
+              0.11765,
+              0.726,
+              0.58216,
+              0.74246
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দৈব পরীক্ষণ (Random Experiment): যদি কোনো পরীক্ষণের ফলাফলগুলোর মধ্য হতে কোন চেষ্টায় কী ফলাফল হবে তা নিশ্চিত করে বলা না যায় তবে তাকে দৈব পরীক্ষণ বলে।",
+            "pdf_page": 349,
+            "bbox_normalized": [
+              0.11765,
+              0.75418,
+              0.88805,
+              0.82842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বিপরীতে গণসংখ্যা দেখিয়ে উপস্থাপন করা হয় তখন তাকে গণসংখ্যা নিবেশন বলে।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.15922,
+              0.20873,
+              0.6998,
+              0.22509
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সম্ভাবনার প্রয়োজনীয় ধারণা পরীক্ষণ (Experiment): কোনো নির্দিষ্ট শর্তের অধীনে বা অবস্থায় পূর্ব হতে জানা ফলাফলগুলোর অভীষ্ট ফলাফলের যে কোনোটি লাভের উদ্দেশ্যে কোনো কাজ বার বার করাকে পরীক্ষণ বলে।",
+            "pdf_page": 349,
+            "bbox_normalized": [
+              0.11765,
+              0.61594,
+              0.88802,
+              0.71392
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চেষ্টা (Trial): কোনো পরীক্ষণ একবার সম্পন্ন করাকে একটি চেষ্টা বলে।",
+            "pdf_page": 349,
+            "bbox_normalized": [
+              0.11765,
+              0.726,
+              0.58216,
+              0.74246
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দৈব পরীক্ষণ (Random Experiment): যদি কোনো পরীক্ষণের ফলাফলগুলোর মধ্য হতে কোন চেষ্টায় কী ফলাফল হবে তা নিশ্চিত করে বলা না যায় তবে তাকে দৈব পরীক্ষণ বলে।",
+            "pdf_page": 349,
+            "bbox_normalized": [
+              0.11765,
+              0.75418,
+              0.88805,
+              0.82842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নমুনা বিন্দু (Sample Point): কোনো পরীক্ষণের প্রতিটি চেষ্টা হতে যে ফলাফল পাওয়া যায় তার প্রত্যেকটিকে একটি নমুনা বিন্দু বলে।",
+            "pdf_page": 349,
+            "bbox_normalized": [
+              0.11765,
+              0.84055,
+              0.88802,
+              0.89539
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "স্বাধীনতা ও একই p ছাড়া সূত্র নয়।"
+      ],
+      "memory_cue": "স্বাধীনতা ও একই p ছাড়া সূত্র নয়।",
+      "formula_ids": [
+        "combination"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "10.5",
+      "title": "পরস্পর বর্জনশীল ও অবর্জনশীল ঘটনার জন্য সম্ভাবনার যোগসূত্র",
+      "printed_page": 340,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 350,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_5",
+      "pdf_page_end": 352,
+      "overview": "যোগসূত্রে দুটি ঘটনার সংযোগের সম্ভাবনা থেকে সাধারণ অংশ একবার বাদ যায়।",
+      "description_blocks": [
+        {
+          "text": "বর্জনশীল হলে ছেদের সম্ভাবনা শূন্য, তাই শুধু যোগ করা যায়। অবর্জনশীলে সরাসরি যোগ অতিরিক্ত গণনা করে।",
+          "pdf_page": 350,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "P(A∪B)=P(A)+P(B)−P(A∩B)।",
+          "pdf_page": 350,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_5_recall01",
+          "question": "বর্জনশীল ঘটনায় ছেদ কত?",
+          "answer": "০।",
+          "source_pdf_page": 350,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0350.webp",
+      "source_pdf_pages": [
+        350,
+        351
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0350_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0350_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0350_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0351_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0351_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0351_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0352_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0352_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0352_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অনুকূল ফলাফল (Favourable Outcomes): কোনো পরীক্ষণে একটি ঘটনার সপক্ষে প্রত্যেকটি নমুনা বিন্দুকে উক্ত ঘটনার অনুকূল ফলাফল বলে।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.11765,
+              0.4457,
+              0.88803,
+              0.50088
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নমুনা ক্ষেত্র (Sample Space): কোনো পরীক্ষণ হতে প্রাপ্ত সম্ভাব্য সকল নমুনা বিন্দুর সেটকে নমুনা জগৎ বা নমুনা ক্ষেত্র বলে।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.166
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঘটনা (Event): কোনো পরীক্ষণে নমুনা ক্ষেত্রের একটি উপসেট বা কোনো নির্দিষ্ট বৈশিষ্ট্যের অনুকূল ফলাফলের সেটকে ঘটনা বলে।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.11765,
+              0.17812,
+              0.88805,
+              0.25236
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সরল ঘটনা (Simple Event/Elementary Event): কোনো পরীক্ষণের নমুনা ক্ষেত্রের যে কোনো একটি নমুনা বিন্দু নিয়ে যে ঘটনা হয় তাকে সরল ঘটনা বলে।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.11765,
+              0.26418,
+              0.88804,
+              0.31937
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অসম্ভব ঘটনা (Impossible Event): যদি কোনো পরীক্ষণের একটি ঘটনার অনুকূলে কোনো ফলাফল বা নমুনা বিন্দু না থাকে তবে তাকে অসম্ভব ঘটনা বলে।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.20388,
+              0.88803,
+              0.25903
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পূরক ঘটনা (Complementary Event): যদি কোনো পরীক্ষণে নমুনা ক্ষেত্র S-এর কয়েকটি নমুনা বিন্দু কোনো ঘটনার অনুকূলে থাকে, তবে ঐ নমুনা ক্ষেত্রের অবশিষ্ট নমুনা বিন্দুগুলো যে ঘটনার অনুকূল ফলাফল হবে তাকে আগেকার ঘটনার পূরক ঘটনা বলে।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.83903,
+              0.88805,
+              0.89422
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অনুকূল ফলাফল (Favourable Outcomes): কোনো পরীক্ষণে একটি ঘটনার সপক্ষে প্রত্যেকটি নমুনা বিন্দুকে উক্ত ঘটনার অনুকূল ফলাফল বলে।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.11765,
+              0.4457,
+              0.88803,
+              0.50088
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নমুনা ক্ষেত্র (Sample Space): কোনো পরীক্ষণ হতে প্রাপ্ত সম্ভাব্য সকল নমুনা বিন্দুর সেটকে নমুনা জগৎ বা নমুনা ক্ষেত্র বলে।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.166
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঘটনা (Event): কোনো পরীক্ষণে নমুনা ক্ষেত্রের একটি উপসেট বা কোনো নির্দিষ্ট বৈশিষ্ট্যের অনুকূল ফলাফলের সেটকে ঘটনা বলে।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.11765,
+              0.17812,
+              0.88805,
+              0.25236
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সরল ঘটনা (Simple Event/Elementary Event): কোনো পরীক্ষণের নমুনা ক্ষেত্রের যে কোনো একটি নমুনা বিন্দু নিয়ে যে ঘটনা হয় তাকে সরল ঘটনা বলে।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.11765,
+              0.26418,
+              0.88804,
+              0.31937
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অনুকূল ফলাফল (Favourable Outcomes): কোনো পরীক্ষণে একটি ঘটনার সপক্ষে প্রত্যেকটি নমুনা বিন্দুকে উক্ত ঘটনার অনুকূল ফলাফল বলে।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.11765,
+              0.4457,
+              0.88803,
+              0.50088
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নমুনা ক্ষেত্র (Sample Space): কোনো পরীক্ষণ হতে প্রাপ্ত সম্ভাব্য সকল নমুনা বিন্দুর সেটকে নমুনা জগৎ বা নমুনা ক্ষেত্র বলে।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.166
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঘটনা (Event): কোনো পরীক্ষণে নমুনা ক্ষেত্রের একটি উপসেট বা কোনো নির্দিষ্ট বৈশিষ্ট্যের অনুকূল ফলাফলের সেটকে ঘটনা বলে।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.11765,
+              0.17812,
+              0.88805,
+              0.25236
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সরল ঘটনা (Simple Event/Elementary Event): কোনো পরীক্ষণের নমুনা ক্ষেত্রের যে কোনো একটি নমুনা বিন্দু নিয়ে যে ঘটনা হয় তাকে সরল ঘটনা বলে।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.11765,
+              0.26418,
+              0.88804,
+              0.31937
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অসম্ভব ঘটনা (Impossible Event): যদি কোনো পরীক্ষণের একটি ঘটনার অনুকূলে কোনো ফলাফল বা নমুনা বিন্দু না থাকে তবে তাকে অসম্ভব ঘটনা বলে।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.20388,
+              0.88803,
+              0.25903
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পূরক ঘটনা (Complementary Event): যদি কোনো পরীক্ষণে নমুনা ক্ষেত্র S-এর কয়েকটি নমুনা বিন্দু কোনো ঘটনার অনুকূলে থাকে, তবে ঐ নমুনা ক্ষেত্রের অবশিষ্ট নমুনা বিন্দুগুলো যে ঘটনার অনুকূল ফলাফল হবে তাকে আগেকার ঘটনার পূরক ঘটনা বলে।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.83903,
+              0.88805,
+              0.89422
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "P(A∪B)=P(A)+P(B)−P(A∩B)।"
+      ],
+      "memory_cue": "P(A∪B)=P(A)+P(B)−P(A∩B)।",
+      "formula_ids": [
+        "probability_union"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "10.6",
+      "title": "অনির্ভরশীল ও নির্ভরশীল ঘটনার জন্য সম্ভাবনার গুণন সূত্র",
+      "printed_page": 342,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 352,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_6",
+      "pdf_page_end": 355,
+      "overview": "যৌথ ঘটনার সম্ভাবনায় শর্তাধীন গুণনসূত্র লাগে।",
+      "description_blocks": [
+        {
+          "text": "P(A∩B)=P(A)P(B∣A)। স্বাধীন হলে P(B∣A)=P(B); ফেরত না দেওয়া নির্বাচনে সাধারণত নির্ভরতা তৈরি হয়।",
+          "pdf_page": 352,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "স্বাধীন হলে সরল গুণফল।",
+          "pdf_page": 352,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_6_recall01",
+          "question": "থলি থেকে ফেরত না দিয়ে দুই বল তুললে দ্বিতীয় সম্ভাবনা বদলাতে পারে?",
+          "answer": "হ্যাঁ।",
+          "source_pdf_page": 352,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0352.webp",
+      "source_pdf_pages": [
+        352,
+        353,
+        354
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0352_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0352_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0352_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0353_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0353_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0354_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0354_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0355_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0355_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পরস্পর বর্জনশীল ঘটনা (Mutually Exclusive Event): যদি একই পরীক্ষণের নমুনা ক্ষেত্রের অধীনে যদি দুই বা ততোধিক ঘটনার অনুকূল ফলাফলগুলোর মধ্যে কোন সাধারণ নমুনা বিন্দু না থাকে, তবে তাদের বর্জনশীল ঘটনা বলে।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.1102,
+              0.32024,
+              0.88803,
+              0.43327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্পূর্ণ ঘটনা (Exhaustive Event): যদি কোনো পরীক্ষণের নমুনা ক্ষেত্রের অধীনে দুই বা ততোধিক ঘটনা এমন হয় যে, উক্ত পরীক্ষণের প্রতিটি চেষ্টায় ঘটনাগুলোর কমপক্ষে একটি ঘটনা অবশ্যই ঘটবে, তবে উক্ত ঘটনাগুলোকে সম্পূর্ণ ঘটনা বলে।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.11765,
+              0.62964,
+              0.88803,
+              0.85604
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্ভরশীল ঘটনা (Dependent Event): যদি দুইটি এরূপ হয় যেন এদের একটি ঘটনার সম্ভাবনা অপর ঘটনা ঘটা বা না ঘটার উপর নির্ভর করে, তবে ঘটনা দুইটিকে একে অপরের নির্ভরশীল ঘটনা বলে।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.2257,
+              0.88807,
+              0.28055
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনির্ভরশীল ঘটনা (Independent Event): দুইটি ঘটনা A ও B-কে অনির্ভরশীল ঘটনা বলা হবে যদি এদের যে কোনো একটি ঘটনা ঘটার সম্ভাবনা অন্যটি ঘটা বা না ঘটার উপর নির্ভর না করে।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.11994,
+              0.88804,
+              0.21361
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি প্রথমে একটি বল বাছাই করার পর পুনরায় তা ব্যাগে ফেরত রাখা না হয়, তবে দ্বিতীয় একটি বল বাছাই ঘটনার সম্ভাবনা প্রথমটির বাছাই ঘটনার উপর নির্ভরশীল হয়।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.49055,
+              0.88803,
+              0.60421
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ প্রথম বলটি লাল হলে দ্বিতীয় বলটি লাল হবার সম্ভাবনা ও প্রথম বলটি সাদা হলে দ্বিতীয় বলটি লাল হবার সম্ভাবনা সমান হয়।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.64267,
+              0.88798,
+              0.69782
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পরস্পর বর্জনশীল ঘটনা (Mutually Exclusive Event): যদি একই পরীক্ষণের নমুনা ক্ষেত্রের অধীনে যদি দুই বা ততোধিক ঘটনার অনুকূল ফলাফলগুলোর মধ্যে কোন সাধারণ নমুনা বিন্দু না থাকে, তবে তাদের বর্জনশীল ঘটনা বলে।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.1102,
+              0.32024,
+              0.88803,
+              0.43327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্পূর্ণ ঘটনা (Exhaustive Event): যদি কোনো পরীক্ষণের নমুনা ক্ষেত্রের অধীনে দুই বা ততোধিক ঘটনা এমন হয় যে, উক্ত পরীক্ষণের প্রতিটি চেষ্টায় ঘটনাগুলোর কমপক্ষে একটি ঘটনা অবশ্যই ঘটবে, তবে উক্ত ঘটনাগুলোকে সম্পূর্ণ ঘটনা বলে।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.11765,
+              0.62964,
+              0.88803,
+              0.85604
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্ভরশীল ঘটনা (Dependent Event): যদি দুইটি এরূপ হয় যেন এদের একটি ঘটনার সম্ভাবনা অপর ঘটনা ঘটা বা না ঘটার উপর নির্ভর করে, তবে ঘটনা দুইটিকে একে অপরের নির্ভরশীল ঘটনা বলে।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.2257,
+              0.88807,
+              0.28055
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনির্ভরশীল ঘটনা (Independent Event): দুইটি ঘটনা A ও B-কে অনির্ভরশীল ঘটনা বলা হবে যদি এদের যে কোনো একটি ঘটনা ঘটার সম্ভাবনা অন্যটি ঘটা বা না ঘটার উপর নির্ভর না করে।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.11994,
+              0.88804,
+              0.21361
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পরস্পর বর্জনশীল ঘটনা (Mutually Exclusive Event): যদি একই পরীক্ষণের নমুনা ক্ষেত্রের অধীনে যদি দুই বা ততোধিক ঘটনার অনুকূল ফলাফলগুলোর মধ্যে কোন সাধারণ নমুনা বিন্দু না থাকে, তবে তাদের বর্জনশীল ঘটনা বলে।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.1102,
+              0.32024,
+              0.88803,
+              0.43327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্পূর্ণ ঘটনা (Exhaustive Event): যদি কোনো পরীক্ষণের নমুনা ক্ষেত্রের অধীনে দুই বা ততোধিক ঘটনা এমন হয় যে, উক্ত পরীক্ষণের প্রতিটি চেষ্টায় ঘটনাগুলোর কমপক্ষে একটি ঘটনা অবশ্যই ঘটবে, তবে উক্ত ঘটনাগুলোকে সম্পূর্ণ ঘটনা বলে।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.11765,
+              0.62964,
+              0.88803,
+              0.85604
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্ভরশীল ঘটনা (Dependent Event): যদি দুইটি এরূপ হয় যেন এদের একটি ঘটনার সম্ভাবনা অপর ঘটনা ঘটা বা না ঘটার উপর নির্ভর করে, তবে ঘটনা দুইটিকে একে অপরের নির্ভরশীল ঘটনা বলে।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.2257,
+              0.88807,
+              0.28055
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "স্বাধীন হলে সরল গুণফল।"
+      ],
+      "memory_cue": "স্বাধীন হলে সরল গুণফল।",
+      "formula_ids": [
+        "conditional"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "10.7",
+      "title": "বাস্তব জীবনভিত্তিক সম্ভাবনা সংক্রান্ত সমস্যা",
+      "printed_page": 345,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 355,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_7",
+      "pdf_page_end": 357,
+      "overview": "বাস্তব সম্ভাবনায় নমুনা নির্বাচনের পদ্ধতি ও শর্ত সঠিক মডেল নির্ধারণ করে।",
+      "description_blocks": [
+        {
+          "text": "ক্রম গণ্য কি না, ফেরত দেওয়া হচ্ছে কি না ও ফল সমসম্ভাব্য কি না দেখো। গণনায় গোপন পক্ষপাত থাকলে সরল অনুপাত ভুল হতে পারে।",
+          "pdf_page": 355,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "গণনার আগে পরীক্ষার নিয়ম পড়ো।",
+          "pdf_page": 355,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_7_recall01",
+          "question": "কমিটি নির্বাচনে সাধারণত permutation না combination লাগে?",
+          "answer": "Combination।",
+          "source_pdf_page": 355,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0355.webp",
+      "source_pdf_pages": [
+        355,
+        356
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0355_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0355_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0356_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0356_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0357_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0357_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এখানে প্রথমে তোলা বলটি দ্বিতীয় বলটি তোলার আগে- (i) প্রতিস্থাপিত হয়, (ii) প্রতিস্থাপিত হয় না।",
+            "pdf_page": 355,
+            "bbox_normalized": [
+              0.11765,
+              0.38873,
+              0.88807,
+              0.44361
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চারটি বল তুলে নেওয়া হয়, তবে সবগুলো বল সাদা হবার সম্ভাবনা কত?",
+            "pdf_page": 356,
+            "bbox_normalized": [
+              0.14706,
+              0.31176,
+              0.88802,
+              0.36661
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এখানে প্রথমে তোলা বলটি দ্বিতীয় বলটি তোলার আগে- (i) প্রতিস্থাপিত হয়, (ii) প্রতিস্থাপিত হয় না।",
+            "pdf_page": 355,
+            "bbox_normalized": [
+              0.11765,
+              0.38873,
+              0.88807,
+              0.44361
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চারটি বল তুলে নেওয়া হয়, তবে সবগুলো বল সাদা হবার সম্ভাবনা কত?",
+            "pdf_page": 356,
+            "bbox_normalized": [
+              0.14706,
+              0.31176,
+              0.88802,
+              0.36661
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "গণনার আগে পরীক্ষার নিয়ম পড়ো।"
+      ],
+      "memory_cue": "গণনার আগে পরীক্ষার নিয়ম পড়ো।",
+      "formula_ids": [
+        "combination"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "10.8",
+      "title": "ব্যবহারিক",
+      "printed_page": 347,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 357,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_8",
+      "pdf_page_end": 374,
+      "overview": "তাস বা অন্যান্য সসীম পরীক্ষায় গোনা ফল দিয়ে সম্ভাবনার নিয়ম যাচাই করা যায়।",
+      "description_blocks": [
+        {
+          "text": "ঘটনা লিখে ছেদ ও সংযোগের উপাদান আলাদা করো। তাসে রং, চিহ্ন ও পদ একই শ্রেণিবিভাগ নয়।",
+          "pdf_page": 357,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অতিরিক্ত গণনা ছেদের সাহায্যে সংশোধন।",
+          "pdf_page": 357,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_10_8_recall01",
+          "question": "৫২ তাসে রুইতন বা টেক্কা কতটি?",
+          "answer": "১৩+৪−১=১৬টি।",
+          "source_pdf_page": 357,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0357.webp",
+      "source_pdf_pages": [
+        357,
+        363,
+        365,
+        366,
+        372
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0357_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0357_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0358_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0358_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0358_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0359_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0360_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0361_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0361_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0362_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0362_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0363_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0363_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0364_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0365_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0365_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0366_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0366_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0366_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0367_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0367_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0368_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0369_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0370_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0371_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0371_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0371_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0372_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0373_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যেহেতু, A ও B পরস্পর বর্জনশীল ঘটনা; তাই A ও B ঘটনা দুইটির কোনো সাধারণ নমুনা বিন্দু নেই।",
+            "pdf_page": 357,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.76961,
+              0.14664
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii) 52 খানা তাসের মধ্যে 13টি রুইতন, 4টি টেক্কা এবং 1টি রুইতনের টেক্কা।",
+            "pdf_page": 357,
+            "bbox_normalized": [
+              0.11765,
+              0.63267,
+              0.66922,
+              0.67116
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি বাক্স লটারি করে নির্বাচন করা হলো এবং সেটা থেকে একটি বল তোলা হলো।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.14706,
+              0.81236,
+              0.88796,
+              0.84994
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য: ঢাকা ও নবাবগঞ্জের গড় আয় প্রায় সমান কিন্তু ঢাকার আয়ের পরিমিত ব্যবধান ও ভেদাঙ্ক কম বলে ঢাকার আয় বেশি স্থিতিশীল।",
+            "pdf_page": 365,
+            "bbox_normalized": [
+              0.11765,
+              0.65721,
+              0.88803,
+              0.69297
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমস্যা: 52 খানা তাসের একটি প্যাকেট হতে নিরপেক্ষভাবে একটি তাস নেওয়া হলো।",
+            "pdf_page": 366,
+            "bbox_normalized": [
+              0.11765,
+              0.60115,
+              0.88802,
+              0.65634
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(গ) উত্তোলিত 3টি বলের মধ্যে কমপক্ষে 2টি লাল বল হবার সম্ভাবনা কত?",
+            "pdf_page": 372,
+            "bbox_normalized": [
+              0.11765,
+              0.13055,
+              0.88799,
+              0.32088
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যেহেতু, A ও B পরস্পর বর্জনশীল ঘটনা; তাই A ও B ঘটনা দুইটির কোনো সাধারণ নমুনা বিন্দু নেই।",
+            "pdf_page": 357,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.76961,
+              0.14664
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii) 52 খানা তাসের মধ্যে 13টি রুইতন, 4টি টেক্কা এবং 1টি রুইতনের টেক্কা।",
+            "pdf_page": 357,
+            "bbox_normalized": [
+              0.11765,
+              0.63267,
+              0.66922,
+              0.67116
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি বাক্স লটারি করে নির্বাচন করা হলো এবং সেটা থেকে একটি বল তোলা হলো।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.14706,
+              0.81236,
+              0.88796,
+              0.84994
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য: ঢাকা ও নবাবগঞ্জের গড় আয় প্রায় সমান কিন্তু ঢাকার আয়ের পরিমিত ব্যবধান ও ভেদাঙ্ক কম বলে ঢাকার আয় বেশি স্থিতিশীল।",
+            "pdf_page": 365,
+            "bbox_normalized": [
+              0.11765,
+              0.65721,
+              0.88803,
+              0.69297
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "একটি বাক্স লটারি করে নির্বাচন করা হলো এবং সেটা থেকে একটি বল তোলা হলো।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.14706,
+              0.81236,
+              0.88796,
+              0.84994
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য: ঢাকা ও নবাবগঞ্জের গড় আয় প্রায় সমান কিন্তু ঢাকার আয়ের পরিমিত ব্যবধান ও ভেদাঙ্ক কম বলে ঢাকার আয় বেশি স্থিতিশীল।",
+            "pdf_page": 365,
+            "bbox_normalized": [
+              0.11765,
+              0.65721,
+              0.88803,
+              0.69297
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমস্যা: 52 খানা তাসের একটি প্যাকেট হতে নিরপেক্ষভাবে একটি তাস নেওয়া হলো।",
+            "pdf_page": 366,
+            "bbox_normalized": [
+              0.11765,
+              0.60115,
+              0.88802,
+              0.65634
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(গ) উত্তোলিত 3টি বলের মধ্যে কমপক্ষে 2টি লাল বল হবার সম্ভাবনা কত?",
+            "pdf_page": 372,
+            "bbox_normalized": [
+              0.11765,
+              0.13055,
+              0.88799,
+              0.32088
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অতিরিক্ত গণনা ছেদের সাহায্যে সংশোধন।"
+      ],
+      "memory_cue": "অতিরিক্ত গণনা ছেদের সাহায্যে সংশোধন।",
+      "formula_ids": [
+        "probability_union"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

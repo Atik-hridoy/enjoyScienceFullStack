@@ -1,0 +1,1631 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_1_bn_ch05",
+  "number": "5",
+  "title": "মহাকর্ষ",
+  "pdf_page_start": 161,
+  "pdf_page_end": 190,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Gravitation and Gravity",
+  "summary_bn": "নিউটনের মহাকর্ষ সূত্র, অভিকর্ষজ ত্বরণ g-এর পরিবর্তন, মহাকর্ষীয় ক্ষেত্র ও বিভব, কেপলারের সূত্র, কৃত্রিম উপগ্রহ ও মুক্তিবেগ।",
+  "summary_en": "Newton's law of universal gravitation, variation of g, gravitational field and potential, Kepler's laws, artificial satellites, and escape velocity.",
+  "laws": [
+    {
+      "id": "ch05_law_01",
+      "name_en": "Newton's Law of Universal Gravitation",
+      "name_bn": "নিউটনের মহাকর্ষ সূত্র",
+      "statement_en": "Every two masses attract each other with a force proportional to the product of their masses and inversely proportional to the square of the distance.",
+      "statement_bn": "মহাবিশ্বের প্রতিটি বস্তুকণা পরস্পরকে ভরের গুণফলের সমানুপাতিক ও দূরত্বের বর্গের ব্যস্তানুপাতিক বলে আকর্ষণ করে।",
+      "formula": "F = G(m₁m₂)/r² (G = 6.674×10⁻¹¹ N·m²/kg²)"
+    },
+    {
+      "id": "ch05_law_02",
+      "name_en": "Kepler's Third Law",
+      "name_bn": "কেপলারের তৃতীয় (পর্যায়কাল) সূত্র",
+      "statement_en": "The square of a planet's orbital period is proportional to the cube of its semi-major axis.",
+      "statement_bn": "গ্রহের পর্যায়কালের বর্গ কক্ষপথের অর্ধ-বৃহদক্ষের ঘনের সমানুপাতিক (T² ∝ r³)।",
+      "formula": "T² = (4π²/GM)·r³"
+    }
+  ],
+  "key_formulas": [
+    "F = Gm₁m₂/r²; g = GM/R² ≈ 9.8 m/s²",
+    "gh = g(R/(R+h))²; gd = g(1 - d/R)",
+    "V = -GM/r; E = GM/r²",
+    "vo = √(GM/r); ve = √(2GM/R) = √(2gR) ≈ 11.2 km/s"
+  ],
+  "book_id": "hsc_bou_physics_paper_1_bn",
+  "lessons": [
+    {
+      "number": "5.1",
+      "title": "মহাকর্ষ",
+      "printed_page": 153,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 161,
+      "heading_line": 19,
+      "heading_bbox": [
+        0.12827,
+        0.6024,
+        0.24705,
+        0.62513
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_5_1",
+      "pdf_page_end": 166,
+      "overview": "মহাকর্ষ সব ভরযুক্ত বস্তুর পারস্পরিক আকর্ষণ।",
+      "description_blocks": [
+        {
+          "text": "বিন্দু বা উপযুক্ত গোলীয় সমমিত ভরে inverse-square সূত্র চলে। কেন্দ্রদ্বয়ের দূরত্ব ব্যবহার করো, শুধু পৃষ্ঠের ফাঁক নয়।",
+          "pdf_page": 161,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "মহাকর্ষ",
+          "term_en": "Universal Gravitation",
+          "definition_bn": "ভরের কারণে মহাবিশ্বের যেকোনো দুটি বস্তুর মধ্যকার পারস্পরিক আকর্ষণ বলই মহাকর্ষ।",
+          "definition_en": "Mutual attractive force between masses proportional to m₁m₂/r²."
+        }
+      ],
+      "principles": [
+        {
+          "text": "F∝১/r²।",
+          "pdf_page": 161,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " নিউটনের মহাকর্ষ সূত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 161
+        },
+        {
+          "text": " গ্রহের গতি সম্পর্কিত কেপলারের সূত্রসমূহ বর্ণনা করতে পারবেন।",
+          "pdf_page": 161
+        },
+        {
+          "text": " নিউটনের সূত্র ব্যবহার করে কেপলারের সূত্রের গাণিতিক রাশিমালা প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 161
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_5_1_recall01",
+          "question": "দূরত্ব অর্ধেক করলে বল কী হয়?",
+          "answer": "চার গুণ।",
+          "source_pdf_page": 161,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0161.webp",
+      "source_pdf_pages": [
+        161,
+        162,
+        165
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_5_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            162,
+            163,
+            164
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0162_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0162_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0162_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0163_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0163_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0164_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0165_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0165_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0166_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কিন্তু মহাজাগতিক বস্তুসমূহ এবং সৌর মন্ডলীর গ্রহ উপগ্রহসমূহ কোন বলের প্রভাবে ঘুরছে বা সাম্যবস্থায় আছে সে সম্পর্কে কেপলার বা তৎকালীন বিজ্ঞানীদের কোনো সুষ্পষ্ট ধারণা ছিল না।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.11765,
+              0.80379,
+              0.88801,
+              0.89785
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই আকর্ষণ বলের মান বস্তুকণাদ্বয়ের ভরের গুণফলের সমানুপাতিক, এদের মধ্যবর্তী দূরত্বের বর্গের ব্যস্তানুপাতিক এবং এই বল বস্তুকণাদ্বয়ের কেন্দ্র সংযোজক সরল রেখা বরাবর ক্রিয়া করে।",
+            "pdf_page": 162,
+            "bbox_normalized": [
+              0.11765,
+              0.15669,
+              0.88799,
+              0.21162
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলের মান বস্তুকণাদ্বয়ের ভরের গুণফলের সামানুপাতিক, এদের মধ্যবর্তী দূরত্বের বর্গের ব্যস্তানুপাতিক এবং এই বল বস্তুকণাদ্বয়ের কেন্দ্র সংযোজক সরলরেখা বরাবর ক্রিয়া করে।",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.12582,
+              0.38396,
+              0.87908,
+              0.44199
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মহাকর্ষ : যে বল মহাবিশ্বের প্রতিটি বস্তু কণাকে পরস্পরের দিকে আকর্ষণ করে তার নাম মহাকর্ষ বল।",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.12582,
+              0.34419,
+              0.8789,
+              0.38205
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "নিউটনের মহাকর্ষ সূত্র : মহাবিশ্বের প্রতিটি বস্তুকণা একে অপরকে নিজের দিকে আকর্ষণ করে।",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.12582,
+              0.34419,
+              0.8789,
+              0.38205
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কেপলারের প্রথম সূত্র : সূর্যকে ফোকাসে রেখে প্রতিটি গ্রহ উপবৃত্তাকার পথে সূর্যকে প্রদক্ষিণ করছে।",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.12582,
+              0.45972,
+              0.87893,
+              0.49569
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কিন্তু মহাজাগতিক বস্তুসমূহ এবং সৌর মন্ডলীর গ্রহ উপগ্রহসমূহ কোন বলের প্রভাবে ঘুরছে বা সাম্যবস্থায় আছে সে সম্পর্কে কেপলার বা তৎকালীন বিজ্ঞানীদের কোনো সুষ্পষ্ট ধারণা ছিল না।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.11765,
+              0.80379,
+              0.88801,
+              0.89785
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই আকর্ষণ বলের মান বস্তুকণাদ্বয়ের ভরের গুণফলের সমানুপাতিক, এদের মধ্যবর্তী দূরত্বের বর্গের ব্যস্তানুপাতিক এবং এই বল বস্তুকণাদ্বয়ের কেন্দ্র সংযোজক সরল রেখা বরাবর ক্রিয়া করে।",
+            "pdf_page": 162,
+            "bbox_normalized": [
+              0.11765,
+              0.15669,
+              0.88799,
+              0.21162
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলের মান বস্তুকণাদ্বয়ের ভরের গুণফলের সামানুপাতিক, এদের মধ্যবর্তী দূরত্বের বর্গের ব্যস্তানুপাতিক এবং এই বল বস্তুকণাদ্বয়ের কেন্দ্র সংযোজক সরলরেখা বরাবর ক্রিয়া করে।",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.12582,
+              0.38396,
+              0.87908,
+              0.44199
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মহাকর্ষ : যে বল মহাবিশ্বের প্রতিটি বস্তু কণাকে পরস্পরের দিকে আকর্ষণ করে তার নাম মহাকর্ষ বল।",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.12582,
+              0.34419,
+              0.8789,
+              0.38205
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কিন্তু মহাজাগতিক বস্তুসমূহ এবং সৌর মন্ডলীর গ্রহ উপগ্রহসমূহ কোন বলের প্রভাবে ঘুরছে বা সাম্যবস্থায় আছে সে সম্পর্কে কেপলার বা তৎকালীন বিজ্ঞানীদের কোনো সুষ্পষ্ট ধারণা ছিল না।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.11765,
+              0.80379,
+              0.88801,
+              0.89785
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই আকর্ষণ বলের মান বস্তুকণাদ্বয়ের ভরের গুণফলের সমানুপাতিক, এদের মধ্যবর্তী দূরত্বের বর্গের ব্যস্তানুপাতিক এবং এই বল বস্তুকণাদ্বয়ের কেন্দ্র সংযোজক সরল রেখা বরাবর ক্রিয়া করে।",
+            "pdf_page": 162,
+            "bbox_normalized": [
+              0.11765,
+              0.15669,
+              0.88799,
+              0.21162
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলের মান বস্তুকণাদ্বয়ের ভরের গুণফলের সামানুপাতিক, এদের মধ্যবর্তী দূরত্বের বর্গের ব্যস্তানুপাতিক এবং এই বল বস্তুকণাদ্বয়ের কেন্দ্র সংযোজক সরলরেখা বরাবর ক্রিয়া করে।",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.12582,
+              0.38396,
+              0.87908,
+              0.44199
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "এই আকর্ষণ বলের মান বস্তুকণাদ্বয়ের ভরের গুণফলের সমানুপাতিক, এদের মধ্যবর্তী দূরত্বের বর্গের ব্যস্তানুপাতিক এবং এই বল বস্তুকণাদ্বয়ের কেন্দ্র সংযোজক সরল রেখা বরাবর ক্রিয়া করে।",
+            "pdf_page": 162,
+            "bbox_normalized": [
+              0.11765,
+              0.15669,
+              0.88799,
+              0.21162
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউটনের মহাকর্ষ সূত্র : মহাবিশ্বের প্রতিটি বস্তুকণা একে অপরকে নিজের দিকে আকর্ষণ করে।",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.12582,
+              0.34419,
+              0.8789,
+              0.38205
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কেপলারের প্রথম সূত্র : সূর্যকে ফোকাসে রেখে প্রতিটি গ্রহ উপবৃত্তাকার পথে সূর্যকে প্রদক্ষিণ করছে।",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.12582,
+              0.45972,
+              0.87893,
+              0.49569
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "F∝১/r²।",
+        "মহাকর্ষ বল (Gravitation): F = Gm₁m₂/r² [G = 6.674×10⁻¹¹ N·m²/kg²]"
+      ],
+      "memory_cue": "F∝১/r²।\nমহাকর্ষ বল (Gravitation): F = Gm₁m₂/r² [G = 6.674×10⁻¹¹ N·m²/kg²]",
+      "formula_ids": [
+        "gravity"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Gravitation",
+      "overview_en": "Universal attractive force F = Gm₁m₂/r² between any two masses in the universe.",
+      "key_elements": [
+        {
+          "label_bn": "মহাকর্ষ বল",
+          "label_en": "Gravitation",
+          "value": "F = Gm₁m₂/r²",
+          "unit": "G = 6.674×10⁻¹¹ N·m²/kg²"
+        }
+      ]
+    },
+    {
+      "number": "5.2",
+      "title": "অভিকর্ষজ ত্বরণ",
+      "printed_page": 158,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 166,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.125,
+        0.10177,
+        0.24483,
+        0.12449
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_5_2",
+      "pdf_page_end": 172,
+      "overview": "g নির্দিষ্ট স্থানে একক ভরে মহাকর্ষীয় বলের মান।",
+      "description_blocks": [
+        {
+          "text": "গোলীয় ভরের বাইরে g=GM/r²। উচ্চতা ও ভেতরের ভরবণ্টনে g বদলায়; গভীরতায় সূত্রে পুরো M সরাসরি বসানো যায় না।",
+          "pdf_page": 166,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "অভিকর্ষজ ত্বরণ",
+          "term_en": "Variation of g",
+          "definition_bn": "অভিকর্ষ বলের প্রভাবে মুক্তভাবে পড়ন্ত বস্তুর ত্বরণকে অভিকর্ষজ ত্বরণ g বলে।",
+          "definition_en": "Acceleration produced by Earth's gravity, varying with altitude, depth, and latitude."
+        }
+      ],
+      "principles": [
+        {
+          "text": "মহাকর্ষ ধ্রুবক G ও স্থানীয় g আলাদা।",
+          "pdf_page": 166,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " অভিকর্ষজ ত্বরণের গাণিতিক রাশিমালা প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 166
+        },
+        {
+          "text": " অভিকর্ষজ ত্বরণের পরিবর্তনের কারণ বর্ণনা করতে পারবেন।",
+          "pdf_page": 166
+        },
+        {
+          "text": " অভিকর্ষ কেন্দ্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 166
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_5_2_recall01",
+          "question": "উচ্চতায় গেলে g সাধারণত কী হয়?",
+          "answer": "কমে।",
+          "source_pdf_page": 166,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0166.webp",
+      "source_pdf_pages": [
+        166,
+        167,
+        171
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_5_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            167,
+            168,
+            169,
+            170
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0166_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0167_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0167_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0167_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0168_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0168_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0169_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0171_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0172_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অভিকর্ষ বলের প্রভাবে মুক্তভাবে ভূ-পৃষ্টে পড়ন্ত বস্তুর ত্বরণ বা বেগ বৃদ্ধির হারকে অভিকর্ষজ ত্বরণ বলে।",
+            "pdf_page": 166,
+            "bbox_normalized": [
+              0.11765,
+              0.46919,
+              0.88803,
+              0.54369
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যতই নিচে নামে বলের প্রভাবে বস্তুর গতি তত বৃদ্ধি পেতে থাকে বা ত্বরণ হয়।",
+            "pdf_page": 166,
+            "bbox_normalized": [
+              0.11765,
+              0.46919,
+              0.88803,
+              0.54369
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউটনের সূত্র থেকে আমরা জানি বস্তুর উপর বল প্রয়োগে বস্তুর ত্বরণ হয়।",
+            "pdf_page": 166,
+            "bbox_normalized": [
+              0.11765,
+              0.46919,
+              0.88803,
+              0.54369
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবী পৃষ্ঠের উপর বা পৃষ্ঠ সংলগ্ন কোনো বস্তু এবং পৃথিবীর মধ্যে যে মহাকর্ষ বল ক্রিয়াশীল তাকে অভিকর্ষ বলে।",
+            "pdf_page": 166,
+            "bbox_normalized": [
+              0.11765,
+              0.33851,
+              0.88796,
+              0.43194
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই আকর্ষণ বলের জন্য বস্তুর যে ত্বরণ হয় তা অভিকর্ষজ ত্বরণ।",
+            "pdf_page": 167,
+            "bbox_normalized": [
+              0.11765,
+              0.35114,
+              0.89369,
+              0.42753
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তুস্থিত বলের ঐ ক্রিয়া বিন্দুকে বস্তুর ভারকেন্দ্র বা অভিকর্ষ কেন্দ্র বলে।",
+            "pdf_page": 171,
+            "bbox_normalized": [
+              0.14706,
+              0.56515,
+              0.88599,
+              0.60076
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অভিকর্ষ বলের প্রভাবে মুক্তভাবে ভূ-পৃষ্টে পড়ন্ত বস্তুর ত্বরণ বা বেগ বৃদ্ধির হারকে অভিকর্ষজ ত্বরণ বলে।",
+            "pdf_page": 166,
+            "bbox_normalized": [
+              0.11765,
+              0.46919,
+              0.88803,
+              0.54369
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যতই নিচে নামে বলের প্রভাবে বস্তুর গতি তত বৃদ্ধি পেতে থাকে বা ত্বরণ হয়।",
+            "pdf_page": 166,
+            "bbox_normalized": [
+              0.11765,
+              0.46919,
+              0.88803,
+              0.54369
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিউটনের সূত্র থেকে আমরা জানি বস্তুর উপর বল প্রয়োগে বস্তুর ত্বরণ হয়।",
+            "pdf_page": 166,
+            "bbox_normalized": [
+              0.11765,
+              0.46919,
+              0.88803,
+              0.54369
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবী পৃষ্ঠের উপর বা পৃষ্ঠ সংলগ্ন কোনো বস্তু এবং পৃথিবীর মধ্যে যে মহাকর্ষ বল ক্রিয়াশীল তাকে অভিকর্ষ বলে।",
+            "pdf_page": 166,
+            "bbox_normalized": [
+              0.11765,
+              0.33851,
+              0.88796,
+              0.43194
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অভিকর্ষ বলের প্রভাবে মুক্তভাবে ভূ-পৃষ্টে পড়ন্ত বস্তুর ত্বরণ বা বেগ বৃদ্ধির হারকে অভিকর্ষজ ত্বরণ বলে।",
+            "pdf_page": 166,
+            "bbox_normalized": [
+              0.11765,
+              0.46919,
+              0.88803,
+              0.54369
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যতই নিচে নামে বলের প্রভাবে বস্তুর গতি তত বৃদ্ধি পেতে থাকে বা ত্বরণ হয়।",
+            "pdf_page": 166,
+            "bbox_normalized": [
+              0.11765,
+              0.46919,
+              0.88803,
+              0.54369
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবী পৃষ্ঠের উপর বা পৃষ্ঠ সংলগ্ন কোনো বস্তু এবং পৃথিবীর মধ্যে যে মহাকর্ষ বল ক্রিয়াশীল তাকে অভিকর্ষ বলে।",
+            "pdf_page": 166,
+            "bbox_normalized": [
+              0.11765,
+              0.33851,
+              0.88796,
+              0.43194
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই আকর্ষণ বলের জন্য বস্তুর যে ত্বরণ হয় তা অভিকর্ষজ ত্বরণ।",
+            "pdf_page": 167,
+            "bbox_normalized": [
+              0.11765,
+              0.35114,
+              0.89369,
+              0.42753
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তুস্থিত বলের ঐ ক্রিয়া বিন্দুকে বস্তুর ভারকেন্দ্র বা অভিকর্ষ কেন্দ্র বলে।",
+            "pdf_page": 171,
+            "bbox_normalized": [
+              0.14706,
+              0.56515,
+              0.88599,
+              0.60076
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "নিউটনের সূত্র থেকে আমরা জানি বস্তুর উপর বল প্রয়োগে বস্তুর ত্বরণ হয়।",
+            "pdf_page": 166,
+            "bbox_normalized": [
+              0.11765,
+              0.46919,
+              0.88803,
+              0.54369
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "মহাকর্ষ ধ্রুবক G ও স্থানীয় g আলাদা।",
+        "g-এর মান (Gravity g): g = GM/R²; gh = gR²/(R+h)²; gd = g(1-d/R) [9.8 m/s²]"
+      ],
+      "memory_cue": "মহাকর্ষ ধ্রুবক G ও স্থানীয় g আলাদা।\ng-এর মান (Gravity g): g = GM/R²; gh = gR²/(R+h)²; gd = g(1-d/R) [9.8 m/s²]",
+      "formula_ids": [
+        "gravity_field"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Acceleration Due to Gravity",
+      "overview_en": "g = GM/R² ≈ 9.8 m/s² decreases with altitude h, depth d, and toward the equator.",
+      "key_elements": [
+        {
+          "label_bn": "g-এর মান",
+          "label_en": "Gravity g",
+          "value": "g = GM/R²; gh = gR²/(R+h)²; gd = g(1-d/R)",
+          "unit": "9.8 m/s²"
+        }
+      ]
+    },
+    {
+      "number": "5.3",
+      "title": "মহাকর্ষীয় ক্ষেত্র",
+      "printed_page": 164,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 172,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12418,
+        0.10114,
+        0.24615,
+        0.12386
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_5_3",
+      "pdf_page_end": 177,
+      "overview": "মহাকর্ষীয় ক্ষেত্র একক পরীক্ষণ ভরে বল নির্দেশ করে।",
+      "description_blocks": [
+        {
+          "text": "বিভব একক ভরের বিভবশক্তি এবং স্কেলার। অসীমে শূন্য ধরলে আকর্ষণীয় গোলীয় ভরের বাইরে বিভব −GM/r।",
+          "pdf_page": 172,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "মহাকর্ষীয় ক্ষেত্র",
+          "term_en": "Field & Potential",
+          "definition_bn": "একক ভরের বস্তু মহাকর্ষীয় ক্ষেত্রের কোনো বিন্দুতে যে বল অনুভব করে তা প্রাবল্য; অসীম থেকে আনতে কৃত কাজ বিভব।",
+          "definition_en": "Field intensity is force per unit mass; potential is work done per unit mass from infinity."
+        }
+      ],
+      "principles": [
+        {
+          "text": "ক্ষেত্র বল/ভর, বিভব শক্তি/ভর।",
+          "pdf_page": 172,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " মহাকর্ষীয় ক্ষেত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 172
+        },
+        {
+          "text": " মহাকর্ষীয় ক্ষেত্রের কোনো বিন্দুতে মহাকর্ষীয় প্রাবল্যের রাশিমালা প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 172
+        },
+        {
+          "text": " মহাকর্ষীয় ক্ষেত্রের কোনো বিন্দুতে মহাকর্ষীয় বিভবের রাশিমালা প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 172
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_5_3_recall01",
+          "question": "দুটি উৎসের বিভব কীভাবে যোগ হয়?",
+          "answer": "স্কেলার যোগে।",
+          "source_pdf_page": 172,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0172.webp",
+      "source_pdf_pages": [
+        172,
+        173,
+        175
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_5_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            173,
+            174,
+            177
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0172_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0173_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0173_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0173_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0174_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0174_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0175_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0175_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0177_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এক্ষেত্রে কোনো বস্তুর চারিদিকে যে স্থান জুড়ে তার আকর্ষণ বল অনুভূত হয় সেই স্থানকে ঐ বস্তুর মহাকর্ষীয় ক্ষেত্র বলে।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.11765,
+              0.28232,
+              0.89367,
+              0.37639
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মহাকর্ষীয় ক্ষেত্রের কোনো বিন্দুতে একক ভরের কোনো বস্তু স্থাপন করলে, বস্তুটি যে বল অনুভব করে বা তার উপর যে বল প্রযুক্ত হয়, তাকে ঐ ক্ষেত্রের দরুন ঐ বিন্দুতে মহাকর্ষীয় ক্ষেত্রের তীব্রতা বা ক্ষেত্র প্রাবল্য বলে।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.11765,
+              0.41364,
+              0.88805,
+              0.59038
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বৃহৎ ভরের বস্তুর মহাকর্ষীয় ক্ষেত্রের বাইরের কোনো স্থান তথা অসীম দূরত্ব থেকে একক ভরের একটি বস্তুকে, ঐ ক্ষেত্রের কোনো নির্দিষ্ট বিন্দুতে আনতে মহাকর্ষের বিরুদ্ধে যে পরিমাণ কাজ করতে হয়, তাকে ঐ নির্দিষ্ট বিন্দুর মহাকর্ষীয় বিভব বলে।",
+            "pdf_page": 173,
+            "bbox_normalized": [
+              0.11765,
+              0.24886,
+              0.88799,
+              0.30379
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিভব পার্থক্য : একক ভরের কোনো বস্তুকে মহাকর্ষীয় ক্ষেত্রের এক বিন্দু থেকে অন্য বিন্দুতে আনতে যে পরিমাণ কাজ করতে হয়, তাকে ঐ বিন্দুদ্বয়ের মধ্যে মহাকর্ষীয় বিভব পার্থক্য বলে।",
+            "pdf_page": 173,
+            "bbox_normalized": [
+              0.11765,
+              0.48127,
+              0.88787,
+              0.54116
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুভব করে বা তার উপর যে বল প্রযুক্ত হয়, তাকে ঐ ক্ষেত্রের দরুন ঐ বিন্দুতে মহাকর্ষীয় ক্ষেত্রের তীব্রতা বা ক্ষেত্র প্রাবল্য বলে।",
+            "pdf_page": 175,
+            "bbox_normalized": [
+              0.15441,
+              0.75518,
+              0.8789,
+              0.8145
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ভরের একটি বস্তুকে, ঐ ক্ষেত্রের কোনো নির্দিষ্ট বিন্দুতে আনতে মহাকর্ষের বিরুদ্ধে যে পরিমাণ কাজ করতে হয়, তাকে ঐ নির্দিষ্ট বিন্দুর মহাকর্ষীয় বিভব বলে।",
+            "pdf_page": 175,
+            "bbox_normalized": [
+              0.15441,
+              0.83725,
+              0.87893,
+              0.89657
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এক্ষেত্রে কোনো বস্তুর চারিদিকে যে স্থান জুড়ে তার আকর্ষণ বল অনুভূত হয় সেই স্থানকে ঐ বস্তুর মহাকর্ষীয় ক্ষেত্র বলে।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.11765,
+              0.28232,
+              0.89367,
+              0.37639
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মহাকর্ষীয় ক্ষেত্রের কোনো বিন্দুতে একক ভরের কোনো বস্তু স্থাপন করলে, বস্তুটি যে বল অনুভব করে বা তার উপর যে বল প্রযুক্ত হয়, তাকে ঐ ক্ষেত্রের দরুন ঐ বিন্দুতে মহাকর্ষীয় ক্ষেত্রের তীব্রতা বা ক্ষেত্র প্রাবল্য বলে।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.11765,
+              0.41364,
+              0.88805,
+              0.59038
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বৃহৎ ভরের বস্তুর মহাকর্ষীয় ক্ষেত্রের বাইরের কোনো স্থান তথা অসীম দূরত্ব থেকে একক ভরের একটি বস্তুকে, ঐ ক্ষেত্রের কোনো নির্দিষ্ট বিন্দুতে আনতে মহাকর্ষের বিরুদ্ধে যে পরিমাণ কাজ করতে হয়, তাকে ঐ নির্দিষ্ট বিন্দুর মহাকর্ষীয় বিভব বলে।",
+            "pdf_page": 173,
+            "bbox_normalized": [
+              0.11765,
+              0.24886,
+              0.88799,
+              0.30379
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিভব পার্থক্য : একক ভরের কোনো বস্তুকে মহাকর্ষীয় ক্ষেত্রের এক বিন্দু থেকে অন্য বিন্দুতে আনতে যে পরিমাণ কাজ করতে হয়, তাকে ঐ বিন্দুদ্বয়ের মধ্যে মহাকর্ষীয় বিভব পার্থক্য বলে।",
+            "pdf_page": 173,
+            "bbox_normalized": [
+              0.11765,
+              0.48127,
+              0.88787,
+              0.54116
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এক্ষেত্রে কোনো বস্তুর চারিদিকে যে স্থান জুড়ে তার আকর্ষণ বল অনুভূত হয় সেই স্থানকে ঐ বস্তুর মহাকর্ষীয় ক্ষেত্র বলে।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.11765,
+              0.28232,
+              0.89367,
+              0.37639
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মহাকর্ষীয় ক্ষেত্রের কোনো বিন্দুতে একক ভরের কোনো বস্তু স্থাপন করলে, বস্তুটি যে বল অনুভব করে বা তার উপর যে বল প্রযুক্ত হয়, তাকে ঐ ক্ষেত্রের দরুন ঐ বিন্দুতে মহাকর্ষীয় ক্ষেত্রের তীব্রতা বা ক্ষেত্র প্রাবল্য বলে।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.11765,
+              0.41364,
+              0.88805,
+              0.59038
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো বৃহৎ ভরের বস্তুর মহাকর্ষীয় ক্ষেত্রের বাইরের কোনো স্থান তথা অসীম দূরত্ব থেকে একক ভরের একটি বস্তুকে, ঐ ক্ষেত্রের কোনো নির্দিষ্ট বিন্দুতে আনতে মহাকর্ষের বিরুদ্ধে যে পরিমাণ কাজ করতে হয়, তাকে ঐ নির্দিষ্ট বিন্দুর মহাকর্ষীয় বিভব বলে।",
+            "pdf_page": 173,
+            "bbox_normalized": [
+              0.11765,
+              0.24886,
+              0.88799,
+              0.30379
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিভব পার্থক্য : একক ভরের কোনো বস্তুকে মহাকর্ষীয় ক্ষেত্রের এক বিন্দু থেকে অন্য বিন্দুতে আনতে যে পরিমাণ কাজ করতে হয়, তাকে ঐ বিন্দুদ্বয়ের মধ্যে মহাকর্ষীয় বিভব পার্থক্য বলে।",
+            "pdf_page": 173,
+            "bbox_normalized": [
+              0.11765,
+              0.48127,
+              0.88787,
+              0.54116
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুভব করে বা তার উপর যে বল প্রযুক্ত হয়, তাকে ঐ ক্ষেত্রের দরুন ঐ বিন্দুতে মহাকর্ষীয় ক্ষেত্রের তীব্রতা বা ক্ষেত্র প্রাবল্য বলে।",
+            "pdf_page": 175,
+            "bbox_normalized": [
+              0.15441,
+              0.75518,
+              0.8789,
+              0.8145
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ভরের একটি বস্তুকে, ঐ ক্ষেত্রের কোনো নির্দিষ্ট বিন্দুতে আনতে মহাকর্ষের বিরুদ্ধে যে পরিমাণ কাজ করতে হয়, তাকে ঐ নির্দিষ্ট বিন্দুর মহাকর্ষীয় বিভব বলে।",
+            "pdf_page": 175,
+            "bbox_normalized": [
+              0.15441,
+              0.83725,
+              0.87893,
+              0.89657
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ক্ষেত্র বল/ভর, বিভব শক্তি/ভর।",
+        "প্রাবল্য ও বিভব (E & V): E = GM/r²; V = -GM/r [N/kg, J/kg]"
+      ],
+      "memory_cue": "ক্ষেত্র বল/ভর, বিভব শক্তি/ভর।\nপ্রাবল্য ও বিভব (E & V): E = GM/r²; V = -GM/r [N/kg, J/kg]",
+      "formula_ids": [
+        "gravity_field",
+        "gravitational_potential"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Gravitational Field & Potential",
+      "overview_en": "Gravitational field intensity E = F/m = GM/r² and gravitational potential V = -GM/r.",
+      "key_elements": [
+        {
+          "label_bn": "প্রাবল্য ও বিভব",
+          "label_en": "E & V",
+          "value": "E = GM/r²; V = -GM/r",
+          "unit": "N/kg, J/kg"
+        }
+      ]
+    },
+    {
+      "number": "5.4",
+      "title": "মহাকর্ষীয় সূত্রের প্রয়োগ",
+      "printed_page": 169,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 177,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12418,
+        0.10177,
+        0.24483,
+        0.12449
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_5_4",
+      "pdf_page_end": 182,
+      "overview": "মহাকর্ষের সূত্র দিয়ে গোলীয় বস্তুর ও কক্ষীয় গতির সম্পর্ক নির্ণয় হয়।",
+      "description_blocks": [
+        {
+          "text": "প্রয়োজনে ভরকে ঘনত্ব ও আয়তনের মাধ্যমে লেখো। শেলের ভেতর-বাইরের আচরণ গোলীয় সমমিতির শর্তে আলাদা হয়।",
+          "pdf_page": 177,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "মহাকর্ষীয় সূত্রের প্রয়োগ",
+          "term_en": "Earth Mass & Kepler",
+          "definition_bn": "মহাকর্ষ সূত্র ও g ব্যবহার করে পৃথিবীর ভর, গড় ঘনত্ব এবং গ্রহের কক্ষপথ নির্ণয় করা হয়।",
+          "definition_en": "Calculating planetary masses, density, and orbital periods using Newton's and Kepler's laws."
+        }
+      ],
+      "principles": [
+        {
+          "text": "সমমিতি ছাড়া shell ফল অন্ধভাবে নয়।",
+          "pdf_page": 177,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "করতে পারবেন।",
+          "pdf_page": 177
+        },
+        {
+          "text": "করতে পারবেন।",
+          "pdf_page": 177
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_5_4_recall01",
+          "question": "সমঘন গোলকের বাইরে ক্ষেত্র কীভাবে ধরা যায়?",
+          "answer": "সব ভর কেন্দ্রে বিন্দুভর হিসেবে।",
+          "source_pdf_page": 177,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0177.webp",
+      "source_pdf_pages": [
+        177,
+        178,
+        179,
+        181
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_5_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            177,
+            178
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0177_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0178_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0179_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0180_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0180_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0181_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মহাকর্ষ সূত্র প্রয়োগ করে বিভিন্ন ক্ষেত্রে বিভিন্ন সমস্যার সমাধান করা সম্ভব।",
+            "pdf_page": 177,
+            "bbox_normalized": [
+              0.11765,
+              0.33725,
+              0.88867,
+              0.39217
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রাবল্য : আমরা জানি, দূরত্বের সাপেক্ষে মহাকর্ষীয় বিভবের হ্রাসের হার বা ঋণাত্মক অন্তরকই হচ্ছে মহাকর্ষীয় প্রাবল্য।",
+            "pdf_page": 178,
+            "bbox_normalized": [
+              0.11765,
+              0.39848,
+              0.87907,
+              0.4149
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(খ) মহাকর্ষীয় সূত্র ব্যবহার করে সুষম নিরেট গোলকের অভ্যন্তরে কোনো বিন্দুতে মহাকর্ষীয় বিভব ও প্রাবল্য নির্ণয় (৫.১৪) চিত্রে S একটি সুষম নিরেট গোলক দেখানো হয়েছে।",
+            "pdf_page": 178,
+            "bbox_normalized": [
+              0.11765,
+              0.59609,
+              0.88764,
+              0.65415
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পুরু খোলকটি অসংখ্য সমকেন্দ্রিক পাতলা খোলক দ্বারা গঠিত বলে কল্পনা করা যেতে পারে।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.11765,
+              0.15354,
+              0.88782,
+              0.2116
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুষম নিরেট গোলকের বাইরের কোনো বিন্দুতে মহাকর্ষীয় বিভব নির্ণয়ের সূত্র কোনটি?",
+            "pdf_page": 181,
+            "bbox_normalized": [
+              0.11765,
+              0.18321,
+              0.6977,
+              0.19962
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুষম নিরেট গোলকের অভ্যন্তরে কোনো বিন্দুতে মহাকর্ষীয় বিভব নির্ণয়ের সূত্র কোনটি কোনটি?",
+            "pdf_page": 181,
+            "bbox_normalized": [
+              0.11765,
+              0.29053,
+              0.76878,
+              0.30694
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মহাকর্ষ সূত্র প্রয়োগ করে বিভিন্ন ক্ষেত্রে বিভিন্ন সমস্যার সমাধান করা সম্ভব।",
+            "pdf_page": 177,
+            "bbox_normalized": [
+              0.11765,
+              0.33725,
+              0.88867,
+              0.39217
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রাবল্য : আমরা জানি, দূরত্বের সাপেক্ষে মহাকর্ষীয় বিভবের হ্রাসের হার বা ঋণাত্মক অন্তরকই হচ্ছে মহাকর্ষীয় প্রাবল্য।",
+            "pdf_page": 178,
+            "bbox_normalized": [
+              0.11765,
+              0.39848,
+              0.87907,
+              0.4149
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(খ) মহাকর্ষীয় সূত্র ব্যবহার করে সুষম নিরেট গোলকের অভ্যন্তরে কোনো বিন্দুতে মহাকর্ষীয় বিভব ও প্রাবল্য নির্ণয় (৫.১৪) চিত্রে S একটি সুষম নিরেট গোলক দেখানো হয়েছে।",
+            "pdf_page": 178,
+            "bbox_normalized": [
+              0.11765,
+              0.59609,
+              0.88764,
+              0.65415
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পুরু খোলকটি অসংখ্য সমকেন্দ্রিক পাতলা খোলক দ্বারা গঠিত বলে কল্পনা করা যেতে পারে।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.11765,
+              0.15354,
+              0.88782,
+              0.2116
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "প্রাবল্য : আমরা জানি, দূরত্বের সাপেক্ষে মহাকর্ষীয় বিভবের হ্রাসের হার বা ঋণাত্মক অন্তরকই হচ্ছে মহাকর্ষীয় প্রাবল্য।",
+            "pdf_page": 178,
+            "bbox_normalized": [
+              0.11765,
+              0.39848,
+              0.87907,
+              0.4149
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পুরু খোলকটি অসংখ্য সমকেন্দ্রিক পাতলা খোলক দ্বারা গঠিত বলে কল্পনা করা যেতে পারে।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.11765,
+              0.15354,
+              0.88782,
+              0.2116
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "মহাকর্ষ সূত্র প্রয়োগ করে বিভিন্ন ক্ষেত্রে বিভিন্ন সমস্যার সমাধান করা সম্ভব।",
+            "pdf_page": 177,
+            "bbox_normalized": [
+              0.11765,
+              0.33725,
+              0.88867,
+              0.39217
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(খ) মহাকর্ষীয় সূত্র ব্যবহার করে সুষম নিরেট গোলকের অভ্যন্তরে কোনো বিন্দুতে মহাকর্ষীয় বিভব ও প্রাবল্য নির্ণয় (৫.১৪) চিত্রে S একটি সুষম নিরেট গোলক দেখানো হয়েছে।",
+            "pdf_page": 178,
+            "bbox_normalized": [
+              0.11765,
+              0.59609,
+              0.88764,
+              0.65415
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুষম নিরেট গোলকের বাইরের কোনো বিন্দুতে মহাকর্ষীয় বিভব নির্ণয়ের সূত্র কোনটি?",
+            "pdf_page": 181,
+            "bbox_normalized": [
+              0.11765,
+              0.18321,
+              0.6977,
+              0.19962
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুষম নিরেট গোলকের অভ্যন্তরে কোনো বিন্দুতে মহাকর্ষীয় বিভব নির্ণয়ের সূত্র কোনটি কোনটি?",
+            "pdf_page": 181,
+            "bbox_normalized": [
+              0.11765,
+              0.29053,
+              0.76878,
+              0.30694
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "সমমিতি ছাড়া shell ফল অন্ধভাবে নয়।",
+        "পৃথিবীর ভর (Earth Mass): M = gR²/G ≈ 5.97×10²⁴ kg [T² ∝ r³]"
+      ],
+      "memory_cue": "সমমিতি ছাড়া shell ফল অন্ধভাবে নয়।\nপৃথিবীর ভর (Earth Mass): M = gR²/G ≈ 5.97×10²⁴ kg [T² ∝ r³]",
+      "formula_ids": [
+        "gravity"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Applications of Gravitational Law",
+      "overview_en": "Used to determine Earth's mass M = gR²/G, mean density ρ, and planetary motion via Kepler's laws.",
+      "key_elements": [
+        {
+          "label_bn": "পৃথিবীর ভর",
+          "label_en": "Earth Mass",
+          "value": "M = gR²/G ≈ 5.97×10²⁴ kg",
+          "unit": "T² ∝ r³"
+        }
+      ]
+    },
+    {
+      "number": "5.5",
+      "title": "কৃত্রিম উপগ্রহ ও মুক্তি বেগ",
+      "printed_page": 174,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 182,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12663,
+        0.09987,
+        0.24746,
+        0.1226
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_5_5",
+      "pdf_page_end": 190,
+      "overview": "উপগ্রহের কক্ষীয় বেগ ও মুক্তিবেগ ভিন্ন প্রয়োজনের বেগ।",
+      "description_blocks": [
+        {
+          "text": "বৃত্তীয় কক্ষে v=√(GM/r); মুক্তিবেগ √(২GM/r)। বায়ুপ্রতিরোধ ও অন্য বস্তুর প্রভাব উপেক্ষিত এবং r কেন্দ্র থেকে মাপা।",
+          "pdf_page": 182,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [
+        {
+          "term_bn": "কৃত্রিম উপগ্রহ ও মুক্তি বেগ",
+          "term_en": "Escape Velocity",
+          "definition_bn": "যে ন্যূনতম বেগে নিক্ষেপ করলে কোনো বস্তু পৃথিবীর আকর্ষণ কাটিয়ে অসীমে চলে যায় তাকে মুক্তিবেগ বলে।",
+          "definition_en": "Minimum launch speed needed to escape a planet's gravitational pull."
+        }
+      ],
+      "principles": [
+        {
+          "text": "একই r-এ মুক্তিবেগ √২ গুণ কক্ষীয় বেগ।",
+          "pdf_page": 182,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": " কৃত্রিম উপগ্রহ ও ভূ-স্থির উপগ্রহ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 182
+        },
+        {
+          "text": " কৃত্রিম উপগ্রহের কক্ষ পথের উচ্চতার জন্য রাশিমালা প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 182
+        },
+        {
+          "text": " কৃত্রিম উপগ্রহের ব্যবহার ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 182
+        },
+        {
+          "text": " মুক্তি বেগের জন্য রাশিমালা প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 182
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_5_5_recall01",
+          "question": "মুক্তিবেগ কি ছোট বস্তুর নিজের ভরের ওপর নির্ভর করে?",
+          "answer": "আদর্শ মডেলে না।",
+          "source_pdf_page": 182,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0182.webp",
+      "source_pdf_pages": [
+        182,
+        183,
+        187
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_1_bn_lesson_5_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            184,
+            185
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_1_bn_eq_p0183_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0183_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0183_03",
+        "hsc_bou_physics_paper_1_bn_eq_p0184_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0185_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0186_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0186_02",
+        "hsc_bou_physics_paper_1_bn_eq_p0187_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0189_01",
+        "hsc_bou_physics_paper_1_bn_eq_p0190_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ভূ-স্থির উপগ্রহ : কিছু কিছু কৃত্রিম উপগ্রহ এমন ভাবে স্থাপন করা হয় যে এদের আবর্তনকাল পৃথিবীর আহ্নিক গতির আবর্তনকালের সমান হয়।",
+            "pdf_page": 182,
+            "bbox_normalized": [
+              0.11765,
+              0.58535,
+              0.88799,
+              0.69899
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে সব বস্তু বা জ্যোতিষ্ক গ্রহের চারিদিকে ঘোরে তাদের উপগ্রহ বলে।",
+            "pdf_page": 182,
+            "bbox_normalized": [
+              0.11765,
+              0.30758,
+              0.89362,
+              0.57525
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এসকল উপগ্রহের কক্ষ পথ পৃথিবীর বিষুব রেখার সমতলে থাকতে হয়।",
+            "pdf_page": 182,
+            "bbox_normalized": [
+              0.11765,
+              0.58535,
+              0.88799,
+              0.69899
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা : সর্বনিম্ন যে বেগে কোনো বস্তুকে উপরের দিকে নিক্ষেপ করলে নিক্ষিপ্ত বস্তুটি আর পৃথিবীতে ফিরে আসে না সেই বেগকে মুক্তি বেগ বলে।",
+            "pdf_page": 182,
+            "bbox_normalized": [
+              0.11765,
+              0.85303,
+              0.88766,
+              0.88902
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মুক্তি বেগের মান : ধরা যাক m ভরের কোন বস্তুকে ve বেগে উপরের দিকে নিক্ষেপ করা হলো।",
+            "pdf_page": 183,
+            "bbox_normalized": [
+              0.11765,
+              0.0923,
+              0.88796,
+              0.12952
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এজন্য পৃথিবীর নির্দিষ্ট স্থান থেকে ঐ উপগ্রহটিকে সব সময় একই যায়গায় দেখা যায়।",
+            "pdf_page": 187,
+            "bbox_normalized": [
+              0.12582,
+              0.36187,
+              0.87901,
+              0.41993
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ভূ-স্থির উপগ্রহ : কিছু কিছু কৃত্রিম উপগ্রহ এমন ভাবে স্থাপন করা হয় যে এদের আবর্তনকাল পৃথিবীর আহ্নিক গতির আবর্তনকালের সমান হয়।",
+            "pdf_page": 182,
+            "bbox_normalized": [
+              0.11765,
+              0.58535,
+              0.88799,
+              0.69899
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে সব বস্তু বা জ্যোতিষ্ক গ্রহের চারিদিকে ঘোরে তাদের উপগ্রহ বলে।",
+            "pdf_page": 182,
+            "bbox_normalized": [
+              0.11765,
+              0.30758,
+              0.89362,
+              0.57525
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এসকল উপগ্রহের কক্ষ পথ পৃথিবীর বিষুব রেখার সমতলে থাকতে হয়।",
+            "pdf_page": 182,
+            "bbox_normalized": [
+              0.11765,
+              0.58535,
+              0.88799,
+              0.69899
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা : সর্বনিম্ন যে বেগে কোনো বস্তুকে উপরের দিকে নিক্ষেপ করলে নিক্ষিপ্ত বস্তুটি আর পৃথিবীতে ফিরে আসে না সেই বেগকে মুক্তি বেগ বলে।",
+            "pdf_page": 182,
+            "bbox_normalized": [
+              0.11765,
+              0.85303,
+              0.88766,
+              0.88902
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যে সব বস্তু বা জ্যোতিষ্ক গ্রহের চারিদিকে ঘোরে তাদের উপগ্রহ বলে।",
+            "pdf_page": 182,
+            "bbox_normalized": [
+              0.11765,
+              0.30758,
+              0.89362,
+              0.57525
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা : সর্বনিম্ন যে বেগে কোনো বস্তুকে উপরের দিকে নিক্ষেপ করলে নিক্ষিপ্ত বস্তুটি আর পৃথিবীতে ফিরে আসে না সেই বেগকে মুক্তি বেগ বলে।",
+            "pdf_page": 182,
+            "bbox_normalized": [
+              0.11765,
+              0.85303,
+              0.88766,
+              0.88902
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মুক্তি বেগের মান : ধরা যাক m ভরের কোন বস্তুকে ve বেগে উপরের দিকে নিক্ষেপ করা হলো।",
+            "pdf_page": 183,
+            "bbox_normalized": [
+              0.11765,
+              0.0923,
+              0.88796,
+              0.12952
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একই r-এ মুক্তিবেগ √২ গুণ কক্ষীয় বেগ।",
+        "মুক্তিবেগ (Escape Vel.): ve = √(2gR) = √2·vo [11.2 km/s (Earth)]"
+      ],
+      "memory_cue": "একই r-এ মুক্তিবেগ √২ গুণ কক্ষীয় বেগ।\nমুক্তিবেগ (Escape Vel.): ve = √(2gR) = √2·vo [11.2 km/s (Earth)]",
+      "formula_ids": [
+        "escape",
+        "orbital_speed"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Artificial Satellites & Escape Velocity",
+      "overview_en": "Orbital velocity vo = √(GM/r) and escape velocity ve = √(2GM/R) = √(2gR) ≈ 11.2 km/s.",
+      "key_elements": [
+        {
+          "label_bn": "মুক্তিবেগ",
+          "label_en": "Escape Vel.",
+          "value": "ve = √(2gR) = √2·vo",
+          "unit": "11.2 km/s (Earth)"
+        }
+      ]
+    }
+  ]
+}

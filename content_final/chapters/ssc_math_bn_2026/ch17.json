@@ -1,0 +1,1021 @@
+{
+  "chapter_id": "ssc_math_bn_2026_ch17",
+  "number": "17",
+  "title": "পরিসংখ্যান",
+  "pdf_page_start": 331,
+  "pdf_page_end": 349,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_math_bn_2026_ch17_concept01",
+      "chapter_id": "ssc_math_bn_2026_ch17",
+      "number": "17.1",
+      "title": "উপাত্ত ও গণসংখ্যা নিবেশন",
+      "pdf_page_start": 331,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 349,
+      "overview": "উপাত্তকে মান বা শ্রেণি অনুযায়ী গণসংখ্যায় সাজানো হয়।",
+      "description_blocks": [
+        {
+          "text": "শ্রেণিসীমা, শ্রেণিব্যাপ্তি ও মধ্যবিন্দু ঠিকভাবে চিহ্নিত করো। সব গণসংখ্যার যোগ মোট পর্যবেক্ষণের সমান হতে হবে।",
+          "pdf_page": 331,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শ্রেণিতে ফাঁক বা অনিচ্ছাকৃত দ্বৈত গণনা নয়।",
+          "pdf_page": 331,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "৯» ক্রমযোজিত গণসংখ্যা, গণসংখ্যা বহুভুজ ও অজিভ রেখা ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 331
+        },
+        {
+          "text": "৯ গণসংখ্যা বুভুজ ও অজিভ রেখার সাহায্যে উপাত্ত ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 331
+        },
+        {
+          "text": "৯ কেন্দ্রীয় প্রবণতার পরিমাপ পদ্ধতি ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 331
+        },
+        {
+          "text": "৯ কেন্দ্রীয় প্রবণতার পরিমাপে সংক্ষিপ্ত পদ্ধতির প্রয়োজনীয়তা ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 331
+        },
+        {
+          "text": "৯ সংক্ষিপ্ত পদ্ধতির সাহায্যে গড়, মধ্যক ও প্রছ্ুরক নির্ণয় করতে পারবে;",
+          "pdf_page": 331
+        },
+        {
+          "text": "৯ গণসংখ্যা বহুভুজ ও অজিভ রেখা লেখচিত্রের ব্যাখ্যা করতে পারবে।",
+          "pdf_page": 331
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch17_concept01_recall01",
+          "question": "গণসংখ্যার যোগ কী জানায়?",
+          "answer": "মোট উপাত্তের সংখ্যা।",
+          "source_pdf_page": 331,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch17_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0331.webp",
+      "source_pdf_pages": [
+        331,
+        334,
+        335,
+        336,
+        338,
+        341
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0332_01",
+        "ssc_math_bn_2026_eq_p0332_02",
+        "ssc_math_bn_2026_eq_p0333_01",
+        "ssc_math_bn_2026_eq_p0333_02",
+        "ssc_math_bn_2026_eq_p0337_01",
+        "ssc_math_bn_2026_eq_p0339_01",
+        "ssc_math_bn_2026_eq_p0339_02",
+        "ssc_math_bn_2026_eq_p0340_01",
+        "ssc_math_bn_2026_eq_p0340_02",
+        "ssc_math_bn_2026_eq_p0341_01",
+        "ssc_math_bn_2026_eq_p0342_01",
+        "ssc_math_bn_2026_eq_p0342_02",
+        "ssc_math_bn_2026_eq_p0343_01",
+        "ssc_math_bn_2026_eq_p0345_01",
+        "ssc_math_bn_2026_eq_p0346_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এরপর শ্রেণি ব্যবধান ও শ্রেণি সংখ্যা নির্ধারণ করে ট্যালি চিহ্ন ব্যবহার করে গণসংখ্যা নিবেশন সারণি তৈরি করা হয়।",
+            "pdf_page": 331,
+            "bbox_normalized": [
+              0.09862,
+              0.67421,
+              0.89862,
+              0.83632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এগুলো গণসংখ্যা নিবেশন সারণিভুক্ত বা ক্রমযোজিত সারণিভুক্ত করা হলে এদের সমন্ধে সম্যক ধারণা করা ও সিদ্ধান্ত নেওয়া সহজ VW এই সারণিভুক্ত উপাত্তসমূহ যদি লেখচিত্রের মাধ্যমে উপস্থাপন করা হয়, তবে তা বুঝানোর জন্য যেমন আরও সহজ হয় তেমনি চিত্তাকর্ষক হয়।",
+            "pdf_page": 334,
+            "bbox_normalized": [
+              0.09931,
+              0.19158,
+              0.90069,
+              0.39947
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাধান: %-অক্ষ বরাবর ছক কাগজের প্রতি ঘরকে 10 একক ধরে এবং ?/-অক্ষ বরাবর ছক কাগজের প্রতি ঘরকে গণসংখ্যার 5 একক ধরে প্রদত্ত গণসংখ্যা নিবেশনের আয়তলেখ আঁকা হলো | আয়তলেখের আয়তসমূহের ভূমির বিপরীত বাহুর মধ্যবিন্দু যা শ্রেণির মধ্যবিন্দু চিহ্নিত করি।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.10069,
+              0.83842,
+              0.89586,
+              0.95105
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ৫. ১০ম শ্রেণির 50 জন শিক্ষার্থীর বিজ্ঞান বিষয়ের প্রাপ্ত নম্বরের গণসংখ্যা নিবেশন সারণি দেওয়া হলো।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.09793,
+              0.52789,
+              0.89448,
+              0.57579
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ৭. নিচে কোনো একটি শ্রেণির শিক্ষার্থীদের গণিতে প্রাপ্ত নম্বরের গণসংখ্যা নিবেশন সারণি দেওয়া হলো।",
+            "pdf_page": 338,
+            "bbox_normalized": [
+              0.09862,
+              0.84368,
+              0.89448,
+              0.89
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ১০. নিচের 51 জন শিক্ষার্থীর উচ্চতার গণসংখ্যা নিবেশন সারণি দেওয়া হলো।",
+            "pdf_page": 341,
+            "bbox_normalized": [
+              0.09448,
+              0.73579,
+              0.89379,
+              0.77789
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এরপর শ্রেণি ব্যবধান ও শ্রেণি সংখ্যা নির্ধারণ করে ট্যালি চিহ্ন ব্যবহার করে গণসংখ্যা নিবেশন সারণি তৈরি করা হয়।",
+            "pdf_page": 331,
+            "bbox_normalized": [
+              0.09862,
+              0.67421,
+              0.89862,
+              0.83632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এগুলো গণসংখ্যা নিবেশন সারণিভুক্ত বা ক্রমযোজিত সারণিভুক্ত করা হলে এদের সমন্ধে সম্যক ধারণা করা ও সিদ্ধান্ত নেওয়া সহজ VW এই সারণিভুক্ত উপাত্তসমূহ যদি লেখচিত্রের মাধ্যমে উপস্থাপন করা হয়, তবে তা বুঝানোর জন্য যেমন আরও সহজ হয় তেমনি চিত্তাকর্ষক হয়।",
+            "pdf_page": 334,
+            "bbox_normalized": [
+              0.09931,
+              0.19158,
+              0.90069,
+              0.39947
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাধান: %-অক্ষ বরাবর ছক কাগজের প্রতি ঘরকে 10 একক ধরে এবং ?/-অক্ষ বরাবর ছক কাগজের প্রতি ঘরকে গণসংখ্যার 5 একক ধরে প্রদত্ত গণসংখ্যা নিবেশনের আয়তলেখ আঁকা হলো | আয়তলেখের আয়তসমূহের ভূমির বিপরীত বাহুর মধ্যবিন্দু যা শ্রেণির মধ্যবিন্দু চিহ্নিত করি।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.10069,
+              0.83842,
+              0.89586,
+              0.95105
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ৫. ১০ম শ্রেণির 50 জন শিক্ষার্থীর বিজ্ঞান বিষয়ের প্রাপ্ত নম্বরের গণসংখ্যা নিবেশন সারণি দেওয়া হলো।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.09793,
+              0.52789,
+              0.89448,
+              0.57579
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সমাধান: %-অক্ষ বরাবর ছক কাগজের প্রতি ঘরকে 10 একক ধরে এবং ?/-অক্ষ বরাবর ছক কাগজের প্রতি ঘরকে গণসংখ্যার 5 একক ধরে প্রদত্ত গণসংখ্যা নিবেশনের আয়তলেখ আঁকা হলো | আয়তলেখের আয়তসমূহের ভূমির বিপরীত বাহুর মধ্যবিন্দু যা শ্রেণির মধ্যবিন্দু চিহ্নিত করি।",
+            "pdf_page": 335,
+            "bbox_normalized": [
+              0.10069,
+              0.83842,
+              0.89586,
+              0.95105
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ৫. ১০ম শ্রেণির 50 জন শিক্ষার্থীর বিজ্ঞান বিষয়ের প্রাপ্ত নম্বরের গণসংখ্যা নিবেশন সারণি দেওয়া হলো।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.09793,
+              0.52789,
+              0.89448,
+              0.57579
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ৭. নিচে কোনো একটি শ্রেণির শিক্ষার্থীদের গণিতে প্রাপ্ত নম্বরের গণসংখ্যা নিবেশন সারণি দেওয়া হলো।",
+            "pdf_page": 338,
+            "bbox_normalized": [
+              0.09862,
+              0.84368,
+              0.89448,
+              0.89
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ১০. নিচের 51 জন শিক্ষার্থীর উচ্চতার গণসংখ্যা নিবেশন সারণি দেওয়া হলো।",
+            "pdf_page": 341,
+            "bbox_normalized": [
+              0.09448,
+              0.73579,
+              0.89379,
+              0.77789
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শ্রেণিতে ফাঁক বা অনিচ্ছাকৃত দ্বৈত গণনা নয়।"
+      ],
+      "memory_cue": "শ্রেণিতে ফাঁক বা অনিচ্ছাকৃত দ্বৈত গণনা নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch17_concept02",
+      "chapter_id": "ssc_math_bn_2026_ch17",
+      "number": "17.2",
+      "title": "গড়",
+      "pdf_page_start": 347,
+      "heading_line": 25,
+      "heading_bbox": [
+        0.15172,
+        0.89526,
+        0.76276,
+        0.93421
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 349,
+      "overview": "গড় মোট মানকে মোট সংখ্যায় ভাগ করে পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "গণসংখ্যা থাকলে প্রতিটি মানকে তার গণসংখ্যা দিয়ে ওজন দাও। শ্রেণিমধ্যবিন্দু ব্যবহার করলে গড়টি আনুমানিক।",
+          "pdf_page": 347,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "যোগফল/সংখ্যা; সব মানের প্রভাব থাকে।",
+          "pdf_page": 347,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch17_concept02_recall01",
+          "question": "২,৪,৬-এর গড় কত?",
+          "answer": "৪।",
+          "source_pdf_page": 347,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch17_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0347.webp",
+      "source_pdf_pages": [
+        347,
+        348
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ক) উপরের চিত্রে, প্রথম শ্রেণিটির শ্রেণি মধ্যমান ও শেষ শ্রেণিটির গণসংখ্যা কত?",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.16138,
+              0.80105,
+              0.8069,
+              0.88526
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ক) উপরের চিত্রে, প্রথম শ্রেণিটির শ্রেণি মধ্যমান ও শেষ শ্রেণিটির গণসংখ্যা কত?",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.16138,
+              0.80105,
+              0.8069,
+              0.88526
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "যোগফল/সংখ্যা; সব মানের প্রভাব থাকে।"
+      ],
+      "memory_cue": "যোগফল/সংখ্যা; সব মানের প্রভাব থাকে।",
+      "formula_ids": [
+        "mean"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch17_concept03",
+      "chapter_id": "ssc_math_bn_2026_ch17",
+      "number": "17.3",
+      "title": "মধ্যক",
+      "pdf_page_start": 342,
+      "heading_line": 18,
+      "heading_bbox": [
+        0.10414,
+        0.51421,
+        0.19586,
+        0.52737
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 345,
+      "overview": "মধ্যক সাজানো উপাত্তের মধ্যের অবস্থানের মান।",
+      "description_blocks": [
+        {
+          "text": "বিজোড় সংখ্যায় একটি মধ্যমান, জোড় সংখ্যায় মাঝের দুই মানের গড় নেওয়া হয়। শ্রেণিবদ্ধ উপাত্তে মধ্যক শ্রেণি শনাক্ত করে সূত্র লাগে।",
+          "pdf_page": 342,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আগে সাজাও, তারপর মাঝ খোঁজো।",
+          "pdf_page": 342,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch17_concept03_recall01",
+          "question": "১,৩,৮,১০-এর মধ্যক কত?",
+          "answer": "৫.৫।",
+          "source_pdf_page": 342,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch17_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0342.webp",
+      "source_pdf_pages": [
+        342,
+        343,
+        344,
+        345
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0342_01",
+        "ssc_math_bn_2026_eq_p0342_02",
+        "ssc_math_bn_2026_eq_p0343_01",
+        "ssc_math_bn_2026_eq_p0345_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ক) প্রদত্ত উপাত্তসমূহকে নির্দিষ্ট শ্রেণি ব্যবধান ও শ্রেণি সংখ্যা নির্ধারণের মাধ্যমে বিন্যস্ত ও সারণিভুক্ত করাকে গণসংখ্যা সারণি বলে।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.11586,
+              0.34368,
+              0.89931,
+              0.39105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবার “ অক্ষ বরাবর শ্রেণির মধ্যমান সুবিধাজনক এককে নিয়ে যেখানে 7 (ছেদ) PSE 0 থেকে 26.5 বুঝায় এবং ?/ অক্ষ বরাবর গণসংখ্যা প্রতি ক্ষুদ্রতম বর্ণের বাহুর দৈর্ঘ্যকে 2 ধরে গণসংখ্যা AQT অঙ্কন করা হলো।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.15586,
+              0.85947,
+              0.90069,
+              0.95368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বহুভুজ অঙ্কনের জন্য সারণি: প্রথম শ্রেণির পূর্বের শ্রেণির মধ্যমান 26.5 এবং শেষ শ্রেণির পরের শ্রেণির মধ্যমান 68.5।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.15586,
+              0.85947,
+              0.90069,
+              0.95368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো উপাত্তে যদি কোনো সংখ্যাই একাধিকবার না থাকে তবে সেই উপাত্তে কোনো প্রচুরক নেই।",
+            "pdf_page": 344,
+            "bbox_normalized": [
+              0.10207,
+              0.46947,
+              0.89862,
+              0.56368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক) অবিন্যস্ত উপাত্তসমূহ মানের ক্রমানুসারে সাজালে, উপান্তসমূহ মাঝামাঝি কোনো মানের কাছাকাছি পুজীভূত হয়।",
+            "pdf_page": 345,
+            "bbox_normalized": [
+              0.11379,
+              0.13526,
+              0.89517,
+              0.23105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপাত্তসমূহের কেন্দ্রীয় মানের দিকে পুঞ্জীভূত হওয়ার এই প্রবণতাকে কেন্দ্রীয় প্রবণতা বলে।",
+            "pdf_page": 345,
+            "bbox_normalized": [
+              0.11379,
+              0.13526,
+              0.89517,
+              0.23105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ক) প্রদত্ত উপাত্তসমূহকে নির্দিষ্ট শ্রেণি ব্যবধান ও শ্রেণি সংখ্যা নির্ধারণের মাধ্যমে বিন্যস্ত ও সারণিভুক্ত করাকে গণসংখ্যা সারণি বলে।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.11586,
+              0.34368,
+              0.89931,
+              0.39105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবার “ অক্ষ বরাবর শ্রেণির মধ্যমান সুবিধাজনক এককে নিয়ে যেখানে 7 (ছেদ) PSE 0 থেকে 26.5 বুঝায় এবং ?/ অক্ষ বরাবর গণসংখ্যা প্রতি ক্ষুদ্রতম বর্ণের বাহুর দৈর্ঘ্যকে 2 ধরে গণসংখ্যা AQT অঙ্কন করা হলো।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.15586,
+              0.85947,
+              0.90069,
+              0.95368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বহুভুজ অঙ্কনের জন্য সারণি: প্রথম শ্রেণির পূর্বের শ্রেণির মধ্যমান 26.5 এবং শেষ শ্রেণির পরের শ্রেণির মধ্যমান 68.5।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.15586,
+              0.85947,
+              0.90069,
+              0.95368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো উপাত্তে যদি কোনো সংখ্যাই একাধিকবার না থাকে তবে সেই উপাত্তে কোনো প্রচুরক নেই।",
+            "pdf_page": 344,
+            "bbox_normalized": [
+              0.10207,
+              0.46947,
+              0.89862,
+              0.56368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ক) প্রদত্ত উপাত্তসমূহকে নির্দিষ্ট শ্রেণি ব্যবধান ও শ্রেণি সংখ্যা নির্ধারণের মাধ্যমে বিন্যস্ত ও সারণিভুক্ত করাকে গণসংখ্যা সারণি বলে।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.11586,
+              0.34368,
+              0.89931,
+              0.39105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এবার “ অক্ষ বরাবর শ্রেণির মধ্যমান সুবিধাজনক এককে নিয়ে যেখানে 7 (ছেদ) PSE 0 থেকে 26.5 বুঝায় এবং ?/ অক্ষ বরাবর গণসংখ্যা প্রতি ক্ষুদ্রতম বর্ণের বাহুর দৈর্ঘ্যকে 2 ধরে গণসংখ্যা AQT অঙ্কন করা হলো।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.15586,
+              0.85947,
+              0.90069,
+              0.95368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপাত্তসমূহের কেন্দ্রীয় মানের দিকে পুঞ্জীভূত হওয়ার এই প্রবণতাকে কেন্দ্রীয় প্রবণতা বলে।",
+            "pdf_page": 345,
+            "bbox_normalized": [
+              0.11379,
+              0.13526,
+              0.89517,
+              0.23105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আগে সাজাও, তারপর মাঝ খোঁজো।"
+      ],
+      "memory_cue": "আগে সাজাও, তারপর মাঝ খোঁজো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch17_concept04",
+      "chapter_id": "ssc_math_bn_2026_ch17",
+      "number": "17.4",
+      "title": "প্রচুরক",
+      "pdf_page_start": 345,
+      "heading_line": 19,
+      "heading_bbox": [
+        0.15862,
+        0.36421,
+        0.28069,
+        0.39421
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 349,
+      "overview": "প্রচুরক সবচেয়ে বেশি বার পাওয়া মান বা প্রতিনিধিত্বকারী শ্রেণির কেন্দ্রীয় মান।",
+      "description_blocks": [
+        {
+          "text": "উপাত্তে একাধিক প্রচুরক বা একক স্পষ্ট প্রচুরক নাও থাকতে পারে। শ্রেণিবদ্ধ উপাত্তে সর্বাধিক গণসংখ্যার শ্রেণি থেকে আনুমানিক মান পাওয়া যায়।",
+          "pdf_page": 345,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "যেটি বেশি ঘটে সেটি দেখো।",
+          "pdf_page": 345,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch17_concept04_recall01",
+          "question": "২,২,৩,৫-এর প্রচুরক কত?",
+          "answer": "২।",
+          "source_pdf_page": 345,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch17_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0345.webp",
+      "source_pdf_pages": [
+        345,
+        347
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0345_01",
+        "ssc_math_bn_2026_eq_p0346_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "X অক্ষ বরাবর অবিচ্ছিন্ন শ্রেণি ব্যাপ্তি সুবিধাজনক একক নিয়ে যেখানে —— (ছেদ) চিহুটি 0 থেকে 30 বুঝায় এবং y অক্ষ বরাবর ক্রমযোজিত গণসংখ্যা ক্ষুদ্রতম বর্গের প্রতি বাহুর দৈর্ঘকে 5 একক ধরে শ্রেণির উধ্বসীমা বরাবর বিন্দুগুলো চিহ্নিত করি।",
+            "pdf_page": 345,
+            "bbox_normalized": [
+              0.15793,
+              0.85842,
+              0.89655,
+              0.92895
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শ্রেণি বিন্যস্ত উপাত্তে প্রথম শ্রেণি প্রচুরক শ্রেণি হলে, তার আগের শ্রেণির গণসংখ্যা শূন্য ধরতে হয়।",
+            "pdf_page": 347,
+            "bbox_normalized": [
+              0.11724,
+              0.10368,
+              0.8731,
+              0.16947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "X অক্ষ বরাবর অবিচ্ছিন্ন শ্রেণি ব্যাপ্তি সুবিধাজনক একক নিয়ে যেখানে —— (ছেদ) চিহুটি 0 থেকে 30 বুঝায় এবং y অক্ষ বরাবর ক্রমযোজিত গণসংখ্যা ক্ষুদ্রতম বর্গের প্রতি বাহুর দৈর্ঘকে 5 একক ধরে শ্রেণির উধ্বসীমা বরাবর বিন্দুগুলো চিহ্নিত করি।",
+            "pdf_page": 345,
+            "bbox_normalized": [
+              0.15793,
+              0.85842,
+              0.89655,
+              0.92895
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শ্রেণি বিন্যস্ত উপাত্তে প্রথম শ্রেণি প্রচুরক শ্রেণি হলে, তার আগের শ্রেণির গণসংখ্যা শূন্য ধরতে হয়।",
+            "pdf_page": 347,
+            "bbox_normalized": [
+              0.11724,
+              0.10368,
+              0.8731,
+              0.16947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "যেটি বেশি ঘটে সেটি দেখো।"
+      ],
+      "memory_cue": "যেটি বেশি ঘটে সেটি দেখো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch17_concept05",
+      "chapter_id": "ssc_math_bn_2026_ch17",
+      "number": "17.5",
+      "title": "আয়তলেখ ও অজিভ রেখা",
+      "pdf_page_start": 331,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 349,
+      "overview": "আয়তলেখে শ্রেণিভিত্তিক বণ্টন এবং অজিভে সঞ্চিত গণসংখ্যা দেখা যায়।",
+      "description_blocks": [
+        {
+          "text": "অক্ষের স্কেল ও শ্রেণিসীমা সঠিক রাখতে হয়। অসম শ্রেণিব্যাপ্তিতে আয়তলেখের উচ্চতার বদলে ক্ষেত্রফলকে গণসংখ্যার সঙ্গে মেলাতে হয়।",
+          "pdf_page": 331,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অজিভে গণসংখ্যা ক্রমে সঞ্চিত হয়।",
+          "pdf_page": 331,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "৯» ক্রমযোজিত গণসংখ্যা, গণসংখ্যা বহুভুজ ও অজিভ রেখা ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 331
+        },
+        {
+          "text": "৯ গণসংখ্যা বুভুজ ও অজিভ রেখার সাহায্যে উপাত্ত ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 331
+        },
+        {
+          "text": "৯ কেন্দ্রীয় প্রবণতার পরিমাপ পদ্ধতি ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 331
+        },
+        {
+          "text": "৯ কেন্দ্রীয় প্রবণতার পরিমাপে সংক্ষিপ্ত পদ্ধতির প্রয়োজনীয়তা ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 331
+        },
+        {
+          "text": "৯ সংক্ষিপ্ত পদ্ধতির সাহায্যে গড়, মধ্যক ও প্রছ্ুরক নির্ণয় করতে পারবে;",
+          "pdf_page": 331
+        },
+        {
+          "text": "৯ গণসংখ্যা বহুভুজ ও অজিভ রেখা লেখচিত্রের ব্যাখ্যা করতে পারবে।",
+          "pdf_page": 331
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch17_concept05_recall01",
+          "question": "অজিভ থেকে কোন কেন্দ্রীয় মান নির্ণয়ে সাহায্য পাওয়া যায়?",
+          "answer": "মধ্যক।",
+          "source_pdf_page": 331,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch17_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0331.webp",
+      "source_pdf_pages": [
+        331,
+        332,
+        333
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0332_01",
+        "ssc_math_bn_2026_eq_p0332_02",
+        "ssc_math_bn_2026_eq_p0333_01",
+        "ssc_math_bn_2026_eq_p0333_02",
+        "ssc_math_bn_2026_eq_p0337_01",
+        "ssc_math_bn_2026_eq_p0339_01",
+        "ssc_math_bn_2026_eq_p0339_02",
+        "ssc_math_bn_2026_eq_p0340_01",
+        "ssc_math_bn_2026_eq_p0340_02",
+        "ssc_math_bn_2026_eq_p0341_01",
+        "ssc_math_bn_2026_eq_p0342_01",
+        "ssc_math_bn_2026_eq_p0342_02",
+        "ssc_math_bn_2026_eq_p0343_01",
+        "ssc_math_bn_2026_eq_p0345_01",
+        "ssc_math_bn_2026_eq_p0346_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমরা জানি, কোনো উপাত্ত সারণিভুক্ত করতে হলে প্রথমে তার পরিসর নির্ধারণ করতে হয়।",
+            "pdf_page": 331,
+            "bbox_normalized": [
+              0.09862,
+              0.67421,
+              0.89862,
+              0.83632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এরপর শ্রেণি ব্যবধান ও শ্রেণি সংখ্যা নির্ধারণ করে ট্যালি চিহ্ন ব্যবহার করে গণসংখ্যা নিবেশন সারণি তৈরি করা হয়।",
+            "pdf_page": 331,
+            "bbox_normalized": [
+              0.09862,
+              0.67421,
+              0.89862,
+              0.83632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ১. কোনো এক শীত মৌসুমে শ্রীমঙ্গলে জানুয়ারি মাসের 31 দিনের তাপমাত্রা ডিগ্রি সেলসিয়াসে নিচে দেওয়া হলো।",
+            "pdf_page": 331,
+            "bbox_normalized": [
+              0.10069,
+              0.87368,
+              0.89793,
+              0.92368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উল্লিখিত উপান্তের শ্রেণি সংখ্যা 31 প্রথম শ্রেণির সীমা হলো 6° — 8০।",
+            "pdf_page": 332,
+            "bbox_normalized": [
+              0.1,
+              0.53053,
+              0.89793,
+              0.73737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ২. নিচে 40 জন শিক্ষার্থীর বার্ষিক পরীক্ষার ইংরেজীতে প্রাপ্ত নম্বর দেওয়া হলো (পূর্ণ নম্বর 100)।",
+            "pdf_page": 332,
+            "bbox_normalized": [
+              0.10276,
+              0.85105,
+              0.9,
+              0.89789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তদনুরূপ জনসংখ্যা নির্দেশক উপান্তে পূর্ণসংখ্যা ব্যবহৃত হয়।",
+            "pdf_page": 333,
+            "bbox_normalized": [
+              0.09931,
+              0.65,
+              0.89931,
+              0.94632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমরা জানি, কোনো উপাত্ত সারণিভুক্ত করতে হলে প্রথমে তার পরিসর নির্ধারণ করতে হয়।",
+            "pdf_page": 331,
+            "bbox_normalized": [
+              0.09862,
+              0.67421,
+              0.89862,
+              0.83632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এরপর শ্রেণি ব্যবধান ও শ্রেণি সংখ্যা নির্ধারণ করে ট্যালি চিহ্ন ব্যবহার করে গণসংখ্যা নিবেশন সারণি তৈরি করা হয়।",
+            "pdf_page": 331,
+            "bbox_normalized": [
+              0.09862,
+              0.67421,
+              0.89862,
+              0.83632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ১. কোনো এক শীত মৌসুমে শ্রীমঙ্গলে জানুয়ারি মাসের 31 দিনের তাপমাত্রা ডিগ্রি সেলসিয়াসে নিচে দেওয়া হলো।",
+            "pdf_page": 331,
+            "bbox_normalized": [
+              0.10069,
+              0.87368,
+              0.89793,
+              0.92368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উল্লিখিত উপান্তের শ্রেণি সংখ্যা 31 প্রথম শ্রেণির সীমা হলো 6° — 8০।",
+            "pdf_page": 332,
+            "bbox_normalized": [
+              0.1,
+              0.53053,
+              0.89793,
+              0.73737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "উদাহরণ ১. কোনো এক শীত মৌসুমে শ্রীমঙ্গলে জানুয়ারি মাসের 31 দিনের তাপমাত্রা ডিগ্রি সেলসিয়াসে নিচে দেওয়া হলো।",
+            "pdf_page": 331,
+            "bbox_normalized": [
+              0.10069,
+              0.87368,
+              0.89793,
+              0.92368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উল্লিখিত উপান্তের শ্রেণি সংখ্যা 31 প্রথম শ্রেণির সীমা হলো 6° — 8০।",
+            "pdf_page": 332,
+            "bbox_normalized": [
+              0.1,
+              0.53053,
+              0.89793,
+              0.73737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ২. নিচে 40 জন শিক্ষার্থীর বার্ষিক পরীক্ষার ইংরেজীতে প্রাপ্ত নম্বর দেওয়া হলো (পূর্ণ নম্বর 100)।",
+            "pdf_page": 332,
+            "bbox_normalized": [
+              0.10276,
+              0.85105,
+              0.9,
+              0.89789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অজিভে গণসংখ্যা ক্রমে সঞ্চিত হয়।"
+      ],
+      "memory_cue": "অজিভে গণসংখ্যা ক্রমে সঞ্চিত হয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

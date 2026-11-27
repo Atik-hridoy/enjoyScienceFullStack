@@ -1,0 +1,1859 @@
+{
+  "chapter_id": "hsc_bou_biology_paper_2_bn_ch11",
+  "number": "11",
+  "title": "জিনতত্ত্ব ও বিবর্তন",
+  "pdf_page_start": 266,
+  "pdf_page_end": 301,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_biology_paper_2_bn",
+  "lessons": [
+    {
+      "number": "11.1",
+      "title": "মেন্ডেলের বংশগতির সূত্রাবলি",
+      "printed_page": 258,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 267,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.11922,
+        0.09121,
+        0.47064,
+        0.11394
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_2_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_2_bn_lesson_11_1",
+      "pdf_page_end": 274,
+      "overview": "মেন্ডেলের সূত্র অ্যালিলের পৃথকীকরণ ও উপযুক্ত ক্ষেত্রে স্বাধীন বিন্যাস ব্যাখ্যা করে।",
+      "description_blocks": [
+        {
+          "text": "ডিপ্লয়েড জীবের এক জিনের দুই অ্যালিল গ্যামেট তৈরিতে আলাদা হয়। অসংযুক্ত জিনে স্বাধীন বিন্যাস দেখা যায়। পূর্ণ প্রকটতায় একসংকর F₂ ফিনোটাইপ ৩:১, জিনোটাইপ ১:২:১ হতে পারে।",
+          "pdf_page": 267,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ফিনোটাইপের অনুপাত ও জিনোটাইপের অনুপাত আলাদা করে লেখো।",
+          "pdf_page": 267,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• মেন্ডেলিজম ও মেন্ডেলিয়ান বংশগতি সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 267
+        },
+        {
+          "text": "• জিনতত্ত্বে ব্যবহৃত কয়েকটি গুরুত্বপূর্ণ শব্দ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 267
+        },
+        {
+          "text": "• মেন্ডেলের বংশগতির প্রথম সূত্র উল্লেখ ও ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 267
+        },
+        {
+          "text": "• মেন্ডেলের বংশগতির দ্বিতীয় সূত্র উল্লেখ ও বিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 267
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_11_1_recall01",
+          "question": "Aa × Aa সংকরায়ণে aa-এর সম্ভাবনা কত?",
+          "answer": "এক-চতুর্থাংশ, যদি স্বাভাবিক পৃথকীকরণ ও সমান বেঁচে থাকা ধরা হয়।",
+          "source_pdf_page": 267,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_2_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0267.webp",
+      "source_pdf_pages": [
+        267,
+        272,
+        273
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_2_bn_lesson_11_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            267
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "জিন হচ্ছে পলিপেপটাইড সংশ্লেষের জন্য সংকেত প্রদানকারী DNA অণুর অংশ বিশেষ।",
+            "pdf_page": 272,
+            "bbox_normalized": [
+              0.12627,
+              0.76539,
+              0.87901,
+              0.89782
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ক্রোমোসোমের একই লোকাসে অবস্থানকারী জিনগুলোকে পরস্পরের অ্যালিল বলা হয়।",
+            "pdf_page": 272,
+            "bbox_normalized": [
+              0.12627,
+              0.76539,
+              0.87901,
+              0.89782
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জীবদেহের দৃশ্যমান অথবা সুপ্ত বেশিষ্ট্যগুলোর নিয়ন্ত্রক জিনসমূহের গঠনকে জেনোটাইপ বলে।",
+            "pdf_page": 272,
+            "bbox_normalized": [
+              0.12627,
+              0.76539,
+              0.87901,
+              0.89782
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জীবে একটি বৈশিষ্ট্যের জন্য দায়ী জিন জোড়া একই রকমের (উভয় জিনই প্রকট বা প্রচ্ছন্ন) হলে তাকে হোমোজাইগাস জীব বলে।",
+            "pdf_page": 272,
+            "bbox_normalized": [
+              0.12627,
+              0.76539,
+              0.87901,
+              0.89782
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জিন জোড়া ভিন্ন রকমের হলে সে জীবকে হেটারোজাইগাস জীব বলে।",
+            "pdf_page": 272,
+            "bbox_normalized": [
+              0.12627,
+              0.76539,
+              0.87901,
+              0.89782
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যেটি প্রকাশিত হয় তাকে প্রকট বৈশিষ্ট্য এবং যে বৈশিষ্ট্য সুপ্ত থাকে তাকে প্রচ্ছন্ন বৈশিষ্ট্য বলে।",
+            "pdf_page": 273,
+            "bbox_normalized": [
+              0.12627,
+              0.09236,
+              0.879,
+              0.16691
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "জিন হচ্ছে পলিপেপটাইড সংশ্লেষের জন্য সংকেত প্রদানকারী DNA অণুর অংশ বিশেষ।",
+            "pdf_page": 272,
+            "bbox_normalized": [
+              0.12627,
+              0.76539,
+              0.87901,
+              0.89782
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ক্রোমোসোমের একই লোকাসে অবস্থানকারী জিনগুলোকে পরস্পরের অ্যালিল বলা হয়।",
+            "pdf_page": 272,
+            "bbox_normalized": [
+              0.12627,
+              0.76539,
+              0.87901,
+              0.89782
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জীবদেহের দৃশ্যমান অথবা সুপ্ত বেশিষ্ট্যগুলোর নিয়ন্ত্রক জিনসমূহের গঠনকে জেনোটাইপ বলে।",
+            "pdf_page": 272,
+            "bbox_normalized": [
+              0.12627,
+              0.76539,
+              0.87901,
+              0.89782
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জীবে একটি বৈশিষ্ট্যের জন্য দায়ী জিন জোড়া একই রকমের (উভয় জিনই প্রকট বা প্রচ্ছন্ন) হলে তাকে হোমোজাইগাস জীব বলে।",
+            "pdf_page": 272,
+            "bbox_normalized": [
+              0.12627,
+              0.76539,
+              0.87901,
+              0.89782
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "জিন হচ্ছে পলিপেপটাইড সংশ্লেষের জন্য সংকেত প্রদানকারী DNA অণুর অংশ বিশেষ।",
+            "pdf_page": 272,
+            "bbox_normalized": [
+              0.12627,
+              0.76539,
+              0.87901,
+              0.89782
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জীবদেহের দৃশ্যমান অথবা সুপ্ত বেশিষ্ট্যগুলোর নিয়ন্ত্রক জিনসমূহের গঠনকে জেনোটাইপ বলে।",
+            "pdf_page": 272,
+            "bbox_normalized": [
+              0.12627,
+              0.76539,
+              0.87901,
+              0.89782
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জীবে একটি বৈশিষ্ট্যের জন্য দায়ী জিন জোড়া একই রকমের (উভয় জিনই প্রকট বা প্রচ্ছন্ন) হলে তাকে হোমোজাইগাস জীব বলে।",
+            "pdf_page": 272,
+            "bbox_normalized": [
+              0.12627,
+              0.76539,
+              0.87901,
+              0.89782
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জিন জোড়া ভিন্ন রকমের হলে সে জীবকে হেটারোজাইগাস জীব বলে।",
+            "pdf_page": 272,
+            "bbox_normalized": [
+              0.12627,
+              0.76539,
+              0.87901,
+              0.89782
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যেটি প্রকাশিত হয় তাকে প্রকট বৈশিষ্ট্য এবং যে বৈশিষ্ট্য সুপ্ত থাকে তাকে প্রচ্ছন্ন বৈশিষ্ট্য বলে।",
+            "pdf_page": 273,
+            "bbox_normalized": [
+              0.12627,
+              0.09236,
+              0.879,
+              0.16691
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ফিনোটাইপের অনুপাত ও জিনোটাইপের অনুপাত আলাদা করে লেখো।"
+      ],
+      "memory_cue": "ফিনোটাইপের অনুপাত ও জিনোটাইপের অনুপাত আলাদা করে লেখো।",
+      "formula_ids": [
+        "probability"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.2",
+      "title": "মেন্ডেলের প্রথম সূত্রের ব্যতিক্রমসমূহ (প্রথম সূত্র ১:২:১ ও ২:১)",
+      "printed_page": 265,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 274,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.11922,
+        0.09576,
+        0.74868,
+        0.11848
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_2_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_2_bn_lesson_11_2",
+      "pdf_page_end": 278,
+      "overview": "অসম্পূর্ণ প্রকটতা, সহপ্রকটতা ও মারণ অ্যালিল পরিচিত অনুপাত বদলায়।",
+      "description_blocks": [
+        {
+          "text": "হেটেরোজাইগোট আলাদা ফিনোটাইপ দেখালে F₂-তে ১:২:১ হতে পারে। একটি হোমোজাইগোট মারণ হলে জীবিত সন্তানে ২:১ দেখা যেতে পারে। এগুলো অ্যালিল পৃথকীকরণের নিয়ম অবশ্যই ভেঙেছে—এমন নয়।",
+          "pdf_page": 274,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "১:২:১ প্রকাশভঙ্গির ফল হতে পারে; ২:১-এ অনুপস্থিত জিনোটাইপের বেঁচে থাকা দেখো।",
+          "pdf_page": 274,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অসম্পূর্ণ প্রকটতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 274
+        },
+        {
+          "text": "• সমপ্রকটতার ফলাফল উল্লেখ করতে পারবেন।",
+          "pdf_page": 274
+        },
+        {
+          "text": "• লিথাল জিনের ফলাফল বর্ণনা করতে পারবেন।",
+          "pdf_page": 274
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_11_2_recall01",
+          "question": "মারণ অ্যালিলে জীবিত সন্তানের ২:১ অনুপাত কেন হয়?",
+          "answer": "স্বাভাবিক জিনোটাইপসমষ্টির একটি শ্রেণি মারা গেলে অবশিষ্ট অনুপাত বদলায়।",
+          "source_pdf_page": 274,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_2_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0274.webp",
+      "source_pdf_pages": [
+        274,
+        275,
+        276
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "লিথাল জিনের কারণে মেন্ডেলের ১ম সূত্রের ৩ : ১ ফিনোটাইপিক অনুপাত পরিবর্তিত হয়ে ২ : ১ অনুপাতে পরিণত হয়।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.11765,
+              0.66358,
+              0.88806,
+              0.89327
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এরূপ, প্যারেন্টের বৈশিষ্ট্যদ্বয়ের কোনোটা প্রকট বা প্রচ্ছন্ন না হলে একে অসম্পূর্ণ প্রকটতা বলা হয় এবং অসম্পূর্ণ প্রকটতার জন্য দায়ী জিনগুলোকে ইন্টারমিডিয়েট জিন বলে।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.12627,
+              0.63448,
+              0.87905,
+              0.786
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ অবস্থায় উভয় অ্যালিল নিয়ন্ত্রিত বৈশিষ্ট্য হেটারোজাইগোটের ফিনোটাইপ সমভাবে প্রকাশিত হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.12627,
+              0.63448,
+              0.87905,
+              0.786
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এরূপ জিনকে কোডমিন্যান্ট জিন এবং প্রপঞ্চকে সমপ্রকটতা বলা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.12627,
+              0.63448,
+              0.87905,
+              0.786
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "হোমোজাইগাস অবস্থায় কোন জিন জীবের মৃত্যুর কারণ হলে সে জিনকে মারণ জিন বা লিথাল জিন বলে।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.12627,
+              0.63448,
+              0.87905,
+              0.786
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "একজোড়া বিপরীত বৈশিষ্ট্য সম্পন্ন দুইটি জীবের মধ্যে ক্রস করলে প্যারেন্টের বৈশিষ্ট্যদ্বয়ের কোনোটিই প্রকট বা প্রচ্ছন্ন না হলে ১ম অপত্য বংশে এদের কোনটিই প্রকাশ না পেয়ে উভয় বৈশিষ্ট্যের সংমিশ্রণে একটি ভিন্ন বৈশিষ্ট্য প্রকাশিত হবে।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.12627,
+              0.63448,
+              0.87905,
+              0.786
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "লিথাল জিনের কারণে মেন্ডেলের ১ম সূত্রের ৩ : ১ ফিনোটাইপিক অনুপাত পরিবর্তিত হয়ে ২ : ১ অনুপাতে পরিণত হয়।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.11765,
+              0.66358,
+              0.88806,
+              0.89327
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এরূপ, প্যারেন্টের বৈশিষ্ট্যদ্বয়ের কোনোটা প্রকট বা প্রচ্ছন্ন না হলে একে অসম্পূর্ণ প্রকটতা বলা হয় এবং অসম্পূর্ণ প্রকটতার জন্য দায়ী জিনগুলোকে ইন্টারমিডিয়েট জিন বলে।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.12627,
+              0.63448,
+              0.87905,
+              0.786
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ অবস্থায় উভয় অ্যালিল নিয়ন্ত্রিত বৈশিষ্ট্য হেটারোজাইগোটের ফিনোটাইপ সমভাবে প্রকাশিত হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.12627,
+              0.63448,
+              0.87905,
+              0.786
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এরূপ জিনকে কোডমিন্যান্ট জিন এবং প্রপঞ্চকে সমপ্রকটতা বলা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.12627,
+              0.63448,
+              0.87905,
+              0.786
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এরূপ, প্যারেন্টের বৈশিষ্ট্যদ্বয়ের কোনোটা প্রকট বা প্রচ্ছন্ন না হলে একে অসম্পূর্ণ প্রকটতা বলা হয় এবং অসম্পূর্ণ প্রকটতার জন্য দায়ী জিনগুলোকে ইন্টারমিডিয়েট জিন বলে।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.12627,
+              0.63448,
+              0.87905,
+              0.786
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "হোমোজাইগাস অবস্থায় কোন জিন জীবের মৃত্যুর কারণ হলে সে জিনকে মারণ জিন বা লিথাল জিন বলে।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.12627,
+              0.63448,
+              0.87905,
+              0.786
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "লিথাল জিনের কারণে মেন্ডেলের ১ম সূত্রের ৩ : ১ ফিনোটাইপিক অনুপাত পরিবর্তিত হয়ে ২ : ১ অনুপাতে পরিণত হয়।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.11765,
+              0.66358,
+              0.88806,
+              0.89327
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "১:২:১ প্রকাশভঙ্গির ফল হতে পারে; ২:১-এ অনুপস্থিত জিনোটাইপের বেঁচে থাকা দেখো।"
+      ],
+      "memory_cue": "১:২:১ প্রকাশভঙ্গির ফল হতে পারে; ২:১-এ অনুপস্থিত জিনোটাইপের বেঁচে থাকা দেখো।",
+      "formula_ids": [
+        "probability"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.3",
+      "title": "মেন্ডেলের দ্বিতীয় সূত্রের ব্যতিক্রমসমূহ (দ্বিতীয় সূত্র ৯:৭ ও ১৩:৩)",
+      "printed_page": 269,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 278,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.11922,
+        0.1,
+        0.76241,
+        0.12273
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_2_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_2_bn_lesson_11_3",
+      "pdf_page_end": 282,
+      "overview": "দুই জিনের পারস্পরিক ক্রিয়ায় স্বাভাবিক ৯:৩:৩:১ ফিনোটাইপ অনুপাত বদলাতে পারে।",
+      "description_blocks": [
+        {
+          "text": "পরিপূরক ক্রিয়ায় দুই প্রকট অ্যালিল একসঙ্গে প্রয়োজন হলে ৯:৭ হয়। নির্দিষ্ট প্রকট দমনকারী ক্রিয়ায় ১৩:৩ হতে পারে। জিন স্বাধীনভাবে বিন্যস্ত হলেও ফিনোটাইপের শ্রেণি একত্র হতে পারে।",
+          "pdf_page": 278,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "এপিস্ট্যাসিস প্রকাশকে বদলায়; লিংকেজ উত্তরাধিকারের একত্র চলাকে প্রভাবিত করে।",
+          "pdf_page": 278,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পরিপূরক জিনের পারস্পরিক ক্রিয়ার ফলাফল ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 278
+        },
+        {
+          "text": "• এপিস্ট্যাসিস সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 278
+        },
+        {
+          "text": "• প্রকট এপিস্ট্যাসিস এর ফলাফল উল্লেখ করতে পারবেন।",
+          "pdf_page": 278
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_11_3_recall01",
+          "question": "৯:৭ অনুপাত দেখলেই কি স্বাধীন বিন্যাস ব্যর্থ বলা যায়?",
+          "answer": "না; স্বাধীন জিনের পরিপূরক কার্যক্রম থেকেও হতে পারে।",
+          "source_pdf_page": 278,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_2_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0278.webp",
+      "source_pdf_pages": [
+        278,
+        281
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ভিন্ন ভিন্ন লোকাসে অবস্থিত দুটি প্রকট জিনের উপস্থিতির কারণে যদি জীবের একটি বৈশিষ্ট্য প্রকাশ পায় তবে সংশ্লিষ্ট জিনদ্বয়কে পরিপূরক জিন বলা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.12627,
+              0.23509,
+              0.87902,
+              0.42539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরিপূরক জিন ক্রিয়ার ফলে মেন্ডেলের ২য় সূত্রের ফিনোটাইপিক অনুপাত ৯: ৩: ৩:১ পরিবর্তিত হয়ে ৯:৭ অনুপাত প্রকাশ পায়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.12627,
+              0.23509,
+              0.87902,
+              0.42539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ভিন্ন ভিন্ন লোকাসে অবস্থিত জিন ইন্টারঅ্যাকসনের এ প্রক্রিয়ায় বাধা প্রদানকারী জিনকে এপিস্ট্যাটিক বা বাধক জিন এবং বাঁধাগ্রস্থ জিনটিকে হাইপোস্ট্যাটিক জিন বলে।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.12627,
+              0.23509,
+              0.87902,
+              0.42539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ভিন্ন ভিন্ন লোকাসে অবস্থিত নন-অ্যালিলিক জিন যখন অন্য জিনের বৈশিষ্ট্য প্রকাশে বাধাদান করে তখন এ প্রপঞ্চকে এপিস্ট্যাসিস বলা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.12627,
+              0.23509,
+              0.87902,
+              0.42539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রকট এপিস্ট্যাসিসের কারণে মেন্ডেলের ২য় সূত্রের ফিনোটাইপিক অনুপাত ৯:৩:৩:১ পরিবর্তিত হয়ে ১৩:৩ অনুপাতে প্রকাশ পায়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.12627,
+              0.23509,
+              0.87902,
+              0.42539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "একই বৈশিষ্ট্য নিয়ন্ত্রণকারী, ক্রোমোসোমের এক লোকাসে অবস্থিত কোন প্রকট জিন যদি ক্রোমোসোমের অন্য লোকাসে অবস্থিত অন্য একটি প্রকট জিন এর বৈশিষ্ট্য প্রকাশে বাঁধা সৃষ্টি করে তা হলে এ প্রক্রিয়াকে প্রকট এপিস্টাসিস বলে।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.12627,
+              0.23509,
+              0.87902,
+              0.42539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ভিন্ন ভিন্ন লোকাসে অবস্থিত দুটি প্রকট জিনের উপস্থিতির কারণে যদি জীবের একটি বৈশিষ্ট্য প্রকাশ পায় তবে সংশ্লিষ্ট জিনদ্বয়কে পরিপূরক জিন বলা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.12627,
+              0.23509,
+              0.87902,
+              0.42539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরিপূরক জিন ক্রিয়ার ফলে মেন্ডেলের ২য় সূত্রের ফিনোটাইপিক অনুপাত ৯: ৩: ৩:১ পরিবর্তিত হয়ে ৯:৭ অনুপাত প্রকাশ পায়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.12627,
+              0.23509,
+              0.87902,
+              0.42539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ভিন্ন ভিন্ন লোকাসে অবস্থিত জিন ইন্টারঅ্যাকসনের এ প্রক্রিয়ায় বাধা প্রদানকারী জিনকে এপিস্ট্যাটিক বা বাধক জিন এবং বাঁধাগ্রস্থ জিনটিকে হাইপোস্ট্যাটিক জিন বলে।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.12627,
+              0.23509,
+              0.87902,
+              0.42539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ভিন্ন ভিন্ন লোকাসে অবস্থিত নন-অ্যালিলিক জিন যখন অন্য জিনের বৈশিষ্ট্য প্রকাশে বাধাদান করে তখন এ প্রপঞ্চকে এপিস্ট্যাসিস বলা হয়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.12627,
+              0.23509,
+              0.87902,
+              0.42539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ভিন্ন ভিন্ন লোকাসে অবস্থিত জিন ইন্টারঅ্যাকসনের এ প্রক্রিয়ায় বাধা প্রদানকারী জিনকে এপিস্ট্যাটিক বা বাধক জিন এবং বাঁধাগ্রস্থ জিনটিকে হাইপোস্ট্যাটিক জিন বলে।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.12627,
+              0.23509,
+              0.87902,
+              0.42539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "একই বৈশিষ্ট্য নিয়ন্ত্রণকারী, ক্রোমোসোমের এক লোকাসে অবস্থিত কোন প্রকট জিন যদি ক্রোমোসোমের অন্য লোকাসে অবস্থিত অন্য একটি প্রকট জিন এর বৈশিষ্ট্য প্রকাশে বাঁধা সৃষ্টি করে তা হলে এ প্রক্রিয়াকে প্রকট এপিস্টাসিস বলে।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.12627,
+              0.23509,
+              0.87902,
+              0.42539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "পরিপূরক জিন ক্রিয়ার ফলে মেন্ডেলের ২য় সূত্রের ফিনোটাইপিক অনুপাত ৯: ৩: ৩:১ পরিবর্তিত হয়ে ৯:৭ অনুপাত প্রকাশ পায়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.12627,
+              0.23509,
+              0.87902,
+              0.42539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রকট এপিস্ট্যাসিসের কারণে মেন্ডেলের ২য় সূত্রের ফিনোটাইপিক অনুপাত ৯:৩:৩:১ পরিবর্তিত হয়ে ১৩:৩ অনুপাতে প্রকাশ পায়।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.12627,
+              0.23509,
+              0.87902,
+              0.42539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "এপিস্ট্যাসিস প্রকাশকে বদলায়; লিংকেজ উত্তরাধিকারের একত্র চলাকে প্রভাবিত করে।"
+      ],
+      "memory_cue": "এপিস্ট্যাসিস প্রকাশকে বদলায়; লিংকেজ উত্তরাধিকারের একত্র চলাকে প্রভাবিত করে।",
+      "formula_ids": [
+        "probability"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.4",
+      "title": "লিঙ্গ নির্ধারণ কৌশল",
+      "printed_page": 273,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 282,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.11922,
+        0.09333,
+        0.4079,
+        0.11606
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_2_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_2_bn_lesson_11_4",
+      "pdf_page_end": 285,
+      "overview": "লিঙ্গ নির্ধারণের পদ্ধতি প্রাণীভেদে আলাদা।",
+      "description_blocks": [
+        {
+          "text": "মানুষের সাধারণ XX/XY ব্যবস্থায় ডিম্বাণু X দেয়; শুক্রাণু X বা Y দিতে পারে। Y-এর SRY সাধারণত বৃষণ বিকাশের সূচনায় গুরুত্বপূর্ণ। অন্যান্য জিন ও বিকাশগত উপাদানও জড়িত; পাখির ZW ব্যবস্থা ভিন্ন।",
+          "pdf_page": 282,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মানুষের সন্তানের সাধারণ ক্রোমোজোমীয় লিঙ্গে X বা Y বহনকারী শুক্রাণুর ভূমিকা থাকে।",
+          "pdf_page": 282,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• লিঙ্গ নির্ধারণ সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 282
+        },
+        {
+          "text": "• মানুষের ক্রোমোসোম এর প্রকারভেদ উল্লেখ করতে পারবেন।",
+          "pdf_page": 282
+        },
+        {
+          "text": "• লিঙ্গ নির্ধারণ পদ্ধতি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 282
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_11_4_recall01",
+          "question": "মানুষ ও পাখির লিঙ্গক্রোমোজোম ব্যবস্থা কি এক?",
+          "answer": "না; মানুষের সাধারণ XX/XY, পাখির সাধারণ ZZ/ZW।",
+          "source_pdf_page": 282,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_2_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0282.webp",
+      "source_pdf_pages": [
+        282,
+        283
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সিনগ্যামিক ভ্রূণতাত্ত্বিক লিঙ্গ সম্পর্কে ক্রিয়া-কৌশলগুলোর মধ্যে ক্রোমোসোম নিয়ন্ত্রিত লিঙ্গ নির্ধারণ (chromosome theory of sex determination) আধুনিক বলে বিবেচনা করা হয়।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.11765,
+              0.31448,
+              0.88804,
+              0.85297
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক্রোমোসোম নিয়ন্ত্রিত লিঙ্গ নির্ধারণ অধিকাংশ ক্ষেত্রেই মূলত ক্রোমোসোমের সাহায্যে লিঙ্গ নির্ধারিত হয়।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.11765,
+              0.31448,
+              0.88804,
+              0.85297
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "X ক্রোমোসোমটি লিঙ্গ নির্ধারণে সুস্পষ্ট ভূমিকা পালন করে বলে তাকে সেক্স ক্রোমোসোম বা হেটারোসোম নামে অভিহিত করা হয়।।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.11765,
+              0.31448,
+              0.88804,
+              0.85297
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অটোসোম (Autosome)- সোমাটিক বৈশিষ্ট্য নিয়ন্ত্রণকারী ক্রোমোসোমসমূহকে অটোসোম বলা হয়।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.11765,
+              0.31448,
+              0.88804,
+              0.85297
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক্রোমোসোম নিয়ন্ত্রিত লিঙ্গ নির্ধারণ অধিকাংশ ক্ষেত্রেই মূলত ক্রোমোসোমের সাহায্যে নির্ধারিত হয়।",
+            "pdf_page": 283,
+            "bbox_normalized": [
+              0.12627,
+              0.75236,
+              0.87903,
+              0.80755
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পুরুষে হেটারোগ্যামিসিস প্রক্রিয়ায় লিঙ্গ নির্ধারণ প্রক্রিয়া নিম্নে দেখানো হলো- ১।",
+            "pdf_page": 283,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.22782
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সিনগ্যামিক ভ্রূণতাত্ত্বিক লিঙ্গ সম্পর্কে ক্রিয়া-কৌশলগুলোর মধ্যে ক্রোমোসোম নিয়ন্ত্রিত লিঙ্গ নির্ধারণ (chromosome theory of sex determination) আধুনিক বলে বিবেচনা করা হয়।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.11765,
+              0.31448,
+              0.88804,
+              0.85297
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক্রোমোসোম নিয়ন্ত্রিত লিঙ্গ নির্ধারণ অধিকাংশ ক্ষেত্রেই মূলত ক্রোমোসোমের সাহায্যে লিঙ্গ নির্ধারিত হয়।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.11765,
+              0.31448,
+              0.88804,
+              0.85297
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "X ক্রোমোসোমটি লিঙ্গ নির্ধারণে সুস্পষ্ট ভূমিকা পালন করে বলে তাকে সেক্স ক্রোমোসোম বা হেটারোসোম নামে অভিহিত করা হয়।।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.11765,
+              0.31448,
+              0.88804,
+              0.85297
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অটোসোম (Autosome)- সোমাটিক বৈশিষ্ট্য নিয়ন্ত্রণকারী ক্রোমোসোমসমূহকে অটোসোম বলা হয়।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.11765,
+              0.31448,
+              0.88804,
+              0.85297
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সিনগ্যামিক ভ্রূণতাত্ত্বিক লিঙ্গ সম্পর্কে ক্রিয়া-কৌশলগুলোর মধ্যে ক্রোমোসোম নিয়ন্ত্রিত লিঙ্গ নির্ধারণ (chromosome theory of sex determination) আধুনিক বলে বিবেচনা করা হয়।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.11765,
+              0.31448,
+              0.88804,
+              0.85297
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "X ক্রোমোসোমটি লিঙ্গ নির্ধারণে সুস্পষ্ট ভূমিকা পালন করে বলে তাকে সেক্স ক্রোমোসোম বা হেটারোসোম নামে অভিহিত করা হয়।।",
+            "pdf_page": 282,
+            "bbox_normalized": [
+              0.11765,
+              0.31448,
+              0.88804,
+              0.85297
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পুরুষে হেটারোগ্যামিসিস প্রক্রিয়ায় লিঙ্গ নির্ধারণ প্রক্রিয়া নিম্নে দেখানো হলো- ১।",
+            "pdf_page": 283,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.22782
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মানুষের সন্তানের সাধারণ ক্রোমোজোমীয় লিঙ্গে X বা Y বহনকারী শুক্রাণুর ভূমিকা থাকে।"
+      ],
+      "memory_cue": "মানুষের সন্তানের সাধারণ ক্রোমোজোমীয় লিঙ্গে X বা Y বহনকারী শুক্রাণুর ভূমিকা থাকে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.5",
+      "title": "মানুষের লিঙ্গ সংযুক্তি বৈশিষ্ট্য",
+      "printed_page": 276,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 285,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_biology_paper_2_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_2_bn_lesson_11_5",
+      "pdf_page_end": 287,
+      "overview": "লিঙ্গসংযুক্ত বৈশিষ্ট্যের জিন লিঙ্গক্রোমোজোমে অবস্থান করে।",
+      "description_blocks": [
+        {
+          "text": "X-সংযুক্ত প্রচ্ছন্ন অ্যালিল XY ব্যক্তিতে এক কপিতেই প্রকাশ পেতে পারে। XX ব্যক্তিও উপযুক্ত জিনোটাইপে আক্রান্ত হতে পারে। পিতা পুত্রকে X দেন না; তাই X-সংযুক্ত বৈশিষ্ট্যে সরাসরি পিতা-পুত্র সংক্রমণ হয় না।",
+          "pdf_page": 285,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বংশলতিকা পড়ার সময় কোন অভিভাবক কোন ক্রোমোজোম দিয়েছেন তা অনুসরণ করো।",
+          "pdf_page": 285,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• মানুষের সেক্স লিঙ্কড জিন ও লিঙ্গ সংযুক্তি বৈশিষ্ট্য সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 285
+        },
+        {
+          "text": "• সেক্স লিঙ্কড প্রচ্ছন্ন জিনের বংশগতীয় বৈশিষ্ট্যাবলি উল্লেখ করতে পারবেন।",
+          "pdf_page": 285
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_11_5_recall01",
+          "question": "X-সংযুক্ত প্রচ্ছন্ন রোগে নারী কখনো আক্রান্ত হয় না—সত্য কি?",
+          "answer": "না; উপযুক্ত জিনগত অবস্থায় আক্রান্ত হতে পারে।",
+          "source_pdf_page": 285,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_2_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0285.webp",
+      "source_pdf_pages": [
+        285,
+        286
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ক্রোমোসোমের এসকল সেক্স লিঙ্কড জিন দ্বারা নিয়ন্ত্রিত বৈশিষ্ট্যগুলোকে সেক্স লিঙ্কড জিন বা লিঙ্গ সংযুক্তি বৈশিষ্ট্য (Sex Linked Character) বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11765,
+              0.31539,
+              0.88805,
+              0.56358
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই চারিত্রিক বৈশিষ্ট্যাবলি নিয়ন্ত্রণকারি যে সকল জিন কেবলমাত্র সেক্স ক্রোমোসোমে উপস্থিত থাকে সে সকল জিনকে সেক্স লিঙ্কড জিন (Sex Linked Gene) বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11765,
+              0.31539,
+              0.88805,
+              0.56358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেক্স লিঙ্কড জিন দ্বারা সৃষ্ট অসুবিধা বা বিশৃঙ্খলাকে সেক্স লিঙ্কড ডিসঅর্ডার বা লিঙ্গ জড়িত অস্বাভাবিকতা বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11765,
+              0.31539,
+              0.88805,
+              0.56358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক্রোমোসোমের এসকল সেক্স লিঙ্কড জিন দ্বারা নিয়ন্ত্রিত বৈশিষ্ট্যগুলোকে সেক্স লিঙ্কড জিন বা লিঙ্গ সংযুক্তি বৈশিষ্ট্য বলে।",
+            "pdf_page": 286,
+            "bbox_normalized": [
+              0.12627,
+              0.28176,
+              0.87899,
+              0.33695
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চারিত্রিক বৈশিষ্ট্যাবলি নিয়ন্ত্রণকারি যে সকল জিন কেবলমাত্র সেক্স ক্রোমোসোমে উপস্থিত থাকে সে সকল জিনকে সেক্স লিঙ্কড জিন বলে।",
+            "pdf_page": 286,
+            "bbox_normalized": [
+              0.12627,
+              0.28176,
+              0.87899,
+              0.33695
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সেক্স ক্রোমোসোম বা X ক্রোমোসোমে অবস্থিত জিনগুলোকে সেক্স লিঙ্কড জিন বলে।",
+            "pdf_page": 286,
+            "bbox_normalized": [
+              0.12627,
+              0.28176,
+              0.87899,
+              0.33695
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ক্রোমোসোমের এসকল সেক্স লিঙ্কড জিন দ্বারা নিয়ন্ত্রিত বৈশিষ্ট্যগুলোকে সেক্স লিঙ্কড জিন বা লিঙ্গ সংযুক্তি বৈশিষ্ট্য (Sex Linked Character) বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11765,
+              0.31539,
+              0.88805,
+              0.56358
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই চারিত্রিক বৈশিষ্ট্যাবলি নিয়ন্ত্রণকারি যে সকল জিন কেবলমাত্র সেক্স ক্রোমোসোমে উপস্থিত থাকে সে সকল জিনকে সেক্স লিঙ্কড জিন (Sex Linked Gene) বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11765,
+              0.31539,
+              0.88805,
+              0.56358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেক্স লিঙ্কড জিন দ্বারা সৃষ্ট অসুবিধা বা বিশৃঙ্খলাকে সেক্স লিঙ্কড ডিসঅর্ডার বা লিঙ্গ জড়িত অস্বাভাবিকতা বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11765,
+              0.31539,
+              0.88805,
+              0.56358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক্রোমোসোমের এসকল সেক্স লিঙ্কড জিন দ্বারা নিয়ন্ত্রিত বৈশিষ্ট্যগুলোকে সেক্স লিঙ্কড জিন বা লিঙ্গ সংযুক্তি বৈশিষ্ট্য বলে।",
+            "pdf_page": 286,
+            "bbox_normalized": [
+              0.12627,
+              0.28176,
+              0.87899,
+              0.33695
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ক্রোমোসোমের এসকল সেক্স লিঙ্কড জিন দ্বারা নিয়ন্ত্রিত বৈশিষ্ট্যগুলোকে সেক্স লিঙ্কড জিন বা লিঙ্গ সংযুক্তি বৈশিষ্ট্য (Sex Linked Character) বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11765,
+              0.31539,
+              0.88805,
+              0.56358
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই চারিত্রিক বৈশিষ্ট্যাবলি নিয়ন্ত্রণকারি যে সকল জিন কেবলমাত্র সেক্স ক্রোমোসোমে উপস্থিত থাকে সে সকল জিনকে সেক্স লিঙ্কড জিন (Sex Linked Gene) বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11765,
+              0.31539,
+              0.88805,
+              0.56358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেক্স লিঙ্কড জিন দ্বারা সৃষ্ট অসুবিধা বা বিশৃঙ্খলাকে সেক্স লিঙ্কড ডিসঅর্ডার বা লিঙ্গ জড়িত অস্বাভাবিকতা বলে।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.11765,
+              0.31539,
+              0.88805,
+              0.56358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক্রোমোসোমের এসকল সেক্স লিঙ্কড জিন দ্বারা নিয়ন্ত্রিত বৈশিষ্ট্যগুলোকে সেক্স লিঙ্কড জিন বা লিঙ্গ সংযুক্তি বৈশিষ্ট্য বলে।",
+            "pdf_page": 286,
+            "bbox_normalized": [
+              0.12627,
+              0.28176,
+              0.87899,
+              0.33695
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চারিত্রিক বৈশিষ্ট্যাবলি নিয়ন্ত্রণকারি যে সকল জিন কেবলমাত্র সেক্স ক্রোমোসোমে উপস্থিত থাকে সে সকল জিনকে সেক্স লিঙ্কড জিন বলে।",
+            "pdf_page": 286,
+            "bbox_normalized": [
+              0.12627,
+              0.28176,
+              0.87899,
+              0.33695
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সেক্স ক্রোমোসোম বা X ক্রোমোসোমে অবস্থিত জিনগুলোকে সেক্স লিঙ্কড জিন বলে।",
+            "pdf_page": 286,
+            "bbox_normalized": [
+              0.12627,
+              0.28176,
+              0.87899,
+              0.33695
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বংশলতিকা পড়ার সময় কোন অভিভাবক কোন ক্রোমোজোম দিয়েছেন তা অনুসরণ করো।"
+      ],
+      "memory_cue": "বংশলতিকা পড়ার সময় কোন অভিভাবক কোন ক্রোমোজোম দিয়েছেন তা অনুসরণ করো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.6",
+      "title": "মানুষের বংশগতিজনিত রোগসমূহ",
+      "printed_page": 278,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 287,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.11922,
+        0.10455,
+        0.51103,
+        0.12727
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_2_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_2_bn_lesson_11_6",
+      "pdf_page_end": 293,
+      "overview": "বংশগত রোগ জিনের পরিবর্তন, ক্রোমোজোমের সংখ্যা বা গঠনের পরিবর্তনসহ বিভিন্ন কারণে হতে পারে।",
+      "description_blocks": [
+        {
+          "text": "থ্যালাসেমিয়ায় হিমোগ্লোবিন শৃঙ্খল উৎপাদন ব্যাহত হয়; হিমোফিলিয়ায় নির্দিষ্ট জমাট-প্রোটিনের সমস্যা থাকে। ডাউন সিন্ড্রোম সাধারণত অতিরিক্ত ২১ নম্বর ক্রোমোজোমসম্পর্কিত। সব জিনগত পরিবর্তন অভিভাবকের কাছ থেকে উত্তরাধিকারসূত্রে আসে না।",
+          "pdf_page": 287,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "জিনগত ও বংশগত শব্দ সব ক্ষেত্রে সমার্থক নয়।",
+          "pdf_page": 287,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• লাল সবুজ বর্ণান্ধতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 287
+        },
+        {
+          "text": "• হিমোফিলিয়ার কারণ বর্ণনা করতে পারবেন।",
+          "pdf_page": 287
+        },
+        {
+          "text": "• ডুশিনী মাসকুলার ডিসট্রোফি সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 287
+        },
+        {
+          "text": "• ABO রক্ত গ্রুপ ও Rh ফ্যাক্টরের কারণে সৃষ্ট সমস্যা বিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 287
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_11_6_recall01",
+          "question": "ক্রোমোজোমীয় অবস্থার একটি উদাহরণ কী?",
+          "answer": "ডাউন সিন্ড্রোম; সাধারণত ট্রাইসোমি ২১।",
+          "source_pdf_page": 287,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_2_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0287.webp",
+      "source_pdf_pages": [
+        287,
+        291
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_biology_paper_2_bn_lesson_11_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            291
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোন মানুষের দেহে স্বাভাবিক ভাবে Rh অ্যান্টিবডি থাকে না, তবে একজন Rh পজিটিভ ব্যক্তির রক্ত কোন কারণে Rh নেগেটিভ মানুষের দেহে প্রবেশ করলে এ অ্যান্টিবডি উৎপন্ন হয়।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.12627,
+              0.5363,
+              0.87902,
+              0.78479
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "হিমোফিলিয়া হলো বংশগতভাবে সঞ্চারণশীল বা উত্তরাধিকার সূত্রে প্রাপ্ত এক প্রকার রক্ত তঞ্চনঘটিত অস্বাভাবিকতা।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.12627,
+              0.5363,
+              0.87902,
+              0.78479
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মানুষের সেক্স (X) ক্রোমোসোমে অবস্থিত হিমোফিলিয়া রোগের প্রচ্ছন্ন জিনটি স্বাভাবিক অ্যালিল ক্ষতস্থানে রক্ত তঞ্চনের জন্য দায়ী।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.12627,
+              0.5363,
+              0.87902,
+              0.78479
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ক্রোমোসোমের একই লোকাসে অবস্থিত তিনটি অ্যালিলিক জিন দ্বারা মানুষের রক্তগ্রুপ নিয়ন্ত্রিত।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.12627,
+              0.5363,
+              0.87902,
+              0.78479
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোণ কোষ তিন ধরনের যাদের প্রত্যেকটি ধরন একেক বিশেষ রঙের প্রতি সংবেদনশীল।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.12627,
+              0.5363,
+              0.87902,
+              0.78479
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোণ কোষগুলো না থাকলে লাল ও সবুজ বর্ণ পৃথকভাবে চেনা যায় না।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.12627,
+              0.5363,
+              0.87902,
+              0.78479
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোন মানুষের দেহে স্বাভাবিক ভাবে Rh অ্যান্টিবডি থাকে না, তবে একজন Rh পজিটিভ ব্যক্তির রক্ত কোন কারণে Rh নেগেটিভ মানুষের দেহে প্রবেশ করলে এ অ্যান্টিবডি উৎপন্ন হয়।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.12627,
+              0.5363,
+              0.87902,
+              0.78479
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "হিমোফিলিয়া হলো বংশগতভাবে সঞ্চারণশীল বা উত্তরাধিকার সূত্রে প্রাপ্ত এক প্রকার রক্ত তঞ্চনঘটিত অস্বাভাবিকতা।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.12627,
+              0.5363,
+              0.87902,
+              0.78479
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মানুষের সেক্স (X) ক্রোমোসোমে অবস্থিত হিমোফিলিয়া রোগের প্রচ্ছন্ন জিনটি স্বাভাবিক অ্যালিল ক্ষতস্থানে রক্ত তঞ্চনের জন্য দায়ী।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.12627,
+              0.5363,
+              0.87902,
+              0.78479
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ক্রোমোসোমের একই লোকাসে অবস্থিত তিনটি অ্যালিলিক জিন দ্বারা মানুষের রক্তগ্রুপ নিয়ন্ত্রিত।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.12627,
+              0.5363,
+              0.87902,
+              0.78479
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "হিমোফিলিয়া হলো বংশগতভাবে সঞ্চারণশীল বা উত্তরাধিকার সূত্রে প্রাপ্ত এক প্রকার রক্ত তঞ্চনঘটিত অস্বাভাবিকতা।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.12627,
+              0.5363,
+              0.87902,
+              0.78479
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "হিমোফিলিয়া হলো বংশগতভাবে সঞ্চারণশীল বা উত্তরাধিকার সূত্রে প্রাপ্ত এক প্রকার রক্ত তঞ্চনঘটিত অস্বাভাবিকতা।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.12627,
+              0.5363,
+              0.87902,
+              0.78479
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "জিনগত ও বংশগত শব্দ সব ক্ষেত্রে সমার্থক নয়।"
+      ],
+      "memory_cue": "জিনগত ও বংশগত শব্দ সব ক্ষেত্রে সমার্থক নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "11.7",
+      "title": "সমালোচনাসহ বিবর্তনের মতবাদসমূহ",
+      "printed_page": 284,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 293,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.11922,
+        0.09788,
+        0.54123,
+        0.12061
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_biology_paper_2_bn_ch11",
+      "lesson_id": "hsc_bou_biology_paper_2_bn_lesson_11_7",
+      "pdf_page_end": 301,
+      "overview": "বিবর্তন প্রজন্মের পর প্রজন্মে জনসমষ্টির বংশগত বৈশিষ্ট্যের পরিবর্তন।",
+      "description_blocks": [
+        {
+          "text": "ল্যামার্কের অর্জিত বৈশিষ্ট্য উত্তরাধিকারের সাধারণ ব্যাখ্যা গ্রহণযোগ্য নয়। প্রাকৃতিক নির্বাচনে বংশগত বৈচিত্র্যের মধ্যে পরিবেশে তুলনামূলক সফল বৈশিষ্ট্য ছড়াতে পারে; মিউটেশন, জিনপ্রবাহ ও জেনেটিক ড্রিফটও ভূমিকা রাখে।",
+          "pdf_page": 293,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ব্যক্তি প্রয়োজনমতো উদ্দেশ্য করে বিবর্তিত হয় না; জনসমষ্টি প্রজন্মে বদলায়।",
+          "pdf_page": 293,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বিবর্তন সম্পর্কে বলতে পারবেন।",
+          "pdf_page": 293
+        },
+        {
+          "text": "• বিবর্তনের মতবাদসমূহ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 293
+        },
+        {
+          "text": "• বিবর্তনবাদের সমালোচনাসমূহ বর্ণনা করতে পারবেন।",
+          "pdf_page": 293
+        },
+        {
+          "text": "• বিবর্তনের প্রমাণসমূহ উল্লেখ করতে পারবেন।",
+          "pdf_page": 293
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_11_7_recall01",
+          "question": "প্রাকৃতিক নির্বাচনের জন্য বংশগত বৈচিত্র্য কেন দরকার?",
+          "answer": "বিভিন্ন বৈশিষ্ট্যধারীর প্রজননসাফল্যের পার্থক্য পরবর্তী প্রজন্মে প্রভাব ফেলতে।",
+          "source_pdf_page": 293,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_biology_paper_2_bn_ch11_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0293.webp",
+      "source_pdf_pages": [
+        293,
+        297,
+        300
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বিবর্তনের মতবাদগুলোর মধ্যে উল্লেখ্যযোগ্য হলো- ১. ল্যামার্কিজম, ২. ডারউইনিজম ও ৩. নব্য ডারউইনিজম।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.11765,
+              0.36024,
+              0.88807,
+              0.87933
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অঙ্গসংস্থানিক প্রমাণ (Morphological evidence)- জীবদেহের বিভিন্ন অঙ্গ-তন্ত্র দ্বারা বিবর্তনের স্বপক্ষে প্রমাণের ব্যাখ্যাদানকে অঙ্গসংস্থানিক প্রমাণ বলে।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.87327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যথা- ক. তুলনামূলক অঙ্গসংস্থানিক প্রমাণ- দুইটি জীবের মধ্যে অবস্থিত একই ধরনের অঙ্গের পার্থক্যগুলো উল্লেখ করে বিবর্তনের ধারা নির্দেশ করাকে তুলনামূলক অঙ্গসংস্থানিক প্রমাণ বলে।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.87327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ. নিষ্ক্রিয় অঙ্গাবলী দ্বারা প্রমাণ- আদি প্রাণীতে ছিল অথবা এখনও আছে, কিন্তু তা থেকে উদ্ভূত উন্নত প্রাণীকূলে অলুপ্তির মুখে নিষ্ক্রিয় অঙ্গ হিসেবে এখনো বিবর্তনের স্বাক্ষী বহন করে এরূপ অঙ্গকে লুপ্তপ্রায় বা নিষ্ক্রিয় অঙ্গ (vestigial organ) বলে।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.87327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিবর্তনের মতবাদগুলোর মধ্যে উল্লেখযোগ্য হলো- ১. ল্যামার্কিজম, ২. ডারউইনিজম ও ৩. নব্য ডারউইনবাদ।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.12627,
+              0.21267,
+              0.87903,
+              0.29267
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিবর্তন বলতে সাধারণভাবে বুঝায় কোনো কিছু বিকশিত হওয়া, ধীরে ধীরে উন্মোচিত হওয়া।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.12627,
+              0.21267,
+              0.87903,
+              0.29267
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বিবর্তনের মতবাদগুলোর মধ্যে উল্লেখ্যযোগ্য হলো- ১. ল্যামার্কিজম, ২. ডারউইনিজম ও ৩. নব্য ডারউইনিজম।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.11765,
+              0.36024,
+              0.88807,
+              0.87933
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অঙ্গসংস্থানিক প্রমাণ (Morphological evidence)- জীবদেহের বিভিন্ন অঙ্গ-তন্ত্র দ্বারা বিবর্তনের স্বপক্ষে প্রমাণের ব্যাখ্যাদানকে অঙ্গসংস্থানিক প্রমাণ বলে।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.87327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যথা- ক. তুলনামূলক অঙ্গসংস্থানিক প্রমাণ- দুইটি জীবের মধ্যে অবস্থিত একই ধরনের অঙ্গের পার্থক্যগুলো উল্লেখ করে বিবর্তনের ধারা নির্দেশ করাকে তুলনামূলক অঙ্গসংস্থানিক প্রমাণ বলে।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.87327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ. নিষ্ক্রিয় অঙ্গাবলী দ্বারা প্রমাণ- আদি প্রাণীতে ছিল অথবা এখনও আছে, কিন্তু তা থেকে উদ্ভূত উন্নত প্রাণীকূলে অলুপ্তির মুখে নিষ্ক্রিয় অঙ্গ হিসেবে এখনো বিবর্তনের স্বাক্ষী বহন করে এরূপ অঙ্গকে লুপ্তপ্রায় বা নিষ্ক্রিয় অঙ্গ (vestigial organ) বলে।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.87327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বিবর্তনের মতবাদগুলোর মধ্যে উল্লেখ্যযোগ্য হলো- ১. ল্যামার্কিজম, ২. ডারউইনিজম ও ৩. নব্য ডারউইনিজম।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.11765,
+              0.36024,
+              0.88807,
+              0.87933
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অঙ্গসংস্থানিক প্রমাণ (Morphological evidence)- জীবদেহের বিভিন্ন অঙ্গ-তন্ত্র দ্বারা বিবর্তনের স্বপক্ষে প্রমাণের ব্যাখ্যাদানকে অঙ্গসংস্থানিক প্রমাণ বলে।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.87327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যথা- ক. তুলনামূলক অঙ্গসংস্থানিক প্রমাণ- দুইটি জীবের মধ্যে অবস্থিত একই ধরনের অঙ্গের পার্থক্যগুলো উল্লেখ করে বিবর্তনের ধারা নির্দেশ করাকে তুলনামূলক অঙ্গসংস্থানিক প্রমাণ বলে।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.87327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ. নিষ্ক্রিয় অঙ্গাবলী দ্বারা প্রমাণ- আদি প্রাণীতে ছিল অথবা এখনও আছে, কিন্তু তা থেকে উদ্ভূত উন্নত প্রাণীকূলে অলুপ্তির মুখে নিষ্ক্রিয় অঙ্গ হিসেবে এখনো বিবর্তনের স্বাক্ষী বহন করে এরূপ অঙ্গকে লুপ্তপ্রায় বা নিষ্ক্রিয় অঙ্গ (vestigial organ) বলে।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88805,
+              0.87327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিবর্তনের মতবাদগুলোর মধ্যে উল্লেখযোগ্য হলো- ১. ল্যামার্কিজম, ২. ডারউইনিজম ও ৩. নব্য ডারউইনবাদ।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.12627,
+              0.21267,
+              0.87903,
+              0.29267
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিবর্তন বলতে সাধারণভাবে বুঝায় কোনো কিছু বিকশিত হওয়া, ধীরে ধীরে উন্মোচিত হওয়া।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.12627,
+              0.21267,
+              0.87903,
+              0.29267
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ব্যক্তি প্রয়োজনমতো উদ্দেশ্য করে বিবর্তিত হয় না; জনসমষ্টি প্রজন্মে বদলায়।"
+      ],
+      "memory_cue": "ব্যক্তি প্রয়োজনমতো উদ্দেশ্য করে বিবর্তিত হয় না; জনসমষ্টি প্রজন্মে বদলায়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

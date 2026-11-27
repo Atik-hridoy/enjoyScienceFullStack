@@ -1,0 +1,1259 @@
+{
+  "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch03",
+  "number": "3",
+  "title": "পলিমার ও জৈব যৌগের বিশোধন",
+  "pdf_page_start": 133,
+  "pdf_page_end": 150,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_chemistry_paper_2_bn",
+  "lessons": [
+    {
+      "number": "3.1",
+      "title": "পরিবেশ ও সামাজিক ক্ষেত্রে জৈব যৌগের গুরুত্ব",
+      "printed_page": 124,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 134,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12706,
+        0.10009,
+        0.24462,
+        0.12761
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_1",
+      "pdf_page_end": 136,
+      "overview": "জৈব যৌগ খাদ্য, উপকরণ, ওষুধ ও পরিবেশে বড় ভূমিকা রাখে।",
+      "description_blocks": [
+        {
+          "text": "গঠন ও ধর্ম ব্যবহার নির্ধারণ করে; উৎপাদন ও বর্জ্য উভয়ের প্রভাব বিবেচ্য। natural ও synthetic-কে সরল ভালো-খারাপ ভাগে ফেলা যায় না।",
+          "pdf_page": 134,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "উৎস নয় শুধু—ধর্ম ও exposure গুরুত্বপূর্ণ।",
+          "pdf_page": 134,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পরিবেশের উপর জৈবযৌগের প্রভাব বর্ণনা করতে পারবেন।",
+          "pdf_page": 134
+        },
+        {
+          "text": "• জৈববর্জ্য ও কীটনাশকের ক্ষতিকর প্রভাব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 134
+        },
+        {
+          "text": "• সামাজিক ক্ষেত্রে জৈবযৌগের প্রভাব বিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 134
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_1_recall01",
+          "question": "সব প্রাকৃতিক organic compound নিরাপদ?",
+          "answer": "না।",
+          "source_pdf_page": 134,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0134.webp",
+      "source_pdf_pages": [
+        134,
+        135
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0136_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সামাজিক ক্ষেত্রে জৈবযৌগের প্রভাব:মানুষ সামাজিক জীব হওয়ায় তাদের বিভিন্ন আচার অনুষ্ঠান পালন করতে হয়।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11804,
+              0.51082,
+              0.86961,
+              0.60712
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরিবেশের উপর জৈবযৌগের প্রভাব: আমাদের দৈনন্দিন জীবনে ব্যবহার্য বিভিন খাদ্য দ্রব্য, পোষাক-পরিচ্ছদ, ঔষধ ও নিত্য ব্যবহার্য বিভিন্ন জৈবযৌগ পরিবেশের মধ্যে ছড়িয়ে পড়ার কারণে পরিবেশের যে পরিবর্তন ঘটায় উহাকে পরিবেশের উপর জৈবযৌগের প্রভাব বলে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11804,
+              0.40657,
+              0.86961,
+              0.50288
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পচনশীল জৈব যৌগের সঠিক ব্যবস্থাপনার অভাবে পরিবেশে দূর্গন্ধ ছড়ায় আর বিভিন্ন রাসায়নিক পদার্থ যেমন কার্বন ডাইঅক্সাইড, নাইট্রোজেন ডাইঅক্সাইড, ক্লোরো ক্লোরো কার্বন ইত্যাদি জলবায়ু পরিবর্তন করে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11804,
+              0.40657,
+              0.86961,
+              0.50288
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আবার বিভিন্ন নেশা জাতীয় পদার্থ আবিস্কারের ফলে সামাজিক জীবন ঝুকিপূর্ণ হয়ে উঠেছে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11804,
+              0.51082,
+              0.86961,
+              0.60712
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিজ্ঞানের উন্নতির ফলে এসব অনুষ্ঠানে ব্যবহৃত দ্রব্যের মধ্যে পরিবর্তন এসেছে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11804,
+              0.51082,
+              0.86961,
+              0.60712
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যেমন বাড়ীঘর সজ্জায় কাঠের জিনিসের পরিবর্তে প্লাস্টিক দ্রব্যাদির ব্যপক ব্যবহার লক্ষ করা যায়।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11804,
+              0.51082,
+              0.86961,
+              0.60712
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সামাজিক ক্ষেত্রে জৈবযৌগের প্রভাব:মানুষ সামাজিক জীব হওয়ায় তাদের বিভিন্ন আচার অনুষ্ঠান পালন করতে হয়।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11804,
+              0.51082,
+              0.86961,
+              0.60712
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরিবেশের উপর জৈবযৌগের প্রভাব: আমাদের দৈনন্দিন জীবনে ব্যবহার্য বিভিন খাদ্য দ্রব্য, পোষাক-পরিচ্ছদ, ঔষধ ও নিত্য ব্যবহার্য বিভিন্ন জৈবযৌগ পরিবেশের মধ্যে ছড়িয়ে পড়ার কারণে পরিবেশের যে পরিবর্তন ঘটায় উহাকে পরিবেশের উপর জৈবযৌগের প্রভাব বলে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11804,
+              0.40657,
+              0.86961,
+              0.50288
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পচনশীল জৈব যৌগের সঠিক ব্যবস্থাপনার অভাবে পরিবেশে দূর্গন্ধ ছড়ায় আর বিভিন্ন রাসায়নিক পদার্থ যেমন কার্বন ডাইঅক্সাইড, নাইট্রোজেন ডাইঅক্সাইড, ক্লোরো ক্লোরো কার্বন ইত্যাদি জলবায়ু পরিবর্তন করে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11804,
+              0.40657,
+              0.86961,
+              0.50288
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আবার বিভিন্ন নেশা জাতীয় পদার্থ আবিস্কারের ফলে সামাজিক জীবন ঝুকিপূর্ণ হয়ে উঠেছে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11804,
+              0.51082,
+              0.86961,
+              0.60712
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পরিবেশের উপর জৈবযৌগের প্রভাব: আমাদের দৈনন্দিন জীবনে ব্যবহার্য বিভিন খাদ্য দ্রব্য, পোষাক-পরিচ্ছদ, ঔষধ ও নিত্য ব্যবহার্য বিভিন্ন জৈবযৌগ পরিবেশের মধ্যে ছড়িয়ে পড়ার কারণে পরিবেশের যে পরিবর্তন ঘটায় উহাকে পরিবেশের উপর জৈবযৌগের প্রভাব বলে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11804,
+              0.40657,
+              0.86961,
+              0.50288
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "উৎস নয় শুধু—ধর্ম ও exposure গুরুত্বপূর্ণ।"
+      ],
+      "memory_cue": "উৎস নয় শুধু—ধর্ম ও exposure গুরুত্বপূর্ণ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "3.2",
+      "title": "পলিমার ও প্লাস্টিক",
+      "printed_page": 126,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 136,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12608,
+        0.10009,
+        0.24545,
+        0.12761
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_2",
+      "pdf_page_end": 140,
+      "overview": "পলিমার দীর্ঘ পুনরাবৃত্ত গঠন; সব পলিমারকে plastic বলা হয় না।",
+      "description_blocks": [
+        {
+          "text": "thermoplastic ও thermosetting-এর উত্তাপে আচরণ ভিন্ন। cross-link ও chain গঠন ধর্ম নির্ধারণ করে।",
+          "pdf_page": 136,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শৃঙ্খল, শাখা ও cross-link দেখো।",
+          "pdf_page": 136,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পলিমার কী তা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 136
+        },
+        {
+          "text": "• প্লাস্টিক পদার্থ সম্মন্ধে বর্ণনা করতে পারবেন।",
+          "pdf_page": 136
+        },
+        {
+          "text": "• সংযোগ পলিমারকরণ বিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 136
+        },
+        {
+          "text": "ব্যবহার বর্ণনা করতে পারবেন।",
+          "pdf_page": 136
+        },
+        {
+          "text": "• অ্যালকেন প্রস্তুত প্রণালী বর্ণনা করতে পারবেন।",
+          "pdf_page": 136
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_2_recall01",
+          "question": "thermosetting plastic সহজে পুনরায় গলিয়ে গড়া যায়?",
+          "answer": "সাধারণভাবে না।",
+          "source_pdf_page": 136,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0136.webp",
+      "source_pdf_pages": [
+        136,
+        138
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0136_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0137_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পলিমার ও প্লাস্টিক: পলিমার হচ্ছে বৃহদাকার অণু যা ক্ষুদ্রাকৃতির কোন অণুর বার বার সংযোগের ফলে গঠিত হয়।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11804,
+              0.64294,
+              0.86961,
+              0.89594
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্লাস্টিক ও প্লাস্টিসিটি: প্লাস্টিক (plastic) হলো পলিমারের একটি বিশেষ রূপ।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11804,
+              0.64294,
+              0.86961,
+              0.89594
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে সব পলিমারকে তাপদিলে নমনীয় হয় এবং চাপদিয়ে বিভিন্ন আকৃতি প্রদান করা যায় সেসব পদার্থকে প্লাস্টিক বলে।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11804,
+              0.64294,
+              0.86961,
+              0.89594
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পলিটেট্রাফ্লোরো ইথিন (টেফলন): টেট্রাফ্লোরো ইথিনকে ফেনটন বিকারক (FeSO4 ও H2O2) এর উপস্থিতিতে উত্তপ্ত করলে তা থেকে সংযোজন পলিমারকরণ বিক্রিয়ার মাধ্যমে পলিটেট্রাক্লোরো ইথেন গঠিত হয়।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11765,
+              0.24067,
+              0.88804,
+              0.33712
+            ],
+            "score": 13,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ কোন প্লাস্টিক পদার্থের প্রক্রিয়াজাত করার গুণাবলী যেমন নমনীয়তা ও আকৃতি প্রদান ইত্যাদিকে প্লাস্টিসিটি বলে।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11804,
+              0.64294,
+              0.86961,
+              0.89594
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পিভিসি: পলিভিনাইল ক্লোরাইড, ভিনাইলক্লোরাইডের সংযোগ পলিমারকরণ বিক্রিয়ার মাধ্যমে উৎপন্ন হয়।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11804,
+              0.64294,
+              0.86961,
+              0.89594
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পলিমার ও প্লাস্টিক: পলিমার হচ্ছে বৃহদাকার অণু যা ক্ষুদ্রাকৃতির কোন অণুর বার বার সংযোগের ফলে গঠিত হয়।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11804,
+              0.64294,
+              0.86961,
+              0.89594
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্লাস্টিক ও প্লাস্টিসিটি: প্লাস্টিক (plastic) হলো পলিমারের একটি বিশেষ রূপ।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11804,
+              0.64294,
+              0.86961,
+              0.89594
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে সব পলিমারকে তাপদিলে নমনীয় হয় এবং চাপদিয়ে বিভিন্ন আকৃতি প্রদান করা যায় সেসব পদার্থকে প্লাস্টিক বলে।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11804,
+              0.64294,
+              0.86961,
+              0.89594
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পলিটেট্রাফ্লোরো ইথিন (টেফলন): টেট্রাফ্লোরো ইথিনকে ফেনটন বিকারক (FeSO4 ও H2O2) এর উপস্থিতিতে উত্তপ্ত করলে তা থেকে সংযোজন পলিমারকরণ বিক্রিয়ার মাধ্যমে পলিটেট্রাক্লোরো ইথেন গঠিত হয়।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11765,
+              0.24067,
+              0.88804,
+              0.33712
+            ],
+            "score": 13,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পলিমার ও প্লাস্টিক: পলিমার হচ্ছে বৃহদাকার অণু যা ক্ষুদ্রাকৃতির কোন অণুর বার বার সংযোগের ফলে গঠিত হয়।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11804,
+              0.64294,
+              0.86961,
+              0.89594
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্লাস্টিক ও প্লাস্টিসিটি: প্লাস্টিক (plastic) হলো পলিমারের একটি বিশেষ রূপ।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11804,
+              0.64294,
+              0.86961,
+              0.89594
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে সব পলিমারকে তাপদিলে নমনীয় হয় এবং চাপদিয়ে বিভিন্ন আকৃতি প্রদান করা যায় সেসব পদার্থকে প্লাস্টিক বলে।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11804,
+              0.64294,
+              0.86961,
+              0.89594
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অর্থাৎ কোন প্লাস্টিক পদার্থের প্রক্রিয়াজাত করার গুণাবলী যেমন নমনীয়তা ও আকৃতি প্রদান ইত্যাদিকে প্লাস্টিসিটি বলে।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11804,
+              0.64294,
+              0.86961,
+              0.89594
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শৃঙ্খল, শাখা ও cross-link দেখো।"
+      ],
+      "memory_cue": "শৃঙ্খল, শাখা ও cross-link দেখো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "3.3",
+      "title": "ঘণীভবন পলিমারকরণ বিক্রিয়া",
+      "printed_page": 130,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 140,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12549,
+        0.10009,
+        0.24619,
+        0.12761
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_3",
+      "pdf_page_end": 144,
+      "overview": "ঘনীভবন polymerization-এ কার্যকরী group যুক্ত হয়ে প্রায়ই ক্ষুদ্র অণু বের হয়।",
+      "description_blocks": [
+        {
+          "text": "polyester ও polyamide-এর পরিচিত উদাহরণ আছে। monomer-এর একাধিক reactive site chain গঠনে দরকার।",
+          "pdf_page": 140,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পুনরাবৃত্ত linkage-এর ধরন চিনো।",
+          "pdf_page": 140,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ঘনিভবন পলিমারকরণ বিক্রিয়া ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 140
+        },
+        {
+          "text": "• ব্যাকেলাইট, ম্যালামাইন, নাইলন-66 এর উৎপাদন ও ব্যবহার বর্ণনা করতে পারবেন।",
+          "pdf_page": 140
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_3_recall01",
+          "question": "polyamide-এ কোন linkage থাকে?",
+          "answer": "–CO–NH–।",
+          "source_pdf_page": 140,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0140.webp",
+      "source_pdf_pages": [
+        140,
+        143
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ঘনীভবন (Condensation) পলিমারকরণ বিক্রিয়া যে পলিমারকরণ বিক্রিয়ার ক্ষেত্রে মনোমার পরস্পর যুক্ত হওয়ার সময় একটি ক্ষুদ্র অণু যেমন পানি বা কার্বন ডাইঅক্সাইড ইত্যাদি অপসারিত হয় তাকে ঘনীভবন (condensation) পলিমারকরণ বিক্রিয়া বলে।",
+            "pdf_page": 140,
+            "bbox_normalized": [
+              0.11765,
+              0.36991,
+              0.88804,
+              0.50258
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঘনীভবন পলিমারকরণ বিক্রিয়া(Condensation polymerisation): যে পলিমারকরণ বিক্রিয়ার ক্ষেত্রে মনোমার (ক্ষুদ্র অণু পরস্পর যুক্ত হওয়ার সময় একটি ক্ষদ্র অণু যেমন, পানি বা কার্বন ডাইঅক্সাইড ইত্যাদি অপসারিত হয় এবং ধাপে ধাপে বিক্রিয়া সংঘটিত হয়।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11725,
+              0.17082,
+              0.87,
+              0.37121
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "নইলন-66 (Nylon-66) : নইলন-66 দুটি মনোমার নিয়ে গঠিত, একটি হচ্ছে হেক্সেন ডাইঅয়িকঅ্যাসিড ও অপরটি হচ্ছে 1,6- ডাইঅ্যামিনোহেক্সেন।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11725,
+              0.17082,
+              0.87,
+              0.37121
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ'দুটি মনোমারের প্রত্যেকটিতে 6 টি করে কার্বন পরমাণু রয়েছে এজন্য এদেরকে নাইলন-66 পলিমার নামে ডাকা হয়।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11725,
+              0.17082,
+              0.87,
+              0.37121
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ম্যালামাইন : প্রভাবক TiO2 এর উপস্থিতিতে ইউরিয়া বা কার্বমাইডকে উত্তপ্ত করলে ম্যালামাইন উৎপন্ন হয়।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11725,
+              0.17082,
+              0.87,
+              0.37121
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ম্যালামাইন হলো একটি পলিঅ্যামাইড এর ক্রসলিংকিং থার্মোসেটিং পলিমার।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11725,
+              0.17082,
+              0.87,
+              0.37121
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ঘনীভবন (Condensation) পলিমারকরণ বিক্রিয়া যে পলিমারকরণ বিক্রিয়ার ক্ষেত্রে মনোমার পরস্পর যুক্ত হওয়ার সময় একটি ক্ষুদ্র অণু যেমন পানি বা কার্বন ডাইঅক্সাইড ইত্যাদি অপসারিত হয় তাকে ঘনীভবন (condensation) পলিমারকরণ বিক্রিয়া বলে।",
+            "pdf_page": 140,
+            "bbox_normalized": [
+              0.11765,
+              0.36991,
+              0.88804,
+              0.50258
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঘনীভবন পলিমারকরণ বিক্রিয়া(Condensation polymerisation): যে পলিমারকরণ বিক্রিয়ার ক্ষেত্রে মনোমার (ক্ষুদ্র অণু পরস্পর যুক্ত হওয়ার সময় একটি ক্ষদ্র অণু যেমন, পানি বা কার্বন ডাইঅক্সাইড ইত্যাদি অপসারিত হয় এবং ধাপে ধাপে বিক্রিয়া সংঘটিত হয়।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11725,
+              0.17082,
+              0.87,
+              0.37121
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "নইলন-66 (Nylon-66) : নইলন-66 দুটি মনোমার নিয়ে গঠিত, একটি হচ্ছে হেক্সেন ডাইঅয়িকঅ্যাসিড ও অপরটি হচ্ছে 1,6- ডাইঅ্যামিনোহেক্সেন।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11725,
+              0.17082,
+              0.87,
+              0.37121
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ'দুটি মনোমারের প্রত্যেকটিতে 6 টি করে কার্বন পরমাণু রয়েছে এজন্য এদেরকে নাইলন-66 পলিমার নামে ডাকা হয়।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11725,
+              0.17082,
+              0.87,
+              0.37121
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ঘনীভবন (Condensation) পলিমারকরণ বিক্রিয়া যে পলিমারকরণ বিক্রিয়ার ক্ষেত্রে মনোমার পরস্পর যুক্ত হওয়ার সময় একটি ক্ষুদ্র অণু যেমন পানি বা কার্বন ডাইঅক্সাইড ইত্যাদি অপসারিত হয় তাকে ঘনীভবন (condensation) পলিমারকরণ বিক্রিয়া বলে।",
+            "pdf_page": 140,
+            "bbox_normalized": [
+              0.11765,
+              0.36991,
+              0.88804,
+              0.50258
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নইলন-66 (Nylon-66) : নইলন-66 দুটি মনোমার নিয়ে গঠিত, একটি হচ্ছে হেক্সেন ডাইঅয়িকঅ্যাসিড ও অপরটি হচ্ছে 1,6- ডাইঅ্যামিনোহেক্সেন।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11725,
+              0.17082,
+              0.87,
+              0.37121
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ম্যালামাইন হলো একটি পলিঅ্যামাইড এর ক্রসলিংকিং থার্মোসেটিং পলিমার।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.11725,
+              0.17082,
+              0.87,
+              0.37121
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পুনরাবৃত্ত linkage-এর ধরন চিনো।"
+      ],
+      "memory_cue": "পুনরাবৃত্ত linkage-এর ধরন চিনো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "3.4",
+      "title": "পলিমার অনুতে গ্লাইকোসাইড ও পেপটাইড বন্ধন",
+      "printed_page": 134,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 144,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12569,
+        0.10009,
+        0.24585,
+        0.12761
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_4",
+      "pdf_page_end": 147,
+      "overview": "glycosidic ও peptide bond ভিন্ন জৈব polymer-এর monomer যুক্ত করে।",
+      "description_blocks": [
+        {
+          "text": "শর্করায় glycosidic এবং protein-এ amino acid-এর peptide linkage। hydrolysis-এ পানি ব্যবহার করে bond ভাঙা যায়।",
+          "pdf_page": 144,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শর্করা ও protein-এর linkage আলাদা।",
+          "pdf_page": 144,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• গ্লাইকোসাইড বন্ধন বর্ণনা করতে পারবেন।",
+          "pdf_page": 144
+        },
+        {
+          "text": "• পেপটাইড বন্ধন ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 144
+        },
+        {
+          "text": "• পেপটাইড ও গ্লাইকোসাইড বন্ধনের মধ্যে পার্থক্য করতে পারবেন।",
+          "pdf_page": 144
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_4_recall01",
+          "question": "peptide bond-এর মূল group কী?",
+          "answer": "–CO–NH–।",
+          "source_pdf_page": 144,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0144.webp",
+      "source_pdf_pages": [
+        144,
+        146
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অ্যামাইলোজ (Amylose) : রসায়নিকভাবে অ্যামাইলোজ হচ্ছে গ্লুকোজের একটি সরল শিকল পলিমার, যা গ্লাইকোসাইডিক বন্ধন দ্বারা গঠিত।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.11804,
+              0.34521,
+              0.86961,
+              0.49942
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অ্যামাইলোপেকটিন : ইহা হলো D গ্লুকোজের শাখাযুক্ত পলিমার।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.11804,
+              0.34521,
+              0.86961,
+              0.49942
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সেলুলোজ (Cellulose) : সেলুলোজ হচ্ছে β-D গ্লুকোজের কনডেনসেশন পলিমার।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.11804,
+              0.50285,
+              0.8696,
+              0.61182
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পলিস্যাকারাইড: পলিস্যাকারাইড গ্লাইকোসাইডিক বন্ধন দ্বারা গঠিত ঘনীভবন পলিমার।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.11804,
+              0.34521,
+              0.86961,
+              0.49942
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এটি β-D গ্লুকোজ থেকে β- গ্লাইকোসাইডিক বন্ধনের মাধ্যমে গঠিত গ্লুকোজের সরল পলিমার।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.11804,
+              0.50285,
+              0.8696,
+              0.61182
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "C-1 এর সাথে অপর শিকলের C-6 এর α(1-6) গ্লাইকোসাইডিক বন্ধন গঠিত হতে শাখা সৃষ্টি।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.11804,
+              0.50285,
+              0.8696,
+              0.61182
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অ্যামাইলোজ (Amylose) : রসায়নিকভাবে অ্যামাইলোজ হচ্ছে গ্লুকোজের একটি সরল শিকল পলিমার, যা গ্লাইকোসাইডিক বন্ধন দ্বারা গঠিত।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.11804,
+              0.34521,
+              0.86961,
+              0.49942
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অ্যামাইলোপেকটিন : ইহা হলো D গ্লুকোজের শাখাযুক্ত পলিমার।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.11804,
+              0.34521,
+              0.86961,
+              0.49942
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সেলুলোজ (Cellulose) : সেলুলোজ হচ্ছে β-D গ্লুকোজের কনডেনসেশন পলিমার।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.11804,
+              0.50285,
+              0.8696,
+              0.61182
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পলিস্যাকারাইড: পলিস্যাকারাইড গ্লাইকোসাইডিক বন্ধন দ্বারা গঠিত ঘনীভবন পলিমার।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.11804,
+              0.34521,
+              0.86961,
+              0.49942
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অ্যামাইলোজ (Amylose) : রসায়নিকভাবে অ্যামাইলোজ হচ্ছে গ্লুকোজের একটি সরল শিকল পলিমার, যা গ্লাইকোসাইডিক বন্ধন দ্বারা গঠিত।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.11804,
+              0.34521,
+              0.86961,
+              0.49942
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অ্যামাইলোপেকটিন : ইহা হলো D গ্লুকোজের শাখাযুক্ত পলিমার।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.11804,
+              0.34521,
+              0.86961,
+              0.49942
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সেলুলোজ (Cellulose) : সেলুলোজ হচ্ছে β-D গ্লুকোজের কনডেনসেশন পলিমার।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.11804,
+              0.50285,
+              0.8696,
+              0.61182
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শর্করা ও protein-এর linkage আলাদা।"
+      ],
+      "memory_cue": "শর্করা ও protein-এর linkage আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "3.5",
+      "title": "জৈবযৌগের বিশুদ্ধতা ও শনাক্তকরণে গলনাংক ও স্ফুটনাংকের ভূমিকা",
+      "printed_page": 137,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 147,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12569,
+        0.10009,
+        0.24603,
+        0.12761
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_5",
+      "pdf_page_end": 150,
+      "overview": "গলনাঙ্ক ও স্ফুটনাঙ্ক পরিচয় ও বিশুদ্ধতার সহায়ক তথ্য।",
+      "description_blocks": [
+        {
+          "text": "অমিশ্রণে melting range বদলাতে বা প্রশস্ত হতে পারে। একটি physical constant একাই সব পদার্থে চূড়ান্ত শনাক্তকরণ নয়; pressure-ও boiling point বদলায়।",
+          "pdf_page": 147,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শর্তসহ physical data।",
+          "pdf_page": 147,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• স্ফুটনাংক ও গলনাংকের এর সংগা বর্ণনা করতে পারবেন।",
+          "pdf_page": 147
+        },
+        {
+          "text": "• স্পুটনাংক ও গলনাংক নির্ণয় করতে পারবেন।",
+          "pdf_page": 147
+        },
+        {
+          "text": "• জৈব যৌগের বিশুদ্ধতা নির্ধারণে গলনাংক ও স্ফুটনাংক এর গুরুত্ব ব্যাখ্যা করতে পরবেন।",
+          "pdf_page": 147
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_5_recall01",
+          "question": "boiling point-এর সঙ্গে কোন বাহ্যিক রাশি অবশ্যই বিবেচ্য?",
+          "answer": "চাপ।",
+          "source_pdf_page": 147,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0147.webp",
+      "source_pdf_pages": [
+        147,
+        148,
+        149
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            148,
+            149
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তবে অধিকাংশ ক্ষেত্রেই কঠিন জৈব যৌগের জন্য নির্দিষ্ট গলনাংক এবং তরল জৈব যৌগের ক্ষেত্রে নির্দিষ্ট স্ফুটনাংকই বিশুদ্ধতার মানদন্ড হিসাবে ব্যবহৃত হয়।এখন আমাদের জানতে হবে স্ফুটনাংক ও গলনাংক কাকে বলে?",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.67194,
+              0.88804,
+              0.73515
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গলনাংক : যে নির্দিষ্ট তাপমাত্রায় কোন কঠিন পদার্থ উহার তরল দশার সাথে সাম্যাবস্থায় থাকে তাকে উহার গলনাংক বলে।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.74597,
+              0.88804,
+              0.89848
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপরের আলোচনা হতে এটি নিশ্চিত হওয়া গেল যে জৈব যৌগের বিশুদ্ধতা নির্ণয়ে ও শনাক্তকরণে গলনাংক ও স্ফুটনাংকের যথেষ্ট গুরুত্বপূর্ণ ভূমিকা রয়েছে।",
+            "pdf_page": 148,
+            "bbox_normalized": [
+              0.11765,
+              0.4877,
+              0.88804,
+              0.89742
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে সকল বৈশিষ্ট্যপূর্ণ ভৌত ধর্মের পরীক্ষা দ্বারা কোন জৈব যৌগের বিশুদ্ধতা যাচাই করা হয় তাদেরকে যৌগটির বিশুদ্ধতার মানদন্ড বলা হয়।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11804,
+              0.78224,
+              0.84137,
+              0.82333
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে নির্দিষ্ট তাপমাত্রায় কোন কঠিন পদার্থ উহার তরল দশার সাথে সাম্যাবস্থায় থাকে তাকে উহার গলনাংক বলে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11804,
+              0.82839,
+              0.84823,
+              0.84882
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে নির্দিষ্ট তাপমাত্রায় কোন তরলের বাষ্পচাপ উহার উপরিস্থিত বায়ুমন্ডলের চাপের সমান হয় সেই তাপমাত্রাকে ঐ তরলের স্ফুটনাংক বলে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11804,
+              0.85133,
+              0.86274,
+              0.89242
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তবে অধিকাংশ ক্ষেত্রেই কঠিন জৈব যৌগের জন্য নির্দিষ্ট গলনাংক এবং তরল জৈব যৌগের ক্ষেত্রে নির্দিষ্ট স্ফুটনাংকই বিশুদ্ধতার মানদন্ড হিসাবে ব্যবহৃত হয়।এখন আমাদের জানতে হবে স্ফুটনাংক ও গলনাংক কাকে বলে?",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.67194,
+              0.88804,
+              0.73515
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গলনাংক : যে নির্দিষ্ট তাপমাত্রায় কোন কঠিন পদার্থ উহার তরল দশার সাথে সাম্যাবস্থায় থাকে তাকে উহার গলনাংক বলে।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.74597,
+              0.88804,
+              0.89848
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপরের আলোচনা হতে এটি নিশ্চিত হওয়া গেল যে জৈব যৌগের বিশুদ্ধতা নির্ণয়ে ও শনাক্তকরণে গলনাংক ও স্ফুটনাংকের যথেষ্ট গুরুত্বপূর্ণ ভূমিকা রয়েছে।",
+            "pdf_page": 148,
+            "bbox_normalized": [
+              0.11765,
+              0.4877,
+              0.88804,
+              0.89742
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে সকল বৈশিষ্ট্যপূর্ণ ভৌত ধর্মের পরীক্ষা দ্বারা কোন জৈব যৌগের বিশুদ্ধতা যাচাই করা হয় তাদেরকে যৌগটির বিশুদ্ধতার মানদন্ড বলা হয়।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11804,
+              0.78224,
+              0.84137,
+              0.82333
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তবে অধিকাংশ ক্ষেত্রেই কঠিন জৈব যৌগের জন্য নির্দিষ্ট গলনাংক এবং তরল জৈব যৌগের ক্ষেত্রে নির্দিষ্ট স্ফুটনাংকই বিশুদ্ধতার মানদন্ড হিসাবে ব্যবহৃত হয়।এখন আমাদের জানতে হবে স্ফুটনাংক ও গলনাংক কাকে বলে?",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.67194,
+              0.88804,
+              0.73515
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গলনাংক : যে নির্দিষ্ট তাপমাত্রায় কোন কঠিন পদার্থ উহার তরল দশার সাথে সাম্যাবস্থায় থাকে তাকে উহার গলনাংক বলে।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.74597,
+              0.88804,
+              0.89848
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে নির্দিষ্ট তাপমাত্রায় কোন কঠিন পদার্থ উহার তরল দশার সাথে সাম্যাবস্থায় থাকে তাকে উহার গলনাংক বলে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11804,
+              0.82839,
+              0.84823,
+              0.84882
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে নির্দিষ্ট তাপমাত্রায় কোন তরলের বাষ্পচাপ উহার উপরিস্থিত বায়ুমন্ডলের চাপের সমান হয় সেই তাপমাত্রাকে ঐ তরলের স্ফুটনাংক বলে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11804,
+              0.85133,
+              0.86274,
+              0.89242
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শর্তসহ physical data।"
+      ],
+      "memory_cue": "শর্তসহ physical data।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

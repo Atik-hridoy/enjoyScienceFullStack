@@ -1,0 +1,1276 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_1_bn_ch02",
+  "number": "2",
+  "title": "গতিবিদ্যা",
+  "pdf_page_start": 34,
+  "pdf_page_end": 83,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Kinematics",
+  "summary_bn": "প্রসঙ্গ কাঠামো, সরণ-বেগ-ত্বরণ, লেখচিত্র, সমত্বরণে গতির সমীকরণ, পড়ন্ত বস্তু, প্রাস ও বৃত্তীয় গতির সব সূত্র ও একক এক নজরে।",
+  "summary_en": "Covers reference frames, displacement, velocity, acceleration, motion graphs, kinematic equations, free fall, projectile motion, and uniform circular motion.",
+  "laws": [
+    {
+      "id": "ch02_law_01",
+      "name_en": "Equations of Uniformly Accelerated Motion",
+      "name_bn": "সমত্বরণে গতির সমীকরণসমূহ",
+      "statement_en": "For constant acceleration a in 1D motion: v = u + at, s = ut + ½at², v² = u² + 2as, s = ((u+v)/2)t.",
+      "statement_bn": "সুষম ত্বরণ a-তে সরলরৈখিক গতিতে: v = u + at, s = ut + ½at², v² = u² + 2as।",
+      "formula": "v = u + at; s = ut + ½at²; v² = u² + 2as"
+    },
+    {
+      "id": "ch02_law_02",
+      "name_en": "Projectile Motion Equations",
+      "name_bn": "প্রাসের গতির সমীকরণ",
+      "statement_en": "Horizontal velocity v₀cosθ₀ stays constant while vertical motion experiences constant downward g.",
+      "statement_bn": "প্রাসের অনুভূমিক বেগ v₀cosθ₀ ধ্রুব থাকে এবং উল্লম্ব দিকে অভিকর্ষজ ত্বরণ g ক্রিয়া করে।",
+      "formula": "T = 2v₀sinθ₀/g; H = v₀²sin²θ₀/(2g); R = v₀²sin(2θ₀)/g"
+    }
+  ],
+  "key_formulas": [
+    "v = ds/dt; a = dv/dt",
+    "v = u + at; s = ut + ½at²; v² = u² + 2as",
+    "R = v₀²sin(2θ₀)/g; Hmax = v₀²sin²θ₀/(2g)",
+    "ω = 2π/T = 2πf; v = ωr; ac = v²/r = ω²r"
+  ],
+  "book_id": "hsc_bou_physics_paper_1_bn",
+  "lessons": [
+    {
+      "number": "2.1",
+      "title": "প্রসঙ্গ কাঠামো, স্থিতি ও গতি",
+      "title_en": "Reference Frame, Rest and Motion",
+      "printed_page": 1,
+      "toc_pdf_page": 34,
+      "pdf_page_start": 34,
+      "pdf_page_end": 83,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_2_1",
+      "overview": "কোনো বস্তু স্থির নাকি গতিশীল, তা নির্ভর করে পর্যবেক্ষকের প্রসঙ্গ কাঠামোর ওপর। মহাবিশ্বে কোনো বস্তুই পরম স্থির বা পরম গতিশীল নয়—সব স্থিতি ও গতিই আপেক্ষিক।",
+      "overview_en": "Whether an object is at rest or in motion depends on the observer's frame of reference. Absolute rest or absolute motion does not exist—all rest and motion are relative.",
+      "description_blocks": [
+        {
+          "text": "যে দৃঢ় বস্তু বা স্থানাঙ্ক ব্যবস্থার সাপেক্ষে কোনো বস্তুর অবস্থান, স্থিতি বা গতি নির্ণয় করা হয় তাকে প্রসঙ্গ কাঠামো (Reference Frame) বলে। যেমন: চলন্ত ট্রেনের ভেতরে বসে থাকা দুই যাত্রী পরস্পরের সাপেক্ষে স্থির, কিন্তু স্টেশনে দাঁড়িয়ে থাকা ব্যক্তির সাপেক্ষে তারা গতিশীল।"
+        },
+        {
+          "text": "সময়ের পরিবর্তনের সাথে পরিপার্শ্বের সাপেক্ষে বস্তুর অবস্থানের পরিবর্তন না হলে তাকে স্থিতি এবং পরিবর্তন হলে তাকে গতি বলে।"
+        }
+      ],
+      "definitions": [
+        {
+          "term_bn": "প্রসঙ্গ কাঠামো, স্থিতি ও গতি",
+          "term_en": "Reference Frame, Rest and Motion",
+          "definition_bn": "কোনো বস্তু স্থির নাকি গতিশীল, তা নির্ভর করে পর্যবেক্ষকের প্রসঙ্গ কাঠামোর ওপর। মহাবিশ্বে কোনো বস্তুই পরম স্থির বা পরম গতিশীল নয়—সব স্থিতি ও গতিই আপেক্ষিক।",
+          "definition_en": "Whether an object is at rest or in motion depends on the observer's frame of reference. Absolute rest or absolute motion does not exist—all rest and motion are relative."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "ত্রিমাত্রিক অবস্থান ভেক্টর",
+          "label_en": "3D Position Vector in a Frame",
+          "value": "\\vec{r}(t) = x(t)\\hat{i} + y(t)\\hat{j} + z(t)\\hat{k}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\vec{r}(t)",
+              "meaning": {
+                "bn": "সময় t-তে প্রসঙ্গ কাঠামোর মূলবিন্দু থেকে বস্তুর অবস্থান ভেক্টর",
+                "en": "Position vector from origin at time t"
+              }
+            },
+            {
+              "symbol": "x(t), y(t), z(t)",
+              "meaning": {
+                "bn": "X, Y ও Z অক্ষ বরাবর স্থানাঙ্ক",
+                "en": "Coordinates along X, Y, Z axes"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রাখো: পরম স্থিতি বা পরম গতি বলতে কিছু নেই; সব গতিই পর্যবেক্ষকের প্রসঙ্গ কাঠামোর সাপেক্ষে আপেক্ষিক।"
+      ],
+      "memory_cue": "মনে রাখো: পরম স্থিতি বা পরম গতি বলতে কিছু নেই; সব গতিই পর্যবেক্ষকের প্রসঙ্গ কাঠামোর সাপেক্ষে আপেক্ষিক।",
+      "formulas": [
+        {
+          "name": {
+            "bn": "ত্রিমাত্রিক অবস্থান ভেক্টর",
+            "en": "3D Position Vector in a Frame"
+          },
+          "expression": "\\vec{r}(t) = x(t)\\hat{i} + y(t)\\hat{j} + z(t)\\hat{k}",
+          "breakdown": [
+            {
+              "symbol": "\\vec{r}(t)",
+              "meaning": {
+                "bn": "সময় t-তে প্রসঙ্গ কাঠামোর মূলবিন্দু থেকে বস্তুর অবস্থান ভেক্টর",
+                "en": "Position vector from origin at time t"
+              }
+            },
+            {
+              "symbol": "x(t), y(t), z(t)",
+              "meaning": {
+                "bn": "X, Y ও Z অক্ষ বরাবর স্থানাঙ্ক",
+                "en": "Coordinates along X, Y, Z axes"
+              }
+            }
+          ],
+          "conditions": [
+            "কার্তেসীয় প্রসঙ্গ কাঠামোতে বস্তুর অবস্থান নির্ণয়ের ক্ষেত্রে"
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_2_1_recall01",
+          "question": "পরম স্থিতি বা পরম গতি কি সম্ভব?",
+          "answer": "না, মহাবিশ্বের সবকিছুই কোনো না কোনোভাবে গতিশীল হওয়ায় পরম স্থিতি বা পরম গতি সম্ভব নয়; সবই আপেক্ষিক।"
+        },
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_2_1_recall02",
+          "question": "প্রসঙ্গ কাঠামো কী?",
+          "answer": "যে নির্দিষ্ট বিন্দু বা স্থানাঙ্ক ব্যবস্থার সাপেক্ষে কোনো বস্তুর অবস্থান ও গতি পরিমাপ করা হয়, তাকে প্রসঙ্গ কাঠামো বলে।"
+        }
+      ],
+      "description_blocks_en": [
+        {
+          "text": "A rigid body or coordinate system relative to which an object's position, rest, or motion is measured is called a Reference Frame. Two passengers sitting inside a moving train are at rest relative to each other, yet in motion relative to a person standing at the station."
+        },
+        {
+          "text": "If an object does not change its position with respect to its surroundings over time, it is at rest; if it changes position, it is in motion."
+        }
+      ],
+      "memory_cue_en": "Remember: There is no absolute rest or absolute motion; all motion is relative to the observer's reference frame.",
+      "recall_questions_en": [
+        {
+          "question": "Are rest and motion absolute or relative?",
+          "answer": "All rest and motion are relative to the chosen reference frame."
+        }
+      ]
+    },
+    {
+      "number": "2.2",
+      "title": "দূরত্ব ও সরণ",
+      "title_en": "Distance and Displacement",
+      "printed_page": 4,
+      "toc_pdf_page": 34,
+      "pdf_page_start": 34,
+      "pdf_page_end": 83,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_2_2",
+      "overview": "দূরত্ব হলো অতিক্রান্ত মোট পথের দৈর্ঘ্য (স্কেলার), আর সরণ হলো আদি ও শেষ অবস্থানের মধ্যবর্তী ন্যূনতম সরলরৈখিক দূরত্ব (ভেক্টর)।",
+      "overview_en": "Distance is the total path length traveled (scalar), whereas displacement is the straight-line change in position from start to finish in a specific direction (vector).",
+      "description_blocks": [
+        {
+          "text": "কোনো বস্তু যে পথেই চলুক না কেন, সেই পথের মোট দৈর্ঘ্যকে দূরত্ব বলে। দূরত্ব কখনো শূন্য বা ঋণাত্মক হতে পারে না (যদি বস্তু চলে)।"
+        },
+        {
+          "text": "অন্যদিকে, নির্দিষ্ট দিকে আদি অবস্থান থেকে শেষ অবস্থানের সোজাসুজি পরিবর্তনই সরণ। বৃত্তাকার পথে এক পাক ঘুরে একই জায়গায় ফিরে এলে দূরত্ব 2πr হলেও সরণ শূন্য হয়।"
+        }
+      ],
+      "definitions": [
+        {
+          "term_bn": "দূরত্ব ও সরণ",
+          "term_en": "Distance and Displacement",
+          "definition_bn": "দূরত্ব হলো অতিক্রান্ত মোট পথের দৈর্ঘ্য (স্কেলার), আর সরণ হলো আদি ও শেষ অবস্থানের মধ্যবর্তী ন্যূনতম সরলরৈখিক দূরত্ব (ভেক্টর)।",
+          "definition_en": "Distance is the total path length traveled (scalar), whereas displacement is the straight-line change in position from start to finish in a specific direction (vector)."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "সরণ ভেক্টর",
+          "label_en": "Displacement Vector",
+          "value": "\\Delta\\vec{r} = \\vec{r}_2 - \\vec{r}_1",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\Delta\\vec{r}",
+              "meaning": {
+                "bn": "সরণ ভেক্টর",
+                "en": "Displacement vector"
+              }
+            },
+            {
+              "symbol": "\\vec{r}_1, \\vec{r}_2",
+              "meaning": {
+                "bn": "আদি ও শেষ অবস্থান ভেক্টর",
+                "en": "Initial and final position vectors"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রাখো: দূরত্ব ≥ |সরণ|। কেবল সোজা একমুখী সরলরৈখিক পথে চললেই দূরত্ব ও সরণের মান সমান হয়।"
+      ],
+      "memory_cue": "মনে রাখো: দূরত্ব ≥ |সরণ|। কেবল সোজা একমুখী সরলরৈখিক পথে চললেই দূরত্ব ও সরণের মান সমান হয়।",
+      "formulas": [
+        {
+          "name": {
+            "bn": "সরণ ভেক্টর",
+            "en": "Displacement Vector"
+          },
+          "expression": "\\Delta\\vec{r} = \\vec{r}_2 - \\vec{r}_1",
+          "breakdown": [
+            {
+              "symbol": "\\Delta\\vec{r}",
+              "meaning": {
+                "bn": "সরণ ভেক্টর",
+                "en": "Displacement vector"
+              }
+            },
+            {
+              "symbol": "\\vec{r}_1, \\vec{r}_2",
+              "meaning": {
+                "bn": "আদি ও শেষ অবস্থান ভেক্টর",
+                "en": "Initial and final position vectors"
+              }
+            }
+          ],
+          "conditions": [
+            "আদি ও শেষ অবস্থান জানা থাকলে"
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_2_2_recall01",
+          "question": "কোন ক্ষেত্রে দূরত্ব ও সরণের মান সমান হয়?",
+          "answer": "বস্তু দিক পরিবর্তন না করে সোজা সরলরৈখিক পথে একদিকে চললে।"
+        }
+      ],
+      "description_blocks_en": [
+        {
+          "text": "Distance depends on the entire path taken and is always positive or zero. Displacement depends only on the initial and final positions: Δr = r₂ - r₁."
+        },
+        {
+          "text": "For a complete round trip back to the starting point, distance is non-zero while net displacement is zero."
+        }
+      ],
+      "memory_cue_en": "Remember: Distance ≥ |Displacement| always; equality holds only for straight-line motion in one direction.",
+      "recall_questions_en": [
+        {
+          "question": "When is displacement zero even when distance is non-zero?",
+          "answer": "When an object returns to its exact starting position (closed path)."
+        }
+      ]
+    },
+    {
+      "number": "2.3",
+      "title": "দ্রুতি ও বেগ (গড় ও তাৎক্ষণিক)",
+      "title_en": "Speed and Velocity (Average & Instantaneous)",
+      "printed_page": 7,
+      "toc_pdf_page": 34,
+      "pdf_page_start": 34,
+      "pdf_page_end": 83,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_2_3",
+      "overview": "সময়ের সাথে দূরত্ব পরিবর্তনের হারকে দ্রুতি (স্কেলার) এবং নির্দিষ্ট দিকে সরণের হারকে বেগ (ভেক্টর) বলে।",
+      "overview_en": "Speed is the rate of change of distance (scalar), while velocity is the rate of change of displacement (vector). Instantaneous velocity is the derivative ds/dt.",
+      "description_blocks": [
+        {
+          "text": "মোট অতিক্রান্ত দূরত্বকে মোট সময় দিয়ে ভাগ করলে গড় দ্রুতি পাওয়া যায়, আর মোট সরণকে মোট সময় দিয়ে ভাগ করলে গড় বেগ পাওয়া যায়।"
+        },
+        {
+          "text": "সময়ের ব্যবধান শূন্যের কাছাকাছি (Δt → 0) হলে সরণের হারকে তাৎক্ষণিক বেগ বলে, যা অবস্থান-সময় গ্রাফের স্পর্শকের ঢাল (slope) নির্দেশ করে।"
+        }
+      ],
+      "definitions": [
+        {
+          "term_bn": "দ্রুতি ও বেগ (গড় ও তাৎক্ষণিক)",
+          "term_en": "Speed and Velocity (Average & Instantaneous)",
+          "definition_bn": "সময়ের সাথে দূরত্ব পরিবর্তনের হারকে দ্রুতি (স্কেলার) এবং নির্দিষ্ট দিকে সরণের হারকে বেগ (ভেক্টর) বলে।",
+          "definition_en": "Speed is the rate of change of distance (scalar), while velocity is the rate of change of displacement (vector). Instantaneous velocity is the derivative ds/dt."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "গড় বেগ ও তাৎক্ষণিক বেগ",
+          "label_en": "Average & Instantaneous Velocity",
+          "value": "\\vec{v}_{\\text{avg}} = \\frac{\\Delta\\vec{r}}{\\Delta t}, \\quad \\vec{v} = \\lim_{\\Delta t \\to 0}\\frac{\\Delta\\vec{r}}{\\Delta t} = \\frac{d\\vec{r}}{dt}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\vec{v}_{\\text{avg}}",
+              "meaning": {
+                "bn": "গড় বেগ",
+                "en": "Average velocity"
+              }
+            },
+            {
+              "symbol": "\\vec{v}",
+              "meaning": {
+                "bn": "তাৎক্ষণিক বেগ",
+                "en": "Instantaneous velocity"
+              }
+            },
+            {
+              "symbol": "\\Delta\\vec{r}, \\Delta t",
+              "meaning": {
+                "bn": "সরণ ও সময়ের ব্যবধান",
+                "en": "Displacement and time interval"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রাখো: সমদ্রুতিতে চললেও দিক বদলালে (যেমন বৃত্তাকার পথে) বেগ পরিবর্তিত হয়, ফলে ত্বরণ সৃষ্টি হয়।"
+      ],
+      "memory_cue": "মনে রাখো: সমদ্রুতিতে চললেও দিক বদলালে (যেমন বৃত্তাকার পথে) বেগ পরিবর্তিত হয়, ফলে ত্বরণ সৃষ্টি হয়।",
+      "formulas": [
+        {
+          "name": {
+            "bn": "গড় বেগ ও তাৎক্ষণিক বেগ",
+            "en": "Average & Instantaneous Velocity"
+          },
+          "expression": "\\vec{v}_{\\text{avg}} = \\frac{\\Delta\\vec{r}}{\\Delta t}, \\quad \\vec{v} = \\lim_{\\Delta t \\to 0}\\frac{\\Delta\\vec{r}}{\\Delta t} = \\frac{d\\vec{r}}{dt}",
+          "breakdown": [
+            {
+              "symbol": "\\vec{v}_{\\text{avg}}",
+              "meaning": {
+                "bn": "গড় বেগ",
+                "en": "Average velocity"
+              }
+            },
+            {
+              "symbol": "\\vec{v}",
+              "meaning": {
+                "bn": "তাৎক্ষণিক বেগ",
+                "en": "Instantaneous velocity"
+              }
+            },
+            {
+              "symbol": "\\Delta\\vec{r}, \\Delta t",
+              "meaning": {
+                "bn": "সরণ ও সময়ের ব্যবধান",
+                "en": "Displacement and time interval"
+              }
+            }
+          ],
+          "conditions": [
+            "সময়ের ফাংশন হিসেবে অবস্থান ভেক্টর দেওয়া থাকলে তাৎক্ষণিক বেগ বের করতে অন্তরীকরণ ব্যবহার হয়"
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_2_3_recall01",
+          "question": "গাড়ির স্পিডোমিটার কী পরিমাপ করে—গড় দ্রুতি নাকি তাৎক্ষণিক দ্রুতি?",
+          "answer": "তাৎক্ষণিক দ্রুতি (Instantaneous speed)।"
+        }
+      ],
+      "description_blocks_en": [
+        {
+          "text": "Average speed = total distance / total time; average velocity = net displacement / total time. Instantaneous velocity v = lim(Δt→0) Δr/Δt = dr/dt."
+        },
+        {
+          "text": "Uniform velocity requires both constant speed and constant direction."
+        }
+      ],
+      "memory_cue_en": "Remember: Changing direction at constant speed (like circular motion) still changes velocity.",
+      "recall_questions_en": [
+        {
+          "question": "Can a body have constant speed yet changing velocity?",
+          "answer": "Yes, whenever its direction changes (e.g., uniform circular motion)."
+        }
+      ]
+    },
+    {
+      "number": "2.4",
+      "title": "ত্বরণ ও মন্দন",
+      "title_en": "Acceleration and Retardation",
+      "printed_page": 11,
+      "toc_pdf_page": 34,
+      "pdf_page_start": 34,
+      "pdf_page_end": 83,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_2_4",
+      "overview": "সময়ের সাথে বেগ পরিবর্তনের হারকে ত্বরণ বলে। বেগের মান বাড়লে ধনাত্মক ত্বরণ এবং কমলে মন্দন (ঋণাত্মক ত্বরণ) হয়।",
+      "overview_en": "Acceleration is the time rate of change of velocity (a = dv/dt). Negative acceleration that opposes velocity is called retardation or deceleration.",
+      "description_blocks": [
+        {
+          "text": "বেগ একটি ভেক্টর রাশি হওয়ায় বেগের মান, দিক অথবা উভয়ের পরিবর্তন হলেই ত্বরণ সৃষ্টি হয়। ত্বরণের একক m/s² এবং মাত্রা [LT⁻²]।"
+        },
+        {
+          "text": "অসম বেগে চলমান বস্তুর কোনো মুহূর্তের তাৎক্ষণিক ত্বরণ হলো সময়ের সাপেক্ষে বেগের প্রথম অন্তরক (dv/dt) বা অবস্থানের দ্বিতীয় অন্তরক (d²r/dt²)।"
+        }
+      ],
+      "definitions": [
+        {
+          "term_bn": "ত্বরণ ও মন্দন",
+          "term_en": "Acceleration and Retardation",
+          "definition_bn": "সময়ের সাথে বেগ পরিবর্তনের হারকে ত্বরণ বলে। বেগের মান বাড়লে ধনাত্মক ত্বরণ এবং কমলে মন্দন (ঋণাত্মক ত্বরণ) হয়।",
+          "definition_en": "Acceleration is the time rate of change of velocity (a = dv/dt). Negative acceleration that opposes velocity is called retardation or deceleration."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "গড় ও তাৎক্ষণিক ত্বরণ",
+          "label_en": "Average & Instantaneous Acceleration",
+          "value": "\\vec{a} = \\frac{\\vec{v} - \\vec{u}}{t} = \\frac{d\\vec{v}}{dt} = \\frac{d^2\\vec{r}}{dt^2}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\vec{a}",
+              "meaning": {
+                "bn": "ত্বরণ",
+                "en": "Acceleration"
+              }
+            },
+            {
+              "symbol": "\\vec{u}, \\vec{v}",
+              "meaning": {
+                "bn": "আদি বেগ ও শেষ বেগ",
+                "en": "Initial and final velocity"
+              }
+            },
+            {
+              "symbol": "t",
+              "meaning": {
+                "bn": "সময়",
+                "en": "Time"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রাখো: বেগ শূন্য হলেও ত্বরণ অশূন্য হতে পারে—যেমন, খাড়া উপরের দিকে ছোড়া বস্তু সর্বোচ্চ উচ্চতায় পৌঁছানোর মুহূর্তে বেগ v = 0 কিন্তু ত্বরণ g = 9.8 m/s² নিচের দিকে!"
+      ],
+      "memory_cue": "মনে রাখো: বেগ শূন্য হলেও ত্বরণ অশূন্য হতে পারে—যেমন, খাড়া উপরের দিকে ছোড়া বস্তু সর্বোচ্চ উচ্চতায় পৌঁছানোর মুহূর্তে বেগ v = 0 কিন্তু ত্বরণ g = 9.8 m/s² নিচের দিকে!",
+      "formulas": [
+        {
+          "name": {
+            "bn": "গড় ও তাৎক্ষণিক ত্বরণ",
+            "en": "Average & Instantaneous Acceleration"
+          },
+          "expression": "\\vec{a} = \\frac{\\vec{v} - \\vec{u}}{t} = \\frac{d\\vec{v}}{dt} = \\frac{d^2\\vec{r}}{dt^2}",
+          "breakdown": [
+            {
+              "symbol": "\\vec{a}",
+              "meaning": {
+                "bn": "ত্বরণ",
+                "en": "Acceleration"
+              }
+            },
+            {
+              "symbol": "\\vec{u}, \\vec{v}",
+              "meaning": {
+                "bn": "আদি বেগ ও শেষ বেগ",
+                "en": "Initial and final velocity"
+              }
+            },
+            {
+              "symbol": "t",
+              "meaning": {
+                "bn": "সময়",
+                "en": "Time"
+              }
+            }
+          ],
+          "conditions": [
+            "a = (v-u)/t সূত্রটি কেবল সুষম ত্বরণের ক্ষেত্রে প্রযোজ্য"
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_2_4_recall01",
+          "question": "বেগ শূন্য হওয়া সত্ত্বেও ত্বরণ থাকতে পারে কি?",
+          "answer": "হ্যাঁ, যেমন খাড়া উপরের দিকে নিক্ষিপ্ত বস্তু সর্বোচ্চ বিন্দুতে স্থির মুহূর্তেও অভিকর্ষজ ত্বরণ g নিচের দিকে ক্রিয়াশীল থাকে।"
+        }
+      ],
+      "description_blocks_en": [
+        {
+          "text": "Average acceleration a_avg = (v - u) / t, and instantaneous acceleration a = dv/dt = d²r/dt². Its SI unit is m/s²."
+        },
+        {
+          "text": "Acceleration occurs whenever speed changes, direction changes, or both change."
+        }
+      ],
+      "memory_cue_en": "Remember: Acceleration is a vector in the direction of Δv = v - u, not necessarily the direction of motion.",
+      "recall_questions_en": [
+        {
+          "question": "What is the SI unit and dimension of acceleration?",
+          "answer": "SI unit: m/s²; Dimension: [L T⁻²]."
+        }
+      ]
+    },
+    {
+      "number": "2.5",
+      "title": "সুষম ত্বরণে গতির সমীকরণসমূহ",
+      "title_en": "Equations of Uniformly Accelerated Motion",
+      "printed_page": 15,
+      "toc_pdf_page": 34,
+      "pdf_page_start": 34,
+      "pdf_page_end": 83,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_2_5",
+      "overview": "কোনো বস্তু সুষম ত্বরণে সরলরেখায় চললে u, v, a, t এবং s-এর মধ্যে ৪টি মৌলিক গতির সমীকরণ দিয়ে সব অঙ্ক সমাধান করা যায়।",
+      "overview_en": "For 1D motion with constant acceleration a, four kinematic equations link u, v, a, s, and t.",
+      "description_blocks": [
+        {
+          "text": "যদি কোনো বস্তু u আদি বেগে যাত্রা শুরু করে a সুষম ত্বরণে t সময়ে s দূরত্ব অতিক্রম করে v শেষ বেগ অর্জন করে, তবে এদের সম্পর্কগুলো চারটি সমীকরণে প্রকাশ করা হয়।"
+        },
+        {
+          "text": "এছাড়া তম সেকেন্ডে (n-th second) অতিক্রান্ত দূরত্ব বের করার জন্য আলাদা সূত্র রয়েছে।"
+        }
+      ],
+      "definitions": [
+        {
+          "term_bn": "সুষম ত্বরণে গতির সমীকরণসমূহ",
+          "term_en": "Equations of Uniformly Accelerated Motion",
+          "definition_bn": "কোনো বস্তু সুষম ত্বরণে সরলরেখায় চললে u, v, a, t এবং s-এর মধ্যে ৪টি মৌলিক গতির সমীকরণ দিয়ে সব অঙ্ক সমাধান করা যায়।",
+          "definition_en": "For 1D motion with constant acceleration a, four kinematic equations link u, v, a, s, and t."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "গতির ৪টি মূল সমীকরণ",
+          "label_en": "4 Kinematic Equations",
+          "value": "v = u + at, \\quad s = ut + \\frac{1}{2}at^2, \\quad v^2 = u^2 + 2as, \\quad s = \\frac{u+v}{2}t",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "u, v",
+              "meaning": {
+                "bn": "আদি বেগ ও শেষ বেগ",
+                "en": "Initial & final velocity"
+              }
+            },
+            {
+              "symbol": "a",
+              "meaning": {
+                "bn": "সুষম ত্বরণ",
+                "en": "Uniform acceleration"
+              }
+            },
+            {
+              "symbol": "s, t",
+              "meaning": {
+                "bn": "সরণ ও সময়",
+                "en": "Displacement & time"
+              }
+            }
+          ]
+        },
+        {
+          "label_bn": "n-তম সেকেন্ডে অতিক্রান্ত দূরত্ব",
+          "label_en": "Distance in n-th Second",
+          "value": "s_n = u + \\frac{1}{2}a(2n - 1)",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "s_n",
+              "meaning": {
+                "bn": "n-তম সেকেন্ডে অতিক্রান্ত দূরত্ব",
+                "en": "Distance covered in the n-th second"
+              }
+            },
+            {
+              "symbol": "n",
+              "meaning": {
+                "bn": "নির্দিষ্ট সেকেন্ড (যেমন ৫ম সেকেন্ড)",
+                "en": "Specific second index"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রাখো: অঙ্কে যে ৪টি রাশি দেওয়া বা চাওয়া হয়েছে, তার মধ্যে যেটি অনুপস্থিত (যেমন t না থাকলে v² = u² + 2as), সেই অনুযায়ী সূত্র বেছে নেবে।"
+      ],
+      "memory_cue": "মনে রাখো: অঙ্কে যে ৪টি রাশি দেওয়া বা চাওয়া হয়েছে, তার মধ্যে যেটি অনুপস্থিত (যেমন t না থাকলে v² = u² + 2as), সেই অনুযায়ী সূত্র বেছে নেবে।",
+      "formulas": [
+        {
+          "name": {
+            "bn": "গতির ৪টি মূল সমীকরণ",
+            "en": "4 Kinematic Equations"
+          },
+          "expression": "v = u + at, \\quad s = ut + \\frac{1}{2}at^2, \\quad v^2 = u^2 + 2as, \\quad s = \\frac{u+v}{2}t",
+          "breakdown": [
+            {
+              "symbol": "u, v",
+              "meaning": {
+                "bn": "আদি বেগ ও শেষ বেগ",
+                "en": "Initial & final velocity"
+              }
+            },
+            {
+              "symbol": "a",
+              "meaning": {
+                "bn": "সুষম ত্বরণ",
+                "en": "Uniform acceleration"
+              }
+            },
+            {
+              "symbol": "s, t",
+              "meaning": {
+                "bn": "সরণ ও সময়",
+                "en": "Displacement & time"
+              }
+            }
+          ],
+          "conditions": [
+            "ত্বরণ a অবশ্যই ধ্রুবক (সুষম) হতে হবে"
+          ]
+        },
+        {
+          "name": {
+            "bn": "n-তম সেকেন্ডে অতিক্রান্ত দূরত্ব",
+            "en": "Distance in n-th Second"
+          },
+          "expression": "s_n = u + \\frac{1}{2}a(2n - 1)",
+          "breakdown": [
+            {
+              "symbol": "s_n",
+              "meaning": {
+                "bn": "n-তম সেকেন্ডে অতিক্রান্ত দূরত্ব",
+                "en": "Distance covered in the n-th second"
+              }
+            },
+            {
+              "symbol": "n",
+              "meaning": {
+                "bn": "নির্দিষ্ট সেকেন্ড (যেমন ৫ম সেকেন্ড)",
+                "en": "Specific second index"
+              }
+            }
+          ],
+          "conditions": [
+            "সুষম ত্বরণে কোনো নির্দিষ্ট ১ সেকেন্ডে সরণ নির্ণয়ে"
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_2_5_recall01",
+          "question": "স্থির অবস্থান থেকে সুষম ত্বরণে চলমান বস্তুর অতিক্রান্ত দূরত্ব সময়ের কীভাবে পরিবর্তিত হয়?",
+          "answer": "u = 0 হলে s = ½at², অর্থাৎ দূরত্ব সময়ের বর্গের সমানুপাতিক (s ∝ t²)।"
+        }
+      ],
+      "description_blocks_en": [
+        {
+          "text": "The four standard kinematic equations are: (1) v = u + at, (2) s = ((u+v)/2)t, (3) s = ut + ½at², and (4) v² = u² + 2as."
+        },
+        {
+          "text": "Displacement in the n-th second is s_n = u + ½a(2n - 1)."
+        }
+      ],
+      "memory_cue_en": "Remember: These equations apply strictly when acceleration 'a' is constant in both magnitude and direction.",
+      "recall_questions_en": [
+        {
+          "question": "Which equation connects velocity and displacement without time t?",
+          "answer": "v² = u² + 2as."
+        }
+      ]
+    },
+    {
+      "number": "2.6",
+      "title": "গতির লেখচিত্র (s-t, v-t, a-t)",
+      "title_en": "Motion Graphs (s-t, v-t, a-t)",
+      "printed_page": 20,
+      "toc_pdf_page": 34,
+      "pdf_page_start": 34,
+      "pdf_page_end": 83,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_2_6",
+      "overview": "লেখচিত্রের ঢাল (Slope) ও ক্ষেত্রফল (Area) থেকে মুহূর্তেই বেগ, ত্বরণ ও সরণ বের করা যায়।",
+      "overview_en": "The slope of s-t gives velocity; the slope of v-t gives acceleration; and the area under v-t gives displacement.",
+      "description_blocks": [
+        {
+          "text": "সরণ-সময় (s-t) লেখচিত্রের ঢাল হলো বেগ। বেগ-সময় (v-t) লেখচিত্রের ঢাল হলো ত্বরণ, এবং v-t লেখচিত্র ও সময় অক্ষের মধ্যবর্তী ক্ষেত্রফল হলো অতিক্রান্ত সরণ।"
+        },
+        {
+          "text": "সমবেগে চলমান বস্তুর s-t গ্রাফ হয় মূলবিন্দুগামী সরলরেখা এবং v-t গ্রাফ হয় সময় অক্ষের সমান্তরাল সরলরেখা।"
+        }
+      ],
+      "definitions": [
+        {
+          "term_bn": "গতির লেখচিত্র (s-t, v-t, a-t)",
+          "term_en": "Motion Graphs (s-t, v-t, a-t)",
+          "definition_bn": "লেখচিত্রের ঢাল (Slope) ও ক্ষেত্রফল (Area) থেকে মুহূর্তেই বেগ, ত্বরণ ও সরণ বের করা যায়।",
+          "definition_en": "The slope of s-t gives velocity; the slope of v-t gives acceleration; and the area under v-t gives displacement."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "গ্রাফের ঢাল ও ক্ষেত্রফল",
+          "label_en": "Slope & Area of Motion Graphs",
+          "value": "v = \\frac{ds}{dt} \\text{ (s-t slope)}, \\quad a = \\frac{dv}{dt} \\text{ (v-t slope)}, \\quad s = \\int v\\,dt \\text{ (v-t area)}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\frac{ds}{dt}, \\frac{dv}{dt}",
+              "meaning": {
+                "bn": "যথাক্রমে s-t ও v-t গ্রাফের ঢাল",
+                "en": "Slopes of s-t and v-t graphs"
+              }
+            },
+            {
+              "symbol": "\\int v\\,dt",
+              "meaning": {
+                "bn": "v-t গ্রাফের নিচের ক্ষেত্রফল",
+                "en": "Area under v-t curve"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রাখো: Slope = অন্তরীকরণ (s-t → v, v-t → a), আর Area = সমাকলন (a-t → Δv, v-t → Δs)।"
+      ],
+      "memory_cue": "মনে রাখো: Slope = অন্তরীকরণ (s-t → v, v-t → a), আর Area = সমাকলন (a-t → Δv, v-t → Δs)।",
+      "formulas": [
+        {
+          "name": {
+            "bn": "গ্রাফের ঢাল ও ক্ষেত্রফল",
+            "en": "Slope & Area of Motion Graphs"
+          },
+          "expression": "v = \\frac{ds}{dt} \\text{ (s-t slope)}, \\quad a = \\frac{dv}{dt} \\text{ (v-t slope)}, \\quad s = \\int v\\,dt \\text{ (v-t area)}",
+          "breakdown": [
+            {
+              "symbol": "\\frac{ds}{dt}, \\frac{dv}{dt}",
+              "meaning": {
+                "bn": "যথাক্রমে s-t ও v-t গ্রাফের ঢাল",
+                "en": "Slopes of s-t and v-t graphs"
+              }
+            },
+            {
+              "symbol": "\\int v\\,dt",
+              "meaning": {
+                "bn": "v-t গ্রাফের নিচের ক্ষেত্রফল",
+                "en": "Area under v-t curve"
+              }
+            }
+          ],
+          "conditions": [
+            "সময় অক্ষের নিচের ক্ষেত্রফল ঋণাত্মক সরণ নির্দেশ করে"
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_2_6_recall01",
+          "question": "বেগ-সময় (v-t) লেখচিত্রের ক্ষেত্রফল কী নির্দেশ করে?",
+          "answer": "নির্দিষ্ট সময়ে বস্তুর অতিক্রান্ত সরণ (বা দূরত্ব)।"
+        }
+      ],
+      "description_blocks_en": [
+        {
+          "text": "On a position-time (s-t) graph, a straight line indicates constant velocity and a parabola indicates constant acceleration."
+        },
+        {
+          "text": "On a velocity-time (v-t) graph, the gradient dv/dt equals acceleration and the signed area ∫v dt equals net displacement."
+        }
+      ],
+      "memory_cue_en": "Remember: Slope goes down the derivative chain (s → v → a); Area goes up the integral chain (a → v → s).",
+      "recall_questions_en": [
+        {
+          "question": "What does the area under a velocity-time (v-t) graph represent?",
+          "answer": "Displacement of the object."
+        }
+      ]
+    },
+    {
+      "number": "2.7",
+      "title": "পড়ন্ত বস্তুর সূত্র ও উল্লম্ব গতি",
+      "title_en": "Laws of Falling Bodies & Vertical Motion",
+      "printed_page": 25,
+      "toc_pdf_page": 34,
+      "pdf_page_start": 34,
+      "pdf_page_end": 83,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_2_7",
+      "overview": "বাতাসের বাধা না থাকলে ভূপৃষ্ঠের কাছাকাছি সকল বস্তু সমান অভিকর্ষজ ত্বরণ g (≈ 9.8 m/s²) নিয়ে নিচে পড়ে।",
+      "overview_en": "In vacuum, all bodies fall with the same gravitational acceleration g ≈ 9.8 m/s², independent of mass.",
+      "description_blocks": [
+        {
+          "text": "গ্যালিলিওর পড়ন্ত বস্তুর ৩টি সূত্র অনুযায়ী স্থির অবস্থান থেকে বিনা বাধায় পড়ন্ত বস্তুর বেগ সময়ের সমানুপাতিক (v ∝ t) এবং অতিক্রান্ত দূরত্ব সময়ের বর্গের সমানুপাতিক (h ∝ t²)।"
+        },
+        {
+          "text": "কোনো বস্তুকে u বেগে খাড়া উপরে ছুড়লে ত্বরণ হয় -g, এবং উপরে ওঠার সময় ও নিচে নামার সময় সমান হয়।"
+        }
+      ],
+      "definitions": [
+        {
+          "term_bn": "পড়ন্ত বস্তুর সূত্র ও উল্লম্ব গতি",
+          "term_en": "Laws of Falling Bodies & Vertical Motion",
+          "definition_bn": "বাতাসের বাধা না থাকলে ভূপৃষ্ঠের কাছাকাছি সকল বস্তু সমান অভিকর্ষজ ত্বরণ g (≈ 9.8 m/s²) নিয়ে নিচে পড়ে।",
+          "definition_en": "In vacuum, all bodies fall with the same gravitational acceleration g ≈ 9.8 m/s², independent of mass."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "খাড়া নিক্ষেপের উচ্চতা ও বিচরণকাল",
+          "label_en": "Max Height & Time of Flight (Vertical)",
+          "value": "H_{\\max} = \\frac{u^2}{2g}, \\quad T = \\frac{2u}{g}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "H_{\\max}",
+              "meaning": {
+                "bn": "সর্বোচ্চ উচ্চতা",
+                "en": "Maximum height reached"
+              }
+            },
+            {
+              "symbol": "T",
+              "meaning": {
+                "bn": "মোট বিচরণকাল (উঠতে + নামতে)",
+                "en": "Total time in air"
+              }
+            },
+            {
+              "symbol": "g",
+              "meaning": {
+                "bn": "অভিকর্ষজ ত্বরণ (9.8 m/s²)",
+                "en": "Acceleration due to gravity"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রাখো: খাড়া উপরে নিক্ষিপ্ত বস্তুর সর্বোচ্চ উচ্চতা H = u²/(2g) এবং মোট বিচরণকাল T = 2u/g।"
+      ],
+      "memory_cue": "মনে রাখো: খাড়া উপরে নিক্ষিপ্ত বস্তুর সর্বোচ্চ উচ্চতা H = u²/(2g) এবং মোট বিচরণকাল T = 2u/g।",
+      "formulas": [
+        {
+          "name": {
+            "bn": "খাড়া নিক্ষেপের উচ্চতা ও বিচরণকাল",
+            "en": "Max Height & Time of Flight (Vertical)"
+          },
+          "expression": "H_{\\max} = \\frac{u^2}{2g}, \\quad T = \\frac{2u}{g}",
+          "breakdown": [
+            {
+              "symbol": "H_{\\max}",
+              "meaning": {
+                "bn": "সর্বোচ্চ উচ্চতা",
+                "en": "Maximum height reached"
+              }
+            },
+            {
+              "symbol": "T",
+              "meaning": {
+                "bn": "মোট বিচরণকাল (উঠতে + নামতে)",
+                "en": "Total time in air"
+              }
+            },
+            {
+              "symbol": "g",
+              "meaning": {
+                "bn": "অভিকর্ষজ ত্বরণ (9.8 m/s²)",
+                "en": "Acceleration due to gravity"
+              }
+            }
+          ],
+          "conditions": [
+            "বাতাসের ঘর্ষণ উপেক্ষণীয় হতে হবে"
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_2_7_recall01",
+          "question": "একটি ভারী লোহার বল ও একটি হালকা পালক বায়ুশূন্য স্থানে একসাথে ছেড়ে দিলে কোনটি আগে পড়বে?",
+          "answer": "দুটিই একই সাথে মাটিতে পড়বে, কারণ বিনা বাধায় পড়ন্ত বস্তুর ত্বরণ ভরের ওপর নির্ভর করে না।"
+        }
+      ],
+      "description_blocks_en": [
+        {
+          "text": "Galileo's three laws of free fall: (1) In vacuum, all bodies fall equally fast; (2) v ∝ t from rest; (3) h ∝ t² from rest."
+        },
+        {
+          "text": "For an object thrown vertically upward with speed u: time to peak t = u/g, max height H = u²/(2g), total flight time T = 2u/g."
+        }
+      ],
+      "memory_cue_en": "Remember: At the highest point of vertical throw, velocity v = 0, but acceleration is still g = 9.8 m/s² downward!",
+      "recall_questions_en": [
+        {
+          "question": "What is the acceleration of a ball at the top of its vertical throw?",
+          "answer": "g = 9.8 m/s² downward (not zero)."
+        }
+      ]
+    },
+    {
+      "number": "2.8",
+      "title": "প্রাসের গতি (Projectile Motion)",
+      "title_en": "Projectile Motion",
+      "printed_page": 30,
+      "toc_pdf_page": 34,
+      "pdf_page_start": 34,
+      "pdf_page_end": 83,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_2_8",
+      "overview": "কোনো বস্তুকে অনুভূমিকের সাথে তির্যকভাবে ছুড়ে দিলে অভিকর্ষের প্রভাবে এটি দ্বিমাত্রিক পরাবৃত্তাকার (Parabolic) পথে চলে—একে প্রাস বলে।",
+      "overview_en": "A projectile launched at angle θ₀ moves in a parabola with constant horizontal velocity v₀cosθ₀ and constant downward acceleration g.",
+      "description_blocks": [
+        {
+          "text": "প্রাসের গতিতে অনুভূমিক বেগ (v₀ cos θ₀) সর্বদা ধ্রুবক থাকে (কারণ অনুভূমিক দিকে ত্বরণ ax = 0), আর উল্লম্ব বেগ (v₀ sin θ₀ - gt) অভিকর্ষের কারণে পরিবর্তিত হয়।"
+        },
+        {
+          "text": "সর্বোচ্চ বিন্দুতে উল্লম্ব বেগ শূন্য হলেও অনুভূমিক বেগ v₀ cos θ₀ বজায় থাকে, তাই সেখানে মোট বেগ শূন্য হয় না।"
+        }
+      ],
+      "definitions": [
+        {
+          "term_bn": "প্রাসের গতি (Projectile Motion)",
+          "term_en": "Projectile Motion",
+          "definition_bn": "কোনো বস্তুকে অনুভূমিকের সাথে তির্যকভাবে ছুড়ে দিলে অভিকর্ষের প্রভাবে এটি দ্বিমাত্রিক পরাবৃত্তাকার (Parabolic) পথে চলে—একে প্রাস বলে।",
+          "definition_en": "A projectile launched at angle θ₀ moves in a parabola with constant horizontal velocity v₀cosθ₀ and constant downward acceleration g."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "প্রাসের বিচরণকাল, সর্বোচ্চ উচ্চতা ও পাল্লা",
+          "label_en": "Projectile Time, Max Height & Range",
+          "value": "T = \\frac{2v_0\\sin\\theta_0}{g}, \\quad H = \\frac{v_0^2\\sin^2\\theta_0}{2g}, \\quad R = \\frac{v_0^2\\sin 2\\theta_0}{g}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "v_0, \\theta_0",
+              "meaning": {
+                "bn": "নিক্ষেপণ বেগ ও অনুভূমিকের সাথে নিক্ষেপণ কোণ",
+                "en": "Initial launch speed and launch angle"
+              }
+            },
+            {
+              "symbol": "T, H, R",
+              "meaning": {
+                "bn": "বিচরণকাল, সর্বোচ্চ উচ্চতা এবং অনুভূমিক পাল্লা",
+                "en": "Time of flight, max height, horizontal range"
+              }
+            }
+          ]
+        },
+        {
+          "label_bn": "প্রাসের সঞ্চারপথের সমীকরণ",
+          "label_en": "Equation of Trajectory",
+          "value": "y = x\\tan\\theta_0 - \\frac{gx^2}{2v_0^2\\cos^2\\theta_0}",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "x, y",
+              "meaning": {
+                "bn": "যেকোনো মুহূর্তে প্রাসের অনুভূমিক ও উল্লম্ব অবস্থান",
+                "en": "Horizontal and vertical coordinates at any instant"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রাখো: প্রক্ষেপণ কোণ θ₀ = 45° হলে অনুভূমিক পাল্লা R সর্বোচ্চ হয় (R_max = v₀²/g)। এছাড়া θ ও (90° - θ) কোণে পাল্লা সমান হয়!"
+      ],
+      "memory_cue": "মনে রাখো: প্রক্ষেপণ কোণ θ₀ = 45° হলে অনুভূমিক পাল্লা R সর্বোচ্চ হয় (R_max = v₀²/g)। এছাড়া θ ও (90° - θ) কোণে পাল্লা সমান হয়!",
+      "formulas": [
+        {
+          "name": {
+            "bn": "প্রাসের বিচরণকাল, সর্বোচ্চ উচ্চতা ও পাল্লা",
+            "en": "Projectile Time, Max Height & Range"
+          },
+          "expression": "T = \\frac{2v_0\\sin\\theta_0}{g}, \\quad H = \\frac{v_0^2\\sin^2\\theta_0}{2g}, \\quad R = \\frac{v_0^2\\sin 2\\theta_0}{g}",
+          "breakdown": [
+            {
+              "symbol": "v_0, \\theta_0",
+              "meaning": {
+                "bn": "নিক্ষেপণ বেগ ও অনুভূমিকের সাথে নিক্ষেপণ কোণ",
+                "en": "Initial launch speed and launch angle"
+              }
+            },
+            {
+              "symbol": "T, H, R",
+              "meaning": {
+                "bn": "বিচরণকাল, সর্বোচ্চ উচ্চতা এবং অনুভূমিক পাল্লা",
+                "en": "Time of flight, max height, horizontal range"
+              }
+            }
+          ],
+          "conditions": [
+            "সমতল ভূমিতে নিক্ষেপ ও বাতাসের বাধা শূন্য ধরলে"
+          ]
+        },
+        {
+          "name": {
+            "bn": "প্রাসের সঞ্চারপথের সমীকরণ",
+            "en": "Equation of Trajectory"
+          },
+          "expression": "y = x\\tan\\theta_0 - \\frac{gx^2}{2v_0^2\\cos^2\\theta_0}",
+          "breakdown": [
+            {
+              "symbol": "x, y",
+              "meaning": {
+                "bn": "যেকোনো মুহূর্তে প্রাসের অনুভূমিক ও উল্লম্ব অবস্থান",
+                "en": "Horizontal and vertical coordinates at any instant"
+              }
+            }
+          ],
+          "conditions": [
+            "সঞ্চারপথটি একটি পরাবৃত্ত (Parabola)"
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_2_8_recall01",
+          "question": "প্রাসের গতিপথের সর্বোচ্চ বিন্দুতে বেগ ও ত্বরণের মধ্যবর্তী কোণ কত?",
+          "answer": "৯০°, কারণ সর্বোচ্চ বিন্দুতে বেগ অনুভূমিক দিকে (v₀ cos θ₀) এবং অভিকর্ষজ ত্বরণ g খাড়া নিচের দিকে।"
+        }
+      ],
+      "description_blocks_en": [
+        {
+          "text": "Horizontal motion has zero acceleration (x = v₀cosθ₀ · t), while vertical motion obeys y = v₀sinθ₀ · t - ½gt²."
+        },
+        {
+          "text": "Time of flight T = 2v₀sinθ₀/g, maximum height H = v₀²sin²θ₀/(2g), and horizontal range R = v₀²sin(2θ₀)/g."
+        }
+      ],
+      "memory_cue_en": "Remember: Maximum horizontal range occurs at θ₀ = 45°, and complementary angles (θ and 90°-θ) give the same range.",
+      "recall_questions_en": [
+        {
+          "question": "At what launch angle is horizontal range maximum?",
+          "answer": "45° (where sin 2θ = 1)."
+        }
+      ]
+    },
+    {
+      "number": "2.9",
+      "title": "সুষম বৃত্তাকার গতি ও কৌণিক রাশি",
+      "title_en": "Uniform Circular Motion & Angular Quantities",
+      "printed_page": 38,
+      "toc_pdf_page": 34,
+      "pdf_page_start": 34,
+      "pdf_page_end": 83,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_2_9",
+      "overview": "বৃত্তাকার পথে সমদ্রুতিতে ঘূর্ণায়মান বস্তুর বেগের দিক প্রতিনিয়ত বদলায় বলে কেন্দ্রের দিকে কেন্দ্রমুখী ত্বরণ (Centripetal Acceleration) কাজ করে।",
+      "overview_en": "In uniform circular motion, speed is constant while velocity direction changes continuously due to inward centripetal acceleration ac = v²/r = ω²r.",
+      "description_blocks": [
+        {
+          "text": "সময়ের সাথে কৌণিক সরণের (θ) হারকে কৌণিক বেগ (ω = dθ/dt) বলে। রৈখিক বেগ ও কৌণিক বেগের সম্পর্ক হলো v = ωr (ভেক্টর রূপ: v = ω × r)।"
+        },
+        {
+          "text": "কেন্দ্রমুখী ত্বরণ সর্বদা বৃত্তের কেন্দ্র অভিমুখী এবং তাৎক্ষণিক বেগের ওপর লম্ব।"
+        }
+      ],
+      "definitions": [
+        {
+          "term_bn": "সুষম বৃত্তাকার গতি ও কৌণিক রাশি",
+          "term_en": "Uniform Circular Motion & Angular Quantities",
+          "definition_bn": "বৃত্তাকার পথে সমদ্রুতিতে ঘূর্ণায়মান বস্তুর বেগের দিক প্রতিনিয়ত বদলায় বলে কেন্দ্রের দিকে কেন্দ্রমুখী ত্বরণ (Centripetal Acceleration) কাজ করে।",
+          "definition_en": "In uniform circular motion, speed is constant while velocity direction changes continuously due to inward centripetal acceleration ac = v²/r = ω²r."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "রৈখিক-কৌণিক সম্পর্ক ও কেন্দ্রমুখী ত্বরণ",
+          "label_en": "Linear-Angular Relation & Centripetal Acceleration",
+          "value": "v = \\omega r, \\quad a_c = \\frac{v^2}{r} = \\omega^2 r",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\omega",
+              "meaning": {
+                "bn": "কৌণিক বেগ (rad/s)",
+                "en": "Angular velocity (rad/s)"
+              }
+            },
+            {
+              "symbol": "r",
+              "meaning": {
+                "bn": "বৃত্তাকার পথের ব্যাসার্ধ",
+                "en": "Radius of circular path"
+              }
+            },
+            {
+              "symbol": "a_c",
+              "meaning": {
+                "bn": "কেন্দ্রমুখী ত্বরণ",
+                "en": "Centripetal acceleration"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রাখো: পর্যায়কাল T ও কম্পাঙ্ক f জানা থাকলে ω = 2π/T = 2πf এবং কেন্দ্রমুখী ত্বরণ a_c = v²/r = ω²r।"
+      ],
+      "memory_cue": "মনে রাখো: পর্যায়কাল T ও কম্পাঙ্ক f জানা থাকলে ω = 2π/T = 2πf এবং কেন্দ্রমুখী ত্বরণ a_c = v²/r = ω²r।",
+      "formulas": [
+        {
+          "name": {
+            "bn": "রৈখিক-কৌণিক সম্পর্ক ও কেন্দ্রমুখী ত্বরণ",
+            "en": "Linear-Angular Relation & Centripetal Acceleration"
+          },
+          "expression": "v = \\omega r, \\quad a_c = \\frac{v^2}{r} = \\omega^2 r",
+          "breakdown": [
+            {
+              "symbol": "\\omega",
+              "meaning": {
+                "bn": "কৌণিক বেগ (rad/s)",
+                "en": "Angular velocity (rad/s)"
+              }
+            },
+            {
+              "symbol": "r",
+              "meaning": {
+                "bn": "বৃত্তাকার পথের ব্যাসার্ধ",
+                "en": "Radius of circular path"
+              }
+            },
+            {
+              "symbol": "a_c",
+              "meaning": {
+                "bn": "কেন্দ্রমুখী ত্বরণ",
+                "en": "Centripetal acceleration"
+              }
+            }
+          ],
+          "conditions": [
+            "সুষম বৃত্তাকার গতির ক্ষেত্রে"
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_2_9_recall01",
+          "question": "সুষম বৃত্তাকার গতিতে কণাটির ত্বরণ কোন দিকে ক্রিয়া করে?",
+          "answer": "সর্বদা বৃত্তের কেন্দ্রের দিকে (কেন্দ্রমুখী ত্বরণ)।"
+        }
+      ],
+      "description_blocks_en": [
+        {
+          "text": "Angular velocity ω = dθ/dt = 2π/T = 2πf (rad/s) relates to linear speed by v = ωr."
+        },
+        {
+          "text": "Even with constant speed, the inward centripetal acceleration ac = v²/r = ω²r keeps the body on the circular path."
+        }
+      ],
+      "memory_cue_en": "Remember: Velocity v is always tangent to the circle, while centripetal acceleration ac always points toward the center (v ⊥ ac).",
+      "recall_questions_en": [
+        {
+          "question": "What is the angle between velocity and centripetal acceleration in uniform circular motion?",
+          "answer": "90° (perpendicular)."
+        }
+      ]
+    },
+    {
+      "number": "2.10",
+      "title": "আপেক্ষিক গতি (একমাত্রিক ও দ্বিমাত্রিক)",
+      "title_en": "Relative Motion (1D & 2D)",
+      "printed_page": 44,
+      "toc_pdf_page": 34,
+      "pdf_page_start": 34,
+      "pdf_page_end": 83,
+      "chapter_id": "hsc_bou_physics_paper_1_bn_ch02",
+      "lesson_id": "hsc_bou_physics_paper_1_bn_lesson_2_10",
+      "overview": "একটি চলমান বস্তুর সাপেক্ষে অন্য একটি বস্তুর গতি বিশ্লেষণই আপেক্ষিক গতি—যেখানে পর্যবেক্ষকের বেগ বিয়োগ করতে হয়।",
+      "overview_en": "The relative velocity of A with respect to B is v_AB = v_A - v_B, used for overtaking, rain-umbrella, and river-boat problems.",
+      "description_blocks": [
+        {
+          "text": "দুটি গাড়ি একই দিকে চললে তাদের আপেক্ষিক বেগ হয় (v_A - v_B), আর বিপরীত দিকে চললে আপেক্ষিক বেগ বেড়ে (v_A + v_B) হয়।"
+        },
+        {
+          "text": "দ্বিমাত্রিক ক্ষেত্রে (যেমন চলন্ত গাড়ি থেকে বৃষ্টি দেখা বা দুটি প্রাসের মধ্যকার গতি) ভেক্টর বিয়োগ v_AB = v_A - v_B ব্যবহার করা হয়।"
+        }
+      ],
+      "definitions": [
+        {
+          "term_bn": "আপেক্ষিক গতি (একমাত্রিক ও দ্বিমাত্রিক)",
+          "term_en": "Relative Motion (1D & 2D)",
+          "definition_bn": "একটি চলমান বস্তুর সাপেক্ষে অন্য একটি বস্তুর গতি বিশ্লেষণই আপেক্ষিক গতি—যেখানে পর্যবেক্ষকের বেগ বিয়োগ করতে হয়।",
+          "definition_en": "The relative velocity of A with respect to B is v_AB = v_A - v_B, used for overtaking, rain-umbrella, and river-boat problems."
+        }
+      ],
+      "key_elements": [
+        {
+          "label_bn": "আপেক্ষিক বেগ ও ত্বরণ",
+          "label_en": "Relative Velocity & Acceleration",
+          "value": "\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B, \\quad \\vec{a}_{AB} = \\vec{a}_A - \\vec{a}_B",
+          "unit": "formula",
+          "breakdown": [
+            {
+              "symbol": "\\vec{v}_{AB}, \\vec{a}_{AB}",
+              "meaning": {
+                "bn": "B-এর সাপেক্ষে A-এর আপেক্ষিক বেগ ও ত্বরণ",
+                "en": "Velocity and acceleration of A relative to B"
+              }
+            },
+            {
+              "symbol": "\\vec{v}_A, \\vec{v}_B",
+              "meaning": {
+                "bn": "ভূমির সাপেক্ষে A ও B-এর বেগ",
+                "en": "Ground-frame velocities of A and B"
+              }
+            }
+          ]
+        }
+      ],
+      "editorial_key_points": [
+        "মনে রাখো: একই বাতাসে ছুড়ে দেওয়া দুটি প্রাসের একে অপরের সাপেক্ষে আপেক্ষিক ত্বরণ শূন্য (g - g = 0), তাই এক প্রাস থেকে দেখলে অন্য প্রাসের গতিপথ সরলরেখা মনে হয়!"
+      ],
+      "memory_cue": "মনে রাখো: একই বাতাসে ছুড়ে দেওয়া দুটি প্রাসের একে অপরের সাপেক্ষে আপেক্ষিক ত্বরণ শূন্য (g - g = 0), তাই এক প্রাস থেকে দেখলে অন্য প্রাসের গতিপথ সরলরেখা মনে হয়!",
+      "formulas": [
+        {
+          "name": {
+            "bn": "আপেক্ষিক বেগ ও ত্বরণ",
+            "en": "Relative Velocity & Acceleration"
+          },
+          "expression": "\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B, \\quad \\vec{a}_{AB} = \\vec{a}_A - \\vec{a}_B",
+          "breakdown": [
+            {
+              "symbol": "\\vec{v}_{AB}, \\vec{a}_{AB}",
+              "meaning": {
+                "bn": "B-এর সাপেক্ষে A-এর আপেক্ষিক বেগ ও ত্বরণ",
+                "en": "Velocity and acceleration of A relative to B"
+              }
+            },
+            {
+              "symbol": "\\vec{v}_A, \\vec{v}_B",
+              "meaning": {
+                "bn": "ভূমির সাপেক্ষে A ও B-এর বেগ",
+                "en": "Ground-frame velocities of A and B"
+              }
+            }
+          ],
+          "conditions": [
+            "অ-আপেক্ষিকতা (Classical) গতির ক্ষেত্রে (v << c)"
+          ]
+        }
+      ],
+      "formula_ids": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_2_10_recall01",
+          "question": "বাতাসে গতিশীল দুটি প্রাসের মধ্যে একজনের সাপেক্ষে অন্যজনের ত্বরণ কত?",
+          "answer": "শূন্য (0), কারণ উভয়ের ওপরই নিচের দিকে সমান অভিকর্ষজ ত্বরণ g কাজ করে।"
+        }
+      ],
+      "description_blocks_en": [
+        {
+          "text": "In 1D motion, two objects moving in the same direction have relative speed |v_A - v_B|, and in opposite directions have v_A + v_B."
+        },
+        {
+          "text": "In 2D (e.g., rain falling vertically while a person walks horizontally), the umbrella must tilt toward the relative velocity v_rain - v_person."
+        }
+      ],
+      "memory_cue_en": "Remember: v_AB = v_A - v_B means 'velocity of A minus velocity of observer B'.",
+      "recall_questions_en": [
+        {
+          "question": "Write the formula for velocity of A relative to B.",
+          "answer": "v_AB = v_A - v_B."
+        }
+      ]
+    }
+  ]
+}

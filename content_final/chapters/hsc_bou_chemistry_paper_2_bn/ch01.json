@@ -1,0 +1,1538 @@
+{
+  "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch01",
+  "number": "1",
+  "title": "জৈব রসায়নের সূচনা",
+  "pdf_page_start": 11,
+  "pdf_page_end": 54,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_chemistry_paper_2_bn",
+  "lessons": [
+    {
+      "number": "1.1",
+      "title": "জৈব যৌগের সাধারণ আলোচনা",
+      "printed_page": 2,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 12,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12863,
+        0.10903,
+        0.24325,
+        0.13633
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch01",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_1",
+      "pdf_page_end": 18,
+      "overview": "জৈব রসায়ন প্রধানত কার্বনভিত্তিক যৌগের গঠন ও বিক্রিয়া নিয়ে কাজ করে।",
+      "description_blocks": [
+        {
+          "text": "কার্বনের শৃঙ্খল ও বহুবন্ধন অনেক গঠন তৈরি করে। সব carbon compound একইভাবে জৈব হিসেবে শ্রেণিবদ্ধ নয়; প্রচলিত ব্যতিক্রম আছে।",
+          "pdf_page": 12,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কার্বন কঙ্কাল ও functional group একসঙ্গে দেখো।",
+          "pdf_page": 12,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• জৈব যৌগের শ্রেণিবিভাগ বর্ণনা করতে পারবেন।",
+          "pdf_page": 12
+        },
+        {
+          "text": "• সমগোত্রীয় শ্রেণির সংজ্ঞা ও বৈশিষ্ট্য আলোচনা করতে পারবেন।",
+          "pdf_page": 12
+        },
+        {
+          "text": "• কার্যকরী মূলকের সংজ্ঞা প্রদান করতে পারবেন এবং বিভিন্ন সমগোত্রীয় শ্রেণির কার্যকরী মূলকের নাম ও গাঠনিক",
+          "pdf_page": 12
+        },
+        {
+          "text": "সংকেত লিখতে পারবেন।",
+          "pdf_page": 12
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_1_recall01",
+          "question": "CO₂-কে প্রচলিতভাবে জৈব যৌগ ধরা হয়?",
+          "answer": "না।",
+          "source_pdf_page": 12,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0012.webp",
+      "source_pdf_pages": [
+        12,
+        17
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0012_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0012_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0015_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0015_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0018_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কার্যকরী মূলক : কোন জৈব যৌগের অণুস্থিত পরমাণু বা মূলক যা ঐ যৌগের ধর্ম নিয়ন্ত্রণ করে তাকে কার্যকরী মূলক বলে।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.1147,
+              0.15188,
+              0.86961,
+              0.3547
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কার্বোসাইক্লিক যৌগ : কেবলমাত্র কার্বন পরমাণু দ্বারা গঠিত বদ্ধ শিকল জৈব যৌগকে কার্বোসাইক্লিক যৌগ বলে।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.1147,
+              0.15188,
+              0.86961,
+              0.3547
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অ্যারোমেটিক যৌগ : বেনজিন, বেনজিন জাতক এবং বেনজিনের ধর্ম সদৃশ্য বদ্ধ শিকল যৌগকে অ্যারোমেটিক যৌগ বলে।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.1147,
+              0.15188,
+              0.86961,
+              0.3547
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমগোত্রীয় শ্রেণি : একই প্রকার মৌল দ্বারা গঠিত সমধর্মী যৌগসমূহের শ্রেণিকে সমগোত্রীয় শ্রেণি বলে।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.1147,
+              0.15188,
+              0.86961,
+              0.3547
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কোন সমগোত্রীয় শ্রেণির যৌগসমূহকে একটি সাধারণ সংকেত দ্বারা প্রকাশ করা যায়।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.1147,
+              0.15188,
+              0.86961,
+              0.3547
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "জৈব যৌগ : কার্বন ও হাইড্রোজেন দ্বারা গঠিত যৌগসমূহ হাইড্রোকার্বন নামে অভিহিত।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.1147,
+              0.15188,
+              0.86961,
+              0.3547
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কার্যকরী মূলক : কোন জৈব যৌগের অণুস্থিত পরমাণু বা মূলক যা ঐ যৌগের ধর্ম নিয়ন্ত্রণ করে তাকে কার্যকরী মূলক বলে।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.1147,
+              0.15188,
+              0.86961,
+              0.3547
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কার্বোসাইক্লিক যৌগ : কেবলমাত্র কার্বন পরমাণু দ্বারা গঠিত বদ্ধ শিকল জৈব যৌগকে কার্বোসাইক্লিক যৌগ বলে।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.1147,
+              0.15188,
+              0.86961,
+              0.3547
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অ্যারোমেটিক যৌগ : বেনজিন, বেনজিন জাতক এবং বেনজিনের ধর্ম সদৃশ্য বদ্ধ শিকল যৌগকে অ্যারোমেটিক যৌগ বলে।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.1147,
+              0.15188,
+              0.86961,
+              0.3547
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমগোত্রীয় শ্রেণি : একই প্রকার মৌল দ্বারা গঠিত সমধর্মী যৌগসমূহের শ্রেণিকে সমগোত্রীয় শ্রেণি বলে।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.1147,
+              0.15188,
+              0.86961,
+              0.3547
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কার্যকরী মূলক : কোন জৈব যৌগের অণুস্থিত পরমাণু বা মূলক যা ঐ যৌগের ধর্ম নিয়ন্ত্রণ করে তাকে কার্যকরী মূলক বলে।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.1147,
+              0.15188,
+              0.86961,
+              0.3547
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কার্বোসাইক্লিক যৌগ : কেবলমাত্র কার্বন পরমাণু দ্বারা গঠিত বদ্ধ শিকল জৈব যৌগকে কার্বোসাইক্লিক যৌগ বলে।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.1147,
+              0.15188,
+              0.86961,
+              0.3547
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অ্যারোমেটিক যৌগ : বেনজিন, বেনজিন জাতক এবং বেনজিনের ধর্ম সদৃশ্য বদ্ধ শিকল যৌগকে অ্যারোমেটিক যৌগ বলে।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.1147,
+              0.15188,
+              0.86961,
+              0.3547
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমগোত্রীয় শ্রেণি : একই প্রকার মৌল দ্বারা গঠিত সমধর্মী যৌগসমূহের শ্রেণিকে সমগোত্রীয় শ্রেণি বলে।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.1147,
+              0.15188,
+              0.86961,
+              0.3547
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কার্বন কঙ্কাল ও functional group একসঙ্গে দেখো।"
+      ],
+      "memory_cue": "কার্বন কঙ্কাল ও functional group একসঙ্গে দেখো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "1.2",
+      "title": "জৈব যৌগের নামকরণ",
+      "printed_page": 8,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 18,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12765,
+        0.09888,
+        0.24408,
+        0.12617
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch01",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_2",
+      "pdf_page_end": 26,
+      "overview": "জৈব নামকরণে parent structure, functional group ও অবস্থান নির্দিষ্ট হয়।",
+      "description_blocks": [
+        {
+          "text": "মূল chain বেছে উপযুক্ত numbering, prefix ও suffix বসাও। functional group-এর অগ্রাধিকার simple longest-chain নিয়মকে সীমিত করতে পারে।",
+          "pdf_page": 18,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রধান group ও তার অবস্থান আগে।",
+          "pdf_page": 18,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• জৈব যৌগের নামকরণ করতে পারবেন।",
+          "pdf_page": 18
+        },
+        {
+          "text": "• জৈব যৌগের নামকরণের বিভিন্ন পদ্ধতি বর্ণনা করতে পারবেন।",
+          "pdf_page": 18
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_2_recall01",
+          "question": "CH₃CH₂OH-এর IUPAC নাম কী?",
+          "answer": "ইথানল।",
+          "source_pdf_page": 18,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0018.webp",
+      "source_pdf_pages": [
+        18,
+        25
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0018_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0020_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0020_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0020_03",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0021_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0021_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0022_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0022_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0022_03",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0023_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0023_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0023_03",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0024_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0024_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0025_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ii) দীর্ঘতম কার্বন শিকলে কার্বন পরমাণুসমূহে 1, 2, 3 ইত্যাদি সংখ্যা দ্বারা চিহ্নিত করতে হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11471,
+              0.13551,
+              0.87921,
+              0.5103
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "iii) মূল কার্বন শিকলে পার্শ্ব শিকল বা মূলকের অবস্থান ক্ষুদ্রতম সংখ্যা দ্বারা নির্দেশ করা হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11471,
+              0.13551,
+              0.87921,
+              0.5103
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "iv) মূল কার্বন শিকলে একই প্রকার একাধিক মূলক উপস্থিত থাকলে তাদের সংখ্যা নির্দেশ করতে মূলকের নামের পূর্বে ডাই, ট্রাই, টেট্রা, প্রভৃতি উপসর্গ যোগ করা হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11471,
+              0.13551,
+              0.87921,
+              0.5103
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "v) মূল কার্বন শিকলে বিভিন্ন প্রকার পার্শ্ব শিকল উপস্থিত থাকলে মূলকসমূহের নাম ইংরেজী অদ্যাক্ষরের ক্রমানুসারে লিখা হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11471,
+              0.13551,
+              0.87921,
+              0.5103
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "iii) কার্বন পরমাণুর সংখ্যানুসারে মূল শিকলকে অ্যালকেন বিবেচনা করা হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11471,
+              0.13551,
+              0.87921,
+              0.5103
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ii) মূল শিকলের কার্বন পরমাণু সমূহকে এমনভাবে সংখ্যায়িত করা হয় যাতে কার্যকরী মূলক নূন্যতম সংখ্যা প্রথমে লাভ করে।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11471,
+              0.13551,
+              0.87921,
+              0.5103
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ii) দীর্ঘতম কার্বন শিকলে কার্বন পরমাণুসমূহে 1, 2, 3 ইত্যাদি সংখ্যা দ্বারা চিহ্নিত করতে হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11471,
+              0.13551,
+              0.87921,
+              0.5103
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "iii) মূল কার্বন শিকলে পার্শ্ব শিকল বা মূলকের অবস্থান ক্ষুদ্রতম সংখ্যা দ্বারা নির্দেশ করা হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11471,
+              0.13551,
+              0.87921,
+              0.5103
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "iv) মূল কার্বন শিকলে একই প্রকার একাধিক মূলক উপস্থিত থাকলে তাদের সংখ্যা নির্দেশ করতে মূলকের নামের পূর্বে ডাই, ট্রাই, টেট্রা, প্রভৃতি উপসর্গ যোগ করা হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11471,
+              0.13551,
+              0.87921,
+              0.5103
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "v) মূল কার্বন শিকলে বিভিন্ন প্রকার পার্শ্ব শিকল উপস্থিত থাকলে মূলকসমূহের নাম ইংরেজী অদ্যাক্ষরের ক্রমানুসারে লিখা হয়।",
+            "pdf_page": 25,
+            "bbox_normalized": [
+              0.11471,
+              0.13551,
+              0.87921,
+              0.5103
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রধান group ও তার অবস্থান আগে।"
+      ],
+      "memory_cue": "প্রধান group ও তার অবস্থান আগে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "1.3",
+      "title": "জৈব যৌগের সমাণুতা ও এর প্রকারভেদ",
+      "printed_page": 16,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 26,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12706,
+        0.09812,
+        0.24481,
+        0.12542
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch01",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_3",
+      "pdf_page_end": 33,
+      "overview": "সমাণুতে একই আণবিক সংকেত কিন্তু গঠন বা স্থানিক বিন্যাস ভিন্ন।",
+      "description_blocks": [
+        {
+          "text": "chain, position ও functional isomerism গঠনের পার্থক্য। stereoisomer-এ সংযোগ একই হলেও space-এ বিন্যাস বদলায়।",
+          "pdf_page": 26,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সংকেত একই মানে পদার্থ একই নয়।",
+          "pdf_page": 26,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• জৈব যৌগের বিভিন্ন প্রকার সমাণুতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 26
+        },
+        {
+          "text": "• জৈব যৌগের আণবিক সংকেত থেকে সম্ভাব্য সমাণুগুলোর নাম ও সংকেত লিখতে পারবেন।",
+          "pdf_page": 26
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_3_recall01",
+          "question": "ইথানল ও ডাইমিথাইল ইথার কোন ধরনের সমাণু?",
+          "answer": "Functional isomer।",
+          "source_pdf_page": 26,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0026.webp",
+      "source_pdf_pages": [
+        26,
+        31,
+        32
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0027_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0027_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0030_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0031_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সমাণুতা(Isomerism) আণবিক সংকেত অভিন্ন হওয়া সত্ত্বেও যে সব যৌগের ভৌত ও রাসায়নিক ধর্মে পার্থক্য পরিলক্ষিত হয়, তারা পরস্পর সমাণু এবং এ বিষয়কে সমাণুতা বলে।",
+            "pdf_page": 26,
+            "bbox_normalized": [
+              0.11765,
+              0.35295,
+              0.88823,
+              0.45379
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাণু : একই আণবিক সংকেত বিশিষ্ট ভিন্ন ধর্মীর একাধিক যৌগের উপস্থিতির ঘটনাকে সমাণুতা বলে।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.11608,
+              0.794,
+              0.79585,
+              0.81365
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গাঠনিক সমাণুতা : যৌগের আণবিক সংকেত একই হওয়া সত্ত্বেও গাঠনিক সংকেতের ভিন্নতার কারণে সৃষ্ট সমাণুতাকে গাঠণিক সমাণুতা বলা হয়।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.11588,
+              0.81824,
+              0.86961,
+              0.89636
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্টেরিও সমাণুতা : যৌগের আণবিক সংকেত ও গাঠনিক সংকেত একই হওয়া সত্ত্বেও অণুস্থিত বিভিন্ন পরমাণু বা মূলক সমূহের ত্রিমাত্রিক অবস্থান বিন্যাসের ভিন্নতার কারণে সৃষ্ট সমাণুতাকে স্টেরিও সমাণুতা বলে।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.11588,
+              0.81824,
+              0.86961,
+              0.89636
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কাইরাল কার্বন : চারটি ভিন্ন একযোজী পরমাণু বা মূলক যুক্ত কার্বন পরমাণুকে কাইরাল কার্বন বলে।",
+            "pdf_page": 32,
+            "bbox_normalized": [
+              0.11588,
+              0.16112,
+              0.79411,
+              0.26092
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "(iii) সমাণূ দুটি একে অপর আলোক প্রতিবিম্ব কিন্তু এরা পরস্পরের উপর সমাপতিত হবে না।",
+            "pdf_page": 32,
+            "bbox_normalized": [
+              0.11588,
+              0.16112,
+              0.79411,
+              0.26092
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সমাণুতা(Isomerism) আণবিক সংকেত অভিন্ন হওয়া সত্ত্বেও যে সব যৌগের ভৌত ও রাসায়নিক ধর্মে পার্থক্য পরিলক্ষিত হয়, তারা পরস্পর সমাণু এবং এ বিষয়কে সমাণুতা বলে।",
+            "pdf_page": 26,
+            "bbox_normalized": [
+              0.11765,
+              0.35295,
+              0.88823,
+              0.45379
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাণু : একই আণবিক সংকেত বিশিষ্ট ভিন্ন ধর্মীর একাধিক যৌগের উপস্থিতির ঘটনাকে সমাণুতা বলে।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.11608,
+              0.794,
+              0.79585,
+              0.81365
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গাঠনিক সমাণুতা : যৌগের আণবিক সংকেত একই হওয়া সত্ত্বেও গাঠনিক সংকেতের ভিন্নতার কারণে সৃষ্ট সমাণুতাকে গাঠণিক সমাণুতা বলা হয়।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.11588,
+              0.81824,
+              0.86961,
+              0.89636
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্টেরিও সমাণুতা : যৌগের আণবিক সংকেত ও গাঠনিক সংকেত একই হওয়া সত্ত্বেও অণুস্থিত বিভিন্ন পরমাণু বা মূলক সমূহের ত্রিমাত্রিক অবস্থান বিন্যাসের ভিন্নতার কারণে সৃষ্ট সমাণুতাকে স্টেরিও সমাণুতা বলে।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.11588,
+              0.81824,
+              0.86961,
+              0.89636
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সমাণুতা(Isomerism) আণবিক সংকেত অভিন্ন হওয়া সত্ত্বেও যে সব যৌগের ভৌত ও রাসায়নিক ধর্মে পার্থক্য পরিলক্ষিত হয়, তারা পরস্পর সমাণু এবং এ বিষয়কে সমাণুতা বলে।",
+            "pdf_page": 26,
+            "bbox_normalized": [
+              0.11765,
+              0.35295,
+              0.88823,
+              0.45379
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাণু : একই আণবিক সংকেত বিশিষ্ট ভিন্ন ধর্মীর একাধিক যৌগের উপস্থিতির ঘটনাকে সমাণুতা বলে।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.11608,
+              0.794,
+              0.79585,
+              0.81365
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্টেরিও সমাণুতা : যৌগের আণবিক সংকেত ও গাঠনিক সংকেত একই হওয়া সত্ত্বেও অণুস্থিত বিভিন্ন পরমাণু বা মূলক সমূহের ত্রিমাত্রিক অবস্থান বিন্যাসের ভিন্নতার কারণে সৃষ্ট সমাণুতাকে স্টেরিও সমাণুতা বলে।",
+            "pdf_page": 31,
+            "bbox_normalized": [
+              0.11588,
+              0.81824,
+              0.86961,
+              0.89636
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কাইরাল কার্বন : চারটি ভিন্ন একযোজী পরমাণু বা মূলক যুক্ত কার্বন পরমাণুকে কাইরাল কার্বন বলে।",
+            "pdf_page": 32,
+            "bbox_normalized": [
+              0.11588,
+              0.16112,
+              0.79411,
+              0.26092
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সংকেত একই মানে পদার্থ একই নয়।"
+      ],
+      "memory_cue": "সংকেত একই মানে পদার্থ একই নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "1.4",
+      "title": "অ্যারোমেটিক হাইড্রোকার্বন",
+      "printed_page": 23,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 33,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12725,
+        0.09539,
+        0.24448,
+        0.12269
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch01",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_4",
+      "pdf_page_end": 38,
+      "overview": "অ্যারোমেটিক যৌগে বিশেষ স্থিতিশীল cyclic conjugated electron system থাকে।",
+      "description_blocks": [
+        {
+          "text": "benzene পরিচিত উদাহরণ; তার বন্ধনগুলো বিচ্ছিন্ন পালাক্রমে single-double হিসেবে আক্ষরিকভাবে আলাদা নয়। planar conjugation ও electron count aromaticity-এর শর্তে ভূমিকা রাখে।",
+          "pdf_page": 33,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অনুরণন স্থিতিশীলতা।",
+          "pdf_page": 33,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অ্যারোমেটিক যৌগের অ্যারোমেটিসিটি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 33
+        },
+        {
+          "text": "• অ্যালিফেটিক ও অ্যারোমেটিক যৌগের মধ্যে পার্থক্য নিরূপণ করতে পারবেন।",
+          "pdf_page": 33
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_4_recall01",
+          "question": "benzene-এর সব C–C বন্ধন কাছাকাছি সমান কেন?",
+          "answer": "Delocalization-এর জন্য।",
+          "source_pdf_page": 33,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0033.webp",
+      "source_pdf_pages": [
+        33,
+        37
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0034_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0035_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0036_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0037_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0038_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0038_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বলয়াকার যৌগ বেনজিন, বেনজিন জাতক এবং বেনজিনের সমধর্মী যৌগসমূহকে অ্যারোমেটিক যৌগ বলে।",
+            "pdf_page": 33,
+            "bbox_normalized": [
+              0.11767,
+              0.52012,
+              0.84196,
+              0.53894
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যারোমেটিক যৌগের বৈশিষ্ট্যপূর্ণ ধর্মসমূহকে অ্যারোমেটিসিটি বলে।",
+            "pdf_page": 33,
+            "bbox_normalized": [
+              0.11765,
+              0.64733,
+              0.88804,
+              0.68561
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যারোমেটিসিটি : অ্যারোমেটিক যৌগের বিশেষ বৈশিষ্ট্যপূর্ণ ধর্মসমূহকে অ্যারোমেটিসিটি বলে।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.12784,
+              0.35688,
+              0.87451,
+              0.57007
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অ্যারোমেটিক যৌগ : বেনজিন, বেনজিন জাতক ও বেনজিনের অনুরূপ ধর্মবিশিষ্ট্য যৌগসমূহ অ্যারোমেটিক যৌগ।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.12784,
+              0.35688,
+              0.87451,
+              0.57007
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "হাকেল নীতি: সকল অ্যারোমেটিক যৌগের অণুতে একটি সমতলীয় চাক্রিক কাঠামো থাকে যার উপরে ও নিচে সঞ্চারনশীল π আণবিক অরবিটাল বিদ্যমান।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.12784,
+              0.35688,
+              0.87451,
+              0.57007
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ii) ইলেকট্রন আকর্ষী প্রতিস্থাপন বিক্রিয়া প্রদর্শনের প্রবণতা।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.12784,
+              0.35688,
+              0.87451,
+              0.57007
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বলয়াকার যৌগ বেনজিন, বেনজিন জাতক এবং বেনজিনের সমধর্মী যৌগসমূহকে অ্যারোমেটিক যৌগ বলে।",
+            "pdf_page": 33,
+            "bbox_normalized": [
+              0.11767,
+              0.52012,
+              0.84196,
+              0.53894
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যারোমেটিক যৌগের বৈশিষ্ট্যপূর্ণ ধর্মসমূহকে অ্যারোমেটিসিটি বলে।",
+            "pdf_page": 33,
+            "bbox_normalized": [
+              0.11765,
+              0.64733,
+              0.88804,
+              0.68561
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যারোমেটিসিটি : অ্যারোমেটিক যৌগের বিশেষ বৈশিষ্ট্যপূর্ণ ধর্মসমূহকে অ্যারোমেটিসিটি বলে।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.12784,
+              0.35688,
+              0.87451,
+              0.57007
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অ্যারোমেটিক যৌগ : বেনজিন, বেনজিন জাতক ও বেনজিনের অনুরূপ ধর্মবিশিষ্ট্য যৌগসমূহ অ্যারোমেটিক যৌগ।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.12784,
+              0.35688,
+              0.87451,
+              0.57007
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বলয়াকার যৌগ বেনজিন, বেনজিন জাতক এবং বেনজিনের সমধর্মী যৌগসমূহকে অ্যারোমেটিক যৌগ বলে।",
+            "pdf_page": 33,
+            "bbox_normalized": [
+              0.11767,
+              0.52012,
+              0.84196,
+              0.53894
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যারোমেটিক যৌগের বৈশিষ্ট্যপূর্ণ ধর্মসমূহকে অ্যারোমেটিসিটি বলে।",
+            "pdf_page": 33,
+            "bbox_normalized": [
+              0.11765,
+              0.64733,
+              0.88804,
+              0.68561
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যারোমেটিসিটি : অ্যারোমেটিক যৌগের বিশেষ বৈশিষ্ট্যপূর্ণ ধর্মসমূহকে অ্যারোমেটিসিটি বলে।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.12784,
+              0.35688,
+              0.87451,
+              0.57007
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "হাকেল নীতি: সকল অ্যারোমেটিক যৌগের অণুতে একটি সমতলীয় চাক্রিক কাঠামো থাকে যার উপরে ও নিচে সঞ্চারনশীল π আণবিক অরবিটাল বিদ্যমান।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.12784,
+              0.35688,
+              0.87451,
+              0.57007
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "অনুরণন স্থিতিশীলতা।"
+      ],
+      "memory_cue": "অনুরণন স্থিতিশীলতা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "1.5",
+      "title": "অ্যালিফেটিক যৌগের রাসায়নিক ধর্ম",
+      "printed_page": 28,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 38,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12725,
+        0.09918,
+        0.24466,
+        0.12648
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch01",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_5",
+      "pdf_page_end": 48,
+      "overview": "অ্যালিফেটিক বিক্রিয়ায় functional group ও বন্ধনের ধরন প্রধান নিয়ামক।",
+      "description_blocks": [
+        {
+          "text": "অ্যালকেনের substitution, অসম্পৃক্তের addition ও group transformation আলাদা করে পড়ো। reagent ও conditions বদলালে product বদলাতে পারে।",
+          "pdf_page": 38,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "substrate + reagent + condition → product।",
+          "pdf_page": 38,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• জৈব যৌগের বিক্রিয়া সংঘটনের বিভিন্ন দিক ও গুরুত্বপূর্ণ বিষয় সম্পর্কে বর্ণনা করতে পারবেন।",
+          "pdf_page": 38
+        },
+        {
+          "text": "• অ্যালিফেটিক যৌগে সংঘটিত বিভিন্ন বিক্রিয়া ও এদের কৌশল ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 38
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_5_recall01",
+          "question": "C=C বন্ধনের পরিচিত বিক্রিয়ার ধরন কী?",
+          "answer": "সংযোজন।",
+          "source_pdf_page": 38,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0038.webp",
+      "source_pdf_pages": [
+        38,
+        47
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0038_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0038_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0039_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0040_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0041_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0041_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0042_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0042_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0042_03",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0043_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0043_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0043_03",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0044_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0044_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0044_03",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0045_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0045_02",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0045_03",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0046_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0047_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ফ্রি-রেডিক্যাল : বিজোড় ইলেকট্রনযুক্ত পরমাণু বা মুলককে ফ্রি-রেডিক্যাল বলে।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11804,
+              0.12936,
+              0.86961,
+              0.53643
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কার্বোনিয়াম আয়ন : ধনাত্মক আধানযুক্ত কার্বন পরমাণু সংবলিত আয়নকে কার্বোনিয়াম আয়ন বলা হয়।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11804,
+              0.12936,
+              0.86961,
+              0.53643
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কার্বানায়ন : ঋণাত্মক আধানযুক্ত কার্বন পরমাণু সংবলিত আয়নকে কার্বানায়ন বলে।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11804,
+              0.12936,
+              0.86961,
+              0.53643
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "{n বিক্রিয়া : জৈব যৌগে নিউক্লিওফাইল দ্বারা প্রতিস্থাপন ঘটলে, সে বিক্রিয়াকে নিউক্লিওফাইল প্রতিস্থাপন বিক্রিয়া বা সংক্ষেপে Sw বিক্রিয়া বলে।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11804,
+              0.12936,
+              0.86961,
+              0.53643
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যথা- • এক-আণবিক নিউক্লিওফিলিক প্রতিস্থাপন বিক্রিয়া (Sw1) • দ্বি-আণবিক নিউক্লিওফিলিক প্রতিস্থাপন বিক্রিয়া (Sw2) • সায়জেফ নীতি : হ্যালোজেনো অ্যালকেনের α- কার্বন সন্নিহিত যে β- কার্বনটিতে কম সংখ্যক H পরমাণু থাকে সেই β- কার্বনের H পরমাণু ও α- কার্বনের X পরমাণু মিলে HX অপসারিত হয়ে প্রধান অ্যালকিন গঠিত হয়।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11804,
+              0.12936,
+              0.86961,
+              0.53643
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ইলেকট্রোফাইল : ইলেকট্রনের প্রতি আকৃষ্ট বিকারক সমূহ ইলেকট্রোফাইল।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11804,
+              0.12936,
+              0.86961,
+              0.53643
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ফ্রি-রেডিক্যাল : বিজোড় ইলেকট্রনযুক্ত পরমাণু বা মুলককে ফ্রি-রেডিক্যাল বলে।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11804,
+              0.12936,
+              0.86961,
+              0.53643
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কার্বোনিয়াম আয়ন : ধনাত্মক আধানযুক্ত কার্বন পরমাণু সংবলিত আয়নকে কার্বোনিয়াম আয়ন বলা হয়।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11804,
+              0.12936,
+              0.86961,
+              0.53643
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কার্বানায়ন : ঋণাত্মক আধানযুক্ত কার্বন পরমাণু সংবলিত আয়নকে কার্বানায়ন বলে।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11804,
+              0.12936,
+              0.86961,
+              0.53643
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "{n বিক্রিয়া : জৈব যৌগে নিউক্লিওফাইল দ্বারা প্রতিস্থাপন ঘটলে, সে বিক্রিয়াকে নিউক্লিওফাইল প্রতিস্থাপন বিক্রিয়া বা সংক্ষেপে Sw বিক্রিয়া বলে।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11804,
+              0.12936,
+              0.86961,
+              0.53643
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ফ্রি-রেডিক্যাল : বিজোড় ইলেকট্রনযুক্ত পরমাণু বা মুলককে ফ্রি-রেডিক্যাল বলে।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11804,
+              0.12936,
+              0.86961,
+              0.53643
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কার্বানায়ন : ঋণাত্মক আধানযুক্ত কার্বন পরমাণু সংবলিত আয়নকে কার্বানায়ন বলে।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11804,
+              0.12936,
+              0.86961,
+              0.53643
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "{n বিক্রিয়া : জৈব যৌগে নিউক্লিওফাইল দ্বারা প্রতিস্থাপন ঘটলে, সে বিক্রিয়াকে নিউক্লিওফাইল প্রতিস্থাপন বিক্রিয়া বা সংক্ষেপে Sw বিক্রিয়া বলে।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11804,
+              0.12936,
+              0.86961,
+              0.53643
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "যথা- • এক-আণবিক নিউক্লিওফিলিক প্রতিস্থাপন বিক্রিয়া (Sw1) • দ্বি-আণবিক নিউক্লিওফিলিক প্রতিস্থাপন বিক্রিয়া (Sw2) • সায়জেফ নীতি : হ্যালোজেনো অ্যালকেনের α- কার্বন সন্নিহিত যে β- কার্বনটিতে কম সংখ্যক H পরমাণু থাকে সেই β- কার্বনের H পরমাণু ও α- কার্বনের X পরমাণু মিলে HX অপসারিত হয়ে প্রধান অ্যালকিন গঠিত হয়।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11804,
+              0.12936,
+              0.86961,
+              0.53643
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "substrate + reagent + condition → product।"
+      ],
+      "memory_cue": "substrate + reagent + condition → product।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "1.6",
+      "title": "অ্যারোমেটিক যৌগের রাসায়নিক ধর্ম",
+      "printed_page": 38,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 48,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.12765,
+        0.096,
+        0.2443,
+        0.1233
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch01",
+      "lesson_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_6",
+      "pdf_page_end": 54,
+      "overview": "benzene-জাতীয় অ্যারোমেটিক যৌগে electrophilic substitution গুরুত্বপূর্ণ।",
+      "description_blocks": [
+        {
+          "text": "ring-এর স্থিতিশীলতা বজায় রেখে H-এর জায়গায় অন্য group বসতে পারে। আগে থাকা substituent rate ও position প্রভাবিত করে।",
+          "pdf_page": 48,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ring reaction ও side-chain reaction আলাদা।",
+          "pdf_page": 48,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অ্যারোমেটিক যৌগের বিভিন্ন ধরণের বিক্রিয়া ও এদের কৌশল বর্ণনা করতে পারবেন।",
+          "pdf_page": 48
+        },
+        {
+          "text": "• বেনজিনের বহু প্রতিস্থাপন বিক্রিয়া ও ওরিয়েন্টেশন ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 48
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_6_recall01",
+          "question": "benzene-এ সাধারণ substitution-এ aromatic ring নষ্ট হয়?",
+          "answer": "সামগ্রিক উৎপাদে aromaticity সাধারণত বজায় থাকে।",
+          "source_pdf_page": 48,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_2_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0048.webp",
+      "source_pdf_pages": [
+        48,
+        53
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_2_bn_eq_p0049_01",
+        "hsc_bou_chemistry_paper_2_bn_eq_p0054_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অ্যারোমেটিক যৌগের কতিপয় ইলেকট্রোফিলিক সংযোজন বিক্রিয়া নিম্নে আলোচনা করা হলোঃ 1. হাইড্রোজেন সংযোজন : 180 −200 C তাপমাত্রায় নিকেল প্রভাবকের উপস্থিতিতে বেনজিনের সাথে হাইড্রোজেনের সংযোজন বিক্রিয়ায় সাইক্লোহেক্সেন উৎপন্ন হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.11767,
+              0.30902,
+              0.88804,
+              0.57545
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হ্যালোজেনেশন : হ্যালোজেন পরমাণু দ্বারা জৈব যৌগেরHপরমাণু প্রতিস্থাপনের বিক্রিয়া হলো হ্যালোজেনেশন।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.10843,
+              0.3087,
+              0.86941,
+              0.53333
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ওজোনাইড গঠন : সাধারণ তাপমাত্রায় বেনজিনের সাথে ওজোনের সংযোজন বিক্রিয়া বেনজিন ট্রাইওজোনাইড গঠিত হয়।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.10843,
+              0.3087,
+              0.86941,
+              0.53333
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অর্থো-প্যারা নির্দেশক : বেনজিন বলয়ে বিদ্যমান যে সব প্রতিস্থাপক পরবর্তী আগমনকারী প্রতিস্থাপককে অর্থো ও প্যারা অবস্থান নির্দেশ করে তাদের অর্থো-প্যারা নির্দেশক বলে।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.10843,
+              0.3087,
+              0.86941,
+              0.53333
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "নাইট্রেশন :নাইট্রো মূলক দ্বারা জৈব যৌগের Hপরমাণু প্রতিস্থাপনের বিক্রিয়া।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.10843,
+              0.3087,
+              0.86941,
+              0.53333
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "মেটা নির্দেশক :বেনজিন বলয়ে উপস্থিত যে সব প্রতিস্থাপক মূলক পরবর্তী আগমনকারী মূলককে মেটা অবস্থান নির্দেশ করে তারা মেটা নিদের্শক।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.10843,
+              0.3087,
+              0.86941,
+              0.53333
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অ্যারোমেটিক যৌগের কতিপয় ইলেকট্রোফিলিক সংযোজন বিক্রিয়া নিম্নে আলোচনা করা হলোঃ 1. হাইড্রোজেন সংযোজন : 180 −200 C তাপমাত্রায় নিকেল প্রভাবকের উপস্থিতিতে বেনজিনের সাথে হাইড্রোজেনের সংযোজন বিক্রিয়ায় সাইক্লোহেক্সেন উৎপন্ন হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.11767,
+              0.30902,
+              0.88804,
+              0.57545
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হ্যালোজেনেশন : হ্যালোজেন পরমাণু দ্বারা জৈব যৌগেরHপরমাণু প্রতিস্থাপনের বিক্রিয়া হলো হ্যালোজেনেশন।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.10843,
+              0.3087,
+              0.86941,
+              0.53333
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ওজোনাইড গঠন : সাধারণ তাপমাত্রায় বেনজিনের সাথে ওজোনের সংযোজন বিক্রিয়া বেনজিন ট্রাইওজোনাইড গঠিত হয়।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.10843,
+              0.3087,
+              0.86941,
+              0.53333
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অর্থো-প্যারা নির্দেশক : বেনজিন বলয়ে বিদ্যমান যে সব প্রতিস্থাপক পরবর্তী আগমনকারী প্রতিস্থাপককে অর্থো ও প্যারা অবস্থান নির্দেশ করে তাদের অর্থো-প্যারা নির্দেশক বলে।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.10843,
+              0.3087,
+              0.86941,
+              0.53333
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অ্যারোমেটিক যৌগের কতিপয় ইলেকট্রোফিলিক সংযোজন বিক্রিয়া নিম্নে আলোচনা করা হলোঃ 1. হাইড্রোজেন সংযোজন : 180 −200 C তাপমাত্রায় নিকেল প্রভাবকের উপস্থিতিতে বেনজিনের সাথে হাইড্রোজেনের সংযোজন বিক্রিয়ায় সাইক্লোহেক্সেন উৎপন্ন হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.11767,
+              0.30902,
+              0.88804,
+              0.57545
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হ্যালোজেনেশন : হ্যালোজেন পরমাণু দ্বারা জৈব যৌগেরHপরমাণু প্রতিস্থাপনের বিক্রিয়া হলো হ্যালোজেনেশন।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.10843,
+              0.3087,
+              0.86941,
+              0.53333
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অর্থো-প্যারা নির্দেশক : বেনজিন বলয়ে বিদ্যমান যে সব প্রতিস্থাপক পরবর্তী আগমনকারী প্রতিস্থাপককে অর্থো ও প্যারা অবস্থান নির্দেশ করে তাদের অর্থো-প্যারা নির্দেশক বলে।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.10843,
+              0.3087,
+              0.86941,
+              0.53333
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ring reaction ও side-chain reaction আলাদা।"
+      ],
+      "memory_cue": "ring reaction ও side-chain reaction আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

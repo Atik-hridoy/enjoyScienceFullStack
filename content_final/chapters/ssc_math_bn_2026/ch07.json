@@ -1,0 +1,713 @@
+{
+  "chapter_id": "ssc_math_bn_2026_ch07",
+  "number": "7",
+  "title": "ব্যবহারিক জ্যামিতি",
+  "pdf_page_start": 141,
+  "pdf_page_end": 156,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_math_bn_2026_ch07_concept01",
+      "chapter_id": "ssc_math_bn_2026_ch07",
+      "number": "7.1",
+      "title": "ত্রিভুজ অঙ্কন",
+      "pdf_page_start": 141,
+      "heading_line": 12,
+      "heading_bbox": [
+        0.09862,
+        0.62842,
+        0.24966,
+        0.66211
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 156,
+      "overview": "ত্রিভুজ অঙ্কনে প্রদত্ত বাহু-কোণের তথ্যকে নির্দিষ্ট ধাপে ব্যবহার করতে হয়।",
+      "description_blocks": [
+        {
+          "text": "প্রথমে সম্ভাব্য খসড়া আঁকো, তারপর স্কেল-কম্পাসে নির্মাণ করো। অঙ্কন কেন সব শর্ত পূরণ করে তার যুক্তিও দরকার।",
+          "pdf_page": 141,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অঙ্কন, বিবরণ ও প্রমাণ একসঙ্গে।",
+          "pdf_page": 141,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch07_concept01_recall01",
+          "question": "তিন বাহু জানা থাকলে কোন মৌলিক শর্ত পরীক্ষা করবে?",
+          "answer": "ত্রিভুজের অসমতা।",
+          "source_pdf_page": 141,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0141.webp",
+      "source_pdf_pages": [
+        141,
+        143,
+        149,
+        150
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0143_01",
+        "ssc_math_bn_2026_eq_p0144_01",
+        "ssc_math_bn_2026_eq_p0145_01",
+        "ssc_math_bn_2026_eq_p0145_02",
+        "ssc_math_bn_2026_eq_p0146_01",
+        "ssc_math_bn_2026_eq_p0146_02",
+        "ssc_math_bn_2026_eq_p0146_03",
+        "ssc_math_bn_2026_eq_p0147_01",
+        "ssc_math_bn_2026_eq_p0147_02",
+        "ssc_math_bn_2026_eq_p0148_01",
+        "ssc_math_bn_2026_eq_p0151_01",
+        "ssc_math_bn_2026_eq_p0151_02",
+        "ssc_math_bn_2026_eq_p0152_01",
+        "ssc_math_bn_2026_eq_p0152_02",
+        "ssc_math_bn_2026_eq_p0153_01",
+        "ssc_math_bn_2026_eq_p0153_02",
+        "ssc_math_bn_2026_eq_p0154_01",
+        "ssc_math_bn_2026_eq_p0155_01",
+        "ssc_math_bn_2026_eq_p0155_02",
+        "ssc_math_bn_2026_eq_p0156_01",
+        "ssc_math_bn_2026_eq_p0156_02",
+        "ssc_math_bn_2026_eq_p0156_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যেমন, ত্রিভুজের তিন কোণের সমষ্টি দুই সমকোণ বলে এর যেকোনো দুইটি কোণের মান দেওয়া থাকলে তৃতীয় কোণটির মান বের করা যায়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার, ত্রিভুজের সর্বসমতা সংক্রান্ত উপপাদ্যগুলো থেকে দেখা যায় যে, কোনো ত্রিভুজের তিনটি বাহু ও তিনটি কোণ অর্থাৎ ছয়টির মধ্যে কেবলমাত্র নিম্নলিখিত তিনটি অপর এক ত্রিভুজের অনুরূপ তিনটি অংশের সমান হলেই ত্রিভুজ দুইটি সর্বসম হয়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে কোনো ত্রিভুজের আকার ও আকৃতি নির্দিষ্ট করার জন্য সবগুলো বাহু ও কোণের প্রয়োজন হয় না।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনেক সময় ত্রিভুজ আঁকার জন্য এমন তিনটি উপাত্ত দেওয়া থাকে, যাদের সাহায্যে বিভিন্ন অঙ্কনের মাধ্যমে ব্রিভুজটি নির্ধারণ করা যায়।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.09862,
+              0.32842,
+              0.89586,
+              0.37526
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার কিছু ক্ষেত্রে ত্রিভুজ অক্কনের মাধ্যমে চতুর্ভূুজ আঁকা হয়।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.10345,
+              0.72632,
+              0.89793,
+              0.82053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ, তাতে পাঁচটি উপাত্ত; যথা: বর্ণের চার সমান বাহু ও এক কোণ (সমকোণ) নির্দিষ্ট হয়।",
+            "pdf_page": 150,
+            "bbox_normalized": [
+              0.10069,
+              0.68526,
+              0.90069,
+              0.82474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যেমন, ত্রিভুজের তিন কোণের সমষ্টি দুই সমকোণ বলে এর যেকোনো দুইটি কোণের মান দেওয়া থাকলে তৃতীয় কোণটির মান বের করা যায়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার, ত্রিভুজের সর্বসমতা সংক্রান্ত উপপাদ্যগুলো থেকে দেখা যায় যে, কোনো ত্রিভুজের তিনটি বাহু ও তিনটি কোণ অর্থাৎ ছয়টির মধ্যে কেবলমাত্র নিম্নলিখিত তিনটি অপর এক ত্রিভুজের অনুরূপ তিনটি অংশের সমান হলেই ত্রিভুজ দুইটি সর্বসম হয়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে কোনো ত্রিভুজের আকার ও আকৃতি নির্দিষ্ট করার জন্য সবগুলো বাহু ও কোণের প্রয়োজন হয় না।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনেক সময় ত্রিভুজ আঁকার জন্য এমন তিনটি উপাত্ত দেওয়া থাকে, যাদের সাহায্যে বিভিন্ন অঙ্কনের মাধ্যমে ব্রিভুজটি নির্ধারণ করা যায়।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.09862,
+              0.32842,
+              0.89586,
+              0.37526
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যেমন, ত্রিভুজের তিন কোণের সমষ্টি দুই সমকোণ বলে এর যেকোনো দুইটি কোণের মান দেওয়া থাকলে তৃতীয় কোণটির মান বের করা যায়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অঙ্কন, বিবরণ ও প্রমাণ একসঙ্গে।"
+      ],
+      "memory_cue": "অঙ্কন, বিবরণ ও প্রমাণ একসঙ্গে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch07_concept02",
+      "chapter_id": "ssc_math_bn_2026_ch07",
+      "number": "7.2",
+      "title": "চতুর্ভুজ অঙ্কন",
+      "pdf_page_start": 141,
+      "heading_line": 12,
+      "heading_bbox": [
+        0.09862,
+        0.62842,
+        0.24966,
+        0.66211
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 156,
+      "overview": "চতুর্ভুজ অঙ্কনে পর্যাপ্ত স্বাধীন মাপ ও সম্পর্ক প্রয়োজন।",
+      "description_blocks": [
+        {
+          "text": "কর্ণ এঁকে দুই ত্রিভুজে ভাগ করলে অনেক অঙ্কন সহজ হয়। প্রদত্ত মাপগুলো সামঞ্জস্যপূর্ণ হতে হবে।",
+          "pdf_page": 141,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কর্ণ দিয়ে সমস্যাকে দুই ত্রিভুজে ভাঙো।",
+          "pdf_page": 141,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch07_concept02_recall01",
+          "question": "শুধু চার বাহু জানলেই সব চতুর্ভুজ অনন্যভাবে আঁকা যায়?",
+          "answer": "না।",
+          "source_pdf_page": 141,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0141.webp",
+      "source_pdf_pages": [
+        141,
+        143,
+        144,
+        149,
+        150
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0143_01",
+        "ssc_math_bn_2026_eq_p0144_01",
+        "ssc_math_bn_2026_eq_p0145_01",
+        "ssc_math_bn_2026_eq_p0145_02",
+        "ssc_math_bn_2026_eq_p0146_01",
+        "ssc_math_bn_2026_eq_p0146_02",
+        "ssc_math_bn_2026_eq_p0146_03",
+        "ssc_math_bn_2026_eq_p0147_01",
+        "ssc_math_bn_2026_eq_p0147_02",
+        "ssc_math_bn_2026_eq_p0148_01",
+        "ssc_math_bn_2026_eq_p0151_01",
+        "ssc_math_bn_2026_eq_p0151_02",
+        "ssc_math_bn_2026_eq_p0152_01",
+        "ssc_math_bn_2026_eq_p0152_02",
+        "ssc_math_bn_2026_eq_p0153_01",
+        "ssc_math_bn_2026_eq_p0153_02",
+        "ssc_math_bn_2026_eq_p0154_01",
+        "ssc_math_bn_2026_eq_p0155_01",
+        "ssc_math_bn_2026_eq_p0155_02",
+        "ssc_math_bn_2026_eq_p0156_01",
+        "ssc_math_bn_2026_eq_p0156_02",
+        "ssc_math_bn_2026_eq_p0156_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যেমন, ত্রিভুজের তিন কোণের সমষ্টি দুই সমকোণ বলে এর যেকোনো দুইটি কোণের মান দেওয়া থাকলে তৃতীয় কোণটির মান বের করা যায়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার, ত্রিভুজের সর্বসমতা সংক্রান্ত উপপাদ্যগুলো থেকে দেখা যায় যে, কোনো ত্রিভুজের তিনটি বাহু ও তিনটি কোণ অর্থাৎ ছয়টির মধ্যে কেবলমাত্র নিম্নলিখিত তিনটি অপর এক ত্রিভুজের অনুরূপ তিনটি অংশের সমান হলেই ত্রিভুজ দুইটি সর্বসম হয়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনেক সময় ত্রিভুজ আঁকার জন্য এমন তিনটি উপাত্ত দেওয়া থাকে, যাদের সাহায্যে বিভিন্ন অঙ্কনের মাধ্যমে ব্রিভুজটি নির্ধারণ করা যায়।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.09862,
+              0.32842,
+              0.89586,
+              0.37526
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অঙ্কন: ১. যেকোনো একটি রশ্মি BF থেকে ভূমি a এর সমান E করে BC রেখাংশ কেটে নিই।",
+            "pdf_page": 144,
+            "bbox_normalized": [
+              0.10069,
+              0.68737,
+              0.87931,
+              0.81632
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার কিছু ক্ষেত্রে ত্রিভুজ অক্কনের মাধ্যমে চতুর্ভূুজ আঁকা হয়।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.10345,
+              0.72632,
+              0.89793,
+              0.82053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ, তাতে পাঁচটি উপাত্ত; যথা: বর্ণের চার সমান বাহু ও এক কোণ (সমকোণ) নির্দিষ্ট হয়।",
+            "pdf_page": 150,
+            "bbox_normalized": [
+              0.10069,
+              0.68526,
+              0.90069,
+              0.82474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যেমন, ত্রিভুজের তিন কোণের সমষ্টি দুই সমকোণ বলে এর যেকোনো দুইটি কোণের মান দেওয়া থাকলে তৃতীয় কোণটির মান বের করা যায়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার, ত্রিভুজের সর্বসমতা সংক্রান্ত উপপাদ্যগুলো থেকে দেখা যায় যে, কোনো ত্রিভুজের তিনটি বাহু ও তিনটি কোণ অর্থাৎ ছয়টির মধ্যে কেবলমাত্র নিম্নলিখিত তিনটি অপর এক ত্রিভুজের অনুরূপ তিনটি অংশের সমান হলেই ত্রিভুজ দুইটি সর্বসম হয়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনেক সময় ত্রিভুজ আঁকার জন্য এমন তিনটি উপাত্ত দেওয়া থাকে, যাদের সাহায্যে বিভিন্ন অঙ্কনের মাধ্যমে ব্রিভুজটি নির্ধারণ করা যায়।",
+            "pdf_page": 143,
+            "bbox_normalized": [
+              0.09862,
+              0.32842,
+              0.89586,
+              0.37526
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অঙ্কন: ১. যেকোনো একটি রশ্মি BF থেকে ভূমি a এর সমান E করে BC রেখাংশ কেটে নিই।",
+            "pdf_page": 144,
+            "bbox_normalized": [
+              0.10069,
+              0.68737,
+              0.87931,
+              0.81632
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যেমন, ত্রিভুজের তিন কোণের সমষ্টি দুই সমকোণ বলে এর যেকোনো দুইটি কোণের মান দেওয়া থাকলে তৃতীয় কোণটির মান বের করা যায়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কর্ণ দিয়ে সমস্যাকে দুই ত্রিভুজে ভাঙো।"
+      ],
+      "memory_cue": "কর্ণ দিয়ে সমস্যাকে দুই ত্রিভুজে ভাঙো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch07_concept03",
+      "chapter_id": "ssc_math_bn_2026_ch07",
+      "number": "7.3",
+      "title": "সমান্তরাল রেখা ও লম্ব অঙ্কন",
+      "pdf_page_start": 141,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 156,
+      "overview": "লম্ব ও সমান্তরাল অঙ্কনে সমদূরত্ব ও সমান কোণের বৈশিষ্ট্য কাজে লাগে।",
+      "description_blocks": [
+        {
+          "text": "লম্বদ্বিখণ্ডকের বিন্দুগুলো রেখাংশের দুই প্রান্ত থেকে সমদূরে থাকে। সমান্তরাল অঙ্কনে উপযুক্ত অনুরূপ কোণ নির্মাণ করা যায়।",
+          "pdf_page": 141,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "নির্মাণের ভিত্তি জ্যামিতিক বৈশিষ্ট্য।",
+          "pdf_page": 141,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "> চিত্রের সাহায্যে ত্রিভুজ ও চতুর্ভূজ ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 141
+        },
+        {
+          "text": "> প্রদত্ত উপাত্ত ব্যবহার করে ত্রিভুজ অঙ্কন করতে পারবে;",
+          "pdf_page": 141
+        },
+        {
+          "text": "> প্রদত্ত উপাত্ত ব্যবহার করে DOSE, সামান্তরিক, ট্রাপিজিয়াম অঙ্কন করতে পারবে।",
+          "pdf_page": 141
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch07_concept03_recall01",
+          "question": "লম্বদ্বিখণ্ডক প্রান্তবিন্দু থেকে কেমন দূরত্বে থাকে?",
+          "answer": "সমান দূরত্বে।",
+          "source_pdf_page": 141,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0141.webp",
+      "source_pdf_pages": [
+        141,
+        149,
+        150
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0143_01",
+        "ssc_math_bn_2026_eq_p0144_01",
+        "ssc_math_bn_2026_eq_p0145_01",
+        "ssc_math_bn_2026_eq_p0145_02",
+        "ssc_math_bn_2026_eq_p0146_01",
+        "ssc_math_bn_2026_eq_p0146_02",
+        "ssc_math_bn_2026_eq_p0146_03",
+        "ssc_math_bn_2026_eq_p0147_01",
+        "ssc_math_bn_2026_eq_p0147_02",
+        "ssc_math_bn_2026_eq_p0148_01",
+        "ssc_math_bn_2026_eq_p0151_01",
+        "ssc_math_bn_2026_eq_p0151_02",
+        "ssc_math_bn_2026_eq_p0152_01",
+        "ssc_math_bn_2026_eq_p0152_02",
+        "ssc_math_bn_2026_eq_p0153_01",
+        "ssc_math_bn_2026_eq_p0153_02",
+        "ssc_math_bn_2026_eq_p0154_01",
+        "ssc_math_bn_2026_eq_p0155_01",
+        "ssc_math_bn_2026_eq_p0155_02",
+        "ssc_math_bn_2026_eq_p0156_01",
+        "ssc_math_bn_2026_eq_p0156_02",
+        "ssc_math_bn_2026_eq_p0156_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এ ধরনের জ্যামিতিক অঙ্কনে শুধু স্কেল ও পেদ্সিল কম্পাসের সাহায্য নেওয়া হয়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.29895,
+              0.9,
+              0.43737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু কখনো কখনো জ্যামিতিক চিত্র সুক্্মভাবে অস্কনের প্রয়োজন হয়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.29895,
+              0.9,
+              0.43737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন, ত্রিভুজের তিন কোণের সমষ্টি দুই সমকোণ বলে এর যেকোনো দুইটি কোণের মান দেওয়া থাকলে তৃতীয় কোণটির মান বের করা যায়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার, ত্রিভুজের সর্বসমতা সংক্রান্ত উপপাদ্যগুলো থেকে দেখা যায় যে, কোনো ত্রিভুজের তিনটি বাহু ও তিনটি কোণ অর্থাৎ ছয়টির মধ্যে কেবলমাত্র নিম্নলিখিত তিনটি অপর এক ত্রিভুজের অনুরূপ তিনটি অংশের সমান হলেই ত্রিভুজ দুইটি সর্বসম হয়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার কিছু ক্ষেত্রে ত্রিভুজ অক্কনের মাধ্যমে চতুর্ভূুজ আঁকা হয়।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.10345,
+              0.72632,
+              0.89793,
+              0.82053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ, তাতে পাঁচটি উপাত্ত; যথা: বর্ণের চার সমান বাহু ও এক কোণ (সমকোণ) নির্দিষ্ট হয়।",
+            "pdf_page": 150,
+            "bbox_normalized": [
+              0.10069,
+              0.68526,
+              0.90069,
+              0.82474
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এ ধরনের জ্যামিতিক অঙ্কনে শুধু স্কেল ও পেদ্সিল কম্পাসের সাহায্য নেওয়া হয়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.29895,
+              0.9,
+              0.43737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু কখনো কখনো জ্যামিতিক চিত্র সুক্্মভাবে অস্কনের প্রয়োজন হয়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.29895,
+              0.9,
+              0.43737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন, ত্রিভুজের তিন কোণের সমষ্টি দুই সমকোণ বলে এর যেকোনো দুইটি কোণের মান দেওয়া থাকলে তৃতীয় কোণটির মান বের করা যায়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার, ত্রিভুজের সর্বসমতা সংক্রান্ত উপপাদ্যগুলো থেকে দেখা যায় যে, কোনো ত্রিভুজের তিনটি বাহু ও তিনটি কোণ অর্থাৎ ছয়টির মধ্যে কেবলমাত্র নিম্নলিখিত তিনটি অপর এক ত্রিভুজের অনুরূপ তিনটি অংশের সমান হলেই ত্রিভুজ দুইটি সর্বসম হয়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যেমন, ত্রিভুজের তিন কোণের সমষ্টি দুই সমকোণ বলে এর যেকোনো দুইটি কোণের মান দেওয়া থাকলে তৃতীয় কোণটির মান বের করা যায়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.1,
+              0.67842,
+              0.90069,
+              0.84158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "নির্মাণের ভিত্তি জ্যামিতিক বৈশিষ্ট্য।"
+      ],
+      "memory_cue": "নির্মাণের ভিত্তি জ্যামিতিক বৈশিষ্ট্য।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    }
+  ]
+}

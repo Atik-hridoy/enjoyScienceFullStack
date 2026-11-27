@@ -1,0 +1,2067 @@
+{
+  "chapter_id": "ssc_physics_bn_2026_ch02",
+  "number": "2",
+  "title": "গতি",
+  "pdf_page_start": 37,
+  "pdf_page_end": 66,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_physics_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_2_1",
+      "chapter_id": "ssc_physics_bn_2026_ch02",
+      "number": "2.1",
+      "title": "স্থিতি এবং গতি",
+      "pdf_page_start": 39,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10414,
+        0.15895,
+        0.58759,
+        0.18368
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Rest and Motion",
+      "pdf_page_end": 40,
+      "ocr_title": "স্থিতি এবং গতি",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "কোনো প্রসঙ্গ কাঠামোর তুলনায় অবস্থান বদলালে বস্তু গতিশীল।",
+      "description_blocks": [
+        {
+          "text": "একই বস্তু একটি কাঠামোয় স্থির ও অন্যটিতে গতিশীল হতে পারে। গতি বর্ণনায় অবস্থান, দিক ও সময় নির্দিষ্ট করা প্রয়োজন।",
+          "pdf_page": 39,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "স্থিতি ও গতি আপেক্ষিক।",
+          "pdf_page": 39,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "পৃথিবী পৃষ্ঠের একটা অবস্থান বর্ণনা করতে আমরা কী পরিমাণ জটিলতায় পড়ে যাব কেউ চিন্তা",
+          "pdf_page": 40
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_1_recall01",
+          "question": "চলন্ত বাসের যাত্রী পাশের আসনের তুলনায় কেমন?",
+          "answer": "স্থির থাকতে পারেন, যদিও রাস্তার তুলনায় গতিশীল।",
+          "source_pdf_page": 39,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0039.webp",
+      "source_pdf_pages": [
+        39,
+        40
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তোমার বাসার গেইটটি কোথায় সেটি আমাদের জানা থাকলেও আমরা বলতে পারব না স্কুলটি সেখান থেকে ঠিক কোন দিকে এক কিলোমিটার wa কিন্তু তুমি যদি বলো, স্কুলটি তোমার বাসার গেইট থেকে পূর্ব দিকে এক কিলোমিটার দূরে তাহলেই শুধু আমরা সুনির্দিষ্ভাবে তোমার স্কুলের অবস্থানটি জানতে পারব।",
+            "pdf_page": 39,
+            "bbox_normalized": [
+              0.09379,
+              0.27263,
+              0.90345,
+              0.67895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাহলে অবশ্যই দূরত্ব এবং দিকটির ভিন্ন মান হতো কিন্তু অবস্থানটি অবশ্যই এই নতুন প্রসঙ্গ বিন্দুর সাপেক্ষে বলে দিতে পারতাম।",
+            "pdf_page": 39,
+            "bbox_normalized": [
+              0.09379,
+              0.27263,
+              0.90345,
+              0.67895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ কোনো কিছুর অবস্থান বলতে হলে সেটি বলতে হয় কোনো একটি প্রসঙ্গ বিন্দুর সাপেক্ষে।",
+            "pdf_page": 39,
+            "bbox_normalized": [
+              0.09379,
+              0.27263,
+              0.90345,
+              0.67895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমার চেয়ারটাকে যদি প্রসঙ্গ বা মূল বিন্দু ধরে নিই,তাহলে নিশ্চিতভাবে বলা যেতে পারে তোমার বন্ধুর অবস্থানের কোনো পরিবর্তন হচ্ছে না।",
+            "pdf_page": 39,
+            "bbox_normalized": [
+              0.09862,
+              0.69105,
+              0.89862,
+              0.79158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই আমরা বলতে পারি, যদি কোনো একটি মূল বিন্দুর সাপেক্ষে কোনো বস্তুর অবস্থানের পরিবর্তন হয়, তাহলে সেই বস্তুটি এ বিন্দুর সাপেক্ষে গতিশীল।",
+            "pdf_page": 40,
+            "bbox_normalized": [
+              0.09862,
+              0.12947,
+              0.90069,
+              0.23053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবীর পৃষ্ঠে কোনো কিছুকে মূল বিন্দু ধরে নিলে একজন আপত্তি করে বলতে পারে পৃথিবী তো স্থির নয় সেটা নিজের অক্ষের উপর ঘুরছে কাজেই পৃথিবী পৃষ্ঠের সবকিছু ঘুরছে ।",
+            "pdf_page": 40,
+            "bbox_normalized": [
+              0.09862,
+              0.26789,
+              0.90069,
+              0.54158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তোমার বাসার গেইটটি কোথায় সেটি আমাদের জানা থাকলেও আমরা বলতে পারব না স্কুলটি সেখান থেকে ঠিক কোন দিকে এক কিলোমিটার wa কিন্তু তুমি যদি বলো, স্কুলটি তোমার বাসার গেইট থেকে পূর্ব দিকে এক কিলোমিটার দূরে তাহলেই শুধু আমরা সুনির্দিষ্ভাবে তোমার স্কুলের অবস্থানটি জানতে পারব।",
+            "pdf_page": 39,
+            "bbox_normalized": [
+              0.09379,
+              0.27263,
+              0.90345,
+              0.67895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাহলে অবশ্যই দূরত্ব এবং দিকটির ভিন্ন মান হতো কিন্তু অবস্থানটি অবশ্যই এই নতুন প্রসঙ্গ বিন্দুর সাপেক্ষে বলে দিতে পারতাম।",
+            "pdf_page": 39,
+            "bbox_normalized": [
+              0.09379,
+              0.27263,
+              0.90345,
+              0.67895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ কোনো কিছুর অবস্থান বলতে হলে সেটি বলতে হয় কোনো একটি প্রসঙ্গ বিন্দুর সাপেক্ষে।",
+            "pdf_page": 39,
+            "bbox_normalized": [
+              0.09379,
+              0.27263,
+              0.90345,
+              0.67895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমার চেয়ারটাকে যদি প্রসঙ্গ বা মূল বিন্দু ধরে নিই,তাহলে নিশ্চিতভাবে বলা যেতে পারে তোমার বন্ধুর অবস্থানের কোনো পরিবর্তন হচ্ছে না।",
+            "pdf_page": 39,
+            "bbox_normalized": [
+              0.09862,
+              0.69105,
+              0.89862,
+              0.79158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তোমার বাসার গেইটটি কোথায় সেটি আমাদের জানা থাকলেও আমরা বলতে পারব না স্কুলটি সেখান থেকে ঠিক কোন দিকে এক কিলোমিটার wa কিন্তু তুমি যদি বলো, স্কুলটি তোমার বাসার গেইট থেকে পূর্ব দিকে এক কিলোমিটার দূরে তাহলেই শুধু আমরা সুনির্দিষ্ভাবে তোমার স্কুলের অবস্থানটি জানতে পারব।",
+            "pdf_page": 39,
+            "bbox_normalized": [
+              0.09379,
+              0.27263,
+              0.90345,
+              0.67895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাহলে অবশ্যই দূরত্ব এবং দিকটির ভিন্ন মান হতো কিন্তু অবস্থানটি অবশ্যই এই নতুন প্রসঙ্গ বিন্দুর সাপেক্ষে বলে দিতে পারতাম।",
+            "pdf_page": 39,
+            "bbox_normalized": [
+              0.09379,
+              0.27263,
+              0.90345,
+              0.67895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ কোনো কিছুর অবস্থান বলতে হলে সেটি বলতে হয় কোনো একটি প্রসঙ্গ বিন্দুর সাপেক্ষে।",
+            "pdf_page": 39,
+            "bbox_normalized": [
+              0.09379,
+              0.27263,
+              0.90345,
+              0.67895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমার চেয়ারটাকে যদি প্রসঙ্গ বা মূল বিন্দু ধরে নিই,তাহলে নিশ্চিতভাবে বলা যেতে পারে তোমার বন্ধুর অবস্থানের কোনো পরিবর্তন হচ্ছে না।",
+            "pdf_page": 39,
+            "bbox_normalized": [
+              0.09862,
+              0.69105,
+              0.89862,
+              0.79158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই আমরা বলতে পারি, যদি কোনো একটি মূল বিন্দুর সাপেক্ষে কোনো বস্তুর অবস্থানের পরিবর্তন হয়, তাহলে সেই বস্তুটি এ বিন্দুর সাপেক্ষে গতিশীল।",
+            "pdf_page": 40,
+            "bbox_normalized": [
+              0.09862,
+              0.12947,
+              0.90069,
+              0.23053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃথিবীর পৃষ্ঠে কোনো কিছুকে মূল বিন্দু ধরে নিলে একজন আপত্তি করে বলতে পারে পৃথিবী তো স্থির নয় সেটা নিজের অক্ষের উপর ঘুরছে কাজেই পৃথিবী পৃষ্ঠের সবকিছু ঘুরছে ।",
+            "pdf_page": 40,
+            "bbox_normalized": [
+              0.09862,
+              0.26789,
+              0.90069,
+              0.54158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "স্থিতি ও গতি আপেক্ষিক।"
+      ],
+      "memory_cue": "স্থিতি ও গতি আপেক্ষিক।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_2_2",
+      "chapter_id": "ssc_physics_bn_2026_ch02",
+      "number": "2.2",
+      "title": "বিভিন্ন প্রকার গতি",
+      "pdf_page_start": 40,
+      "heading_line": 21,
+      "heading_bbox": [
+        0.10483,
+        0.74105,
+        0.73862,
+        0.77263
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Different Types of Motion",
+      "pdf_page_end": 43,
+      "ocr_title": "বিভিন্ন প্রকার গতি",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "চলন, ঘূর্ণন ও স্পন্দন গতির ভিন্ন বিন্যাস।",
+      "description_blocks": [
+        {
+          "text": "সরল পথে চলা, অক্ষের চারপাশে ঘোরা ও সাম্যাবস্থার দুই পাশে দোলা ভিন্ন বৈশিষ্ট্য প্রকাশ করে। একটি বস্তুর একসঙ্গে একাধিক ধরনের গতি থাকতে পারে।",
+          "pdf_page": 40,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "গতি চেনার আগে কোন অংশের পথ দেখছ তা ঠিক করো।",
+          "pdf_page": 40,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_2_recall01",
+          "question": "চলন্ত চাকার গতিতে কোন দুই ধরন থাকে?",
+          "answer": "সমগ্র চাকার চলন ও অক্ষের চারদিকে ঘূর্ণন।",
+          "source_pdf_page": 40,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0040.webp",
+      "source_pdf_pages": [
+        40,
+        41,
+        42
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_2_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            41,
+            42,
+            43
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমরা আমাদের চারপাশে অনেক রকম গতি দেখতে পাই, কোনো কিছু নড়ছে, কোনো কিছু কাঁপছে, কোনো কিছু ঘুরছে, কোনো কিছু সরে যাচ্ছে - এই সবই হচ্ছে নানা রকম গতির উদাহরণ ।",
+            "pdf_page": 40,
+            "bbox_normalized": [
+              0.09862,
+              0.79632,
+              0.89793,
+              0.89632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্ভাব্য গতির ধরনের কোনো শেষ নেই কিন্তু আমরা ইচ্ছা করলে কিছু কিছু গুরুত্বপূর্ণ ধরনের গতির কথা আলাদা করে বলতে পারি।",
+            "pdf_page": 40,
+            "bbox_normalized": [
+              0.09862,
+              0.79632,
+              0.89793,
+              0.89632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি বস্তু যদি একটা নির্দিষ্ট বিন্দু থেকে সমদৃরত্বে থেকে বৃত্তাকার পথে ঘুরতে থাকে, তাহলে তার গতিকে বলে ঘূর্ণন গতি।",
+            "pdf_page": 41,
+            "bbox_normalized": [
+              0.09862,
+              0.28,
+              0.89724,
+              0.38579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বৈদ্যুতিক পাখা, ঘড়ির কাঁটা এগুলো ঘূর্ণন গতির উদাহরণ হলেও চমকপ্রদ একটা উদাহরণ হচ্ছে আকাশের vin চাঁদকে কোনো কিছু দিয়ে পৃথিবীর সাথে বেঁধে রাখা নেই তবু এটা পৃথিবীকে ঘিরে ঘুরছে, শুধু তাই নয়, এটা টুপ করে পৃথিবীতে পড়েও যাচ্ছে না!",
+            "pdf_page": 41,
+            "bbox_normalized": [
+              0.09862,
+              0.28,
+              0.89724,
+              0.38579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো কিছু যদি এমনভাবে চলতে থাকে যেন বস্তুর সকল কণা একই সময় একই দিকে যেতে থাকে তাহলে সেটা হচ্ছে চলন গতি।",
+            "pdf_page": 41,
+            "bbox_normalized": [
+              0.10069,
+              0.43263,
+              0.89931,
+              0.53842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি নির্দিষ্ট সময় পরপর যদি গতির পুনরাবৃত্তি হয়, তবে সেই গতিকে পর্যায়বৃত্ত গতি বলা হয়।",
+            "pdf_page": 42,
+            "bbox_normalized": [
+              0.0931,
+              0.13,
+              0.90414,
+              0.28842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমরা আমাদের চারপাশে অনেক রকম গতি দেখতে পাই, কোনো কিছু নড়ছে, কোনো কিছু কাঁপছে, কোনো কিছু ঘুরছে, কোনো কিছু সরে যাচ্ছে - এই সবই হচ্ছে নানা রকম গতির উদাহরণ ।",
+            "pdf_page": 40,
+            "bbox_normalized": [
+              0.09862,
+              0.79632,
+              0.89793,
+              0.89632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্ভাব্য গতির ধরনের কোনো শেষ নেই কিন্তু আমরা ইচ্ছা করলে কিছু কিছু গুরুত্বপূর্ণ ধরনের গতির কথা আলাদা করে বলতে পারি।",
+            "pdf_page": 40,
+            "bbox_normalized": [
+              0.09862,
+              0.79632,
+              0.89793,
+              0.89632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি বস্তু যদি একটা নির্দিষ্ট বিন্দু থেকে সমদৃরত্বে থেকে বৃত্তাকার পথে ঘুরতে থাকে, তাহলে তার গতিকে বলে ঘূর্ণন গতি।",
+            "pdf_page": 41,
+            "bbox_normalized": [
+              0.09862,
+              0.28,
+              0.89724,
+              0.38579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বৈদ্যুতিক পাখা, ঘড়ির কাঁটা এগুলো ঘূর্ণন গতির উদাহরণ হলেও চমকপ্রদ একটা উদাহরণ হচ্ছে আকাশের vin চাঁদকে কোনো কিছু দিয়ে পৃথিবীর সাথে বেঁধে রাখা নেই তবু এটা পৃথিবীকে ঘিরে ঘুরছে, শুধু তাই নয়, এটা টুপ করে পৃথিবীতে পড়েও যাচ্ছে না!",
+            "pdf_page": 41,
+            "bbox_normalized": [
+              0.09862,
+              0.28,
+              0.89724,
+              0.38579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আমরা আমাদের চারপাশে অনেক রকম গতি দেখতে পাই, কোনো কিছু নড়ছে, কোনো কিছু কাঁপছে, কোনো কিছু ঘুরছে, কোনো কিছু সরে যাচ্ছে - এই সবই হচ্ছে নানা রকম গতির উদাহরণ ।",
+            "pdf_page": 40,
+            "bbox_normalized": [
+              0.09862,
+              0.79632,
+              0.89793,
+              0.89632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্ভাব্য গতির ধরনের কোনো শেষ নেই কিন্তু আমরা ইচ্ছা করলে কিছু কিছু গুরুত্বপূর্ণ ধরনের গতির কথা আলাদা করে বলতে পারি।",
+            "pdf_page": 40,
+            "bbox_normalized": [
+              0.09862,
+              0.79632,
+              0.89793,
+              0.89632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি বস্তু যদি একটা নির্দিষ্ট বিন্দু থেকে সমদৃরত্বে থেকে বৃত্তাকার পথে ঘুরতে থাকে, তাহলে তার গতিকে বলে ঘূর্ণন গতি।",
+            "pdf_page": 41,
+            "bbox_normalized": [
+              0.09862,
+              0.28,
+              0.89724,
+              0.38579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বৈদ্যুতিক পাখা, ঘড়ির কাঁটা এগুলো ঘূর্ণন গতির উদাহরণ হলেও চমকপ্রদ একটা উদাহরণ হচ্ছে আকাশের vin চাঁদকে কোনো কিছু দিয়ে পৃথিবীর সাথে বেঁধে রাখা নেই তবু এটা পৃথিবীকে ঘিরে ঘুরছে, শুধু তাই নয়, এটা টুপ করে পৃথিবীতে পড়েও যাচ্ছে না!",
+            "pdf_page": 41,
+            "bbox_normalized": [
+              0.09862,
+              0.28,
+              0.89724,
+              0.38579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো কিছু যদি এমনভাবে চলতে থাকে যেন বস্তুর সকল কণা একই সময় একই দিকে যেতে থাকে তাহলে সেটা হচ্ছে চলন গতি।",
+            "pdf_page": 41,
+            "bbox_normalized": [
+              0.10069,
+              0.43263,
+              0.89931,
+              0.53842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "গতি চেনার আগে কোন অংশের পথ দেখছ তা ঠিক করো।"
+      ],
+      "memory_cue": "গতি চেনার আগে কোন অংশের পথ দেখছ তা ঠিক করো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_2_3",
+      "chapter_id": "ssc_physics_bn_2026_ch02",
+      "number": "2.3",
+      "title": "স্কেলার ও ভেক্টর রাশি",
+      "pdf_page_start": 43,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10345,
+        0.10789,
+        0.80759,
+        0.13263
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Scalar and Vector Quantities",
+      "pdf_page_end": 44,
+      "ocr_title": "স্কেলার ও ভেক্টর রাশি",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "স্কেলারে মান যথেষ্ট; ভেক্টরে মানের সঙ্গে দিক ও ভেক্টর যোগের নিয়ম লাগে।",
+      "description_blocks": [
+        {
+          "text": "ভর ও সময় স্কেলার; সরণ, বেগ ও বল ভেক্টর। বিপরীতমুখী সমান ভেক্টর যোগে শূন্য হতে পারে।",
+          "pdf_page": 43,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মান একই হলেই ভেক্টর একই নয়।",
+          "pdf_page": 43,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_3_recall01",
+          "question": "দ্রুতি ভেক্টর কি?",
+          "answer": "না; দ্রুতি স্কেলার।",
+          "source_pdf_page": 43,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0043.webp",
+      "source_pdf_pages": [
+        43
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_2_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            43,
+            44
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তাপমাত্রা বোঝানোর জন্য একটি মান বললেই চলে কিন্তু অনেক রাশি আছে, যেগুলোকে একটি মান দিয়ে পুরোপুরি প্রকাশ করা যায় না, হয় তার মানের সাথে একটা দিক বলে দিতে হয়, কিংবা একাধিক মান বলে দিতে হয় যেন সেগুলো মিলিয়ে তার চিত্র২.০৩:/॥ ও ঢ ভেক্টর হুবহু এক, মান এবং দিক দুটোই নির্দিষ্ট করে বোঝা যায়।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.09724,
+              0.17368,
+              0.88,
+              0.56684
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাপমাত্রা ছাড়াও স্কেলারের উদাহরণ হচ্ছে সময়, দৈর্ঘ্য কিংবা ভর।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.09931,
+              0.60789,
+              0.89724,
+              0.70579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা দেখবে অবস্থান ছাড়াও ভেক্টরের উদাহরণ হচ্ছে বেগ কিংবা বল।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.09931,
+              0.60789,
+              0.89724,
+              0.70579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরের অধ্যায়েই এই বেগ এবং বলের সাথে তোমাদের পরিচয় করিয়ে দেওয়া হবে।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.09931,
+              0.60789,
+              0.89724,
+              0.70579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ এগুলো প্রকাশ করতে হলে মানের সাথে সাথে দিকটাও বলে দিতে হয়।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.09931,
+              0.60789,
+              0.89724,
+              0.70579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভেক্টর রাশিকে স্কেলার রাশি থেকে আলাদা করে বোঝানোর জন্য সেটাকে মোটা (Bold) করে লেখা হয় (x, y কিংবা A, ৪)।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.09793,
+              0.71947,
+              0.89862,
+              0.82105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তাপমাত্রা বোঝানোর জন্য একটি মান বললেই চলে কিন্তু অনেক রাশি আছে, যেগুলোকে একটি মান দিয়ে পুরোপুরি প্রকাশ করা যায় না, হয় তার মানের সাথে একটা দিক বলে দিতে হয়, কিংবা একাধিক মান বলে দিতে হয় যেন সেগুলো মিলিয়ে তার চিত্র২.০৩:/॥ ও ঢ ভেক্টর হুবহু এক, মান এবং দিক দুটোই নির্দিষ্ট করে বোঝা যায়।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.09724,
+              0.17368,
+              0.88,
+              0.56684
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাপমাত্রা ছাড়াও স্কেলারের উদাহরণ হচ্ছে সময়, দৈর্ঘ্য কিংবা ভর।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.09931,
+              0.60789,
+              0.89724,
+              0.70579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা দেখবে অবস্থান ছাড়াও ভেক্টরের উদাহরণ হচ্ছে বেগ কিংবা বল।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.09931,
+              0.60789,
+              0.89724,
+              0.70579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরের অধ্যায়েই এই বেগ এবং বলের সাথে তোমাদের পরিচয় করিয়ে দেওয়া হবে।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.09931,
+              0.60789,
+              0.89724,
+              0.70579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তাপমাত্রা বোঝানোর জন্য একটি মান বললেই চলে কিন্তু অনেক রাশি আছে, যেগুলোকে একটি মান দিয়ে পুরোপুরি প্রকাশ করা যায় না, হয় তার মানের সাথে একটা দিক বলে দিতে হয়, কিংবা একাধিক মান বলে দিতে হয় যেন সেগুলো মিলিয়ে তার চিত্র২.০৩:/॥ ও ঢ ভেক্টর হুবহু এক, মান এবং দিক দুটোই নির্দিষ্ট করে বোঝা যায়।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.09724,
+              0.17368,
+              0.88,
+              0.56684
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাপমাত্রা ছাড়াও স্কেলারের উদাহরণ হচ্ছে সময়, দৈর্ঘ্য কিংবা ভর।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.09931,
+              0.60789,
+              0.89724,
+              0.70579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তোমরা দেখবে অবস্থান ছাড়াও ভেক্টরের উদাহরণ হচ্ছে বেগ কিংবা বল।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.09931,
+              0.60789,
+              0.89724,
+              0.70579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরের অধ্যায়েই এই বেগ এবং বলের সাথে তোমাদের পরিচয় করিয়ে দেওয়া হবে।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.09931,
+              0.60789,
+              0.89724,
+              0.70579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ এগুলো প্রকাশ করতে হলে মানের সাথে সাথে দিকটাও বলে দিতে হয়।",
+            "pdf_page": 43,
+            "bbox_normalized": [
+              0.09931,
+              0.60789,
+              0.89724,
+              0.70579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মান একই হলেই ভেক্টর একই নয়।"
+      ],
+      "memory_cue": "মান একই হলেই ভেক্টর একই নয়।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_2_4",
+      "chapter_id": "ssc_physics_bn_2026_ch02",
+      "number": "2.4",
+      "title": "দূরত্ব ও সরণ",
+      "pdf_page_start": 44,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.10552,
+        0.11053,
+        0.69793,
+        0.13579
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Distance and Displacement",
+      "pdf_page_end": 45,
+      "ocr_title": "দূরত্ব ও AAT",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "দূরত্ব মোট পথের দৈর্ঘ্য; সরণ শুরু থেকে শেষের নির্দেশিত অবস্থান পরিবর্তন।",
+      "description_blocks": [
+        {
+          "text": "দূরত্ব কখনো ঋণাত্মক হয় না। বদ্ধ পথে ফিরে এলে সরণ শূন্য হয়, যদিও দূরত্ব অশূন্য হতে পারে।",
+          "pdf_page": 44,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পথ গোনো দূরত্বে, শুরু-শেষ দেখো সরণে।",
+          "pdf_page": 44,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_4_recall01",
+          "question": "এক চক্কর শেষে সরণ কত?",
+          "answer": "শুরুর বিন্দুতে ফিরলে শূন্য।",
+          "source_pdf_page": 44,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0044.webp",
+      "source_pdf_pages": [
+        44
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_2_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            44
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0045_01",
+        "ssc_physics_bn_2026_eq_p0045_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দূরত্ব একটি স্কেলার রাশি, কাজেই A এবং ৪ বিন্দুর ভেতরকার দূরত্ব বোঝানোর জন্য কোনো দিকের কথা বলে দিতে হবে না।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.09931,
+              0.27368,
+              0.49172,
+              0.47737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "A থেকে শুরু করে আঁকাবাঁকা পথে ৪ পর্যন্ত দূরত্ব 4 kim ঠিক একইভাবে ৪ থেকে A পর্যন্ত হচ্ছে 4 km, দুটোই সমান।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.09931,
+              0.84263,
+              0.89724,
+              0.91842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সরণ বলতে বোঝানো হয় A বিন্দুর পথে সাইকেল চালিয়ে যাওয়া।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.1,
+              0.48947,
+              0.87724,
+              0.61579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই ছবিতে সরণের মান 3 km এবং তিরের দিকটি হচ্ছে সরণের দিক।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.1,
+              0.61526,
+              0.89724,
+              0.69158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ সরণ হচ্ছে ভেক্টর রাশি, এর মান এবং দিক দুটিই আছে।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.1,
+              0.61526,
+              0.89724,
+              0.69158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা একটি উদাহরণ দিয়ে দূরত্ব এবং সরণ শব্দ দুটির মাঝে সম্পর্কটি বোঝার চেষ্টা করি।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.1,
+              0.16263,
+              0.9,
+              0.26263
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দূরত্ব একটি স্কেলার রাশি, কাজেই A এবং ৪ বিন্দুর ভেতরকার দূরত্ব বোঝানোর জন্য কোনো দিকের কথা বলে দিতে হবে না।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.09931,
+              0.27368,
+              0.49172,
+              0.47737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "A থেকে শুরু করে আঁকাবাঁকা পথে ৪ পর্যন্ত দূরত্ব 4 kim ঠিক একইভাবে ৪ থেকে A পর্যন্ত হচ্ছে 4 km, দুটোই সমান।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.09931,
+              0.84263,
+              0.89724,
+              0.91842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সরণ বলতে বোঝানো হয় A বিন্দুর পথে সাইকেল চালিয়ে যাওয়া।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.1,
+              0.48947,
+              0.87724,
+              0.61579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই ছবিতে সরণের মান 3 km এবং তিরের দিকটি হচ্ছে সরণের দিক।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.1,
+              0.61526,
+              0.89724,
+              0.69158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দূরত্ব একটি স্কেলার রাশি, কাজেই A এবং ৪ বিন্দুর ভেতরকার দূরত্ব বোঝানোর জন্য কোনো দিকের কথা বলে দিতে হবে না।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.09931,
+              0.27368,
+              0.49172,
+              0.47737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "A থেকে শুরু করে আঁকাবাঁকা পথে ৪ পর্যন্ত দূরত্ব 4 kim ঠিক একইভাবে ৪ থেকে A পর্যন্ত হচ্ছে 4 km, দুটোই সমান।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.09931,
+              0.84263,
+              0.89724,
+              0.91842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সরণ বলতে বোঝানো হয় A বিন্দুর পথে সাইকেল চালিয়ে যাওয়া।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.1,
+              0.48947,
+              0.87724,
+              0.61579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই ছবিতে সরণের মান 3 km এবং তিরের দিকটি হচ্ছে সরণের দিক।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.1,
+              0.61526,
+              0.89724,
+              0.69158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ সরণ হচ্ছে ভেক্টর রাশি, এর মান এবং দিক দুটিই আছে।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.1,
+              0.61526,
+              0.89724,
+              0.69158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পথ গোনো দূরত্বে, শুরু-শেষ দেখো সরণে।"
+      ],
+      "memory_cue": "পথ গোনো দূরত্বে, শুরু-শেষ দেখো সরণে।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_2_5",
+      "chapter_id": "ssc_physics_bn_2026_ch02",
+      "number": "2.5",
+      "title": "দ্রুতি এবং বেগ",
+      "pdf_page_start": 45,
+      "heading_line": 5,
+      "heading_bbox": [
+        0.10069,
+        0.27789,
+        0.60552,
+        0.31
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Speed and Velocity",
+      "pdf_page_end": 48,
+      "ocr_title": "ute এবং বেগ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "দ্রুতি পথ অতিক্রমের হার; বেগ সরণ পরিবর্তনের হার।",
+      "description_blocks": [
+        {
+          "text": "গড় দ্রুতি মোট দূরত্বকে মোট সময় দিয়ে ভাগ করে পাওয়া যায়। গড় বেগে মোট সরণ ব্যবহৃত হয়; দুই মান সব সময় সমান নয়।",
+          "pdf_page": 45,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "গড় দ্রুতি ও গড় বেগে লব আলাদা।",
+          "pdf_page": 45,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_5_recall01",
+          "question": "যাওয়া-ফেরায় গড় বেগ শূন্য হতে পারে?",
+          "answer": "হ্যাঁ; মোট সরণ শূন্য হলে।",
+          "source_pdf_page": 45,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0045.webp",
+      "source_pdf_pages": [
+        45,
+        46
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_2_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            47,
+            48
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0045_01",
+        "ssc_physics_bn_2026_eq_p0045_02",
+        "ssc_physics_bn_2026_eq_p0046_01",
+        "ssc_physics_bn_2026_eq_p0046_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমরা যদি দূরত্ব এবং সরণ এই বিষয় দুটো ভালোভাবে বুঝে থাকি তাহলে, দ্রুতি এবং বেগ নামক রাশি দুটোও খুব সহজে বুঝতে পারব।",
+            "pdf_page": 45,
+            "bbox_normalized": [
+              0.1,
+              0.33526,
+              0.89931,
+              0.45895
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে পদার্থবিজ্ঞানের ভাষায় বেগের একটা সুনির্দিষ্ট অর্থ আছে এবং বেগের পাশাপাশি আমরা BPS (speed) নামে আরো একটা রাশি ব্যবহার করি।",
+            "pdf_page": 45,
+            "bbox_normalized": [
+              0.1,
+              0.33526,
+              0.89931,
+              0.45895
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বেগ যেহেতু ভেক্টর তাই তার দিকটি নির্দিষ্ট করে দিতে হবে।",
+            "pdf_page": 45,
+            "bbox_normalized": [
+              0.10276,
+              0.78421,
+              0.57862,
+              0.80368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রুতি বেশি কিংবা কম হওয়ার কারণে বেগের পরিবর্তন হয়েছে আবার দিক পরিবর্তন হওয়ার কারণেও বেগের পরিবর্তন হয়েছে।",
+            "pdf_page": 46,
+            "bbox_normalized": [
+              0.09793,
+              0.54895,
+              0.89931,
+              0.65105
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন কোনো কিছু সুষম দ্রুতিতে চলে তখন তার তাৎক্ষণিক দ্ুতি এবং গড় Ufo মান একই হয়ে যায়।",
+            "pdf_page": 46,
+            "bbox_normalized": [
+              0.09862,
+              0.78211,
+              0.89862,
+              0.91211
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ, তুমি সাইকেল চালানোর সময় হয়তো কখনো একটু জোরে কখনো একটু আস্তে সাইকেল চালিয়েছ।",
+            "pdf_page": 46,
+            "bbox_normalized": [
+              0.10276,
+              0.43211,
+              0.89793,
+              0.52895
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমরা যদি দূরত্ব এবং সরণ এই বিষয় দুটো ভালোভাবে বুঝে থাকি তাহলে, দ্রুতি এবং বেগ নামক রাশি দুটোও খুব সহজে বুঝতে পারব।",
+            "pdf_page": 45,
+            "bbox_normalized": [
+              0.1,
+              0.33526,
+              0.89931,
+              0.45895
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে পদার্থবিজ্ঞানের ভাষায় বেগের একটা সুনির্দিষ্ট অর্থ আছে এবং বেগের পাশাপাশি আমরা BPS (speed) নামে আরো একটা রাশি ব্যবহার করি।",
+            "pdf_page": 45,
+            "bbox_normalized": [
+              0.1,
+              0.33526,
+              0.89931,
+              0.45895
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বেগ যেহেতু ভেক্টর তাই তার দিকটি নির্দিষ্ট করে দিতে হবে।",
+            "pdf_page": 45,
+            "bbox_normalized": [
+              0.10276,
+              0.78421,
+              0.57862,
+              0.80368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রুতি বেশি কিংবা কম হওয়ার কারণে বেগের পরিবর্তন হয়েছে আবার দিক পরিবর্তন হওয়ার কারণেও বেগের পরিবর্তন হয়েছে।",
+            "pdf_page": 46,
+            "bbox_normalized": [
+              0.09793,
+              0.54895,
+              0.89931,
+              0.65105
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "গড় দ্রুতি ও গড় বেগে লব আলাদা।"
+      ],
+      "memory_cue": "গড় দ্রুতি ও গড় বেগে লব আলাদা।",
+      "formula_ids": [
+        "velocity"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_2_6",
+      "chapter_id": "ssc_physics_bn_2026_ch02",
+      "number": "2.6",
+      "title": "ত্বরণ",
+      "pdf_page_start": 48,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.10414,
+        0.09263,
+        0.20828,
+        0.11316
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 50,
+      "ocr_title": "ত্বরণ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "বেগ পরিবর্তনের হার ত্বরণ।",
+      "description_blocks": [
+        {
+          "text": "মান বা দিক—যেকোনোটি বদলালেই বেগ বদলায়। তাই সমদ্রুতিতে বৃত্তে ঘুরলেও ত্বরণ থাকে।",
+          "pdf_page": 48,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বেগের পরিবর্তন দেখো, শুধু দ্রুতি নয়।",
+          "pdf_page": 48,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_6_recall01",
+          "question": "সমবেগে সরল চলনে ত্বরণ কত?",
+          "answer": "শূন্য।",
+          "source_pdf_page": 48,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0048.webp",
+      "source_pdf_pages": [
+        48,
+        50
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_2_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            48,
+            49
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0049_01",
+        "ssc_physics_bn_2026_eq_p0049_02",
+        "ssc_physics_bn_2026_eq_p0050_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যদি বেগের মান বাড়তে থাকে, তাহলে আমরা বলি বেগের দিকে বম্তুটির ধনাত্মক ত্বরণ হচ্ছে।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.10207,
+              0.43895,
+              0.90414,
+              0.56895
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি বেগের মান কমতে থাকে আমরা বলি বস্তুটির খণাত্মক ত্বরণ বা মন্দন (deceleration) হচ্ছে।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.10207,
+              0.43895,
+              0.90414,
+              0.56895
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমাদের আগের উদাহরণে তুমি যখন আঁকাবাঁকা পথে সাইকেল চালিয়ে গিয়েছ, তখন যতবার তুমি বাঁক নিয়েছ ততবার তোমার বেগের পরিবর্তন হয়েছে অর্থাৎ তোমার ত্বরণ হয়েছে।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.10207,
+              0.26947,
+              0.90207,
+              0.42474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তুমি পুরো পথটুকু সমদ্রুতিতে গিয়ে থাকলেও শুধু দিক পরিবর্তনের জন্য ত্বরণ হয়েছে।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.10207,
+              0.26947,
+              0.90207,
+              0.42474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার ত্বরণ হতে পারে শুধু বেগের মানের (দ্রুতির) পরিবর্তনের কারণে।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.10207,
+              0.43895,
+              0.90414,
+              0.56895
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেটি হচ্ছে মাধ্যাকর্ষণজনিত ত্বরণ (g) পৃথিবীপৃষ্ঠের কাছাকাছি তার মান 9.8 m/s?",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.09586,
+              0.12526,
+              0.90138,
+              0.26421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যদি বেগের মান বাড়তে থাকে, তাহলে আমরা বলি বেগের দিকে বম্তুটির ধনাত্মক ত্বরণ হচ্ছে।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.10207,
+              0.43895,
+              0.90414,
+              0.56895
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি বেগের মান কমতে থাকে আমরা বলি বস্তুটির খণাত্মক ত্বরণ বা মন্দন (deceleration) হচ্ছে।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.10207,
+              0.43895,
+              0.90414,
+              0.56895
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমাদের আগের উদাহরণে তুমি যখন আঁকাবাঁকা পথে সাইকেল চালিয়ে গিয়েছ, তখন যতবার তুমি বাঁক নিয়েছ ততবার তোমার বেগের পরিবর্তন হয়েছে অর্থাৎ তোমার ত্বরণ হয়েছে।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.10207,
+              0.26947,
+              0.90207,
+              0.42474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তুমি পুরো পথটুকু সমদ্রুতিতে গিয়ে থাকলেও শুধু দিক পরিবর্তনের জন্য ত্বরণ হয়েছে।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.10207,
+              0.26947,
+              0.90207,
+              0.42474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যদি বেগের মান বাড়তে থাকে, তাহলে আমরা বলি বেগের দিকে বম্তুটির ধনাত্মক ত্বরণ হচ্ছে।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.10207,
+              0.43895,
+              0.90414,
+              0.56895
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি বেগের মান কমতে থাকে আমরা বলি বস্তুটির খণাত্মক ত্বরণ বা মন্দন (deceleration) হচ্ছে।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.10207,
+              0.43895,
+              0.90414,
+              0.56895
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেটি হচ্ছে মাধ্যাকর্ষণজনিত ত্বরণ (g) পৃথিবীপৃষ্ঠের কাছাকাছি তার মান 9.8 m/s?",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.09586,
+              0.12526,
+              0.90138,
+              0.26421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বেগের পরিবর্তন দেখো, শুধু দ্রুতি নয়।"
+      ],
+      "memory_cue": "বেগের পরিবর্তন দেখো, শুধু দ্রুতি নয়।",
+      "formula_ids": [
+        "acceleration"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_2_7",
+      "chapter_id": "ssc_physics_bn_2026_ch02",
+      "number": "2.7",
+      "title": "গতির সমীকরণ",
+      "pdf_page_start": 50,
+      "heading_line": 8,
+      "heading_bbox": [
+        0.10552,
+        0.27947,
+        0.63034,
+        0.30684
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Equations of Motion",
+      "pdf_page_end": 53,
+      "ocr_title": "গতির সমীকরণ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "সমত্বরণে আদি বেগ, শেষ বেগ, সময় ও সরণের মধ্যে নির্দিষ্ট সম্পর্ক থাকে।",
+      "description_blocks": [
+        {
+          "text": "প্রশ্নে জানা রাশি লিখে প্রয়োজনীয় অজ্ঞাত ছাড়া থাকা সমীকরণ বেছে নাও। ত্বরণ ধ্রুব না হলে এই সরল সূত্রগুলো সরাসরি প্রয়োগ করা যাবে না।",
+          "pdf_page": 50,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দিকের চিহ্ন আগে, সংখ্যা বসানো পরে।",
+          "pdf_page": 50,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_7_recall01",
+          "question": "v²=u²+2as ব্যবহারে সময় জানা প্রয়োজন?",
+          "answer": "না।",
+          "source_pdf_page": 50,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0050.webp",
+      "source_pdf_pages": [
+        50,
+        51,
+        52
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_2_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            51
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0050_01",
+        "ssc_physics_bn_2026_eq_p0051_01",
+        "ssc_physics_bn_2026_eq_p0051_02",
+        "ssc_physics_bn_2026_eq_p0051_03",
+        "ssc_physics_bn_2026_eq_p0051_04",
+        "ssc_physics_bn_2026_eq_p0052_01",
+        "ssc_physics_bn_2026_eq_p0053_01",
+        "ssc_physics_bn_2026_eq_p0053_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যা থেকে বোঝা যাচ্ছে যে সময়ের সাথে সাথে বেগের পরিবর্তন হয়।",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.09724,
+              0.79579,
+              0.89931,
+              0.94158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পুরো সময়টিকে যদি অনেকগুলো OS RE সমান ভাগে ভাগ করা হয়, তাহলে প্রতিটি ক্ষুদ্র সময়কালে অতিক্রান্ত দূরত্ব সমান হয়না, কারণ ত্বরণের দরুণ বস্তুকণার বেগ প্রতি নিয়তই পরিবর্তিত হয়।",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.09724,
+              0.79579,
+              0.89931,
+              0.94158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ সরলরেখা বরাবর সময় (৫) বাদে অন্য রাশিগুলোর ধনাত্মক বা খণাত্বক মান হতে পারে, কিন্তু অন্য কোনো দিক বরাবর হবে না ।",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.09931,
+              0.54158,
+              0.89517,
+              0.62
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখন পর্যন্ত আমরা গতির যে সমীকরণগুলো বের করেছি তার প্রত্যেকটিতেই সময় বা £ আছে।",
+            "pdf_page": 51,
+            "bbox_normalized": [
+              0.10069,
+              0.71737,
+              0.89793,
+              0.79316
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা ইচ্ছে করলে এই সমীকরণগুলো ব্যবহার করে একটা সমীকরণ বের করতে পারি যেখানে t নেই।",
+            "pdf_page": 51,
+            "bbox_normalized": [
+              0.10069,
+              0.71737,
+              0.89793,
+              0.79316
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই সমীকরণটি দেখতে অন্য একটি সাধারণ সমীকরণের মতো হলেও এর মাঝে কিছু চমকপ্রদ পদার্থবিজ্ঞান লুকিয়ে আছে, যেটি আমরা চতুর্থ অধ্যায়ে তোমাদের দেখাব।",
+            "pdf_page": 52,
+            "bbox_normalized": [
+              0.10069,
+              0.09316,
+              0.89862,
+              0.14421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যা থেকে বোঝা যাচ্ছে যে সময়ের সাথে সাথে বেগের পরিবর্তন হয়।",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.09724,
+              0.79579,
+              0.89931,
+              0.94158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পুরো সময়টিকে যদি অনেকগুলো OS RE সমান ভাগে ভাগ করা হয়, তাহলে প্রতিটি ক্ষুদ্র সময়কালে অতিক্রান্ত দূরত্ব সমান হয়না, কারণ ত্বরণের দরুণ বস্তুকণার বেগ প্রতি নিয়তই পরিবর্তিত হয়।",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.09724,
+              0.79579,
+              0.89931,
+              0.94158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ সরলরেখা বরাবর সময় (৫) বাদে অন্য রাশিগুলোর ধনাত্মক বা খণাত্বক মান হতে পারে, কিন্তু অন্য কোনো দিক বরাবর হবে না ।",
+            "pdf_page": 50,
+            "bbox_normalized": [
+              0.09931,
+              0.54158,
+              0.89517,
+              0.62
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখন পর্যন্ত আমরা গতির যে সমীকরণগুলো বের করেছি তার প্রত্যেকটিতেই সময় বা £ আছে।",
+            "pdf_page": 51,
+            "bbox_normalized": [
+              0.10069,
+              0.71737,
+              0.89793,
+              0.79316
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "দিকের চিহ্ন আগে, সংখ্যা বসানো পরে।"
+      ],
+      "memory_cue": "দিকের চিহ্ন আগে, সংখ্যা বসানো পরে।",
+      "formula_ids": [
+        "kinematics1",
+        "kinematics2",
+        "kinematics3"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_2_8",
+      "chapter_id": "ssc_physics_bn_2026_ch02",
+      "number": "2.8",
+      "title": "পড়ন্ত বস্তুর সূত্র",
+      "pdf_page_start": 53,
+      "heading_line": 19,
+      "heading_bbox": [
+        0.10414,
+        0.55842,
+        0.67241,
+        0.58842
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Laws of Falling Bodies",
+      "pdf_page_end": 66,
+      "ocr_title": "AWS বস্তুর সূত্র",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "বায়ুপ্রতিরোধ উপেক্ষায় মুক্তপতনে পৃথিবীপৃষ্ঠের কাছে ত্বরণ প্রায় g।",
+      "description_blocks": [
+        {
+          "text": "উপরের দিকে ধনাত্মক ধরলে ত্বরণ −g। সর্বোচ্চ উচ্চতায় বেগ শূন্য হলেও ত্বরণ শূন্য নয়।",
+          "pdf_page": 53,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মুক্তপতনে ভরভেদে g বদলায় না—আদর্শ মডেলে।",
+          "pdf_page": 53,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_8_recall01",
+          "question": "উপরে ছোড়া বস্তুর শীর্ষে ত্বরণের দিক কী?",
+          "answer": "নিচের দিকে।",
+          "source_pdf_page": 53,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0053.webp",
+      "source_pdf_pages": [
+        53,
+        55,
+        56,
+        62
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_2_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            57,
+            59,
+            65
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0053_01",
+        "ssc_physics_bn_2026_eq_p0053_02",
+        "ssc_physics_bn_2026_eq_p0055_01",
+        "ssc_physics_bn_2026_eq_p0055_02",
+        "ssc_physics_bn_2026_eq_p0055_03",
+        "ssc_physics_bn_2026_eq_p0058_01",
+        "ssc_physics_bn_2026_eq_p0060_01",
+        "ssc_physics_bn_2026_eq_p0065_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আমরা বলেছি যে সমত্বরণের একটি পরিচিত উদাহরণ হচ্ছে মাধ্যাকর্ষণজনিত ত্বরণ &, যার প্রভাবে যেকোনো বস্তু উপর থেকে ছেড়ে দিলে এটি ক্রমাগত তরান্বিত বেগে নিচের দিকে নামতে থাকে ।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.09724,
+              0.61316,
+              0.89724,
+              0.66368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "~ 2x98 যদিও দেখে মনে হচ্ছে কোথাও কোনো ভুল হয়নি কিন্তু আসলে উত্তরটা সঠিক নয়।",
+            "pdf_page": 55,
+            "bbox_normalized": [
+              0.09862,
+              0.51579,
+              0.90138,
+              0.73632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার কারণ হচ্ছে আমরা মাধ্যাকর্ষণজনিত ত্বরণের মান ধরেছি 9.8 m/s’, পৃথিবীর কাছাকাছি দূরত্বের জন্য এটা সঠিক, কিন্তু যদি পৃথিবী থেকে অনেক উপরে উঠে যাওয়া যায় এর মান কমতে থাকবে ।",
+            "pdf_page": 55,
+            "bbox_normalized": [
+              0.09862,
+              0.51579,
+              0.90138,
+              0.73632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমীকরণটি বের করেছি সেখানে ধরে নিয়েছি g এর মানের পরিবর্তন হচ্ছে না।",
+            "pdf_page": 55,
+            "bbox_normalized": [
+              0.09862,
+              0.78737,
+              0.89862,
+              0.89263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সময়ের সাথে বস্তুর অবস্থানের পরিবর্তন মাপার জন্য বৈদ্যুতিক স্পার্ক কিংবা ইলেকট্রনিক সংকেত ব্যবহার করা হয়।",
+            "pdf_page": 56,
+            "bbox_normalized": [
+              0.12483,
+              0.63421,
+              0.8669,
+              0.91316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেটি নিখুঁতভাবে বের করার বিষয়টি জটিল হতে পারে বলে আমরা একটি সহজ উপায় ব্যবহার করব।",
+            "pdf_page": 62,
+            "bbox_normalized": [
+              0.13034,
+              0.79158,
+              0.8731,
+              0.89632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আমরা বলেছি যে সমত্বরণের একটি পরিচিত উদাহরণ হচ্ছে মাধ্যাকর্ষণজনিত ত্বরণ &, যার প্রভাবে যেকোনো বস্তু উপর থেকে ছেড়ে দিলে এটি ক্রমাগত তরান্বিত বেগে নিচের দিকে নামতে থাকে ।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.09724,
+              0.61316,
+              0.89724,
+              0.66368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "~ 2x98 যদিও দেখে মনে হচ্ছে কোথাও কোনো ভুল হয়নি কিন্তু আসলে উত্তরটা সঠিক নয়।",
+            "pdf_page": 55,
+            "bbox_normalized": [
+              0.09862,
+              0.51579,
+              0.90138,
+              0.73632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার কারণ হচ্ছে আমরা মাধ্যাকর্ষণজনিত ত্বরণের মান ধরেছি 9.8 m/s’, পৃথিবীর কাছাকাছি দূরত্বের জন্য এটা সঠিক, কিন্তু যদি পৃথিবী থেকে অনেক উপরে উঠে যাওয়া যায় এর মান কমতে থাকবে ।",
+            "pdf_page": 55,
+            "bbox_normalized": [
+              0.09862,
+              0.51579,
+              0.90138,
+              0.73632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমীকরণটি বের করেছি সেখানে ধরে নিয়েছি g এর মানের পরিবর্তন হচ্ছে না।",
+            "pdf_page": 55,
+            "bbox_normalized": [
+              0.09862,
+              0.78737,
+              0.89862,
+              0.89263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আমরা বলেছি যে সমত্বরণের একটি পরিচিত উদাহরণ হচ্ছে মাধ্যাকর্ষণজনিত ত্বরণ &, যার প্রভাবে যেকোনো বস্তু উপর থেকে ছেড়ে দিলে এটি ক্রমাগত তরান্বিত বেগে নিচের দিকে নামতে থাকে ।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.09724,
+              0.61316,
+              0.89724,
+              0.66368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "~ 2x98 যদিও দেখে মনে হচ্ছে কোথাও কোনো ভুল হয়নি কিন্তু আসলে উত্তরটা সঠিক নয়।",
+            "pdf_page": 55,
+            "bbox_normalized": [
+              0.09862,
+              0.51579,
+              0.90138,
+              0.73632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার কারণ হচ্ছে আমরা মাধ্যাকর্ষণজনিত ত্বরণের মান ধরেছি 9.8 m/s’, পৃথিবীর কাছাকাছি দূরত্বের জন্য এটা সঠিক, কিন্তু যদি পৃথিবী থেকে অনেক উপরে উঠে যাওয়া যায় এর মান কমতে থাকবে ।",
+            "pdf_page": 55,
+            "bbox_normalized": [
+              0.09862,
+              0.51579,
+              0.90138,
+              0.73632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমীকরণটি বের করেছি সেখানে ধরে নিয়েছি g এর মানের পরিবর্তন হচ্ছে না।",
+            "pdf_page": 55,
+            "bbox_normalized": [
+              0.09862,
+              0.78737,
+              0.89862,
+              0.89263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেটি নিখুঁতভাবে বের করার বিষয়টি জটিল হতে পারে বলে আমরা একটি সহজ উপায় ব্যবহার করব।",
+            "pdf_page": 62,
+            "bbox_normalized": [
+              0.13034,
+              0.79158,
+              0.8731,
+              0.89632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মুক্তপতনে ভরভেদে g বদলায় না—আদর্শ মডেলে।"
+      ],
+      "memory_cue": "মুক্তপতনে ভরভেদে g বদলায় না—আদর্শ মডেলে।",
+      "formula_ids": [
+        "kinematics1",
+        "kinematics2",
+        "kinematics3"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

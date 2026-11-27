@@ -1,0 +1,513 @@
+{
+  "chapter_id": "ssc_physics_bn_2026_ch12",
+  "number": "12",
+  "title": "বিদ্যুতের চৌম্বক ক্রিয়া",
+  "pdf_page_start": 334,
+  "pdf_page_end": 350,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "book_id": "ssc_physics_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_12_1",
+      "chapter_id": "ssc_physics_bn_2026_ch12",
+      "number": "12.1",
+      "title": "চুম্বক",
+      "pdf_page_start": 336,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.10828,
+        0.09526,
+        0.35793,
+        0.11895
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Magnet",
+      "pdf_page_end": 350,
+      "ocr_title": "চুম্বক",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "চুম্বকের উত্তর ও দক্ষিণ মেরু থাকে এবং তার চারপাশে চৌম্বক ক্ষেত্র তৈরি হয়।",
+      "description_blocks": [
+        {
+          "text": "সমমেরু বিকর্ষণ ও বিপরীত মেরু আকর্ষণ করে। দণ্ডচুম্বক ভাঙলে সাধারণত প্রতিটি টুকরোয় আবার দুই মেরু পাওয়া যায়।",
+          "pdf_page": 336,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "একটি সাধারণ চুম্বকের দুই মেরু আলাদা টুকরো করে বিচ্ছিন্ন করা যায় না।",
+          "pdf_page": 336,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_12_1_recall01",
+          "question": "চুম্বকের বাইরে ক্ষেত্ররেখার দিক কী?",
+          "answer": "উত্তর থেকে দক্ষিণ মেরুর দিকে।",
+          "source_pdf_page": 336,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch12_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0336.webp",
+      "source_pdf_pages": [
+        336
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_12_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342,
+            343,
+            345,
+            349
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0338_01",
+        "ssc_physics_bn_2026_eq_p0346_01",
+        "ssc_physics_bn_2026_eq_p0347_01",
+        "ssc_physics_bn_2026_eq_p0349_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "চিত্র১২.০১: চুম্বকের বিপরীত মেরুতে আকর্ষণ ও সমমেরুতে বিকর্ষণ হয়।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.23448,
+              0.50421,
+              0.76759,
+              0.52789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চুম্বক এবং লোহার মাঝখানে কিছু নেই;কিন্তু একটা অদৃশ্য বল সেটাকে টেনে আনছে।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.10345,
+              0.17632,
+              0.90414,
+              0.25158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি দুইটি চুম্বকের কাছাকাছি নিয়ে আনা মেরু দুটি একই ধরনের হয়ে থাকে তাহলে তারা পরস্পর বিকর্ষণ করে; আর Clg দুটি যদি ভিন্ন ধরনের হয় তাহলে তারা পরস্পর আকর্ষণ করে।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.10345,
+              0.53368,
+              0.90483,
+              0.73474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চুম্বকের মেরু দুটিকে উত্তর আর দক্ষিণ মেরু নাম দেওয়া হয়েছে।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.10345,
+              0.53368,
+              0.90483,
+              0.73474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ দেখা গেছে একটা চুম্বককে মুন্তভাবে ঝুলিয়ে দিলে সেটা উত্তর-দক্ষিণ বরাবর থাকে।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.10345,
+              0.53368,
+              0.90483,
+              0.73474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুটো চুম্বক কেমন করে একে অন্যকে আকর্ষণ করে আমরা সেগুলো নিয়ে আলোচনা করতেই পারি কিন্তু সবার আগে জানা দরকার চুম্বকের যে বল।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.10345,
+              0.53368,
+              0.90483,
+              0.73474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "চিত্র১২.০১: চুম্বকের বিপরীত মেরুতে আকর্ষণ ও সমমেরুতে বিকর্ষণ হয়।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.23448,
+              0.50421,
+              0.76759,
+              0.52789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চুম্বক এবং লোহার মাঝখানে কিছু নেই;কিন্তু একটা অদৃশ্য বল সেটাকে টেনে আনছে।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.10345,
+              0.17632,
+              0.90414,
+              0.25158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি দুইটি চুম্বকের কাছাকাছি নিয়ে আনা মেরু দুটি একই ধরনের হয়ে থাকে তাহলে তারা পরস্পর বিকর্ষণ করে; আর Clg দুটি যদি ভিন্ন ধরনের হয় তাহলে তারা পরস্পর আকর্ষণ করে।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.10345,
+              0.53368,
+              0.90483,
+              0.73474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চুম্বকের মেরু দুটিকে উত্তর আর দক্ষিণ মেরু নাম দেওয়া হয়েছে।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.10345,
+              0.53368,
+              0.90483,
+              0.73474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একটি সাধারণ চুম্বকের দুই মেরু আলাদা টুকরো করে বিচ্ছিন্ন করা যায় না।"
+      ],
+      "memory_cue": "একটি সাধারণ চুম্বকের দুই মেরু আলাদা টুকরো করে বিচ্ছিন্ন করা যায় না।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "lesson_id": "ssc_physics_bn_2026_lesson_12_2",
+      "chapter_id": "ssc_physics_bn_2026_ch12",
+      "number": "12.2",
+      "title": "বিদ্যুতের চৌম্বক ক্রিয়া",
+      "pdf_page_start": 336,
+      "heading_line": 14,
+      "heading_bbox": [
+        0.1069,
+        0.75474,
+        0.82276,
+        0.78263
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": "Magnetic Effects of Current",
+      "pdf_page_end": 350,
+      "ocr_title": "বিদ্যুতের চৌন্বক ক্রিয়া",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "তড়িৎপ্রবাহ চৌম্বক ক্ষেত্র তৈরি করে এবং ক্ষেত্রে প্রবাহবাহী তারে বল পড়তে পারে।",
+      "description_blocks": [
+        {
+          "text": "সোজা তার ও কুণ্ডলীর ক্ষেত্রের গঠন আলাদা। মোটরে চৌম্বক বল কাজে লাগে; জেনারেটরে পরিবর্তনশীল ফ্লাক্স থেকে আবেশ ঘটে।",
+          "pdf_page": 336,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রবাহ → ক্ষেত্র; পরিবর্তিত ফ্লাক্স → emf।",
+          "pdf_page": 336,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "যারা সাধারণভাবে চুম্বক হাতে নিয়ে নাড়াচাড়া করেছে,তারা নিশ্চয়ই কল্পনাও করতে পারবে না যে",
+          "pdf_page": 336
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_12_2_recall01",
+          "question": "প্রবাহের দিক পাল্টালে তারের চারপাশের ক্ষেত্রের দিক কী হয়?",
+          "answer": "উল্টে যায়।",
+          "source_pdf_page": 336,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_physics_bn_2026_ch12_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0336.webp",
+      "source_pdf_pages": [
+        336,
+        338,
+        341,
+        343
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_physics_bn_2026_lesson_12_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342,
+            343,
+            345,
+            349
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_physics_bn_2026_eq_p0338_01",
+        "ssc_physics_bn_2026_eq_p0346_01",
+        "ssc_physics_bn_2026_eq_p0347_01",
+        "ssc_physics_bn_2026_eq_p0349_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "একটা চার্জ থাকলে তার পাশে যেমন তড়িৎ ক্ষেত্র থাকে ঠিক সে রকম একটা তারের ভেতর দিয়ে বিদ্যুৎ প্রবাহিত হলে সেই তারের চারপাশে চৌম্বক ক্ষেত্র তৈরি হয়।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.09793,
+              0.80368,
+              0.9,
+              0.93684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিন্দুতে ক্ষেত্র বরাবর আমরা কতকগুলো রেখা কল্পনা করতে পারি, যাদের চৌম্বক বলরেখা বলে ।",
+            "pdf_page": 338,
+            "bbox_normalized": [
+              0.09862,
+              0.10789,
+              0.89724,
+              0.26
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাদের পার্থক্য হলো যে চৌম্বক বলরেখাসমূহ সবসময় আবদ্ধ হয় কিন্তু বৈদ্যুতিক বলরেখাসমূহ ধনাত্মক চার্জে শুরু হয়ে Aes চার্জে শেষ হয়।",
+            "pdf_page": 338,
+            "bbox_normalized": [
+              0.09862,
+              0.10789,
+              0.89724,
+              0.26
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অন্যভাবে আমরা বলতে পারি একটি চৌম্বক ক্ষেত্র দিয়ে অন্য একটি চুম্বক বা বিদ্যুৎপ্রবাহী তারের উপর বল প্রয়োগ করা যায়।",
+            "pdf_page": 341,
+            "bbox_normalized": [
+              0.09862,
+              0.64895,
+              0.89862,
+              0.93579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই কয়েলকে আমরা একটা দণ্ড চুম্বক হিসেবে কল্পনা করে অন্য চৌম্বক ক্ষেত্রে তাকে রাখা হলে সেটি কী ধরনের আকর্ষণ বা বিকর্ষণ বলের মুখোমুখি হবে এবং সে কারণে সেটির কোন দিকে গতি হবে সেটা বিশ্লেষণ করতে পারি।",
+            "pdf_page": 341,
+            "bbox_normalized": [
+              0.09862,
+              0.64895,
+              0.89862,
+              0.93579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই বিষয়টি ব্যবহার করে বিদ্যুৎ জেনারেটর তৈরি করা হয়েছে, যেখানে পরিবাহী তারের ভেতর দিয়ে চৌম্বক ক্ষেত্রের পরিবর্তন করে বিদ্যুৎ তৈরি হয়।",
+            "pdf_page": 343,
+            "bbox_normalized": [
+              0.10069,
+              0.35947,
+              0.89931,
+              0.51263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "একটা চার্জ থাকলে তার পাশে যেমন তড়িৎ ক্ষেত্র থাকে ঠিক সে রকম একটা তারের ভেতর দিয়ে বিদ্যুৎ প্রবাহিত হলে সেই তারের চারপাশে চৌম্বক ক্ষেত্র তৈরি হয়।",
+            "pdf_page": 336,
+            "bbox_normalized": [
+              0.09793,
+              0.80368,
+              0.9,
+              0.93684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিন্দুতে ক্ষেত্র বরাবর আমরা কতকগুলো রেখা কল্পনা করতে পারি, যাদের চৌম্বক বলরেখা বলে ।",
+            "pdf_page": 338,
+            "bbox_normalized": [
+              0.09862,
+              0.10789,
+              0.89724,
+              0.26
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাদের পার্থক্য হলো যে চৌম্বক বলরেখাসমূহ সবসময় আবদ্ধ হয় কিন্তু বৈদ্যুতিক বলরেখাসমূহ ধনাত্মক চার্জে শুরু হয়ে Aes চার্জে শেষ হয়।",
+            "pdf_page": 338,
+            "bbox_normalized": [
+              0.09862,
+              0.10789,
+              0.89724,
+              0.26
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অন্যভাবে আমরা বলতে পারি একটি চৌম্বক ক্ষেত্র দিয়ে অন্য একটি চুম্বক বা বিদ্যুৎপ্রবাহী তারের উপর বল প্রয়োগ করা যায়।",
+            "pdf_page": 341,
+            "bbox_normalized": [
+              0.09862,
+              0.64895,
+              0.89862,
+              0.93579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বিন্দুতে ক্ষেত্র বরাবর আমরা কতকগুলো রেখা কল্পনা করতে পারি, যাদের চৌম্বক বলরেখা বলে ।",
+            "pdf_page": 338,
+            "bbox_normalized": [
+              0.09862,
+              0.10789,
+              0.89724,
+              0.26
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাদের পার্থক্য হলো যে চৌম্বক বলরেখাসমূহ সবসময় আবদ্ধ হয় কিন্তু বৈদ্যুতিক বলরেখাসমূহ ধনাত্মক চার্জে শুরু হয়ে Aes চার্জে শেষ হয়।",
+            "pdf_page": 338,
+            "bbox_normalized": [
+              0.09862,
+              0.10789,
+              0.89724,
+              0.26
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অন্যভাবে আমরা বলতে পারি একটি চৌম্বক ক্ষেত্র দিয়ে অন্য একটি চুম্বক বা বিদ্যুৎপ্রবাহী তারের উপর বল প্রয়োগ করা যায়।",
+            "pdf_page": 341,
+            "bbox_normalized": [
+              0.09862,
+              0.64895,
+              0.89862,
+              0.93579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই কয়েলকে আমরা একটা দণ্ড চুম্বক হিসেবে কল্পনা করে অন্য চৌম্বক ক্ষেত্রে তাকে রাখা হলে সেটি কী ধরনের আকর্ষণ বা বিকর্ষণ বলের মুখোমুখি হবে এবং সে কারণে সেটির কোন দিকে গতি হবে সেটা বিশ্লেষণ করতে পারি।",
+            "pdf_page": 341,
+            "bbox_normalized": [
+              0.09862,
+              0.64895,
+              0.89862,
+              0.93579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রবাহ → ক্ষেত্র; পরিবর্তিত ফ্লাক্স → emf।"
+      ],
+      "memory_cue": "প্রবাহ → ক্ষেত্র; পরিবর্তিত ফ্লাক্স → emf।",
+      "formula_ids": [
+        "wire_force",
+        "flux",
+        "faraday"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

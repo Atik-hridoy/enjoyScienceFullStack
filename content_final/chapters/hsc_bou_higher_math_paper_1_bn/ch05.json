@@ -1,0 +1,809 @@
+{
+  "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch05",
+  "number": "5",
+  "title": "বৃত্ত",
+  "pdf_page_start": 127,
+  "pdf_page_end": 146,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_higher_math_paper_1_bn",
+  "lessons": [
+    {
+      "number": "5.1",
+      "title": "নির্দিষ্ট কেন্দ্র ও ব্যাসার্ধ বিশিষ্ট বৃত্তের সমীকরণ",
+      "printed_page": 118,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 128,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12843,
+        0.10445,
+        0.22742,
+        0.12924
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_5_1",
+      "pdf_page_end": 132,
+      "overview": "কেন্দ্র থেকে r দূরত্বের সব বিন্দু বৃত্ত গঠন করে।",
+      "description_blocks": [
+        {
+          "text": "কেন্দ্র (h,k) হলে দূরত্ব সূত্রের বর্গ থেকে (x−h)²+(y−k)²=r²। সাধারণ সমীকরণকে পূর্ণবর্গ করে কেন্দ্র ও বাস্তব ব্যাসার্ধ নির্ণয় করা যায়।",
+          "pdf_page": 128,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ব্যাসার্ধের বর্গ ধনাত্মক হলে প্রকৃত বৃত্ত।",
+          "pdf_page": 128,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• নির্দিষ্ট কেন্দ্র ও ব্যাসার্ধ বিশিষ্ট বৃত্তের সমীকরণ নির্ণয় করতে পারবেন,",
+          "pdf_page": 128
+        },
+        {
+          "text": "• বৃত্তের সাধারণ সমীকরণ নির্ণয় করতে পারবেন।",
+          "pdf_page": 128
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_5_1_recall01",
+          "question": "কেন্দ্র মূলবিন্দু ও r=৩ হলে সমীকরণ কী?",
+          "answer": "x²+y²=৯।",
+          "source_pdf_page": 128,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0128.webp",
+      "source_pdf_pages": [
+        128
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "ব্যাসার্ধের বর্গ ধনাত্মক হলে প্রকৃত বৃত্ত।"
+      ],
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0128_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0128_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0129_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0129_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0130_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0130_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0131_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0131_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0131_03",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0132_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কেন্দ্র (h,k) হলে দূরত্ব সূত্রের বর্গ থেকে (x−h)²+(y−k)²=r²। সাধারণ সমীকরণকে পূর্ণবর্গ করে কেন্দ্র ও বাস্তব ব্যাসার্ধ নির্ণয় করা যায়।",
+            "pdf_page": 128,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "ব্যাসার্ধের বর্গ ধনাত্মক হলে প্রকৃত বৃত্ত।",
+      "formula_ids": [
+        "analytic_circle"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.2",
+      "title": "পোলার স্থানাংকে বৃত্তের সমীকরণ",
+      "printed_page": 122,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 132,
+      "heading_line": 5,
+      "heading_bbox": [
+        0.12598,
+        0.19945,
+        0.22887,
+        0.22424
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_5_2",
+      "pdf_page_end": 135,
+      "overview": "পোলারে বৃত্তের সমীকরণ x=r cosθ ও y=r sinθ বসিয়ে পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "মূল কার্তেসীয় সমীকরণের প্রতিটি পদ রূপান্তর করো। এখানে r চলমান বিন্দুর মূলবিন্দু থেকে দূরত্ব, সব সময় বৃত্তের ব্যাসার্ধ নয়।",
+          "pdf_page": 132,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পোলারের r ও নির্দিষ্ট বৃত্তের ব্যাসার্ধ গুলিয়ো না।",
+          "pdf_page": 132,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পোলার স্থানাংকে বৃত্তের সমীকরণ নির্ণয় করতে পারবেন,",
+          "pdf_page": 132
+        },
+        {
+          "text": "• বৃত্তের সাধারণ পোলার সমীকরণ নির্ণয় করতে পারবেন।",
+          "pdf_page": 132
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_5_2_recall01",
+          "question": "কেন্দ্র মূলবিন্দু ও ব্যাসার্ধ a হলে পোলার সমীকরণ কী?",
+          "answer": "r=a, ধনাত্মক r রীতিতে।",
+          "source_pdf_page": 132,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0132.webp",
+      "source_pdf_pages": [
+        132,
+        133
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0132_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0133_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0133_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0134_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0134_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0135_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "(গ) পোল দিয়ে যায় এবং পোলার অক্ষ বরাবর ব্যাস বা পোলার অক্ষের উপর কেন্দ্র বিশিষ্ট বৃত্তের সমীকরণ মনে করুন, বৃত্তের কেন্দ্র পোলার অক্ষের উপর এবং বৃত্তটি পোল (মূল বিন্দু) O ও পোলার অক্ষের উপর A বিন্দু দিয়ে যায়।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.20911,
+              0.88811,
+              0.28298
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "(গ) পোল দিয়ে যায় এবং পোলার অক্ষ বরাবর ব্যাস বা পোলার অক্ষের উপর কেন্দ্র বিশিষ্ট বৃত্তের সমীকরণ মনে করুন, বৃত্তের কেন্দ্র পোলার অক্ষের উপর এবং বৃত্তটি পোল (মূল বিন্দু) O ও পোলার অক্ষের উপর A বিন্দু দিয়ে যায়।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.20911,
+              0.88811,
+              0.28298
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পোলারের r ও নির্দিষ্ট বৃত্তের ব্যাসার্ধ গুলিয়ো না।"
+      ],
+      "memory_cue": "পোলারের r ও নির্দিষ্ট বৃত্তের ব্যাসার্ধ গুলিয়ো না।",
+      "formula_ids": [
+        "analytic_circle"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.3",
+      "title": "বৃত্তের স্পর্শক ও অভিলম্বের সমীকরণ",
+      "printed_page": 125,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 135,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12255,
+        0.12733,
+        0.22844,
+        0.15212
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_5_3",
+      "pdf_page_end": 139,
+      "overview": "বৃত্তের স্পর্শক স্পর্শবিন্দুতে ব্যাসার্ধের লম্ব; অভিলম্ব কেন্দ্র দিয়ে যায়।",
+      "description_blocks": [
+        {
+          "text": "প্রথমে বিন্দু বৃত্তে আছে কি না দেখো। রেখা ও বৃত্তের এক বিন্দুতে স্পর্শের শর্ত নির্ণায়ক বা কেন্দ্রের দূরত্ব দিয়েও পাওয়া যায়।",
+          "pdf_page": 135,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "স্পর্শক ⟂ ব্যাসার্ধ; অভিলম্ব বরাবর ব্যাসার্ধ।",
+          "pdf_page": 135,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বৃত্তের স্পর্শক ও অভিলম্বের চিত্র অংকন করে সনাক্ত করতে পারবেন,",
+          "pdf_page": 135
+        },
+        {
+          "text": "• বৃত্তের স্পর্শক ও অভিলম্বের সমীকরণ নির্ণয় করতে পারবেন।",
+          "pdf_page": 135
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_5_3_recall01",
+          "question": "বৃত্তের কেন্দ্রে কি নির্দিষ্ট একটিমাত্র স্পর্শক হয়?",
+          "answer": "না; কেন্দ্র বৃত্তের পৃষ্ঠবিন্দু নয়।",
+          "source_pdf_page": 135,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0135.webp",
+      "source_pdf_pages": [
+        135
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0135_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0136_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0137_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0138_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0139_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো সরলরেখা একটি বক্ররেখাকে দুইটি সমাপতিত বিন্দুতে ছেদ করলে সরল রেখাটিকে বক্ররেখাটির ঐ বিন্দুতে স্পর্শক বলে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11764,
+              0.3718,
+              0.88814,
+              0.86578
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে বিন্দুতে স্পর্শকটি বক্ররেখাটির সাথে মিলিত হয় তাকে স্পর্শ বিন্দু (Point of Contact) বলে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11764,
+              0.3718,
+              0.88814,
+              0.86578
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অভিলম্ব (Normal to a Curve): কোনো সমতলের একটি বক্ররেখার উপর যেকোনো P বিন্দুগামী একটি সরল রেখাকে ঐ বক্ররেখার P বিন্দুতে অভিলম্ব বলা হবে যদি সরলরেখাটি P বিন্দুতে বক্ররেখাটির স্পর্শকের উপর লম্ব হয়।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11764,
+              0.3718,
+              0.88814,
+              0.86578
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি PQ সরল রেখাটিকে P বিন্দুতে স্থির রেখে এমনভাবে ঘুরাই যেন Q বিন্দু ক্রমশ P বিন্দুর নিকটবর্তী হয়ে সর্বশেষে P বিন্দুতে সমাপতিত হয়ে স্থির হয় তবে সর্বশেষ সরল রেখাটি P বিন্দুতে বক্ররেখাটির স্পর্শক হবে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11764,
+              0.3718,
+              0.88814,
+              0.86578
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ বক্ররেখার স্পর্শক ও অভিলম্ব পরস্পরকে সমকোণে ছেদ করে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11764,
+              0.3718,
+              0.88814,
+              0.86578
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো সরলরেখা একটি বক্ররেখাকে দুইটি সমাপতিত বিন্দুতে ছেদ করলে সরল রেখাটিকে বক্ররেখাটির ঐ বিন্দুতে স্পর্শক বলে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11764,
+              0.3718,
+              0.88814,
+              0.86578
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে বিন্দুতে স্পর্শকটি বক্ররেখাটির সাথে মিলিত হয় তাকে স্পর্শ বিন্দু (Point of Contact) বলে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11764,
+              0.3718,
+              0.88814,
+              0.86578
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অভিলম্ব (Normal to a Curve): কোনো সমতলের একটি বক্ররেখার উপর যেকোনো P বিন্দুগামী একটি সরল রেখাকে ঐ বক্ররেখার P বিন্দুতে অভিলম্ব বলা হবে যদি সরলরেখাটি P বিন্দুতে বক্ররেখাটির স্পর্শকের উপর লম্ব হয়।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11764,
+              0.3718,
+              0.88814,
+              0.86578
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি PQ সরল রেখাটিকে P বিন্দুতে স্থির রেখে এমনভাবে ঘুরাই যেন Q বিন্দু ক্রমশ P বিন্দুর নিকটবর্তী হয়ে সর্বশেষে P বিন্দুতে সমাপতিত হয়ে স্থির হয় তবে সর্বশেষ সরল রেখাটি P বিন্দুতে বক্ররেখাটির স্পর্শক হবে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11764,
+              0.3718,
+              0.88814,
+              0.86578
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোনো সরলরেখা একটি বক্ররেখাকে দুইটি সমাপতিত বিন্দুতে ছেদ করলে সরল রেখাটিকে বক্ররেখাটির ঐ বিন্দুতে স্পর্শক বলে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11764,
+              0.3718,
+              0.88814,
+              0.86578
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে বিন্দুতে স্পর্শকটি বক্ররেখাটির সাথে মিলিত হয় তাকে স্পর্শ বিন্দু (Point of Contact) বলে।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11764,
+              0.3718,
+              0.88814,
+              0.86578
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "স্পর্শক ⟂ ব্যাসার্ধ; অভিলম্ব বরাবর ব্যাসার্ধ।"
+      ],
+      "memory_cue": "স্পর্শক ⟂ ব্যাসার্ধ; অভিলম্ব বরাবর ব্যাসার্ধ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.4",
+      "title": "দুইটি বৃত্তের সাধারণ জ্যা এর সমীকরণ",
+      "printed_page": 129,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 139,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.12784,
+        0.10218,
+        0.22831,
+        0.12697
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_5_4",
+      "pdf_page_end": 140,
+      "overview": "দুটি ছেদকারী বৃত্তের সাধারণ জ্যার রেখা তাদের সমীকরণ বিয়োগে পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "x² ও y²-এর সহগ সমান করে বিয়োগ করো। ছেদ না থাকলেও প্রাপ্ত রেখা radical axis হতে পারে, বাস্তব সাধারণ জ্যা নয়।",
+          "pdf_page": 139,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "রেখা পাওয়া আর বাস্তব ছেদ থাকা আলাদা।",
+          "pdf_page": 139,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• দুইটি বৃত্তের সাধারণ জ্যা সনাক্ত করতে পারবেন,",
+          "pdf_page": 139
+        },
+        {
+          "text": "• দুইটি বৃত্তের সাধারণ জ্যা এর সমীকরণ নির্ণয় করতে পারবেন।",
+          "pdf_page": 139
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_5_4_recall01",
+          "question": "দুই সমীকরণ বিয়োগে কোন পদ বাদ যায়?",
+          "answer": "x² ও y²-এর সমান পদ।",
+          "source_pdf_page": 139,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0139.webp",
+      "source_pdf_pages": [
+        139
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0139_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0140_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0140_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0140_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সুতরাং বৃত্ত দুইটির সমীকরণ বিয়োগ করে তাদের সাধারণ জ্যা এর সমীকরণ পাওয়া যায়।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.38875,
+              0.74597,
+              0.68101
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাধারণ জ্যা (Common Chord): দুইটি বৃত্ত পরস্পরকে ছেদ করলে ছেদবিন্দু দুইটির সংযোগ রেখাংশ বৃত্তদ্বয়ের সাধারণ জ্যা।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.34673,
+              0.88814,
+              0.38457
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সুতরাং বৃত্ত দুইটির সমীকরণ বিয়োগ করে তাদের সাধারণ জ্যা এর সমীকরণ পাওয়া যায়।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.38875,
+              0.74597,
+              0.68101
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাধারণ জ্যা (Common Chord): দুইটি বৃত্ত পরস্পরকে ছেদ করলে ছেদবিন্দু দুইটির সংযোগ রেখাংশ বৃত্তদ্বয়ের সাধারণ জ্যা।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.34673,
+              0.88814,
+              0.38457
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "রেখা পাওয়া আর বাস্তব ছেদ থাকা আলাদা।"
+      ],
+      "memory_cue": "রেখা পাওয়া আর বাস্তব ছেদ থাকা আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "5.5",
+      "title": "ব্যবহারিক",
+      "printed_page": 130,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 140,
+      "heading_line": 20,
+      "heading_bbox": [
+        0.12608,
+        0.51574,
+        0.23003,
+        0.54053
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch05",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_5_5",
+      "pdf_page_end": 146,
+      "overview": "বৃত্ত আঁকতে কেন্দ্র ও ব্যাসার্ধ আগে নির্ণয় করা হয়।",
+      "description_blocks": [
+        {
+          "text": "পূর্ণবর্গ করে সমীকরণ মানক রূপে নাও। সমান স্কেল ব্যবহার না করলে বৃত্ত কাগজে উপবৃত্তের মতো দেখাতে পারে।",
+          "pdf_page": 140,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দুই অক্ষে একই একক দৈর্ঘ্য।",
+          "pdf_page": 140,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• (x -a)2 + (y - b)2 = c2 সমীকরণের লেখচিত্র (মুক্তহস্তে ও গ্রাফপেপারে) অঙ্কন করতে পারবেন।",
+          "pdf_page": 140
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_5_5_recall01",
+          "question": "x²+y²=২৫-এর ব্যাসার্ধ কত?",
+          "answer": "৫।",
+          "source_pdf_page": 140,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch05_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0140.webp",
+      "source_pdf_pages": [
+        140,
+        141,
+        142,
+        144,
+        145
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0140_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0140_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0140_03",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0141_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0141_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0142_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0142_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0143_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0144_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0144_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0144_03",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0145_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0145_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0145_03",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0146_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উপযুক্ততা অনুসারে উভয় অক্ষ বরাবর একটি নির্দিষ্ট রেখাংশকে একক ধরুন।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.11765,
+              0.17669,
+              0.88814,
+              0.35472
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচের বৃত্তগুলির লেখচিত্র (মুক্ত হস্তে ও গ্রাফ পেপারে) অঙ্কন করুন।",
+            "pdf_page": 142,
+            "bbox_normalized": [
+              0.29559,
+              0.30608,
+              0.71949,
+              0.39703
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(গ) উদ্দীপকের বৃত্তটির উপর উল্লেখিত বিন্দুটির ভুজ a এর মান কত?",
+            "pdf_page": 144,
+            "bbox_normalized": [
+              0.11765,
+              0.09089,
+              0.88814,
+              0.50008
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(খ) দেখান যে, (i) ও (ii) নং বৃত্ত দুইটি পরস্পরকে বহিস্থভাবে স্পর্শ করে।",
+            "pdf_page": 144,
+            "bbox_normalized": [
+              0.11765,
+              0.09089,
+              0.88814,
+              0.50008
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(খ) প্রমাণ করুন যে, রেখাটি P(10, 0) বিন্দুতে বৃত্তকে স্পর্শ করে এবং P বিন্দুগামী ব্যাস রেখাটির উপর লম্ব।",
+            "pdf_page": 144,
+            "bbox_normalized": [
+              0.11765,
+              0.71582,
+              0.88814,
+              0.81305
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(গ) P ও Q বিন্দুতে অঙ্কিত স্পর্শক দুইটি পরস্পর T বিন্দুতে মিলিত হয়।",
+            "pdf_page": 145,
+            "bbox_normalized": [
+              0.11765,
+              0.09089,
+              0.52637,
+              0.22705
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উপযুক্ততা অনুসারে উভয় অক্ষ বরাবর একটি নির্দিষ্ট রেখাংশকে একক ধরুন।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.11765,
+              0.17669,
+              0.88814,
+              0.35472
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচের বৃত্তগুলির লেখচিত্র (মুক্ত হস্তে ও গ্রাফ পেপারে) অঙ্কন করুন।",
+            "pdf_page": 142,
+            "bbox_normalized": [
+              0.29559,
+              0.30608,
+              0.71949,
+              0.39703
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(গ) উদ্দীপকের বৃত্তটির উপর উল্লেখিত বিন্দুটির ভুজ a এর মান কত?",
+            "pdf_page": 144,
+            "bbox_normalized": [
+              0.11765,
+              0.09089,
+              0.88814,
+              0.50008
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(খ) দেখান যে, (i) ও (ii) নং বৃত্ত দুইটি পরস্পরকে বহিস্থভাবে স্পর্শ করে।",
+            "pdf_page": 144,
+            "bbox_normalized": [
+              0.11765,
+              0.09089,
+              0.88814,
+              0.50008
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "দুই অক্ষে একই একক দৈর্ঘ্য।"
+      ],
+      "memory_cue": "দুই অক্ষে একই একক দৈর্ঘ্য।",
+      "formula_ids": [
+        "analytic_circle"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}

@@ -1,0 +1,2561 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_2_bn_ch08",
+  "number": "8",
+  "title": "আধুনিক পদার্থ বিজ্ঞান",
+  "pdf_page_start": 290,
+  "pdf_page_end": 334,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "book_id": "hsc_bou_physics_paper_2_bn",
+  "lessons": [
+    {
+      "number": "8.1",
+      "title": "প্রসঙ্গ কাঠামো",
+      "printed_page": 277,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 290,
+      "heading_line": 13,
+      "heading_bbox": [
+        0.11765,
+        0.46648,
+        0.19823,
+        0.48679
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_8_1",
+      "pdf_page_end": 292,
+      "overview": "আধুনিক গতিবিদ্যায় ফল কোন প্রসঙ্গ কাঠামোয় মাপা তা জরুরি।",
+      "description_blocks": [
+        {
+          "text": "সমবেগে আপেক্ষিক চলা জড় কাঠামোর নিয়ম এক; আলোর বেগের স্থিরতা ক্লাসিক্যাল সরল বেগযোগ বদলায়।",
+          "pdf_page": 290,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পরিমাপ ও কাঠামো একসঙ্গে উল্লেখ।",
+          "pdf_page": 290,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "জড় প্রসঙ্গ কাঠামো ও অজড় প্রসঙ্গ কাঠামো ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 290
+        },
+        {
+          "text": "পড়বে। ফলে সে নিজেকে স্থির বলে মনে করবে। তাই সেই পর্যবেক্ষক কোনো অবস্থাতেই প্রমাণ করতে পারবে না যে সে",
+          "pdf_page": 291
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_1_recall01",
+          "question": "একটি ঘটনার সময় কি সব জড় কাঠামোয় একই হতে হবে?",
+          "answer": "বিশেষ আপেক্ষিকতায় নয়।",
+          "source_pdf_page": 290,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0290.webp",
+      "source_pdf_pages": [
+        290,
+        291,
+        292
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0292_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সুতরাং পরম স্থির বলে কোনো অবস্থান পাওয়া সম্ভব নয় যাকে স্থির প্রসঙ্গ কাঠামো হিসাবে বিবেচনা করা যায়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.11765,
+              0.65055,
+              0.88841,
+              0.76358
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) জড় প্রসঙ্গ কাঠামো: যে প্রসঙ্গ কাঠামোতে জড়তার সূত্র বা নিউটনের সূত্র প্রযোজ্য তাকে জড় প্রসঙ্গ কাঠামো বলে।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.12812,
+              0.88806,
+              0.31055
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(খ) অজড় প্রসঙ্গ কাঠামো: ত্বরান্বিত বা ঘূর্ণনশীল প্রসঙ্গ কাঠামোকে অজড় প্রসঙ্গ কাঠামো বলে।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.31479,
+              0.88804,
+              0.6957
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জড় প্রসঙ্গ কাঠামো: যে প্রসঙ্গ কাঠামোতে জড়তার সূত্র বা নিউটনের সূত্র প্রযোজ্য তাকে জড় প্রসঙ্গ কাঠামো বলে।",
+            "pdf_page": 292,
+            "bbox_normalized": [
+              0.1251,
+              0.13176,
+              0.87782,
+              0.24479
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অজড় প্রসঙ্গ কাঠামো: ত্বরান্বিত বা ঘূর্ণনশীল প্রসঙ্গ কাঠামোকে অজড় প্রসঙ্গ কাঠামো বলে।",
+            "pdf_page": 292,
+            "bbox_normalized": [
+              0.1251,
+              0.13176,
+              0.87782,
+              0.24479
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অন্য ভাবে বলা যায় যে, যদি কোন পর্যবেক্ষক (পারিপাশ্বিক কাঠামোর সাথে তুলনা না করে) কোন ভৌত পরীক্ষা দ্বারা প্রমাণ করতে না পারে যে সে গতিশীল কিনা তবে সে যে কাঠামোতে অবস্থিত তা জড় প্রসঙ্গ কাঠামো।",
+            "pdf_page": 292,
+            "bbox_normalized": [
+              0.1251,
+              0.13176,
+              0.87782,
+              0.24479
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সুতরাং পরম স্থির বলে কোনো অবস্থান পাওয়া সম্ভব নয় যাকে স্থির প্রসঙ্গ কাঠামো হিসাবে বিবেচনা করা যায়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.11765,
+              0.65055,
+              0.88841,
+              0.76358
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) জড় প্রসঙ্গ কাঠামো: যে প্রসঙ্গ কাঠামোতে জড়তার সূত্র বা নিউটনের সূত্র প্রযোজ্য তাকে জড় প্রসঙ্গ কাঠামো বলে।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.12812,
+              0.88806,
+              0.31055
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(খ) অজড় প্রসঙ্গ কাঠামো: ত্বরান্বিত বা ঘূর্ণনশীল প্রসঙ্গ কাঠামোকে অজড় প্রসঙ্গ কাঠামো বলে।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.31479,
+              0.88804,
+              0.6957
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জড় প্রসঙ্গ কাঠামো: যে প্রসঙ্গ কাঠামোতে জড়তার সূত্র বা নিউটনের সূত্র প্রযোজ্য তাকে জড় প্রসঙ্গ কাঠামো বলে।",
+            "pdf_page": 292,
+            "bbox_normalized": [
+              0.1251,
+              0.13176,
+              0.87782,
+              0.24479
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সুতরাং পরম স্থির বলে কোনো অবস্থান পাওয়া সম্ভব নয় যাকে স্থির প্রসঙ্গ কাঠামো হিসাবে বিবেচনা করা যায়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.11765,
+              0.65055,
+              0.88841,
+              0.76358
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) জড় প্রসঙ্গ কাঠামো: যে প্রসঙ্গ কাঠামোতে জড়তার সূত্র বা নিউটনের সূত্র প্রযোজ্য তাকে জড় প্রসঙ্গ কাঠামো বলে।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.12812,
+              0.88806,
+              0.31055
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(খ) অজড় প্রসঙ্গ কাঠামো: ত্বরান্বিত বা ঘূর্ণনশীল প্রসঙ্গ কাঠামোকে অজড় প্রসঙ্গ কাঠামো বলে।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.31479,
+              0.88804,
+              0.6957
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জড় প্রসঙ্গ কাঠামো: যে প্রসঙ্গ কাঠামোতে জড়তার সূত্র বা নিউটনের সূত্র প্রযোজ্য তাকে জড় প্রসঙ্গ কাঠামো বলে।",
+            "pdf_page": 292,
+            "bbox_normalized": [
+              0.1251,
+              0.13176,
+              0.87782,
+              0.24479
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অজড় প্রসঙ্গ কাঠামো: ত্বরান্বিত বা ঘূর্ণনশীল প্রসঙ্গ কাঠামোকে অজড় প্রসঙ্গ কাঠামো বলে।",
+            "pdf_page": 292,
+            "bbox_normalized": [
+              0.1251,
+              0.13176,
+              0.87782,
+              0.24479
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "(ক) জড় প্রসঙ্গ কাঠামো: যে প্রসঙ্গ কাঠামোতে জড়তার সূত্র বা নিউটনের সূত্র প্রযোজ্য তাকে জড় প্রসঙ্গ কাঠামো বলে।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.11765,
+              0.12812,
+              0.88806,
+              0.31055
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জড় প্রসঙ্গ কাঠামো: যে প্রসঙ্গ কাঠামোতে জড়তার সূত্র বা নিউটনের সূত্র প্রযোজ্য তাকে জড় প্রসঙ্গ কাঠামো বলে।",
+            "pdf_page": 292,
+            "bbox_normalized": [
+              0.1251,
+              0.13176,
+              0.87782,
+              0.24479
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "পরিমাপ ও কাঠামো একসঙ্গে উল্লেখ।"
+      ],
+      "memory_cue": "পরিমাপ ও কাঠামো একসঙ্গে উল্লেখ।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "8.2",
+      "title": "মাইকেলসন-মোরলে পরীক্ষা",
+      "printed_page": 279,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 292,
+      "heading_line": 20,
+      "heading_bbox": [
+        0.11765,
+        0.55982,
+        0.1994,
+        0.58012
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_8_2",
+      "pdf_page_end": 296,
+      "overview": "মাইকেলসন-মোরলে পরীক্ষায় অনুমিত স্থির ঈথারের প্রত্যাশিত দিকভেদ পাওয়া যায়নি।",
+      "description_blocks": [
+        {
+          "text": "পরস্পর লম্ব বাহুর আলোর যাতায়াত সময়ের পার্থক্য interferometer দিয়ে পরীক্ষা করা হয়। null ফল পুরোনো ether-wind মডেলের জন্য সমস্যা তৈরি করে।",
+          "pdf_page": 292,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পরীক্ষার প্রত্যাশা ও পর্যবেক্ষিত ফল আলাদা রাখো।",
+          "pdf_page": 292,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "মাইকেলসন-মোরলে পরীক্ষা বর্ণনা করতে পারবেন।",
+          "pdf_page": 292
+        },
+        {
+          "text": "মাইকেলসন-মোরলে পরীক্ষার ফলাফল বিশ্লেষণ করতে পারবেন।",
+          "pdf_page": 292
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_2_recall01",
+          "question": "পরীক্ষায় কোন pattern-এর স্থানান্তর খোঁজা হয়েছিল?",
+          "answer": "ব্যতিচার fringe shift।",
+          "source_pdf_page": 292,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0292.webp",
+      "source_pdf_pages": [
+        292,
+        293,
+        296
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_8_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            293
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0292_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0293_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0293_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0293_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0294_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0295_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যন্ত্রের বর্ণনা :- মাইকেলসন ইন্টারফেয়ারোমিটার চিত্রে দেখানো হলো।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.11765,
+              0.11691,
+              0.88804,
+              0.17392
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হলো এই যন্ত্রের একটি বাহুতে আলোক রশ্মি পৃথিবীর কক্ষীয় গতির দিকে থাকবে।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.63863,
+              0.10812
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তত্ত্ব :- লেন্সের মধ্য দিয়ে এক গুচ্ছ সমান্তরাল একবর্ণী আলেক রশ্মি G সমতল কাচ পাতের O বিন্দুতে আপতিত হয়ে দুটি অংশে বিভক্ত হয়।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.11765,
+              0.52842,
+              0.88804,
+              0.58723
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই প্রতিফলিত এবং প্রতিসরিত রশ্মি পরস্পর সমকোণে 1 OM ও 2 OM পথে 1 M ও 2 M দর্পণে লম্বভাবে আপতিত হয়।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.11765,
+              0.52842,
+              0.88804,
+              0.58723
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মাইকেলসন-মোরলে পরীক্ষার ঋণাত্মক ফলাফল গ্যালিলিও এর বেগ রূপান্তর সূত্র অকার্যকর করে দেয়।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.1251,
+              0.13176,
+              0.87784,
+              0.18661
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আইনস্টাইনের আপেক্ষিক তত্ত্বের দ্বিতীয় সূত্রের সত্যতা প্রমাণিত হয়।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.1251,
+              0.13176,
+              0.87784,
+              0.18661
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যন্ত্রের বর্ণনা :- মাইকেলসন ইন্টারফেয়ারোমিটার চিত্রে দেখানো হলো।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.11765,
+              0.11691,
+              0.88804,
+              0.17392
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হলো এই যন্ত্রের একটি বাহুতে আলোক রশ্মি পৃথিবীর কক্ষীয় গতির দিকে থাকবে।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.63863,
+              0.10812
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তত্ত্ব :- লেন্সের মধ্য দিয়ে এক গুচ্ছ সমান্তরাল একবর্ণী আলেক রশ্মি G সমতল কাচ পাতের O বিন্দুতে আপতিত হয়ে দুটি অংশে বিভক্ত হয়।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.11765,
+              0.52842,
+              0.88804,
+              0.58723
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই প্রতিফলিত এবং প্রতিসরিত রশ্মি পরস্পর সমকোণে 1 OM ও 2 OM পথে 1 M ও 2 M দর্পণে লম্বভাবে আপতিত হয়।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.11765,
+              0.52842,
+              0.88804,
+              0.58723
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যন্ত্রের বর্ণনা :- মাইকেলসন ইন্টারফেয়ারোমিটার চিত্রে দেখানো হলো।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.11765,
+              0.11691,
+              0.88804,
+              0.17392
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "হলো এই যন্ত্রের একটি বাহুতে আলোক রশ্মি পৃথিবীর কক্ষীয় গতির দিকে থাকবে।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.63863,
+              0.10812
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "মাইকেলসন-মোরলে পরীক্ষার ঋণাত্মক ফলাফল গ্যালিলিও এর বেগ রূপান্তর সূত্র অকার্যকর করে দেয়।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.1251,
+              0.13176,
+              0.87784,
+              0.18661
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আইনস্টাইনের আপেক্ষিক তত্ত্বের দ্বিতীয় সূত্রের সত্যতা প্রমাণিত হয়।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.1251,
+              0.13176,
+              0.87784,
+              0.18661
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "পরীক্ষার প্রত্যাশা ও পর্যবেক্ষিত ফল আলাদা রাখো।"
+      ],
+      "memory_cue": "পরীক্ষার প্রত্যাশা ও পর্যবেক্ষিত ফল আলাদা রাখো।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "8.3",
+      "title": "আইনস্টাইনের আপেক্ষিকতা তত্ত্ব",
+      "printed_page": 283,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 296,
+      "heading_line": 22,
+      "heading_bbox": [
+        0.11765,
+        0.49164,
+        0.20019,
+        0.51194
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_8_3",
+      "pdf_page_end": 298,
+      "overview": "বিশেষ আপেক্ষিকতা জড় কাঠামোয় ভৌত নিয়মের সমতা ও শূন্যস্থানে আলোর বেগের স্থিরতার ওপর দাঁড়ায়।",
+      "description_blocks": [
+        {
+          "text": "এ থেকে simultaneity-এর আপেক্ষিকতা, time dilation ও length contraction আসে। ফলগুলো সাধারণ ইন্দ্রিয়ভ্রম নয়, পরিমাপের সম্পর্ক।",
+          "pdf_page": 296,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দুই postulate থেকে পরিবর্তিত space-time সম্পর্ক।",
+          "pdf_page": 296,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "আইনস্টাইনের আপেক্ষিকতার বিশেষ তত্ত্ব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 296
+        },
+        {
+          "text": "সমবেগে গতিশীল ট্রেনযাত্রী কামরার ভেতরে কোনো পরীক্ষা দিয়ে প্রমাণ করতে পারবেনা যে ট্রেনটি স্থির না গতিশীল।",
+          "pdf_page": 297
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_3_recall01",
+          "question": "শূন্যস্থানে c কি উৎসের বেগের সঙ্গে সরলভাবে যোগ হয়?",
+          "answer": "না।",
+          "source_pdf_page": 296,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0296.webp",
+      "source_pdf_pages": [
+        296,
+        297
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_8_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            298
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0298_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আইনস্টাইন তার আপেক্ষিক তত্ত্বে বলেন প্রাকৃতিক নিয়মাবলীর গাণিতিক সূত্রসমূহ সকল জড় কাঠামোতে অভিন্ন।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.11765,
+              0.74752,
+              0.88803,
+              0.89933
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিশেষ আপেক্ষিক তত্ত্বের স্বীকার্য: প্রথম স্বীকার্যঃ- স্থির বা গতিশীল সকল জড় প্রসঙ্গ কাঠামোতে পদার্থ বিজ্ঞানের মৌলিক সূত্রসমূহ অপরিবর্তিত থাকে।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.1251,
+              0.79267,
+              0.8551,
+              0.83327
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রথম স্বীকার্যঃ- স্থির বা গতিশীল সকল জড় প্রসঙ্গ কাঠামোতে পদার্থবিজ্ঞানের মৌলিক সূত্রসমূহ অপরিবর্তিত থাকে।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.11765,
+              0.41752,
+              0.84176,
+              0.43388
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্বিতীয় স্বীকার্যঃ- শূন্য মাধ্যমে আলোর বেগ সকল জড় প্রসঙ্গ কাঠামোর পর্যবেক্ষকের জন্য একই এবং তা আলোর উৎস বা পর্যবেক্ষকের গতির উপর নির্ভরশীল নয়।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.1251,
+              0.84145,
+              0.87783,
+              0.87691
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্থির জড় প্রসঙ্গ কাঠামোর সাপেক্ষে অসমবেগে গতিশীল জড় প্রসঙ্গ কাঠামোটি যখন সমবেগে গতিশীল হয় তখন সার্বিক আপেক্ষিক তত্ত্বটি বিশেষ আপেক্ষিক তত্ত্বে পরিণত হয়।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.11765,
+              0.15873,
+              0.91704,
+              0.31055
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং বলা যায়, বিশেষ আপেক্ষিক তত্ত্ব হলো সার্বিক আপেক্ষিক তত্ত্বের একটি বিশেষ রূপ।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.11765,
+              0.15873,
+              0.91704,
+              0.31055
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আইনস্টাইন তার আপেক্ষিক তত্ত্বে বলেন প্রাকৃতিক নিয়মাবলীর গাণিতিক সূত্রসমূহ সকল জড় কাঠামোতে অভিন্ন।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.11765,
+              0.74752,
+              0.88803,
+              0.89933
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিশেষ আপেক্ষিক তত্ত্বের স্বীকার্য: প্রথম স্বীকার্যঃ- স্থির বা গতিশীল সকল জড় প্রসঙ্গ কাঠামোতে পদার্থ বিজ্ঞানের মৌলিক সূত্রসমূহ অপরিবর্তিত থাকে।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.1251,
+              0.79267,
+              0.8551,
+              0.83327
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রথম স্বীকার্যঃ- স্থির বা গতিশীল সকল জড় প্রসঙ্গ কাঠামোতে পদার্থবিজ্ঞানের মৌলিক সূত্রসমূহ অপরিবর্তিত থাকে।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.11765,
+              0.41752,
+              0.84176,
+              0.43388
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্বিতীয় স্বীকার্যঃ- শূন্য মাধ্যমে আলোর বেগ সকল জড় প্রসঙ্গ কাঠামোর পর্যবেক্ষকের জন্য একই এবং তা আলোর উৎস বা পর্যবেক্ষকের গতির উপর নির্ভরশীল নয়।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.1251,
+              0.84145,
+              0.87783,
+              0.87691
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আইনস্টাইন তার আপেক্ষিক তত্ত্বে বলেন প্রাকৃতিক নিয়মাবলীর গাণিতিক সূত্রসমূহ সকল জড় কাঠামোতে অভিন্ন।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.11765,
+              0.74752,
+              0.88803,
+              0.89933
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং বলা যায়, বিশেষ আপেক্ষিক তত্ত্ব হলো সার্বিক আপেক্ষিক তত্ত্বের একটি বিশেষ রূপ।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.11765,
+              0.15873,
+              0.91704,
+              0.31055
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "আইনস্টাইন তার আপেক্ষিক তত্ত্বে বলেন প্রাকৃতিক নিয়মাবলীর গাণিতিক সূত্রসমূহ সকল জড় কাঠামোতে অভিন্ন।",
+            "pdf_page": 296,
+            "bbox_normalized": [
+              0.11765,
+              0.74752,
+              0.88803,
+              0.89933
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিশেষ আপেক্ষিক তত্ত্বের স্বীকার্য: প্রথম স্বীকার্যঃ- স্থির বা গতিশীল সকল জড় প্রসঙ্গ কাঠামোতে পদার্থ বিজ্ঞানের মৌলিক সূত্রসমূহ অপরিবর্তিত থাকে।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.1251,
+              0.79267,
+              0.8551,
+              0.83327
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রথম স্বীকার্যঃ- স্থির বা গতিশীল সকল জড় প্রসঙ্গ কাঠামোতে পদার্থবিজ্ঞানের মৌলিক সূত্রসমূহ অপরিবর্তিত থাকে।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.11765,
+              0.41752,
+              0.84176,
+              0.43388
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "দুই postulate থেকে পরিবর্তিত space-time সম্পর্ক।"
+      ],
+      "memory_cue": "দুই postulate থেকে পরিবর্তিত space-time সম্পর্ক।",
+      "formula_ids": [
+        "lorentz_factor"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "8.4",
+      "title": "গ্যালিলিও রূপান্তর",
+      "printed_page": 285,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 298,
+      "heading_line": 13,
+      "heading_bbox": [
+        0.11765,
+        0.25618,
+        0.19979,
+        0.27648
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_8_4",
+      "pdf_page_end": 300,
+      "overview": "গ্যালিলীয় রূপান্তরে ক্লাসিক্যালভাবে সময় অপরিবর্তিত ধরা হয়।",
+      "description_blocks": [
+        {
+          "text": "x′=x−vt ও t′=t সমবেগ কাঠামোর জন্য প্রচলিত রূপ। v≪c সীমায় এটি ভালো সন্নিকর্ষ।",
+          "pdf_page": 298,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কম বেগের মডেল।",
+          "pdf_page": 298,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "গ্যালিলিও রূপান্তর ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 298
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_4_recall01",
+          "question": "গ্যালিলীয় রূপান্তরে দুই কাঠামোর সময় সম্পর্ক কী?",
+          "answer": "t′=t।",
+          "source_pdf_page": 298,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0298.webp",
+      "source_pdf_pages": [
+        298,
+        299
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_8_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            298
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0298_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0299_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0299_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0299_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0300_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উক্ত ঘটনার জন্য দুই সেট স্থানাংকের মধ্যে সম্পর্ক স্থাপনের জন্য যে সমীকরণ পাওয়া যায় তাকে গ্যালিলিও রূপান্তর সমীকরণ বলে।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11765,
+              0.3957,
+              0.88839,
+              0.7127
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা বাস্তবে যে ঘটনাগুলো পর্যবেক্ষণ করি এবং অনুভব করি গ্যালিলিও রূপান্তর বিধি দ্বারা গ্রহণযোগ্য ব্যাখ্যা পাওয়া যায়।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11765,
+              0.3957,
+              0.88839,
+              0.7127
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা পরে দেখবো যে, যেসব বস্তুর বেগ আলোর বেগের সাথে তুলনীয় নয় তাদের ক্ষেত্রে গ্যালিলিও রূপান্তর বিধি প্রযোজ্য।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11765,
+              0.3957,
+              0.88839,
+              0.7127
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই আপেক্ষিকতার বিশেষ তত্ত্বের দ্বিতীয় স্বীকার্য গ্যালিলিও রূপান্তর বিধি মেনে চলেনা।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.11765,
+              0.26994,
+              0.88804,
+              0.38297
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আপেক্ষিকতার বিশেষ তত্ত্বের দ্বিতীয় স্বীকার্য গ্যালিলিও রূপান্তর বিধি মেনে চলে না কারণ এই বিধিতে i. আলোর বেগকে আপেক্ষিক বেগ ধরা হয়েছে।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.11765,
+              0.62873,
+              0.79549,
+              0.83482
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উক্ত ঘটনার জন্য দুই সেট স্থানাংকের মধ্যে সম্পর্ক স্থাপনের জন্য যে সমীকরণ পাওয়া যায় তাকে গ্যালিলিও রূপান্তর সমীকরণ বলে।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11765,
+              0.3957,
+              0.88839,
+              0.7127
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা বাস্তবে যে ঘটনাগুলো পর্যবেক্ষণ করি এবং অনুভব করি গ্যালিলিও রূপান্তর বিধি দ্বারা গ্রহণযোগ্য ব্যাখ্যা পাওয়া যায়।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11765,
+              0.3957,
+              0.88839,
+              0.7127
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা পরে দেখবো যে, যেসব বস্তুর বেগ আলোর বেগের সাথে তুলনীয় নয় তাদের ক্ষেত্রে গ্যালিলিও রূপান্তর বিধি প্রযোজ্য।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11765,
+              0.3957,
+              0.88839,
+              0.7127
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই আপেক্ষিকতার বিশেষ তত্ত্বের দ্বিতীয় স্বীকার্য গ্যালিলিও রূপান্তর বিধি মেনে চলেনা।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.11765,
+              0.26994,
+              0.88804,
+              0.38297
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "উক্ত ঘটনার জন্য দুই সেট স্থানাংকের মধ্যে সম্পর্ক স্থাপনের জন্য যে সমীকরণ পাওয়া যায় তাকে গ্যালিলিও রূপান্তর সমীকরণ বলে।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.11765,
+              0.3957,
+              0.88839,
+              0.7127
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কম বেগের মডেল।"
+      ],
+      "memory_cue": "কম বেগের মডেল।",
+      "formula_ids": [],
+      "external_reference_ids": []
+    },
+    {
+      "number": "8.5",
+      "title": "লরেন্টজ রূপান্তর",
+      "printed_page": 287,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 300,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.11765,
+        0.10073,
+        0.20685,
+        0.12103
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_8_5",
+      "pdf_page_end": 303,
+      "overview": "লরেন্টজ রূপান্তর স্থান ও সময়কে একসঙ্গে বদলায়।",
+      "description_blocks": [
+        {
+          "text": "এক অক্ষের সমবেগ কাঠামোয় γ=১/√(১−v²/c²) লাগে। রূপান্তরের উৎস, অক্ষ ও আপেক্ষিক বেগের চিহ্ন স্পষ্ট করো।",
+          "pdf_page": 300,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "v<c এবং জড় কাঠামোর নির্দিষ্ট বিন্যাস।",
+          "pdf_page": 300,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "লরেন্টজ রূপান্তর ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 300
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_5_recall01",
+          "question": "v/c খুব ছোট হলে γ প্রায় কত?",
+          "answer": "১।",
+          "source_pdf_page": 300,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0300.webp",
+      "source_pdf_pages": [
+        300,
+        301
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_8_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            303
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0300_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0301_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0301_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0302_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0302_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0302_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0303_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যেহেতু গ্যালিলিও রূপান্তর বিধি আইনস্টাইনের বিশেষ আপেক্ষিক তত্ত্বের দ্বিতীয় স্বীকার্যের পরিপন্থী।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.11765,
+              0.26085,
+              0.88842,
+              0.3157
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই আপেক্ষিকতার বিশেষ তত্ত্বের দ্বিতীয় স্বীকার্য মেনে নেয়া হয় তাহলে ভিন্ন ধরনের রূপান্তর বিধির অবতারণা করা প্রয়োজন।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.11765,
+              0.26085,
+              0.88842,
+              0.3157
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লরেঞ্জ আলোর বেগকে পরমবেগ বিবেচনা করে তার রূপান্তর বিধি উপস্থাপন করেন।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.11765,
+              0.3257,
+              0.88806,
+              0.44115
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লরেঞ্জ গ্যলিলিওর একমাত্রিক ও রৈখিক রূপান্তর বিধিগুলো একটি ধ্রুবকের মাধ্যমে প্রকাশ করেন।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.11765,
+              0.45085,
+              0.88806,
+              0.52509
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি ধ্রুবকের মান একক হয় তবে লরেঞ্জ রূপান্তর বিধি এবং গ্যলিলিও রূপান্তর বিধি অভিন্ন হবে।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.11765,
+              0.45085,
+              0.88806,
+              0.52509
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু যদি বস্তুর বেগ আলোর বেগের তুলনায় উপেক্ষণীয় না হয় অর্থাৎ বস্তুর বেগ আলোর বেগের কাছাকাছি হয় তবে 2 2 v c এর মানকে উপেক্ষা করা যায় না, সেক্ষেত্রে লরেঞ্জ রূপান্তর বিধি এবং গ্যলিলিও রূপান্তর বিধি অভিন্ন নয়।",
+            "pdf_page": 301,
+            "bbox_normalized": [
+              0.11765,
+              0.19606,
+              0.88803,
+              0.27513
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যেহেতু গ্যালিলিও রূপান্তর বিধি আইনস্টাইনের বিশেষ আপেক্ষিক তত্ত্বের দ্বিতীয় স্বীকার্যের পরিপন্থী।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.11765,
+              0.26085,
+              0.88842,
+              0.3157
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই আপেক্ষিকতার বিশেষ তত্ত্বের দ্বিতীয় স্বীকার্য মেনে নেয়া হয় তাহলে ভিন্ন ধরনের রূপান্তর বিধির অবতারণা করা প্রয়োজন।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.11765,
+              0.26085,
+              0.88842,
+              0.3157
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লরেঞ্জ আলোর বেগকে পরমবেগ বিবেচনা করে তার রূপান্তর বিধি উপস্থাপন করেন।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.11765,
+              0.3257,
+              0.88806,
+              0.44115
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লরেঞ্জ গ্যলিলিওর একমাত্রিক ও রৈখিক রূপান্তর বিধিগুলো একটি ধ্রুবকের মাধ্যমে প্রকাশ করেন।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.11765,
+              0.45085,
+              0.88806,
+              0.52509
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "v<c এবং জড় কাঠামোর নির্দিষ্ট বিন্যাস।"
+      ],
+      "memory_cue": "v<c এবং জড় কাঠামোর নির্দিষ্ট বিন্যাস।",
+      "formula_ids": [
+        "lorentz_factor"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "8.6",
+      "title": "দৈর্ঘ্য ও সময়ের আপেক্ষিকতা : দৈর্ঘ্য সংকোচন, কাল দীর্ঘায়ন",
+      "printed_page": 290,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 303,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.11765,
+        0.11739,
+        0.20646,
+        0.1377
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_8_6",
+      "pdf_page_end": 307,
+      "overview": "সময় দীর্ঘায়ন ও দৈর্ঘ্য সংকোচনে proper মান নির্ধারণ করতে হয়।",
+      "description_blocks": [
+        {
+          "text": "ঘটনা একই স্থানে ঘটে যে কাঠামোয়, সেখানে proper time; বস্তু স্থির যে কাঠামোয়, সেখানে proper length। চলনের সমান্তরাল দৈর্ঘ্যে সংকোচন হয়।",
+          "pdf_page": 303,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "proper মান কোন কাঠামোয় তা আগে।",
+          "pdf_page": 303,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "আপেক্ষিকতা তত্ত্ব অনুসারে দৈর্ঘ্য সংকোচন বর্ণনা করতে পারবেন।",
+          "pdf_page": 303
+        },
+        {
+          "text": "আপেক্ষিকতা তত্ত্ব অনুসারে কাল দীর্ঘায়ন বর্ণনা করতে পারবেন।",
+          "pdf_page": 303
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_6_recall01",
+          "question": "চলনের লম্ব দৈর্ঘ্য কি standard Lorentz contraction পায়?",
+          "answer": "না।",
+          "source_pdf_page": 303,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0303.webp",
+      "source_pdf_pages": [
+        303,
+        304,
+        306
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_8_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            303,
+            304
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0303_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0304_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0304_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0304_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0305_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0306_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0306_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0307_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0307_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0307_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "গতিশীল কাঠামোতে অবস্থিত কোন দন্ডের (কাঠামোর গতির দিক বারাবর) দৈর্ঘ্য স্থির কাঠামোতে অবস্থিত পর্যবেক্ষক পরিমাপ করলে তার দৈর্ঘ্য ছোট হয়।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.11765,
+              0.45782,
+              0.88801,
+              0.49327
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্থির জড় প্রসঙ্গ কাঠামোতে অবস্থিত বস্তুর দৈর্ঘ্য অপেক্ষা ছোট হয়।",
+            "pdf_page": 304,
+            "bbox_normalized": [
+              0.11765,
+              0.30418,
+              0.75178,
+              0.32453
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আপেক্ষিক তত্ত্ব অনুসারে দৈর্ঘ্য ও সময়ের আপেক্ষিকতা লরেঞ্জ রূপান্তর বিধি অনুসারে, স্থানাঙ্ক এবং সময়াঙ্ক জড় কাঠামোর আপেক্ষিক বেগের উপর নির্ভরশীল।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.1251,
+              0.64903,
+              0.87784,
+              0.72327
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দৈর্ঘ্য সংঙ্কোচন: কোনো বস্তুর দৈর্ঘ্যের পরিমাপ সকল কাঠামোতে সমান নয় অর্থাৎ দৈর্ঘ্যের পরিমাপ পরম নয়।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.1251,
+              0.73358,
+              0.87782,
+              0.76933
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এর দৈর্ঘ্য পর্যবেক্ষক ও বস্তুর মধ্যে আপেক্ষিক গতির উপর নির্ভরশীল।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.1251,
+              0.73358,
+              0.87782,
+              0.76933
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যদি কণাটি c 85 .0 বেগে গতিশীল হয় তবে এর গড় আয়ু বের করুন।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.11765,
+              0.09384,
+              0.8849,
+              0.15421
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "গতিশীল কাঠামোতে অবস্থিত কোন দন্ডের (কাঠামোর গতির দিক বারাবর) দৈর্ঘ্য স্থির কাঠামোতে অবস্থিত পর্যবেক্ষক পরিমাপ করলে তার দৈর্ঘ্য ছোট হয়।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.11765,
+              0.45782,
+              0.88801,
+              0.49327
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্থির জড় প্রসঙ্গ কাঠামোতে অবস্থিত বস্তুর দৈর্ঘ্য অপেক্ষা ছোট হয়।",
+            "pdf_page": 304,
+            "bbox_normalized": [
+              0.11765,
+              0.30418,
+              0.75178,
+              0.32453
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আপেক্ষিক তত্ত্ব অনুসারে দৈর্ঘ্য ও সময়ের আপেক্ষিকতা লরেঞ্জ রূপান্তর বিধি অনুসারে, স্থানাঙ্ক এবং সময়াঙ্ক জড় কাঠামোর আপেক্ষিক বেগের উপর নির্ভরশীল।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.1251,
+              0.64903,
+              0.87784,
+              0.72327
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দৈর্ঘ্য সংঙ্কোচন: কোনো বস্তুর দৈর্ঘ্যের পরিমাপ সকল কাঠামোতে সমান নয় অর্থাৎ দৈর্ঘ্যের পরিমাপ পরম নয়।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.1251,
+              0.73358,
+              0.87782,
+              0.76933
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "proper মান কোন কাঠামোয় তা আগে।"
+      ],
+      "memory_cue": "proper মান কোন কাঠামোয় তা আগে।",
+      "formula_ids": [
+        "time_dilation",
+        "length_contraction"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "8.7",
+      "title": "ভরের আপেক্ষিকতা : ভরবৃদ্ধি ও ভর শক্তি সম্পর্ক",
+      "printed_page": 294,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 307,
+      "heading_line": 107,
+      "heading_bbox": [
+        0.11765,
+        0.36861,
+        0.20685,
+        0.38891
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_8_7",
+      "pdf_page_end": 312,
+      "overview": "আপেক্ষিকতায় মোট শক্তি E=γmc², যেখানে m অপরিবর্তী বিশ্রামভর।",
+      "description_blocks": [
+        {
+          "text": "কিছু পাঠ্যবই γm-কে বেগনির্ভর আপেক্ষিক ভর বলে। এ সংজ্ঞাকে বিশ্রামভর নিজে বাড়া হিসেবে বোঝা ঠিক নয়।",
+          "pdf_page": 307,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সংজ্ঞা না বদলে mass ও energy মেশাবে না।",
+          "pdf_page": 307,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "আপেক্ষিকতা তত্ত্ব অনুসারে ভর বৃদ্ধি বর্ণনা করতে পারবেন।",
+          "pdf_page": 307
+        },
+        {
+          "text": "ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 307
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_7_recall01",
+          "question": "বিশ্রামে শক্তি কত?",
+          "answer": "mc²।",
+          "source_pdf_page": 307,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0307.webp",
+      "source_pdf_pages": [
+        307,
+        309,
+        312
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_8_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            308,
+            312
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0307_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0307_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0307_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0308_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0308_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0309_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0309_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0310_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0310_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0311_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0311_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0312_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0312_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ভরকে সম্পূণরূপে ধংস করা যায় এবং তা থেকে শক্তির উৎপন্ন হয়।",
+            "pdf_page": 309,
+            "bbox_normalized": [
+              0.11765,
+              0.21448,
+              0.88803,
+              0.3663
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ ভর সম্পূর্ণরূপে শক্তিতে রূপান্তর হয় এবং একই ভাবে শক্তিও উপযুক্ত পরিবেশ পেলে ভরে রূপান্তর হয়।",
+            "pdf_page": 309,
+            "bbox_normalized": [
+              0.11765,
+              0.21448,
+              0.88803,
+              0.3663
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তুর বেগের কারণে ভরের এই পরিবর্তনকে ভরের আপেক্ষিকতা বলে।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.1251,
+              0.20752,
+              0.57391,
+              0.22388
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্থির জড় প্রসঙ্গ কাঠামোর পর্যবেক্ষকের নিকট বস্তুর ভর গতিশীল জড় প্রসঙ্গ কাঠামোর পর্যবেক্ষকের পরিমাপকৃত বস্তুর ভর অপেক্ষা বেশী হয়।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.1251,
+              0.13115,
+              0.87784,
+              0.1967
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ভরের আপেক্ষিকতা: ভরের পরিমাপ সকল কাঠামোতে সমান নয় অর্থাৎ ভর পরম নয়।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.1251,
+              0.13115,
+              0.87784,
+              0.1967
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দুটি জড় প্রসঙ্গ কাঠামোর মধ্যে যদি আপেক্ষিক গতি থাকে তবে একই ভরের কোনো বস্তু দুই কাঠামোতে অবস্থিত দুইজন পর্যবেক্ষকের নিকট বস্তুটির পরিমাপকৃত বস্তুর ভর সমান হবে না।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.1251,
+              0.13115,
+              0.87784,
+              0.1967
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ভরকে সম্পূণরূপে ধংস করা যায় এবং তা থেকে শক্তির উৎপন্ন হয়।",
+            "pdf_page": 309,
+            "bbox_normalized": [
+              0.11765,
+              0.21448,
+              0.88803,
+              0.3663
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ ভর সম্পূর্ণরূপে শক্তিতে রূপান্তর হয় এবং একই ভাবে শক্তিও উপযুক্ত পরিবেশ পেলে ভরে রূপান্তর হয়।",
+            "pdf_page": 309,
+            "bbox_normalized": [
+              0.11765,
+              0.21448,
+              0.88803,
+              0.3663
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বস্তুর বেগের কারণে ভরের এই পরিবর্তনকে ভরের আপেক্ষিকতা বলে।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.1251,
+              0.20752,
+              0.57391,
+              0.22388
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্থির জড় প্রসঙ্গ কাঠামোর পর্যবেক্ষকের নিকট বস্তুর ভর গতিশীল জড় প্রসঙ্গ কাঠামোর পর্যবেক্ষকের পরিমাপকৃত বস্তুর ভর অপেক্ষা বেশী হয়।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.1251,
+              0.13115,
+              0.87784,
+              0.1967
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বস্তুর বেগের কারণে ভরের এই পরিবর্তনকে ভরের আপেক্ষিকতা বলে।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.1251,
+              0.20752,
+              0.57391,
+              0.22388
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সংজ্ঞা না বদলে mass ও energy মেশাবে না।"
+      ],
+      "memory_cue": "সংজ্ঞা না বদলে mass ও energy মেশাবে না।",
+      "formula_ids": [
+        "mass_energy",
+        "relativistic_energy"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "8.8",
+      "title": "কালো বস্তুর বিকিরণ : প্ল্যাঙ্ক এর কোয়ান্টাম তত্ত",
+      "printed_page": 299,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 312,
+      "heading_line": 71,
+      "heading_bbox": [
+        0.11765,
+        0.52224,
+        0.20019,
+        0.54255
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_8_8",
+      "pdf_page_end": 317,
+      "overview": "কৃষ্ণবস্তুর বর্ণালী ব্যাখ্যায় প্ল্যাঙ্ক শক্তির বিচ্ছিন্ন quantum ধারণা ব্যবহার করেন।",
+      "description_blocks": [
+        {
+          "text": "ফোটনের শক্তি hf। তাপমাত্রায় বর্ণালীর peak ও মোট নিঃসরণ বদলায়; ক্লাসিক্যাল বর্ণনা সব কম্পাঙ্কে সফল হয়নি।",
+          "pdf_page": 312,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শক্তির quantum hf।",
+          "pdf_page": 312,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "প্ল্যাঙ্কের কোয়ান্টাম তত্ত্ব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 312
+        },
+        {
+          "text": "প্ল্যাঙ্কের কোয়ান্টাম তত্ত্বের আলোকে কালো বস্তুর বিকিরণ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 312
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_8_recall01",
+          "question": "f দ্বিগুণে ফোটনের শক্তি কী হয়?",
+          "answer": "দ্বিগুণ।",
+          "source_pdf_page": 312,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0312.webp",
+      "source_pdf_pages": [
+        312,
+        316
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_8_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            312,
+            314,
+            317
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0312_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0312_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0313_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0313_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0314_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0314_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0315_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0315_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0315_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0316_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0317_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোয়ান্টাম তত্ত্বের মূল কথা হলো, তাড়িতচৌম্বক বিকিরণ তরঙ্গধর্মী নয়, বরং এক ধরণের কণার স্রোত, এই কণার নাম ফোটন (Photon)।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1251,
+              0.65236,
+              0.87785,
+              0.79907
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কৃষ্ণ বস্তু যে বিকিরণ নিসঃরণ করে তাকে কৃষ্ণ বস্তুর বিকিরণ বলে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1251,
+              0.65236,
+              0.87785,
+              0.79907
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কৃষ্ণ বস্তু: যে বস্তু এর উপর আপতিত সকল তরঙ্গ দৈর্ঘ্যের বিদ্যুৎ-চৌম্বকীয় বিকিরণ শোষন করে অর্থাৎ কোন প্রতিসরণ বা প্রতিফলন হয় না তাকে কৃষ্ণ বস্তু বলে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1251,
+              0.65236,
+              0.87785,
+              0.79907
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কৃষ্ণ বস্তু থেকে সকল কম্পাংকের বিকিরণ সুষম ভাবে নিঃসরণ করে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1251,
+              0.65236,
+              0.87785,
+              0.79907
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ম্যাক্স প্ল্যাংকের কোয়াণ্টাম তত্ত্ব: তাড়িতচৌম্বক তরঙ্গ কোনো অবিছিন্ন তরঙ্গ নয় বরং বিছিন্ন তরঙ্গ এবং প্রতিটি কোয়ান্টা এক একটি অবিভাজ্য একক।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1251,
+              0.65236,
+              0.87785,
+              0.79907
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "প্রতিটি কোয়ান্টা আকার তার বা শক্তি তাড়িতচৌম্বক তরঙ্গের কম্পাংকের উপর নির্ভশীল।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1251,
+              0.65236,
+              0.87785,
+              0.79907
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোয়ান্টাম তত্ত্বের মূল কথা হলো, তাড়িতচৌম্বক বিকিরণ তরঙ্গধর্মী নয়, বরং এক ধরণের কণার স্রোত, এই কণার নাম ফোটন (Photon)।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1251,
+              0.65236,
+              0.87785,
+              0.79907
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কৃষ্ণ বস্তু যে বিকিরণ নিসঃরণ করে তাকে কৃষ্ণ বস্তুর বিকিরণ বলে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1251,
+              0.65236,
+              0.87785,
+              0.79907
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কৃষ্ণ বস্তু: যে বস্তু এর উপর আপতিত সকল তরঙ্গ দৈর্ঘ্যের বিদ্যুৎ-চৌম্বকীয় বিকিরণ শোষন করে অর্থাৎ কোন প্রতিসরণ বা প্রতিফলন হয় না তাকে কৃষ্ণ বস্তু বলে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1251,
+              0.65236,
+              0.87785,
+              0.79907
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কৃষ্ণ বস্তু থেকে সকল কম্পাংকের বিকিরণ সুষম ভাবে নিঃসরণ করে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1251,
+              0.65236,
+              0.87785,
+              0.79907
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোয়ান্টাম তত্ত্বের মূল কথা হলো, তাড়িতচৌম্বক বিকিরণ তরঙ্গধর্মী নয়, বরং এক ধরণের কণার স্রোত, এই কণার নাম ফোটন (Photon)।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1251,
+              0.65236,
+              0.87785,
+              0.79907
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কৃষ্ণ বস্তু যে বিকিরণ নিসঃরণ করে তাকে কৃষ্ণ বস্তুর বিকিরণ বলে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1251,
+              0.65236,
+              0.87785,
+              0.79907
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কৃষ্ণ বস্তু: যে বস্তু এর উপর আপতিত সকল তরঙ্গ দৈর্ঘ্যের বিদ্যুৎ-চৌম্বকীয় বিকিরণ শোষন করে অর্থাৎ কোন প্রতিসরণ বা প্রতিফলন হয় না তাকে কৃষ্ণ বস্তু বলে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1251,
+              0.65236,
+              0.87785,
+              0.79907
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শক্তির quantum hf।"
+      ],
+      "memory_cue": "শক্তির quantum hf।",
+      "formula_ids": [
+        "photon",
+        "stefan_boltzmann"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "8.9",
+      "title": "আলোক তড়িৎ ক্রিয়া",
+      "printed_page": 304,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 317,
+      "heading_line": 29,
+      "heading_bbox": [
+        0.11765,
+        0.28436,
+        0.20646,
+        0.30467
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_8_9",
+      "pdf_page_end": 322,
+      "overview": "আলোকতড়িৎ ক্রিয়ায় পর্যাপ্ত কম্পাঙ্কের আলো ইলেকট্রন নির্গত করতে পারে।",
+      "description_blocks": [
+        {
+          "text": "সর্বোচ্চ গতিশক্তি hf−φ। threshold-এর নিচে সাধারণ এক-ফোটন মডেলে শুধু intensity বাড়িয়ে নির্গমন হয় না।",
+          "pdf_page": 317,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কম্পাঙ্ক শক্তি নির্ধারণ করে; intensity সংখ্যা প্রভাবিত করে।",
+          "pdf_page": 317,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "আলোক তড়িৎ ক্রিয়া বর্ণনা করতে পারবেন।",
+          "pdf_page": 317
+        },
+        {
+          "text": "আলোক তড়িৎ ক্রিয়া ব্যাখ্যায় চিরায়ত তরঙ্গ তত্ত্বের সীমাবদ্ধতা বর্ণনা করতে পারবেন।",
+          "pdf_page": 317
+        },
+        {
+          "text": "কোয়ান্টাম তত্ত্ব অনুসারে আলোক তড়িৎ ক্রিয়ার আইনস্টাইনের ব্যাখ্যা বর্ণনা করতে পারবেন।",
+          "pdf_page": 317
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_9_recall01",
+          "question": "কার্য-অপেক্ষক কী?",
+          "answer": "পৃষ্ঠ থেকে ইলেকট্রন মুক্ত করার ন্যূনতম শক্তি।",
+          "source_pdf_page": 317,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0317.webp",
+      "source_pdf_pages": [
+        317,
+        322
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_8_9_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            317,
+            319
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0317_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0318_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0319_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0319_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0320_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0320_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0321_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0322_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আলোতড়িৎ ক্রিয়ায় নিঃসৃত ইলেকট্রনগুলোকে ফটোইলেকট্রন (Photoelectron) বলে।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.11765,
+              0.47297,
+              0.88843,
+              0.57149
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পাতদুটি তড়িৎদ্বার হিসাবে কাজ করে এবং বিভব পার্থক্য সৃষ্টির জন্য ব্যাটারীর সাথে যুক্ত করা হয়।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.11765,
+              0.58055,
+              0.6551,
+              0.86755
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আলো তড়িৎ ক্রিয়া : কোনো ধাতব পৃষ্ঠে উপযুক্ত তরঙ্গদৈর্ঘ্যের আলো ফেললে তার থেকে ইলেকট্রন নির্গত হয়।",
+            "pdf_page": 322,
+            "bbox_normalized": [
+              0.1251,
+              0.31418,
+              0.87777,
+              0.36933
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফটোইলেকট্রন: আলোতড়িৎ ক্রিয়ায় নিঃসৃত ইলেকট্রনগুলোকে ফটোইলেকট্রন বলে।",
+            "pdf_page": 322,
+            "bbox_normalized": [
+              0.1251,
+              0.31418,
+              0.87777,
+              0.36933
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এর ফলে যে তড়িৎ প্রবাহের সৃষ্টি হয় তাকে আলোতড়িৎ প্রবাহ বলে।",
+            "pdf_page": 322,
+            "bbox_normalized": [
+              0.1251,
+              0.37964,
+              0.87783,
+              0.41539
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আলোতড়িৎ প্রবাহ: উপযুক্ত ব্যবস্থার সাহায্যে ফটোইলেকট্রনগুলোর একমুখী স্রোত তৈরি করা যায়।",
+            "pdf_page": 322,
+            "bbox_normalized": [
+              0.1251,
+              0.37964,
+              0.87783,
+              0.41539
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আলোতড়িৎ ক্রিয়ায় নিঃসৃত ইলেকট্রনগুলোকে ফটোইলেকট্রন (Photoelectron) বলে।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.11765,
+              0.47297,
+              0.88843,
+              0.57149
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পাতদুটি তড়িৎদ্বার হিসাবে কাজ করে এবং বিভব পার্থক্য সৃষ্টির জন্য ব্যাটারীর সাথে যুক্ত করা হয়।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.11765,
+              0.58055,
+              0.6551,
+              0.86755
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আলো তড়িৎ ক্রিয়া : কোনো ধাতব পৃষ্ঠে উপযুক্ত তরঙ্গদৈর্ঘ্যের আলো ফেললে তার থেকে ইলেকট্রন নির্গত হয়।",
+            "pdf_page": 322,
+            "bbox_normalized": [
+              0.1251,
+              0.31418,
+              0.87777,
+              0.36933
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ফটোইলেকট্রন: আলোতড়িৎ ক্রিয়ায় নিঃসৃত ইলেকট্রনগুলোকে ফটোইলেকট্রন বলে।",
+            "pdf_page": 322,
+            "bbox_normalized": [
+              0.1251,
+              0.31418,
+              0.87777,
+              0.36933
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আলোতড়িৎ ক্রিয়ায় নিঃসৃত ইলেকট্রনগুলোকে ফটোইলেকট্রন (Photoelectron) বলে।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.11765,
+              0.47297,
+              0.88843,
+              0.57149
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফটোইলেকট্রন: আলোতড়িৎ ক্রিয়ায় নিঃসৃত ইলেকট্রনগুলোকে ফটোইলেকট্রন বলে।",
+            "pdf_page": 322,
+            "bbox_normalized": [
+              0.1251,
+              0.31418,
+              0.87777,
+              0.36933
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এর ফলে যে তড়িৎ প্রবাহের সৃষ্টি হয় তাকে আলোতড়িৎ প্রবাহ বলে।",
+            "pdf_page": 322,
+            "bbox_normalized": [
+              0.1251,
+              0.37964,
+              0.87783,
+              0.41539
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কম্পাঙ্ক শক্তি নির্ধারণ করে; intensity সংখ্যা প্রভাবিত করে।"
+      ],
+      "memory_cue": "কম্পাঙ্ক শক্তি নির্ধারণ করে; intensity সংখ্যা প্রভাবিত করে।",
+      "formula_ids": [
+        "photoelectric"
+      ],
+      "external_reference_ids": []
+    },
+    {
+      "number": "8.10",
+      "title": "আধুনিক পদার্থবিজ্ঞানের গুরুত্বপূর্ণ বিষয়",
+      "printed_page": 309,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 322,
+      "heading_line": 111,
+      "heading_bbox": [
+        0.11765,
+        0.66103,
+        0.21117,
+        0.68133
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch08",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_8_10",
+      "pdf_page_end": 334,
+      "overview": "আধুনিক পদার্থবিজ্ঞানে পদার্থ-তরঙ্গ ও অনিশ্চয়তা গুরুত্বপূর্ণ।",
+      "description_blocks": [
+        {
+          "text": "de Broglie λ=h/p; অবস্থান ও ভরবেগের অনিশ্চয়তার কোয়ান্টাম সীমা আছে। এটি শুধু খারাপ যন্ত্রের ত্রুটি নয়।",
+          "pdf_page": 322,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মডেলের মৌলিক অনিশ্চয়তা ও পরিমাপভুল আলাদা।",
+          "pdf_page": 322,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "দ্য ব্রগলীর তরঙ্গ ধারণা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 322
+        },
+        {
+          "text": "কম্পটন ক্রিয়া ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 322
+        },
+        {
+          "text": "হাইজেনবার্গের অনিশ্চয়তা নীতি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 322
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_10_recall01",
+          "question": "ভরবেগ বাড়লে de Broglie λ কী হয়?",
+          "answer": "কমে।",
+          "source_pdf_page": 322,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0322.webp",
+      "source_pdf_pages": [
+        322,
+        329
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_8_10_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            324
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0322_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0323_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0323_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0323_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0324_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0324_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0324_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0325_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0326_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0327_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0327_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0328_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0328_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0328_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0328_04",
+        "hsc_bou_physics_paper_2_bn_eq_p0329_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0329_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0330_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0330_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0330_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0330_04",
+        "hsc_bou_physics_paper_2_bn_eq_p0331_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0332_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0332_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0333_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আলোর প্রকৃতি: আলোর কণা ধর্ম এবং তরঙ্গ ধর্ম অর্থাৎ দ্বৈত ধর্ম আছে।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.1251,
+              0.68055,
+              0.87784,
+              0.72909
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "হাইজেনবার্গ প্রস্তাব করেন যে আলোর দ্বৈত ধর্ম বিদ্যমান তবে এরা পরস্পরের পরিপূরক।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.1251,
+              0.68055,
+              0.87784,
+              0.72909
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অর্থাৎ একই পরীক্ষায় আলো কখনই তার দ্বৈত ধর্ম প্রকাশ করে না।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.1251,
+              0.68055,
+              0.87784,
+              0.72909
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পদার্থ তরঙ্গ: তরঙ্গ যেমন কিছু ক্ষেত্রে কণার নায় আচরণ করে কণাও তেমনি কিছু ক্ষেত্রে তরঙ্গের ন্যায় আচরণ করে।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.1251,
+              0.68055,
+              0.87784,
+              0.72909
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ডি-ব্রগলীর প্রকল্পের সম্পূর্ণ বিবৃতি: যেকোনো কণার স্রোত তরঙ্গের ন্যায় আচরণ করে।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.1251,
+              0.77115,
+              0.87781,
+              0.78761
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কম্পটন ক্রিয়া: একটি একবর্ণী X -রশ্মি অ্যালুমনিয়াম, গ্রাফাইট (কার্বন) প্রভৃতি হালকা মৌলের ইলেকট্রন দ্বারা বিক্ষিপ্ত হলে বিক্ষিপ্ত রশ্মির মধ্যে অপরিবর্তিত তরঙ্গ দৈর্ঘ্য ছাড়াও পরিবর্তিত তরঙ্গদৈর্ঘ্যে X-রশ্মি পাওয়া যায়।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.1251,
+              0.83145,
+              0.87784,
+              0.89691
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আলোর প্রকৃতি: আলোর কণা ধর্ম এবং তরঙ্গ ধর্ম অর্থাৎ দ্বৈত ধর্ম আছে।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.1251,
+              0.68055,
+              0.87784,
+              0.72909
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "হাইজেনবার্গ প্রস্তাব করেন যে আলোর দ্বৈত ধর্ম বিদ্যমান তবে এরা পরস্পরের পরিপূরক।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.1251,
+              0.68055,
+              0.87784,
+              0.72909
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অর্থাৎ একই পরীক্ষায় আলো কখনই তার দ্বৈত ধর্ম প্রকাশ করে না।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.1251,
+              0.68055,
+              0.87784,
+              0.72909
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পদার্থ তরঙ্গ: তরঙ্গ যেমন কিছু ক্ষেত্রে কণার নায় আচরণ করে কণাও তেমনি কিছু ক্ষেত্রে তরঙ্গের ন্যায় আচরণ করে।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.1251,
+              0.68055,
+              0.87784,
+              0.72909
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মডেলের মৌলিক অনিশ্চয়তা ও পরিমাপভুল আলাদা।"
+      ],
+      "memory_cue": "মডেলের মৌলিক অনিশ্চয়তা ও পরিমাপভুল আলাদা।",
+      "formula_ids": [
+        "debroglie",
+        "uncertainty"
+      ],
+      "external_reference_ids": []
+    }
+  ]
+}
