@@ -1,0 +1,53 @@
+name: sutro
+description: Offline Bangla science revision for SSC and HSC.
+publish_to: none
+version: 1.2.0+3
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  get: 4.7.3
+  dio: 5.11.1
+  sqflite_common_ffi: 2.4.7
+  sqflite: 2.4.6
+  path_provider: 2.1.6
+  path: 1.9.1
+  shared_preferences: 2.5.6
+  flutter_secure_storage: 11.2.0
+  archive: 4.7.1
+  crypto: 3.0.8
+  pdfrx: 3.1.0
+  flutter_math_fork: 0.7.4
+  file_picker: 13.4.1
+  share_plus: 13.3.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/revision.sqlite
+    - assets/images/student.jpg
+  fonts:
+    - family: Heading
+      fonts:
+        - asset: assets/fonts/HindSiliguri-Bold.ttf
+          weight: 700
+    - family: Bangla
+      fonts:
+        - asset: assets/fonts/NotoSansBengali-Regular.ttf
+        - asset: assets/fonts/NotoSansBengali-Bold.ttf
+          weight: 700
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/Manrope.ttf
+    - family: PhosphorRegular
+      fonts:
+        - asset: assets/fonts/Phosphor-Regular.ttf
+    - family: PhosphorFill
+      fonts:
+        - asset: assets/fonts/Phosphor-Fill.ttf

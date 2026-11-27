@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-25",
+  "version": "1.2.0+3",
+  "mobile_tests": 18,
+  "motion_render": "passed; 306 actual frames, 30 fps, 10.2 seconds",
+  "analyzer": "No issues found",
+  "screen_renders": 25,
+  "backend": "unchanged; previous 8 passed; not rerun",
+  "apk": {
+    "signature": "passed",
+    "alignment": "passed",
+    "badging": "passed",
+    "package": "co.innovationark.sutro.preview",
+    "version": "1.2.0+3",
+    "build": "release preview, AOT, not debuggable",
+    "min_sdk": 24,
+    "retained_preview_key": "matched",
+    "certificate_sha256": "2ec31b365d2960862ba767960355bd0be2c539e4a5b82d76f8d5c33fb542c66a",
+    "native_libraries": {
+      "lib/arm64-v8a/libapp.so": 65536,
+      "lib/arm64-v8a/libdartjni.so": 16384,
+      "lib/arm64-v8a/libdatastore_shared_counter.so": 16384,
+      "lib/arm64-v8a/libflutter.so": 65536,
+      "lib/arm64-v8a/libpdfium.so": 16384,
+      "lib/arm64-v8a/libpdfrx_pdfium_gate.so": 16384,
+      "lib/arm64-v8a/libsqlite3.so": 16384
+    },
+    "content": {
+      "books": 13,
+      "lessons": 981,
+      "formulas": 187,
+      "supplements": 11,
+      "search_index": 1179
+    },
+    "bengali_search": 78,
+    "bytes": 37486019,
+    "sha256": "07fd767540c692e29ade6ca3760581e47dca335e3db4060f22f47b06723edaff"
+  }
+}

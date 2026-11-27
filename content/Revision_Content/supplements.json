@@ -1,0 +1,458 @@
+[
+  {
+    "id": "hsc_measurement_bridge",
+    "title": "ভৌতজগৎ ও পরিমাপ — সমন্বিত রিভিশন",
+    "origin": "editorial_foundation_supplement",
+    "complete_hsc_learning_outcome_coverage_certified": false,
+    "overview": "ভৌতজগৎ, SI, মাত্রা, অনিশ্চয়তা, উল্লেখযোগ্য অঙ্ক এবং চারটি মাপযন্ত্রের সংক্ষিপ্ত রিভিশন।",
+    "lessons": [
+      {
+        "lesson_id": "measurement_01",
+        "chapter_id": "hsc_measurement_bridge",
+        "number": "01",
+        "title": "ভৌতজগৎ, মডেল ও বৈজ্ঞানিক অনুসন্ধান",
+        "overview": "পর্যবেক্ষণ থেকে প্রশ্ন, পরীক্ষাযোগ্য পূর্বানুমান ও প্রমাণের ভিত্তিতে বৈজ্ঞানিক মডেল গড়ে ওঠে।",
+        "description_blocks": [
+          {
+            "text": "ভৌতবিজ্ঞান পদার্থ, শক্তি, স্থান, সময় ও পারস্পরিক ক্রিয়া অধ্যয়ন করে। মডেল বাস্তবের নির্বাচিত বৈশিষ্ট্য সরল করে; পরীক্ষায় সীমা ধরা পড়লে তা সংশোধিত হয়। সূত্র নিয়মিত সম্পর্ক বর্ণনা করে, তত্ত্ব তার বিস্তৃত ব্যাখ্যা দেয়।",
+            "origin": "editorial_foundation_supplement",
+            "pdf_page": 6
+          }
+        ],
+        "editorial_key_points": [
+          "মডেলের প্রয়োগসীমা না জানলে সঠিক সূত্রও ভুল জায়গায় বসতে পারে।"
+        ],
+        "memory_cue": "মডেলের প্রয়োগসীমা না জানলে সঠিক সূত্রও ভুল জায়গায় বসতে পারে।",
+        "formula_ids": [],
+        "source_sections": [
+          {
+            "book_id": "ssc_physics_bn_2026",
+            "pdf_page_start": 6,
+            "pdf_page_end": 20
+          }
+        ],
+        "recall_questions": [
+          {
+            "question_id": "measurement_01_recall01",
+            "question": "মাত্রা মিললেই কি কোনো সমীকরণ পরীক্ষায় সত্য প্রমাণিত হয়?",
+            "answer": "না; মাত্রা মেলা প্রয়োজনীয় যাচাই, পরীক্ষামূলক সত্যতার পূর্ণ প্রমাণ নয়।",
+            "origin": "editorial_lesson_recall"
+          }
+        ],
+        "origin": "editorial_foundation_supplement",
+        "teacher_reviewed": false
+      },
+      {
+        "lesson_id": "measurement_02",
+        "chapter_id": "hsc_measurement_bridge",
+        "number": "02",
+        "title": "SI ভিত্তি রাশি ও একক",
+        "overview": "SI-এর সাত ভিত্তি একক হলো m, kg, s, A, K, mol ও cd।",
+        "description_blocks": [
+          {
+            "text": "এগুলো যথাক্রমে দৈর্ঘ্য, ভর, সময়, তড়িৎপ্রবাহ, তাপগতীয় তাপমাত্রা, পদার্থের পরিমাণ ও দীপন তীব্রতার একক। গতি, বল ও শক্তির মতো লব্ধ রাশির একক ভিত্তি একক দিয়ে প্রকাশ করা যায়।",
+            "origin": "editorial_foundation_supplement",
+            "pdf_page": 19
+          }
+        ],
+        "editorial_key_points": [
+          "ভর kg; ওজন বল, একক N।"
+        ],
+        "memory_cue": "ভর kg; ওজন বল, একক N।",
+        "formula_ids": [],
+        "source_sections": [
+          {
+            "book_id": "ssc_physics_bn_2026",
+            "pdf_page_start": 19,
+            "pdf_page_end": 24
+          }
+        ],
+        "recall_questions": [
+          {
+            "question_id": "measurement_02_recall01",
+            "question": "১ N ভিত্তি এককে কী?",
+            "answer": "১ kg m s⁻²।",
+            "origin": "editorial_lesson_recall"
+          }
+        ],
+        "origin": "editorial_foundation_supplement",
+        "teacher_reviewed": false
+      },
+      {
+        "lesson_id": "measurement_03",
+        "chapter_id": "hsc_measurement_bridge",
+        "number": "03",
+        "title": "একক রূপান্তর ও উপসর্গ",
+        "overview": "দৈর্ঘ্যের রূপান্তর ক্ষেত্রফল ও আয়তনে ঘাতসহ প্রযোজ্য।",
+        "description_blocks": [
+          {
+            "text": "১ cm = 10⁻² m হলে ১ cm² = 10⁻⁴ m² ও ১ cm³ = 10⁻⁶ m³। সূত্রে বসানোর আগে সব রাশিকে সামঞ্জস্যপূর্ণ এককে নাও; mA থেকে A বা g থেকে kg রূপান্তর বাদ দিলে বহু গুণ ভুল হয়।",
+            "origin": "editorial_foundation_supplement",
+            "pdf_page": 19
+          }
+        ],
+        "editorial_key_points": [
+          "উপসর্গের গুণকও রাশির ঘাতে উন্নীত হবে।"
+        ],
+        "memory_cue": "উপসর্গের গুণকও রাশির ঘাতে উন্নীত হবে।",
+        "formula_ids": [],
+        "source_sections": [
+          {
+            "book_id": "ssc_physics_bn_2026",
+            "pdf_page_start": 19,
+            "pdf_page_end": 25
+          }
+        ],
+        "recall_questions": [
+          {
+            "question_id": "measurement_03_recall01",
+            "question": "১ cm³ কি 10⁻² m³?",
+            "answer": "না; 10⁻⁶ m³।",
+            "origin": "editorial_lesson_recall"
+          }
+        ],
+        "origin": "editorial_foundation_supplement",
+        "teacher_reviewed": false
+      },
+      {
+        "lesson_id": "measurement_04",
+        "chapter_id": "hsc_measurement_bridge",
+        "number": "04",
+        "title": "মাত্রা ও সমীকরণের সামঞ্জস্য",
+        "overview": "মাত্রা রাশির ভৌত প্রকৃতি প্রকাশ করে, নির্দিষ্ট এককের নাম নয়।",
+        "description_blocks": [
+          {
+            "text": "বেগের মাত্রা LT⁻¹, ত্বরণের LT⁻² এবং বলের MLT⁻²। যোগ-বিয়োগের পদগুলোর মাত্রা মিলতে হয়। মাত্রিক বিশ্লেষণ দিয়ে বিশুদ্ধ সংখ্যা বা sin-এর মতো পূর্ণ ফাংশন নির্ণয় করা যায় না।",
+            "origin": "editorial_foundation_supplement",
+            "pdf_page": 20
+          }
+        ],
+        "editorial_key_points": [
+          "একক বদলালেও রাশির মাত্রা বদলায় না।"
+        ],
+        "memory_cue": "একক বদলালেও রাশির মাত্রা বদলায় না।",
+        "formula_ids": [],
+        "source_sections": [
+          {
+            "book_id": "ssc_physics_bn_2026",
+            "pdf_page_start": 20,
+            "pdf_page_end": 25
+          }
+        ],
+        "recall_questions": [
+          {
+            "question_id": "measurement_04_recall01",
+            "question": "মাত্রিক বিশ্লেষণে ২π ধ্রুবকটি পাওয়া যায় কি?",
+            "answer": "না; মাত্রাহীন সংখ্যার মান এভাবে নির্ণয় করা যায় না।",
+            "origin": "editorial_lesson_recall"
+          }
+        ],
+        "origin": "editorial_foundation_supplement",
+        "teacher_reviewed": false
+      },
+      {
+        "lesson_id": "measurement_05",
+        "chapter_id": "hsc_measurement_bridge",
+        "number": "05",
+        "title": "সুশৃঙ্খল ত্রুটি, দৈব ছড়ানো ও অনিশ্চয়তা",
+        "overview": "মাপের অনিশ্চয়তা জানায় ফলের সীমিত নির্ভরযোগ্যতা।",
+        "description_blocks": [
+          {
+            "text": "পুনরাবৃত্ত মাপের ছড়ানো দৈব প্রভাব বোঝাতে পারে; যন্ত্রের শূন্য ত্রুটির মতো সুশৃঙ্খল প্রভাব গড় নিলেই দূর হয় না। পরম ও আপেক্ষিক অনিশ্চয়তা আলাদা; অজানা সত্যমান থেকে আসল ত্রুটি এবং অনুমিত অনিশ্চয়তা এক নয়।",
+            "origin": "editorial_foundation_supplement",
+            "pdf_page": 25
+          }
+        ],
+        "editorial_key_points": [
+          "ফল লিখতে মান, একক ও অনিশ্চয়তার অর্থ একসঙ্গে রাখো।"
+        ],
+        "memory_cue": "ফল লিখতে মান, একক ও অনিশ্চয়তার অর্থ একসঙ্গে রাখো।",
+        "formula_ids": [
+          "mean_error",
+          "relative_error",
+          "error_propagation"
+        ],
+        "source_sections": [
+          {
+            "book_id": "ssc_physics_bn_2026",
+            "pdf_page_start": 25,
+            "pdf_page_end": 35
+          }
+        ],
+        "recall_questions": [
+          {
+            "question_id": "measurement_05_recall01",
+            "question": "একই শূন্য ত্রুটিসহ বহু মাপের গড় কি শূন্য ত্রুটি দূর করে?",
+            "answer": "না; আলাদা সংশোধন বা calibration দরকার।",
+            "origin": "editorial_lesson_recall"
+          }
+        ],
+        "origin": "editorial_foundation_supplement",
+        "teacher_reviewed": false
+      },
+      {
+        "lesson_id": "measurement_06",
+        "chapter_id": "hsc_measurement_bridge",
+        "number": "06",
+        "title": "উল্লেখযোগ্য অঙ্ক ও ফল প্রকাশ",
+        "overview": "ফলে যত অঙ্ক লেখা হবে তা মাপের নির্ভরযোগ্যতার সঙ্গে মানানসই হওয়া চাই।",
+        "description_blocks": [
+          {
+            "text": "শুরুর শূন্যগুলো শুধু দশমিকের অবস্থান বোঝাতে পারে; শেষের শূন্যের তাৎপর্য প্রকাশরীতিনির্ভর। বৈজ্ঞানিক সংকেত অস্পষ্টতা কমায়। মধ্যবর্তী হিসাবের বাড়তি অঙ্ক রেখে শেষে উপযুক্ত রাউন্ডিং করো।",
+            "origin": "editorial_foundation_supplement",
+            "pdf_page": 25
+          }
+        ],
+        "editorial_key_points": [
+          "গণনাযন্ত্র বেশি অঙ্ক দিলেই মাপ বেশি নির্ভুল হয় না।"
+        ],
+        "memory_cue": "গণনাযন্ত্র বেশি অঙ্ক দিলেই মাপ বেশি নির্ভুল হয় না।",
+        "formula_ids": [],
+        "source_sections": [
+          {
+            "book_id": "ssc_physics_bn_2026",
+            "pdf_page_start": 25,
+            "pdf_page_end": 35
+          }
+        ],
+        "recall_questions": [
+          {
+            "question_id": "measurement_06_recall01",
+            "question": "0.00450-এ কতটি উল্লেখযোগ্য অঙ্ক?",
+            "answer": "তিনটি: ৪, ৫ ও শেষের ০।",
+            "origin": "editorial_lesson_recall"
+          }
+        ],
+        "origin": "editorial_foundation_supplement",
+        "teacher_reviewed": false
+      },
+      {
+        "lesson_id": "measurement_07",
+        "chapter_id": "hsc_measurement_bridge",
+        "number": "07",
+        "title": "ভার্নিয়ার ক্যালিপার্স",
+        "overview": "প্রধান স্কেল ও ভার্নিয়ার স্কেল মিলিয়ে ব্যাস বা দৈর্ঘ্যের সূক্ষ্ম পাঠ পাওয়া যায়।",
+        "description_blocks": [
+          {
+            "text": "পরিমাপের আগে চোয়াল বন্ধ করে শূন্য ত্রুটি দেখো। বস্তু সঠিকভাবে ধরে প্রধান স্কেল পাঠ এবং মিলে যাওয়া ভার্নিয়ার দাগ নাও। সংশোধিত ফলের জন্য শূন্য ত্রুটি বিয়োগ করো; ভেতরের চোয়াল ও গভীরতা দণ্ডের কাজ আলাদা।",
+            "origin": "editorial_foundation_supplement",
+            "pdf_page": 25
+          }
+        ],
+        "editorial_key_points": [
+          "শূন্য সংশোধন = শূন্য ত্রুটির বিপরীত চিহ্ন।"
+        ],
+        "memory_cue": "শূন্য সংশোধন = শূন্য ত্রুটির বিপরীত চিহ্ন।",
+        "formula_ids": [
+          "vernier_reading"
+        ],
+        "source_sections": [
+          {
+            "book_id": "ssc_physics_bn_2026",
+            "pdf_page_start": 25,
+            "pdf_page_end": 31
+          }
+        ],
+        "recall_questions": [
+          {
+            "question_id": "measurement_07_recall01",
+            "question": "প্রধান পাঠ ১২ mm, ভার্নিয়ার সংযোজন ০.৩ mm, শূন্য ত্রুটি +০.১ mm হলে ফল কত?",
+            "answer": "১২.২ mm।",
+            "origin": "editorial_lesson_recall"
+          }
+        ],
+        "origin": "editorial_foundation_supplement",
+        "teacher_reviewed": false
+      },
+      {
+        "lesson_id": "measurement_08",
+        "chapter_id": "hsc_measurement_bridge",
+        "number": "08",
+        "title": "স্ক্রু গেজ",
+        "overview": "স্ক্রুর পিচ ও বৃত্তাকার স্কেল থেকে খুব ছোট পুরুত্ব মাপা যায়।",
+        "description_blocks": [
+          {
+            "text": "এক পূর্ণ ঘূর্ণনে অগ্রসরতা পিচ; পিচকে বৃত্তাকার বিভাগের সংখ্যা দিয়ে ভাগ করলে লঘিষ্ঠ গণন। র‌্যাচেট দিয়ে মৃদু সংযোগ, একই দিক থেকে অগ্রসর হওয়া ও একাধিক স্থানে মাপ নেওয়া ফল উন্নত করে।",
+            "origin": "editorial_foundation_supplement",
+            "pdf_page": 29
+          }
+        ],
+        "editorial_key_points": [
+          "পিচ ও লঘিষ্ঠ গণন এক নয়।"
+        ],
+        "memory_cue": "পিচ ও লঘিষ্ঠ গণন এক নয়।",
+        "formula_ids": [
+          "screw_reading"
+        ],
+        "source_sections": [
+          {
+            "book_id": "ssc_physics_bn_2026",
+            "pdf_page_start": 29,
+            "pdf_page_end": 33
+          }
+        ],
+        "recall_questions": [
+          {
+            "question_id": "measurement_08_recall01",
+            "question": "পিচ ০.৫ mm ও ৫০ ভাগ হলে লঘিষ্ঠ গণন কত?",
+            "answer": "০.০১ mm।",
+            "origin": "editorial_lesson_recall"
+          }
+        ],
+        "origin": "editorial_foundation_supplement",
+        "teacher_reviewed": false
+      },
+      {
+        "lesson_id": "measurement_09",
+        "chapter_id": "hsc_measurement_bridge",
+        "number": "09",
+        "title": "স্ফেরোমিটারে গোলীয় পৃষ্ঠ",
+        "overview": "তিন পায়ের ব্যবধান ও কেন্দ্রীয় স্ক্রুর উচ্চতার পরিবর্তন থেকে বক্রতার ব্যাসার্ধ পাওয়া যায়।",
+        "description_blocks": [
+          {
+            "text": "সমতল পৃষ্ঠে পাঠ নিয়ে বক্রপৃষ্ঠের পাঠের পার্থক্যের মান h নির্ণয় করো। তিন পায়ের যুগ্ম দূরত্ব মেপে গড় d নাও; একই এককে R হিসাব করো। পুনরাবৃত্ত পাঠ ও শূন্য/ব্যাকল্যাশ পরীক্ষা জরুরি।",
+            "origin": "editorial_foundation_supplement",
+            "pdf_page": 75
+          }
+        ],
+        "editorial_key_points": [
+          "h শুধু একটি কাঁচা স্ক্রুপাঠ নয়; বক্র ও সমতল পাঠের পার্থক্য।"
+        ],
+        "memory_cue": "h শুধু একটি কাঁচা স্ক্রুপাঠ নয়; বক্র ও সমতল পাঠের পার্থক্য।",
+        "formula_ids": [
+          "spherometer",
+          "screw_reading"
+        ],
+        "source_sections": [
+          {
+            "book_id": "hsc_bou_physics_paper_1_bn",
+            "pdf_page_start": 75,
+            "pdf_page_end": 78
+          }
+        ],
+        "recall_questions": [
+          {
+            "question_id": "measurement_09_recall01",
+            "question": "স্ফেরোমিটারের d বলতে কী বোঝায়?",
+            "answer": "তিন পায়ের যুগ্ম দূরত্বের গড়; কেন্দ্র থেকে পায়ের দূরত্ব নয়।",
+            "origin": "editorial_lesson_recall"
+          }
+        ],
+        "origin": "editorial_foundation_supplement",
+        "teacher_reviewed": false
+      },
+      {
+        "lesson_id": "measurement_10",
+        "chapter_id": "hsc_measurement_bridge",
+        "number": "10",
+        "title": "নিক্তির সমতলকরণ ও স্থিরবিন্দু",
+        "overview": "দোলনপদ্ধতিতে স্থিরবিন্দু তুলনা করে ক্ষুদ্র ভরের পার্থক্য নির্ণয় করা হয়।",
+        "description_blocks": [
+          {
+            "text": "প্রথমে নিক্তি সমতল করে খালি স্থিরবিন্দু নাও। বস্তু ও মানক ভর রেখে Q, সামান্য পরিচিত ভর যোগ করে R নাও। পাত্র নামিয়ে ভর বদলাও, বায়ুপ্রবাহ কমাও এবং কয়েকটি দোলনচক্রের গড় নাও।",
+            "origin": "editorial_foundation_supplement",
+            "pdf_page": 78
+          }
+        ],
+        "editorial_key_points": [
+          "এখানে মানক g-এককের পরিমাণ ভর; বল বা N-এককের ওজন নয়।"
+        ],
+        "memory_cue": "এখানে মানক g-এককের পরিমাণ ভর; বল বা N-এককের ওজন নয়।",
+        "formula_ids": [
+          "balance_restpoint",
+          "balance_calibration"
+        ],
+        "source_sections": [
+          {
+            "book_id": "hsc_bou_physics_paper_1_bn",
+            "pdf_page_start": 78,
+            "pdf_page_end": 83
+          }
+        ],
+        "recall_questions": [
+          {
+            "question_id": "measurement_10_recall01",
+            "question": "নিক্তির পাঠ নেওয়ার আগে সমতলকরণ কেন?",
+            "answer": "অস্থিতিশীল শূন্যবিন্দু ও পদ্ধতিগত পক্ষপাত কমাতে।",
+            "origin": "editorial_lesson_recall"
+          }
+        ],
+        "origin": "editorial_foundation_supplement",
+        "teacher_reviewed": false
+      },
+      {
+        "lesson_id": "measurement_11",
+        "chapter_id": "hsc_measurement_bridge",
+        "number": "11",
+        "title": "লেখচিত্র, পুনরাবৃত্তি ও পরীক্ষার নথি",
+        "overview": "পরীক্ষায় শুধু শেষ উত্তর নয়, কাঁচা পাঠ ও হিসাবের পথও সংরক্ষণ করা দরকার।",
+        "description_blocks": [
+          {
+            "text": "টেবিলে রাশির নাম-একক লিখে পুনরাবৃত্ত পাঠ রাখো। লেখচিত্রে অক্ষ, স্কেল ও একক দেখাও; উপযুক্ত best-fit সম্পর্ক থেকে ঢাল নেওয়ার সময় রাশির এককও ভাগ করো। অস্বাভাবিক পাঠ কারণ না দেখে মুছে ফেলো না।",
+            "origin": "editorial_foundation_supplement",
+            "pdf_page": 25
+          }
+        ],
+        "editorial_key_points": [
+          "ঢাল = উল্লম্ব পরিবর্তন/অনুভূমিক পরিবর্তন; তারও একক থাকে।"
+        ],
+        "memory_cue": "ঢাল = উল্লম্ব পরিবর্তন/অনুভূমিক পরিবর্তন; তারও একক থাকে।",
+        "formula_ids": [
+          "velocity"
+        ],
+        "source_sections": [
+          {
+            "book_id": "ssc_physics_bn_2026",
+            "pdf_page_start": 25,
+            "pdf_page_end": 45
+          }
+        ],
+        "recall_questions": [
+          {
+            "question_id": "measurement_11_recall01",
+            "question": "সরণ-সময় লেখচিত্রের ঢালের একক কী?",
+            "answer": "m/s; এটি বেগের একক।",
+            "origin": "editorial_lesson_recall"
+          }
+        ],
+        "origin": "editorial_foundation_supplement",
+        "teacher_reviewed": false
+      }
+    ],
+    "formula_ids": [
+      "mean_error",
+      "relative_error",
+      "error_propagation",
+      "vernier_reading",
+      "screw_reading",
+      "spherometer",
+      "balance_restpoint",
+      "balance_calibration",
+      "velocity"
+    ],
+    "source_sections": [
+      {
+        "book_id": "ssc_physics_bn_2026",
+        "pdf_page_start": 6,
+        "pdf_page_end": 45
+      },
+      {
+        "book_id": "hsc_bou_physics_paper_1_bn",
+        "pdf_page_start": 75,
+        "pdf_page_end": 83
+      }
+    ],
+    "required_book_ids": [
+      "ssc_physics_bn_2026",
+      "hsc_bou_physics_paper_1_bn"
+    ],
+    "curriculum_source": {
+      "reference_id": "nctb_physics_2012",
+      "pdf_pages": [
+        29,
+        30
+      ]
+    },
+    "independent_teacher_review": false
+  }
+]

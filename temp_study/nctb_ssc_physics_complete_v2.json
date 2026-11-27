@@ -1,0 +1,614 @@
+{
+  "curriculum": "Bangladesh NCTB Secondary Level (Classes 9-10 / SSC)",
+  "subject": {
+    "en": "Physics",
+    "bn": "পদার্থবিজ্ঞান"
+  },
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "chapter_title_en": "Physical Quantities and Their Measurements",
+      "chapter_title_bn": "ভৌত রাশি এবং এর পরিমাপ",
+      "topics": [
+        {
+          "topic_id": "ch01_t01",
+          "title_en": "Physical Quantity & Fundamental Quantities",
+          "title_bn": "ভৌত রাশি ও মৌলিক রাশি",
+          "definition_en": "Anything that can be measured in the physical world is called a physical quantity. Quantities that are independent of other quantities are fundamental quantities (Length, Mass, Time, Electric Current, Temperature, Amount of Substance, Luminous Intensity).",
+          "definition_bn": "এই ভৌত জগতে যা কিছু পরিমাপ করা যায় তাকেই ভৌত রাশি বলে। যে সকল রাশি স্বাধীন বা নিরপেক্ষ অর্থাৎ অন্য রাশির ওপর নির্ভর করে না, তাদেরকে মৌলিক রাশি বলে (দৈর্ঘ্য, ভর, সময়, তড়িৎ প্রবাহ, তাপমাত্রা, পদার্থের পরিমাণ, দীপন তীব্রতা)।",
+          "explanation_en": "Derived quantities (such as force, velocity, work) are formed by combining fundamental quantities through multiplication or division. The SI (International System of Units) standardizes these seven base units globally.",
+          "explanation_bn": "মৌলিক রাশিগুলোর সমন্বয়ে যৌগিক বা লব্ধ রাশি (যেমন: বেগ, বল, কাজ) গঠিত হয়। আন্তর্জাতিক একক পদ্ধতিতে (SI) এই ৭টি মৌলিক রাশির একক নির্দিষ্ট করা আছে।"
+        },
+        {
+          "topic_id": "ch01_t02",
+          "title_en": "Vernier Scale & Screw Gauge",
+          "title_bn": "ভার্নিয়ার স্কেল ও স্ক্রু গজ",
+          "definition_en": "A Vernier scale is an auxiliary scale sliding along the main scale to measure fractions of the smallest main scale division accurately. Least Count (LC) of a screw gauge is the minimum distance measured by one division of its circular scale.",
+          "definition_bn": "মূল স্কেলের ক্ষুদ্রতম ভাগের ভগ্নাংশের নির্ভুল পরিমাপের জন্য মূল স্কেলের পাশে যে ছোট স্কেল ব্যবহার করা হয় তাকে ভার্নিয়ার স্কেল বলে। স্ক্রু গজের বৃত্তাকার স্কেলের ১ ভাগ ঘুরালে প্রান্তটি যতটুকু সরে আসে তাকে ন্যূনাঙ্ক (Least Count) বলে।",
+          "explanation_en": "Vernier Constant (VC) = s / n (where s = smallest main scale division, n = total Vernier divisions). Total reading = Main Scale Reading (M) + Vernier Coincidence (V) × VC.",
+          "explanation_bn": "ভার্নিয়ার ধ্রুবক VC = s / n এবং মোট পাঠ L = M + V × VC। স্ক্রু গজের ক্ষেত্রে ন্যূনাঙ্ক LC = পিচ / বৃত্তাকার স্কেলের ভাগসংখ্যা এবং ব্যাস d = L + C × LC।"
+        }
+      ],
+      "laws": []
+    },
+    {
+      "chapter_number": 2,
+      "chapter_title_en": "Motion",
+      "chapter_title_bn": "গতি",
+      "topics": [
+        {
+          "topic_id": "ch02_t01",
+          "title_en": "Rest and Motion",
+          "title_bn": "স্থিতি ও গতি",
+          "definition_en": "If an object does not change its position with respect to its surroundings over time, it is at rest. If it changes its position with respect to surroundings over time, it is in motion.",
+          "definition_bn": "সময়ের পরিবর্তনের সাথে পারিপার্শ্বিকের সাপেক্ষে যখন কোনো বস্তুর অবস্থানের পরিবর্তন ঘটে না, তখন তাকে স্থিতিশীল বস্তু বলে এবং অবস্থান পরিবর্তিত হলে তাকে গতিশীল বস্তু বলে।",
+          "explanation_en": "All rest and motion in the universe are relative because no reference frame is completely stationary; position must always be measured relative to a chosen reference point.",
+          "explanation_bn": "মহাবিশ্বের সকল স্থিতি ও গতিই আপেক্ষিক, কারণ পরম স্থিতিশীল কোনো প্রসঙ্গ কাঠামো নেই। কোনো বস্তুর অবস্থান নির্ণয়ের জন্য একটি প্রসঙ্গ বিন্দু বিবেচনা করতে হয়।"
+        },
+        {
+          "topic_id": "ch02_t02",
+          "title_en": "Scalar and Vector Quantities",
+          "title_bn": "স্কেলার ও ভেক্টর রাশি",
+          "definition_en": "Physical quantities that require only magnitude to be fully expressed are scalar quantities. Quantities that require both magnitude and direction are vector quantities.",
+          "definition_bn": "যে সকল ভৌত রাশিকে শুধু মান দিয়ে সম্পূর্ণরূপে প্রকাশ করা যায়, দিক নির্দেশের প্রয়োজন হয় না তাদেরকে স্কেলার রাশি বলে। আর যাদের প্রকাশ করতে মান ও দিক উভয়ের প্রয়োজন হয় তাদেরকে ভেক্টর রাশি বলে।",
+          "explanation_en": "Distance, speed, mass, time, and work are scalars, following ordinary algebraic rules. Displacement, velocity, acceleration, and force are vectors, following geometric vector addition.",
+          "explanation_bn": "দূরত্ব, দ্রুতি, ভর, সময়, কাজ স্কেলার রাশি—যা সাধারণ বীজগণিতের নিয়মে যোগ-বিয়োগ হয়। সরণ, বেগ, ত্বরণ, বল ভেক্টর রাশি—যা জ্যামিতিক নিয়মে যোগ করতে হয়।"
+        },
+        {
+          "topic_id": "ch02_t03",
+          "title_en": "Distance, Displacement, Speed, Velocity & Acceleration",
+          "title_bn": "দূরত্ব, সরণ, দ্রুতি, বেগ ও ত্বরণ",
+          "definition_en": "Displacement is the straight-line distance in a specific direction. Velocity is the rate of change of displacement with time. Acceleration is the rate of change of velocity with time.",
+          "definition_bn": "নির্দিষ্ট দিকে পারিপার্শ্বিকের সাপেক্ষে বস্তুর অবস্থানের পরিবর্তনকে সরণ বলে। সময়ের সাথে সরণের পরিবর্তনের হারকে বেগ এবং সময়ের সাথে বেগের পরিবর্তনের হারকে ত্বরণ বলে।",
+          "explanation_en": "Speed v = d/t (scalar), Velocity v = s/t (vector), and Acceleration a = (v - u)/t. Negative acceleration (when velocity decreases) is called retardation or deceleration.",
+          "explanation_bn": "দ্রুতি v = d/t, বেগ v = s/t এবং ত্বরণ a = (v - u)/t। সময়ের সাথে বেগ হ্রাসের হারকে ঋণাত্মক ত্বরণ বা মন্দন বলে।"
+        }
+      ],
+      "laws": [
+        {
+          "id": "ch02_law_01",
+          "name_en": "Equations of Uniformly Accelerated Motion",
+          "name_bn": "সুষম ত্বরণে গতিশীল বস্তুর গতির সমীকরণসমূহ",
+          "statement_en": "For a body moving in a straight line with initial velocity u, uniform acceleration a, final velocity v after time t, and displacement s: (1) v = u + at, (2) s = ((u + v)/2) * t, (3) s = ut + (1/2)at^2, (4) v^2 = u^2 + 2as.",
+          "statement_bn": "সরলরেখায় u আদিবেগে ও a সুষম ত্বরণে গতিশীল কোনো বস্তুর t সময়ে শেষবেগ v এবং অতিক্রান্ত দূরত্ব s হলে: (১) v = u + at, (২) s = ((u + v)/2) * t, (৩) s = ut + (1/2)at^2, (৪) v^2 = u^2 + 2as।",
+          "explanation_en": "These four kinematic equations relate displacement, time, initial velocity, final velocity, and constant acceleration in one-dimensional linear motion.",
+          "explanation_bn": "একমাত্রিক সরলরৈখিক গতিতে আদিবেগ, শেষবেগ, ত্বরণ, সময় ও সরণের মধ্যে সম্পর্ক স্থাপনের জন্য এই চারটি গতির সমীকরণ ব্যবহৃত হয়।",
+          "formula": "v = u + at; s = ut + 0.5*a*t^2; v^2 = u^2 + 2as"
+        },
+        {
+          "id": "ch02_law_02",
+          "name_en": "Galileo's Laws of Falling Bodies",
+          "name_bn": "পড়ন্ত বস্তু সম্পর্কে গ্যালিলিওর সূত্রাবলি",
+          "statement_en": "In vacuum from the same height: (1) All bodies fall equally fast and reach the ground at the same time. (2) Velocity acquired by a freely falling body from rest is directly proportional to time (v ∝ t). (3) Distance traversed by a freely falling body from rest is directly proportional to the square of time (h ∝ t^2).",
+          "statement_bn": "বিনা বাধায় একই উচ্চতা থেকে পড়ন্ত বস্তুর ক্ষেত্রে: (১) স্থির অবস্থান ও একই উচ্চতা থেকে বিনা বাধায় পড়ন্ত সকল বস্তু সমান সময়ে সমান পথ অতিক্রম করে। (২) স্থির অবস্থান থেকে বিনা বাধায় পড়ন্ত বস্তুর নির্দিষ্ট সময়ে (t) প্রাপ্ত বেগ (v) ওই সময়ের সমানুপাতিক (v ∝ t)। (৩) স্থির অবস্থান থেকে বিনা বাধায় পড়ন্ত বস্তু নির্দিষ্ট সময়ে যে দূরত্ব (h) অতিক্রম করে তা ওই সময়ের বর্গের সমানুপাতিক (h ∝ t^2)।",
+          "explanation_en": "Because gravitational acceleration (g ≈ 9.8 m/s^2) is independent of mass, neglecting air resistance, heavy and light objects fall at identical rates.",
+          "explanation_bn": "অভিকর্ষজ ত্বরণ (g ≈ 9.8 m/s^2) বস্তুর ভরের ওপর নির্ভর করে না বলে বায়ুর বাধা না থাকলে ভারী ও হালকা বস্তু একই সাথে নিচে পড়ে।",
+          "formula": "v = gt; h = 0.5*g*t^2; v^2 = 2gh"
+        }
+      ]
+    },
+    {
+      "chapter_number": 3,
+      "chapter_title_en": "Force",
+      "chapter_title_bn": "বল",
+      "topics": [
+        {
+          "topic_id": "ch03_t01",
+          "title_en": "Inertia and Force",
+          "title_bn": "জড়তা ও বল",
+          "definition_en": "Inertia is the inherent property of a body by virtue of which it tends to maintain its state of rest or uniform motion. Force is the external cause that changes or tends to change the state of rest or uniform motion of a body.",
+          "definition_bn": "পদার্থ যে অবস্থায় আছে চিরকাল সে অবস্থায় থাকতে চাওয়ার যে প্রবণতা বা ধর্ম, তাকে জড়তা বলে। যা স্থির বস্তুর ওপর ক্রিয়া করে তাকে গতিশীল করে বা করতে চায় অথবা গতিশীল বস্তুর ওপর ক্রিয়া করে তার গতির পরিবর্তন করে বা করতে চায়, তাকে বল বলে।",
+          "explanation_en": "Mass is the quantitative measure of inertia—the greater the mass of an object, the greater its inertia. Inertia has two forms: inertia of rest and inertia of motion.",
+          "explanation_bn": "ভরই হলো জড়তার পরিমাপ; যে বস্তুর ভর যত বেশি তার জড়তা তত বেশি। জড়তা দুই প্রকার: স্থিতি জড়তা ও গতি জড়তা।"
+        },
+        {
+          "topic_id": "ch03_t02",
+          "title_en": "Momentum and Friction",
+          "title_bn": "ভরবেগ ও ঘর্ষণ",
+          "definition_en": "Momentum is the product of mass and velocity of a moving object (p = mv). Friction is the resistive force that opposes the relative motion between two surfaces in contact.",
+          "definition_bn": "কোনো বস্তুর ভর ও বেগের গুণফলকে ভরবেগ (p = mv) বলে। দুটি বস্তু পরস্পরের সংস্পর্শে থেকে চলতে চেষ্টা করলে বা চলতে থাকলে স্পর্শতলে গতির বিরুদ্ধে যে বাধার উৎপত্তি হয়, তাকে ঘর্ষণ বলে।",
+          "explanation_en": "Friction arises due to microscopic irregularities on contacting surfaces. Types include static friction, sliding friction, rolling friction, and fluid friction.",
+          "explanation_bn": "তলের অমসৃণতার কারণে ঘর্ষণ বলের সৃষ্টি হয়। ঘর্ষণ চার প্রকার: স্থিতি ঘর্ষণ, পিছলানো বা বিসর্প ঘর্ষণ, আবর্ত ঘর্ষণ এবং প্রবাহী ঘর্ষণ।"
+        }
+      ],
+      "laws": [
+        {
+          "id": "ch03_law_01",
+          "name_en": "Newton's First Law of Motion",
+          "name_bn": "নিউটনের গতির প্রথম সূত্র",
+          "statement_en": "Every object continues in its state of rest or of uniform motion in a straight line unless it is compelled to change that state by forces impressed upon it.",
+          "statement_bn": "বাহ্যিক কোনো বল প্রয়োগ না করলে স্থির বস্তু চিরকাল স্থির থাকবে এবং গতিশীল বস্তু সুষম দ্রুতিতে সরলপথে চলতে থাকবে।",
+          "explanation_en": "Defines both inertia (qualitative property of matter) and force (as the agent required to overcome inertia).",
+          "explanation_bn": "এই সূত্র থেকে জড়তার ধারণা এবং বলের গুণগত সংজ্ঞা পাওয়া যায়।",
+          "formula": "F_net = 0 => v = constant (or 0)"
+        },
+        {
+          "id": "ch03_law_02",
+          "name_en": "Newton's Second Law of Motion",
+          "name_bn": "নিউটনের গতির দ্বিতীয় সূত্র",
+          "statement_en": "The rate of change of momentum of a body is directly proportional to the applied force and takes place in the direction in which the force acts.",
+          "statement_bn": "বস্তুর ভরবেগের পরিবর্তনের হার এর ওপর প্রযুক্ত বলের সমানুপাতিক এবং বল যেদিকে ক্রিয়া করে ভরবেগের পরিবর্তনও সেদিকে ঘটে।",
+          "explanation_en": "Provides the quantitative measurement of force: F = m(v - u)/t = ma, where 1 Newton is the force that gives a 1 kg mass an acceleration of 1 m/s^2.",
+          "explanation_bn": "এই সূত্র থেকে বল পরিমাপের সমীকরণ F = ma পাওয়া যায়। 1 kg ভরের বস্তুতে 1 m/s^2 ত্বরণ সৃষ্টিকারী বলকে 1 নিউটন (N) বলে।",
+          "formula": "F = ma"
+        },
+        {
+          "id": "ch03_law_03",
+          "name_en": "Newton's Third Law of Motion",
+          "name_bn": "নিউটনের গতির তৃতীয় সূত্র",
+          "statement_en": "To every action, there is always an equal and opposite reaction.",
+          "statement_bn": "প্রত্যেক ক্রিয়ারই একটি সমান ও বিপরীত প্রতিক্রিয়া আছে।",
+          "explanation_en": "Forces always occur in pairs acting on two different bodies simultaneously; action and reaction never cancel each other because they act on separate objects.",
+          "explanation_bn": "প্রকৃতিতে বল সর্বদা জোড়ায় জোড়ায় ক্রিয়া করে। ক্রিয়া ও প্রতিক্রিয়া দুটি ভিন্ন বস্তুর ওপর প্রযুক্ত হয় বলে এরা পরস্পরকে প্রশমিত করে না।",
+          "formula": "F_1 = -F_2"
+        },
+        {
+          "id": "ch03_law_04",
+          "name_en": "Law of Conservation of Momentum",
+          "name_bn": "ভরবেগের সংরক্ষণ সূত্র",
+          "statement_en": "If no external force acts on a system of colliding objects, the total momentum of the system remains conserved (constant) before and after collision.",
+          "statement_bn": "একাধিক বস্তুর মধ্যে শুধু ক্রিয়া ও প্রতিক্রিয়া ছাড়া অন্য কোনো বল কাজ না করলে, কোনো নির্দিষ্ট দিকে তাদের মোট ভরবেগের কোনো পরিবর্তন হয় না।",
+          "explanation_en": "Derived directly from Newton's second and third laws; essential for analyzing collisions, explosions, and rocket propulsion.",
+          "explanation_bn": "নিউটনের দ্বিতীয় ও তৃতীয় সূত্র থেকে এটি প্রতিপাদন করা যায়। সংঘর্ষ, বন্দুকের পশ্চাৎ বেগ ও রকেটের গতি ব্যাখ্যায় এটি ব্যবহৃত হয়।",
+          "formula": "m1*u1 + m2*u2 = m1*v1 + m2*v2"
+        }
+      ]
+    },
+    {
+      "chapter_number": 4,
+      "chapter_title_en": "Work, Power and Energy",
+      "chapter_title_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "topics": [
+        {
+          "topic_id": "ch04_t01",
+          "title_en": "Work and Power",
+          "title_bn": "কাজ ও ক্ষমতা",
+          "definition_en": "Work is done when a force acts on an object and displaces it in the direction of the force (W = Fs). Power is the rate of doing work or transferring energy (P = W/t).",
+          "definition_bn": "কোনো বস্তুর ওপর বল প্রয়োগ করলে যদি বস্তুটির বলের দিকে সরণ ঘটে, তবে বল এবং বলের দিকে সরণের উপাংশের গুণফলকে কাজ (W = Fs) বলে। কাজ করার হারকে ক্ষমতা (P = W/t) বলে।",
+          "explanation_en": "Work and energy are scalar quantities measured in Joules (J). Power is measured in Watts (W = J/s). If displacement is perpendicular to force (e.g., circular motion), work done is zero.",
+          "explanation_bn": "কাজ ও শক্তি স্কেলার রাশি এবং এদের একক জুল (J)। ক্ষমতার একক ওয়াট (W)। বল ও সরণ পরস্পর লম্ব হলে কৃতকাজ শূন্য হয়।"
+        },
+        {
+          "topic_id": "ch04_t02",
+          "title_en": "Kinetic Energy, Potential Energy & Efficiency",
+          "title_bn": "গতিশক্তি, বিভবশক্তি ও কর্মদক্ষতা",
+          "definition_en": "Kinetic energy is the energy possessed by a body due to its motion (E_k = 0.5*m*v^2). Potential energy is the energy stored due to position or configuration (E_p = mgh). Efficiency is the ratio of useful output energy to total input energy.",
+          "definition_bn": "কোনো গতিশীল বস্তু তার গতির জন্য কাজ করার যে সামর্থ্য লাভ করে তাকে গতিশক্তি (E_k = 0.5*m*v^2) বলে। স্বাভাবিক অবস্থান বা অবস্থা থেকে পরিবর্তন করে অন্য অবস্থানে আনলে বস্তু কাজ করার যে সামর্থ্য অর্জন করে তাকে বিভবশক্তি (E_p = mgh) বলে।",
+          "explanation_en": "Efficiency η = (Effective Output Energy / Total Input Energy) × 100%. Due to friction and heat loss, efficiency of any real machine is always less than 100%.",
+          "explanation_bn": "কর্মদক্ষতা η = (লভ্য কার্যকর শক্তি / মোট প্রদত্ত শক্তি) × ১০০%। ঘর্ষণ ও তাপের অপচয়ের কারণে বাস্তবে কোনো যন্ত্রের কর্মদক্ষতা ১০০% হয় না।"
+        }
+      ],
+      "laws": [
+        {
+          "id": "ch04_law_01",
+          "name_en": "Principle of Conservation of Energy",
+          "name_bn": "শক্তির সংরক্ষণশীলতা নীতি",
+          "statement_en": "Energy can neither be created nor destroyed; it can only be transformed from one form to another, and the total energy of the universe remains constant.",
+          "statement_bn": "শক্তির সৃষ্টি বা বিনাশ নেই, শক্তি কেবল এক রূপ থেকে অপর এক বা একাধিক রূপে পরিবর্তিত হতে পারে। মহাবিশ্বের মোট শক্তির পরিমাণ নির্দিষ্ট ও অপরিবর্তনীয়।",
+          "explanation_en": "For a freely falling body, potential energy gradually converts into kinetic energy such that E_p + E_k remains constant at every point of its fall.",
+          "explanation_bn": "মুক্তভাবে পড়ন্ত বস্তুর ক্ষেত্রে প্রতিটি বিন্দুতে বিভবশক্তি গতিশক্তিতে রূপান্তরিত হয় এবং মোট যান্ত্রিক শক্তি (E_p + E_k) সর্বদা ধ্রুবক থাকে।",
+          "formula": "E_total = E_k + E_p = constant"
+        }
+      ]
+    },
+    {
+      "chapter_number": 5,
+      "chapter_title_en": "State of Matter and Pressure",
+      "chapter_title_bn": "পদার্থের অবস্থা ও চাপ",
+      "topics": [
+        {
+          "topic_id": "ch05_t01",
+          "title_en": "Pressure and Density",
+          "title_bn": "চাপ ও ঘনত্ব",
+          "definition_en": "Pressure is the perpendicular force acting per unit area (P = F/A). Density is the mass per unit volume of a substance (ρ = m/V).",
+          "definition_bn": "কোনো বস্তুর প্রতি একক ক্ষেত্রফলের ওপর লম্বভাবে প্রযুক্ত বলকে চাপ (P = F/A) বলে। কোনো বস্তুর একক আয়তনের ভরকে তার উপাদানের ঘনত্ব (ρ = m/V) বলে।",
+          "explanation_en": "Pressure is measured in Pascals (1 Pa = 1 N/m^2). Inside a fluid at depth h, hydrostatic pressure is P = hρg.",
+          "explanation_bn": "চাপের একক প্যাসকেল (Pa) এবং ঘনত্বের একক kg/m^3। স্থির তরলের ভেতরে h গভীরতায় চাপ P = hρg।"
+        },
+        {
+          "topic_id": "ch05_t02",
+          "title_en": "Buoyancy, Floatation & Elasticity",
+          "title_bn": "প্লবতা, ভাসন-নিমজ্জন ও স্থিতিস্থাপকতা",
+          "definition_en": "Buoyancy is the net upward force exerted by a fluid on an immersed body. Elasticity is the property of a material to regain its original shape and size after removing the deforming force.",
+          "definition_bn": "তরল বা বায়বীয় পদার্থে আংশিক বা সম্পূর্ণ নিমজ্জিত কোনো বস্তুর ওপর তরল বা বায়বীয় পদার্থ লম্বভাবে যে ঊর্ধ্বমুখী বল ক্রিয়া করে তাকে প্লবতা বলে। বল অপসারণের পর বস্তুর পূর্বের আকার ও আয়তন ফিরে পাওয়ার ধর্মকে স্থিতিস্থাপকতা বলে।",
+          "explanation_en": "If weight W > buoyancy F_b, the object sinks; if W = F_b, it floats fully submerged; if W < F_b, it rises and floats partially submerged.",
+          "explanation_bn": "বস্তুর ওজন W > প্লবতা হলে বস্তু ডুবে যায়, W = প্লবতা হলে সম্পূর্ণ নিমজ্জিত অবস্থায় ভাসে এবং W < প্লবতা হলে আংশিক নিমজ্জিত অবস্থায় ভাসে।"
+        }
+      ],
+      "laws": [
+        {
+          "id": "ch05_law_01",
+          "name_en": "Pascal's Law",
+          "name_bn": "প্যাসকেলের সূত্র",
+          "statement_en": "When pressure is applied to any part of an enclosed liquid or gas, that pressure is transmitted undiminished in all directions throughout the fluid and acts perpendicular to the walls of the container.",
+          "statement_bn": "আবদ্ধ পাত্রে তরল বা বায়বীয় পদার্থের কোনো অংশের ওপর বাইরে থেকে চাপ প্রয়োগ করলে সেই চাপ কিছুমাত্র না কমে তরল বা বায়বীয় পদার্থের সবদিকে সমানভাবে সঞ্চালিত হয় এবং পাত্রের সংলগ্ন গায়ে লম্বভাবে ক্রিয়া করে।",
+          "explanation_en": "Forms the operating principle of hydraulic presses, hydraulic brakes, and car lifts, where a small force on a small piston multiplies into a large force on a wider piston.",
+          "explanation_bn": "এই নীতির ওপর ভিত্তি করে হাইড্রোলিক প্রেস ও গাড়ির ব্রেক কাজ করে, যেখানে ছোট পিস্টনে অল্প বল প্রয়োগ করে বড় পিস্টনে বহুগুণ বেশি বল পাওয়া যায়।",
+          "formula": "F1 / A1 = F2 / A2"
+        },
+        {
+          "id": "ch05_law_02",
+          "name_en": "Archimedes' Principle",
+          "name_bn": "আর্কিমিডিসের নীতি",
+          "statement_en": "When a body is wholly or partially immersed in a fluid at rest, it experiences an upward thrust (buoyancy) equal to the weight of the fluid displaced by it.",
+          "statement_bn": "বস্তুকে স্থির তরল অথবা বায়বীয় পদার্থে আংশিক বা সম্পূর্ণ ডুবালে বস্তুটি কিছু ওজন হারায় বলে মনে হয়। এই হারানো ওজন বস্তু কর্তৃক অপসারিত তরল বা বায়বীয় পদার্থের ওজনের সমান।",
+          "explanation_en": "Used to determine the volume and density of irregular solids and to design ships and submarines.",
+          "explanation_bn": "অনিয়মিত আকারের বস্তুর ঘনত্ব নির্ণয় এবং জাহাজ বা সাবমেরিন নির্মাণে এই নীতি ব্যবহৃত হয়।",
+          "formula": "F_b = V * rho * g"
+        },
+        {
+          "id": "ch05_law_03",
+          "name_en": "Hooke's Law",
+          "name_bn": "হুকের সূত্র",
+          "statement_en": "Within the elastic limit, stress is directly proportional to strain.",
+          "statement_bn": "স্থিতিস্থাপক সীমার মধ্যে পীড়ন বিকৃতির সমানুপাতিক।",
+          "explanation_en": "The constant ratio of stress to strain is called the Modulus of Elasticity (e.g., Young's Modulus Y).",
+          "explanation_bn": "পীড়ন ও বিকৃতির এই ধ্রুব অনুপাতকে স্থিতিস্থাপক গুণাঙ্ক (যেমন: ইয়ং গুণাঙ্ক Y) বলে।",
+          "formula": "Stress / Strain = constant (Y)"
+        }
+      ]
+    },
+    {
+      "chapter_number": 6,
+      "chapter_title_en": "Effect of Heat on Matter",
+      "chapter_title_bn": "বস্তুর ওপর তাপের প্রভাব",
+      "topics": [
+        {
+          "topic_id": "ch06_t01",
+          "title_en": "Heat, Temperature & Thermometric Scales",
+          "title_bn": "তাপ, তাপমাত্রা ও তাপমাত্রার স্কেল",
+          "definition_en": "Heat is a form of energy that produces the sensation of warmth and flows from higher to lower temperature. Temperature is the thermal state of a body that determines the direction of heat flow.",
+          "definition_bn": "তাপ এক প্রকার শক্তি যা ঠান্ডা বা গরমের অনুভূতি জাগায় এবং উষ্ণতর বস্তু থেকে শীতলতর বস্তুতে প্রবাহিত হয়। তাপমাত্রা হলো বস্তুর এমন এক তাপীয় অবস্থা যা নির্ধারণ করে বস্তুটি অন্য বস্তুর সংস্পর্শে এলে তাপ গ্রহণ করবে নাকি বর্জন করবে।",
+          "explanation_en": "Celsius (C), Fahrenheit (F), and Kelvin (K) scales are related by: C / 5 = (F - 32) / 9 = (K - 273) / 5.",
+          "explanation_bn": "সেলসিয়াস (C), ফারেনহাইট (F) ও কেলভিন (K) স্কেলের সম্পর্ক: C / 5 = (F - 32) / 9 = (K - 273) / 5।"
+        },
+        {
+          "topic_id": "ch06_t02",
+          "title_en": "Thermal Expansion, Specific Heat & Latent Heat",
+          "title_bn": "তাপীয় প্রসারণ, আপেক্ষিক তাপ ও সুপ্ততাপ",
+          "definition_en": "Specific heat is the heat required to raise the temperature of 1 kg of a substance by 1 K. Latent heat is the heat required to change the state of 1 kg of a substance without changing its temperature.",
+          "definition_bn": "1 kg ভরের কোনো বস্তুর তাপমাত্রা 1 K বাড়াতে যে পরিমাণ তাপের প্রয়োজন হয় তাকে ওই বস্তুর উপাদানের আপেক্ষিক তাপ বলে। তাপমাত্রার পরিবর্তন না ঘটিয়ে একক ভরের পদার্থের এক অবস্থা থেকে অন্য অবস্থায় রূপান্তরিত হতে যে তাপ গৃহীত বা বর্জিত হয় তাকে সুপ্ততাপ বলে।",
+          "explanation_en": "Sensible heat Q = msΔT; phase-change heat Q = mL. Solids expand linearly (α), superficially (β = 2α), and volumetrically (γ = 3α) when heated.",
+          "explanation_bn": "তাপমাত্রা বৃদ্ধিতে গৃহীত তাপ Q = msΔT এবং অবস্থার পরিবর্তনে Q = mL। কঠিন পদার্থের প্রসারণ সহগের সম্পর্ক γ = 3α এবং β = 2α।"
+        }
+      ],
+      "laws": [
+        {
+          "id": "ch06_law_01",
+          "name_en": "Fundamental Principle of Calorimetry",
+          "name_bn": "ক্যালরিমিতির মূলনীতি",
+          "statement_en": "When two bodies at different temperatures are brought into thermal contact, heat flows from the hotter body to the colder body until thermal equilibrium is reached; heat lost by the hotter body equals heat gained by the colder body (assuming no heat loss to surroundings).",
+          "statement_bn": "ভিন্ন তাপমাত্রার দুটি বস্তুকে পরস্পরের সংস্পর্শে আনলে উষ্ণতর বস্তু তাপ বর্জন করে এবং শীতলতর বস্তু তাপ গ্রহণ করে। তাপের কোনো অপচয় না হলে, উষ্ণতর বস্তু কর্তৃক বর্জিত তাপ = শীতলতর বস্তু কর্তৃক গৃহীত তাপ।",
+          "explanation_en": "Used in calorimetry experiments to determine the specific heat capacity of unknown solids or liquids and the final equilibrium temperature of mixtures.",
+          "explanation_bn": "ক্যালরিমিটারের সাহায্যে কোনো অজানা বস্তুর আপেক্ষিক তাপ বা মিশ্রণের চূড়ান্ত তাপমাত্রা নির্ণয়ে এই মূলনীতি ব্যবহৃত হয়।",
+          "formula": "Q_lost = Q_gained => m1*s1*(T1 - T) = m2*s2*(T - T2)"
+        }
+      ]
+    },
+    {
+      "chapter_number": 7,
+      "chapter_title_en": "Waves and Sound",
+      "chapter_title_bn": "তরঙ্গ ও শব্দ",
+      "topics": [
+        {
+          "topic_id": "ch07_t01",
+          "title_en": "Periodic Motion, Wave & Wave Parameters",
+          "title_bn": "পর্যায়বৃত্ত গতি, তরঙ্গ ও তরঙ্গ সংশ্লিষ্ট রাশি",
+          "definition_en": "A wave is a periodic disturbance that transfers energy from one place to another through a medium without permanent displacement of the medium particles.",
+          "definition_bn": "যে পর্যাবৃত্ত আন্দোলন কোনো জড় মাধ্যমের এক স্থান থেকে অন্য স্থানে শক্তি সঞ্চালিত করে কিন্তু মাধ্যমের কণাগুলোকে স্থায়ীভাবে স্থানান্তরিত করে না, তাকে তরঙ্গ বলে।",
+          "explanation_en": "Transverse waves vibrate perpendicular to propagation (light, water waves), while longitudinal waves vibrate parallel to propagation (sound). Wave velocity v = fλ, where f = 1/T.",
+          "explanation_bn": "অনুপ্রস্থ তরঙ্গে কণাগুলো তরঙ্গ প্রবাহের সাথে লম্বভাবে কাঁপে এবং অনুদৈর্ঘ্য তরঙ্গে সমান্তরালে কাঁপে। তরঙ্গবেগ v = fλ এবং কম্পাঙ্ক f = 1/T।"
+        },
+        {
+          "topic_id": "ch07_t02",
+          "title_en": "Sound Waves, Echo & Audible Range",
+          "title_bn": "শব্দ তরঙ্গ, প্রতিধ্বনি ও শ্রাব্যতার পাল্লা",
+          "definition_en": "An echo is the repetition of sound heard after reflection from a distant reflector. The audible frequency range for humans is 20 Hz to 20,000 Hz.",
+          "definition_bn": "কোনো উৎস থেকে সৃষ্ট শব্দ দূরবর্তী কোনো প্রতিফলকে বাধা পেয়ে মূল ধ্বনির পর পুনরায় শোনা গেলে তাকে প্রতিধ্বনি বলে। মানুষের শ্রাব্যতার পাল্লা 20 Hz থেকে 20,000 Hz।",
+          "explanation_en": "Because persistence of hearing is 0.1 s, minimum distance to hear an echo is d = (v × 0.1) / 2 (≈ 16.6 m at 0°C, 17.2 m at 25°C). Frequencies > 20,000 Hz are ultrasound; < 20 Hz are infrasound.",
+          "explanation_bn": "শব্দানুভূতির স্থায়িত্বকাল 0.1 s হওয়ায় প্রতিধ্বনি শোনার ন্যূনতম দূরত্ব d = vt / 2 (০°C তাপমাত্রায় প্রায় 16.6 m)। 20,000 Hz-এর বেশি কম্পাঙ্কের শব্দকে শব্দোত্তর এবং 20 Hz-এর কম কম্পাঙ্কের শব্দকে শব্দেতর তরঙ্গ বলে।"
+        }
+      ],
+      "laws": []
+    },
+    {
+      "chapter_number": 8,
+      "chapter_title_en": "Reflection of Light",
+      "chapter_title_bn": "আলোর প্রতিফলন",
+      "topics": [
+        {
+          "topic_id": "ch08_t01",
+          "title_en": "Nature of Light & Reflection",
+          "title_bn": "আলোর প্রকৃতি ও প্রতিফলন",
+          "definition_en": "Light is a form of electromagnetic wave that creates the sensation of vision. Reflection is the phenomenon where light traveling through one medium strikes the boundary of another medium and bounces back into the first medium.",
+          "definition_bn": "আলো এক প্রকার তড়িৎচৌম্বকীয় তরঙ্গ যা আমাদের চোখে দর্শনের অনুভূতি জাগায়। আলোক রশ্মি এক স্বচ্ছ মাধ্যম থেকে অন্য মাধ্যমে যাওয়ার সময় দুই মাধ্যমের বিভেদতলে বাধা পেয়ে প্রথম মাধ্যমে ফিরে আসার ঘটনাকে আলোর প্রতিফলন বলে।",
+          "explanation_en": "Regular reflection occurs on smooth surfaces (mirrors) forming clear images, whereas diffused reflection occurs on rough surfaces scattering light in many directions.",
+          "explanation_bn": "মসৃণ তলে নিয়মিত প্রতিফলন ঘটে এবং বিম্ব গঠিত হয়; অমসৃণ তলে ব্যাপ্ত বা অনিয়মিত প্রতিফলন ঘটে।"
+        },
+        {
+          "topic_id": "ch08_t02",
+          "title_en": "Spherical Mirrors & Magnification",
+          "title_bn": "গোলীয় দর্পণ ও বিবর্ধন",
+          "definition_en": "A spherical mirror is part of a hollow reflecting sphere (concave if inner surface reflects, convex if outer surface reflects). Magnification (m) is the ratio of image length to object length.",
+          "definition_bn": "কোনো ফাঁপা গোলকের অংশবিশেষের এক পৃষ্ঠে পারদ লাগিয়ে অপর পৃষ্ঠ মসৃণ করে যে দর্পণ তৈরি করা হয় তাকে গোলীয় দর্পণ (অবতল ও উত্তল) বলে। প্রতিবিম্বের দৈর্ঘ্য ও লক্ষ্যবস্তুর দৈর্ঘ্যের অনুপাতকে রৈখিক বিবর্ধন (m) বলে।",
+          "explanation_en": "Focal length f = r / 2. Mirror formula: 1/u + 1/v = 1/f. Concave mirrors form both real and virtual images; convex mirrors always form virtual, erect, and diminished images.",
+          "explanation_bn": "ফোকাস দূরত্ব f = r / 2 এবং দর্পণের সমীকরণ 1/u + 1/v = 1/f। অবতল দর্পণে বাস্তব ও অবাস্তব উভয় বিম্ব গঠিত হয়, কিন্তু উত্তল দর্পণে সর্বদা অবাস্তব, সোজা ও খর্বিত বিম্ব গঠিত হয়।"
+        }
+      ],
+      "laws": [
+        {
+          "id": "ch08_law_01",
+          "name_en": "First Law of Reflection of Light",
+          "name_bn": "আলোর প্রতিফলনের প্রথম সূত্র",
+          "statement_en": "The incident ray, the reflected ray, and the normal to the reflecting surface at the point of incidence all lie in the same plane.",
+          "statement_bn": "আপতিত রশ্মি, প্রতিফলিত রশ্মি এবং আপতন বিন্দুতে প্রতিফলকের ওপর অঙ্কিত অভিলম্ব একই সমতলে অবস্থান করে।",
+          "explanation_en": "Ensures that reflected light rays remain confined within the two-dimensional plane defined by the incoming ray and the surface normal.",
+          "explanation_bn": "আপতিত রশ্মি ও অভিলম্ব যে সমতলে থাকে, প্রতিফলিত রশ্মিও ঠিক সেই সমতলেই অবস্থান করে।",
+          "formula": "Coplanar vectors (i, r, n)"
+        },
+        {
+          "id": "ch08_law_02",
+          "name_en": "Second Law of Reflection of Light",
+          "name_bn": "আলোর প্রতিফলনের দ্বিতীয় সূত্র",
+          "statement_en": "The angle of reflection is always equal to the angle of incidence.",
+          "statement_bn": "প্রতিফলন কোণ সর্বদা আপতন কোণের সমান হয়।",
+          "explanation_en": "Both angles are measured relative to the perpendicular normal line at the point of incidence, not the mirror surface itself.",
+          "explanation_bn": "আপতন কোণ ও প্রতিফলন কোণ সর্বদা অভিলম্বের সাথে পরিমাপ করা হয় এবং এদের মান সর্বদা সমান থাকে।",
+          "formula": "angle_i = angle_r"
+        }
+      ]
+    },
+    {
+      "chapter_number": 9,
+      "chapter_title_en": "Refraction of Light",
+      "chapter_title_bn": "আলোর প্রতিসরণ",
+      "topics": [
+        {
+          "topic_id": "ch09_t01",
+          "title_en": "Refraction, Refractive Index & Total Internal Reflection",
+          "title_bn": "আলোর প্রতিসরণ, প্রতিসরণাঙ্ক ও পূর্ণ অভ্যন্তরীণ প্রতিফলন",
+          "definition_en": "Refraction is the bending of light when passing obliquely from one transparent medium to another of different optical density. Total internal reflection occurs when light traveling from a denser to a rarer medium strikes at an angle greater than the critical angle and reflects back completely.",
+          "definition_bn": "আলোক রশ্মি এক স্বচ্ছ মাধ্যম থেকে ভিন্ন ঘনত্বের অন্য স্বচ্ছ মাধ্যমে তির্যকভাবে প্রবেশ করলে দুই মাধ্যমের বিভেদতলে এর দিক পরিবর্তনের ঘটনাকে আলোর প্রতিসরণ বলে। আলোক রশ্মি ঘন মাধ্যম থেকে হালকা মাধ্যমে যাওয়ার সময় সংকট কোণের চেয়ে বড় কোণে আপতিত হলে সম্পূর্ণ আলো ঘন মাধ্যমে ফিরে আসাকে পূর্ণ অভ্যন্তরীণ প্রতিফলন বলে।",
+          "explanation_en": "Refractive index n = c / v. Optical fibers, mirages, and the brilliance of diamonds rely on total internal reflection.",
+          "explanation_bn": "পরম প্রতিসরণাঙ্ক n = c / v। অপটিক্যাল ফাইবার, মরীচিকা ও হীরকের উজ্জ্বলতা পূর্ণ অভ্যন্তরীণ প্রতিফলনের ফল।"
+        },
+        {
+          "topic_id": "ch09_t02",
+          "title_en": "Lenses, Power of a Lens & Defects of Vision",
+          "title_bn": "লেন্স, লেন্সের ক্ষমতা ও চোখের ত্রুটি",
+          "definition_en": "A lens is a transparent refracting medium bounded by two spherical surfaces (convex/converging and concave/diverging). Power of a lens is the reciprocal of its focal length in meters (P = 1/f), measured in Diopters (D).",
+          "definition_bn": "দুটি গোলীয় পৃষ্ঠ দ্বারা সীমাবদ্ধ কোনো স্বচ্ছ প্রতিসারক মাধ্যমকে লেন্স বলে। কোনো লেন্সের অভিসারী বা অপসারী করার সামর্থ্যকে লেন্সের ক্ষমতা (P = 1/f) বলে, যার একক ডায়াপ্টার (D)।",
+          "explanation_en": "Myopia (short-sightedness) is corrected using a concave lens; Hypermetropia (long-sightedness) is corrected using a convex lens.",
+          "explanation_bn": "হ্রস্বদৃষ্টি বা মায়োপিয়া প্রতিকারে অবতল লেন্স এবং দীর্ঘদৃষ্টি বা হাইপারমেট্রোপিয়া প্রতিকারে উত্তল লেন্স ব্যবহৃত হয়।"
+        }
+      ],
+      "laws": [
+        {
+          "id": "ch09_law_01",
+          "name_en": "First Law of Refraction of Light",
+          "name_bn": "আলোর প্রতিসরণের প্রথম সূত্র",
+          "statement_en": "The incident ray, the refracted ray, and the normal at the point of incidence all lie in the same plane.",
+          "statement_bn": "আপতিত রশ্মি, প্রতিসরিত রশ্মি এবং আপতন বিন্দুতে বিভেদতলের ওপর অঙ্কিত অভিলম্ব একই সমতলে অবস্থান করে।",
+          "explanation_en": "Establishes that refraction occurs within a single geometric plane containing the incoming ray and the normal.",
+          "explanation_bn": "আপতিত রশ্মি, অভিলম্ব ও প্রতিসরিত রশ্মি একই সমতলে অবস্থান করে।",
+          "formula": "Coplanar vectors (i, r, n)"
+        },
+        {
+          "id": "ch09_law_02",
+          "name_en": "Second Law of Refraction of Light (Snell's Law)",
+          "name_bn": "আলোর প্রতিসরণের দ্বিতীয় সূত্র (স্নেলের সূত্র)",
+          "statement_en": "For a given pair of media and light of a particular color, the ratio of the sine of the angle of incidence to the sine of the angle of refraction is always a constant.",
+          "statement_bn": "একজোড়া নির্দিষ্ট মাধ্যম এবং একটি নির্দিষ্ট বর্ণের আলোর জন্য আপতন কোণের সাইন (sin i) এবং প্রতিসরণ কোণের সাইনের (sin r) অনুপাত সর্বদা ধ্রুবক হয়।",
+          "explanation_en": "This constant is the relative refractive index of the second medium with respect to the first (n1 * sin(i) = n2 * sin(r)).",
+          "explanation_bn": "এই ধ্রুবক সংখ্যাটিকে প্রথম মাধ্যমের সাপেক্ষে দ্বিতীয় মাধ্যমের প্রতিসরণাঙ্ক বলে (n1 * sin(i) = n2 * sin(r))।",
+          "formula": "sin(i) / sin(r) = n2 / n1 = constant"
+        }
+      ]
+    },
+    {
+      "chapter_number": 10,
+      "chapter_title_en": "Static Electricity",
+      "chapter_title_bn": "স্থির বিদ্যুৎ",
+      "topics": [
+        {
+          "topic_id": "ch10_t01",
+          "title_en": "Electric Charge, Induction & Electroscope",
+          "title_bn": "তড়িৎ আধান, তড়িৎ আবেশ ও তড়িৎবীক্ষণ যন্ত্র",
+          "definition_en": "Charge is the fundamental property of elementary particles (protons and electrons) responsible for electric force. Electrostatic induction is the process of temporarily charging a neutral conductor by bringing a charged body near it without contact.",
+          "definition_bn": "পদার্থ সৃষ্টিকারী মৌলিক কণিকাসমূহের (ইলেকট্রন ও প্রোটন) মৌলিক ও বৈশিষ্ট্যমূলক ধর্মই হলো আধান বা চার্জ। একটি আহিত বস্তুর কাছে এনে স্পর্শ না করেই কোনো অনাহিত পরিবাহীকে সাময়িকভাবে আহিত করার পদ্ধতিকে তড়িৎ আবেশ বলে।",
+          "explanation_en": "Like charges repel and unlike charges attract. An electroscope detects the presence and nature of electric charge on a body.",
+          "explanation_bn": "সমধর্মী আধান পরস্পরকে বিকর্ষণ করে এবং বিপরীতধর্মী আধান পরস্পরকে আকর্ষণ করে। তড়িৎবীক্ষণ যন্ত্রের সাহায্যে কোনো বস্তুতে আধানের অস্তিত্ব ও প্রকৃতি নির্ণয় করা যায়।"
+        },
+        {
+          "topic_id": "ch10_t02",
+          "title_en": "Electric Field, Electric Potential & Capacitor",
+          "title_bn": "তড়িৎ ক্ষেত্র, তড়িৎ বিভব ও ধারক",
+          "definition_en": "Electric field intensity (E = F/q) is the force experienced by a unit positive charge. Electric potential (V = W/q) is the work done in bringing a unit positive charge from infinity to a point. A capacitor is a device that stores electric charge and energy.",
+          "definition_bn": "তড়িৎ ক্ষেত্রের কোনো বিন্দুতে একটি একক ধনাত্মক আধান স্থাপন করলে সেটি যে বল অনুভব করে তাকে ওই বিন্দুর তড়িৎ তীব্রতা (E = F/q) বলে। অসীম দূরত্ব থেকে একক ধনাত্মক আধানকে তড়িৎ ক্ষেত্রের কোনো বিন্দুতে আনতে কৃতকাজকে তড়িৎ বিভব (V = W/q) বলে।",
+          "explanation_en": "Capacitance C = Q / V, measured in Farads (F). Charge naturally flows from higher potential to lower potential.",
+          "explanation_bn": "ধারকত্ব C = Q / V এবং এর একক ফ্যারাড (F)। ধনাত্মক আধান উচ্চ বিভব থেকে নিম্ন বিভবের দিকে প্রবাহিত হয়।"
+        }
+      ],
+      "laws": [
+        {
+          "id": "ch10_law_01",
+          "name_en": "Coulomb's Law",
+          "name_bn": "কুলম্বের সূত্র",
+          "statement_en": "In a given medium, the force of attraction or repulsion between two point charges is directly proportional to the product of the magnitudes of the charges and inversely proportional to the square of the distance between them, acting along the line joining the charges.",
+          "statement_bn": "নির্দিষ্ট মাধ্যমে দুটি বিন্দু আধানের মধ্যে ক্রিয়াশীল আকর্ষণ বা বিকর্ষণ বলের মান আধানদ্বয়ের গুণফলের সমানুপাতিক এবং এদের মধ্যবর্তী দূরত্বের বর্গের ব্যস্তানুপাতিক এবং এই বল আধানদ্বয়ের সংযোজক সরলরেখা বরাবর ক্রিয়া করে।",
+          "explanation_en": "In vacuum or air, Coulomb's constant k = 1/(4*pi*epsilon_0) ≈ 9 × 10^9 N·m^2/C^2.",
+          "explanation_bn": "শূন্য বা বায়ু মাধ্যমে কুলম্বের ধ্রুবক k = 9 × 10^9 N·m^2/C^2।",
+          "formula": "F = k * (q1 * q2) / r^2"
+        }
+      ]
+    },
+    {
+      "chapter_number": 11,
+      "chapter_title_en": "Current Electricity",
+      "chapter_title_bn": "চল বিদ্যুৎ",
+      "topics": [
+        {
+          "topic_id": "ch11_t01",
+          "title_en": "Electric Current, EMF & Resistance",
+          "title_bn": "তড়িৎ প্রবাহ, তড়িৎচালক শক্তি ও রোধ",
+          "definition_en": "Electric current is the rate of flow of charge through any cross-section of a conductor (I = Q/t). Resistance is the property of a conductor that opposes the flow of electric current.",
+          "definition_bn": "কোনো পরিবাহীর যেকোনো প্রস্থচ্ছেদের মধ্য দিয়ে একক সময়ে যে পরিমাণ আধান প্রবাহিত হয় তাকে তড়িৎ প্রবাহ (I = Q/t) বলে। পরিবাহীর যে ধর্মের জন্য এর মধ্য দিয়ে তড়িৎ প্রবাহ বিঘ্নিত হয় তাকে রোধ বলে।",
+          "explanation_en": "Current is measured in Amperes (A) using an Ammeter in series; voltage is measured in Volts (V) using a Voltmeter in parallel. Specific resistance (resistivity ρ) depends only on material and temperature.",
+          "explanation_bn": "তড়িৎ প্রবাহের একক অ্যাম্পিয়ার (A) এবং রোধের একক ওহম (Ω)। আপেক্ষিক রোধ (ρ) কেবল পরিবাহীর উপাদান ও তাপমাত্রার ওপর নির্ভর করে।"
+        },
+        {
+          "topic_id": "ch11_t02",
+          "title_en": "Series & Parallel Circuits and Electrical Power",
+          "title_bn": "শ্রেণি ও সমান্তরাল বর্তনী এবং তড়িৎ ক্ষমতা",
+          "definition_en": "In a series circuit, components are connected end-to-end with the same current flowing through each (R_s = R1 + R2 + ...). In a parallel circuit, components share the same potential difference across their ends (1/R_p = 1/R1 + 1/R2 + ...).",
+          "definition_bn": "শ্রেণি বর্তনীতে রোধগুলো পরপর যুক্ত থাকে এবং প্রতিটির মধ্য দিয়ে একই তড়িৎ প্রবাহ চলে (R_s = R1 + R2 + ...)। সমান্তরাল বর্তনীতে রোধগুলোর দুই প্রান্তের বিভব পার্থক্য একই থাকে (1/R_p = 1/R1 + 1/R2 + ...)।",
+          "explanation_en": "Electrical power P = VI = I^2*R = V^2/R. Commercial electrical energy is measured in kilowatt-hours (1 kWh = 1 Unit = 3.6 × 10^6 J).",
+          "explanation_bn": "তড়িৎ ক্ষমতা P = VI = I^2*R = V^2/R। বাণিজ্যিক তড়িৎ শক্তির একক কিলোওয়াট-ঘণ্টা বা বোর্ড অব ট্রেড ইউনিট (1 kWh = 3.6 × 10^6 J)।"
+        }
+      ],
+      "laws": [
+        {
+          "id": "ch11_law_01",
+          "name_en": "Ohm's Law",
+          "name_bn": "ওহমের সূত্র",
+          "statement_en": "At constant temperature, the electric current flowing through a conductor is directly proportional to the potential difference between its two ends.",
+          "statement_bn": "তাপমাত্রা স্থির থাকলে কোনো পরিবাহীর মধ্য দিয়ে যে তড়িৎ প্রবাহ চলে তা ওই পরিবাহীর দুই প্রান্তের বিভব পার্থক্যের সমানুপাতিক।",
+          "explanation_en": "Relates voltage (V), current (I), and resistance (R) via I = V / R or V = IR.",
+          "explanation_bn": "পরিবাহীর দুই প্রান্তের বিভব পার্থক্য V, তড়িৎ প্রবাহ I এবং রোধ R হলে I = V / R বা V = IR।",
+          "formula": "V = I * R"
+        },
+        {
+          "id": "ch11_law_02",
+          "name_en": "Laws of Resistance (Length & Cross-sectional Area)",
+          "name_bn": "রোধের সূত্রসমূহ (দৈর্ঘ্য ও প্রস্থচ্ছেদের সূত্র)",
+          "statement_en": "At constant temperature, the resistance of a conductor is directly proportional to its length (when cross-sectional area and material are fixed) and inversely proportional to its cross-sectional area (when length and material are fixed).",
+          "statement_bn": "তাপমাত্রা স্থির থাকলে নির্দিষ্ট উপাদানের পরিবাহীর রোধ এর দৈর্ঘ্যের সমানুপাতিক (প্রস্থচ্ছেদের ক্ষেত্রফল স্থির থাকলে) এবং প্রস্থচ্ছেদের ক্ষেত্রফলের ব্যস্তানুপাতিক (দৈর্ঘ্য স্থির থাকলে)।",
+          "explanation_en": "Combining both laws yields R = ρ(L/A), where ρ is the resistivity of the conductor material.",
+          "explanation_bn": "উভয় সূত্র সমন্বয় করলে পাওয়া যায় R = ρ(L/A), যেখানে ρ হলো পরিবাহীর উপাদানের আপেক্ষিক রোধ।",
+          "formula": "R = rho * (L / A)"
+        },
+        {
+          "id": "ch11_law_03",
+          "name_en": "Joule's Laws of Heating Effect of Current",
+          "name_bn": "তড়িৎ প্রবাহের তাপীয় ক্রিয়া সংক্রান্ত জুলের সূত্রসমূহ",
+          "statement_en": "The heat produced in a current-carrying conductor is directly proportional to: (1) the square of the current (I^2), (2) the resistance of the conductor (R), and (3) the time for which the current flows (t).",
+          "statement_bn": "পরিবাহীতে উৎপন্ন তাপ (H): (১) তড়িৎ প্রবাহের বর্গের সমানুপাতিক (R ও t স্থির), (২) পরিবাহীর রোধের সমানুপাতিক (I ও t স্থির), এবং (৩) প্রবাহকালের সমানুপাতিক (I ও R স্থির)।",
+          "explanation_en": "Explains why electric heaters, irons, and fuses heat up when current passes through high-resistance wires.",
+          "explanation_bn": "বৈদ্যুতিক হিটার, ইস্ত্রি ও ফিউজ তারে তড়িৎ প্রবাহের ফলে তাপ উৎপন্ন হওয়ার নীতিটি এই সূত্র দ্বারা ব্যাখ্যা করা হয়।",
+          "formula": "H = I^2 * R * t"
+        }
+      ]
+    },
+    {
+      "chapter_number": 12,
+      "chapter_title_en": "Magnetic Effect of Current",
+      "chapter_title_bn": "তড়িৎ-এর চৌম্বক ক্রিয়া",
+      "topics": [
+        {
+          "topic_id": "ch12_t01",
+          "title_en": "Electromagnetism, Solenoid & Electric Motor",
+          "title_bn": "তাড়িতচৌম্বকত্ব, সলিনয়েড ও বৈদ্যুতিক মোটর",
+          "definition_en": "A solenoid is a long cylindrical coil of insulated wire that produces a uniform magnetic field inside it when current flows. An electric motor is a device that converts electrical energy into mechanical energy.",
+          "definition_bn": "কাছাকাছি পেঁচানো অনেকগুলো পাকযুক্ত কুণ্ডলীকে সলিনয়েড বলে, যার ভেতর দিয়ে তড়িৎ প্রবাহিত হলে সুষম চৌম্বক ক্ষেত্র তৈরি হয়। যে যন্ত্র তড়িৎ শক্তিকে যান্ত্রিক শক্তিতে রূপান্তরিত করে তাকে বৈদ্যুতিক মোটর বলে।",
+          "explanation_en": "Inserting a soft iron core inside a current-carrying solenoid forms an electromagnet whose magnetic strength can be controlled by varying current.",
+          "explanation_bn": "সলিনয়েডের ভেতরে কাঁচা লোহার দণ্ড প্রবেশ করালে তা শক্তিশালী তাড়িতচুম্বকে পরিণত হয়।"
+        },
+        {
+          "topic_id": "ch12_t02",
+          "title_en": "Electromagnetic Induction, Generator & Transformer",
+          "title_bn": "তাড়িতচৌম্বক আবেশ, জেনারেটর ও ট্রান্সফর্মার",
+          "definition_en": "Electromagnetic induction is the generation of induced voltage/current in a closed circuit due to a changing magnetic field. A transformer is a device that steps up or steps down AC voltage using mutual induction.",
+          "definition_bn": "একটি গতিশীল চুম্বক বা তড়িৎবাহী কুণ্ডলীর প্রভাবে অন্য একটি বদ্ধ কুণ্ডলীতে ক্ষণস্থায়ী তড়িৎচালক শক্তি ও তড়িৎ প্রবাহ উৎপন্ন হওয়ার পদ্ধতিকে তাড়িতচৌম্বক আবেশ বলে। যে যন্ত্রের সাহায্যে উচ্চ বিভবের পর্যাবৃত্ত প্রবাহকে নিম্ন বিভবে বা নিম্ন বিভবের পর্যাবৃত্ত প্রবাহকে উচ্চ বিভবে রূপান্তরিত করা হয় তাকে ট্রান্সফর্মার বলে।",
+          "explanation_en": "Transformer relation: E_p / E_s = N_p / N_s = I_s / I_p. A generator converts mechanical energy into electrical energy.",
+          "explanation_bn": "ট্রান্সফর্মারের সমীকরণ: E_p / E_s = N_p / N_s = I_s / I_p। জেনারেটর যান্ত্রিক শক্তিকে তড়িৎ শক্তিতে রূপান্তরিত করে।"
+        }
+      ],
+      "laws": [
+        {
+          "id": "ch12_law_01",
+          "name_en": "Faraday's Law of Electromagnetic Induction",
+          "name_bn": "তাড়িতচৌম্বক আবেশ সংক্রান্ত ফ্যারাডের সূত্র",
+          "statement_en": "Whenever there is a change in magnetic flux linked with a closed coil, an electromotive force (EMF) is induced in the coil, and the magnitude of the induced EMF is directly proportional to the rate of change of magnetic flux.",
+          "statement_bn": "কোনো বদ্ধ কুণ্ডলীর মধ্য দিয়ে অতিক্রান্ত চৌম্বক ফ্লাক্সের পরিবর্তন ঘটলে ওই কুণ্ডলীতে একটি তড়িৎচালক শক্তি আবিষ্ট হয় এবং এই আবিষ্ট তড়িৎচালক শক্তির মান চৌম্বক ফ্লাক্সের পরিবর্তনের হারের সমানুপাতিক।",
+          "explanation_en": "Faster relative motion between a magnet and coil or more turns in the coil produces a larger induced voltage.",
+          "explanation_bn": "চুম্বক ও কুণ্ডলীর আপেক্ষিক গতি যত দ্রুত হয় বা কুণ্ডলীর পাকসংখ্যা যত বেশি হয়, আবিষ্ট তড়িৎচালক শক্তির মান তত বেশি হয়।",
+          "formula": "EMF = -d(Phi_B)/dt"
+        },
+        {
+          "id": "ch12_law_02",
+          "name_en": "Lenz's Law",
+          "name_bn": "লেঞ্জের সূত্র",
+          "statement_en": "The direction of induced electromotive force and induced current is always such that it opposes the very cause that produces it.",
+          "statement_bn": "যে কোনো তাড়িতচৌম্বক আবেশের ক্ষেত্রে আবিষ্ট তড়িৎচালক শক্তি বা প্রবাহের দিক এমন হয় যে, যে কারণে এর সৃষ্টি হয় তা সেই কারণকেই বাধা দেয়।",
+          "explanation_en": "A direct consequence of the law of conservation of energy, represented by the negative sign in Faraday's law.",
+          "explanation_bn": "এটি শক্তির সংরক্ষণশীলতা নীতির একটি রূপ এবং ফ্যারাডের সূত্রের ঋণাত্মক চিহ্নটি এই বিরোধিতাকে নির্দেশ করে।",
+          "formula": "Direction opposes change in magnetic flux"
+        },
+        {
+          "id": "ch12_law_03",
+          "name_en": "Right-Hand Grip Rule (Maxwell's Corkscrew Rule)",
+          "name_bn": "ডানহস্ত মুষ্টি নিয়ম",
+          "statement_en": "If a current-carrying straight conductor is grasped in the right hand with the thumb pointing in the direction of conventional current, the curled fingers indicate the direction of the magnetic field lines.",
+          "statement_bn": "তড়িৎবাহী কোনো তারকে ডান হাত দিয়ে এমনভাবে মুষ্টিবদ্ধ করে ধরা হয় যাতে বৃদ্ধাঙ্গুলি তড়িৎ প্রবাহের দিক নির্দেশ করে, তবে হাতের অন্য আঙুলগুলো চৌম্বক বলরেখার দিক নির্দেশ করবে।",
+          "explanation_en": "Determines the circular direction of magnetic field lines around a straight current-carrying wire.",
+          "explanation_bn": "তড়িৎবাহী সোজা তারের চারপাশে সৃষ্ট বৃত্তাকার চৌম্বক বলরেখার দিক নির্ণয়ে এই নিয়ম ব্যবহৃত হয়।",
+          "formula": "Thumb = Current (I), Fingers = Magnetic Field (B)"
+        }
+      ]
+    },
+    {
+      "chapter_number": 13,
+      "chapter_title_en": "Modern Physics and Electronics",
+      "chapter_title_bn": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topics": [
+        {
+          "topic_id": "ch13_t01",
+          "title_en": "Radioactivity & Half-Life",
+          "title_bn": "তেজস্ক্রিয়তা ও অর্ধায়ু",
+          "definition_en": "Radioactivity is the spontaneous emission of invisible radiations (Alpha, Beta, Gamma) from unstable heavy atomic nuclei. Half-life (T_1/2) is the time required for half of the radioactive nuclei in a sample to decay.",
+          "definition_bn": "ভারী মৌলের নিউক্লিয়াস থেকে স্বতঃস্ফূর্তভাবে অবিরত আলফা, বিটা ও গামা রশ্মি নির্গমনের ঘটনাকে তেজস্ক্রিয়তা বলে। যে সময়ে কোনো তেজস্ক্রিয় পদার্থের মোট পরমাণুর ঠিক অর্ধেক পরিমাণ ক্ষয়প্রাপ্ত হয় তাকে ওই পদার্থের অর্ধায়ু বলে।",
+          "explanation_en": "Radioactivity is a nuclear phenomenon unaffected by temperature, pressure, or chemical combination. After n half-lives, remaining nuclei N = N_0 / 2^n.",
+          "explanation_bn": "তেজস্ক্রিয়তা একটি নিউক্লীয় ঘটনা যা তাপ, চাপ বা রাসায়নিক বিক্রিয়ার দ্বারা প্রভাবিত হয় না। n সংখ্যক অর্ধায়ু পর অবশিষ্ট পরমাণু N = N_0 / 2^n।"
+        },
+        {
+          "topic_id": "ch13_t02",
+          "title_en": "Semiconductors, p-n Junction Diode & Transistor",
+          "title_bn": "অর্ধপরিবাহী, পি-এন জাংশন ডায়োড ও ট্রানজিস্টর",
+          "definition_en": "Semiconductors (Silicon, Germanium) have electrical conductivity between conductors and insulators. A p-n junction diode allows current to flow in one direction (rectification), while a transistor amplifies signals or acts as an electronic switch.",
+          "definition_bn": "যে সকল পদার্থের তড়িৎ পরিবাহিতা পরিবাহী ও অপরিবাহীর মাঝামাঝি তাদেরকে অর্ধপরিবাহী (যেমন: সিলিকন, জার্মেনিয়াম) বলে। পি-এন জাংশন ডায়োড একমুখী তড়িৎ প্রবাহ ঘটায় (রেক্টিফায়ার) এবং ট্রানজিস্টর সংকেত বিবর্ধক বা সুইচ হিসেবে কাজ করে।",
+          "explanation_en": "Doping pure semiconductors with pentavalent impurities creates n-type semiconductors; doping with trivalent impurities creates p-type semiconductors.",
+          "explanation_bn": "বিশুদ্ধ অর্ধপরিবাহীতে পঞ্চযোজী অপদ্রব্য মেশালে n-টাইপ এবং ত্রিযোজী অপদ্রব্য মেশালে p-টাইপ অর্ধপরিবাহী তৈরি হয়।"
+        }
+      ],
+      "laws": [
+        {
+          "id": "ch13_law_01",
+          "name_en": "Einstein's Mass-Energy Equivalence Relation",
+          "name_bn": "আইনস্টাইনের ভর-শক্তি সমীকরণ",
+          "statement_en": "Mass and energy are interconvertible; the energy equivalent of a mass m is equal to the product of the mass and the square of the speed of light in vacuum.",
+          "statement_bn": "ভর ও শক্তি পরস্পর রূপান্তরযোগ্য; কোনো বস্তুর ভর m শক্তিতে রূপান্তরিত হলে উৎপন্ন শক্তির পরিমাণ হবে ওই ভর এবং শূন্য মাধ্যমে আলোর বেগের বর্গের গুণফলের সমান।",
+          "explanation_en": "Explains the enormous energy released during nuclear fission (nuclear reactors) and nuclear fusion (stars/Sun) due to mass defect.",
+          "explanation_bn": "নিউক্লীয় ফিশন ও ফিউশন বিক্রিয়ায় ভর ত্রুটি থেকে বিপুল পরিমাণ শক্তি উৎপন্ন হওয়ার প্রক্রিয়া এই সমীকরণের মাধ্যমে ব্যাখ্যা করা হয়।",
+          "formula": "E = m * c^2"
+        }
+      ]
+    },
+    {
+      "chapter_number": 14,
+      "chapter_title_en": "Physics to Save Life",
+      "chapter_title_bn": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
+      "topics": [
+        {
+          "topic_id": "ch14_t01",
+          "title_en": "Medical Diagnostic Imaging Technologies",
+          "title_bn": "রোগ নির্ণয়ে পদার্থবিজ্ঞানের যন্ত্রপাতি",
+          "definition_en": "Diagnostic imaging uses physical waves and fields to visualize internal body structures non-invasively: X-ray (high-energy electromagnetic waves), Ultrasonography (high-frequency sound waves), CT Scan (3D X-ray slices), and MRI (strong magnetic fields and radio waves).",
+          "definition_bn": "রোগ নির্ণয়ে এক্স-রে (উচ্চশক্তির তড়িৎচৌম্বক তরঙ্গ), আলট্রাসনোগ্রাফি (শব্দোত্তর তরঙ্গ), সিটি স্ক্যান (ত্রিমাত্রিক এক্স-রে প্রতিবিম্ব) এবং এমআরআই (শক্তিশালী চৌম্বক ক্ষেত্র ও রেডিও তরঙ্গ) ব্যবহৃত হয়।",
+          "explanation_en": "ECG (Electrocardiogram) records electrical activity of the heart, while ETT (Exercise Tolerance Test) monitors heart response under physical stress. Radiotherapy uses controlled ionizing radiation to destroy cancer cells.",
+          "explanation_bn": "ইসিজি (ECG) হৃৎপিণ্ডের তড়িৎ সংকেত পরিমাপ করে এবং রেডিওথেরাপিতে নিয়ন্ত্রিত তেজস্ক্রিয় বিকিরণ ব্যবহার করে ক্যান্সার কোষ ধ্বংস করা হয়।"
+        }
+      ],
+      "laws": []
+    }
+  ]
+}
