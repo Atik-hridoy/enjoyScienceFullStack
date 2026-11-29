@@ -6,6 +6,7 @@
   "pdf_page_end": 274,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "আলোর প্রতিসরণ",
   "book_id": "ssc_physics_bn_2026",
   "lessons": [
     {
@@ -291,7 +292,25 @@
         "snell",
         "refractive_index"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "আলোর প্রতিসরণ",
+      "overview_en": "Changing the medium changes the speed of light, and oblique incidence usually changes direction.",
+      "memory_cue_en": "গতি বদলায়; কম্পাঙ্ক একই থাকে।",
+      "description_blocks_en": [
+        {
+          "text": "প্রতিসরণে কম্পাঙ্ক অপরিবর্তিত থাকলেও তরঙ্গদৈর্ঘ্য বদলায়। বেশি প্রতিসরণাঙ্কের মাধ্যমে ঢুকলে আলো সাধারণত অভিলম্বের দিকে বেঁকে যায়।",
+          "pdf_page": 248,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_9_1_recall01",
+          "question": "Does the dip change direction along the perpendicular?",
+          "answer": "No, though the momentum may change."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_9_2",
@@ -513,7 +532,25 @@
       "formula_ids": [
         "critical_angle"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Total internal reflection",
+      "overview_en": "In total internal reflection, light is completely returned to the dense medium.",
+      "memory_cue_en": "Dense → thin and i>C—two conditions.",
+      "description_blocks_en": [
+        {
+          "text": "The angle of incidence must be greater than the angle of crisis when going from denser to thinner medium. At the critical angle the refracted ray passes along the boundary.",
+          "pdf_page": 253,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_9_2_recall01",
+          "question": "লঘু থেকে ঘন মাধ্যমে এই ঘটনা হয়?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_9_3",
@@ -727,7 +764,25 @@
       ],
       "memory_cue": "আলোর পথ নিয়ন্ত্রণই প্রয়োগের ভিত্তি।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Use of refraction",
+      "overview_en": "Refraction and total internal reflection are used in many optical systems.",
+      "memory_cue_en": "Controlling the path of light is the basis of application.",
+      "description_blocks_en": [
+        {
+          "text": "অপটিক্যাল ফাইবারে উপযুক্ত কোর-ক্ল্যাডিং সীমায় আলো বারবার প্রতিফলিত হয়ে যায়। প্রিজম ও লেন্স আলোর পথ বদলে চিত্র বা বর্ণালী তৈরি করে।",
+          "pdf_page": 257,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_9_3_recall01",
+          "question": "How is the refractive index of the core in an optical fiber compared to the cladding?",
+          "answer": "বেশি।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_9_4",
@@ -988,7 +1043,25 @@
       "formula_ids": [
         "lens_power"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "লেন্সের প্রকারভেদ",
+      "overview_en": "The effect of convex and concave lenses depends on the refractive index of the surrounding medium.",
+      "memory_cue_en": "power 1/f; unit meter of f.",
+      "description_blocks_en": [
+        {
+          "text": "Convex lenses converge and concave lenses diverge in air. Determine the power of the lens by measuring the focal length in meters.",
+          "pdf_page": 260,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_9_4_recall01",
+          "question": "+২ D লেন্সের f কত?",
+          "answer": "+0.5 m."
+        }
+      ]
     }
   ]
 }

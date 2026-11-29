@@ -6,6 +6,7 @@
   "pdf_page_end": 102,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "পর্যায় সারণি ও মৌলের পর্যাবৃত্ত ধর্ম",
   "book_id": "hsc_bou_chemistry_paper_1_bn",
   "lessons": [
     {
@@ -229,7 +230,25 @@
       ],
       "memory_cue": "ক্রমে Z, পরিবারে বিন্যাস।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পর্যায় সারণি",
+      "overview_en": "The modern periodic table arranges the elements according to atomic number.",
+      "memory_cue_en": "ক্রমে Z, পরিবারে বিন্যাস।",
+      "description_blocks_en": [
+        {
+          "text": "Repetition of religion is associated with electron arrangement. Groups, stages and blocks reveal separate information.",
+          "pdf_page": 55,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_2_1_recall01",
+          "question": "What is the main reason for the common similarity of the same group?",
+          "answer": "যোজ্যতা ইলেকট্রন বিন্যাসের সাদৃশ্য।"
+        }
+      ]
     },
     {
       "number": "2.2",
@@ -497,7 +516,25 @@
       ],
       "memory_cue": "ব্লক ও রাসায়নিক শ্রেণি আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Classification of elements based on electron arrangement",
+      "overview_en": "শেষ সংযুক্ত ইলেকট্রনের উপস্তর দিয়ে s,p,d,f ব্লক চেনা যায়।",
+      "memory_cue_en": "Blocks and chemical classes are different.",
+      "description_blocks_en": [
+        {
+          "text": "সর্বোচ্চ অধিকৃত n পর্যায় জানায়। d-ব্লক ও transition element-এর সংজ্ঞা এক নয়।",
+          "pdf_page": 60,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_2_2_recall01",
+          "question": "Is Zn a transition element in any sense?",
+          "answer": "না; সাধারণ সংজ্ঞায় তার পরমাণু ও Zn²⁺-তে d উপস্তর পূর্ণ।"
+        }
+      ]
     },
     {
       "number": "2.3",
@@ -733,7 +770,25 @@
       ],
       "memory_cue": "প্রবণতার সঙ্গে ব্যতিক্রম রাখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "s ও p ব্লক মৌলের সাধারণ ধর্মাবলি",
+      "overview_en": "The arrangement of outer layers is particularly important in main group elements of s and p blocks.",
+      "memory_cue_en": "Keep the exception with the trend.",
+      "description_blocks_en": [
+        {
+          "text": "আয়ন গঠন, অক্সাইডের ধর্ম ও বিক্রিয়ায় সাধারণ গ্রুপপ্রবণতা দেখা যায়। একই পর্যায়ে বাম থেকে ডানে ধাতব চরিত্র সাধারণত কমে।",
+          "pdf_page": 63,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_2_3_recall01",
+          "question": "ক্ষার ধাতু সাধারণত কোন আধানের আয়ন দেয়?",
+          "answer": "+1."
+        }
+      ]
     },
     {
       "number": "2.4",
@@ -953,7 +1008,25 @@
       ],
       "memory_cue": "কম বিক্রিয়াশীল মানে কখনোই বিক্রিয়া নয়—এমন নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "নিষ্ক্রিয় গ্যাস",
+      "overview_en": "Noble gas is relatively less reactive than the full outer layer.",
+      "memory_cue_en": "Less reactive doesn't mean reactive at all—not so.",
+      "description_blocks_en": [
+        {
+          "text": "He has two and the other known members have eight outermost electrons. There are some heavy noble gas compounds.",
+          "pdf_page": 73,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_2_4_recall01",
+          "question": "Can Xe form compounds?",
+          "answer": "yes"
+        }
+      ]
     },
     {
       "number": "2.5",
@@ -1214,7 +1287,25 @@
       ],
       "memory_cue": "অপূর্ণ d/f ও ইলেকট্রনের ভূমিকা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "d and f are general distributions of block elements",
+      "overview_en": "Partially filled substrates in the d and f blocks are the basis of many specialized religions.",
+      "memory_cue_en": "Role of imperfect d/f and electrons.",
+      "description_blocks_en": [
+        {
+          "text": "Variable oxidation numbers, colored ions, magnetism and complex compounds are common examples. All members of all religions do not look the same.",
+          "pdf_page": 77,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_2_5_recall01",
+          "question": "Unpaired electrons play a role in which religion?",
+          "answer": "In paramagnetism."
+        }
+      ]
     },
     {
       "number": "2.6",
@@ -1469,7 +1560,25 @@
       ],
       "memory_cue": "খোলকসংখ্যা ও কার্যকর আকর্ষণ আলাদা করে দেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পর্যায়বৃত্ত ধর্ম: পরমাণুর আকার, যোজ্যতা, ধাতব ধর্ম ও অধাতব ধর্ম",
+      "overview_en": "General changes in size, metallicity and conductivity depend on electron arrangement and attraction.",
+      "memory_cue_en": "Distinguish between cell number and effective attraction.",
+      "description_blocks_en": [
+        {
+          "text": "এক পর্যায়ে কার্যকর নিউক্লীয় আকর্ষণ বাড়ে; নিচে খোলকের সংখ্যা বাড়ে। একই মৌলের ক্যাটায়ন সাধারণত ছোট ও অ্যানায়ন বড়।",
+          "pdf_page": 83,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_2_6_recall01",
+          "question": "Na ও Na⁺-এর মধ্যে কোনটি ছোট?",
+          "answer": "Na⁺।"
+        }
+      ]
     },
     {
       "number": "2.7",
@@ -1732,7 +1841,25 @@
       ],
       "memory_cue": "গ্যাসীয় কণার নির্দিষ্ট প্রক্রিয়া।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পর্যায়বৃত্ত ধর্ম: আয়নিকরণ শক্তি",
+      "overview_en": "আয়নীকরণ শক্তি বিচ্ছিন্ন গ্যাসীয় পরমাণু বা আয়ন থেকে ইলেকট্রন সরানোর শক্তি।",
+      "memory_cue_en": "গ্যাসীয় কণার নির্দিষ্ট প্রক্রিয়া।",
+      "description_blocks_en": [
+        {
+          "text": "It usually takes more energy to move the next electron. Sudden large jumps indicate reaching an inner stable level.",
+          "pdf_page": 87,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_2_7_recall01",
+          "question": "Is the first or second ionization energy generally higher?",
+          "answer": "the second"
+        }
+      ]
     },
     {
       "number": "2.8",
@@ -1958,7 +2085,25 @@
       ],
       "memory_cue": "শক্তি নির্গমন ও signed enthalpy গুলিয়ো না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পর্যায়বৃত্ত ধর্ম: ইলেকট্রন আসক্তি",
+      "overview_en": "ইলেকট্রন আসক্তি গ্যাসীয় কণায় ইলেকট্রন গ্রহণের শক্তিপরিবর্তনের সঙ্গে সম্পর্কিত।",
+      "memory_cue_en": "Do not confuse energy release and signed enthalpy.",
+      "description_blocks_en": [
+        {
+          "text": "Different books may express the sign convention differently; Write the equation of the process and understand the symbols. The exception to the rule is that orbital size and repulsion are important.",
+          "pdf_page": 90,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_2_8_recall01",
+          "question": "In which direction does the particle go to receive the electron?",
+          "answer": "Towards a more negative charge."
+        }
+      ]
     },
     {
       "number": "2.9",
@@ -2186,7 +2331,25 @@
       ],
       "memory_cue": "বন্ধনের ভেতরের আকর্ষণপ্রবণতা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Periodic Religion: Electricity Debt",
+      "overview_en": "তড়িৎঋণাত্মকতা বন্ধনে ভাগ করা ইলেকট্রন আকর্ষণের আপেক্ষিক প্রবণতা।",
+      "memory_cue_en": "The attraction within the bond.",
+      "description_blocks_en": [
+        {
+          "text": "It is not the ionization energy of isolated atoms. The difference between two atoms helps to understand the polarity of the bond.",
+          "pdf_page": 93,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_2_9_recall01",
+          "question": "H–Cl-এ ইলেকট্রনজোড় কোনদিকে বেশি সরে?",
+          "answer": "Towards Cl."
+        }
+      ]
     },
     {
       "number": "2.10",
@@ -2396,7 +2559,25 @@
       ],
       "memory_cue": "সব ধাতব অক্সাইড শুধু ক্ষারীয় নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "মৌলের অক্সাইডের ধর্ম",
+      "overview_en": "Oxides can show acidic, basic, amphoteric or neutral behavior.",
+      "memory_cue_en": "সব ধাতব অক্সাইড শুধু ক্ষারীয় নয়।",
+      "description_blocks_en": [
+        {
+          "text": "The position and oxidation state of the head group give general trends. Amphoteric oxides such as Al₂O₃ can react with acids and bases.",
+          "pdf_page": 96,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_2_10_recall01",
+          "question": "Al₂O₃ কোন ধরনের উদাহরণ?",
+          "answer": "উভধর্মী অক্সাইড।"
+        }
+      ]
     }
   ]
 }

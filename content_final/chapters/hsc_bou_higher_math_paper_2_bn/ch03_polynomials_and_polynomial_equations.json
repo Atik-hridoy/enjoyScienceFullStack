@@ -1,0 +1,2712 @@
+{
+  "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch03",
+  "number": "3",
+  "title": "বহুপদী ও বহুপদী সমীকরণ",
+  "pdf_page_start": 72,
+  "pdf_page_end": 105,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Polynomials and Polynomial Equations",
+  "key_formulas": [
+    "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+    "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+    "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)"
+  ],
+  "book_id": "hsc_bou_higher_math_paper_2_bn",
+  "lessons": [
+    {
+      "number": "3.1",
+      "title": "বহুপদী ও তার ঘাত",
+      "printed_page": 62,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 73,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12,
+        0.10679,
+        0.22181,
+        0.12709
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_1",
+      "pdf_page_end": 74,
+      "overview": "বহুপদীতে চলকের অঋণাত্মক পূর্ণসংখ্যা ঘাত থাকে।",
+      "description_blocks": [
+        {
+          "text": "অশূন্য সর্বোচ্চ ঘাতের পদের সূচক ঘাত বা degree। শূন্য বহুপদীর degree সাধারণভাবে আলাদা বা অনির্ধারিত ধরা হয়।",
+          "pdf_page": 73,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সর্বোচ্চ অশূন্য সহগের পদ দেখো।",
+          "pdf_page": 73,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বীজগাণিতিক রাশি ও বহুপদী কী বলতে পারবেন,",
+          "pdf_page": 73
+        },
+        {
+          "text": "• বহুপদীর ঘাত কী বলতে পারবেন,",
+          "pdf_page": 73
+        },
+        {
+          "text": "• বীজগাণিতিক রাশি ও বহুপদীর মধ্যে সম্পর্ক বর্ণনা করতে পারবেন,",
+          "pdf_page": 73
+        },
+        {
+          "text": "• এক চলক ও দুই চলক বিশিষ্ট বহুপদী কী তা বলতে পারবেন।",
+          "pdf_page": 73
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_1_recall01",
+          "question": "৩x⁴−x+১-এর degree কত?",
+          "answer": "৪।",
+          "source_pdf_page": 73,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0073.webp",
+      "source_pdf_pages": [
+        73,
+        74
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0073_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0074_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0074_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এক চলকের বহুপদী: এক চলক বিশিষ্ট বহুপদীকে এক চলকের বহুপদী বলা হয়।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.11765,
+              0.6363,
+              0.88802,
+              0.6527
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই চলকের বহুপদী:দুই চলক বিশিষ্ট বহুপদীকে দুই চলকের বহুপদী বলা হয়।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.11765,
+              0.73782,
+              0.88802,
+              0.80058
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক বা একাধিক চলকের শুধুমাত্র ধনাত্মক পূর্ণসাংখ্যিক ঘাত ও ধ্রুবকের গুণফল হয়।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.15922,
+              0.39327,
+              0.86803,
+              0.42927
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "n এর মান শূন্য হলে বহুপদীর আকার a0x0, তাকে সাধারণত a0 লেখা হয় এবং ধ্রুব বহুপদী বলা হয়।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.28206
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বহুপদীর পদসমূহের মধ্যে বিদ্যমান x-এর সর্বোচ্চ ঘাতকে বহুপদীর ঘাত বা মাত্রা বলা হয়।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.28206
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ x এবং y এর ঘাত এর যোগফলই হলো ঘাত।দুই চলক বিশিষ্ট বহুপদীর পদগুলোর মধ্যে উচ্চতম ঘাতকে বহুপদীর ঘাত বলা হয়।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.28206
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এক চলকের বহুপদী: এক চলক বিশিষ্ট বহুপদীকে এক চলকের বহুপদী বলা হয়।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.11765,
+              0.6363,
+              0.88802,
+              0.6527
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই চলকের বহুপদী:দুই চলক বিশিষ্ট বহুপদীকে দুই চলকের বহুপদী বলা হয়।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.11765,
+              0.73782,
+              0.88802,
+              0.80058
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক বা একাধিক চলকের শুধুমাত্র ধনাত্মক পূর্ণসাংখ্যিক ঘাত ও ধ্রুবকের গুণফল হয়।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.15922,
+              0.39327,
+              0.86803,
+              0.42927
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "n এর মান শূন্য হলে বহুপদীর আকার a0x0, তাকে সাধারণত a0 লেখা হয় এবং ধ্রুব বহুপদী বলা হয়।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.28206
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অর্থাৎ x এবং y এর ঘাত এর যোগফলই হলো ঘাত।দুই চলক বিশিষ্ট বহুপদীর পদগুলোর মধ্যে উচ্চতম ঘাতকে বহুপদীর ঘাত বলা হয়।",
+            "pdf_page": 74,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.28206
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সর্বোচ্চ অশূন্য সহগের পদ দেখো।"
+      ],
+      "memory_cue": "সর্বোচ্চ অশূন্য সহগের পদ দেখো।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Polynomials and their exponents",
+      "overview_en": "Polynomials have non-negative integer powers of the variable.",
+      "memory_cue_en": "সর্বোচ্চ অশূন্য সহগের পদ দেখো।",
+      "description_blocks_en": [
+        {
+          "text": "অশূন্য সর্বোচ্চ ঘাতের পদের সূচক ঘাত বা degree। শূন্য বহুপদীর degree সাধারণভাবে আলাদা বা অনির্ধারিত ধরা হয়।",
+          "pdf_page": 73,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_1_recall01",
+          "question": "What is the degree of 3x⁴−x+1?",
+          "answer": "4."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_1_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "3.2",
+      "title": "বহুপদী সমীকরণ",
+      "printed_page": 63,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 74,
+      "heading_line": 22,
+      "heading_bbox": [
+        0.11882,
+        0.5783,
+        0.22224,
+        0.59861
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_2",
+      "pdf_page_end": 76,
+      "overview": "বহুপদী সমীকরণের মূল f(x)=০ সত্য করে।",
+      "description_blocks": [
+        {
+          "text": "মূল পাওয়া গেলে সংশ্লিষ্ট রৈখিক উৎপাদক বের করা যায়। ঘাত n-এর বহুপদীতে জটিল ক্ষেত্রে বহুত্বসহ nটি মূল থাকে।",
+          "pdf_page": 74,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ভিন্ন মূলের সংখ্যা ও বহুত্বসহ সংখ্যা আলাদা।",
+          "pdf_page": 74,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বহুপদী সমীকরণ কী বলতে পারবেন,",
+          "pdf_page": 74
+        },
+        {
+          "text": "• বহুপদী সমীকরণের ঘাত নির্ণয় করতে পারবেন,",
+          "pdf_page": 74
+        },
+        {
+          "text": "• বহুপদী সমীকরণের মূলের বর্ণনা দিতে পারবেন।",
+          "pdf_page": 74
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_2_recall01",
+          "question": "(x−১)²=০-এ ভিন্ন মূল কয়টি?",
+          "answer": "একটি; বহুত্ব দুই।",
+          "source_pdf_page": 74,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0074.webp",
+      "source_pdf_pages": [
+        74,
+        75,
+        76
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0074_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0074_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0075_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0075_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0076_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0076_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0076_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উপপাদ্য:nঘাত বিশিষ্ট বহুপদী সমীকরণের সর্বোচ্চnসংখ্যক মূলআছে।",
+            "pdf_page": 75,
+            "bbox_normalized": [
+              0.11765,
+              0.43236,
+              0.88818,
+              0.71967
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপপাদ্য: মূলদ সহগ বিশিষ্ট বহুপদী সমীকরণের অমূলদ মূলগুলো অনুবন্ধী আকারে জোড়ায় থাকে।",
+            "pdf_page": 75,
+            "bbox_normalized": [
+              0.11765,
+              0.73145,
+              0.88804,
+              0.89259
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য :বাস্তব সহগ বিশিষ্ট কোনো দ্বিঘাত সমীকরণের একটি মূল জটিল বা কাল্পনিক হলে অপর মূলটি অনুবন্ধী আকারে জটিল বা কাল্পনিক হয়।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.11765,
+              0.20085,
+              0.88803,
+              0.43448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ মূলদ সহগ বিশিষ্ট বহুপদী সমীকরণের অমূলদ মূলগুলো অনুবন্ধী আকারে জোড়ায় থাকে।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.11765,
+              0.09297,
+              0.88801,
+              0.18903
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপপাদ্য: বাস্তব সহগ বিশিষ্ট কোনো বহুপদী সমীকরণের জটিল মূলগুলো অনুবন্ধী আকারে জোড়ায় থাকে।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.11765,
+              0.20085,
+              0.88803,
+              0.43448
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব বাস্তব সহগবিশিষ্ট একটি বহুপদী সমীকরণের কাল্পনিক বা জটিল সংখ্যার মূলগুলো সর্বদা অনুবন্ধী যুগলে থাকে।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.11765,
+              0.20085,
+              0.88803,
+              0.43448
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উপপাদ্য:nঘাত বিশিষ্ট বহুপদী সমীকরণের সর্বোচ্চnসংখ্যক মূলআছে।",
+            "pdf_page": 75,
+            "bbox_normalized": [
+              0.11765,
+              0.43236,
+              0.88818,
+              0.71967
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপপাদ্য: মূলদ সহগ বিশিষ্ট বহুপদী সমীকরণের অমূলদ মূলগুলো অনুবন্ধী আকারে জোড়ায় থাকে।",
+            "pdf_page": 75,
+            "bbox_normalized": [
+              0.11765,
+              0.73145,
+              0.88804,
+              0.89259
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য :বাস্তব সহগ বিশিষ্ট কোনো দ্বিঘাত সমীকরণের একটি মূল জটিল বা কাল্পনিক হলে অপর মূলটি অনুবন্ধী আকারে জটিল বা কাল্পনিক হয়।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.11765,
+              0.20085,
+              0.88803,
+              0.43448
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ মূলদ সহগ বিশিষ্ট বহুপদী সমীকরণের অমূলদ মূলগুলো অনুবন্ধী আকারে জোড়ায় থাকে।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.11765,
+              0.09297,
+              0.88801,
+              0.18903
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ভিন্ন মূলের সংখ্যা ও বহুত্বসহ সংখ্যা আলাদা।"
+      ],
+      "memory_cue": "ভিন্ন মূলের সংখ্যা ও বহুত্বসহ সংখ্যা আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "বহুপদী সমীকরণ",
+      "overview_en": "The roots of the polynomial equation make f(x)=0 true.",
+      "memory_cue_en": "ভিন্ন মূলের সংখ্যা ও বহুত্বসহ সংখ্যা আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "Once the root is found the corresponding linear generator can be extracted. A polynomial of power n has n roots with multiplicity in the complex case.",
+          "pdf_page": 74,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_2_recall01",
+          "question": "(x−১)²=০-এ ভিন্ন মূল কয়টি?",
+          "answer": "একটি; বহুত্ব দুই।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_2_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "3.3",
+      "title": "উৎপাদকের সাহায্যে দ্বিঘাত সমীকরণের সমাধান",
+      "printed_page": 65,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 76,
+      "heading_line": 28,
+      "heading_bbox": [
+        0.11843,
+        0.71133,
+        0.22298,
+        0.73164
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_3",
+      "pdf_page_end": 78,
+      "overview": "উৎপাদকের গুণফল শূন্য হলে অন্তত একটি উৎপাদক শূন্য।",
+      "description_blocks": [
+        {
+          "text": "দ্বিঘাতকে রৈখিক উৎপাদকে ভেঙে প্রতিটি সমীকরণ সমাধান করো। গুণফল-শূন্য নিয়ম যোগফলে ব্যবহার করা যায় না।",
+          "pdf_page": 76,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ab=০ → a=০ অথবা b=০।",
+          "pdf_page": 76,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• দ্বিঘাত সমীকরণকে উৎপাদকের সাহায্যে সমাধান করতে পারবেন,",
+          "pdf_page": 76
+        },
+        {
+          "text": "• দ্বিঘাত সমীকরণকে সূত্র ব্যবহার করে সমাধান করতে পারবেন।",
+          "pdf_page": 76
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_3_recall01",
+          "question": "x²−৩x+২=০-এর মূল কী?",
+          "answer": "১ ও ২।",
+          "source_pdf_page": 76,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0076.webp",
+      "source_pdf_pages": [
+        76,
+        77
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0076_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0076_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0076_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0077_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0077_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0078_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0078_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তবুও একটি উদাহরণের সাহায্যে দ্বিঘাত সমীকরণের সমাধান দেখানো হলো।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.38721,
+              0.88802,
+              0.44236
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্বিঘাত সমীকরণ(Quadratic Equations): যে সমীকরণে অজ্ঞাত রাশি (x) এর সর্বোচ্চ ঘাত দুই তাকে দ্বিঘাত সমীকরণ বলা হয়।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.14539,
+              0.88137,
+              0.18119
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ পদ্ধতিটি ভারতীয় বিখ্যাত গণিতবিদ শ্রীধর আচার্য পদ্ধতি বলে পরিচিত।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.70903,
+              0.59314,
+              0.74482
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রমাণ করতে হবে যে, দ্বিঘাত সমীকরণের দুইটির বেশি মূল থাকতে পারে না।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.19236,
+              0.88805,
+              0.37539
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব, বলা যায় যে দ্বিঘাত সমীকরণের দুইটির বেশি মূল থাকতে পারে না।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.19236,
+              0.88805,
+              0.37539
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য :(i) a, b, cজটিল সংখ্যা হলেও মূল নির্ণয়ের সূত্রটি প্রযোজ্য।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.70903,
+              0.59314,
+              0.74482
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তবুও একটি উদাহরণের সাহায্যে দ্বিঘাত সমীকরণের সমাধান দেখানো হলো।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.38721,
+              0.88802,
+              0.44236
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্বিঘাত সমীকরণ(Quadratic Equations): যে সমীকরণে অজ্ঞাত রাশি (x) এর সর্বোচ্চ ঘাত দুই তাকে দ্বিঘাত সমীকরণ বলা হয়।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.14539,
+              0.88137,
+              0.18119
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ পদ্ধতিটি ভারতীয় বিখ্যাত গণিতবিদ শ্রীধর আচার্য পদ্ধতি বলে পরিচিত।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.70903,
+              0.59314,
+              0.74482
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রমাণ করতে হবে যে, দ্বিঘাত সমীকরণের দুইটির বেশি মূল থাকতে পারে না।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.19236,
+              0.88805,
+              0.37539
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তবুও একটি উদাহরণের সাহায্যে দ্বিঘাত সমীকরণের সমাধান দেখানো হলো।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.38721,
+              0.88802,
+              0.44236
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ পদ্ধতিটি ভারতীয় বিখ্যাত গণিতবিদ শ্রীধর আচার্য পদ্ধতি বলে পরিচিত।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.70903,
+              0.59314,
+              0.74482
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "মন্তব্য :(i) a, b, cজটিল সংখ্যা হলেও মূল নির্ণয়ের সূত্রটি প্রযোজ্য।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.11765,
+              0.70903,
+              0.59314,
+              0.74482
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "ab=০ → a=০ অথবা b=০।"
+      ],
+      "memory_cue": "ab=০ → a=০ অথবা b=০।",
+      "formula_ids": [
+        "quadratic"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Solving quadratic equations with generators",
+      "overview_en": "উৎপাদকের গুণফল শূন্য হলে অন্তত একটি উৎপাদক শূন্য।",
+      "memory_cue_en": "ab=0 → a=0 or b=0.",
+      "description_blocks_en": [
+        {
+          "text": "দ্বিঘাতকে রৈখিক উৎপাদকে ভেঙে প্রতিটি সমীকরণ সমাধান করো। গুণফল-শূন্য নিয়ম যোগফলে ব্যবহার করা যায় না।",
+          "pdf_page": 76,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_3_recall01",
+          "question": "What is the root of x²−3x+2=0?",
+          "answer": "১ ও ২।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_3_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "3.4",
+      "title": "দ্বিঘাত সমীকরণের মূল ও সহগের মধ্যে সম্পর্ক",
+      "printed_page": 67,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 78,
+      "heading_line": 19,
+      "heading_bbox": [
+        0.11882,
+        0.44224,
+        0.22294,
+        0.46255
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_4",
+      "pdf_page_end": 81,
+      "overview": "দ্বিঘাতের মূলের যোগ ও গুণফল সহগের অনুপাত দিয়ে প্রকাশিত হয়।",
+      "description_blocks": [
+        {
+          "text": "a≠০-এ যোগ −b/a এবং গুণফল c/a। মূল না বের করেও তাদের সমমিত রাশি নির্ণয় করা যায়।",
+          "pdf_page": 78,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "চিহ্নসহ সহগ বসাও।",
+          "pdf_page": 78,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• মূল সহগের মধ্যে সম্পর্ক নির্ণয় করতে পারবেন,",
+          "pdf_page": 78
+        },
+        {
+          "text": "• মূল ও সহগের মধ্যকার সম্পর্ক প্রয়োগ করতে পারবেন,",
+          "pdf_page": 78
+        },
+        {
+          "text": "• দ্বিঘাত সমীকরণের মূলের প্রতিসম রাশির মান নির্ণয় করতে পারবেন।",
+          "pdf_page": 78
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_4_recall01",
+          "question": "α²+β² কীভাবে পাবে?",
+          "answer": "(α+β)²−২αβ।",
+          "source_pdf_page": 78,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0078.webp",
+      "source_pdf_pages": [
+        78,
+        80
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0078_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0078_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0079_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0080_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0081_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এরূপ প্রতিসম রাশির মান নির্ণয়ের জন্য ফাংশনটি মূলদ্বয়ের যোগফল এবং গুণফলের মাধ্যমে প্রকাশ করা হয়।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.34145,
+              0.88804,
+              0.45452
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এরূপ প্রতিসম রাশির মান নির্ণয়ের জন্য ফাংশনটি মূলদ্বয়ের যোগফল এবং গুণফলের মাধ্যমে প্রকাশ করা হয়।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.34145,
+              0.88804,
+              0.45452
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "চিহ্নসহ সহগ বসাও।"
+      ],
+      "memory_cue": "চিহ্নসহ সহগ বসাও।",
+      "formula_ids": [
+        "vieta"
+      ],
+      "external_reference_ids": [],
+      "title_en": "দ্বিঘাত সমীকরণের মূল ও সহগের মধ্যে সম্পর্ক",
+      "overview_en": "দ্বিঘাতের মূলের যোগ ও গুণফল সহগের অনুপাত দিয়ে প্রকাশিত হয়।",
+      "memory_cue_en": "চিহ্নসহ সহগ বসাও।",
+      "description_blocks_en": [
+        {
+          "text": "a≠০-এ যোগ −b/a এবং গুণফল c/a। মূল না বের করেও তাদের সমমিত রাশি নির্ণয় করা যায়।",
+          "pdf_page": 78,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_4_recall01",
+          "question": "α²+β² কীভাবে পাবে?",
+          "answer": "(α+β)²−2αβ."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_4_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "3.5",
+      "title": "দ্বিঘাত সমীকরণের মূলের প্রকৃতি",
+      "printed_page": 70,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 81,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.11843,
+        0.12255,
+        0.22271,
+        0.14285
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_5",
+      "pdf_page_end": 84,
+      "overview": "বিচারকের চিহ্ন মূল বাস্তব ও পৃথক কি না জানায়।",
+      "description_blocks": [
+        {
+          "text": "বাস্তব সহগে D>০ দুই পৃথক বাস্তব, D=০ দ্বিগুণ বাস্তব এবং D<০ অনুবন্ধী জটিল মূল দেয়। মূলদতার জন্য সহগ ও D-এর গঠনও বিবেচ্য।",
+          "pdf_page": 81,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "D=b²−৪ac।",
+          "pdf_page": 81,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• দ্বিঘাত সমীকরণের মূলের প্রকৃতি নির্ণয় করতে পারবেন,",
+          "pdf_page": 81
+        },
+        {
+          "text": "• সমীকরণ সমাধান না করেই সমীকরণের মূলগুলো সম্পর্কে বর্ণনা করতে পারবেন।",
+          "pdf_page": 81
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_5_recall01",
+          "question": "D<০ হলে কয়টি বাস্তব মূল?",
+          "answer": "কোনোটিই নয়।",
+          "source_pdf_page": 81,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0081.webp",
+      "source_pdf_pages": [
+        81,
+        84
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0081_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0082_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0082_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0083_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0084_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দ্বিঘাত সমীকরণেরমূলের প্রকৃতি নির্ণয় (To determine the nature of the roots): মূলের প্রকৃতি বলতে কোনো সমীকরণের মূলগুলো ধনাত্মক, ঋণাত্মক, মূলদ, অমূলদ, সমান, অসমান কিংবা জটিল সংখ্যা হবে কিনা তা নির্ধারণ করাকে বুঝায়।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.11765,
+              0.50176,
+              0.88803,
+              0.55695
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখন, যদি a, b, cএর মান বাস্তব ও মূলদ হয় তবে সমীকরণটির মূলের প্রকৃতি বর্গমূল (root) চিহ্নের মধ্যের রাশি b2 – 4acদ্বারা নির্ণীত হয়।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.11765,
+              0.59539,
+              0.88804,
+              0.66967
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(v) কোনো সমীকরণের একটি মূল অমূলদ হলে অপর একটি মূল যুগল (Conjugate) রূপে অমূলদ হয়।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.16196,
+              0.85418,
+              0.8249,
+              0.87058
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(vi) কোনো সমীকরণের ধ্রুবক পদ বর্জিত হলে সমীকরণটির একটি মূল সর্বদায়ই শূন্য হয়।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.16196,
+              0.8757,
+              0.7402,
+              0.8921
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এজন্য b2 – 4ac কে দ্বিঘাত সমীকরণটির পৃথায়ক বা নিশ্চায়ক বা নিরূপক বলা হয়।",
+            "pdf_page": 84,
+            "bbox_normalized": [
+              0.15922,
+              0.55236,
+              0.86921,
+              0.60621
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "– 4ac এর মান পর্যালোচনা করলে আমরা দ্বিঘাত সমীকরণটির মূলের প্রকৃতি জানতে পারি।",
+            "pdf_page": 84,
+            "bbox_normalized": [
+              0.15922,
+              0.55236,
+              0.86921,
+              0.60621
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দ্বিঘাত সমীকরণেরমূলের প্রকৃতি নির্ণয় (To determine the nature of the roots): মূলের প্রকৃতি বলতে কোনো সমীকরণের মূলগুলো ধনাত্মক, ঋণাত্মক, মূলদ, অমূলদ, সমান, অসমান কিংবা জটিল সংখ্যা হবে কিনা তা নির্ধারণ করাকে বুঝায়।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.11765,
+              0.50176,
+              0.88803,
+              0.55695
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখন, যদি a, b, cএর মান বাস্তব ও মূলদ হয় তবে সমীকরণটির মূলের প্রকৃতি বর্গমূল (root) চিহ্নের মধ্যের রাশি b2 – 4acদ্বারা নির্ণীত হয়।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.11765,
+              0.59539,
+              0.88804,
+              0.66967
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(v) কোনো সমীকরণের একটি মূল অমূলদ হলে অপর একটি মূল যুগল (Conjugate) রূপে অমূলদ হয়।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.16196,
+              0.85418,
+              0.8249,
+              0.87058
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(vi) কোনো সমীকরণের ধ্রুবক পদ বর্জিত হলে সমীকরণটির একটি মূল সর্বদায়ই শূন্য হয়।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.16196,
+              0.8757,
+              0.7402,
+              0.8921
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দ্বিঘাত সমীকরণেরমূলের প্রকৃতি নির্ণয় (To determine the nature of the roots): মূলের প্রকৃতি বলতে কোনো সমীকরণের মূলগুলো ধনাত্মক, ঋণাত্মক, মূলদ, অমূলদ, সমান, অসমান কিংবা জটিল সংখ্যা হবে কিনা তা নির্ধারণ করাকে বুঝায়।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.11765,
+              0.50176,
+              0.88803,
+              0.55695
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "D=b²−৪ac।"
+      ],
+      "memory_cue": "D=b²−৪ac।",
+      "formula_ids": [
+        "quadratic"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Nature of roots of quadratic equations",
+      "overview_en": "বিচারকের চিহ্ন মূল বাস্তব ও পৃথক কি না জানায়।",
+      "memory_cue_en": "D=b²−4ac.",
+      "description_blocks_en": [
+        {
+          "text": "With real coefficients D > 0 gives two distinct reals, D = 0 double real and D < 0 gives exponential complex roots. The coefficients for rationality and the structure of D are also important.",
+          "pdf_page": 81,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_5_recall01",
+          "question": "How many real roots if D<0?",
+          "answer": "None of them."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_5_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "3.6",
+      "title": "দ্বিঘাত সমীকরণ গঠন",
+      "printed_page": 73,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 84,
+      "heading_line": 65,
+      "heading_bbox": [
+        0.11882,
+        0.75345,
+        0.22239,
+        0.77376
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_6",
+      "pdf_page_end": 87,
+      "overview": "নির্দিষ্ট মূল থেকে বহুপদীর উৎপাদক ও সমীকরণ তৈরি করা যায়।",
+      "description_blocks": [
+        {
+          "text": "দুটি মূল α,β হলে একটি দ্বিঘাত x²−(α+β)x+αβ=০। অশূন্য ধ্রুবক দিয়ে গুণে একই মূলবিশিষ্ট সমীকরণ হয়।",
+          "pdf_page": 84,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মূল সমীকরণকে অশূন্য ধ্রুবক গুণে বদলায় না।",
+          "pdf_page": 84,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• কোন দ্বিঘাত সমীকরণের মূল দেয়া থাকলে সমীকরণ গঠন করতে পারবেন।",
+          "pdf_page": 84
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_6_recall01",
+          "question": "মূল −১ ও ৪ হলে সমীকরণ কী?",
+          "answer": "x²−৩x−৪=০।",
+          "source_pdf_page": 84,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0084.webp",
+      "source_pdf_pages": [
+        84,
+        85
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0084_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0085_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0086_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0087_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সমস্যা ও সমাধান: নিম্নলিখিত উদাহরণের সাহায্যে দ্বিঘাত সমীকরণের সমস্যা ও সমাধান দেখানো হলো।",
+            "pdf_page": 85,
+            "bbox_normalized": [
+              0.11765,
+              0.2491,
+              0.87901,
+              0.42028
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সমস্যা ও সমাধান: নিম্নলিখিত উদাহরণের সাহায্যে দ্বিঘাত সমীকরণের সমস্যা ও সমাধান দেখানো হলো।",
+            "pdf_page": 85,
+            "bbox_normalized": [
+              0.11765,
+              0.2491,
+              0.87901,
+              0.42028
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সমস্যা ও সমাধান: নিম্নলিখিত উদাহরণের সাহায্যে দ্বিঘাত সমীকরণের সমস্যা ও সমাধান দেখানো হলো।",
+            "pdf_page": 85,
+            "bbox_normalized": [
+              0.11765,
+              0.2491,
+              0.87901,
+              0.42028
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মূল সমীকরণকে অশূন্য ধ্রুবক গুণে বদলায় না।"
+      ],
+      "memory_cue": "মূল সমীকরণকে অশূন্য ধ্রুবক গুণে বদলায় না।",
+      "formula_ids": [
+        "vieta"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Forming quadratic equations",
+      "overview_en": "নির্দিষ্ট মূল থেকে বহুপদীর উৎপাদক ও সমীকরণ তৈরি করা যায়।",
+      "memory_cue_en": "মূল সমীকরণকে অশূন্য ধ্রুবক গুণে বদলায় না।",
+      "description_blocks_en": [
+        {
+          "text": "If two roots α,β then a quadratic x²−(α+β)x+αβ=0. Multiplying by a nonzero constant gives the same radical equation.",
+          "pdf_page": 84,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_6_recall01",
+          "question": "What is the equation if the roots are −1 and 4?",
+          "answer": "x²−3x−4=0."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_6_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "3.7",
+      "title": "দ্বিঘাত সমীকরণের সাধারণ মূলের শর্ত",
+      "printed_page": 76,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 87,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.11843,
+        0.16467,
+        0.22282,
+        0.18497
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_7",
+      "pdf_page_end": 89,
+      "overview": "দুটি সমীকরণের সাধারণ মূল উভয় সমীকরণকে সত্য করে।",
+      "description_blocks": [
+        {
+          "text": "একটি মূল α ধরে দুই সমীকরণে বসিয়ে অপনয়ন বা উৎপাদক বিশ্লেষণ করো। শর্ত বের করার সময় কোনো সহগ শূন্য ধরে ফেলা বা অজানা রাশি দিয়ে ভাগ করার বিশেষ ক্ষেত্র বাদ দেওয়া যাবে না।",
+          "pdf_page": 87,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পাওয়া মূল দুটো মূল সমীকরণেই বসিয়ে যাচাই করো।",
+          "pdf_page": 87,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• দুইটি দ্বিঘাত সমীকরণের সাধারণ মূল থাকার শর্ত নির্ণয় করতে পারবেন,",
+          "pdf_page": 87
+        },
+        {
+          "text": "• সাধারণ মূলের শর্ত প্রয়োগ করতে পারবেন।",
+          "pdf_page": 87
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_7_recall01",
+          "question": "শুধু অপনয়নের পরের সমীকরণ মানলেই সাধারণ মূল নিশ্চিত?",
+          "answer": "না; মূল দুটি সমীকরণে পরীক্ষা করতে হয়।",
+          "source_pdf_page": 87,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0087.webp",
+      "source_pdf_pages": [
+        87
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "পাওয়া মূল দুটো মূল সমীকরণেই বসিয়ে যাচাই করো।"
+      ],
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0087_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0088_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0089_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "একটি মূল α ধরে দুই সমীকরণে বসিয়ে অপনয়ন বা উৎপাদক বিশ্লেষণ করো। শর্ত বের করার সময় কোনো সহগ শূন্য ধরে ফেলা বা অজানা রাশি দিয়ে ভাগ করার বিশেষ ক্ষেত্র বাদ দেওয়া যাবে না।",
+            "pdf_page": 87,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "পাওয়া মূল দুটো মূল সমীকরণেই বসিয়ে যাচাই করো।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "দ্বিঘাত সমীকরণের সাধারণ মূলের শর্ত",
+      "overview_en": "The common root of two equations makes both equations true.",
+      "memory_cue_en": "পাওয়া মূল দুটো মূল সমীকরণেই বসিয়ে যাচাই করো।",
+      "description_blocks_en": [
+        {
+          "text": "Perform derivative or derivative analysis by substituting two equations with a root α. The special case of taking any coefficient to be zero or dividing by the unknown cannot be omitted while deriving the terms.",
+          "pdf_page": 87,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_7_recall01",
+          "question": "শুধু অপনয়নের পরের সমীকরণ মানলেই সাধারণ মূল নিশ্চিত?",
+          "answer": "না; মূল দুটি সমীকরণে পরীক্ষা করতে হয়।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_7_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "3.8",
+      "title": "ত্রিঘাত সমীকরণ",
+      "printed_page": 78,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 89,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.11843,
+        0.13952,
+        0.22333,
+        0.15982
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_8",
+      "pdf_page_end": 91,
+      "overview": "ত্রিঘাত সমীকরণে সর্বোচ্চ ঘাত তিন; একটি মূল জানা থাকলে ঘাত নামানো যায়।",
+      "description_blocks": [
+        {
+          "text": "ভাগশেষ উপপাদ্য দিয়ে একটি সম্ভাব্য মূল যাচাই করো। x−α উৎপাদক হলে ভাগ করে দ্বিঘাত অংশ বের করো, তারপর অবশিষ্ট মূল নির্ণয় করো।",
+          "pdf_page": 89,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "তিনটি মূল ভিন্ন বাস্তব সংখ্যাই হবে এমন নয়।",
+          "pdf_page": 89,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ত্রিঘাত সমীকরণের মূল এবং সহগের মধ্যে সম্পর্ক নির্ণয় করতে পারবেন,",
+          "pdf_page": 89
+        },
+        {
+          "text": "• ত্রিঘাত সমীকরণের মূলের প্রতিসম রাশির মান নির্ণয় করতে পারবেন,",
+          "pdf_page": 89
+        },
+        {
+          "text": "• প্রতিসম রাশির মান প্রয়োগ করতে পারবেন।",
+          "pdf_page": 89
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_8_recall01",
+          "question": "f(২)=০ হলে কোন উৎপাদক থাকবে?",
+          "answer": "x−২।",
+          "source_pdf_page": 89,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0089.webp",
+      "source_pdf_pages": [
+        89
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "তিনটি মূল ভিন্ন বাস্তব সংখ্যাই হবে এমন নয়।"
+      ],
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0089_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0090_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0091_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0091_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ভাগশেষ উপপাদ্য দিয়ে একটি সম্ভাব্য মূল যাচাই করো। x−α উৎপাদক হলে ভাগ করে দ্বিঘাত অংশ বের করো, তারপর অবশিষ্ট মূল নির্ণয় করো।",
+            "pdf_page": 89,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "তিনটি মূল ভিন্ন বাস্তব সংখ্যাই হবে এমন নয়।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Trinomial equation",
+      "overview_en": "ত্রিঘাত সমীকরণে সর্বোচ্চ ঘাত তিন; একটি মূল জানা থাকলে ঘাত নামানো যায়।",
+      "memory_cue_en": "তিনটি মূল ভিন্ন বাস্তব সংখ্যাই হবে এমন নয়।",
+      "description_blocks_en": [
+        {
+          "text": "Verify a possible root with the quotient theorem. If x−α is the product, divide to get the quadratic part, then find the remaining root.",
+          "pdf_page": 89,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_8_recall01",
+          "question": "If f(2)=0 then what generator will there be?",
+          "answer": "x−২।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_8_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "3.9",
+      "title": "বিবিধ সমস্যা ও সমাধান",
+      "printed_page": 80,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 91,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.11882,
+        0.10527,
+        0.22236,
+        0.12558
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_9",
+      "pdf_page_end": 99,
+      "overview": "বহুপদীর মিশ্র সমস্যায় উৎপাদক, ভাগশেষ ও মূল-সহগ সম্পর্ক একসঙ্গে লাগে।",
+      "description_blocks": [
+        {
+          "text": "চাওয়া রাশিটি মূলের সমমিত রূপে লেখা যায় কি না দেখো। কোনো রাশি দিয়ে ভাগে শূন্য হওয়ার বিশেষ ক্ষেত্র বাদ দিও না।",
+          "pdf_page": 91,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আগে গঠন চিনো, তারপর মূল বের করার প্রয়োজন বিচার করো।",
+          "pdf_page": 91,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বহুপদী ও বহুপদী সমীকরণ সম্পর্কিত বিভিন্ন সমস্যার সমাধান করতে পারবেন।",
+          "pdf_page": 91
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_9_recall01",
+          "question": "f(a)=০ হলে f(x)-এর কোন উৎপাদক?",
+          "answer": "x−a।",
+          "source_pdf_page": 91,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0091.webp",
+      "source_pdf_pages": [
+        91,
+        92,
+        98
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0091_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0091_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0092_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0093_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0094_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0095_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0096_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0097_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0098_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0099_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0099_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সর্বোচ্চ ঘাত বিশিষ্ট পদের সহগের সাথে গুণ করে পরবর্তী পদের সহগের নিচে বসিয়ে যোগ করতে হয়।",
+            "pdf_page": 91,
+            "bbox_normalized": [
+              0.11765,
+              0.88327,
+              0.88799,
+              0.89964
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চালিয়ে ধ্রুবক পদের নিচ পর্যন্ত যেতে হয় এবং এর শেষ যোগফলই হবে ভাগশেষ।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.11765,
+              0.12509,
+              0.70176,
+              0.16064
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii) xবাস্তব হলে দেখান3x2 + 6x + 7 রাশিটির মান সর্বদাই ধনাত্মক হবে এবং এর সর্বনিম্ন মান কত হবে?",
+            "pdf_page": 98,
+            "bbox_normalized": [
+              0.11765,
+              0.46539,
+              0.88808,
+              0.81058
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সর্বোচ্চ ঘাত বিশিষ্ট পদের সহগের সাথে গুণ করে পরবর্তী পদের সহগের নিচে বসিয়ে যোগ করতে হয়।",
+            "pdf_page": 91,
+            "bbox_normalized": [
+              0.11765,
+              0.88327,
+              0.88799,
+              0.89964
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চালিয়ে ধ্রুবক পদের নিচ পর্যন্ত যেতে হয় এবং এর শেষ যোগফলই হবে ভাগশেষ।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.11765,
+              0.12509,
+              0.70176,
+              0.16064
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii) xবাস্তব হলে দেখান3x2 + 6x + 7 রাশিটির মান সর্বদাই ধনাত্মক হবে এবং এর সর্বনিম্ন মান কত হবে?",
+            "pdf_page": 98,
+            "bbox_normalized": [
+              0.11765,
+              0.46539,
+              0.88808,
+              0.81058
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আগে গঠন চিনো, তারপর মূল বের করার প্রয়োজন বিচার করো।"
+      ],
+      "memory_cue": "আগে গঠন চিনো, তারপর মূল বের করার প্রয়োজন বিচার করো।",
+      "formula_ids": [
+        "vieta"
+      ],
+      "external_reference_ids": [],
+      "title_en": "বিবিধ সমস্যা ও সমাধান",
+      "overview_en": "Mixed problems of polynomials take the factor, numerator, and root-coefficient relationship together.",
+      "memory_cue_en": "আগে গঠন চিনো, তারপর মূল বের করার প্রয়োজন বিচার করো।",
+      "description_blocks_en": [
+        {
+          "text": "চাওয়া রাশিটি মূলের সমমিত রূপে লেখা যায় কি না দেখো। কোনো রাশি দিয়ে ভাগে শূন্য হওয়ার বিশেষ ক্ষেত্র বাদ দিও না।",
+          "pdf_page": 91,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_9_recall01",
+          "question": "What is the generator of f(x) if f(a)=0?",
+          "answer": "x−a।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_9_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "3.10",
+      "title": "ব্যবহারিক",
+      "printed_page": 88,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 99,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.11725,
+        0.10648,
+        0.23878,
+        0.12679
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_10",
+      "pdf_page_end": 105,
+      "overview": "গ্রাফে বহুপদীর বাস্তব মূল x-অক্ষের ছেদ বা স্পর্শের x-স্থানাঙ্ক।",
+      "description_blocks": [
+        {
+          "text": "সাইন পরিবর্তনে মূলের একটি ব্যবধান পাওয়া যেতে পারে। জোড় বহুত্বের মূলে গ্রাফ অক্ষ ছুঁয়ে ফিরে আসায় সাইন নাও বদলাতে পারে।",
+          "pdf_page": 99,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সাইন না বদলালেও মূল থাকতে পারে।",
+          "pdf_page": 99,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• লেখচিত্রের সাহায্যে সমীকরণের মূলের আসন্নমান নির্ণয় করতে পারবেন।",
+          "pdf_page": 99
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_10_recall01",
+          "question": "y=(x−২)² গ্রাফ x-অক্ষে কোথায় স্পর্শ করে?",
+          "answer": "x=২-তে।",
+          "source_pdf_page": 99,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0099.webp",
+      "source_pdf_pages": [
+        99,
+        100,
+        102
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0099_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0099_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0100_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0100_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0101_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0101_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0101_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0102_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0102_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0103_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0104_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0104_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0105_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সুতরাং স্পর্শ বিন্দু বা ছেদবিন্দুর ভুজই সমীকরণটির মূল নির্দেশ করে।",
+            "pdf_page": 99,
+            "bbox_normalized": [
+              0.1102,
+              0.566,
+              0.58332,
+              0.71028
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাহলে উপরিউক্ত পদ্ধতিতে নির্ধারণ করা হয় যে মূলটি x0 ও x1 এর মধ্যে বা aএবং x1 এর মধ্যে অবস্থান করে।",
+            "pdf_page": 99,
+            "bbox_normalized": [
+              0.11765,
+              0.85812,
+              0.88802,
+              0.8957
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাহলে সমীকরণটির একটি বাস্তব মূল 2.7 এবং 2.75 এর মধ্যে আছে।",
+            "pdf_page": 100,
+            "bbox_normalized": [
+              0.11765,
+              0.32994,
+              0.88802,
+              0.36573
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখন A এবং T বিন্দুদ্বয় একে অপরের অতি নিকটে অবস্থান করবে।",
+            "pdf_page": 102,
+            "bbox_normalized": [
+              0.11765,
+              0.31448,
+              0.59823,
+              0.42418
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সুতরাং স্পর্শ বিন্দু বা ছেদবিন্দুর ভুজই সমীকরণটির মূল নির্দেশ করে।",
+            "pdf_page": 99,
+            "bbox_normalized": [
+              0.1102,
+              0.566,
+              0.58332,
+              0.71028
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাহলে উপরিউক্ত পদ্ধতিতে নির্ধারণ করা হয় যে মূলটি x0 ও x1 এর মধ্যে বা aএবং x1 এর মধ্যে অবস্থান করে।",
+            "pdf_page": 99,
+            "bbox_normalized": [
+              0.11765,
+              0.85812,
+              0.88802,
+              0.8957
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাহলে সমীকরণটির একটি বাস্তব মূল 2.7 এবং 2.75 এর মধ্যে আছে।",
+            "pdf_page": 100,
+            "bbox_normalized": [
+              0.11765,
+              0.32994,
+              0.88802,
+              0.36573
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখন A এবং T বিন্দুদ্বয় একে অপরের অতি নিকটে অবস্থান করবে।",
+            "pdf_page": 102,
+            "bbox_normalized": [
+              0.11765,
+              0.31448,
+              0.59823,
+              0.42418
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সাইন না বদলালেও মূল থাকতে পারে।"
+      ],
+      "memory_cue": "সাইন না বদলালেও মূল থাকতে পারে।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "practical",
+      "overview_en": "গ্রাফে বহুপদীর বাস্তব মূল x-অক্ষের ছেদ বা স্পর্শের x-স্থানাঙ্ক।",
+      "memory_cue_en": "The root may remain even if the sign does not change.",
+      "description_blocks_en": [
+        {
+          "text": "An interval of the root can be obtained by changing the sign. The sign may not change as the graph returns to touch the axis at the root of even plurality.",
+          "pdf_page": 99,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_10_recall01",
+          "question": "Where does the graph of y=(x−2)² touch the x-axis?",
+          "answer": "x=২-তে।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_3_10_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    }
+  ]
+}

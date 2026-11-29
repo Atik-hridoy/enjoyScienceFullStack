@@ -1,0 +1,1714 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_2_bn_ch04",
+  "number": "4",
+  "title": "তাড়িতচৌম্বক আবেশ ও দিক পরিবাতী প্রবাহ",
+  "pdf_page_start": 146,
+  "pdf_page_end": 168,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Electromagnetic induction and directional flux",
+  "book_id": "hsc_bou_physics_paper_2_bn",
+  "lessons": [
+    {
+      "number": "4.1",
+      "title": "তাড়িতচৌম্বক আবেশ: আবিষ্ট তড়িচ্চালক শক্তি",
+      "printed_page": 136,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 146,
+      "heading_line": 8,
+      "heading_bbox": [
+        0.11765,
+        0.31952,
+        0.57843,
+        0.33982
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_4_1",
+      "pdf_page_end": 148,
+      "overview": "পরিবর্তনশীল চৌম্বক ফ্লাক্স আবিষ্ট emf তৈরি করে।",
+      "description_blocks": [
+        {
+          "text": "চুম্বক বা কুণ্ডলীর গতি, ক্ষেত্র বা ক্ষেত্রফলের পরিবর্তন—সবই ফ্লাক্স বদলাতে পারে। শুধু স্থির বড় B থাকা যথেষ্ট নয়।",
+          "pdf_page": 146,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ফ্লাক্সের পরিবর্তনের হার।",
+          "pdf_page": 146,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• তাড়িতচৌম্বক আবেশ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 146
+        },
+        {
+          "text": "• আবিষ্ট তড়িচ্চালক শক্তি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 146
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_1_recall01",
+          "question": "কুণ্ডলী খোলা থাকলে emf হতে পারে?",
+          "answer": "হ্যাঁ; প্রবাহ না চললেও emf হতে পারে।",
+          "source_pdf_page": 146,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0146.webp",
+      "source_pdf_pages": [
+        146,
+        147,
+        148
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_4_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            146,
+            147
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0148_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0148_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কিন্তু কুণ্ডলীর দিকে একটি চুম্বক আনতে থাকলে [চিত্র: ৪-১] অথবা কুণ্ডলী হতে চুম্বকটি দূরে সরিয়ে নিতে থাকলে, কুণ্ডলীর সাথে সংযুক্ত গ্যালভানোমিটারে বিক্ষেপ সৃষ্টি হয়, অর্থাৎ কুণ্ডলীতে তড়িৎ প্রবাহের উদ্ভব হয়।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.11765,
+              0.57297,
+              0.88806,
+              0.74418
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাড়িতচৌম্বক আবেশের ফলে সৃষ্ট ক্ষণস্থায়ী তড়িচ্চালক শক্তিকে আবিষ্ট তড়িচ্চালক শক্তি বলে।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.46479,
+              0.88806,
+              0.52479
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার চুম্বকটিকে ক্রমশ কুণ্ডলী হতে দুরে সরালে কুণ্ডলীটিকে ক্রমশ কম সংখ্যক চৌম্বক বলরেখা ছেদ করে এবং দুটি সময়ই কুণ্ডলীতে আবিষ্ট তড়িচ্চালক শক্তির উদ্ভব হয়।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.21933,
+              0.88805,
+              0.34236
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাড়িতচৌম্বক আবেশের ব্যাখ্যা উপরে বর্ণিত সব পরীক্ষাতেই বামদিকের গ্যালভানোমিটার যুক্ত বদ্ধ কুণ্ডলীর মধ্য দিয়ে অতিক্রান্ত চৌম্বক বলরেখার সংখ্যার তথা চৌম্বক ফ্লাক্সের পরিবর্তন সংঘটিত হয়।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.21933,
+              0.88805,
+              0.34236
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবিষ্ট তড়িচ্চালক শক্তি: তাড়িতচৌম্বক আবেশের ফলে সৃষ্ট ক্ষণস্থায়ী তড়িচ্চালক শক্তিকে আবিষ্ট তড়িচ্চালক শক্তি বলা হয়।",
+            "pdf_page": 148,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.22539
+            ],
+            "score": 17,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "তাড়িতচৗম্বক আবেশ: একটি গতিশীল চুম্বক অথবা তড়িৎবাহী কুণ্ডলীর প্রভাবে অন্য একটি বদ্ধ বর্তনীতে ক্ষণস্থায়ী তড়িচ্চালক শক্তি ও তড়িৎপ্রবাহ উৎপন্ন হওয়ার পদ্ধতিকে তাড়িতচৌম্বক আবেশ বলে।",
+            "pdf_page": 148,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.22539
+            ],
+            "score": 16,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কিন্তু কুণ্ডলীর দিকে একটি চুম্বক আনতে থাকলে [চিত্র: ৪-১] অথবা কুণ্ডলী হতে চুম্বকটি দূরে সরিয়ে নিতে থাকলে, কুণ্ডলীর সাথে সংযুক্ত গ্যালভানোমিটারে বিক্ষেপ সৃষ্টি হয়, অর্থাৎ কুণ্ডলীতে তড়িৎ প্রবাহের উদ্ভব হয়।",
+            "pdf_page": 146,
+            "bbox_normalized": [
+              0.11765,
+              0.57297,
+              0.88806,
+              0.74418
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাড়িতচৌম্বক আবেশের ফলে সৃষ্ট ক্ষণস্থায়ী তড়িচ্চালক শক্তিকে আবিষ্ট তড়িচ্চালক শক্তি বলে।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.46479,
+              0.88806,
+              0.52479
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার চুম্বকটিকে ক্রমশ কুণ্ডলী হতে দুরে সরালে কুণ্ডলীটিকে ক্রমশ কম সংখ্যক চৌম্বক বলরেখা ছেদ করে এবং দুটি সময়ই কুণ্ডলীতে আবিষ্ট তড়িচ্চালক শক্তির উদ্ভব হয়।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.21933,
+              0.88805,
+              0.34236
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাড়িতচৌম্বক আবেশের ব্যাখ্যা উপরে বর্ণিত সব পরীক্ষাতেই বামদিকের গ্যালভানোমিটার যুক্ত বদ্ধ কুণ্ডলীর মধ্য দিয়ে অতিক্রান্ত চৌম্বক বলরেখার সংখ্যার তথা চৌম্বক ফ্লাক্সের পরিবর্তন সংঘটিত হয়।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.21933,
+              0.88805,
+              0.34236
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তাড়িতচৌম্বক আবেশের ফলে সৃষ্ট ক্ষণস্থায়ী তড়িচ্চালক শক্তিকে আবিষ্ট তড়িচ্চালক শক্তি বলে।",
+            "pdf_page": 147,
+            "bbox_normalized": [
+              0.11765,
+              0.46479,
+              0.88806,
+              0.52479
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাড়িতচৗম্বক আবেশ: একটি গতিশীল চুম্বক অথবা তড়িৎবাহী কুণ্ডলীর প্রভাবে অন্য একটি বদ্ধ বর্তনীতে ক্ষণস্থায়ী তড়িচ্চালক শক্তি ও তড়িৎপ্রবাহ উৎপন্ন হওয়ার পদ্ধতিকে তাড়িতচৌম্বক আবেশ বলে।",
+            "pdf_page": 148,
+            "bbox_normalized": [
+              0.1251,
+              0.15115,
+              0.87785,
+              0.22539
+            ],
+            "score": 16,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ফ্লাক্সের পরিবর্তনের হার।"
+      ],
+      "memory_cue": "ফ্লাক্সের পরিবর্তনের হার।",
+      "formula_ids": [
+        "faraday"
+      ],
+      "external_reference_ids": [],
+      "title_en": "তাড়িতচৌম্বক আবেশ: আবিষ্ট তড়িচ্চালক শক্তি",
+      "overview_en": "The changing magnetic flux creates induced emf.",
+      "memory_cue_en": "ফ্লাক্সের পরিবর্তনের হার।",
+      "description_blocks_en": [
+        {
+          "text": "Changing the speed, field, or area of ​​the magnet or coil—all can change the flux. Just having a fixed big B is not enough.",
+          "pdf_page": 146,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_1_recall01",
+          "question": "কুণ্ডলী খোলা থাকলে emf হতে পারে?",
+          "answer": "হ্যাঁ; প্রবাহ না চললেও emf হতে পারে।"
+        }
+      ]
+    },
+    {
+      "number": "4.2",
+      "title": "চৌম্বক ফ্লাক্স",
+      "printed_page": 138,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 148,
+      "heading_line": 20,
+      "heading_bbox": [
+        0.11765,
+        0.48909,
+        0.45764,
+        0.51182
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_4_2",
+      "pdf_page_end": 151,
+      "overview": "চৌম্বক ফ্লাক্স একটি তল দিয়ে ক্ষেত্রের নির্দেশিত অবদান।",
+      "description_blocks": [
+        {
+          "text": "সুষম ক্ষেত্রে Φ=BA cosθ, θ তলের অভিলম্ব থেকে। তলের ক্ষেত্রভেক্টরের দিক বেছে চিহ্ন ঠিক করো।",
+          "pdf_page": 148,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "তল নয়, normal থেকে θ।",
+          "pdf_page": 148,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• চৌম্বক ফ্লাক্স ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 148
+        },
+        {
+          "text": "• চৌম্বক ক্ষেত্র রেখার সাথে চৌম্বক ফ্লাক্সের সম্পর্ক ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 148
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_2_recall01",
+          "question": "B তলের সমান্তরাল হলে Φ কত?",
+          "answer": "শূন্য।",
+          "source_pdf_page": 148,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0148.webp",
+      "source_pdf_pages": [
+        148,
+        149
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_4_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            149,
+            150
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0148_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0148_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0149_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0149_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0150_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0150_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0151_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তলের ক্ষেত্রফল ভেক্টর ও চৌম্বক ক্ষেত্র ভেক্টর এর স্কেলার গুণফল দ্বারা চৌম্বক ফ্লাক্স পরিমাপ করা হয়।",
+            "pdf_page": 148,
+            "bbox_normalized": [
+              0.11765,
+              0.69728,
+              0.88844,
+              0.85272
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চৌম্বক ক্ষেত্রের কোনো তলের ক্ষেত্রফলের সাথে ঐ তলের লম্ব বরাবর চৌম্বক ক্ষেত্রের উপাংশ গুণ করলে চৌম্বক ফ্লাক্স পাওয়া যায়।",
+            "pdf_page": 148,
+            "bbox_normalized": [
+              0.11765,
+              0.69728,
+              0.88844,
+              0.85272
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব, ক্ষেত্ররেখার সাহায্যে চৌম্বক ফ্লাক্সের সংজ্ঞা নিম্নরূপে দেয়া যায়: আবেশরেখা বা ক্ষেত্ররেখার সঙ্গে সংশ্লিষ্ট যে চৌম্বক রাশির ঘনত্ব দ্বারা চৌম্বক ক্ষেত্র পরিমাপ করা হয় তাকে চৌম্বক ফ্লাক্স বলে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.39848,
+              0.88805,
+              0.51024
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চৌম্বক ফ্লাক্স ঘনত্ব: কোনো সুষম চৌম্বক ক্ষেত্রের সাথে লম্বভাবে অবস্থিত কোন তলের একক ক্ষেত্রফলের মধ্য দিয়ে অতিক্রান্ত ফ্লাক্সকে চৌম্বক ফ্লাক্স ঘনত্ব বলে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.51842,
+              0.88805,
+              0.55418
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি A প্রস্থচ্ছেদ বিশিষ্ট একটি কুণ্ডুলী চৌম্বক ক্ষেত্র B এর মধ্যে স্থাপন করা হয়।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.56418,
+              0.88806,
+              0.59997
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো স্থান দিয়ে ক্ষেত্ররেখা গমন করলে আমরা বলি, উক্ত স্থান দিয়ে ফ্লাক্স গমন করেছে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.14024,
+              0.88803,
+              0.33752
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তলের ক্ষেত্রফল ভেক্টর ও চৌম্বক ক্ষেত্র ভেক্টর এর স্কেলার গুণফল দ্বারা চৌম্বক ফ্লাক্স পরিমাপ করা হয়।",
+            "pdf_page": 148,
+            "bbox_normalized": [
+              0.11765,
+              0.69728,
+              0.88844,
+              0.85272
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চৌম্বক ক্ষেত্রের কোনো তলের ক্ষেত্রফলের সাথে ঐ তলের লম্ব বরাবর চৌম্বক ক্ষেত্রের উপাংশ গুণ করলে চৌম্বক ফ্লাক্স পাওয়া যায়।",
+            "pdf_page": 148,
+            "bbox_normalized": [
+              0.11765,
+              0.69728,
+              0.88844,
+              0.85272
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতএব, ক্ষেত্ররেখার সাহায্যে চৌম্বক ফ্লাক্সের সংজ্ঞা নিম্নরূপে দেয়া যায়: আবেশরেখা বা ক্ষেত্ররেখার সঙ্গে সংশ্লিষ্ট যে চৌম্বক রাশির ঘনত্ব দ্বারা চৌম্বক ক্ষেত্র পরিমাপ করা হয় তাকে চৌম্বক ফ্লাক্স বলে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.39848,
+              0.88805,
+              0.51024
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চৌম্বক ফ্লাক্স ঘনত্ব: কোনো সুষম চৌম্বক ক্ষেত্রের সাথে লম্বভাবে অবস্থিত কোন তলের একক ক্ষেত্রফলের মধ্য দিয়ে অতিক্রান্ত ফ্লাক্সকে চৌম্বক ফ্লাক্স ঘনত্ব বলে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.51842,
+              0.88805,
+              0.55418
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অতএব, ক্ষেত্ররেখার সাহায্যে চৌম্বক ফ্লাক্সের সংজ্ঞা নিম্নরূপে দেয়া যায়: আবেশরেখা বা ক্ষেত্ররেখার সঙ্গে সংশ্লিষ্ট যে চৌম্বক রাশির ঘনত্ব দ্বারা চৌম্বক ক্ষেত্র পরিমাপ করা হয় তাকে চৌম্বক ফ্লাক্স বলে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.39848,
+              0.88805,
+              0.51024
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চৌম্বক ফ্লাক্স ঘনত্ব: কোনো সুষম চৌম্বক ক্ষেত্রের সাথে লম্বভাবে অবস্থিত কোন তলের একক ক্ষেত্রফলের মধ্য দিয়ে অতিক্রান্ত ফ্লাক্সকে চৌম্বক ফ্লাক্স ঘনত্ব বলে।",
+            "pdf_page": 149,
+            "bbox_normalized": [
+              0.11765,
+              0.51842,
+              0.88805,
+              0.55418
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "তল নয়, normal থেকে θ।"
+      ],
+      "memory_cue": "তল নয়, normal থেকে θ।",
+      "formula_ids": [
+        "flux"
+      ],
+      "external_reference_ids": [],
+      "title_en": "magnetic flux",
+      "overview_en": "চৌম্বক ফ্লাক্স একটি তল দিয়ে ক্ষেত্রের নির্দেশিত অবদান।",
+      "memory_cue_en": "Not the floor, but normal to θ.",
+      "description_blocks_en": [
+        {
+          "text": "সুষম ক্ষেত্রে Φ=BA cosθ, θ তলের অভিলম্ব থেকে। তলের ক্ষেত্রভেক্টরের দিক বেছে চিহ্ন ঠিক করো।",
+          "pdf_page": 148,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_2_recall01",
+          "question": "What is Φ if B is parallel to the plane?",
+          "answer": "zero"
+        }
+      ]
+    },
+    {
+      "number": "4.3",
+      "title": "তাড়িতচৌম্বক আবেশ সংক্রান্ত সূত্রাবলি",
+      "printed_page": 141,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 151,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.11765,
+        0.09709,
+        0.53411,
+        0.11739
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_4_3",
+      "pdf_page_end": 154,
+      "overview": "ফ্যারাডের সূত্র আবিষ্ট emf-এর মান এবং লেন্‌জের নিয়ম দিক নির্ধারণ করে।",
+      "description_blocks": [
+        {
+          "text": "আবিষ্ট প্রভাব কারণী ফ্লাক্স-পরিবর্তনের বিরোধিতা করে। ঋণচিহ্ন শক্তি সংরক্ষণের সঙ্গে সামঞ্জস্যপূর্ণ।",
+          "pdf_page": 151,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পরিবর্তনকে বাধা, ক্ষেত্রকে সব সময় নয়।",
+          "pdf_page": 151,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ফ্যারাডের তাড়িতচৌম্বক আবেশের সূত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 151
+        },
+        {
+          "text": "• লেন্সের সূত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 151
+        },
+        {
+          "text": "• লেঞ্জের সূত্রের সাথে শক্তির সংরক্ষণশীলতার সম্পর্ক ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 151
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_3_recall01",
+          "question": "প্রবেশকারী চুম্বকের গতি বাড়ালে সাধারণত emf কী হয়?",
+          "answer": "ফ্লাক্স দ্রুত বদলালে বাড়ে।",
+          "source_pdf_page": 151,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0151.webp",
+      "source_pdf_pages": [
+        151,
+        152,
+        153
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_4_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            152,
+            153,
+            154
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0151_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0152_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0152_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0152_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0153_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0154_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ব্যাখ্যা: ধরা যাক, কোনো বন্ধ কুণ্ডলীর মধ্য দিয়ে চৌম্বক ফ্লাক্স গমন করছে এবং অতিক্রান্ত ফ্লাক্সের মান ক্রামগত পরিবর্তিত হচ্ছে।",
+            "pdf_page": 151,
+            "bbox_normalized": [
+              0.11765,
+              0.45418,
+              0.88804,
+              0.48994
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কুণ্ডলীটির দিকে চুম্বকটি ঠেলে দিলে, কুণ্ডলীতে আবিষ্ট তড়িৎ প্রবাহের সৃষ্টি হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.11765,
+              0.43933,
+              0.88804,
+              0.49418
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফ্যারাডের সূত্র: প্রথম সূত্র: যখনই কোনো বদ্ধ কুণ্ডলীতে চৌম্বক ক্ষেত্ররেখা বা চৌম্বক ফ্লাক্সের পরিবর্তন ঘটে, তখনই কুণ্ডলীতে একটি ক্ষণস্থায়ী তড়িচ্চালক শক্তি আবিষ্ট হয়।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.1251,
+              0.71691,
+              0.87784,
+              0.85055
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "লেঞ্জের সূত্র: যেকোনো তাড়িতচৌম্বক আবেশের বেলায় আবিষ্ট তড়িৎ প্রবাহের অভিমুখ এমন হবে যে, যে কারণে বা পরিবর্তনের ফলে প্রবাহের সৃষ্টি হয়, প্রবাহ সর্বদা সে কারণকে বা পরিবর্তনকে বাধা দেয়।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.1251,
+              0.71691,
+              0.87784,
+              0.85055
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যতক্ষণ চৌম্বক ফ্লাক্সের পরিবর্তন ঘটে আবিষ্ট তড়িচ্চালক শক্তি বা প্রবাহ ততক্ষণই স্থায়ী থাকে।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.1251,
+              0.71691,
+              0.87784,
+              0.85055
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দ্বিতীয় সূত্র : বদ্ধ কুণ্ডুলীতে আবিষ্ট তড়িচ্চালক শক্তি কুন্ডলীর মধ্য দিয়ে অতিক্রান্ত চৌম্বক ফ্লাক্সের পরিবর্তনের ঋণাত্মক হারের সমানুপাতিক।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.1251,
+              0.71691,
+              0.87784,
+              0.85055
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ব্যাখ্যা: ধরা যাক, কোনো বন্ধ কুণ্ডলীর মধ্য দিয়ে চৌম্বক ফ্লাক্স গমন করছে এবং অতিক্রান্ত ফ্লাক্সের মান ক্রামগত পরিবর্তিত হচ্ছে।",
+            "pdf_page": 151,
+            "bbox_normalized": [
+              0.11765,
+              0.45418,
+              0.88804,
+              0.48994
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কুণ্ডলীটির দিকে চুম্বকটি ঠেলে দিলে, কুণ্ডলীতে আবিষ্ট তড়িৎ প্রবাহের সৃষ্টি হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.11765,
+              0.43933,
+              0.88804,
+              0.49418
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফ্যারাডের সূত্র: প্রথম সূত্র: যখনই কোনো বদ্ধ কুণ্ডলীতে চৌম্বক ক্ষেত্ররেখা বা চৌম্বক ফ্লাক্সের পরিবর্তন ঘটে, তখনই কুণ্ডলীতে একটি ক্ষণস্থায়ী তড়িচ্চালক শক্তি আবিষ্ট হয়।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.1251,
+              0.71691,
+              0.87784,
+              0.85055
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "লেঞ্জের সূত্র: যেকোনো তাড়িতচৌম্বক আবেশের বেলায় আবিষ্ট তড়িৎ প্রবাহের অভিমুখ এমন হবে যে, যে কারণে বা পরিবর্তনের ফলে প্রবাহের সৃষ্টি হয়, প্রবাহ সর্বদা সে কারণকে বা পরিবর্তনকে বাধা দেয়।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.1251,
+              0.71691,
+              0.87784,
+              0.85055
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ব্যাখ্যা: ধরা যাক, কোনো বন্ধ কুণ্ডলীর মধ্য দিয়ে চৌম্বক ফ্লাক্স গমন করছে এবং অতিক্রান্ত ফ্লাক্সের মান ক্রামগত পরিবর্তিত হচ্ছে।",
+            "pdf_page": 151,
+            "bbox_normalized": [
+              0.11765,
+              0.45418,
+              0.88804,
+              0.48994
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "ফ্যারাডের সূত্র: প্রথম সূত্র: যখনই কোনো বদ্ধ কুণ্ডলীতে চৌম্বক ক্ষেত্ররেখা বা চৌম্বক ফ্লাক্সের পরিবর্তন ঘটে, তখনই কুণ্ডলীতে একটি ক্ষণস্থায়ী তড়িচ্চালক শক্তি আবিষ্ট হয়।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.1251,
+              0.71691,
+              0.87784,
+              0.85055
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "লেঞ্জের সূত্র: যেকোনো তাড়িতচৌম্বক আবেশের বেলায় আবিষ্ট তড়িৎ প্রবাহের অভিমুখ এমন হবে যে, যে কারণে বা পরিবর্তনের ফলে প্রবাহের সৃষ্টি হয়, প্রবাহ সর্বদা সে কারণকে বা পরিবর্তনকে বাধা দেয়।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.1251,
+              0.71691,
+              0.87784,
+              0.85055
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দ্বিতীয় সূত্র : বদ্ধ কুণ্ডুলীতে আবিষ্ট তড়িচ্চালক শক্তি কুন্ডলীর মধ্য দিয়ে অতিক্রান্ত চৌম্বক ফ্লাক্সের পরিবর্তনের ঋণাত্মক হারের সমানুপাতিক।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.1251,
+              0.71691,
+              0.87784,
+              0.85055
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "পরিবর্তনকে বাধা, ক্ষেত্রকে সব সময় নয়।"
+      ],
+      "memory_cue": "পরিবর্তনকে বাধা, ক্ষেত্রকে সব সময় নয়।",
+      "formula_ids": [
+        "faraday"
+      ],
+      "external_reference_ids": [],
+      "title_en": "তাড়িতচৌম্বক আবেশ সংক্রান্ত সূত্রাবলি",
+      "overview_en": "Farad's law determines the value of the induced emf and the direction of the lens's law.",
+      "memory_cue_en": "পরিবর্তনকে বাধা, ক্ষেত্রকে সব সময় নয়।",
+      "description_blocks_en": [
+        {
+          "text": "আবিষ্ট প্রভাব কারণী ফ্লাক্স-পরিবর্তনের বিরোধিতা করে। ঋণচিহ্ন শক্তি সংরক্ষণের সঙ্গে সামঞ্জস্যপূর্ণ।",
+          "pdf_page": 151,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_3_recall01",
+          "question": "প্রবেশকারী চুম্বকের গতি বাড়ালে সাধারণত emf কী হয়?",
+          "answer": "Increases if the flux changes rapidly."
+        }
+      ]
+    },
+    {
+      "number": "4.4",
+      "title": "স্বকীয় আবেশ ও পারস্পরিক আবেশ",
+      "printed_page": 144,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 154,
+      "heading_line": 17,
+      "heading_bbox": [
+        0.11765,
+        0.28012,
+        0.50549,
+        0.30042
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_4_4",
+      "pdf_page_end": 158,
+      "overview": "স্বকীয় আবেশ নিজ প্রবাহের পরিবর্তন এবং পারস্পরিক আবেশ অন্য বর্তনীর পরিবর্তনের ফল।",
+      "description_blocks": [
+        {
+          "text": "নিজ কুণ্ডলীতে emf=−L dI/dt। দুটি কুণ্ডলীর coupling, জ্যামিতি ও মাধ্যম mutual inductance-এ প্রভাব ফেলে।",
+          "pdf_page": 154,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "স্থির I নয়—dI/dt মুখ্য।",
+          "pdf_page": 154,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• স্বকীয় আবেশ ও পারস্পরিক আবেশ ব্যাখ্যা করতে পারবেন;",
+          "pdf_page": 154
+        },
+        {
+          "text": "• স্বকীয় আবেশ গুণাঙ্ক ও পারস্পরিক আবেশ গুণাঙ্ক ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 154
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_4_recall01",
+          "question": "L-এর একক কী?",
+          "answer": "হেনরি।",
+          "source_pdf_page": 154,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0154.webp",
+      "source_pdf_pages": [
+        154,
+        155,
+        157
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_4_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            154,
+            155,
+            156,
+            158
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0154_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0155_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0156_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0156_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0157_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0158_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তড়িৎ বর্তনীর যে ধর্মের ফলে ঐ বর্তনী প্রবাহমাত্রার পরিবর্তনের বিরুদ্ধে বাধা সৃষ্টি করে তাকে 'স্বকীয় আবেশ ধর্ম' (self inductance) বলে এবং উপরিউক্ত ঘটনাকে বলা হয় স্বকীয় আবেশ (self induction) কুণ্ডলীটিকে বলা হয় আবেশক (inductor)।",
+            "pdf_page": 154,
+            "bbox_normalized": [
+              0.11765,
+              0.7263,
+              0.88804,
+              0.80058
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পাশাপাশি স্থাপিত দুটি কুণ্ডলীর যেকোনো একটিতে তড়িৎ প্রবাহের পরিবর্তন ঘটলে অপরটিতে তড়িচ্চালক শক্তি আবিষ্ট হয়, এ ঘটনাকে পারস্পরিক আবেশ বলে।",
+            "pdf_page": 155,
+            "bbox_normalized": [
+              0.11765,
+              0.21388,
+              0.88803,
+              0.35115
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্বকীয় আবেশ: কোনো বর্তনীর নিজ প্রবাহের দ্বারা-সৃষ্ট চৌম্বক ক্ষেত্রের মাত্রা পরিবর্তনের ফলে বর্তনীতে একটি তড়িচ্চালক শক্তি আবিষ্ট হয়।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.1251,
+              0.70358,
+              0.87785,
+              0.83479
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্বকীয় আবেশ গুণাঙ্ক : কোনো কুণ্ডলীতে একক তড়িৎ প্রবাহিত হলে কুণ্ডলীতে সংযুক্ত মোট চৌম্বক ফ্লাক্সকে ঐ কুণ্ডুলীর স্বকীয় আবেশ গুণাঙ্ক বলে।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.1251,
+              0.70358,
+              0.87785,
+              0.83479
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এর একক হেনরী (henry). পারস্পরিক আবেশ: পাশাপাশি স্থাপিত দুটি কুণ্ডলীর যেকোনো একটিতে তড়িৎ প্রবাহের পরিবর্তন ঘটলে অপরটিতে তড়িচ্চালক শক্তি আবিষ্ট হয়।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.1251,
+              0.70358,
+              0.87785,
+              0.83479
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পারস্পরিক আবেশ গুণাঙ্ক : দুটি কুণ্ডলীর মধ্যে একটির মধ্য দিয়ে প্রবাহমাত্রার পরিবর্তনের হার একক হলে দ্বিতীয় কুণ্ডুলীতে যে তড়িচ্চালক শক্তির উদ্ভব হয়, তার সংখ্যাগত মান কুণ্ডুলী দুটির পারস্পরিক আবেশ গুণাঙ্কের সমান।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.1251,
+              0.70358,
+              0.87785,
+              0.83479
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তড়িৎ বর্তনীর যে ধর্মের ফলে ঐ বর্তনী প্রবাহমাত্রার পরিবর্তনের বিরুদ্ধে বাধা সৃষ্টি করে তাকে 'স্বকীয় আবেশ ধর্ম' (self inductance) বলে এবং উপরিউক্ত ঘটনাকে বলা হয় স্বকীয় আবেশ (self induction) কুণ্ডলীটিকে বলা হয় আবেশক (inductor)।",
+            "pdf_page": 154,
+            "bbox_normalized": [
+              0.11765,
+              0.7263,
+              0.88804,
+              0.80058
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পাশাপাশি স্থাপিত দুটি কুণ্ডলীর যেকোনো একটিতে তড়িৎ প্রবাহের পরিবর্তন ঘটলে অপরটিতে তড়িচ্চালক শক্তি আবিষ্ট হয়, এ ঘটনাকে পারস্পরিক আবেশ বলে।",
+            "pdf_page": 155,
+            "bbox_normalized": [
+              0.11765,
+              0.21388,
+              0.88803,
+              0.35115
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্বকীয় আবেশ: কোনো বর্তনীর নিজ প্রবাহের দ্বারা-সৃষ্ট চৌম্বক ক্ষেত্রের মাত্রা পরিবর্তনের ফলে বর্তনীতে একটি তড়িচ্চালক শক্তি আবিষ্ট হয়।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.1251,
+              0.70358,
+              0.87785,
+              0.83479
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্বকীয় আবেশ গুণাঙ্ক : কোনো কুণ্ডলীতে একক তড়িৎ প্রবাহিত হলে কুণ্ডলীতে সংযুক্ত মোট চৌম্বক ফ্লাক্সকে ঐ কুণ্ডুলীর স্বকীয় আবেশ গুণাঙ্ক বলে।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.1251,
+              0.70358,
+              0.87785,
+              0.83479
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তড়িৎ বর্তনীর যে ধর্মের ফলে ঐ বর্তনী প্রবাহমাত্রার পরিবর্তনের বিরুদ্ধে বাধা সৃষ্টি করে তাকে 'স্বকীয় আবেশ ধর্ম' (self inductance) বলে এবং উপরিউক্ত ঘটনাকে বলা হয় স্বকীয় আবেশ (self induction) কুণ্ডলীটিকে বলা হয় আবেশক (inductor)।",
+            "pdf_page": 154,
+            "bbox_normalized": [
+              0.11765,
+              0.7263,
+              0.88804,
+              0.80058
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পাশাপাশি স্থাপিত দুটি কুণ্ডলীর যেকোনো একটিতে তড়িৎ প্রবাহের পরিবর্তন ঘটলে অপরটিতে তড়িচ্চালক শক্তি আবিষ্ট হয়, এ ঘটনাকে পারস্পরিক আবেশ বলে।",
+            "pdf_page": 155,
+            "bbox_normalized": [
+              0.11765,
+              0.21388,
+              0.88803,
+              0.35115
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্বকীয় আবেশ গুণাঙ্ক : কোনো কুণ্ডলীতে একক তড়িৎ প্রবাহিত হলে কুণ্ডলীতে সংযুক্ত মোট চৌম্বক ফ্লাক্সকে ঐ কুণ্ডুলীর স্বকীয় আবেশ গুণাঙ্ক বলে।",
+            "pdf_page": 157,
+            "bbox_normalized": [
+              0.1251,
+              0.70358,
+              0.87785,
+              0.83479
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "স্থির I নয়—dI/dt মুখ্য।"
+      ],
+      "memory_cue": "স্থির I নয়—dI/dt মুখ্য।",
+      "formula_ids": [
+        "self_induction"
+      ],
+      "external_reference_ids": [],
+      "title_en": "স্বকীয় আবেশ ও পারস্পরিক আবেশ",
+      "overview_en": "Self inductance is the result of change in own current and mutual inductance is the result of change in other circuits.",
+      "memory_cue_en": "Not constant I—dI/dt is key.",
+      "description_blocks_en": [
+        {
+          "text": "In own coil emf=−L dI/dt. The coupling, geometry and medium of the two coils affect the mutual inductance.",
+          "pdf_page": 154,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_4_recall01",
+          "question": "What is the unit of L?",
+          "answer": "henry"
+        }
+      ]
+    },
+    {
+      "number": "4.5",
+      "title": "দিক পরিবর্তী তড়িৎ প্রবাহ ও তড়িচ্চালক শক্তি",
+      "printed_page": 148,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 158,
+      "heading_line": 101,
+      "heading_bbox": [
+        0.11765,
+        0.39891,
+        0.5996,
+        0.4194
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_4_5",
+      "pdf_page_end": 162,
+      "overview": "দিক পরিবর্তী প্রবাহ ও emf সময়ের সঙ্গে পর্যায়ক্রমে চিহ্ন বদলায়।",
+      "description_blocks": [
+        {
+          "text": "সাইনাকৃতিতে I=I₀sinωt। frequency, peak ও phase আলাদা তথ্য দেয়; voltage-current phase বর্তনীর উপাদানে নির্ভর করে।",
+          "pdf_page": 158,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শীর্ষমান ও কার্যকর মান এক নয়।",
+          "pdf_page": 158,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• দিক পরিবর্তী তড়িৎ প্রবাহ ও তড়িচ্চালক শক্তি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 158
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_5_recall01",
+          "question": "এক পূর্ণ চক্রে বিশুদ্ধ সাইন প্রবাহের গড় কত?",
+          "answer": "শূন্য।",
+          "source_pdf_page": 158,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0158.webp",
+      "source_pdf_pages": [
+        158,
+        159,
+        161
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_4_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            158,
+            159,
+            160,
+            162
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0158_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0159_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0160_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0160_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0162_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দিক পরিবর্তী তড়িচ্চালক শক্তি: যে তড়িচ্চালক শক্তির ক্রিয়ায় কোন বর্তনীতে তড়িৎপ্রবাহ একটি নির্দিষ্ট সময় পরপর দিক পরিবর্তন করে এবং নির্দিষ্ট সময় পরপর সর্বোচ্চ ও সর্বনিম্ন মান প্রাপ্ত হয়, সেই তড়িচ্চালক শক্তিকে দিক পরিবর্তী তড়িচ্চালক শক্তি বলে।",
+            "pdf_page": 158,
+            "bbox_normalized": [
+              0.11765,
+              0.81994,
+              0.88798,
+              0.87509
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দিক পরিবর্তী প্রবাহ: কোনো বর্তনীতে প্রবাহমাত্রা যদি একটি নির্দিষ্ট সময় পরপর বারবার বিপরীত মুখী হয় এবং প্রবাহমাত্রা একটি নির্দিষ্ট সময় অন্তর সর্বাধিক ও সর্বনিম্ন মান প্রাপ্ত হয়, তাহলে এ ধরনের তড়িৎ প্রবাহকে দিক পরিবর্তী প্রবাহ (alternating current) বলা হয়।",
+            "pdf_page": 158,
+            "bbox_normalized": [
+              0.11765,
+              0.69661,
+              0.54179,
+              0.80964
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ধরনের তড়িৎ প্রবাহকে সমপ্রবাহ বা একমুখী প্রবাহ (direct current) বলা হয়।",
+            "pdf_page": 158,
+            "bbox_normalized": [
+              0.11765,
+              0.55115,
+              0.55941,
+              0.686
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দিক পরিবর্তী তড়িৎ প্রবাহ পেতে হলে এমন একটি উৎস প্রয়োজন যা দিক পরিবর্তী তড়িচ্চালক শক্তি উৎপন্ন করে।",
+            "pdf_page": 159,
+            "bbox_normalized": [
+              0.11765,
+              0.55539,
+              0.63157,
+              0.67358
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দিক পরিবর্তী তড়িৎ প্রবাহ ও তড়িচ্চালক শক্তি: কোনো বর্তনীতে প্রবাহমাত্রা যদি একটি নির্দিষ্ট সময় পরপর বারবার বিপরীতমুখী এবং প্রবাহমাত্রা একটি নির্দিষ্ট সময় অন্তর সর্বাধিক ও সর্বনিম্ন মান প্রাপ্ত হয় তাহলে এ ধরনের তড়িৎ প্রবাহকে দিক পরিবর্তী তড়িৎ প্রবাহ বলে।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.1251,
+              0.13176,
+              0.87786,
+              0.22539
+            ],
+            "score": 17,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে তড়িচ্চালক শক্তির ক্রিয়ায় কোনো বর্তনীতে পরিবর্তী প্রবাহ চলে সেই তড়িচ্চালক বলকে পরিবর্তী তড়িচ্চালক বল বলে।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.1251,
+              0.13176,
+              0.87786,
+              0.22539
+            ],
+            "score": 16,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দিক পরিবর্তী তড়িচ্চালক শক্তি: যে তড়িচ্চালক শক্তির ক্রিয়ায় কোন বর্তনীতে তড়িৎপ্রবাহ একটি নির্দিষ্ট সময় পরপর দিক পরিবর্তন করে এবং নির্দিষ্ট সময় পরপর সর্বোচ্চ ও সর্বনিম্ন মান প্রাপ্ত হয়, সেই তড়িচ্চালক শক্তিকে দিক পরিবর্তী তড়িচ্চালক শক্তি বলে।",
+            "pdf_page": 158,
+            "bbox_normalized": [
+              0.11765,
+              0.81994,
+              0.88798,
+              0.87509
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দিক পরিবর্তী প্রবাহ: কোনো বর্তনীতে প্রবাহমাত্রা যদি একটি নির্দিষ্ট সময় পরপর বারবার বিপরীত মুখী হয় এবং প্রবাহমাত্রা একটি নির্দিষ্ট সময় অন্তর সর্বাধিক ও সর্বনিম্ন মান প্রাপ্ত হয়, তাহলে এ ধরনের তড়িৎ প্রবাহকে দিক পরিবর্তী প্রবাহ (alternating current) বলা হয়।",
+            "pdf_page": 158,
+            "bbox_normalized": [
+              0.11765,
+              0.69661,
+              0.54179,
+              0.80964
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ধরনের তড়িৎ প্রবাহকে সমপ্রবাহ বা একমুখী প্রবাহ (direct current) বলা হয়।",
+            "pdf_page": 158,
+            "bbox_normalized": [
+              0.11765,
+              0.55115,
+              0.55941,
+              0.686
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দিক পরিবর্তী তড়িৎ প্রবাহ পেতে হলে এমন একটি উৎস প্রয়োজন যা দিক পরিবর্তী তড়িচ্চালক শক্তি উৎপন্ন করে।",
+            "pdf_page": 159,
+            "bbox_normalized": [
+              0.11765,
+              0.55539,
+              0.63157,
+              0.67358
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দিক পরিবর্তী তড়িচ্চালক শক্তি: যে তড়িচ্চালক শক্তির ক্রিয়ায় কোন বর্তনীতে তড়িৎপ্রবাহ একটি নির্দিষ্ট সময় পরপর দিক পরিবর্তন করে এবং নির্দিষ্ট সময় পরপর সর্বোচ্চ ও সর্বনিম্ন মান প্রাপ্ত হয়, সেই তড়িচ্চালক শক্তিকে দিক পরিবর্তী তড়িচ্চালক শক্তি বলে।",
+            "pdf_page": 158,
+            "bbox_normalized": [
+              0.11765,
+              0.81994,
+              0.88798,
+              0.87509
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দিক পরিবর্তী তড়িৎ প্রবাহ ও তড়িচ্চালক শক্তি: কোনো বর্তনীতে প্রবাহমাত্রা যদি একটি নির্দিষ্ট সময় পরপর বারবার বিপরীতমুখী এবং প্রবাহমাত্রা একটি নির্দিষ্ট সময় অন্তর সর্বাধিক ও সর্বনিম্ন মান প্রাপ্ত হয় তাহলে এ ধরনের তড়িৎ প্রবাহকে দিক পরিবর্তী তড়িৎ প্রবাহ বলে।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.1251,
+              0.13176,
+              0.87786,
+              0.22539
+            ],
+            "score": 17,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে তড়িচ্চালক শক্তির ক্রিয়ায় কোনো বর্তনীতে পরিবর্তী প্রবাহ চলে সেই তড়িচ্চালক বলকে পরিবর্তী তড়িচ্চালক বল বলে।",
+            "pdf_page": 161,
+            "bbox_normalized": [
+              0.1251,
+              0.13176,
+              0.87786,
+              0.22539
+            ],
+            "score": 16,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শীর্ষমান ও কার্যকর মান এক নয়।"
+      ],
+      "memory_cue": "শীর্ষমান ও কার্যকর মান এক নয়।",
+      "formula_ids": [
+        "period"
+      ],
+      "external_reference_ids": [],
+      "title_en": "দিক পরিবর্তী তড়িৎ প্রবাহ ও তড়িচ্চালক শক্তি",
+      "overview_en": "Directional alternating current and emf change sign with time.",
+      "memory_cue_en": "শীর্ষমান ও কার্যকর মান এক নয়।",
+      "description_blocks_en": [
+        {
+          "text": "I=I₀sinωt in sinusoidal form. frequency, peak and phase give separate information; The voltage-current phase depends on the circuit components.",
+          "pdf_page": 158,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_5_recall01",
+          "question": "What is the average pure sine flux in one full cycle?",
+          "answer": "zero"
+        }
+      ]
+    },
+    {
+      "number": "4.6",
+      "title": "দিক পরিবর্তী তড়িচ্চালক বল ও তড়িৎ প্রবাহের গড়মান ও বর্গমূলীয় গড়মান",
+      "printed_page": 152,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 162,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.11765,
+        0.09709,
+        0.82196,
+        0.11739
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_4_6",
+      "pdf_page_end": 168,
+      "overview": "RMS মান একই রোধে সমপরিমাণ গড় তাপদায়ী DC মান।",
+      "description_blocks": [
+        {
+          "text": "বিশুদ্ধ sine wave-এ Irms=I₀/√২। পূর্ণচক্রের গড় শূন্য হলেও RMS অশূন্য।",
+          "pdf_page": 162,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "গড়ের বর্গ নয়—বর্গের গড়ের মূল।",
+          "pdf_page": 162,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• দিক পরিবর্তী তড়িচ্চালক শক্তি ও তড়িৎ প্রবাহের গড়মান ও বর্গমূলীয় গড়মান হিসাব করতে পারবেন।",
+          "pdf_page": 162
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_6_recall01",
+          "question": "I₀=√২ A হলে RMS কত?",
+          "answer": "১ A।",
+          "source_pdf_page": 162,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0162.webp",
+      "source_pdf_pages": [
+        162,
+        163,
+        165
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_4_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            162
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0162_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0163_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0163_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0164_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0165_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0165_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0165_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0166_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0166_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0166_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0167_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0167_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0168_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "(গ) পর্যায়কাল (Period) : যে সময়ে দিকপরিবর্তী তড়িচ্চালক শক্তির (বা প্রবাহের) একটি পরিবর্তন চক্র সম্পন্ন হয়, তাকে পর্যায়কাল বলে।",
+            "pdf_page": 162,
+            "bbox_normalized": [
+              0.11765,
+              0.5963,
+              0.888,
+              0.6321
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ঘ) কম্পাঙ্ক (Frequency) : দিকপরিবাহী তড়িচ্চালক শক্তি (বা প্রবাহ) প্রতি সেকেন্ডে যে কয়টি চক্র সম্পন্ন করে, সেই সংখ্যাকে দিকপরিবর্তী তড়িচ্চালক শক্তির বা প্রবাহের কম্পাঙ্ক বলা হয়।",
+            "pdf_page": 162,
+            "bbox_normalized": [
+              0.11765,
+              0.68176,
+              0.88804,
+              0.71755
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) তড়িচ্চালক শক্তির বা প্রবাহের শীর্ষমান বা বিস্তার (Amplitude) : যে কোনো অভিমুখে তড়িচ্চালক শক্তির বা প্রবাহের সর্বোচ্চ মানকে শীর্ষমান বা বিস্তার বলে।",
+            "pdf_page": 162,
+            "bbox_normalized": [
+              0.11765,
+              0.28055,
+              0.88805,
+              0.33633
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) পূর্ণ চক্রের জন্য গড় তড়িচ্চালক শক্তি : দিকপরিবর্তী তড়িচ্চালক শক্তির মান সর্বদা পরিবর্তিত হয় বলে এর গড় মান বের করতে হয়।",
+            "pdf_page": 162,
+            "bbox_normalized": [
+              0.11765,
+              0.84024,
+              0.88802,
+              0.89539
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং অর্ধচক্রের জন্য গড় তড়িৎ প্রবাহ হচ্ছে তড়িৎ প্রবাহের শীর্ষমানের 0.637 গুণ বা 63.7%।",
+            "pdf_page": 163,
+            "bbox_normalized": [
+              0.11765,
+              0.77085,
+              0.73,
+              0.78725
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "[ কোনো দিকপরিবর্তী প্রবাহ বর্তনীতে তড়িচ্চালক বল বা প্রবাহমাত্রা বলতে সর্বদা এদের rms মান বুঝায়।",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.11765,
+              0.25085,
+              0.88802,
+              0.3457
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "(গ) পর্যায়কাল (Period) : যে সময়ে দিকপরিবর্তী তড়িচ্চালক শক্তির (বা প্রবাহের) একটি পরিবর্তন চক্র সম্পন্ন হয়, তাকে পর্যায়কাল বলে।",
+            "pdf_page": 162,
+            "bbox_normalized": [
+              0.11765,
+              0.5963,
+              0.888,
+              0.6321
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ঘ) কম্পাঙ্ক (Frequency) : দিকপরিবাহী তড়িচ্চালক শক্তি (বা প্রবাহ) প্রতি সেকেন্ডে যে কয়টি চক্র সম্পন্ন করে, সেই সংখ্যাকে দিকপরিবর্তী তড়িচ্চালক শক্তির বা প্রবাহের কম্পাঙ্ক বলা হয়।",
+            "pdf_page": 162,
+            "bbox_normalized": [
+              0.11765,
+              0.68176,
+              0.88804,
+              0.71755
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) তড়িচ্চালক শক্তির বা প্রবাহের শীর্ষমান বা বিস্তার (Amplitude) : যে কোনো অভিমুখে তড়িচ্চালক শক্তির বা প্রবাহের সর্বোচ্চ মানকে শীর্ষমান বা বিস্তার বলে।",
+            "pdf_page": 162,
+            "bbox_normalized": [
+              0.11765,
+              0.28055,
+              0.88805,
+              0.33633
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) পূর্ণ চক্রের জন্য গড় তড়িচ্চালক শক্তি : দিকপরিবর্তী তড়িচ্চালক শক্তির মান সর্বদা পরিবর্তিত হয় বলে এর গড় মান বের করতে হয়।",
+            "pdf_page": 162,
+            "bbox_normalized": [
+              0.11765,
+              0.84024,
+              0.88802,
+              0.89539
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "(গ) পর্যায়কাল (Period) : যে সময়ে দিকপরিবর্তী তড়িচ্চালক শক্তির (বা প্রবাহের) একটি পরিবর্তন চক্র সম্পন্ন হয়, তাকে পর্যায়কাল বলে।",
+            "pdf_page": 162,
+            "bbox_normalized": [
+              0.11765,
+              0.5963,
+              0.888,
+              0.6321
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) তড়িচ্চালক শক্তির বা প্রবাহের শীর্ষমান বা বিস্তার (Amplitude) : যে কোনো অভিমুখে তড়িচ্চালক শক্তির বা প্রবাহের সর্বোচ্চ মানকে শীর্ষমান বা বিস্তার বলে।",
+            "pdf_page": 162,
+            "bbox_normalized": [
+              0.11765,
+              0.28055,
+              0.88805,
+              0.33633
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) পূর্ণ চক্রের জন্য গড় তড়িচ্চালক শক্তি : দিকপরিবর্তী তড়িচ্চালক শক্তির মান সর্বদা পরিবর্তিত হয় বলে এর গড় মান বের করতে হয়।",
+            "pdf_page": 162,
+            "bbox_normalized": [
+              0.11765,
+              0.84024,
+              0.88802,
+              0.89539
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং অর্ধচক্রের জন্য গড় তড়িৎ প্রবাহ হচ্ছে তড়িৎ প্রবাহের শীর্ষমানের 0.637 গুণ বা 63.7%।",
+            "pdf_page": 163,
+            "bbox_normalized": [
+              0.11765,
+              0.77085,
+              0.73,
+              0.78725
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "[ কোনো দিকপরিবর্তী প্রবাহ বর্তনীতে তড়িচ্চালক বল বা প্রবাহমাত্রা বলতে সর্বদা এদের rms মান বুঝায়।",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.11765,
+              0.25085,
+              0.88802,
+              0.3457
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "গড়ের বর্গ নয়—বর্গের গড়ের মূল।"
+      ],
+      "memory_cue": "গড়ের বর্গ নয়—বর্গের গড়ের মূল।",
+      "formula_ids": [
+        "ac_rms"
+      ],
+      "external_reference_ids": [],
+      "title_en": "দিক পরিবর্তী তড়িচ্চালক বল ও তড়িৎ প্রবাহের গড়মান ও বর্গমূলীয় গড়মান",
+      "overview_en": "The RMS value is the equivalent average thermal DC value across the same resistor.",
+      "memory_cue_en": "Not the square of the mean—the root of the squared mean.",
+      "description_blocks_en": [
+        {
+          "text": "বিশুদ্ধ sine wave-এ Irms=I₀/√২। পূর্ণচক্রের গড় শূন্য হলেও RMS অশূন্য।",
+          "pdf_page": 162,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_6_recall01",
+          "question": "What is RMS if I₀=√2 A?",
+          "answer": "1 A."
+        }
+      ]
+    }
+  ]
+}

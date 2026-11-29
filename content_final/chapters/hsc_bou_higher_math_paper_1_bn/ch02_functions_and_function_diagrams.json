@@ -1,0 +1,1827 @@
+{
+  "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch02",
+  "number": "2",
+  "title": "ফাংশন ও ফাংশনের লেখচিত্র",
+  "pdf_page_start": 31,
+  "pdf_page_end": 62,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Functions and function diagrams",
+  "key_formulas": [
+    "(f \\circ g)(x) = f(g(x))",
+    "f(f^{-1}(x)) = x,\\; f^{-1}(y) = x \\iff f(x) = y",
+    "f(-x) = f(x) \\text{ (Even)},\\quad f(-x) = -f(x) \\text{ (Odd)}",
+    "\\sqrt{g(x)} \\implies g(x) \\ge 0,\\quad \\frac{1}{h(x)} \\implies h(x) \\neq 0"
+  ],
+  "book_id": "hsc_bou_higher_math_paper_1_bn",
+  "lessons": [
+    {
+      "number": "2.1",
+      "title": "অন্বয় ও ফাংশন",
+      "printed_page": 22,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 32,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12343,
+        0.10574,
+        0.22133,
+        0.13053
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch02",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_1",
+      "pdf_page_end": 36,
+      "overview": "ফাংশন এমন সম্পর্ক যাতে ডোমেনের প্রতিটি মানের ঠিক একটি প্রতিচ্ছবি থাকে।",
+      "description_blocks": [
+        {
+          "text": "ক্রমজোড় থেকে ডোমেন ও রেঞ্জ পাওয়া যায়। সূত্র দেওয়া হলেও অনুমোদিত ইনপুটের শর্ত আলাদা করে নির্ধারণ করো।",
+          "pdf_page": 32,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সম্পর্কের বিশেষ ধরন ফাংশন।",
+          "pdf_page": 32,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অন্বয় ও ফাংশন ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 32
+        },
+        {
+          "text": "• অন্বয় ও ফাংশনের ডোমেন ও রেঞ্জ নির্ণয় করতে পারবেন।",
+          "pdf_page": 32
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_1_recall01",
+          "question": "একই x-এর দুটি পৃথক y থাকলে ফাংশন হয়?",
+          "answer": "না।",
+          "source_pdf_page": 32,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0032.webp",
+      "source_pdf_pages": [
+        32,
+        33
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0032_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0033_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0034_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0034_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0034_03",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0035_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0036_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অন্বয় (Concord): যে কোন দুইটি অশূন্য সেট ܣ এবং ܤ এর কার্তেসীয় গুণজ সেটের যে কোন উপসেট কে অন্বয় বা সম্পর্ক বলে।",
+            "pdf_page": 32,
+            "bbox_normalized": [
+              0.11765,
+              0.34244,
+              0.88814,
+              0.66769
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার ܣൈܣ গুনজ সেটের যে কোন উপসেট ܣ সেট থেকে ܣ সেটে অন্বয় সূচিত করে।",
+            "pdf_page": 32,
+            "bbox_normalized": [
+              0.11765,
+              0.34244,
+              0.88814,
+              0.66769
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফাংশনের ক্ষেত্রে ডোমেন সেটের প্রতিটি উপাদান কো ডোমেন সেটের একটি অনন্য উপাদানের সাথে সম্পর্কযুক্ত হয়।",
+            "pdf_page": 33,
+            "bbox_normalized": [
+              0.11765,
+              0.19569,
+              0.88815,
+              0.29102
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফাংশন (Function): অশূন্য দুটি সেট ܣ এবং ܤ এর কার্তেসীয় গুনজ সেটের যে কোন উপসেটকে অন্বয় বলা হয় কিন্তু যে কোন উপসেটকে ফাংশন বলা যায় না।",
+            "pdf_page": 33,
+            "bbox_normalized": [
+              0.11765,
+              0.19569,
+              0.88815,
+              0.29102
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ܴଵ অন্বয়টি ফাংশন নয় কারণ, 1 ∈ܣ, 1 ∈ܤ এবং 5 ∈ܤ এর সাথে অন্বিত বা সম্পর্কযুক্ত।",
+            "pdf_page": 33,
+            "bbox_normalized": [
+              0.11765,
+              0.42543,
+              0.80177,
+              0.63889
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চিত্রিত অন্বয়টি ফাংশন, কারণ P সেটের সকল উপাদান ܳ সেটের কোন একটি উপাদানের সাথে সম্পর্কযুক্ত।",
+            "pdf_page": 33,
+            "bbox_normalized": [
+              0.11765,
+              0.42543,
+              0.80177,
+              0.63889
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অন্বয় (Concord): যে কোন দুইটি অশূন্য সেট ܣ এবং ܤ এর কার্তেসীয় গুণজ সেটের যে কোন উপসেট কে অন্বয় বা সম্পর্ক বলে।",
+            "pdf_page": 32,
+            "bbox_normalized": [
+              0.11765,
+              0.34244,
+              0.88814,
+              0.66769
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার ܣൈܣ গুনজ সেটের যে কোন উপসেট ܣ সেট থেকে ܣ সেটে অন্বয় সূচিত করে।",
+            "pdf_page": 32,
+            "bbox_normalized": [
+              0.11765,
+              0.34244,
+              0.88814,
+              0.66769
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফাংশনের ক্ষেত্রে ডোমেন সেটের প্রতিটি উপাদান কো ডোমেন সেটের একটি অনন্য উপাদানের সাথে সম্পর্কযুক্ত হয়।",
+            "pdf_page": 33,
+            "bbox_normalized": [
+              0.11765,
+              0.19569,
+              0.88815,
+              0.29102
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফাংশন (Function): অশূন্য দুটি সেট ܣ এবং ܤ এর কার্তেসীয় গুনজ সেটের যে কোন উপসেটকে অন্বয় বলা হয় কিন্তু যে কোন উপসেটকে ফাংশন বলা যায় না।",
+            "pdf_page": 33,
+            "bbox_normalized": [
+              0.11765,
+              0.19569,
+              0.88815,
+              0.29102
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অন্বয় (Concord): যে কোন দুইটি অশূন্য সেট ܣ এবং ܤ এর কার্তেসীয় গুণজ সেটের যে কোন উপসেট কে অন্বয় বা সম্পর্ক বলে।",
+            "pdf_page": 32,
+            "bbox_normalized": [
+              0.11765,
+              0.34244,
+              0.88814,
+              0.66769
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সম্পর্কের বিশেষ ধরন ফাংশন।"
+      ],
+      "memory_cue": "সম্পর্কের বিশেষ ধরন ফাংশন।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Application and function",
+      "overview_en": "Functions are relations in which each value in the domain has exactly one image.",
+      "memory_cue_en": "A special type of relation is a function.",
+      "description_blocks_en": [
+        {
+          "text": "ক্রমজোড় থেকে ডোমেন ও রেঞ্জ পাওয়া যায়। সূত্র দেওয়া হলেও অনুমোদিত ইনপুটের শর্ত আলাদা করে নির্ধারণ করো।",
+          "pdf_page": 32,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_1_recall01",
+          "question": "একই x-এর দুটি পৃথক y থাকলে ফাংশন হয়?",
+          "answer": "no"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Even & Odd Functions",
+            "bn": "জোড় ও বিজোড় ফাংশন"
+          },
+          "expression": "f(-x) = f(x) \\text{ (Even)},\\quad f(-x) = -f(x) \\text{ (Odd)}",
+          "breakdown": [
+            {
+              "symbol": "x, -x",
+              "meaning": {
+                "en": "Symmetric domain values",
+                "bn": "প্রতিসম ডোমেন মান"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Domain of Radical & Rational",
+            "bn": "ডোমেন নির্ণয়ের শর্ত"
+          },
+          "expression": "\\sqrt{g(x)} \\implies g(x) \\ge 0,\\quad \\frac{1}{h(x)} \\implies h(x) \\neq 0",
+          "breakdown": [
+            {
+              "symbol": "g(x), h(x)",
+              "meaning": {
+                "en": "Real expressions",
+                "bn": "বাস্তব রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Composite Function",
+            "bn": "সংযোজিত ফাংশন"
+          },
+          "expression": "(f \\circ g)(x) = f(g(x))",
+          "breakdown": [
+            {
+              "symbol": "f, g",
+              "meaning": {
+                "en": "Real-valued functions",
+                "bn": "বাস্তব ফাংশন"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Inverse Function",
+            "bn": "বিপরীত ফাংশন"
+          },
+          "expression": "f(f^{-1}(x)) = x,\\; f^{-1}(y) = x \\iff f(x) = y",
+          "breakdown": [
+            {
+              "symbol": "f^{-1}",
+              "meaning": {
+                "en": "Inverse of bijective f",
+                "bn": "এক-এক ও সার্বিক f-এর বিপরীত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_1_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-2.1",
+          "statement": {
+            "bn": "যদি f(x) = 2x + 1 এবং g(x) = x² - 3 হয়, তবে (f∘g)(2) ও f⁻¹(x) নির্ণয় করো।",
+            "en": "If f(x) = 2x + 1 and g(x) = x² - 3, find (f∘g)(2) and f⁻¹(x)."
+          },
+          "hint": {
+            "bn": "প্রথমে g(2) বের করে f-এ বসাও।",
+            "en": "First compute g(2), then substitute into f."
+          },
+          "solution_steps": {
+            "bn": [
+              "g(2) = 2² - 3 = 1 ⇒ (f∘g)(2) = f(1) = 2(1) + 1 = 3",
+              "y = 2x + 1 ⇒ x = (y - 1)/2 ⇒ f⁻¹(x) = (x - 1)/2"
+            ],
+            "en": [
+              "g(2) = 2² - 3 = 1 ⇒ (f∘g)(2) = f(1) = 2(1) + 1 = 3",
+              "y = 2x + 1 ⇒ x = (y - 1)/2 ⇒ f⁻¹(x) = (x - 1)/2"
+            ]
+          },
+          "answer": {
+            "bn": "(f∘g)(2) = 3, f⁻¹(x) = (x-1)/2",
+            "en": "(f∘g)(2) = 3, f⁻¹(x) = (x-1)/2"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_1_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "NCTB Ex-2.2",
+          "statement": {
+            "bn": "f(x) = √(9 - x²) ফাংশনটির ডোমেন ও রেঞ্জ নির্ণয় করো।",
+            "en": "Find the domain and range of f(x) = √(9 - x²)."
+          },
+          "hint": {
+            "bn": "9 - x² ≥ 0 শর্তটি সমাধান করো।",
+            "en": "Solve the condition 9 - x² ≥ 0."
+          },
+          "solution_steps": {
+            "bn": [
+              "9 - x² ≥ 0 ⇒ x² ≤ 9 ⇒ -3 ≤ x ≤ 3",
+              "যেহেতু 0 ≤ 9 - x² ≤ 9, তাই 0 ≤ f(x) ≤ 3"
+            ],
+            "en": [
+              "9 - x² ≥ 0 ⇒ x² ≤ 9 ⇒ -3 ≤ x ≤ 3",
+              "Since 0 ≤ 9 - x² ≤ 9, we get 0 ≤ f(x) ≤ 3"
+            ]
+          },
+          "answer": {
+            "bn": "Domain: [-3, 3], Range: [0, 3]",
+            "en": "Domain: [-3, 3], Range: [0, 3]"
+          }
+        }
+      ]
+    },
+    {
+      "number": "2.2",
+      "title": "ফাংশনের প্রকারভেদ",
+      "printed_page": 26,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 36,
+      "heading_line": 44,
+      "heading_bbox": [
+        0.12412,
+        0.59953,
+        0.22593,
+        0.62432
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch02",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_2",
+      "pdf_page_end": 40,
+      "overview": "এক-এক, সার্বিক, জোড়-বিজোড় ও পর্যাবৃত্ত বৈশিষ্ট্যে ফাংশন শ্রেণিবদ্ধ হয়।",
+      "description_blocks": [
+        {
+          "text": "f(−x)=f(x) হলে জোড় এবং f(−x)=−f(x) হলে বিজোড়। পরীক্ষার আগে ডোমেন ঋণাত্মক প্রতিফলনে উপযুক্ত কি না দেখো।",
+          "pdf_page": 36,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বৈশিষ্ট্যে সূত্রের পাশাপাশি ডোমেনও জরুরি।",
+          "pdf_page": 36,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বিভিন্ন প্রকার ফাংশন ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 36
+        },
+        {
+          "text": "• ফাংশনের ধরন নির্ণয় করতে পারবেন।",
+          "pdf_page": 36
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_2_recall01",
+          "question": "x³ জোড় না বিজোড়?",
+          "answer": "বিজোড়।",
+          "source_pdf_page": 36,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0036.webp",
+      "source_pdf_pages": [
+        36,
+        37,
+        38
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0036_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0037_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0037_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0038_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0038_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0039_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0039_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0040_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এক-এক ফাংশন (۽ܖ܍ ۽ܖ܍ ۴ܝܖ܋ܜܑܗܖ): ডোমেনের ভিন্ন ভিন্ন উপাদানগুলোর জন্য যদি কোডোমেনে ভিন্ন ভিন্ন প্রতিচ্ছবি পাওয়া যায় তাহলে ফাংশনটিকে এক-এক ফাংশন বলা হয়।",
+            "pdf_page": 36,
+            "bbox_normalized": [
+              0.11765,
+              0.846,
+              0.88814,
+              0.90299
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সার্বিক ফাংশন (܃ܖܑܞ܍ܚܛ܉ܔ ۴ܝܖ܋ܜܑܗܖ): ফাংশনের সবগুলি উপাদান সম্পর্কে অংশগ্রহণ করলে তাকে সার্বিক ফাংশন বলে।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.11765,
+              0.37365,
+              0.86027,
+              0.64215
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ ফাংশনের রেঞ্জ যদি কো-ডোমেন হয় তাকে সার্বিক সেট বলে।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.11765,
+              0.37365,
+              0.86027,
+              0.64215
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক-এক ফাংশন এক-এক ফাংশন নয় উদাহরণ 1: f : R→R, ݂ሺݔሻൌݔ൅1 দ্বারা বর্ণিত ফাংশনটি এক-এক কারণ ݔ, এর ভিন্ন ভিন্ন মানের জন্য ݂ሺݔሻ এর ভিন্ন ভিন্ন মান পাওয়া যাবে।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.11764,
+              0.24684,
+              0.88814,
+              0.36321
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "݃݋݂ দ্বারা ফাংশন দুটির সংযোজিত (Composite) ফাংশন বুঝায় যেখানে ݂ প্রথমে কাজ করে এবং তারপর ݃ কাজ করে।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.11765,
+              0.65297,
+              0.88812,
+              0.70964
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধ্রুবক ফাংশন : ݂: ܣ→ܤ ফাংশনটিকে ধ্রুবক ফাংশন বলা হয় যদি সকল ݔ∈ܣ এর জন্য ݂ሺݔሻൌ݇, ݇∈ܤ হয়।",
+            "pdf_page": 38,
+            "bbox_normalized": [
+              0.11765,
+              0.29948,
+              0.8823,
+              0.74252
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এক-এক ফাংশন (۽ܖ܍ ۽ܖ܍ ۴ܝܖ܋ܜܑܗܖ): ডোমেনের ভিন্ন ভিন্ন উপাদানগুলোর জন্য যদি কোডোমেনে ভিন্ন ভিন্ন প্রতিচ্ছবি পাওয়া যায় তাহলে ফাংশনটিকে এক-এক ফাংশন বলা হয়।",
+            "pdf_page": 36,
+            "bbox_normalized": [
+              0.11765,
+              0.846,
+              0.88814,
+              0.90299
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সার্বিক ফাংশন (܃ܖܑܞ܍ܚܛ܉ܔ ۴ܝܖ܋ܜܑܗܖ): ফাংশনের সবগুলি উপাদান সম্পর্কে অংশগ্রহণ করলে তাকে সার্বিক ফাংশন বলে।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.11765,
+              0.37365,
+              0.86027,
+              0.64215
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ ফাংশনের রেঞ্জ যদি কো-ডোমেন হয় তাকে সার্বিক সেট বলে।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.11765,
+              0.37365,
+              0.86027,
+              0.64215
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক-এক ফাংশন এক-এক ফাংশন নয় উদাহরণ 1: f : R→R, ݂ሺݔሻൌݔ൅1 দ্বারা বর্ণিত ফাংশনটি এক-এক কারণ ݔ, এর ভিন্ন ভিন্ন মানের জন্য ݂ሺݔሻ এর ভিন্ন ভিন্ন মান পাওয়া যাবে।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.11764,
+              0.24684,
+              0.88814,
+              0.36321
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সার্বিক ফাংশন (܃ܖܑܞ܍ܚܛ܉ܔ ۴ܝܖ܋ܜܑܗܖ): ফাংশনের সবগুলি উপাদান সম্পর্কে অংশগ্রহণ করলে তাকে সার্বিক ফাংশন বলে।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.11765,
+              0.37365,
+              0.86027,
+              0.64215
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ ফাংশনের রেঞ্জ যদি কো-ডোমেন হয় তাকে সার্বিক সেট বলে।",
+            "pdf_page": 37,
+            "bbox_normalized": [
+              0.11765,
+              0.37365,
+              0.86027,
+              0.64215
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বৈশিষ্ট্যে সূত্রের পাশাপাশি ডোমেনও জরুরি।"
+      ],
+      "memory_cue": "বৈশিষ্ট্যে সূত্রের পাশাপাশি ডোমেনও জরুরি।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Types of functions",
+      "overview_en": "এক-এক, সার্বিক, জোড়-বিজোড় ও পর্যাবৃত্ত বৈশিষ্ট্যে ফাংশন শ্রেণিবদ্ধ হয়।",
+      "memory_cue_en": "Domain is important as well as formula in properties.",
+      "description_blocks_en": [
+        {
+          "text": "f(−x)=f(x) হলে জোড় এবং f(−x)=−f(x) হলে বিজোড়। পরীক্ষার আগে ডোমেন ঋণাত্মক প্রতিফলনে উপযুক্ত কি না দেখো।",
+          "pdf_page": 36,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_2_recall01",
+          "question": "x³ জোড় না বিজোড়?",
+          "answer": "বিজোড়।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Domain of Radical & Rational",
+            "bn": "ডোমেন নির্ণয়ের শর্ত"
+          },
+          "expression": "\\sqrt{g(x)} \\implies g(x) \\ge 0,\\quad \\frac{1}{h(x)} \\implies h(x) \\neq 0",
+          "breakdown": [
+            {
+              "symbol": "g(x), h(x)",
+              "meaning": {
+                "en": "Real expressions",
+                "bn": "বাস্তব রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Composite Function",
+            "bn": "সংযোজিত ফাংশন"
+          },
+          "expression": "(f \\circ g)(x) = f(g(x))",
+          "breakdown": [
+            {
+              "symbol": "f, g",
+              "meaning": {
+                "en": "Real-valued functions",
+                "bn": "বাস্তব ফাংশন"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Inverse Function",
+            "bn": "বিপরীত ফাংশন"
+          },
+          "expression": "f(f^{-1}(x)) = x,\\; f^{-1}(y) = x \\iff f(x) = y",
+          "breakdown": [
+            {
+              "symbol": "f^{-1}",
+              "meaning": {
+                "en": "Inverse of bijective f",
+                "bn": "এক-এক ও সার্বিক f-এর বিপরীত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Even & Odd Functions",
+            "bn": "জোড় ও বিজোড় ফাংশন"
+          },
+          "expression": "f(-x) = f(x) \\text{ (Even)},\\quad f(-x) = -f(x) \\text{ (Odd)}",
+          "breakdown": [
+            {
+              "symbol": "x, -x",
+              "meaning": {
+                "en": "Symmetric domain values",
+                "bn": "প্রতিসম ডোমেন মান"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_2_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-2.1",
+          "statement": {
+            "bn": "যদি f(x) = 2x + 1 এবং g(x) = x² - 3 হয়, তবে (f∘g)(2) ও f⁻¹(x) নির্ণয় করো।",
+            "en": "If f(x) = 2x + 1 and g(x) = x² - 3, find (f∘g)(2) and f⁻¹(x)."
+          },
+          "hint": {
+            "bn": "প্রথমে g(2) বের করে f-এ বসাও।",
+            "en": "First compute g(2), then substitute into f."
+          },
+          "solution_steps": {
+            "bn": [
+              "g(2) = 2² - 3 = 1 ⇒ (f∘g)(2) = f(1) = 2(1) + 1 = 3",
+              "y = 2x + 1 ⇒ x = (y - 1)/2 ⇒ f⁻¹(x) = (x - 1)/2"
+            ],
+            "en": [
+              "g(2) = 2² - 3 = 1 ⇒ (f∘g)(2) = f(1) = 2(1) + 1 = 3",
+              "y = 2x + 1 ⇒ x = (y - 1)/2 ⇒ f⁻¹(x) = (x - 1)/2"
+            ]
+          },
+          "answer": {
+            "bn": "(f∘g)(2) = 3, f⁻¹(x) = (x-1)/2",
+            "en": "(f∘g)(2) = 3, f⁻¹(x) = (x-1)/2"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_2_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "NCTB Ex-2.2",
+          "statement": {
+            "bn": "f(x) = √(9 - x²) ফাংশনটির ডোমেন ও রেঞ্জ নির্ণয় করো।",
+            "en": "Find the domain and range of f(x) = √(9 - x²)."
+          },
+          "hint": {
+            "bn": "9 - x² ≥ 0 শর্তটি সমাধান করো।",
+            "en": "Solve the condition 9 - x² ≥ 0."
+          },
+          "solution_steps": {
+            "bn": [
+              "9 - x² ≥ 0 ⇒ x² ≤ 9 ⇒ -3 ≤ x ≤ 3",
+              "যেহেতু 0 ≤ 9 - x² ≤ 9, তাই 0 ≤ f(x) ≤ 3"
+            ],
+            "en": [
+              "9 - x² ≥ 0 ⇒ x² ≤ 9 ⇒ -3 ≤ x ≤ 3",
+              "Since 0 ≤ 9 - x² ≤ 9, we get 0 ≤ f(x) ≤ 3"
+            ]
+          },
+          "answer": {
+            "bn": "Domain: [-3, 3], Range: [0, 3]",
+            "en": "Domain: [-3, 3], Range: [0, 3]"
+          }
+        }
+      ]
+    },
+    {
+      "number": "2.3",
+      "title": "ফাংশনের স্কেচ",
+      "printed_page": 30,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 40,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.1301,
+        0.1043,
+        0.23492,
+        0.12909
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch02",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_3",
+      "pdf_page_end": 48,
+      "overview": "ফাংশনের স্কেচে ডোমেন, ছেদবিন্দু, প্রতিসাম্য ও বিশেষ আচরণ দেখানো হয়।",
+      "description_blocks": [
+        {
+          "text": "কয়েকটি বিন্দু যথেষ্ট নাও হতে পারে; বিচ্ছিন্নতা ও অসীমতট থাকলে চিহ্নিত করো। একই স্কেল রেখে কাঠামো ধরো।",
+          "pdf_page": 40,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আকৃতি বোঝো, শুধু বিন্দু জোড়া নয়।",
+          "pdf_page": 40,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• দ্বিঘাত ফাংশনের স্কেচ করতে পারবেন,",
+          "pdf_page": 40
+        },
+        {
+          "text": "• ফাংশনের স্কেচের বৈশিষ্ট লিখতে পারবেন,",
+          "pdf_page": 40
+        },
+        {
+          "text": "• পরমমান ফাংশনের স্কেচ করতে পারবেন,",
+          "pdf_page": 40
+        },
+        {
+          "text": "• লগারিদমিক ফাংশনের স্কেচ করতে পারবেন,",
+          "pdf_page": 40
+        },
+        {
+          "text": "• ত্রিকোণমিতিক ফাংশনের স্কেচ করতে পারবেন।",
+          "pdf_page": 40
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_3_recall01",
+          "question": "y=১/x-এর x=০-এ কী আছে?",
+          "answer": "ফাংশন অনির্ধারিত; উল্লম্ব অসীমতট।",
+          "source_pdf_page": 40,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0040.webp",
+      "source_pdf_pages": [
+        40,
+        44,
+        47
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0040_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0041_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0042_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0042_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0043_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0043_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0044_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0044_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0045_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0045_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0046_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0046_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0047_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0047_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0048_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0048_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "(iiሻ ݕ অক্ষ বা ݕ অক্ষের সমান্তরাল রেখার সাপেক্ষে লেখচিত্রটি প্রতিসম হয়।",
+            "pdf_page": 40,
+            "bbox_normalized": [
+              0.11765,
+              0.56299,
+              0.79653,
+              0.65646
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(iii) লেখচিত্রটি উত্তল চিত্র হবে, যদি ܽ൏0 এবং অবতল চিত্র হবে, যদি ܽ൐0 হয়।",
+            "pdf_page": 40,
+            "bbox_normalized": [
+              0.11765,
+              0.56299,
+              0.79653,
+              0.65646
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ত্রিকোণমিতিক ফাংশনের কিছু উদাহরণ দেওয়া হলো: উদাহরণ 9: ݕൌsinݔ এর স্কেচ অংকন করুন (െ180° ൑ݔ൑180°)।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.11765,
+              0.77654,
+              0.64518,
+              0.8499
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লগারিদমিক ফাংশন: ݕൌ݂ሺݔሻൌ݈݋݃௔ݔ, ݔ൐0 লগারিদমিক ফাংশন সম্ভাব্য কিছু লেখচিত্র নিচে দেওয়া হলো।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.11765,
+              0.09138,
+              0.83107,
+              0.20624
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ૚૝: ݕൌݔଶ এর রূপান্তরিত ফাংশন ݕൌሺݔ൅3ሻଶ, ݕൌሺݔെ3ሻଶ ফাংশন যথাক্রমে ݔ অক্ষ বরাবর 3 একক বামে ሺݔ অক্ষের ঋণাত্মক দিকে ሻ, 3 একক ডানে ሺݔ অক্ষের ধনাত্মক দিকে) স্থানান্তরিত হয়।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11765,
+              0.29066,
+              0.88813,
+              0.73267
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ૚૞: ݕൌݔଶ এর রূপান্তরিত ফাংশন ݕൌݔଶ൅4 ও ݕൌݔଶെ4 যথাক্রমে 4 একক উপরে ও 4 নিচে স্থানান্তরিত হয়।",
+            "pdf_page": 47,
+            "bbox_normalized": [
+              0.11765,
+              0.29066,
+              0.88813,
+              0.73267
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "(iiሻ ݕ অক্ষ বা ݕ অক্ষের সমান্তরাল রেখার সাপেক্ষে লেখচিত্রটি প্রতিসম হয়।",
+            "pdf_page": 40,
+            "bbox_normalized": [
+              0.11765,
+              0.56299,
+              0.79653,
+              0.65646
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(iii) লেখচিত্রটি উত্তল চিত্র হবে, যদি ܽ൏0 এবং অবতল চিত্র হবে, যদি ܽ൐0 হয়।",
+            "pdf_page": 40,
+            "bbox_normalized": [
+              0.11765,
+              0.56299,
+              0.79653,
+              0.65646
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ত্রিকোণমিতিক ফাংশনের কিছু উদাহরণ দেওয়া হলো: উদাহরণ 9: ݕൌsinݔ এর স্কেচ অংকন করুন (െ180° ൑ݔ൑180°)।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.11765,
+              0.77654,
+              0.64518,
+              0.8499
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লগারিদমিক ফাংশন: ݕൌ݂ሺݔሻൌ݈݋݃௔ݔ, ݔ൐0 লগারিদমিক ফাংশন সম্ভাব্য কিছু লেখচিত্র নিচে দেওয়া হলো।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.11765,
+              0.09138,
+              0.83107,
+              0.20624
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ত্রিকোণমিতিক ফাংশনের কিছু উদাহরণ দেওয়া হলো: উদাহরণ 9: ݕൌsinݔ এর স্কেচ অংকন করুন (െ180° ൑ݔ൑180°)।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.11765,
+              0.77654,
+              0.64518,
+              0.8499
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লগারিদমিক ফাংশন: ݕൌ݂ሺݔሻൌ݈݋݃௔ݔ, ݔ൐0 লগারিদমিক ফাংশন সম্ভাব্য কিছু লেখচিত্র নিচে দেওয়া হলো।",
+            "pdf_page": 44,
+            "bbox_normalized": [
+              0.11765,
+              0.09138,
+              0.83107,
+              0.20624
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আকৃতি বোঝো, শুধু বিন্দু জোড়া নয়।"
+      ],
+      "memory_cue": "আকৃতি বোঝো, শুধু বিন্দু জোড়া নয়।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "ফাংশনের স্কেচ",
+      "overview_en": "ফাংশনের স্কেচে ডোমেন, ছেদবিন্দু, প্রতিসাম্য ও বিশেষ আচরণ দেখানো হয়।",
+      "memory_cue_en": "Understand shapes, not just dots.",
+      "description_blocks_en": [
+        {
+          "text": "A few points may not be enough; Identify if there is discontinuity and infinity. Keep the structure to the same scale.",
+          "pdf_page": 40,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_3_recall01",
+          "question": "y=১/x-এর x=০-এ কী আছে?",
+          "answer": "function is undefined; Vertical infinity."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Composite Function",
+            "bn": "সংযোজিত ফাংশন"
+          },
+          "expression": "(f \\circ g)(x) = f(g(x))",
+          "breakdown": [
+            {
+              "symbol": "f, g",
+              "meaning": {
+                "en": "Real-valued functions",
+                "bn": "বাস্তব ফাংশন"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Inverse Function",
+            "bn": "বিপরীত ফাংশন"
+          },
+          "expression": "f(f^{-1}(x)) = x,\\; f^{-1}(y) = x \\iff f(x) = y",
+          "breakdown": [
+            {
+              "symbol": "f^{-1}",
+              "meaning": {
+                "en": "Inverse of bijective f",
+                "bn": "এক-এক ও সার্বিক f-এর বিপরীত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Even & Odd Functions",
+            "bn": "জোড় ও বিজোড় ফাংশন"
+          },
+          "expression": "f(-x) = f(x) \\text{ (Even)},\\quad f(-x) = -f(x) \\text{ (Odd)}",
+          "breakdown": [
+            {
+              "symbol": "x, -x",
+              "meaning": {
+                "en": "Symmetric domain values",
+                "bn": "প্রতিসম ডোমেন মান"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Domain of Radical & Rational",
+            "bn": "ডোমেন নির্ণয়ের শর্ত"
+          },
+          "expression": "\\sqrt{g(x)} \\implies g(x) \\ge 0,\\quad \\frac{1}{h(x)} \\implies h(x) \\neq 0",
+          "breakdown": [
+            {
+              "symbol": "g(x), h(x)",
+              "meaning": {
+                "en": "Real expressions",
+                "bn": "বাস্তব রাশি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_3_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-2.1",
+          "statement": {
+            "bn": "যদি f(x) = 2x + 1 এবং g(x) = x² - 3 হয়, তবে (f∘g)(2) ও f⁻¹(x) নির্ণয় করো।",
+            "en": "If f(x) = 2x + 1 and g(x) = x² - 3, find (f∘g)(2) and f⁻¹(x)."
+          },
+          "hint": {
+            "bn": "প্রথমে g(2) বের করে f-এ বসাও।",
+            "en": "First compute g(2), then substitute into f."
+          },
+          "solution_steps": {
+            "bn": [
+              "g(2) = 2² - 3 = 1 ⇒ (f∘g)(2) = f(1) = 2(1) + 1 = 3",
+              "y = 2x + 1 ⇒ x = (y - 1)/2 ⇒ f⁻¹(x) = (x - 1)/2"
+            ],
+            "en": [
+              "g(2) = 2² - 3 = 1 ⇒ (f∘g)(2) = f(1) = 2(1) + 1 = 3",
+              "y = 2x + 1 ⇒ x = (y - 1)/2 ⇒ f⁻¹(x) = (x - 1)/2"
+            ]
+          },
+          "answer": {
+            "bn": "(f∘g)(2) = 3, f⁻¹(x) = (x-1)/2",
+            "en": "(f∘g)(2) = 3, f⁻¹(x) = (x-1)/2"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_3_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "NCTB Ex-2.2",
+          "statement": {
+            "bn": "f(x) = √(9 - x²) ফাংশনটির ডোমেন ও রেঞ্জ নির্ণয় করো।",
+            "en": "Find the domain and range of f(x) = √(9 - x²)."
+          },
+          "hint": {
+            "bn": "9 - x² ≥ 0 শর্তটি সমাধান করো।",
+            "en": "Solve the condition 9 - x² ≥ 0."
+          },
+          "solution_steps": {
+            "bn": [
+              "9 - x² ≥ 0 ⇒ x² ≤ 9 ⇒ -3 ≤ x ≤ 3",
+              "যেহেতু 0 ≤ 9 - x² ≤ 9, তাই 0 ≤ f(x) ≤ 3"
+            ],
+            "en": [
+              "9 - x² ≥ 0 ⇒ x² ≤ 9 ⇒ -3 ≤ x ≤ 3",
+              "Since 0 ≤ 9 - x² ≤ 9, we get 0 ≤ f(x) ≤ 3"
+            ]
+          },
+          "answer": {
+            "bn": "Domain: [-3, 3], Range: [0, 3]",
+            "en": "Domain: [-3, 3], Range: [0, 3]"
+          }
+        }
+      ]
+    },
+    {
+      "number": "2.4",
+      "title": "ত্রিকোণমিতিক ফাংশনের পর্যায়",
+      "printed_page": 38,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 48,
+      "heading_line": 24,
+      "heading_bbox": [
+        0.12627,
+        0.34786,
+        0.22572,
+        0.37265
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch02",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_4",
+      "pdf_page_end": 51,
+      "overview": "পর্যায় T হলে অনুমোদিত সব x-এর জন্য f(x+T)=f(x)।",
+      "description_blocks": [
+        {
+          "text": "সবচেয়ে ছোট ধনাত্মক T থাকলে তা মৌলিক পর্যায়। sin x ও cos x-এর মৌলিক পর্যায় ২π, tan x-এর π; চলকের সহগ পর্যায়কে বদলায়।",
+          "pdf_page": 48,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "sin(kx)-এ k≠০ হলে মৌলিক পর্যায় ২π/abs(k)।",
+          "pdf_page": 48,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• sin ݔ ফাংশনের এর পর্যায় নির্ণয় করতে পারবেন,",
+          "pdf_page": 48
+        },
+        {
+          "text": "• cos ݔ ফাংশনের এর পর্যায় নির্ণয় করতে পারবেন,",
+          "pdf_page": 48
+        },
+        {
+          "text": "• tan ݔ ফাংশনের এর পর্যায় নির্ণয় করতে পারবেন।",
+          "pdf_page": 48
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_4_recall01",
+          "question": "sin ২x-এর মৌলিক পর্যায় কত?",
+          "answer": "π।",
+          "source_pdf_page": 48,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0048.webp",
+      "source_pdf_pages": [
+        48
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "sin(kx)-এ k≠০ হলে মৌলিক পর্যায় ২π/abs(k)।"
+      ],
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0048_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0048_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0049_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0049_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0050_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0051_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সবচেয়ে ছোট ধনাত্মক T থাকলে তা মৌলিক পর্যায়। sin x ও cos x-এর মৌলিক পর্যায় ২π, tan x-এর π; চলকের সহগ পর্যায়কে বদলায়।",
+            "pdf_page": 48,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "sin(kx)-এ k≠০ হলে মৌলিক পর্যায় ২π/abs(k)।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "ত্রিকোণমিতিক ফাংশনের পর্যায়",
+      "overview_en": "If the phase is T then f(x+T)=f(x) for all x allowed.",
+      "memory_cue_en": "sin(kx)-এ k≠০ হলে মৌলিক পর্যায় ২π/abs(k)।",
+      "description_blocks_en": [
+        {
+          "text": "The smallest positive T is the fundamental phase. Fundamental phase of sin x and cos x is 2π, tan x is π; The coefficient of the variable changes the phase.",
+          "pdf_page": 48,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_4_recall01",
+          "question": "sin ২x-এর মৌলিক পর্যায় কত?",
+          "answer": "π।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Tangent Compound Formula",
+            "bn": "ট্যান যৌগিক কোণ সূত্র"
+          },
+          "expression": "\\tan(A \\pm B) = \\frac{\\tan A \\pm \\tan B}{1 \\mp \\tan A\\tan B}",
+          "breakdown": [
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Angles",
+                "bn": "কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Product-to-Sum Formulas",
+            "bn": "গুণফল থেকে যোগফল সূত্র"
+          },
+          "expression": "2\\sin A\\cos B = \\sin(A+B)+\\sin(A-B),\\; 2\\cos A\\cos B = \\cos(A+B)+\\cos(A-B)",
+          "breakdown": [
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Angles",
+                "bn": "কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Sum-to-Product Formulas",
+            "bn": "যোগফল থেকে গুণফল সূত্র"
+          },
+          "expression": "\\sin C + \\sin D = 2\\sin\\frac{C+D}{2}\\cos\\frac{C-D}{2},\\; \\cos C + \\cos D = 2\\cos\\frac{C+D}{2}\\cos\\frac{C-D}{2}",
+          "breakdown": [
+            {
+              "symbol": "C, D",
+              "meaning": {
+                "en": "Angles",
+                "bn": "কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Multiple Angle Formulas",
+            "bn": "গুণিতক কোণের সূত্র"
+          },
+          "expression": "\\sin 2A = 2\\sin A\\cos A = \\frac{2\\tan A}{1+\\tan^2 A},\\; \\cos 2A = \\cos^2 A - \\sin^2 A = 2\\cos^2 A - 1",
+          "breakdown": [
+            {
+              "symbol": "2A",
+              "meaning": {
+                "en": "Double angle",
+                "bn": "দ্বিগুণ কোণ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Sine & Cosine Rules",
+            "bn": "ত্রিভুজের সাইন ও কোসাইন সূত্র"
+          },
+          "expression": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R,\\; c^2 = a^2 + b^2 - 2ab\\cos C",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Pythagorean Identities",
+            "bn": "মৌলিক ত্রিকোণমিতিক অভেদ"
+          },
+          "expression": "\\sin^2\\theta + \\cos^2\\theta = 1,\\; 1 + \\tan^2\\theta = \\sec^2\\theta,\\; 1 + \\cot^2\\theta = \\csc^2\\theta",
+          "breakdown": [
+            {
+              "symbol": "\\theta",
+              "meaning": {
+                "en": "Angle",
+                "bn": "কোণ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Compound Angle Formulas",
+            "bn": "যৌগিক কোণের সূত্র"
+          },
+          "expression": "\\sin(A \\pm B) = \\sin A\\cos B \\pm \\cos A\\sin B,\\; \\cos(A \\pm B) = \\cos A\\cos B \\mp \\sin A\\sin B",
+          "breakdown": [
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Compound angles",
+                "bn": "যৌগিক কোণদ্বয়"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_4_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-7.1",
+          "statement": {
+            "bn": "sin 75° এবং cos 15°-এর মান নির্ণয় করো।",
+            "en": "Find the exact values of sin 75° and cos 15°."
+          },
+          "hint": {
+            "bn": "75° = 45° + 30° ধরে sin(A+B) সূত্র বসাও।",
+            "en": "Write 75° = 45° + 30° and apply sin(A+B)."
+          },
+          "solution_steps": {
+            "bn": [
+              "sin(45°+30°) = sin45°cos30° + cos45°sin30° = (√3 + 1)/(2√2)",
+              "cos 15° = sin(90° - 15°) = sin 75° = (√3 + 1)/(2√2)"
+            ],
+            "en": [
+              "sin(45°+30°) = sin45°cos30° + cos45°sin30° = (√3 + 1)/(2√2)",
+              "cos 15° = sin(90° - 15°) = sin 75° = (√3 + 1)/(2√2)"
+            ]
+          },
+          "answer": {
+            "bn": "(√3 + 1)/(2√2)",
+            "en": "(√3 + 1)/(2√2)"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_4_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-7(b)",
+          "statement": {
+            "bn": "প্রমাণ করো: (sin 7A - sin 5A) / (cos 7A + cos 5A) = tan A।",
+            "en": "Prove that (sin 7A - sin 5A) / (cos 7A + cos 5A) = tan A."
+          },
+          "hint": {
+            "bn": "sin C - sin D ও cos C + cos D সূত্র ব্যবহার করো।",
+            "en": "Apply sin C - sin D and cos C + cos D identities."
+          },
+          "solution_steps": {
+            "bn": [
+              "লব = 2 cos 6A sin A, হর = 2 cos 6A cos A",
+              "ভাগ করে পাই sin A / cos A = tan A"
+            ],
+            "en": [
+              "Numerator = 2 cos 6A sin A, Denominator = 2 cos 6A cos A",
+              "Ratio simplifies to sin A / cos A = tan A"
+            ]
+          },
+          "answer": {
+            "bn": "প্রমাণিত: tan A",
+            "en": "Proved: tan A"
+          }
+        }
+      ]
+    },
+    {
+      "number": "2.5",
+      "title": "ব্যবহারিক",
+      "printed_page": 41,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 51,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12392,
+        0.09915,
+        0.22693,
+        0.11915
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch02",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_5",
+      "pdf_page_end": 62,
+      "overview": "ছক কাগজে ফাংশনের লেখচিত্র দিয়ে ইনপুট-আউটপুট সম্পর্ক দেখা যায়।",
+      "description_blocks": [
+        {
+          "text": "অনুমোদিত x বেছে ছক তৈরি করো, উপযুক্ত স্কেলে বিন্দু বসাও। সূচকীয় গ্রাফে ধনাত্মকতা ও লগের গ্রাফে ডোমেনের সীমা মিলিয়ে দেখো।",
+          "pdf_page": 51,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পর্যবেক্ষিত আকৃতি সূত্রের শর্ত মানতে হবে।",
+          "pdf_page": 51,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বিভিন্ন ফাংশনের লেখচিত্র অঙ্কন করতে পারবেন।",
+          "pdf_page": 51
+        },
+        {
+          "text": "• লেখচিত্রের বৈশিষ্ট্য সম্বন্ধে লিখতে ও ব্যবহারিক প্রয়োগ করতে পারবেন।",
+          "pdf_page": 51
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_5_recall01",
+          "question": "y=২ˣ গ্রাফ কি x-অক্ষ ছেদ করে?",
+          "answer": "না।",
+          "source_pdf_page": 51,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch02_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0051.webp",
+      "source_pdf_pages": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0051_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0052_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0052_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0053_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0053_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0054_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0054_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0055_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0056_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0056_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0057_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0057_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0058_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0059_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0059_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0060_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0061_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0061_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0061_03",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0062_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0062_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এখন x ও y -এর মান ছক কাগজে স্থাপন করুন এবং সুক্ষ্ণ প্রেন্সিল দ্বারা বিন্দুগুলি যোগ করুন।",
+            "pdf_page": 52,
+            "bbox_normalized": [
+              0.11765,
+              0.09236,
+              0.88803,
+              0.28327
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii) x- এর সকল বাস্তব মানের জন্য y- এর সর্বদা ধনাত্মক মান পাওয়া যাবে।",
+            "pdf_page": 52,
+            "bbox_normalized": [
+              0.11765,
+              0.56873,
+              0.85586,
+              0.64392
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পেন্সিল দ্বারা বিন্দুগুলি যোগ করলেই নির্ণেয় লেখচিত্র পাওয়া যাবে।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.11765,
+              0.09115,
+              0.88809,
+              0.18513
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উভয় অক্ষ বরাবর বর্গক্ষেত্রের প্রতিবাহুর দৈর্ঘ্য 0.2 একক ধরে ছক কাগজে বিন্দু দুটি বসান এবং যোগ করুন।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.11765,
+              0.60267,
+              0.88372,
+              0.77422
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কার্যপদ্ধতির পর্যায়ক্রমিক ধাপ 1. প্রথমে একটি পরিষ্কার ছক কাগজ নিন যার বর্গক্ষেত্রগুলি সুষম।",
+            "pdf_page": 54,
+            "bbox_normalized": [
+              0.11765,
+              0.42206,
+              0.86917,
+              0.53543
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উভয় অক্ষ বরাবর বর্গক্ষেত্রের প্রতি বাহুর দৈর্ঘ্য 0.2 একক ধরে বিন্দু দুটি ছক কাগজে স্থাপন করে সংযোগ করুন।",
+            "pdf_page": 54,
+            "bbox_normalized": [
+              0.11765,
+              0.42206,
+              0.86917,
+              0.53543
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এখন x ও y -এর মান ছক কাগজে স্থাপন করুন এবং সুক্ষ্ণ প্রেন্সিল দ্বারা বিন্দুগুলি যোগ করুন।",
+            "pdf_page": 52,
+            "bbox_normalized": [
+              0.11765,
+              0.09236,
+              0.88803,
+              0.28327
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii) x- এর সকল বাস্তব মানের জন্য y- এর সর্বদা ধনাত্মক মান পাওয়া যাবে।",
+            "pdf_page": 52,
+            "bbox_normalized": [
+              0.11765,
+              0.56873,
+              0.85586,
+              0.64392
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পেন্সিল দ্বারা বিন্দুগুলি যোগ করলেই নির্ণেয় লেখচিত্র পাওয়া যাবে।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.11765,
+              0.09115,
+              0.88809,
+              0.18513
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উভয় অক্ষ বরাবর বর্গক্ষেত্রের প্রতিবাহুর দৈর্ঘ্য 0.2 একক ধরে ছক কাগজে বিন্দু দুটি বসান এবং যোগ করুন।",
+            "pdf_page": 53,
+            "bbox_normalized": [
+              0.11765,
+              0.60267,
+              0.88372,
+              0.77422
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পর্যবেক্ষিত আকৃতি সূত্রের শর্ত মানতে হবে।"
+      ],
+      "memory_cue": "পর্যবেক্ষিত আকৃতি সূত্রের শর্ত মানতে হবে।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "practical",
+      "overview_en": "Input-output relationships are shown by graphing functions on graph paper.",
+      "memory_cue_en": "The observed shape must obey the conditions of the formula.",
+      "description_blocks_en": [
+        {
+          "text": "Construct the table by choosing the allowed x, placing the points on the appropriate scale. Compare positivity on exponential graphs and domain boundaries on log graphs.",
+          "pdf_page": 51,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_5_recall01",
+          "question": "Does the graph of y=2ˣ intersect the x-axis?",
+          "answer": "no"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Even & Odd Functions",
+            "bn": "জোড় ও বিজোড় ফাংশন"
+          },
+          "expression": "f(-x) = f(x) \\text{ (Even)},\\quad f(-x) = -f(x) \\text{ (Odd)}",
+          "breakdown": [
+            {
+              "symbol": "x, -x",
+              "meaning": {
+                "en": "Symmetric domain values",
+                "bn": "প্রতিসম ডোমেন মান"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Domain of Radical & Rational",
+            "bn": "ডোমেন নির্ণয়ের শর্ত"
+          },
+          "expression": "\\sqrt{g(x)} \\implies g(x) \\ge 0,\\quad \\frac{1}{h(x)} \\implies h(x) \\neq 0",
+          "breakdown": [
+            {
+              "symbol": "g(x), h(x)",
+              "meaning": {
+                "en": "Real expressions",
+                "bn": "বাস্তব রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Composite Function",
+            "bn": "সংযোজিত ফাংশন"
+          },
+          "expression": "(f \\circ g)(x) = f(g(x))",
+          "breakdown": [
+            {
+              "symbol": "f, g",
+              "meaning": {
+                "en": "Real-valued functions",
+                "bn": "বাস্তব ফাংশন"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Inverse Function",
+            "bn": "বিপরীত ফাংশন"
+          },
+          "expression": "f(f^{-1}(x)) = x,\\; f^{-1}(y) = x \\iff f(x) = y",
+          "breakdown": [
+            {
+              "symbol": "f^{-1}",
+              "meaning": {
+                "en": "Inverse of bijective f",
+                "bn": "এক-এক ও সার্বিক f-এর বিপরীত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_5_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-2.1",
+          "statement": {
+            "bn": "যদি f(x) = 2x + 1 এবং g(x) = x² - 3 হয়, তবে (f∘g)(2) ও f⁻¹(x) নির্ণয় করো।",
+            "en": "If f(x) = 2x + 1 and g(x) = x² - 3, find (f∘g)(2) and f⁻¹(x)."
+          },
+          "hint": {
+            "bn": "প্রথমে g(2) বের করে f-এ বসাও।",
+            "en": "First compute g(2), then substitute into f."
+          },
+          "solution_steps": {
+            "bn": [
+              "g(2) = 2² - 3 = 1 ⇒ (f∘g)(2) = f(1) = 2(1) + 1 = 3",
+              "y = 2x + 1 ⇒ x = (y - 1)/2 ⇒ f⁻¹(x) = (x - 1)/2"
+            ],
+            "en": [
+              "g(2) = 2² - 3 = 1 ⇒ (f∘g)(2) = f(1) = 2(1) + 1 = 3",
+              "y = 2x + 1 ⇒ x = (y - 1)/2 ⇒ f⁻¹(x) = (x - 1)/2"
+            ]
+          },
+          "answer": {
+            "bn": "(f∘g)(2) = 3, f⁻¹(x) = (x-1)/2",
+            "en": "(f∘g)(2) = 3, f⁻¹(x) = (x-1)/2"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_2_5_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "NCTB Ex-2.2",
+          "statement": {
+            "bn": "f(x) = √(9 - x²) ফাংশনটির ডোমেন ও রেঞ্জ নির্ণয় করো।",
+            "en": "Find the domain and range of f(x) = √(9 - x²)."
+          },
+          "hint": {
+            "bn": "9 - x² ≥ 0 শর্তটি সমাধান করো।",
+            "en": "Solve the condition 9 - x² ≥ 0."
+          },
+          "solution_steps": {
+            "bn": [
+              "9 - x² ≥ 0 ⇒ x² ≤ 9 ⇒ -3 ≤ x ≤ 3",
+              "যেহেতু 0 ≤ 9 - x² ≤ 9, তাই 0 ≤ f(x) ≤ 3"
+            ],
+            "en": [
+              "9 - x² ≥ 0 ⇒ x² ≤ 9 ⇒ -3 ≤ x ≤ 3",
+              "Since 0 ≤ 9 - x² ≤ 9, we get 0 ≤ f(x) ≤ 3"
+            ]
+          },
+          "answer": {
+            "bn": "Domain: [-3, 3], Range: [0, 3]",
+            "en": "Domain: [-3, 3], Range: [0, 3]"
+          }
+        }
+      ]
+    }
+  ]
+}

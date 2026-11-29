@@ -1,0 +1,2196 @@
+{
+  "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch06",
+  "number": "6",
+  "title": "বিপরীত ত্রিকোণমিতিক ফাংশন ও ত্রিকোণমিতিক সমীকরণ (পাঠ- ৬.১-৬.৪)",
+  "pdf_page_start": 167,
+  "pdf_page_end": 211,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Inverse Trigonometric Functions and Trigonometric Equations (Lesson- 6.1-6.4)",
+  "key_formulas": [
+    "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+    "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+    "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)"
+  ],
+  "book_id": "hsc_bou_higher_math_paper_2_bn",
+  "lessons": [
+    {
+      "number": "6.1",
+      "title": "বিপরীত ত্রিকোণমিতিক ফাংশন: সংজ্ঞা ও ধারণা",
+      "printed_page": 156,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 169,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.11647,
+        0.10679,
+        0.21715,
+        0.12709
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_1",
+      "pdf_page_end": 173,
+      "overview": "ত্রিকোণমিতিক ফাংশনের বিপরীত পেতে ডোমেন উপযুক্তভাবে সীমিত করতে হয়।",
+      "description_blocks": [
+        {
+          "text": "sin ও cos পুরো বাস্তবরেখায় এক-এক নয়। প্রধান মানের পরিসর ঠিক করলে arcsin, arccos ও arctan একক আউটপুট দেয়।",
+          "pdf_page": 169,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বিপরীত প্রতীক ও reciprocal গুলিয়ো না।",
+          "pdf_page": 169,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বিপরীত ত্রিকোণমিতিক ফাংশনের সংজ্ঞা বলতে পারবেন,",
+          "pdf_page": 169
+        },
+        {
+          "text": "• বিপরীত ত্রিকোণমিতিক ফাংশনের মুখ্যমান সম্পর্কে বর্ণনা করতে পারবেন,",
+          "pdf_page": 169
+        },
+        {
+          "text": "• বিপরীত ত্রিকোণমিতিক ফাংশনের ডোমেন ও রেঞ্জ সম্পর্কে বর্ণনা করতে পারবেন,",
+          "pdf_page": 169
+        },
+        {
+          "text": "• বিপরীত ত্রিকোণমিতিক ফাংশনের মৌলিক সম্পর্ক ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 169
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_1_recall01",
+          "question": "sin⁻¹x মানে কি ১/sin x?",
+          "answer": "না; inverse sine।",
+          "source_pdf_page": 169,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0169.webp",
+      "source_pdf_pages": [
+        169,
+        170,
+        171
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0169_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0169_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0170_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0171_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0172_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0172_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0173_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এই বিপরীত ফাংশনকে ইনভারস কোসাইন ফাংশনের মুখ্যমান বলা হয়।",
+            "pdf_page": 170,
+            "bbox_normalized": [
+              0.11765,
+              0.49847,
+              0.77959,
+              0.5221
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই বিপরীত ফাংশনকে ইনভারস ট্যানজেন্ট ফাংশনের মুখ্যমান বলা হয়।",
+            "pdf_page": 170,
+            "bbox_normalized": [
+              0.11765,
+              0.67206,
+              0.888,
+              0.68842
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii)বিপরীত ত্রিকোণমিতিক ফাংশনগুলো একাধিক মান বিশিষ্ট কোণ নির্দেশ করে এবং একাধিক কোণ গুলোর মধ্যে যে কোণটির মান সাংখ্যিকভাবে ক্ষুদ্রতম সেই কোণটিকে (ঋণাত্মক বা ধনাত্মক) বিপরীত ত্রিকোণমিতিক ফাংশনের মুখ্যমান ধরা হয়।",
+            "pdf_page": 171,
+            "bbox_normalized": [
+              0.11765,
+              0.19296,
+              0.88804,
+              0.26873
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাংখ্যমান সমান, সেক্ষেত্রে ধনাত্মক মানটিকে মুখ্যমান ধরা হয়।",
+            "pdf_page": 171,
+            "bbox_normalized": [
+              0.11765,
+              0.27568,
+              0.88801,
+              0.31089
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এই বিপরীত ফাংশনকে ইনভারস কোসাইন ফাংশনের মুখ্যমান বলা হয়।",
+            "pdf_page": 170,
+            "bbox_normalized": [
+              0.11765,
+              0.49847,
+              0.77959,
+              0.5221
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই বিপরীত ফাংশনকে ইনভারস ট্যানজেন্ট ফাংশনের মুখ্যমান বলা হয়।",
+            "pdf_page": 170,
+            "bbox_normalized": [
+              0.11765,
+              0.67206,
+              0.888,
+              0.68842
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii)বিপরীত ত্রিকোণমিতিক ফাংশনগুলো একাধিক মান বিশিষ্ট কোণ নির্দেশ করে এবং একাধিক কোণ গুলোর মধ্যে যে কোণটির মান সাংখ্যিকভাবে ক্ষুদ্রতম সেই কোণটিকে (ঋণাত্মক বা ধনাত্মক) বিপরীত ত্রিকোণমিতিক ফাংশনের মুখ্যমান ধরা হয়।",
+            "pdf_page": 171,
+            "bbox_normalized": [
+              0.11765,
+              0.19296,
+              0.88804,
+              0.26873
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাংখ্যমান সমান, সেক্ষেত্রে ধনাত্মক মানটিকে মুখ্যমান ধরা হয়।",
+            "pdf_page": 171,
+            "bbox_normalized": [
+              0.11765,
+              0.27568,
+              0.88801,
+              0.31089
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বিপরীত প্রতীক ও reciprocal গুলিয়ো না।"
+      ],
+      "memory_cue": "বিপরীত প্রতীক ও reciprocal গুলিয়ো না।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Inverse Trigonometric Functions: Definition and Concepts",
+      "overview_en": "To obtain the inverse of a trigonometric function the domain has to be suitably restricted.",
+      "memory_cue_en": "Do not confuse the opposite symbol and reciprocal.",
+      "description_blocks_en": [
+        {
+          "text": "sin ও cos পুরো বাস্তবরেখায় এক-এক নয়। প্রধান মানের পরিসর ঠিক করলে arcsin, arccos ও arctan একক আউটপুট দেয়।",
+          "pdf_page": 169,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_1_recall01",
+          "question": "What does sin⁻¹x mean 1/sin x?",
+          "answer": "না; inverse sine।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_1_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "6.2",
+      "title": "বিপরীত ত্রিকোণমিতিক ফাংশনের রূপান্তর",
+      "printed_page": 160,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 173,
+      "heading_line": 6,
+      "heading_bbox": [
+        0.11569,
+        0.21709,
+        0.21797,
+        0.23739
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_2",
+      "pdf_page_end": 174,
+      "overview": "বিপরীত ত্রিকোণমিতিক রূপান্তরে মূল কোণের প্রধান পরিসর বজায় রাখতে হয়।",
+      "description_blocks": [
+        {
+          "text": "θ=arcsin x ধরলে sinθ=x; বাকি অনুপাত বের করতে θ-এর সীমা দিয়ে চিহ্ন নির্ধারণ করো।",
+          "pdf_page": 173,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শুধু বর্গ পরিচিতি যথেষ্ট নয়—চিহ্নও দেখো।",
+          "pdf_page": 173,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "করতে পারবেন।",
+          "pdf_page": 173
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_2_recall01",
+          "question": "cos(arcsin x) কত?",
+          "answer": "√(১−x²), −১≤x≤১-এ।",
+          "source_pdf_page": 173,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0173.webp",
+      "source_pdf_pages": [
+        173
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0173_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0174_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0174_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "একই প্রক্রিয়ায় যেকোনবিপরীতত্রিকোণমিতিকফাংশনকেঅন্যযেকোনবিপরীতত্রিকোণমিতিকফাংশনেপরিবর্তিতকরাযায়।",
+            "pdf_page": 173,
+            "bbox_normalized": [
+              0.11765,
+              0.71236,
+              0.85471,
+              0.72873
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "একই প্রক্রিয়ায় যেকোনবিপরীতত্রিকোণমিতিকফাংশনকেঅন্যযেকোনবিপরীতত্রিকোণমিতিকফাংশনেপরিবর্তিতকরাযায়।",
+            "pdf_page": 173,
+            "bbox_normalized": [
+              0.11765,
+              0.71236,
+              0.85471,
+              0.72873
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শুধু বর্গ পরিচিতি যথেষ্ট নয়—চিহ্নও দেখো।"
+      ],
+      "memory_cue": "শুধু বর্গ পরিচিতি যথেষ্ট নয়—চিহ্নও দেখো।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "বিপরীত ত্রিকোণমিতিক ফাংশনের রূপান্তর",
+      "overview_en": "বিপরীত ত্রিকোণমিতিক রূপান্তরে মূল কোণের প্রধান পরিসর বজায় রাখতে হয়।",
+      "memory_cue_en": "শুধু বর্গ পরিচিতি যথেষ্ট নয়—চিহ্নও দেখো।",
+      "description_blocks_en": [
+        {
+          "text": "θ=arcsin x then sinθ=x; Determine the sign by the limit of θ to find the remaining ratio.",
+          "pdf_page": 173,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_2_recall01",
+          "question": "What is cos(arcsin x)?",
+          "answer": "√(1−x²), in −1≤x≤1."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_2_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "6.3",
+      "title": "কতকগুলো বিশেষ সূত্র ও তাদের প্রমাণ",
+      "printed_page": 161,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 174,
+      "heading_line": 36,
+      "heading_bbox": [
+        0.12,
+        0.38739,
+        0.22341,
+        0.4077
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_3",
+      "pdf_page_end": 178,
+      "overview": "বিপরীত ত্রিকোণমিতিক অভেদে প্রধান মানের সীমা অপরিহার্য।",
+      "description_blocks": [
+        {
+          "text": "arcsin x ও arccos x-এর যোগ π/২, যখন −১≤x≤১। arctan যোগের মতো সূত্রে কোণ কোন পরিসরে আছে তা মিলিয়ে অতিরিক্ত π প্রয়োজন কি না যাচাই করো।",
+          "pdf_page": 174,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শুধু tan সমান হলেই প্রধান কোণ সমান হয় না।",
+          "pdf_page": 174,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বিপরীত ত্রিকোণমিতিক ফাংশনের কতকগুলো বিশেষ সূত্র বর্ণনা করতে এবং প্রমাণ করতে পারবেন।",
+          "pdf_page": 174
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_3_recall01",
+          "question": "arcsin x+arccos x কত?",
+          "answer": "π/২, বাস্তব −১≤x≤১-এ।",
+          "source_pdf_page": 174,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0174.webp",
+      "source_pdf_pages": [
+        174
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "শুধু tan সমান হলেই প্রধান কোণ সমান হয় না।"
+      ],
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0174_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0174_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0175_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0175_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0176_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0177_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0178_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "arcsin x ও arccos x-এর যোগ π/২, যখন −১≤x≤১। arctan যোগের মতো সূত্রে কোণ কোন পরিসরে আছে তা মিলিয়ে অতিরিক্ত π প্রয়োজন কি না যাচাই করো।",
+            "pdf_page": 174,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "শুধু tan সমান হলেই প্রধান কোণ সমান হয় না।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Some special sources and their evidence",
+      "overview_en": "বিপরীত ত্রিকোণমিতিক অভেদে প্রধান মানের সীমা অপরিহার্য।",
+      "memory_cue_en": "শুধু tan সমান হলেই প্রধান কোণ সমান হয় না।",
+      "description_blocks_en": [
+        {
+          "text": "The sum of arcsin x and arccos x is π/2, when −1≤x≤1. Check whether the extra π is needed by matching the range of angles in formulas like arctan addition.",
+          "pdf_page": 174,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_3_recall01",
+          "question": "What is arcsin x+arccos x?",
+          "answer": "π/2, real at −1≤x≤1."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_3_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "6.4",
+      "title": "বিপরীত ত্রিকোণমিতিক ফাংশন: সমস্যা ও সমাধান",
+      "printed_page": 165,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 178,
+      "heading_line": 5,
+      "heading_bbox": [
+        0.12118,
+        0.21497,
+        0.22416,
+        0.23527
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_4",
+      "pdf_page_end": 186,
+      "overview": "বিপরীত ত্রিকোণমিতিক সমস্যায় প্রথমে ডোমেন ও প্রধান পরিসর লেখো।",
+      "description_blocks": [
+        {
+          "text": "একটি কোণ θ=arcsin x বা অনুরূপভাবে ধরে ত্রিকোণমিতিক অনুপাতে রূপান্তর করো। সমীকরণ বর্গ করলে চিহ্ন ও অনুমোদিত কোণের শর্ত দিয়ে ফল যাচাই করো।",
+          "pdf_page": 178,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "sin⁻¹x বিপরীত ফাংশন, cosec x নয়।",
+          "pdf_page": 178,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বিপরীত ত্রিকোণমিতিক ফাংশন সংক্রান্ত বিভিন্ন সমস্যার সমাধান করতে পারবেন।",
+          "pdf_page": 178
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_4_recall01",
+          "question": "arcsin(১/২)-এর প্রধান মান কত?",
+          "answer": "π/৬।",
+          "source_pdf_page": 178,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0178.webp",
+      "source_pdf_pages": [
+        178
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "sin⁻¹x বিপরীত ফাংশন, cosec x নয়।"
+      ],
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0178_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0179_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0180_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0181_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0182_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0183_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0184_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0184_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0185_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0186_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "একটি কোণ θ=arcsin x বা অনুরূপভাবে ধরে ত্রিকোণমিতিক অনুপাতে রূপান্তর করো। সমীকরণ বর্গ করলে চিহ্ন ও অনুমোদিত কোণের শর্ত দিয়ে ফল যাচাই করো।",
+            "pdf_page": 178,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "sin⁻¹x বিপরীত ফাংশন, cosec x নয়।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Inverse Trigonometric Functions: Problems and Solutions",
+      "overview_en": "In inverse trigonometric problems, first write the domain and principal range.",
+      "memory_cue_en": "sin⁻¹x is the inverse function, cosec x is not.",
+      "description_blocks_en": [
+        {
+          "text": "একটি কোণ θ=arcsin x বা অনুরূপভাবে ধরে ত্রিকোণমিতিক অনুপাতে রূপান্তর করো। সমীকরণ বর্গ করলে চিহ্ন ও অনুমোদিত কোণের শর্ত দিয়ে ফল যাচাই করো।",
+          "pdf_page": 178,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_4_recall01",
+          "question": "What is the principal value of arcsin(1/2)?",
+          "answer": "π/6."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_4_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "6.5",
+      "title": "ত্রিকোণমিতিক সমীকরণের ধারণা ও সংজ্ঞা",
+      "printed_page": 173,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 186,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.11922,
+        0.10679,
+        0.22236,
+        0.12709
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_5",
+      "pdf_page_end": 188,
+      "overview": "ত্রিকোণমিতিক সমীকরণ নির্দিষ্ট কোণসমষ্টিতে সত্য হয়।",
+      "description_blocks": [
+        {
+          "text": "অভেদ সব অনুমোদিত কোণে সত্য, সমীকরণের তা নয়। সাধারণ সমাধানে পর্যাবৃত্ততার পূর্ণসংখ্যা যোগ করতে হয়।",
+          "pdf_page": 186,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রধান মান ও সাধারণ সমাধান আলাদা।",
+          "pdf_page": 186,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ত্রিকোণমিতিক সমীকরণের সংজ্ঞা বলতে পারবেন,",
+          "pdf_page": 186
+        },
+        {
+          "text": "• ত্রিকোণমিতিক সমীকরণ সম্পর্কে বিস্তারিত বর্ণনা করতে পারবেন।",
+          "pdf_page": 186
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_5_recall01",
+          "question": "sin x=০-এর সমাধান কী?",
+          "answer": "x=kπ, k পূর্ণসংখ্যা।",
+          "source_pdf_page": 186,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0186.webp",
+      "source_pdf_pages": [
+        186,
+        187
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0186_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0187_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0188_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0188_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0188_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0188_04"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অন্য কোনো ত্রিকোণমিতিক অনুপাত দ্বারা গঠিত সমীকরণ হতে একইভাবে দেখান যায়, সমীকরণের অজানা কোণের জন্য অসংখ্য মান পাওয়া যায়।এখন ত্রিকোণমিতিক সমীকরণের সমাধান, অর্থাৎ অজানা কোণের জন্য প্রাপ্ত সমস্ত মান একটি রাশির সাহায্যে কিভাবে প্রকাশ করা যায় তা নিম্নে আলোচনা করে দেখানো হলো।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.52842,
+              0.88806,
+              0.58327
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক বা একাধিক ত্রিকোণমিতিক অনুপাত সমন্বিত সমীকরণকে ত্রিকোণমিতিক সমীকরণ বলে।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.34115,
+              0.88804,
+              0.43479
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইহা তখনই সম্ভব যখন কোণ উৎপন্নকারী ঘূর্ণায়মান রেখাটি ঘুরে এসে আদি অবস্থানের রেখাটির সাথে মিলিত হয়।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.65448,
+              0.88804,
+              0.82573
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি ত্রিকোণমিতিক সমীকরণের সাথে সংশ্লিষ্ট অজানা কোণের বা কোণ সমূহের কয়েকটি নির্দিষ্ট মান দ্বারা সমীকরণটি সিদ্ধ হবে।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.34115,
+              0.88804,
+              0.43479
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইহা তখনই সম্ভব যখন কোণ উৎপন্নকারী ঘূর্ণায়মান রেখাটি ঘুরে এসে আদি অবস্থানের রেখার উপর লম্ব হয়।",
+            "pdf_page": 187,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.85786,
+              0.12752
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": ".......ইত্যাদি কোণ উৎপন্ন করে এবং তখন কোণগুলোর জন্য কোসাইন অনুপাতের মান শূন্য হয়।",
+            "pdf_page": 187,
+            "bbox_normalized": [
+              0.11765,
+              0.16479,
+              0.72843,
+              0.18119
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অন্য কোনো ত্রিকোণমিতিক অনুপাত দ্বারা গঠিত সমীকরণ হতে একইভাবে দেখান যায়, সমীকরণের অজানা কোণের জন্য অসংখ্য মান পাওয়া যায়।এখন ত্রিকোণমিতিক সমীকরণের সমাধান, অর্থাৎ অজানা কোণের জন্য প্রাপ্ত সমস্ত মান একটি রাশির সাহায্যে কিভাবে প্রকাশ করা যায় তা নিম্নে আলোচনা করে দেখানো হলো।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.52842,
+              0.88806,
+              0.58327
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক বা একাধিক ত্রিকোণমিতিক অনুপাত সমন্বিত সমীকরণকে ত্রিকোণমিতিক সমীকরণ বলে।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.34115,
+              0.88804,
+              0.43479
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইহা তখনই সম্ভব যখন কোণ উৎপন্নকারী ঘূর্ণায়মান রেখাটি ঘুরে এসে আদি অবস্থানের রেখাটির সাথে মিলিত হয়।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.65448,
+              0.88804,
+              0.82573
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি ত্রিকোণমিতিক সমীকরণের সাথে সংশ্লিষ্ট অজানা কোণের বা কোণ সমূহের কয়েকটি নির্দিষ্ট মান দ্বারা সমীকরণটি সিদ্ধ হবে।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.34115,
+              0.88804,
+              0.43479
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অন্য কোনো ত্রিকোণমিতিক অনুপাত দ্বারা গঠিত সমীকরণ হতে একইভাবে দেখান যায়, সমীকরণের অজানা কোণের জন্য অসংখ্য মান পাওয়া যায়।এখন ত্রিকোণমিতিক সমীকরণের সমাধান, অর্থাৎ অজানা কোণের জন্য প্রাপ্ত সমস্ত মান একটি রাশির সাহায্যে কিভাবে প্রকাশ করা যায় তা নিম্নে আলোচনা করে দেখানো হলো।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.52842,
+              0.88806,
+              0.58327
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক বা একাধিক ত্রিকোণমিতিক অনুপাত সমন্বিত সমীকরণকে ত্রিকোণমিতিক সমীকরণ বলে।",
+            "pdf_page": 186,
+            "bbox_normalized": [
+              0.11765,
+              0.34115,
+              0.88804,
+              0.43479
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রধান মান ও সাধারণ সমাধান আলাদা।"
+      ],
+      "memory_cue": "প্রধান মান ও সাধারণ সমাধান আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "ত্রিকোণমিতিক সমীকরণের ধারণা ও সংজ্ঞা",
+      "overview_en": "ত্রিকোণমিতিক সমীকরণ নির্দিষ্ট কোণসমষ্টিতে সত্য হয়।",
+      "memory_cue_en": "Principal values ​​and general solutions are different.",
+      "description_blocks_en": [
+        {
+          "text": "The inequality is true for all allowed angles, but not for the equation. The general solution involves adding integers to the cycle.",
+          "pdf_page": 186,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_5_recall01",
+          "question": "What is the solution of sin x=0?",
+          "answer": "x=kπ, k পূর্ণসংখ্যা।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_5_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "6.6",
+      "title": "sinθ= r, cosθ= r, tanθ= r সমীকরণের সমাধান",
+      "printed_page": 175,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 188,
+      "heading_line": 24,
+      "heading_bbox": [
+        0.11961,
+        0.5977,
+        0.22204,
+        0.618
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_6",
+      "pdf_page_end": 195,
+      "overview": "sin, cos ও tan সমীকরণের সাধারণ সমাধানে মূল কোণ ও পর্যায় ব্যবহার হয়।",
+      "description_blocks": [
+        {
+          "text": "sinx=sinα-এ x=kπ+(−১)ᵏα। cosx=cosα-এ x=২kπ±α; tanx=tanα-এ x=kπ+α।",
+          "pdf_page": 188,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "একই ফাংশনের একাধিক কোণ থাকে।",
+          "pdf_page": 188,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• sin= r, cos= r, tan= rসমীকরণের সমাধান করতে পারবেন,",
+          "pdf_page": 188
+        },
+        {
+          "text": "• অপ্রাসঙ্গিক মূল চিহ্নিত করতে পারবেন।",
+          "pdf_page": 188
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_6_recall01",
+          "question": "cosx=১-এর সাধারণ সমাধান কী?",
+          "answer": "x=২kπ।",
+          "source_pdf_page": 188,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0188.webp",
+      "source_pdf_pages": [
+        188,
+        190
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0188_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0188_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0188_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0188_04",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0189_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0190_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0191_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0191_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0192_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0193_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0194_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0195_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অপ্রাসঙ্গিক মূল (Extraneous roots): ত্রিকোণমিতিক সমীকরণের সমাধান একাধিক পদ্ধতিতে করা যায়।",
+            "pdf_page": 190,
+            "bbox_normalized": [
+              0.11765,
+              0.59721,
+              0.88803,
+              0.67145
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাধানের পদ্ধতিগুলো ভিন্ন হলেও প্রকৃতপক্ষে সমাধানগুলো থেকে অভিন্ন কোণসমূহ পাওয়া যায়।",
+            "pdf_page": 190,
+            "bbox_normalized": [
+              0.11765,
+              0.59721,
+              0.88803,
+              0.67145
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু কোনো কোনো ক্ষেত্রে ত্রুটিপূর্ণ পদ্ধতির জন্য সমাধানের সাথে এমন কতকগুলো মূল পাওয়া যায় যেগুলো প্রদত্ত সমীকরণকে সিদ্ধ করে না।",
+            "pdf_page": 190,
+            "bbox_normalized": [
+              0.11765,
+              0.59721,
+              0.88803,
+              0.67145
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেখানেn-এর মান শূন্য অথবা যে কোন অখন্ড সংখ্যা (ধনাত্মক বা ঋণাত্মক)।",
+            "pdf_page": 190,
+            "bbox_normalized": [
+              0.11765,
+              0.09297,
+              0.71078,
+              0.14785
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অপ্রাসঙ্গিক মূল (Extraneous roots): ত্রিকোণমিতিক সমীকরণের সমাধান একাধিক পদ্ধতিতে করা যায়।",
+            "pdf_page": 190,
+            "bbox_normalized": [
+              0.11765,
+              0.59721,
+              0.88803,
+              0.67145
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাধানের পদ্ধতিগুলো ভিন্ন হলেও প্রকৃতপক্ষে সমাধানগুলো থেকে অভিন্ন কোণসমূহ পাওয়া যায়।",
+            "pdf_page": 190,
+            "bbox_normalized": [
+              0.11765,
+              0.59721,
+              0.88803,
+              0.67145
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু কোনো কোনো ক্ষেত্রে ত্রুটিপূর্ণ পদ্ধতির জন্য সমাধানের সাথে এমন কতকগুলো মূল পাওয়া যায় যেগুলো প্রদত্ত সমীকরণকে সিদ্ধ করে না।",
+            "pdf_page": 190,
+            "bbox_normalized": [
+              0.11765,
+              0.59721,
+              0.88803,
+              0.67145
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেখানেn-এর মান শূন্য অথবা যে কোন অখন্ড সংখ্যা (ধনাত্মক বা ঋণাত্মক)।",
+            "pdf_page": 190,
+            "bbox_normalized": [
+              0.11765,
+              0.09297,
+              0.71078,
+              0.14785
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একই ফাংশনের একাধিক কোণ থাকে।"
+      ],
+      "memory_cue": "একই ফাংশনের একাধিক কোণ থাকে।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "sinθ= r, cosθ= r, tanθ= r সমীকরণের সমাধান",
+      "overview_en": "sin, cos ও tan সমীকরণের সাধারণ সমাধানে মূল কোণ ও পর্যায় ব্যবহার হয়।",
+      "memory_cue_en": "The same function has multiple angles.",
+      "description_blocks_en": [
+        {
+          "text": "x=kπ+(−1)ᵏα in sinx=sinα. cosx=cosα at x=2kπ±α; x=kπ+α in tanx=tanα.",
+          "pdf_page": 188,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_6_recall01",
+          "question": "What is the general solution of cosx=1?",
+          "answer": "x=২kπ।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_6_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "6.7",
+      "title": "কয়েকটি বিশেষ ক্ষেত্রে ত্রিকোণমিতিক সমীকরণের সমাধান",
+      "printed_page": 182,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 195,
+      "heading_line": 132,
+      "heading_bbox": [
+        0.11882,
+        0.60255,
+        0.22247,
+        0.62285
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_7",
+      "pdf_page_end": 197,
+      "overview": "বিশেষ ত্রিকোণমিতিক সমীকরণকে উৎপাদক, অভেদ বা প্রতিস্থাপনে সহজ করা যায়।",
+      "description_blocks": [
+        {
+          "text": "কোনো ত্রিকোণমিতিক রাশি দিয়ে ভাগ করার আগে সেটি শূন্য হলে আলাদা সমাধান আছে কি না দেখো। সাধারণ সমাধানে পর্যাবৃত্ততার পূর্ণসংখ্যা যোগ করো, তারপর প্রদত্ত পরিসর ছেঁকে নাও।",
+          "pdf_page": 195,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ভাগ করে শূন্য-উৎপাদকের সমাধান হারিয়ো না।",
+          "pdf_page": 195,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• sin= 1 হলে সমীকরণের সমাধান নির্ণয় করতে পারবেন,",
+          "pdf_page": 195
+        },
+        {
+          "text": "• cos= 1 হলে সমীকরণের সমাধান নির্ণয় করতে পারবেন।",
+          "pdf_page": 195
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_7_recall01",
+          "question": "sin x=০-এর সাধারণ সমাধান কী?",
+          "answer": "x=kπ, k পূর্ণসংখ্যা।",
+          "source_pdf_page": 195,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0195.webp",
+      "source_pdf_pages": [
+        195
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "ভাগ করে শূন্য-উৎপাদকের সমাধান হারিয়ো না।"
+      ],
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0195_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0196_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0197_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0197_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো ত্রিকোণমিতিক রাশি দিয়ে ভাগ করার আগে সেটি শূন্য হলে আলাদা সমাধান আছে কি না দেখো। সাধারণ সমাধানে পর্যাবৃত্ততার পূর্ণসংখ্যা যোগ করো, তারপর প্রদত্ত পরিসর ছেঁকে নাও।",
+            "pdf_page": 195,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "ভাগ করে শূন্য-উৎপাদকের সমাধান হারিয়ো না।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Solution of trigonometric equations in some special cases",
+      "overview_en": "Special trigonometric equations can be simplified by factoring, differentiating, or substituting.",
+      "memory_cue_en": "Do not lose the zero-product solution by division.",
+      "description_blocks_en": [
+        {
+          "text": "Before dividing by a trigonometric expression, see if there is a different solution if it is zero. Add the integer number of cycles to the general solution, then filter the given range.",
+          "pdf_page": 195,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_7_recall01",
+          "question": "What is the general solution of sin x=0?",
+          "answer": "x=kπ, k পূর্ণসংখ্যা।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_7_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "6.8",
+      "title": "নির্দিষ্ট ব্যবধিতে ত্রিকোণমিতিক সমীকরণের সমাধান",
+      "printed_page": 184,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 197,
+      "heading_line": 23,
+      "heading_bbox": [
+        0.11882,
+        0.56406,
+        0.22259,
+        0.58436
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_8",
+      "pdf_page_end": 201,
+      "overview": "নির্দিষ্ট ব্যবধির সমাধান সাধারণ সমাধান থেকে শর্ত মেনে বেছে নিতে হয়।",
+      "description_blocks": [
+        {
+          "text": "পূর্ণসংখ্যা k-এর সম্ভাব্য মান বের করো। ব্যবধির প্রান্ত অন্তর্ভুক্ত কি না ও ফাংশন সেখানে সংজ্ঞায়িত কি না পরীক্ষা করো।",
+          "pdf_page": 197,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সাধারণ সমাধান → ব্যবধির ছাঁকনি।",
+          "pdf_page": 197,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• কোনো নির্দিষ্ট ব্যবধিতে ত্রিকোণমিতিক সমীকরণের সমাধানকরতে পারবেন।",
+          "pdf_page": 197
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_8_recall01",
+          "question": "০≤x<২π-এ sinx=০-এর মান কী?",
+          "answer": "০ ও π।",
+          "source_pdf_page": 197,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0197.webp",
+      "source_pdf_pages": [
+        197
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0197_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0197_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0198_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0199_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0200_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0201_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পূর্ববর্তী পাঠগুলোতে ত্রিকোণমিতিক সমীকরণের সমাধান অর্থাৎ অজানা কোণের জন্য প্রাপ্ত সমস্ত মান একটি রাশির সাহায্যে প্রকাশ করা হয়েছিল।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.11765,
+              0.77691,
+              0.88798,
+              0.83176
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পূর্ববর্তী পাঠগুলোতে ত্রিকোণমিতিক সমীকরণের সমাধান অর্থাৎ অজানা কোণের জন্য প্রাপ্ত সমস্ত মান একটি রাশির সাহায্যে প্রকাশ করা হয়েছিল।",
+            "pdf_page": 197,
+            "bbox_normalized": [
+              0.11765,
+              0.77691,
+              0.88798,
+              0.83176
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সাধারণ সমাধান → ব্যবধির ছাঁকনি।"
+      ],
+      "memory_cue": "সাধারণ সমাধান → ব্যবধির ছাঁকনি।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "নির্দিষ্ট ব্যবধিতে ত্রিকোণমিতিক সমীকরণের সমাধান",
+      "overview_en": "The solution of the specific period is to be chosen according to the conditions from the general solution.",
+      "memory_cue_en": "General solution → interval filtering.",
+      "description_blocks_en": [
+        {
+          "text": "Find the possible values ​​of the integer k. Check whether the range contains the edge and whether the function is defined there.",
+          "pdf_page": 197,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_8_recall01",
+          "question": "What is the value of sinx=0 for 0≤x<2π?",
+          "answer": "0 and π."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_8_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "6.9",
+      "title": "ব্যবহারিক",
+      "printed_page": 188,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 201,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.11961,
+        0.10527,
+        0.222,
+        0.12558
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch06",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_9",
+      "pdf_page_end": 211,
+      "overview": "একই অক্ষে ফাংশন ও বিপরীতের গ্রাফ y=x রেখার প্রতি প্রতিফলিত হয়।",
+      "description_blocks": [
+        {
+          "text": "প্রথমে মূল ফাংশনের উপযুক্ত সীমিত ডোমেন নাও। গ্রাফের প্রতিটি (a,b) বিন্দুর বিপরীতে (b,a) বসাও।",
+          "pdf_page": 201,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ডোমেন ও রেঞ্জ বিনিময় হয়।",
+          "pdf_page": 201,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বিপরীত ত্রিকোণমিতিক ফাংশনের লেখচিত্র অঙ্কন করতে পারবেন,",
+          "pdf_page": 201
+        },
+        {
+          "text": "• একই ছক কাগজে ত্রিকোণমিতিক ফাংশন এবং এর বিপরীত ফাংশনের লেখচিত্র অঙ্কন করতে পারবেন।",
+          "pdf_page": 201
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_9_recall01",
+          "question": "y=sinx-এর পুরো গ্রাফের প্রতিফলন একক inverse function?",
+          "answer": "না; ডোমেন সীমিত করা লাগে।",
+          "source_pdf_page": 201,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0201.webp",
+      "source_pdf_pages": [
+        201,
+        203,
+        204
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0201_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0202_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0203_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0204_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0205_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0205_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0205_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0206_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0207_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0207_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0208_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0208_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0209_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0210_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0211_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রয়োজনীয় উপকরণ: ছক কাগজ, সরু শিষযুক্ত পেন্সিল, স্কেল, ইরেজার, শার্পনার, সায়েন্টিফিক ক্যালকুলেটর ইত্যাদি।",
+            "pdf_page": 201,
+            "bbox_normalized": [
+              0.11765,
+              0.50933,
+              0.86372,
+              0.64725
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই ছক কাগজে ত্রিকোণমিতিক ফাংশন এবং এর বিপরীত ফাংশনের লেখচিত্র অঙ্কন একই ছক কাগজে কোনো ত্রিকোণমিতিক ফাংশন এবং এর বিপরীত ফাংশনের লেখচিত্র অঙ্কন করতে হলে নিম্নের বিষয়ের প্রতি লক্ষ্য রাখা প্রয়োজন।",
+            "pdf_page": 203,
+            "bbox_normalized": [
+              0.11765,
+              0.84539,
+              0.88801,
+              0.90055
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "o মূল ফাংশনের ডোমেন ও রেঞ্জ এবং সেটি কোন কোন ব্যবধিতে এক-এক তা নির্ধারণ করতে হবে।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88802,
+              0.12808
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রয়োজনীয় উপকরণ: ছক কাগজ, সরু শিষযুক্ত পেন্সিল, স্কেল, ইরেজার, শার্পনার, সায়েন্টিফিক ক্যালকুলেটর ইত্যাদি।",
+            "pdf_page": 201,
+            "bbox_normalized": [
+              0.11765,
+              0.50933,
+              0.86372,
+              0.64725
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই ছক কাগজে ত্রিকোণমিতিক ফাংশন এবং এর বিপরীত ফাংশনের লেখচিত্র অঙ্কন একই ছক কাগজে কোনো ত্রিকোণমিতিক ফাংশন এবং এর বিপরীত ফাংশনের লেখচিত্র অঙ্কন করতে হলে নিম্নের বিষয়ের প্রতি লক্ষ্য রাখা প্রয়োজন।",
+            "pdf_page": 203,
+            "bbox_normalized": [
+              0.11765,
+              0.84539,
+              0.88801,
+              0.90055
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "o মূল ফাংশনের ডোমেন ও রেঞ্জ এবং সেটি কোন কোন ব্যবধিতে এক-এক তা নির্ধারণ করতে হবে।",
+            "pdf_page": 204,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88802,
+              0.12808
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ডোমেন ও রেঞ্জ বিনিময় হয়।"
+      ],
+      "memory_cue": "ডোমেন ও রেঞ্জ বিনিময় হয়।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "practical",
+      "overview_en": "The graph of functions and inverses on the same axis is reflected to the line y=x.",
+      "memory_cue_en": "Domain and range are interchanged.",
+      "description_blocks_en": [
+        {
+          "text": "First take the appropriate finite domain of the original function. Plot (b,a) opposite each (a,b) point on the graph.",
+          "pdf_page": 201,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_9_recall01",
+          "question": "The reflection of the entire graph of y=sinx is a single inverse function?",
+          "answer": "না; ডোমেন সীমিত করা লাগে।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_6_9_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    }
+  ]
+}

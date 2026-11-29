@@ -6,6 +6,7 @@
   "pdf_page_end": 21,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "রসায়নের ধারণা",
   "book_id": "ssc_chemistry_bn_2026",
   "lessons": [
     {
@@ -253,7 +254,25 @@
       ],
       "memory_cue": "পদার্থ + পরিবর্তন + শক্তি।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রসায়নের ধারণা",
+      "overview_en": "Chemistry deals with the composition, religion and transformation of matter and associated energies.",
+      "memory_cue_en": "Matter + Change + Energy.",
+      "description_blocks_en": [
+        {
+          "text": "Changes in visible color, heat, or gas can be explained by changes in the particle layer. Separate the observation and its cause.",
+          "pdf_page": 8,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_1_1_recall01",
+          "question": "Is melting ice and burning paper the same change?",
+          "answer": "না; প্রথমটি ভৌত, দ্বিতীয়টি রাসায়নিক।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_1_2",
@@ -487,7 +506,25 @@
       ],
       "memory_cue": "ধর্ম বুঝে প্রয়োগ বোঝো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রসায়নের পরিধি বা ক্ষেত্রসমূহ",
+      "overview_en": "Chemistry is related to food, environment, materials, energy and medicine.",
+      "memory_cue_en": "Understand the application of religion.",
+      "description_blocks_en": [
+        {
+          "text": "একই রাসায়নিক ধারণা গবেষণাগার ও শিল্পে ভিন্ন পরিসরে প্রয়োগ হয়। ব্যবহার বুঝতে পদার্থের ধর্ম ও পরিবর্তন চিনতে হয়।",
+          "pdf_page": 10,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_1_2_recall01",
+          "question": "Why is chemistry needed in water treatment?",
+          "answer": "To understand the process of mixing and microbial control."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_1_3",
@@ -708,7 +745,25 @@
       ],
       "memory_cue": "একই ঘটনার একাধিক স্তরের ব্যাখ্যা থাকতে পারে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রসায়নের সাথে বিজ্ঞানের অন্যান্য শাখার সম্পর্ক",
+      "overview_en": "রসায়ন পদার্থবিজ্ঞান, জীববিজ্ঞান ও অন্যান্য বিজ্ঞানের সঙ্গে যুক্ত।",
+      "memory_cue_en": "একই ঘটনার একাধিক স্তরের ব্যাখ্যা থাকতে পারে।",
+      "description_blocks_en": [
+        {
+          "text": "The energy levels of atoms are related to physics and the reactions of living cells are related to biology. Although separate branches, they work together in practical processes.",
+          "pdf_page": 12,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_1_3_recall01",
+          "question": "What is the field of chemical processes in living cells?",
+          "answer": "biochemistry"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_1_4",
@@ -934,7 +989,25 @@
       ],
       "memory_cue": "পদার্থের নাম নয়—ধর্ম ও ব্যবহার বিচার করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Importance of chemistry lessons",
+      "overview_en": "Learning chemistry helps judge the uses and effects of everyday substances.",
+      "memory_cue_en": "Not the name of substance—judge religion and practice.",
+      "description_blocks_en": [
+        {
+          "text": "পণ্য তৈরি, মান যাচাই ও দূষণ নিয়ন্ত্রণে রাসায়নিক জ্ঞান দরকার। কোনো পদার্থের উপকার ও ক্ষতি তার ধর্ম, মাত্রা ও ব্যবহারের ওপর নির্ভর করে।",
+          "pdf_page": 13,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_1_4_recall01",
+          "question": "What is the purpose of quality control in chemistry?",
+          "answer": "পণ্যের উপাদান ও প্রয়োজনীয় মান নিশ্চিত করা।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_1_5",
@@ -1191,7 +1264,25 @@
       ],
       "memory_cue": "একবারে কী বদলানো হচ্ছে তা নির্দিষ্ট রাখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রসায়নে অনুসন্ধান বা গবেষণা প্রক্রিয়া",
+      "overview_en": "বৈজ্ঞানিক অনুসন্ধানে প্রশ্ন থেকে পরীক্ষা ও তথ্যভিত্তিক সিদ্ধান্তে পৌঁছানো হয়।",
+      "memory_cue_en": "Specify what is being changed at a time.",
+      "description_blocks_en": [
+        {
+          "text": "Design experiments with controlled variables by generating testable hypotheses. See if the results repeat themselves and if there are alternative explanations.",
+          "pdf_page": 14,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_1_5_recall01",
+          "question": "Why are control variables needed?",
+          "answer": "চাওয়া পরিবর্তনের প্রভাব আলাদা করতে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_1_6",
@@ -1449,7 +1540,25 @@
       ],
       "memory_cue": "পরিচয় ও ঝুঁকি জেনে কাজ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রসায়ন পরীক্ষাগারের ব্যবহার ও নিরাপত্তা",
+      "overview_en": "The hazards of materials and equipment use in the laboratory must first be understood.",
+      "memory_cue_en": "Know identity and risk.",
+      "description_blocks_en": [
+        {
+          "text": "লেবেল, বিপদচিহ্ন ও নির্দেশনা অনুসরণ করো। সরাসরি স্বাদ নেওয়া, মুখ দিয়ে পিপেট টানা বা অজানা পদার্থ মেশানো পরীক্ষার গ্রহণযোগ্য পদ্ধতি নয়।",
+          "pdf_page": 16,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_1_6_recall01",
+          "question": "Is it correct to confirm the identity of a solution by smelling or tasting it?",
+          "answer": "না; নির্ধারিত পরীক্ষাপদ্ধতি অনুসরণ করতে হয়।"
+        }
+      ]
     }
   ]
 }

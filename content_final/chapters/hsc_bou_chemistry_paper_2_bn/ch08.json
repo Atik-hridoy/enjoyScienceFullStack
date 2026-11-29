@@ -6,6 +6,7 @@
   "pdf_page_end": 352,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "শিল্প বর্জ্য ও পরিবেশ দূষণ",
   "book_id": "hsc_bou_chemistry_paper_2_bn",
   "lessons": [
     {
@@ -250,7 +251,25 @@
       ],
       "memory_cue": "দূষক শনাক্ত করে শোধন বাছো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Description of pollutants from cement, urea, leather, textile and dyeing industries",
+      "overview_en": "শিল্পভেদে বর্জ্যের প্রকৃতি আলাদা হয়।",
+      "memory_cue_en": "Pollutants are identified and treated.",
+      "description_blocks_en": [
+        {
+          "text": "Dust in cement, salt in dyeing and specific chemical load in tanning can be important. One general method does not handle all wastes.",
+          "pdf_page": 334,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_8_1_recall01",
+          "question": "If the color of colored waste goes away, all the pollution?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "8.2",
@@ -494,7 +513,25 @@
       ],
       "memory_cue": "কণা আটকানো ও gas শোষণ আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Air pollution control strategy",
+      "overview_en": "বায়ুদূষণ নিয়ন্ত্রণে কণা ও gas-এর আলাদা সংগ্রহপদ্ধতি দরকার।",
+      "memory_cue_en": "Particle trapping and gas absorption are different.",
+      "description_blocks_en": [
+        {
+          "text": "In filter or electrostatic precipitator particles, the scrubber can operate in suitable gas. Resource efficiency and collector maintenance are essential.",
+          "pdf_page": 337,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_8_2_recall01",
+          "question": "electrostatic precipitator কীভাবে ধূলি ধরে?",
+          "answer": "Attracts particles and pulls the collection."
+        }
+      ]
     },
     {
       "number": "8.3",
@@ -746,7 +783,25 @@
       ],
       "memory_cue": "ধাপের উদ্দেশ্য ও performance যাচাই।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ইটিপি'র কার্যপ্রণালীর মূলনীতি",
+      "overview_en": "ETP বর্জ্যের প্রকৃতি অনুযায়ী ভৌত, রাসায়নিক ও জৈব ধাপ মিলিয়ে কাজ করে।",
+      "memory_cue_en": "ধাপের উদ্দেশ্য ও performance যাচাই।",
+      "description_blocks_en": [
+        {
+          "text": "The functions of screening, neutralization, coagulation and biological treatment are different. Simply having a plant without operational monitoring is not enough.",
+          "pdf_page": 339,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_8_3_recall01",
+          "question": "neutralization ধাপ কী নিয়ন্ত্রণ করে?",
+          "answer": "Acidity-alkalinity or pH."
+        }
+      ]
     },
     {
       "number": "8.4",
@@ -1001,7 +1056,25 @@
       ],
       "memory_cue": "উপাদানভিত্তিক বাছাই।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "আয়রন, অ্যালুমিনিয়াম কপার, কাঁচ ও প্লাস্টিকের রিসাইকেল প্রণালী",
+      "overview_en": "recycling-এ সংগ্রহ, বাছাই ও পুনঃপ্রক্রিয়ায় উপাদান পুনর্ব্যবহার হয়।",
+      "memory_cue_en": "উপাদানভিত্তিক বাছাই।",
+      "description_blocks_en": [
+        {
+          "text": "metal, glass ও plastic-এর route আলাদা। সব মিশ্র plastic একসঙ্গে পুনর্গঠন করলে মান নষ্ট হতে পারে।",
+          "pdf_page": 341,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_8_4_recall01",
+          "question": "recycling-এ separation দরকার কেন?",
+          "answer": "ভিন্ন উপাদানের গুণ ও processing আলাদা।"
+        }
+      ]
     },
     {
       "number": "8.5",
@@ -1226,7 +1299,25 @@
       ],
       "memory_cue": "শুধু recycling নয়, ব্যবহার কমানোও গুরুত্বপূর্ণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Social and environmental importance of iron, aluminum, copper, glass, paper and plastic recycling",
+      "overview_en": "Recycling can help reduce raw material, energy and waste pressures.",
+      "memory_cue_en": "শুধু recycling নয়, ব্যবহার কমানোও গুরুত্বপূর্ণ।",
+      "description_blocks_en": [
+        {
+          "text": "সুবিধা বাস্তব সংগ্রহ-পরিবহন-প্রক্রিয়ার ওপর নির্ভর করে। reduce ও reuse-ও সম্পদ ব্যবস্থাপনার অংশ।",
+          "pdf_page": 345,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_8_5_recall01",
+          "question": "reuse ও recycling এক কি?",
+          "answer": "No; In reuse, the original material is used again, in recycling, the material is reprocessed."
+        }
+      ]
     },
     {
       "number": "8.6",
@@ -1434,7 +1525,25 @@
       ],
       "memory_cue": "পর্যবেক্ষণ ≠ অনুমিত পরিমাণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Preparation of reports on air pollution monitoring of brick kilns",
+      "overview_en": "ইটখোলার দূষণ প্রতিবেদন পর্যবেক্ষণ ও তথ্য আলাদা করে লিখতে হয়।",
+      "memory_cue_en": "Observation ≠ Estimated quantity.",
+      "description_blocks_en": [
+        {
+          "text": "স্থান, উৎস, আবহাওয়া ও পরিমাপপদ্ধতি উল্লেখ করো। ধোঁয়া দেখা আর pollutant concentration-এর সঠিক মাপ পাওয়া এক নয়।",
+          "pdf_page": 348,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_8_6_recall01",
+          "question": "Why write time and place in the report?",
+          "answer": "To make situations and outcomes comparable."
+        }
+      ]
     },
     {
       "number": "8.7",
@@ -1647,7 +1756,25 @@
       ],
       "memory_cue": "উৎপাদনক্ষমতা ও মোট প্রভাব আলাদা তুলনা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "কয়লাভিত্তিক বিদ্যুৎ কেন্দ্রের সুবিধা ও অসুবিধা",
+      "overview_en": "Coal-fired power comes with stable energy production and emissions and waste costs.",
+      "memory_cue_en": "Productivity and total impact are separate comparisons.",
+      "description_blocks_en": [
+        {
+          "text": "CO₂, particulate ও অন্যান্য pollutant নিয়ন্ত্রণের প্রয়োজন হয়। সুবিধা-অসুবিধায় জ্বালানি, পানি, ছাই ও পরিবেশ একসঙ্গে দেখো।",
+          "pdf_page": 350,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_8_7_recall01",
+          "question": "দহন-পরবর্তী ash-এর ব্যবস্থাপনা দরকার কেন?",
+          "answer": "বায়ু, পানি ও মাটির দূষণ নিয়ন্ত্রণে।"
+        }
+      ]
     }
   ]
 }

@@ -6,6 +6,7 @@
   "pdf_page_end": 194,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "পরিমাণগত রসায়ন/রাসায়নিক গণনা",
   "book_id": "hsc_bou_chemistry_paper_2_bn",
   "lessons": [
     {
@@ -312,7 +313,25 @@
         "particles",
         "molarity"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রাসায়নিক গণনা ও ঘনমাত্রা",
+      "overview_en": "Chemical calculations involve conversion to mass, moles, particles and concentration.",
+      "memory_cue_en": "First make the mole bridge.",
+      "description_blocks_en": [
+        {
+          "text": "Match mL to L and g to required mass units. Molarity is the volume of the entire solution.",
+          "pdf_page": 152,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_1_recall01",
+          "question": "০.৫ mol দ্রব ২ L দ্রবণে concentration কত?",
+          "answer": "0.25 mol L⁻¹."
+        }
+      ]
     },
     {
       "number": "4.2",
@@ -586,7 +605,25 @@
       "formula_ids": [
         "moles"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Calculations based on chemical equations",
+      "overview_en": "The coefficients of the balanced equation give the mole ratio.",
+      "memory_cue_en": "সহগ ভরের সরাসরি অনুপাত নয়।",
+      "description_blocks_en": [
+        {
+          "text": "প্রদত্ত রাশি মোলে বদলে limiting reagent নির্ধারণ করো। gas volume অনুপাতের জন্য একই p,T এবং উপযুক্ত gas model লাগে।",
+          "pdf_page": 161,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_2_recall01",
+          "question": "What is mol H₂O/mol O₂ in 2H₂+O₂→2H₂O?",
+          "answer": "২।"
+        }
+      ]
     },
     {
       "number": "4.3",
@@ -844,7 +881,25 @@
       ],
       "memory_cue": "mass ratio থেকে mole ratio।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Percentages of elements in the compound",
+      "overview_en": "শতকরা উপাদান থেকে empirical formula-এর অনুপাত পাওয়া যায়।",
+      "memory_cue_en": "mass ratio থেকে mole ratio।",
+      "description_blocks_en": [
+        {
+          "text": "Divide the mass of each element by the atomic molar mass, then round down to the smallest ratio. Molar mass is also needed to get molecular formula.",
+          "pdf_page": 170,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_3_recall01",
+          "question": "empirical CH₂ ও molar mass ২৮ হলে molecular formula কী?",
+          "answer": "C₂H₄।"
+        }
+      ]
     },
     {
       "number": "4.4",
@@ -1139,7 +1194,25 @@
       ],
       "memory_cue": "জারক গ্রহণ করে, বিজারক ত্যাগ করে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Oxidation",
+      "overview_en": "জারণে ইলেকট্রন ত্যাগ ও বিজারণে গ্রহণ ঘটে।",
+      "memory_cue_en": "Accepts oxidisers, releases oxidisers.",
+      "description_blocks_en": [
+        {
+          "text": "বিক্রিয়ায় একটি পদার্থের oxidation number বাড়লে অন্যটির কমে। oxidizing agent নিজে reduced হয়।",
+          "pdf_page": 176,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_4_recall01",
+          "question": "What is Fe²⁺→Fe³⁺?",
+          "answer": "জারণ।"
+        }
+      ]
     },
     {
       "number": "4.5",
@@ -1394,7 +1467,25 @@
       ],
       "memory_cue": "জারণ সংখ্যা ও বাস্তব আধান আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Different theories of oxidation",
+      "overview_en": "অক্সিজেন-হাইড্রোজেন ধারণার চেয়ে electron transfer ও oxidation number অধিক সাধারণ ব্যাখ্যা।",
+      "memory_cue_en": "Oxidation number and actual charge are different.",
+      "description_blocks_en": [
+        {
+          "text": "নিট electron balance মেলালে জারণ-বিজারণ শনাক্ত হয়। oxidation number একটি formal হিসাব, সব সময় প্রকৃত সম্পূর্ণ আধান নয়।",
+          "pdf_page": 181,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_5_recall01",
+          "question": "What is the formal oxidation number of carbon in CH₄?",
+          "answer": "−৪।"
+        }
+      ]
     },
     {
       "number": "4.6",
@@ -1641,7 +1732,25 @@
       "formula_ids": [
         "molarity"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Oxidation titration",
+      "overview_en": "redox titration-এ electron balance থেকে reagent-এর mole ratio বের হয়।",
+      "memory_cue_en": "সমতা → মোল অনুপাত → concentration।",
+      "description_blocks_en": [
+        {
+          "text": "সমীকরণ acidic বা basic পরিবেশে সঠিকভাবে সমতা করো। indicator বা self-indicating endpoint নির্দিষ্ট।",
+          "pdf_page": 187,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_6_recall01",
+          "question": "In all redox titrations the ratio is 1:1?",
+          "answer": "no"
+        }
+      ]
     }
   ]
 }

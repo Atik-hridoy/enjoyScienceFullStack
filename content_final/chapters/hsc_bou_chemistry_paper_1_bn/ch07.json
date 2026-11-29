@@ -6,6 +6,7 @@
   "pdf_page_end": 322,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "কর্মমুখী রসায়ন",
   "book_id": "hsc_bou_chemistry_paper_1_bn",
   "lessons": [
     {
@@ -253,7 +254,25 @@
       ],
       "memory_cue": "মান যাচাইয়ের একাধিক দিক।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Food Safety and Chemistry",
+      "overview_en": "খাদ্য নিরাপত্তায় রাসায়নিক গঠন, দূষণ ও সংরক্ষণের অবস্থা গুরুত্বপূর্ণ।",
+      "memory_cue_en": "মান যাচাইয়ের একাধিক দিক।",
+      "description_blocks_en": [
+        {
+          "text": "Nutrient quality, purity and microbiological safety are different issues. Just because it looks good doesn't guarantee the quality of food.",
+          "pdf_page": 274,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_1_recall01",
+          "question": "শুধু রং দেখে খাদ্য নিরাপদ বলা যায়?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "7.2",
@@ -502,7 +521,25 @@
       ],
       "memory_cue": "পচন ধীর করা বনাম জীবাণু ধ্বংস আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "প্রিজার্ভেটিভস ও এর খাদ্য সংরক্ষণ কৌশল",
+      "overview_en": "সংরক্ষণে জীবাণুর বৃদ্ধি ও রাসায়নিক অবক্ষয় কমানো হয়।",
+      "memory_cue_en": "Slowing down decomposition versus destroying microbes is different.",
+      "description_blocks_en": [
+        {
+          "text": "Heat, cooling, water availability and approved preservatives work differently. The appropriate dosage and application of the substance is specific.",
+          "pdf_page": 278,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_2_recall01",
+          "question": "লবণ বা চিনি কীভাবে সাহায্য করতে পারে?",
+          "answer": "Slows down the growth of some bacteria by reducing usable water."
+        }
+      ]
     },
     {
       "number": "7.3",
@@ -766,7 +803,25 @@
       ],
       "memory_cue": "খাদ্যভেদে validated প্রক্রিয়া।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "কৌটাজাতকরণ (দেশি ফল ও সবজির কৌটাজাতকরণ)",
+      "overview_en": "ফল-সবজির canning-এ উপযুক্ত heat processing ও sealed packaging একসঙ্গে লাগে।",
+      "memory_cue_en": "Validated process for food.",
+      "description_blocks_en": [
+        {
+          "text": "খাদ্যের অম্লতা ও গঠন প্রক্রিয়ার শর্ত নির্ধারণ করে। শুধু কৌটা বন্ধ করলেই নিরাপদ সংরক্ষণ নিশ্চিত হয় না।",
+          "pdf_page": 283,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_3_recall01",
+          "question": "কেন সব খাদ্যে একই canning শর্ত নয়?",
+          "answer": "অম্লতা, তাপপ্রবেশ ও জীবাণুর ঝুঁকি ভিন্ন।"
+        }
+      ]
     },
     {
       "number": "7.4",
@@ -1001,7 +1056,25 @@
       ],
       "memory_cue": "বদ্ধ পাত্র একা নিরাপত্তার প্রমাণ নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Koutazatkaran (Fish and Meat Koutazataran)",
+      "overview_en": "Microbial control and heat penetration are particularly important in fish and meat cutting.",
+      "memory_cue_en": "A closed container alone is not proof of safety.",
+      "description_blocks_en": [
+        {
+          "text": "A low-acid diet rich in protein cannot be assumed to be effective. Both processing and packet integrity are required.",
+          "pdf_page": 289,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_4_recall01",
+          "question": "Why is the seal of the pack important?",
+          "answer": "To prevent re-contamination after the procedure."
+        }
+      ]
     },
     {
       "number": "7.5",
@@ -1231,7 +1304,25 @@
       ],
       "memory_cue": "উপাদান ও পদ্ধতির সম্পর্ক বোঝো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Preparation and preservation of milk and various food products from milk",
+      "overview_en": "Proteins, fats, sugars and water form a mixed/colloidal structure in milk.",
+      "memory_cue_en": "উপাদান ও পদ্ধতির সম্পর্ক বোঝো।",
+      "description_blocks_en": [
+        {
+          "text": "Fermentation is used in curd, fat separation in ghee and protein coagulation in cheese. Pasteurization and sterilization are not the same process.",
+          "pdf_page": 293,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_5_recall01",
+          "question": "What happens to lactose in making yogurt?",
+          "answer": "অণুজীবের মাধ্যমে প্রধানত lactic acid-এ রূপান্তরিত হয়।"
+        }
+      ]
     },
     {
       "number": "7.6",
@@ -1484,7 +1575,25 @@
       ],
       "memory_cue": "সুগন্ধ, বাহক ও স্থায়িত্বের কাজ আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "টয়লেট্রিজ ও পারফিউমারি: গোলাপ জল, হেয়ার অয়েল, টেলকম পাউডার প্রস্তুতির পদ্ধতি",
+      "overview_en": "Rose water, oil and powder require different techniques of collecting and mixing the ingredients.",
+      "memory_cue_en": "সুগন্ধ, বাহক ও স্থায়িত্বের কাজ আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "Distillation in volatile aromas and solubility in oil-based products is important. Cosmetic products cannot be mistaken for food or medicine.",
+          "pdf_page": 300,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_6_recall01",
+          "question": "What techniques are useful in collecting the volatile fragrance of roses?",
+          "answer": "Suitable distillation or steam distillation."
+        }
+      ]
     },
     {
       "number": "7.7",
@@ -1736,7 +1845,25 @@
       ],
       "memory_cue": "দুই অমিশ্র তরলকে স্থিতিশীলভাবে ছড়ানো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "টয়লেট্রিজ ও পারফিউমারি: স্নো, কোল্ড ক্রিম, লিপস্টিক প্রস্তুতির পদ্ধতি",
+      "overview_en": "ক্রিম ও lipstick-এ তেল, wax, পানি ও অন্যান্য উপাদানের বিন্যাস গুরুত্বপূর্ণ।",
+      "memory_cue_en": "দুই অমিশ্র তরলকে স্থিতিশীলভাবে ছড়ানো।",
+      "description_blocks_en": [
+        {
+          "text": "emulsion-এ এক তরল অন্যটিতে ক্ষুদ্র কণায় ছড়ানো থাকে। emulsion স্থিতিশীলতায় emulsifier কাজ করে।",
+          "pdf_page": 304,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_7_recall01",
+          "question": "Cold cream can be real molecular solution or emulsion?",
+          "answer": "Emulsion।"
+        }
+      ]
     },
     {
       "number": "7.8",
@@ -1979,7 +2106,25 @@
       ],
       "memory_cue": "উপাদানভেদে ধর্ম ও প্রভাব আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "টয়লেট্রিজ ও পারফিউমারি: আফটারসেভ, মেহেদি প্রস্তুতির পদ্ধতি",
+      "overview_en": "আফটারশেভ ও মেহেদির পণ্য ভিন্ন দ্রবণ ও রঙের chemistry ব্যবহার করে।",
+      "memory_cue_en": "উপাদানভেদে ধর্ম ও প্রভাব আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "দ্রাবক, সুগন্ধ ও রঞ্জক আলাদা কাজ করে। প্রাকৃতিক উৎস হলেই সব উপাদান সর্বাবস্থায় নিরাপদ—এ ধারণা সঠিক নয়।",
+          "pdf_page": 308,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_8_recall01",
+          "question": "Which is known as the main dye of henna?",
+          "answer": "Lawsone।"
+        }
+      ]
     },
     {
       "number": "7.9",
@@ -2207,6 +2352,24 @@
       "formula_ids": [],
       "external_reference_ids": [
         "cdc_cleaners"
+      ],
+      "title_en": "Glass cleaner and toilet cleaner",
+      "overview_en": "গ্লাস ও টয়লেট cleaner-এর রাসায়নিক প্রকৃতি আলাদা হতে পারে।",
+      "memory_cue_en": "Follow the product's intended use and label.",
+      "description_blocks_en": [
+        {
+          "text": "Some glass cleaners contain ammonia and toilet cleaners contain acid. Indiscriminate mixing of bleach or other cleaners can produce toxic gases.",
+          "pdf_page": 312,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_9_recall01",
+          "question": "Is it okay to mix bleach and ammonia?",
+          "answer": "No; May contain dangerous chloramine-like gases."
+        }
       ]
     },
     {
@@ -2460,7 +2623,25 @@
       ],
       "memory_cue": "pH কমানো একটি নিয়ন্ত্রণপদ্ধতি।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Vinegar in food preservation",
+      "overview_en": "Dilute acetic acid in vinegar helps lower the pH of food.",
+      "memory_cue_en": "Lowering the pH is a control method.",
+      "description_blocks_en": [
+        {
+          "text": "অম্লতা কিছু জীবাণুর বৃদ্ধিকে বাধা দিতে পারে। সংরক্ষণের কার্যকারিতা খাদ্য ও প্রক্রিয়ানির্ভর; শুধু ভিনেগার দিলেই সব ঝুঁকি দূর নয়।",
+          "pdf_page": 317,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_7_10_recall01",
+          "question": "What is the main acid of vinegar?",
+          "answer": "ইথানয়িক বা অ্যাসিটিক এসিড।"
+        }
+      ]
     }
   ]
 }

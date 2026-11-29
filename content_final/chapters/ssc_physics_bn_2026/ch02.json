@@ -6,6 +6,7 @@
   "pdf_page_end": 66,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "গতি",
   "book_id": "ssc_physics_bn_2026",
   "lessons": [
     {
@@ -280,7 +281,25 @@
       ],
       "memory_cue": "স্থিতি ও গতি আপেক্ষিক।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "স্থিতি এবং গতি",
+      "overview_en": "কোনো প্রসঙ্গ কাঠামোর তুলনায় অবস্থান বদলালে বস্তু গতিশীল।",
+      "memory_cue_en": "Position and speed are relative.",
+      "description_blocks_en": [
+        {
+          "text": "একই বস্তু একটি কাঠামোয় স্থির ও অন্যটিতে গতিশীল হতে পারে। গতি বর্ণনায় অবস্থান, দিক ও সময় নির্দিষ্ট করা প্রয়োজন।",
+          "pdf_page": 39,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_1_recall01",
+          "question": "চলন্ত বাসের যাত্রী পাশের আসনের তুলনায় কেমন?",
+          "answer": "Can remain stationary, although moving relative to the road."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_2_2",
@@ -551,7 +570,25 @@
       ],
       "memory_cue": "গতি চেনার আগে কোন অংশের পথ দেখছ তা ঠিক করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বিভিন্ন প্রকার গতি",
+      "overview_en": "Different modes of motion, rotation and vibration.",
+      "memory_cue_en": "Decide which part of the path you are looking at before you know the speed.",
+      "description_blocks_en": [
+        {
+          "text": "সরল পথে চলা, অক্ষের চারপাশে ঘোরা ও সাম্যাবস্থার দুই পাশে দোলা ভিন্ন বৈশিষ্ট্য প্রকাশ করে। একটি বস্তুর একসঙ্গে একাধিক ধরনের গতি থাকতে পারে।",
+          "pdf_page": 40,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_2_recall01",
+          "question": "What are the two types of motion of moving wheels?",
+          "answer": "Movement of the whole wheel and rotation about the axis."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_2_3",
@@ -819,7 +856,25 @@
       ],
       "memory_cue": "মান একই হলেই ভেক্টর একই নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "স্কেলার ও ভেক্টর রাশি",
+      "overview_en": "Values ​​in scalar are sufficient; Vectors require direction and vector addition rules along with values.",
+      "memory_cue_en": "Vectors are not the same if the values ​​are the same.",
+      "description_blocks_en": [
+        {
+          "text": "mass and time scalars; Displacement, velocity and force vectors. Inverse equal vectors can sum to zero.",
+          "pdf_page": 43,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_3_recall01",
+          "question": "দ্রুতি ভেক্টর কি?",
+          "answer": "না; দ্রুতি স্কেলার।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_2_4",
@@ -1089,7 +1144,25 @@
       ],
       "memory_cue": "পথ গোনো দূরত্বে, শুরু-শেষ দেখো সরণে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Distance and displacement",
+      "overview_en": "দূরত্ব মোট পথের দৈর্ঘ্য; সরণ শুরু থেকে শেষের নির্দেশিত অবস্থান পরিবর্তন।",
+      "memory_cue_en": "Count the distance, see the beginning and the end.",
+      "description_blocks_en": [
+        {
+          "text": "দূরত্ব কখনো ঋণাত্মক হয় না। বদ্ধ পথে ফিরে এলে সরণ শূন্য হয়, যদিও দূরত্ব অশূন্য হতে পারে।",
+          "pdf_page": 44,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_4_recall01",
+          "question": "এক চক্কর শেষে সরণ কত?",
+          "answer": "Returning to the starting point is zero."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_2_5",
@@ -1304,7 +1377,25 @@
       "formula_ids": [
         "velocity"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "speed and velocity",
+      "overview_en": "Speedway crossing rate; Rate of change of velocity gradient.",
+      "memory_cue_en": "গড় দ্রুতি ও গড় বেগে লব আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "Average speed is found by dividing total distance by total time. The total discharge is used at average velocity; The two values ​​are not always equal.",
+          "pdf_page": 45,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_5_recall01",
+          "question": "Can the average round-trip velocity be zero?",
+          "answer": "Yes; If the total discharge is zero."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_2_6",
@@ -1555,7 +1646,25 @@
       "formula_ids": [
         "acceleration"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "acceleration",
+      "overview_en": "বেগ পরিবর্তনের হার ত্বরণ।",
+      "memory_cue_en": "Look at changes in velocity, not just speed.",
+      "description_blocks_en": [
+        {
+          "text": "Velocity changes when either value or direction is changed. So there is acceleration even when rotating in a circle at constant speed.",
+          "pdf_page": 48,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_6_recall01",
+          "question": "সমবেগে সরল চলনে ত্বরণ কত?",
+          "answer": "zero"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_2_7",
@@ -1776,7 +1885,25 @@
         "kinematics2",
         "kinematics3"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "গতির সমীকরণ",
+      "overview_en": "Acceleration has specific relationships between initial velocity, final velocity, time and displacement.",
+      "memory_cue_en": "দিকের চিহ্ন আগে, সংখ্যা বসানো পরে।",
+      "description_blocks_en": [
+        {
+          "text": "Choose the equation without the required unknown by entering the known quantity in the question. These simple formulas cannot be applied directly if the acceleration is not constant.",
+          "pdf_page": 50,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_7_recall01",
+          "question": "Need to know time using v²=u²+2as?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_2_8",
@@ -2061,7 +2188,25 @@
         "kinematics2",
         "kinematics3"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Formula of falling objects",
+      "overview_en": "বায়ুপ্রতিরোধ উপেক্ষায় মুক্তপতনে পৃথিবীপৃষ্ঠের কাছে ত্বরণ প্রায় g।",
+      "memory_cue_en": "g does not change with mass in free fall—in the ideal model.",
+      "description_blocks_en": [
+        {
+          "text": "উপরের দিকে ধনাত্মক ধরলে ত্বরণ −g। সর্বোচ্চ উচ্চতায় বেগ শূন্য হলেও ত্বরণ শূন্য নয়।",
+          "pdf_page": 53,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_8_recall01",
+          "question": "উপরে ছোড়া বস্তুর শীর্ষে ত্বরণের দিক কী?",
+          "answer": "downwards"
+        }
+      ]
     }
   ]
 }

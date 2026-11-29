@@ -6,6 +6,7 @@
   "pdf_page_end": 85,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "নমুনা প্রাণী পরিচিতি",
   "book_id": "hsc_bou_biology_paper_2_bn",
   "lessons": [
     {
@@ -198,7 +199,25 @@
       ],
       "memory_cue": "হাইড্রা: মিঠাপানি, পলিপ, কর্ষিকা ও নিডোসাইট।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "হাইড্রা — শ্রেণিবিন্যাস, স্বভাব ও বাসস্থান",
+      "overview_en": "হাইড্রা মিঠাপানির নিডারিয়া পর্বের সাধারণত একাকী পলিপ।",
+      "memory_cue_en": "Hydra: Freshwater, Polyp, Karshika and Nidocyte.",
+      "description_blocks_en": [
+        {
+          "text": "Attaches to aquatic plants with a base plate, gills around the mouth. Auricular symmetry and gastrovascular cavity are seen within the bilayered body. Gravitational nidocytes help capture prey.",
+          "pdf_page": 39,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_2_1_recall01",
+          "question": "Why is Hydra kept in Nidaria?",
+          "answer": "Nidaria have basic features including specialized stinging cells called nidocytes."
+        }
+      ]
     },
     {
       "number": "2.2",
@@ -448,7 +467,25 @@
       ],
       "memory_cue": "এক গহ্বর, এক মুখ; পরিপাক বাইরে শুরু, কোষের ভেতর শেষ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "হাইড্রা — গঠন, খাদ্য গ্রহণ ও পরিপাক",
+      "overview_en": "In hydra, food enters and undigested parts come out through a stomata.",
+      "memory_cue_en": "এক গহ্বর, এক মুখ; পরিপাক বাইরে শুরু, কোষের ভেতর শেষ।",
+      "description_blocks_en": [
+        {
+          "text": "Karshika catches the prey and brings it to the mouth; Extracellular digestion begins with enzymes in the gastrovascular cavity. Intracellular digestion is then completed in the cells of the gastrodermis. No separate anus.",
+          "pdf_page": 41,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_2_2_recall01",
+          "question": "Is digestion only intracellular in hydra?",
+          "answer": "না; বহিঃকোষীয় ও অন্তঃকোষীয় উভয় পর্যায় আছে।"
+        }
+      ]
     },
     {
       "number": "2.3",
@@ -735,7 +772,25 @@
       ],
       "memory_cue": "মুকুলোদ্গম অযৌন; গ্যামেটের মিলন যৌন প্রজনন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "হাইড্রা — চলন, প্রজনন ও মিথোজীবিতা",
+      "overview_en": "হাইড্রা অবস্থান বদলায়, মুকুল তৈরি করে এবং যৌন প্রজননও করতে পারে।",
+      "memory_cue_en": "Budding is asexual; The union of gametes is sexual reproduction.",
+      "description_blocks_en": [
+        {
+          "text": "In looping or somersault movement, the traction and the baseplate are alternately blocked. A new hydra is formed from the bud. Cohabiting algae on the green hydra's body can benefit both by making light food.",
+          "pdf_page": 47,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_2_3_recall01",
+          "question": "What is the relationship between green hydra and algae?",
+          "answer": "উভয়ের উপকার হলে মিথোজীবী পারস্পরিক সহায়তার সম্পর্ক।"
+        }
+      ]
     },
     {
       "number": "2.4",
@@ -943,7 +998,25 @@
       ],
       "memory_cue": "পূর্ণাঙ্গের বাহ্যিক অঙ্গ আর প্রস্থচ্ছেদের স্তর একই ছবিতে এলোমেলো মেশাবে না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "হাইড্রা — ব্যবহারিক: হাইড্রার স্থায়ী স্লাইড পর্যবেক্ষণ ও চিহ্নিত চিত্র অঙ্কন",
+      "overview_en": "Positions of body wall, cavity and trachea are known on permanent slides of hydra.",
+      "memory_cue_en": "Solid exterior and cross-section layers will not mix randomly in the same image.",
+      "description_blocks_en": [
+        {
+          "text": "Determine first what appears on the full and cross-sectional slides. Distinguish the outer epidermis, inner gastrodermis and middle mesoglia in cross-section.",
+          "pdf_page": 52,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_2_4_recall01",
+          "question": "What is between the two cell layers of the hydra body?",
+          "answer": "মেসোগ্লিয়া।"
+        }
+      ]
     },
     {
       "number": "2.5",
@@ -1165,7 +1238,25 @@
       ],
       "memory_cue": "পতঙ্গের তিন জোড়া পা বক্ষে যুক্ত থাকে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ঘাসফড়িং — শ্রেণিবিন্যাস, স্বভাব ও বাসস্থান, পরিপাক",
+      "overview_en": "Grasshoppers are terrestrial insects with jointed appendages; The body is divided into head, thorax and abdomen.",
+      "memory_cue_en": "The moth has three pairs of legs attached to the thorax.",
+      "description_blocks_en": [
+        {
+          "text": "The thorax has three pairs of legs; Suitable for jumping backwards. Ruminant mouthparts cut and chew plant parts. Food storage, mechanical breakdown and chemical digestion take place in different parts of the esophagus.",
+          "pdf_page": 54,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_2_5_recall01",
+          "question": "Why is the back of the grasshopper bigger?",
+          "answer": "Have strong muscles and good build for jumping."
+        }
+      ]
     },
     {
       "number": "2.6",
@@ -1384,7 +1475,25 @@
       ],
       "memory_cue": "নাম মুখস্থের সঙ্গে অবস্থান ও কাজ জোড়া লাগাও।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ঘাসফড়িং — ব্যবহারিক: ঘাসফড়িং/তেলাপোকা এর মুখোপাঙ্গ শনাক্তকরণ ও চিহ্নিত চিত্র অঙ্কন",
+      "overview_en": "The mouthparts of grasshoppers or cockroaches indicate chewing food.",
+      "memory_cue_en": "Match the position and job with the names memorized.",
+      "description_blocks_en": [
+        {
+          "text": "Compare the position and function of labrum, mandible, maxilla, labium and hypopharynx. Mandible biting-chewing; The maxilla and labium help in grasping and handling food.",
+          "pdf_page": 57,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_2_6_recall01",
+          "question": "What is the main function of the mandible?",
+          "answer": "Cutting and chewing food."
+        }
+      ]
     },
     {
       "number": "2.7",
@@ -1631,7 +1740,25 @@
       ],
       "memory_cue": "হিমোলিম্ফ সংবহন করে; ট্রাকিয়া সরাসরি গ্যাস পৌঁছায়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ঘাসফড়িং — সংবহন, শ্বসন",
+      "overview_en": "Open circulation and tracheal respiration are two separate systems in grasshoppers.",
+      "memory_cue_en": "হিমোলিম্ফ সংবহন করে; ট্রাকিয়া সরাসরি গ্যাস পৌঁছায়।",
+      "description_blocks_en": [
+        {
+          "text": "পৃষ্ঠীয় নালাকার হৃদপিণ্ড হিমোলিম্ফ চালায়। স্পাইরাকল দিয়ে বায়ু ট্রাকিয়া ও ট্রাকিওলে গিয়ে টিস্যুর কাছে পৌঁছায়। মানুষের মতো রক্তের মাধ্যমে অক্সিজেন পরিবহন এদের প্রধান ব্যবস্থা নয়।",
+          "pdf_page": 58,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_2_7_recall01",
+          "question": "What is the main pathway of oxygen in grasshoppers?",
+          "answer": "Tissue from spiracle to trachea-tracheole."
+        }
+      ]
     },
     {
       "number": "2.8",
@@ -1887,7 +2014,25 @@
       ],
       "memory_cue": "ডিম→নিম্ফ→পূর্ণাঙ্গ: অসম্পূর্ণ রূপান্তর, পিউপা নেই।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ঘাসফড়িং — রেচন, প্রজনন",
+      "overview_en": "Malpighian ducts in grasshoppers function in excretion and individual genital reproduction.",
+      "memory_cue_en": "Egg→nymph→adult: incomplete metamorphosis, no pupa.",
+      "description_blocks_en": [
+        {
+          "text": "নালিকা হিমোলিম্ফ থেকে নাইট্রোজেনবর্জ্য খাদ্যনালিতে পাঠায়; মলাশয়ে পানি ও লবণ পুনঃশোষিত হয়। অভ্যন্তরীণ নিষেকের পর ডিম থেকে নিম্ফ হয় এবং নির্মোচনে পূর্ণাঙ্গে পৌঁছায়।",
+          "pdf_page": 63,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_2_8_recall01",
+          "question": "ঘাসফড়িংয়ে পিউপা দশা আছে কি?",
+          "answer": "No; After the nymph stage, the adult is mature."
+        }
+      ]
     },
     {
       "number": "2.9",
@@ -2117,7 +2262,25 @@
       ],
       "memory_cue": "ওমাটিডিয়াম হলো পুঞ্জাক্ষির গঠন ও কার্যগত একক।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Grasshoppers — Formation and sighting techniques of punjakshi",
+      "overview_en": "ঘাসফড়িংয়ের পুঞ্জাক্ষি বহু ওমাটিডিয়াম নিয়ে গঠিত।",
+      "memory_cue_en": "ওমাটিডিয়াম হলো পুঞ্জাক্ষির গঠন ও কার্যগত একক।",
+      "description_blocks_en": [
+        {
+          "text": "প্রতিটি একক নির্দিষ্ট দিকের আলো গ্রহণ করে; সম্মিলিত স্নায়ুসংকেত বিস্তৃত দৃশ্য ও চলন শনাক্তে সাহায্য করে। আলো ও অন্ধকারে আলোর পথ ও এককগুলোর কার্যকর বিচ্ছিন্নতার পার্থক্য দৃষ্টি ব্যাখ্যায় গুরুত্বপূর্ণ।",
+          "pdf_page": 67,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_2_9_recall01",
+          "question": "Does Panjakshi consciously show the full picture of many individuals?",
+          "answer": "No; Signals from different units are coordinated in the nervous system."
+        }
+      ]
     },
     {
       "number": "2.10",
@@ -2375,7 +2538,25 @@
       ],
       "memory_cue": "বাহ্যিক অঙ্গ মনে রাখো: আঁশ, পাখনা, পার্শ্বরেখা, ফুলকার ঢাকনা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রুই ও কার্প — শ্রেণিবিন্যাস, স্বভাব ও বাসস্থান, গঠন",
+      "overview_en": "Rui is a bony freshwater carp.",
+      "memory_cue_en": "বাহ্যিক অঙ্গ মনে রাখো: আঁশ, পাখনা, পার্শ্বরেখা, ফুলকার ঢাকনা।",
+      "description_blocks_en": [
+        {
+          "text": "দেহ মস্তক, ধড় ও লেজে বিভক্ত; আঁশ, পাখনা, পার্শ্বরেখা ও অপারকুলাম দেখা যায়। পাখনা চলন ও ভারসাম্যে, পার্শ্বরেখা পানির কম্পন শনাক্তে এবং অপারকুলাম ফুলকা সুরক্ষায় সাহায্য করে।",
+          "pdf_page": 71,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_2_10_recall01",
+          "question": "পার্শ্বরেখার কাজ কী?",
+          "answer": "পানির গতি ও কম্পন সম্পর্কে সংবেদন গ্রহণ।"
+        }
+      ]
     },
     {
       "number": "2.11",
@@ -2631,7 +2812,25 @@
       ],
       "memory_cue": "হৃদপিণ্ড→ফুলকা→দেহ→হৃদপিণ্ড: একক সংবহন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Rui and Carp — Food and Diet and Circulatory System",
+      "overview_en": "Cotton consumption varies with environment and growth stage; Blood flows in a single cycle.",
+      "memory_cue_en": "হৃদপিণ্ড→ফুলকা→দেহ→হৃদপিণ্ড: একক সংবহন।",
+      "description_blocks_en": [
+        {
+          "text": "প্রধান পাম্পিং প্রকোষ্ঠ এক অলিন্দ ও এক নিলয়। হৃদপিণ্ডের অক্সিজেনস্বল্প রক্ত ফুলকায় অক্সিজেন পেয়ে দেহে যায়, তারপর আবার হৃদপিণ্ডে ফেরে। সাইনাস ভেনোসাস ও বাল্বাস আর্টেরিওসাসও পথে থাকে।",
+          "pdf_page": 74,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_2_11_recall01",
+          "question": "রুইয়ের হৃদপিণ্ড থেকে রক্ত প্রথম কোথায় যায়?",
+          "answer": "in the gills; Gas exchange takes place there."
+        }
+      ]
     },
     {
       "number": "2.12",
@@ -2893,7 +3092,25 @@
       ],
       "memory_cue": "ফুলকা শ্বসন করে; বায়ুথলি প্রধানত ভাসমানতায় সাহায্য করে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Roe and Carp — Respiratory System, Reproduction (Natural and Artificial)",
+      "overview_en": "রুই ফুলকায় গ্যাসবিনিময় করে এবং সাধারণত বাহ্যিক নিষেকের মাধ্যমে বংশবিস্তার করে।",
+      "memory_cue_en": "Gills do respiration; Air sacs mainly aid in buoyancy.",
+      "description_blocks_en": [
+        {
+          "text": "ফুলকার পাতলা ল্যামেলায় পানির সঙ্গে রক্তের অক্সিজেন-কার্বন ডাইঅক্সাইড বিনিময় হয়। প্রাকৃতিক প্রজননে পরিবেশগত সংকেত গুরুত্বপূর্ণ; নিয়ন্ত্রিত প্রজননে উপযুক্ত জননী, পরিবেশ ও প্রশিক্ষিত ব্যবস্থাপনা লাগে।",
+          "pdf_page": 77,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_2_12_recall01",
+          "question": "What does external fertilization mean?",
+          "answer": "The union of egg and sperm outside the mother's body."
+        }
+      ]
     },
     {
       "number": "2.13",
@@ -3099,7 +3316,25 @@
       ],
       "memory_cue": "অঙ্গের নামের সঙ্গে রক্তের গন্তব্য মিলিয়ে আঁকো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রুই ও কার্প — ্ব্যবহারিক: রুই/ টাকি মাছের রক্ত সংবহনতন্ত্র ব্যবচ্ছেদ, পর্যবেক্ষণ এবং চিহ্নিত চিত্র অঙ্কন",
+      "overview_en": "মাছের সংবহনতন্ত্রের ব্যবহারিকে হৃদপিণ্ড ও প্রধান রক্তপথ শনাক্ত করা হয়।",
+      "memory_cue_en": "Match the destination of the blood with the name of the organ.",
+      "description_blocks_en": [
+        {
+          "text": "অনুমোদিত প্রস্তুত নমুনা বা শিক্ষকের তত্ত্বাবধানের নমুনায় হৃদপিণ্ডের অবস্থান, অলিন্দ-নিলয় ও ফুলকার দিকে বহির্গামী পথ চেনো। চিত্রে রক্তপ্রবাহের দিক তীর দিয়ে দেখাও।",
+          "pdf_page": 81,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_2_13_recall01",
+          "question": "চিত্রে প্রবাহের দিক দেখালে কী সুবিধা?",
+          "answer": "একক সংবহনের ক্রম ও প্রকোষ্ঠগুলোর ভূমিকা স্পষ্ট হয়।"
+        }
+      ]
     },
     {
       "number": "2.14",
@@ -3315,7 +3550,25 @@
       ],
       "memory_cue": "শুধু পোনা ছাড়লেই সংরক্ষণ সম্পূর্ণ হয় না; আবাস ও প্রজননও রক্ষা চাই।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Rui and Carp — Natural preservation of Rui fish",
+      "overview_en": "প্রাকৃতিক পরিবেশে রুই সংরক্ষণে প্রজননক্ষেত্র ও জলাশয়ের স্বাস্থ্য রক্ষা জরুরি।",
+      "memory_cue_en": "Conservation is not complete just by leaving the nest; Habitat and reproduction are also protected.",
+      "description_blocks_en": [
+        {
+          "text": "Populations decline due to pollution, over-harvesting, overfishing and habitat loss. Protection during the breeding season, shelter and ecological water management are conducive to reproduction.",
+          "pdf_page": 82,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_2_14_recall01",
+          "question": "What is the problem if the reproductive area is destroyed?",
+          "answer": "স্বাভাবিক প্রজনন ও নতুন মাছের যোগান কমে যায়।"
+        }
+      ]
     },
     {
       "number": "2.15",
@@ -3522,7 +3775,25 @@
       ],
       "memory_cue": "ফুলকা = গ্যাসবিনিময়; বায়ুথলি = ভাসমানতা নিয়ন্ত্রণের প্রধান সহায়তা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Roe and Carp — Practical: Identification of gills and air sacs of carp",
+      "overview_en": "Gills and air sacs of carp are separate working organs.",
+      "memory_cue_en": "Gills = gas exchange; Air sac = main aid in maintaining buoyancy.",
+      "description_blocks_en": [
+        {
+          "text": "ফুলকায় আর্চ, ফিলামেন্ট ও সূক্ষ্ম ল্যামেলা গ্যাসবিনিময়ের ক্ষেত্র বাড়ায়। বায়ুথলিতে গ্যাসের পরিমাণ পরিবর্তন দেহের ভাসমানতায় সাহায্য করে। নমুনায় এদের অবস্থান ও গঠন আলাদা করে চিহ্নিত করো।",
+          "pdf_page": 84,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_2_15_recall01",
+          "question": "ফুলকার ল্যামেলা বেশি থাকলে কী সুবিধা?",
+          "answer": "The total surface area for gas exchange increases."
+        }
+      ]
     }
   ]
 }

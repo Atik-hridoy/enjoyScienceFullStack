@@ -1,0 +1,718 @@
+{
+  "chapter_id": "ssc_biology_bn_2026_ch07",
+  "number": "7",
+  "title": "গ্যাসীয় বিনিময়",
+  "pdf_page_start": 165,
+  "pdf_page_end": 182,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "title_en": "Gaseous exchange",
+  "book_id": "ssc_biology_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_biology_bn_2026_lesson_7_1",
+      "chapter_id": "ssc_biology_bn_2026_ch07",
+      "number": "7.1",
+      "title": "উদ্ভিদে গ্যাসীয় বিনিময়",
+      "pdf_page_start": 167,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10138,
+        0.13368,
+        0.39793,
+        0.16789
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 168,
+      "ocr_title": "উডিদে গ্যাসীয় বিনিময়",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "উদ্ভিদে গ্যাসের নিট আদানপ্রদান সালোকসংশ্লেষণ ও শ্বসনের আপেক্ষিক হারের ওপর নির্ভর করে।",
+      "description_blocks": [
+        {
+          "text": "পত্ররন্ধ্র ও লেন্টিসেলের মতো পথে ব্যাপন ঘটে। আলোতে সালোকসংশ্লেষণ বেশি হলে CO₂ গ্রহণ ও O₂ ত্যাগের নিট প্রভাব দেখা যায়, কিন্তু শ্বসনও চলে।",
+          "pdf_page": 167,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দিনে-রাতে শ্বসন, আলোতে সালোকসংশ্লেষণ।",
+          "pdf_page": 167,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_7_1_recall01",
+          "question": "আলোতেও উদ্ভিদ কেন O₂ ব্যবহার করে?",
+          "answer": "কোষীয় শ্বসনের জন্য।",
+          "source_pdf_page": 167,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_biology_bn_2026_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0167.webp",
+      "source_pdf_pages": [
+        167
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_biology_bn_2026_lesson_7_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            167
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তোমরা জান, দিনের বেলা বা পর্যাপ্ত আলোর উপস্থিতিতে সালোকসংশ্লেষণের হার অধিক হয়।",
+            "pdf_page": 167,
+            "bbox_normalized": [
+              0.09724,
+              0.18842,
+              0.89655,
+              0.45
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সালোকসংক্লেষণে উৎপাদিত অক্সিজেন গ্যাসের কিছু অংশ শ্বসন প্রক্রিয়ায় ব্যয় হয়।",
+            "pdf_page": 167,
+            "bbox_normalized": [
+              0.09724,
+              0.18842,
+              0.89655,
+              0.45
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা জানি যে উড্ভিদের জীবনে সালোকসংশ্লেষণ (Photosynthesis) এবং শ্বসন (Respiration) অত্যন্ত গুরুত্বপূর্ণ দুটি প্রক্রিয়া।",
+            "pdf_page": 167,
+            "bbox_normalized": [
+              0.09724,
+              0.18842,
+              0.89655,
+              0.45
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মূলত এই দুটি শারীরবৃত্তীয় প্রক্রিয়ার মাধ্যমে উত্ভিদের গ্যাসীয় বিনিময় ঘটে থাকে।",
+            "pdf_page": 167,
+            "bbox_normalized": [
+              0.09724,
+              0.18842,
+              0.89655,
+              0.45
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্ভিদ সালোকসংশ্লেষণ প্রক্রিয়ার জন্য বায়ু থেকে ০02 গ্রহণ করে এবং 02 ত্যাগ করে।",
+            "pdf_page": 167,
+            "bbox_normalized": [
+              0.09724,
+              0.18842,
+              0.89655,
+              0.45
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অন্যদিকে শ্বসন প্রক্রিয়ার জন্য 02 গ্রহণ করে এবং 002 ত্যাগ করে।",
+            "pdf_page": 167,
+            "bbox_normalized": [
+              0.09724,
+              0.18842,
+              0.89655,
+              0.45
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তোমরা জান, দিনের বেলা বা পর্যাপ্ত আলোর উপস্থিতিতে সালোকসংশ্লেষণের হার অধিক হয়।",
+            "pdf_page": 167,
+            "bbox_normalized": [
+              0.09724,
+              0.18842,
+              0.89655,
+              0.45
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সালোকসংক্লেষণে উৎপাদিত অক্সিজেন গ্যাসের কিছু অংশ শ্বসন প্রক্রিয়ায় ব্যয় হয়।",
+            "pdf_page": 167,
+            "bbox_normalized": [
+              0.09724,
+              0.18842,
+              0.89655,
+              0.45
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা জানি যে উড্ভিদের জীবনে সালোকসংশ্লেষণ (Photosynthesis) এবং শ্বসন (Respiration) অত্যন্ত গুরুত্বপূর্ণ দুটি প্রক্রিয়া।",
+            "pdf_page": 167,
+            "bbox_normalized": [
+              0.09724,
+              0.18842,
+              0.89655,
+              0.45
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মূলত এই দুটি শারীরবৃত্তীয় প্রক্রিয়ার মাধ্যমে উত্ভিদের গ্যাসীয় বিনিময় ঘটে থাকে।",
+            "pdf_page": 167,
+            "bbox_normalized": [
+              0.09724,
+              0.18842,
+              0.89655,
+              0.45
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "দিনে-রাতে শ্বসন, আলোতে সালোকসংশ্লেষণ।"
+      ],
+      "memory_cue": "দিনে-রাতে শ্বসন, আলোতে সালোকসংশ্লেষণ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "উদ্ভিদে গ্যাসীয় বিনিময়",
+      "overview_en": "উদ্ভিদে গ্যাসের নিট আদানপ্রদান সালোকসংশ্লেষণ ও শ্বসনের আপেক্ষিক হারের ওপর নির্ভর করে।",
+      "memory_cue_en": "Respiration in day and night, photosynthesis in light.",
+      "description_blocks_en": [
+        {
+          "text": "পত্ররন্ধ্র ও লেন্টিসেলের মতো পথে ব্যাপন ঘটে। আলোতে সালোকসংশ্লেষণ বেশি হলে CO₂ গ্রহণ ও O₂ ত্যাগের নিট প্রভাব দেখা যায়, কিন্তু শ্বসনও চলে।",
+          "pdf_page": 167,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_7_1_recall01",
+          "question": "Why do plants use O₂ in light?",
+          "answer": "কোষীয় শ্বসনের জন্য।"
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_biology_bn_2026_lesson_7_2",
+      "chapter_id": "ssc_biology_bn_2026_ch07",
+      "number": "7.2",
+      "title": "মানব শ্বসনতন্ত্র",
+      "pdf_page_start": 168,
+      "heading_line": 5,
+      "heading_bbox": [
+        0.10138,
+        0.19947,
+        0.31793,
+        0.23263
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 174,
+      "ocr_title": "মানব PST",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "মানব শ্বসনতন্ত্র বায়ু চলাচল ও রক্তের সঙ্গে গ্যাসের বিনিময় ঘটায়।",
+      "description_blocks": [
+        {
+          "text": "প্রশ্বাসে বক্ষগহ্বরের আয়তন বাড়ে ও বায়ু ঢোকে। অ্যালভিওলাইয়ের পাতলা সিক্ত পৃষ্ঠে O₂ রক্তে এবং CO₂ বায়ুতে ব্যাপন করে।",
+          "pdf_page": 168,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বায়ুচলাচল চাপের পার্থক্যে, গ্যাস বিনিময় আংশিক চাপের পার্থক্যে।",
+          "pdf_page": 168,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_7_2_recall01",
+          "question": "অ্যালভিওলাইয়ের সংখ্যা বেশি হওয়ার সুবিধা কী?",
+          "answer": "বিনিময়ের মোট পৃষ্ঠতল বেশি হয়।",
+          "source_pdf_page": 168,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_biology_bn_2026_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0168.webp",
+      "source_pdf_pages": [
+        168,
+        169
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_biology_bn_2026_lesson_7_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            169,
+            170,
+            172,
+            173
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দেহকোষে পরিপাক হওয়া খাদ্যের সাথে অক্সিজেনের বিক্রিয়া ঘটে, ফলে তাপ এবং শন্তি উৎপন্ন হয়।",
+            "pdf_page": 168,
+            "bbox_normalized": [
+              0.09862,
+              0.24526,
+              0.89724,
+              0.34947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অক্সিজেন এবং খাদ্য উৎপাদনের মধ্যে বিক্রিয়ার ফলে কার্বন ডাই-অক্সাইড ও পানি উৎপন্ন হয়।",
+            "pdf_page": 168,
+            "bbox_normalized": [
+              0.10138,
+              0.36105,
+              0.90069,
+              0.51526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে প্রক্রিয়া দিয়ে অক্সিজেন গ্রহণ এবং কার্বন ডাই-অক্সাইড নিষ্কাশন করা হয়, তাকে শ্বাসকার্য বলে।",
+            "pdf_page": 168,
+            "bbox_normalized": [
+              0.10138,
+              0.36105,
+              0.90069,
+              0.51526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে জৈবিক প্রক্রিয়া জীবকোষের খাদ্যবস্তুকে বায়ুর অক্সিজেনের সাথে জারিত করে মজুত শস্তিকে ব্যবহারযোগ্য ASS রূপান্তর এবং কার্বন ডাই-অক্সাইড নিষ্কাশন করে, তাকে শ্বসন বলে।",
+            "pdf_page": 168,
+            "bbox_normalized": [
+              0.10138,
+              0.36105,
+              0.90069,
+              0.51526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে অগ্জাগুলোর সাহায্যে শ্বাসকার্য পরিচালিত হয়, সেগুলোকে একত্রে শ্বসনতত্্র বলে।",
+            "pdf_page": 168,
+            "bbox_normalized": [
+              0.10345,
+              0.88842,
+              0.48966,
+              0.93421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এছাড়া শ্বসনের জন্য গৃহীত বায়ু নাসাপথ দিয়ে যাওয়ার সময় কিছুটা উষ্ণ এবং ore হয়।",
+            "pdf_page": 169,
+            "bbox_normalized": [
+              0.09724,
+              0.44947,
+              0.89724,
+              0.60684
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দেহকোষে পরিপাক হওয়া খাদ্যের সাথে অক্সিজেনের বিক্রিয়া ঘটে, ফলে তাপ এবং শন্তি উৎপন্ন হয়।",
+            "pdf_page": 168,
+            "bbox_normalized": [
+              0.09862,
+              0.24526,
+              0.89724,
+              0.34947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অক্সিজেন এবং খাদ্য উৎপাদনের মধ্যে বিক্রিয়ার ফলে কার্বন ডাই-অক্সাইড ও পানি উৎপন্ন হয়।",
+            "pdf_page": 168,
+            "bbox_normalized": [
+              0.10138,
+              0.36105,
+              0.90069,
+              0.51526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে প্রক্রিয়া দিয়ে অক্সিজেন গ্রহণ এবং কার্বন ডাই-অক্সাইড নিষ্কাশন করা হয়, তাকে শ্বাসকার্য বলে।",
+            "pdf_page": 168,
+            "bbox_normalized": [
+              0.10138,
+              0.36105,
+              0.90069,
+              0.51526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে জৈবিক প্রক্রিয়া জীবকোষের খাদ্যবস্তুকে বায়ুর অক্সিজেনের সাথে জারিত করে মজুত শস্তিকে ব্যবহারযোগ্য ASS রূপান্তর এবং কার্বন ডাই-অক্সাইড নিষ্কাশন করে, তাকে শ্বসন বলে।",
+            "pdf_page": 168,
+            "bbox_normalized": [
+              0.10138,
+              0.36105,
+              0.90069,
+              0.51526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যে প্রক্রিয়া দিয়ে অক্সিজেন গ্রহণ এবং কার্বন ডাই-অক্সাইড নিষ্কাশন করা হয়, তাকে শ্বাসকার্য বলে।",
+            "pdf_page": 168,
+            "bbox_normalized": [
+              0.10138,
+              0.36105,
+              0.90069,
+              0.51526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে জৈবিক প্রক্রিয়া জীবকোষের খাদ্যবস্তুকে বায়ুর অক্সিজেনের সাথে জারিত করে মজুত শস্তিকে ব্যবহারযোগ্য ASS রূপান্তর এবং কার্বন ডাই-অক্সাইড নিষ্কাশন করে, তাকে শ্বসন বলে।",
+            "pdf_page": 168,
+            "bbox_normalized": [
+              0.10138,
+              0.36105,
+              0.90069,
+              0.51526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে অগ্জাগুলোর সাহায্যে শ্বাসকার্য পরিচালিত হয়, সেগুলোকে একত্রে শ্বসনতত্্র বলে।",
+            "pdf_page": 168,
+            "bbox_normalized": [
+              0.10345,
+              0.88842,
+              0.48966,
+              0.93421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বায়ুচলাচল চাপের পার্থক্যে, গ্যাস বিনিময় আংশিক চাপের পার্থক্যে।"
+      ],
+      "memory_cue": "বায়ুচলাচল চাপের পার্থক্যে, গ্যাস বিনিময় আংশিক চাপের পার্থক্যে।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Human respiratory system",
+      "overview_en": "The human respiratory system involves the movement of air and the exchange of gases with the blood.",
+      "memory_cue_en": "In ventilation pressure difference, gas exchange is in partial pressure difference.",
+      "description_blocks_en": [
+        {
+          "text": "Exhalation increases the volume of the thoracic cavity and admits air. O₂ diffuses into the blood and CO₂ into the air across the thin moist surface of the alveoli.",
+          "pdf_page": 168,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_7_2_recall01",
+          "question": "What is the advantage of having more number of alveoli?",
+          "answer": "The total surface of exchange is greater."
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_biology_bn_2026_lesson_7_3",
+      "chapter_id": "ssc_biology_bn_2026_ch07",
+      "number": "7.3",
+      "title": "শ্বাসনালিসংক্রান্ত রোগ",
+      "pdf_page_start": 174,
+      "heading_line": 11,
+      "heading_bbox": [
+        0.10276,
+        0.56316,
+        0.40552,
+        0.59421
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 182,
+      "ocr_title": "শ্বীসনালি-সংকান্ত রোগ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "শ্বাসনালির সংকোচন, সংক্রমণ বা ক্ষতি বায়ু চলাচল ও গ্যাস বিনিময় কমাতে পারে।",
+      "description_blocks": [
+        {
+          "text": "হাঁপানিতে শ্বাসপথের প্রদাহ-সংকোচন এবং নিউমোনিয়ায় ফুসফুসের সংক্রমণ ভিন্ন প্রক্রিয়া। রোগের নামের সঙ্গে আক্রান্ত গঠন মেলালে মনে রাখা সহজ।",
+          "pdf_page": 174,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বায়ুপথ বাধা ও বিনিময়পৃষ্ঠের ক্ষতি এক নয়।",
+          "pdf_page": 174,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_7_3_recall01",
+          "question": "হাঁপানিতে মূল বাধা কোথায়?",
+          "answer": "সংকুচিত ও প্রদাহযুক্ত শ্বাসপথে।",
+          "source_pdf_page": 174,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_biology_bn_2026_ch07_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0174.webp",
+      "source_pdf_pages": [
+        174,
+        175,
+        177,
+        179
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "রোগী জোরে জোরে শ্বাস নেওয়ার চেষ্টা করে, এ সময় বুকের ভেতর বাঁশির মতো আওয়াজ হয়।",
+            "pdf_page": 175,
+            "bbox_normalized": [
+              0.16828,
+              0.27474,
+              0.90138,
+              0.37947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফুসফুসের বায়ুথলিতে ঠিকমতো অক্সিজেন সরবরাহ হয় না বা বাধাগ্রস্ত হয়, ফলে রোগীর বেশি কষ্ট হয়।",
+            "pdf_page": 175,
+            "bbox_normalized": [
+              0.16828,
+              0.27474,
+              0.90138,
+              0.37947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "* চূড়ান্ত পর্যায়ে বুকের মধ্যে ঘড়ঘড় আওয়াজ হয়, মারাত্মক শ্বাসকষ্ট হয়।",
+            "pdf_page": 177,
+            "bbox_normalized": [
+              0.14,
+              0.37632,
+              0.73586,
+              0.45368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যারা অধিক পরিশ্রম করে, দুর্বল, স্যাতসেঁতে বা অস্বাস্যকর পরিবেশে বাস করে, অপুষ্টিতে ভোগে অথবা যক্ষা রোগীর সাথে বসবাস করে, তারা এ রোগে সহজে আক্রান্ত হয়।",
+            "pdf_page": 177,
+            "bbox_normalized": [
+              0.09931,
+              0.79,
+              0.9,
+              0.92053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "PH বা কোনো ধরনের নিউমোনিয়া ফুসফুসে এক ধরনের ক্ষত সৃষ্টি করে যা পরবর্তীতে ক্যান্সারে রুপান্তরিত হয়।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.1,
+              0.25316,
+              0.89724,
+              0.33316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বায়ু ও পরিবেশদূষণ এবং বাসস্থান অথবা কর্মক্ষেত্রে দূষণ ঘটতে পারে এমন সব বস্তুর (যেমন: এ্যাসবেস্টাস, আর্সেনিক, ক্রোমিয়াম, নিকেল, কঠিন ধাতুর গুঁড়া ইত্যাদি) সংস্পর্শে আসার কারণেও ফুসফুসে ক্যাসার হয়।",
+            "pdf_page": 179,
+            "bbox_normalized": [
+              0.09931,
+              0.34526,
+              0.89655,
+              0.42263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "রোগী জোরে জোরে শ্বাস নেওয়ার চেষ্টা করে, এ সময় বুকের ভেতর বাঁশির মতো আওয়াজ হয়।",
+            "pdf_page": 175,
+            "bbox_normalized": [
+              0.16828,
+              0.27474,
+              0.90138,
+              0.37947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফুসফুসের বায়ুথলিতে ঠিকমতো অক্সিজেন সরবরাহ হয় না বা বাধাগ্রস্ত হয়, ফলে রোগীর বেশি কষ্ট হয়।",
+            "pdf_page": 175,
+            "bbox_normalized": [
+              0.16828,
+              0.27474,
+              0.90138,
+              0.37947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "* চূড়ান্ত পর্যায়ে বুকের মধ্যে ঘড়ঘড় আওয়াজ হয়, মারাত্মক শ্বাসকষ্ট হয়।",
+            "pdf_page": 177,
+            "bbox_normalized": [
+              0.14,
+              0.37632,
+              0.73586,
+              0.45368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যারা অধিক পরিশ্রম করে, দুর্বল, স্যাতসেঁতে বা অস্বাস্যকর পরিবেশে বাস করে, অপুষ্টিতে ভোগে অথবা যক্ষা রোগীর সাথে বসবাস করে, তারা এ রোগে সহজে আক্রান্ত হয়।",
+            "pdf_page": 177,
+            "bbox_normalized": [
+              0.09931,
+              0.79,
+              0.9,
+              0.92053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বায়ুপথ বাধা ও বিনিময়পৃষ্ঠের ক্ষতি এক নয়।"
+      ],
+      "memory_cue": "বায়ুপথ বাধা ও বিনিময়পৃষ্ঠের ক্ষতি এক নয়।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "শ্বাসনালিসংক্রান্ত রোগ",
+      "overview_en": "শ্বাসনালির সংকোচন, সংক্রমণ বা ক্ষতি বায়ু চলাচল ও গ্যাস বিনিময় কমাতে পারে।",
+      "memory_cue_en": "Airway obstruction and interface damage are not the same.",
+      "description_blocks_en": [
+        {
+          "text": "Airway inflammation-narrowing in asthma and lung infection in pneumonia are different processes. It is easy to remember if the affected structure is matched with the name of the disease.",
+          "pdf_page": 174,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_7_3_recall01",
+          "question": "হাঁপানিতে মূল বাধা কোথায়?",
+          "answer": "Narrowed and inflamed airways."
+        }
+      ]
+    }
+  ]
+}

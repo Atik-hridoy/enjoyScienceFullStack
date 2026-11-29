@@ -325,6 +325,22 @@
           "value": "Stress = F/A; Strain = ΔL/L",
           "unit": "N/m², dimensionless"
         }
+      ],
+      "memory_cue_en": "Return and Simple Proportion—Not a Condition.\nStress & Strain: Stress = F/A; Strain = ΔL/L [N/m², dimensionless]",
+      "description_blocks_en": [
+        {
+          "text": "Relative change in force/area and deformation. Elastic limit and proportional limit are conceptually different.",
+          "pdf_page": 192,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_1_recall01",
+          "question": "What is the unit of distortion?",
+          "answer": "single"
+        }
       ]
     },
     {
@@ -612,6 +628,22 @@
           "value": "Y = FL/(Al); -1 < σ < 0.5",
           "unit": "Pa (N/m²)"
         }
+      ],
+      "memory_cue_en": "Correct strain and correct strain ratio.\nYoung's coefficient (Young's Mod.): Y = FL/(Al); -1 < σ < 0.5 [Pa (N/m²)]",
+      "description_blocks_en": [
+        {
+          "text": "দৈর্ঘ্যে Young, আয়তনে bulk ও আকৃতি বদলে shear modulus লাগে। প্রয়োগের ধরন অনুযায়ী গুণাঙ্ক বেছে নাও।",
+          "pdf_page": 202,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_2_recall01",
+          "question": "Any factor in increasing cable length?",
+          "answer": "Young modulus।"
+        }
       ]
     },
     {
@@ -867,6 +899,22 @@
           "value": "T = F / L",
           "unit": "N/m"
         }
+      ],
+      "memory_cue_en": "Unit N/m or force/area.\nSurface Tension: T = F / L [N/m]",
+      "description_blocks_en": [
+        {
+          "text": "সমানভাবে পৃষ্ঠ বাড়াতে কাজ লাগে। অমিশ্রণ ও তাপমাত্রা পৃষ্ঠটান বদলাতে পারে।",
+          "pdf_page": 211,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_3_recall01",
+          "question": "ড্রপ প্রায় গোলাকার হয় কেন?",
+          "answer": "নির্দিষ্ট আয়তনে পৃষ্ঠতল কমানোর প্রবণতায়।"
+        }
       ]
     },
     {
@@ -1115,6 +1163,22 @@
           "label_en": "Surface Energy",
           "value": "E = T · ΔA",
           "unit": "J/m² = N/m"
+        }
+      ],
+      "memory_cue_en": "One surface or two—make it count.\nSurface Energy: E = T · ΔA [J/m² = N/m]",
+      "description_blocks_en": [
+        {
+          "text": "প্রতি একক ক্ষেত্রফলে শক্তির পরিবর্তন surface tension-এর সমতুল্য একক দেয়। সাবান ফিল্মে দুই পৃষ্ঠ থাকলে দ্বিগুণ ক্ষেত্রফল ধরতে হয়।",
+          "pdf_page": 214,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_4_recall01",
+          "question": "সাবান ফিল্মের দুই পৃষ্ঠে ক্ষেত্র A হলে মোট ক্ষেত্র কত?",
+          "answer": "2A."
         }
       ]
     },
@@ -1404,6 +1468,22 @@
           "value": "h = 2T cos θ / (rρg)",
           "unit": "m"
         }
+      ],
+      "memory_cue_en": "The effect may be greater if the tube is narrower.\nCapillary Rise: h = 2T cos θ / (rρg) [m]",
+      "description_blocks_en": [
+        {
+          "text": "Surface tension, contact angle, density and tube diameter have an effect. The sign changes in wetted and non-wetted liquids.",
+          "pdf_page": 218,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_5_recall01",
+          "question": "Water does not usually rise in clear glass tubes?",
+          "answer": "ওঠে।"
+        }
       ]
     },
     {
@@ -1690,6 +1770,22 @@
           "value": "F = ηA(dv/dy)",
           "unit": "Pa·s (N·s/m²)"
         }
+      ],
+      "memory_cue_en": "স্তরের আপেক্ষিক গতি → সান্দ্র বাধা।\nসান্দ্রতা গুণাঙ্ক (Viscosity η): F = ηA(dv/dy) [Pa·s (N·s/m²)]",
+      "description_blocks_en": [
+        {
+          "text": "The viscous force is related to the difference in velocity. It is not synonymous with surface tension or density.",
+          "pdf_page": 223,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_6_recall01",
+          "question": "What is viscosity and surface tension?",
+          "answer": "no"
+        }
       ]
     },
     {
@@ -1974,6 +2070,22 @@
           "value": "F = 6πηrv; vt = 2r²(ρ-σ)g/(9η)",
           "unit": "m/s"
         }
+      ],
+      "memory_cue_en": "অন্তবেগে ত্বরণ শূন্য, বেগ অশূন্য।\nস্টোকস ও অন্তবেগ (Stokes & vt): F = 6πηrv; vt = 2r²(ρ-σ)g/(9η) [m/s]",
+      "description_blocks_en": [
+        {
+          "text": "F=6πηrv applies in the low Reynolds number limit. The sense of weight, buoyancy and resistance is zero at the moment.",
+          "pdf_page": 227,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_7_recall01",
+          "question": "অন্তবেগে গোলকের লব্ধি বল কত?",
+          "answer": "zero"
+        }
       ]
     },
     {
@@ -2251,6 +2363,22 @@
           "value": "T↑ ⇒ Surface tension↓; Liquid η↓, Gas η↑",
           "unit": "concept"
         }
+      ],
+      "memory_cue_en": "পৃষ্ঠের আচরণ বনাম স্তরের চলন।\nতাপমাত্রার প্রভাব (Temp Effect): T↑ ⇒ Surface tension↓; Liquid η↓, Gas η↑ [concept]",
+      "description_blocks_en": [
+        {
+          "text": "Soap changes surface tension; Viscosity is important in the flow of oily fluids. Do not confuse the two religions as the cause of the incident.",
+          "pdf_page": 231,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_8_recall01",
+          "question": "সরু ফাঁকে তরল ওঠার প্রধান ধর্ম কী?",
+          "answer": "পৃষ্ঠটান ও ভেজানোর ধর্ম।"
+        }
       ]
     },
     {
@@ -2526,6 +2654,22 @@
           "label_en": "Practical Y",
           "value": "Y = MgL / (πr²l)",
           "unit": "N/m²"
+        }
+      ],
+      "memory_cue_en": "Y=FL/(AΔL), in the elastic limit.\nYoung's modulus (Practical Y): Y = MgL / (πr²l) [N/m²]",
+      "description_blocks_en": [
+        {
+          "text": "ভার, মূল দৈর্ঘ্য, ব্যাস থেকে ক্ষেত্রফল এবং প্রসারণ সংগ্রহ করো। যন্ত্রের ক্ষুদ্র পাঠ ও শূন্য সংশোধন গুরুত্বপূর্ণ।",
+          "pdf_page": 233,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_9_recall01",
+          "question": "Why is the effect of the error in the diameter of the wire big?",
+          "answer": "The area depends on the square of the diameter."
         }
       ]
     }

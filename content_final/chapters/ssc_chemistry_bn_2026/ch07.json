@@ -6,6 +6,7 @@
   "pdf_page_end": 172,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "রাসায়নিক বিক্রিয়া",
   "book_id": "ssc_chemistry_bn_2026",
   "lessons": [
     {
@@ -226,7 +227,25 @@
       ],
       "memory_cue": "নতুন পদার্থ তৈরি হলো কি না দেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Change in substance",
+      "overview_en": "ভৌত পরিবর্তনে পদার্থের রাসায়নিক পরিচয় বজায় থাকে; রাসায়নিক পরিবর্তনে নতুন পদার্থ হয়।",
+      "memory_cue_en": "See if new substances are formed.",
+      "description_blocks_en": [
+        {
+          "text": "রং বা দশা বদল একটি লক্ষণ হতে পারে, একক প্রমাণ নয়। পরিবর্তনের আগে-পরে গঠন ও উপাদানের পরিচয় বিচার করতে হয়।",
+          "pdf_page": 149,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_7_1_recall01",
+          "question": "চিনি পানিতে দ্রবীভূত হওয়া কোন পরিবর্তন?",
+          "answer": "সাধারণভাবে ভৌত পরিবর্তন।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_7_2",
@@ -455,7 +474,25 @@
       ],
       "memory_cue": "একাধিক শ্রেণিবিভাগের ভিত্তি আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রাসায়নিক বিক্রিয়ার শ্রেণিবিভাগ",
+      "overview_en": "বিক্রিয়াকে সংযোজন, বিযোজন, প্রতিস্থাপনসহ বিভিন্নভাবে শ্রেণিবদ্ধ করা যায়।",
+      "memory_cue_en": "একাধিক শ্রেণিবিভাগের ভিত্তি আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "On the other hand, redox, exothermic or reversible classes assume other characteristics. A reaction can fall into more than one category.",
+          "pdf_page": 150,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_7_2_recall01",
+          "question": "Can a reaction be both addition and oxidation?",
+          "answer": "yes"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_7_3",
@@ -702,7 +739,25 @@
       ],
       "memory_cue": "লক্ষণ নয় শুধু—পরিবর্তনের ধরনও দেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Special types of chemical reactions",
+      "overview_en": "কিছু বিশেষ বিক্রিয়ায় নির্দিষ্ট বৈশিষ্ট্য দেখে প্রক্রিয়া চেনা যায়।",
+      "memory_cue_en": "Not just the symptoms—look at the pattern of change.",
+      "description_blocks_en": [
+        {
+          "text": "Insoluble substances in precipitation, acid-base reactions in reduction and oxidation-reduction change the electron balance. Match the name with an equivalent example.",
+          "pdf_page": 161,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_7_3_recall01",
+          "question": "Ag⁺ ও Cl⁻ মিশে AgCl তৈরি কোন ধরনের উদাহরণ?",
+          "answer": "অধঃক্ষেপণ।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_7_4",
@@ -934,7 +989,25 @@
       ],
       "memory_cue": "বৈজ্ঞানিক মডেলের ব্যবহারসীমা আছে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বাস্তব ক্ষেত্রে সংঘটিত কয়েকটি রাসায়নিক বিক্রিয়ার উদাহরণ",
+      "overview_en": "In everyday reactions the same chemical principle can be seen in different contexts.",
+      "memory_cue_en": "বৈজ্ঞানিক মডেলের ব্যবহারসীমা আছে।",
+      "description_blocks_en": [
+        {
+          "text": "Analyze corrosion, combustion, and food transformations with reactants, products, and required environments. It is not appropriate to apply the acid-base example of the classroom as a treatment to all organic wounds.",
+          "pdf_page": 163,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_7_4_recall01",
+          "question": "What kind of changes occur in iron rust?",
+          "answer": "জারণ-সংক্রান্ত রাসায়নিক পরিবর্তন।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_7_5",
@@ -1209,7 +1282,25 @@
       ],
       "memory_cue": "হার কত দ্রুত, সাম্য কতদূর।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বিক্রিয়ার গতিবেগ বা হার",
+      "overview_en": "বিক্রিয়ার হার সময়প্রতি বিক্রিয়ক ক্ষয় বা উৎপাদ সৃষ্টির পরিমাপ।",
+      "memory_cue_en": "How fast is the rate, how far is the equality.",
+      "description_blocks_en": [
+        {
+          "text": "ঘনমাত্রা, তাপমাত্রা, পৃষ্ঠতল ও অনুঘটক হার বদলাতে পারে। সাম্যাবস্থার পরিমাণ ও সাম্যে পৌঁছানোর গতি আলাদা।",
+          "pdf_page": 165,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_7_5_recall01",
+          "question": "Why can the reaction in the powder solid be faster?",
+          "answer": "More exposed surface."
+        }
+      ]
     }
   ]
 }

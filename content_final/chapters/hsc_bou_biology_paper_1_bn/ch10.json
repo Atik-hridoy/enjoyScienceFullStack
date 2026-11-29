@@ -6,6 +6,7 @@
   "pdf_page_end": 200,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "টিস্যু ও টিস্যুতন্ত্র",
   "book_id": "hsc_bou_biology_paper_1_bn",
   "lessons": [
     {
@@ -255,7 +256,25 @@
       ],
       "memory_cue": "অবস্থান অনুযায়ী বৃদ্ধির ভূমিকা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "dividing tissue",
+      "overview_en": "Dividing tissue actively divides to produce new cells.",
+      "memory_cue_en": "Role of positional growth.",
+      "description_blocks_en": [
+        {
+          "text": "Apical, lateral and intercalary positions are associated with different types of growth. The cells of the meristem are generally less specialized.",
+          "pdf_page": 184,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_10_1_recall01",
+          "question": "কাণ্ডের দৈর্ঘ্য বৃদ্ধিতে কোন meristem মুখ্য?",
+          "answer": "Apical meristem।"
+        }
+      ]
     },
     {
       "number": "10.2",
@@ -507,7 +526,25 @@
       ],
       "memory_cue": "সুরক্ষা, ভেতরের কাজ, পরিবহন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "এপিডার্মাল, গ্রাউন্ড ও ভাস্কুলার টিস্যুতন্ত্রের অবস্থান, গঠন ও কাজ",
+      "overview_en": "epidermal,ground ও vascular তিন প্রধান tissue system ভিন্ন কাজ করে।",
+      "memory_cue_en": "সুরক্ষা, ভেতরের কাজ, পরিবহন।",
+      "description_blocks_en": [
+        {
+          "text": "Protects epidermis, stores ground tissue and transports vascular tissue. The position and proportion varies from limb to limb.",
+          "pdf_page": 188,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_10_2_recall01",
+          "question": "What system is xylem-phloem?",
+          "answer": "Vascular tissue system।"
+        }
+      ]
     },
     {
       "number": "10.3",
@@ -754,7 +791,25 @@
       ],
       "memory_cue": "root-এর radial ও stem-এর scattered bundle গুলিয়ো না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "একবীজপত্রী উদ্ভিদের মূল ও কান্ডের প্রস্থচ্ছেদ",
+      "overview_en": "The vascular arrangement of monocot root and stem is different.",
+      "memory_cue_en": "root-এর radial ও stem-এর scattered bundle গুলিয়ো না।",
+      "description_blocks_en": [
+        {
+          "text": "সাধারণ stem-এ bundles ছড়ানো ও closed; root-এ radial arrangement ও কেন্দ্রীয় pith দেখা যায়। নির্দিষ্ট নমুনার লক্ষণ দেখে সিদ্ধান্ত নাও।",
+          "pdf_page": 195,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_10_3_recall01",
+          "question": "monocot stem-এর bundles সাধারণত ring-এ না ছড়ানো?",
+          "answer": "to spread"
+        }
+      ]
     },
     {
       "number": "10.4",
@@ -965,7 +1020,25 @@
       ],
       "memory_cue": "সুস্পষ্ট সমতল section জরুরি।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Practical- Identification of roots and stems of monocots by cross-section",
+      "overview_en": "Organs and groups can be identified by looking at the position of the tissue in the cross-section.",
+      "memory_cue_en": "সুস্পষ্ট সমতল section জরুরি।",
+      "description_blocks_en": [
+        {
+          "text": "epidermis,ground region,xylem-phloem ও pith চিহ্নিত করো। খুব মোটা বা তির্যক section গঠন ভুল বোঝাতে পারে।",
+          "pdf_page": 200,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_10_4_recall01",
+          "question": "section তির্যক হলে সমস্যা কী?",
+          "answer": "Spacing and shape may appear distorted."
+        }
+      ]
     }
   ]
 }

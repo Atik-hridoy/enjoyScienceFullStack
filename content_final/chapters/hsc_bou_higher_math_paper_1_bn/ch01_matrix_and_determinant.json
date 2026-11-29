@@ -1,0 +1,2192 @@
+{
+  "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch01",
+  "number": "1",
+  "title": "ম্যাট্রিক্স ও নির্ণায়ক",
+  "pdf_page_start": 11,
+  "pdf_page_end": 30,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Matrix and Determinant",
+  "key_formulas": [
+    "(AB)_{ij} = \\sum_{k=1}^{n} A_{ik} B_{kj}",
+    "|A| = ad - bc",
+    "|A| = a_1(b_2c_3 - b_3c_2) - a_2(b_1c_3 - b_3c_1) + a_3(b_1c_2 - b_2c_1)",
+    "A^{-1} = \\frac{1}{|A|} \\operatorname{Adj}(A) \\quad (|A| \\neq 0)",
+    "x = \\frac{D_x}{D},\\; y = \\frac{D_y}{D},\\; z = \\frac{D_z}{D}"
+  ],
+  "book_id": "hsc_bou_higher_math_paper_1_bn",
+  "lessons": [
+    {
+      "number": "1.1",
+      "title": "ম্যাট্রিক্স ও এর প্রকারভেদ",
+      "printed_page": 2,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 11,
+      "heading_line": 18,
+      "heading_bbox": [
+        0.25814,
+        0.61829,
+        0.48301,
+        0.63472
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_1",
+      "pdf_page_end": 18,
+      "overview": "ম্যাট্রিক্সে উপাদানগুলো m সারি ও n স্তম্ভে সাজানো হয়।",
+      "description_blocks": [
+        {
+          "text": "আদেশ m×n; m=n হলে বর্গম্যাট্রিক্স। শূন্য, কর্ণ, স্কেলার, একক, প্রতিসম ও বিপ্রতিসম ম্যাট্রিক্স তাদের উপাদানের অবস্থান ও সম্পর্ক দিয়ে চেনা যায়।",
+          "pdf_page": 11,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সারি আগে, স্তম্ভ পরে।",
+          "pdf_page": 11,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_1_recall01",
+          "question": "একক ম্যাট্রিক্সের প্রধান কর্ণে কী থাকে?",
+          "answer": "১; অন্য স্থানে ০।",
+          "source_pdf_page": 11,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0011.webp",
+      "source_pdf_pages": [
+        11
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "সারি আগে, স্তম্ভ পরে।"
+      ],
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0012_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0013_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0013_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0014_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0014_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0015_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0016_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0017_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0017_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0018_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0018_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0018_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আদেশ m×n; m=n হলে বর্গম্যাট্রিক্স। শূন্য, কর্ণ, স্কেলার, একক, প্রতিসম ও বিপ্রতিসম ম্যাট্রিক্স তাদের উপাদানের অবস্থান ও সম্পর্ক দিয়ে চেনা যায়।",
+            "pdf_page": 11,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "সারি আগে, স্তম্ভ পরে।",
+      "formula_ids": [
+        "matrix_det"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Matrix and its types",
+      "overview_en": "ম্যাট্রিক্সে উপাদানগুলো m সারি ও n স্তম্ভে সাজানো হয়।",
+      "memory_cue_en": "Rows first, columns later.",
+      "description_blocks_en": [
+        {
+          "text": "order m×n; square matrix if m=n. Zero, diagonal, scalar, unit, symmetric and asymmetric matrices are known by the position and relationship of their elements.",
+          "pdf_page": 11,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_1_recall01",
+          "question": "What is the main diagonal of a singular matrix?",
+          "answer": "1; 0 elsewhere."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Matrix Multiplication",
+            "bn": "ম্যাট্রিক্স গুণন"
+          },
+          "expression": "(AB)_{ij} = \\sum_{k=1}^{n} A_{ik} B_{kj}",
+          "breakdown": [
+            {
+              "symbol": "A_{m\\times n}, B_{n\\times p}",
+              "meaning": {
+                "en": "Conformable matrices",
+                "bn": "গুণনযোগ্য ম্যাট্রিক্স"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "2×2 Determinant",
+            "bn": "২×২ নির্ণায়কের মান"
+          },
+          "expression": "|A| = ad - bc",
+          "breakdown": [
+            {
+              "symbol": "a, d",
+              "meaning": {
+                "en": "Main diagonal elements",
+                "bn": "মুখ্য কর্ণের ভুক্তি"
+              }
+            },
+            {
+              "symbol": "b, c",
+              "meaning": {
+                "en": "Secondary diagonal elements",
+                "bn": "গৌণ কর্ণের ভুক্তি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "3×3 Determinant Expansion",
+            "bn": "৩×৩ নির্ণায়কের বিস্তার"
+          },
+          "expression": "|A| = a_1(b_2c_3 - b_3c_2) - a_2(b_1c_3 - b_3c_1) + a_3(b_1c_2 - b_2c_1)",
+          "breakdown": [
+            {
+              "symbol": "a_i, b_i, c_i",
+              "meaning": {
+                "en": "Elements of 3×3 matrix",
+                "bn": "৩×৩ ম্যাট্রিক্সের ভুক্তি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Inverse Matrix",
+            "bn": "বিপরীত ম্যাট্রিক্স"
+          },
+          "expression": "A^{-1} = \\frac{1}{|A|} \\operatorname{Adj}(A) \\quad (|A| \\neq 0)",
+          "breakdown": [
+            {
+              "symbol": "\\operatorname{Adj}(A)",
+              "meaning": {
+                "en": "Transpose of cofactor matrix",
+                "bn": "সহগুণক ম্যাট্রিক্সের ট্রান্সপোজ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Cramer's Rule",
+            "bn": "ক্রেমারের নিয়ম"
+          },
+          "expression": "x = \\frac{D_x}{D},\\; y = \\frac{D_y}{D},\\; z = \\frac{D_z}{D}",
+          "breakdown": [
+            {
+              "symbol": "D \\neq 0",
+              "meaning": {
+                "en": "Coefficient determinant",
+                "bn": "সহগ নির্ণায়ক"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_1_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-1.1",
+          "statement": {
+            "bn": "যদি A = [[2, 3], [1, 4]] হয়, তবে |A| এবং A⁻¹ নির্ণয় করো।",
+            "en": "If A = [[2, 3], [1, 4]], find |A| and A⁻¹."
+          },
+          "hint": {
+            "bn": "|A| = ad - bc এবং A⁻¹ = Adj(A)/|A| ব্যবহার করো।",
+            "en": "Use |A| = ad - bc and A⁻¹ = Adj(A)/|A|."
+          },
+          "solution_steps": {
+            "bn": [
+              "|A| = (2×4) - (3×1) = 8 - 3 = 5 ≠ 0",
+              "Adj(A) = [[4, -3], [-1, 2]]",
+              "A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+            ],
+            "en": [
+              "|A| = (2×4) - (3×1) = 8 - 3 = 5 ≠ 0",
+              "Adj(A) = [[4, -3], [-1, 2]]",
+              "A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+            ]
+          },
+          "answer": {
+            "bn": "|A| = 5, A⁻¹ = (1/5)[[4, -3], [-1, 2]]",
+            "en": "|A| = 5, A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_1_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-1(b)",
+          "statement": {
+            "bn": "ক্রেমারের নিয়মে সমাধান করো: 2x + 3y = 8, 3x - y = 1।",
+            "en": "Solve using Cramer's rule: 2x + 3y = 8, 3x - y = 1."
+          },
+          "hint": {
+            "bn": "D, D_x এবং D_y নির্ণয়াক বের করো।",
+            "en": "Compute determinants D, D_x, and D_y."
+          },
+          "solution_steps": {
+            "bn": [
+              "D = |2  3; 3  -1| = -2 - 9 = -11",
+              "D_x = |8  3; 1  -1| = -8 - 3 = -11",
+              "D_y = |2  8; 3  1| = 2 - 24 = -22",
+              "x = D_x/D = 1, y = D_y/D = 2"
+            ],
+            "en": [
+              "D = |2  3; 3  -1| = -2 - 9 = -11",
+              "D_x = |8  3; 1  -1| = -8 - 3 = -11",
+              "D_y = |2  8; 3  1| = 2 - 24 = -22",
+              "x = D_x/D = 1, y = D_y/D = 2"
+            ]
+          },
+          "answer": {
+            "bn": "(x, y) = (1, 2)",
+            "en": "(x, y) = (1, 2)"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_1_p3",
+          "type": "creative",
+          "difficulty": "Hard",
+          "book_reference": "Board CQ-2(c)",
+          "statement": {
+            "bn": "প্রমাণ করো যে, |1 a a²; 1 b b²; 1 c c²| = (a-b)(b-c)(c-a)।",
+            "en": "Prove that |1 a a²; 1 b b²; 1 c c²| = (a-b)(b-c)(c-a)."
+          },
+          "hint": {
+            "bn": "R₁' = R₁ - R₂ এবং R₂' = R₂ - R₃ প্রয়োগ করো।",
+            "en": "Apply row operations R₁' = R₁ - R₂ and R₂' = R₂ - R₃."
+          },
+          "solution_steps": {
+            "bn": [
+              "প্রথম ও দ্বিতীয় সারি থেকে যথাক্রমে (a-b) ও (b-c) কমন নাও।",
+              "অবশিষ্ট ২×২ নির্ণায়ক বিস্তার করে (c-a) পাওয়া যায়।"
+            ],
+            "en": [
+              "Factor (a-b) from row 1 and (b-c) from row 2.",
+              "Expand the remaining 2×2 determinant to get (c-a)."
+            ]
+          },
+          "answer": {
+            "bn": "প্রমাণিত: (a-b)(b-c)(c-a)",
+            "en": "Proved: (a-b)(b-c)(c-a)"
+          }
+        }
+      ]
+    },
+    {
+      "number": "1.2",
+      "title": "ম্যাটিক্সের সমতা, যোগ, বিয়োগ এবং গুণ",
+      "printed_page": 4,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 11,
+      "heading_line": 19,
+      "heading_bbox": [
+        0.25814,
+        0.63437,
+        0.58472,
+        0.65388
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_2",
+      "pdf_page_end": 18,
+      "overview": "ম্যাট্রিক্সে যোগ-বিয়োগ উপাদানভিত্তিক, কিন্তু গুণ সারি-স্তম্ভের নিয়মে হয়।",
+      "description_blocks": [
+        {
+          "text": "যোগে একই আদেশ লাগে। AB গঠনের জন্য A-এর স্তম্ভসংখ্যা B-এর সারিসংখ্যার সমান হতে হবে; AB ও BA সাধারণভাবে সমান নয়।",
+          "pdf_page": 11,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "গুণে মাত্রা ও ক্রম দুটো দেখো।",
+          "pdf_page": 11,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ম্যাট্রিক্সের সংজ্ঞা বর্ণনা করতে পারবেন,",
+          "pdf_page": 12
+        },
+        {
+          "text": "• বিভিন্ন প্রকার ম্যাট্রিক্স সম্মন্ধে লিখতে পারবেন।",
+          "pdf_page": 12
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_2_recall01",
+          "question": "২×৩ ও ৩×৪ ম্যাট্রিক্সের গুণফলের আদেশ কী?",
+          "answer": "২×৪।",
+          "source_pdf_page": 11,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0011.webp",
+      "source_pdf_pages": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0012_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0013_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0013_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0014_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0014_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0015_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0016_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0017_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0017_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0018_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0018_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0018_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ম্যাট্রিক্স (Matrix): কতকগুলো সংখ্যার আয়তকার বিন্যাস হলো ম্যাট্রিক্স।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.11764,
+              0.33498,
+              0.88816,
+              0.3729
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ሾ ሿ, ሺ ሻ বা ‖ ‖ প্রতীক দ্বারা ম্যাট্রিক্স প্রকাশ করা হয়।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.11764,
+              0.33498,
+              0.88816,
+              0.3729
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে সংখ্যা বা রাশি নিয়ে ম্যাট্রিক্স গঠিত হয় তাদেরকে ম্যাট্রিক্সের ভুক্তি (enrty) বা উপাদান (element) বলা হয়।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.11764,
+              0.43639,
+              0.89389,
+              0.49782
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অভেদক ম্যাট্রিক্স (Identity or Unit Marix): যে বর্গ ম্যাট্রিক্সের মূখ্য কর্ণের ভূক্তি গুলো 1 এবং অবশিষ্ট ভূক্তি গুলো শূন্য তাকে অভেদক ম্যাট্রিক্স বলা হয় এবং n পর্যায় বিশিষ্ট অভেদক ম্যাট্রিক্সকে nI দ্বারা প্রকাশ করা হয়।",
+            "pdf_page": 13,
+            "bbox_normalized": [
+              0.11765,
+              0.4093,
+              0.88813,
+              0.44823
+            ],
+            "score": 12,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ম্যাট্রিক্সের সমতা (Equality of Matrix): দুইটি ম্যাট্রিক্স সমান হবে যদি এবং কেবল যদি তাদের ক্রম সমান হয় এবং তাদের ভূক্তি গুলি সমান হয়।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.11765,
+              0.62681,
+              0.88811,
+              0.6635
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ম্যাট্রিক্সের যোগ ও বিয়োগ (Addition and Subtraction of Marix): দুইটি ম্যাট্রিক্স A এবং B যোগের জন্য বা বিয়োগের জন্য উপযোগী হবে যদি তাদের ক্রম একই হয়।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.11765,
+              0.71564,
+              0.89398,
+              0.79411
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ম্যাট্রিক্স (Matrix): কতকগুলো সংখ্যার আয়তকার বিন্যাস হলো ম্যাট্রিক্স।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.11764,
+              0.33498,
+              0.88816,
+              0.3729
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ሾ ሿ, ሺ ሻ বা ‖ ‖ প্রতীক দ্বারা ম্যাট্রিক্স প্রকাশ করা হয়।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.11764,
+              0.33498,
+              0.88816,
+              0.3729
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে সংখ্যা বা রাশি নিয়ে ম্যাট্রিক্স গঠিত হয় তাদেরকে ম্যাট্রিক্সের ভুক্তি (enrty) বা উপাদান (element) বলা হয়।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.11764,
+              0.43639,
+              0.89389,
+              0.49782
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অভেদক ম্যাট্রিক্স (Identity or Unit Marix): যে বর্গ ম্যাট্রিক্সের মূখ্য কর্ণের ভূক্তি গুলো 1 এবং অবশিষ্ট ভূক্তি গুলো শূন্য তাকে অভেদক ম্যাট্রিক্স বলা হয় এবং n পর্যায় বিশিষ্ট অভেদক ম্যাট্রিক্সকে nI দ্বারা প্রকাশ করা হয়।",
+            "pdf_page": 13,
+            "bbox_normalized": [
+              0.11765,
+              0.4093,
+              0.88813,
+              0.44823
+            ],
+            "score": 12,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ম্যাট্রিক্স (Matrix): কতকগুলো সংখ্যার আয়তকার বিন্যাস হলো ম্যাট্রিক্স।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.11764,
+              0.33498,
+              0.88816,
+              0.3729
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "গুণে মাত্রা ও ক্রম দুটো দেখো।"
+      ],
+      "memory_cue": "গুণে মাত্রা ও ক্রম দুটো দেখো।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Equality, addition, subtraction and multiplication of matrices",
+      "overview_en": "Addition and subtraction in matrices are element-wise, but multiplication is row-column-wise.",
+      "memory_cue_en": "গুণে মাত্রা ও ক্রম দুটো দেখো।",
+      "description_blocks_en": [
+        {
+          "text": "যোগে একই আদেশ লাগে। AB গঠনের জন্য A-এর স্তম্ভসংখ্যা B-এর সারিসংখ্যার সমান হতে হবে; AB ও BA সাধারণভাবে সমান নয়।",
+          "pdf_page": 11,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_2_recall01",
+          "question": "What is the order of product of 2×3 and 3×4 matrices?",
+          "answer": "২×৪।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "2×2 Determinant",
+            "bn": "২×২ নির্ণায়কের মান"
+          },
+          "expression": "|A| = ad - bc",
+          "breakdown": [
+            {
+              "symbol": "a, d",
+              "meaning": {
+                "en": "Main diagonal elements",
+                "bn": "মুখ্য কর্ণের ভুক্তি"
+              }
+            },
+            {
+              "symbol": "b, c",
+              "meaning": {
+                "en": "Secondary diagonal elements",
+                "bn": "গৌণ কর্ণের ভুক্তি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "3×3 Determinant Expansion",
+            "bn": "৩×৩ নির্ণায়কের বিস্তার"
+          },
+          "expression": "|A| = a_1(b_2c_3 - b_3c_2) - a_2(b_1c_3 - b_3c_1) + a_3(b_1c_2 - b_2c_1)",
+          "breakdown": [
+            {
+              "symbol": "a_i, b_i, c_i",
+              "meaning": {
+                "en": "Elements of 3×3 matrix",
+                "bn": "৩×৩ ম্যাট্রিক্সের ভুক্তি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Inverse Matrix",
+            "bn": "বিপরীত ম্যাট্রিক্স"
+          },
+          "expression": "A^{-1} = \\frac{1}{|A|} \\operatorname{Adj}(A) \\quad (|A| \\neq 0)",
+          "breakdown": [
+            {
+              "symbol": "\\operatorname{Adj}(A)",
+              "meaning": {
+                "en": "Transpose of cofactor matrix",
+                "bn": "সহগুণক ম্যাট্রিক্সের ট্রান্সপোজ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Cramer's Rule",
+            "bn": "ক্রেমারের নিয়ম"
+          },
+          "expression": "x = \\frac{D_x}{D},\\; y = \\frac{D_y}{D},\\; z = \\frac{D_z}{D}",
+          "breakdown": [
+            {
+              "symbol": "D \\neq 0",
+              "meaning": {
+                "en": "Coefficient determinant",
+                "bn": "সহগ নির্ণায়ক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Matrix Multiplication",
+            "bn": "ম্যাট্রিক্স গুণন"
+          },
+          "expression": "(AB)_{ij} = \\sum_{k=1}^{n} A_{ik} B_{kj}",
+          "breakdown": [
+            {
+              "symbol": "A_{m\\times n}, B_{n\\times p}",
+              "meaning": {
+                "en": "Conformable matrices",
+                "bn": "গুণনযোগ্য ম্যাট্রিক্স"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_2_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-1.1",
+          "statement": {
+            "bn": "যদি A = [[2, 3], [1, 4]] হয়, তবে |A| এবং A⁻¹ নির্ণয় করো।",
+            "en": "If A = [[2, 3], [1, 4]], find |A| and A⁻¹."
+          },
+          "hint": {
+            "bn": "|A| = ad - bc এবং A⁻¹ = Adj(A)/|A| ব্যবহার করো।",
+            "en": "Use |A| = ad - bc and A⁻¹ = Adj(A)/|A|."
+          },
+          "solution_steps": {
+            "bn": [
+              "|A| = (2×4) - (3×1) = 8 - 3 = 5 ≠ 0",
+              "Adj(A) = [[4, -3], [-1, 2]]",
+              "A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+            ],
+            "en": [
+              "|A| = (2×4) - (3×1) = 8 - 3 = 5 ≠ 0",
+              "Adj(A) = [[4, -3], [-1, 2]]",
+              "A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+            ]
+          },
+          "answer": {
+            "bn": "|A| = 5, A⁻¹ = (1/5)[[4, -3], [-1, 2]]",
+            "en": "|A| = 5, A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_2_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-1(b)",
+          "statement": {
+            "bn": "ক্রেমারের নিয়মে সমাধান করো: 2x + 3y = 8, 3x - y = 1।",
+            "en": "Solve using Cramer's rule: 2x + 3y = 8, 3x - y = 1."
+          },
+          "hint": {
+            "bn": "D, D_x এবং D_y নির্ণয়াক বের করো।",
+            "en": "Compute determinants D, D_x, and D_y."
+          },
+          "solution_steps": {
+            "bn": [
+              "D = |2  3; 3  -1| = -2 - 9 = -11",
+              "D_x = |8  3; 1  -1| = -8 - 3 = -11",
+              "D_y = |2  8; 3  1| = 2 - 24 = -22",
+              "x = D_x/D = 1, y = D_y/D = 2"
+            ],
+            "en": [
+              "D = |2  3; 3  -1| = -2 - 9 = -11",
+              "D_x = |8  3; 1  -1| = -8 - 3 = -11",
+              "D_y = |2  8; 3  1| = 2 - 24 = -22",
+              "x = D_x/D = 1, y = D_y/D = 2"
+            ]
+          },
+          "answer": {
+            "bn": "(x, y) = (1, 2)",
+            "en": "(x, y) = (1, 2)"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_2_p3",
+          "type": "creative",
+          "difficulty": "Hard",
+          "book_reference": "Board CQ-2(c)",
+          "statement": {
+            "bn": "প্রমাণ করো যে, |1 a a²; 1 b b²; 1 c c²| = (a-b)(b-c)(c-a)।",
+            "en": "Prove that |1 a a²; 1 b b²; 1 c c²| = (a-b)(b-c)(c-a)."
+          },
+          "hint": {
+            "bn": "R₁' = R₁ - R₂ এবং R₂' = R₂ - R₃ প্রয়োগ করো।",
+            "en": "Apply row operations R₁' = R₁ - R₂ and R₂' = R₂ - R₃."
+          },
+          "solution_steps": {
+            "bn": [
+              "প্রথম ও দ্বিতীয় সারি থেকে যথাক্রমে (a-b) ও (b-c) কমন নাও।",
+              "অবশিষ্ট ২×২ নির্ণায়ক বিস্তার করে (c-a) পাওয়া যায়।"
+            ],
+            "en": [
+              "Factor (a-b) from row 1 and (b-c) from row 2.",
+              "Expand the remaining 2×2 determinant to get (c-a)."
+            ]
+          },
+          "answer": {
+            "bn": "প্রমাণিত: (a-b)(b-c)(c-a)",
+            "en": "Proved: (a-b)(b-c)(c-a)"
+          }
+        }
+      ]
+    },
+    {
+      "number": "1.3",
+      "title": "নির্ণায়কের ধারণা ও বিস্তৃতি",
+      "printed_page": 8,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 18,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_3",
+      "pdf_page_end": 19,
+      "overview": "নির্ণায়ক বর্গম্যাট্রিক্সের একটি স্কেলার মান।",
+      "description_blocks": [
+        {
+          "text": "২×২-এ প্রধান কর্ণের গুণফল থেকে অন্য কর্ণের গুণফল বিয়োগ হয়। বড় নির্ণায়ক নির্দিষ্ট সারি বা স্তম্ভের সহগুণক দিয়ে বিস্তৃত করা যায়।",
+          "pdf_page": 18,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "নির্ণায়ক ম্যাট্রিক্স নয়, একটি মান।",
+          "pdf_page": 18,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• নির্ণায়ক কী ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 18
+        },
+        {
+          "text": "• নির্ণায়কের মান নির্ণয় করতে পারবেন।",
+          "pdf_page": 18
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_3_recall01",
+          "question": "একক ম্যাট্রিক্সের নির্ণায়ক কত?",
+          "answer": "১।",
+          "source_pdf_page": 18,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0018.webp",
+      "source_pdf_pages": [
+        18
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0018_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0018_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0018_03",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0019_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "নির্ণায়কের ক্ষেত্রে সারির সংখ্যা এবং কলামের সংখ্যা সমান হতে হয়।",
+            "pdf_page": 18,
+            "bbox_normalized": [
+              0.11765,
+              0.49723,
+              0.87158,
+              0.54405
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্ণায়কের সংজ্ঞা: আমরা আগের পাঠগুলোতে ম্যাট্রিক্স সমন্ধে জেনেছি।",
+            "pdf_page": 18,
+            "bbox_normalized": [
+              0.11765,
+              0.33779,
+              0.87091,
+              0.36895
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "নির্ণায়কের ক্ষেত্রে সারির সংখ্যা এবং কলামের সংখ্যা সমান হতে হয়।",
+            "pdf_page": 18,
+            "bbox_normalized": [
+              0.11765,
+              0.49723,
+              0.87158,
+              0.54405
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্ণায়কের সংজ্ঞা: আমরা আগের পাঠগুলোতে ম্যাট্রিক্স সমন্ধে জেনেছি।",
+            "pdf_page": 18,
+            "bbox_normalized": [
+              0.11765,
+              0.33779,
+              0.87091,
+              0.36895
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "নির্ণায়ক ম্যাট্রিক্স নয়, একটি মান।"
+      ],
+      "memory_cue": "নির্ণায়ক ম্যাট্রিক্স নয়, একটি মান।",
+      "formula_ids": [
+        "matrix_det"
+      ],
+      "external_reference_ids": [],
+      "title_en": "নির্ণায়কের ধারণা ও বিস্তৃতি",
+      "overview_en": "A scalar value of the determinant square matrix.",
+      "memory_cue_en": "নির্ণায়ক ম্যাট্রিক্স নয়, একটি মান।",
+      "description_blocks_en": [
+        {
+          "text": "In 2×2, the product of the main hypotenuse is subtracted from the product of the other hypotenuses. Large determinants can be expanded with specific row or column coefficients.",
+          "pdf_page": 18,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_3_recall01",
+          "question": "একক ম্যাট্রিক্সের নির্ণায়ক কত?",
+          "answer": "1."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "3×3 Determinant Expansion",
+            "bn": "৩×৩ নির্ণায়কের বিস্তার"
+          },
+          "expression": "|A| = a_1(b_2c_3 - b_3c_2) - a_2(b_1c_3 - b_3c_1) + a_3(b_1c_2 - b_2c_1)",
+          "breakdown": [
+            {
+              "symbol": "a_i, b_i, c_i",
+              "meaning": {
+                "en": "Elements of 3×3 matrix",
+                "bn": "৩×৩ ম্যাট্রিক্সের ভুক্তি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Inverse Matrix",
+            "bn": "বিপরীত ম্যাট্রিক্স"
+          },
+          "expression": "A^{-1} = \\frac{1}{|A|} \\operatorname{Adj}(A) \\quad (|A| \\neq 0)",
+          "breakdown": [
+            {
+              "symbol": "\\operatorname{Adj}(A)",
+              "meaning": {
+                "en": "Transpose of cofactor matrix",
+                "bn": "সহগুণক ম্যাট্রিক্সের ট্রান্সপোজ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Cramer's Rule",
+            "bn": "ক্রেমারের নিয়ম"
+          },
+          "expression": "x = \\frac{D_x}{D},\\; y = \\frac{D_y}{D},\\; z = \\frac{D_z}{D}",
+          "breakdown": [
+            {
+              "symbol": "D \\neq 0",
+              "meaning": {
+                "en": "Coefficient determinant",
+                "bn": "সহগ নির্ণায়ক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Matrix Multiplication",
+            "bn": "ম্যাট্রিক্স গুণন"
+          },
+          "expression": "(AB)_{ij} = \\sum_{k=1}^{n} A_{ik} B_{kj}",
+          "breakdown": [
+            {
+              "symbol": "A_{m\\times n}, B_{n\\times p}",
+              "meaning": {
+                "en": "Conformable matrices",
+                "bn": "গুণনযোগ্য ম্যাট্রিক্স"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "2×2 Determinant",
+            "bn": "২×২ নির্ণায়কের মান"
+          },
+          "expression": "|A| = ad - bc",
+          "breakdown": [
+            {
+              "symbol": "a, d",
+              "meaning": {
+                "en": "Main diagonal elements",
+                "bn": "মুখ্য কর্ণের ভুক্তি"
+              }
+            },
+            {
+              "symbol": "b, c",
+              "meaning": {
+                "en": "Secondary diagonal elements",
+                "bn": "গৌণ কর্ণের ভুক্তি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_3_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-1.1",
+          "statement": {
+            "bn": "যদি A = [[2, 3], [1, 4]] হয়, তবে |A| এবং A⁻¹ নির্ণয় করো।",
+            "en": "If A = [[2, 3], [1, 4]], find |A| and A⁻¹."
+          },
+          "hint": {
+            "bn": "|A| = ad - bc এবং A⁻¹ = Adj(A)/|A| ব্যবহার করো।",
+            "en": "Use |A| = ad - bc and A⁻¹ = Adj(A)/|A|."
+          },
+          "solution_steps": {
+            "bn": [
+              "|A| = (2×4) - (3×1) = 8 - 3 = 5 ≠ 0",
+              "Adj(A) = [[4, -3], [-1, 2]]",
+              "A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+            ],
+            "en": [
+              "|A| = (2×4) - (3×1) = 8 - 3 = 5 ≠ 0",
+              "Adj(A) = [[4, -3], [-1, 2]]",
+              "A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+            ]
+          },
+          "answer": {
+            "bn": "|A| = 5, A⁻¹ = (1/5)[[4, -3], [-1, 2]]",
+            "en": "|A| = 5, A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_3_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-1(b)",
+          "statement": {
+            "bn": "ক্রেমারের নিয়মে সমাধান করো: 2x + 3y = 8, 3x - y = 1।",
+            "en": "Solve using Cramer's rule: 2x + 3y = 8, 3x - y = 1."
+          },
+          "hint": {
+            "bn": "D, D_x এবং D_y নির্ণয়াক বের করো।",
+            "en": "Compute determinants D, D_x, and D_y."
+          },
+          "solution_steps": {
+            "bn": [
+              "D = |2  3; 3  -1| = -2 - 9 = -11",
+              "D_x = |8  3; 1  -1| = -8 - 3 = -11",
+              "D_y = |2  8; 3  1| = 2 - 24 = -22",
+              "x = D_x/D = 1, y = D_y/D = 2"
+            ],
+            "en": [
+              "D = |2  3; 3  -1| = -2 - 9 = -11",
+              "D_x = |8  3; 1  -1| = -8 - 3 = -11",
+              "D_y = |2  8; 3  1| = 2 - 24 = -22",
+              "x = D_x/D = 1, y = D_y/D = 2"
+            ]
+          },
+          "answer": {
+            "bn": "(x, y) = (1, 2)",
+            "en": "(x, y) = (1, 2)"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_3_p3",
+          "type": "creative",
+          "difficulty": "Hard",
+          "book_reference": "Board CQ-2(c)",
+          "statement": {
+            "bn": "প্রমাণ করো যে, |1 a a²; 1 b b²; 1 c c²| = (a-b)(b-c)(c-a)।",
+            "en": "Prove that |1 a a²; 1 b b²; 1 c c²| = (a-b)(b-c)(c-a)."
+          },
+          "hint": {
+            "bn": "R₁' = R₁ - R₂ এবং R₂' = R₂ - R₃ প্রয়োগ করো।",
+            "en": "Apply row operations R₁' = R₁ - R₂ and R₂' = R₂ - R₃."
+          },
+          "solution_steps": {
+            "bn": [
+              "প্রথম ও দ্বিতীয় সারি থেকে যথাক্রমে (a-b) ও (b-c) কমন নাও।",
+              "অবশিষ্ট ২×২ নির্ণায়ক বিস্তার করে (c-a) পাওয়া যায়।"
+            ],
+            "en": [
+              "Factor (a-b) from row 1 and (b-c) from row 2.",
+              "Expand the remaining 2×2 determinant to get (c-a)."
+            ]
+          },
+          "answer": {
+            "bn": "প্রমাণিত: (a-b)(b-c)(c-a)",
+            "en": "Proved: (a-b)(b-c)(c-a)"
+          }
+        }
+      ]
+    },
+    {
+      "number": "1.4",
+      "title": "নির্ণায়কের অনুরাশি এবং সহগুণক",
+      "printed_page": 9,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 19,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_4",
+      "pdf_page_end": 23,
+      "overview": "অনুরাশি তৈরি হয় নির্দিষ্ট সারি-স্তম্ভ বাদ দিয়ে; সহগুণকে চিহ্নও থাকে।",
+      "description_blocks": [
+        {
+          "text": "Cᵢⱼ=(−১)ⁱ⁺ʲMᵢⱼ। সহগুণকের সারণি ট্রান্সপোজ করে adjugate পাওয়া যায়।",
+          "pdf_page": 19,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "চিহ্নের ছক + − + দিয়ে শুরু।",
+          "pdf_page": 19,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• নির্ণায়কের মৌলিক গুণাবলী লিখতে পারবেন,",
+          "pdf_page": 19
+        },
+        {
+          "text": "• অনুরাশি ও সহগুণক এর ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 19
+        },
+        {
+          "text": "• অনুরাশি এবং সহগুণকের সাহায্যে নির্ণায়কের বিস্তৃতি নির্ণয় করতে পারবেন।",
+          "pdf_page": 19
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_4_recall01",
+          "question": "দ্বিতীয় সারি প্রথম স্তম্ভের সহগুণকের চিহ্ন কী?",
+          "answer": "ঋণাত্মক।",
+          "source_pdf_page": 19,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0019.webp",
+      "source_pdf_pages": [
+        19,
+        20
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0019_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0020_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0020_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0020_03",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0021_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0021_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0022_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0022_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0023_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0023_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "নির্ণায়কের অনুরাশি এবং সহগুণক: যে সকল সংখ্যা বা প্রতীক দ্বারা নির্ণায়ক গঠন করা হয় তারা নির্ণায়কের ভূক্তি।",
+            "pdf_page": 19,
+            "bbox_normalized": [
+              0.11764,
+              0.3745,
+              0.88817,
+              0.45453
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুরাশি ও সহগুণকের সাহায্যে নির্ণায়কের বিস্তৃতি: কোন নির্ণায়কের যে কোন সারি বা কলামের ভূক্তিসমূহ ও তাদের নিজ নিজ সহগুণকের সমষ্টিই নির্ণায়কের মান।",
+            "pdf_page": 19,
+            "bbox_normalized": [
+              0.11765,
+              0.64609,
+              0.88823,
+              0.68199
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রত্যেক ভূক্তি যে সারি এবং কলামে অবস্থান করে সেই সারি ও কলাম বাদ দিয়ে অবশিষ্ট নির্ণায়কই ঐ ভূক্তির অনুরাশি।",
+            "pdf_page": 19,
+            "bbox_normalized": [
+              0.11764,
+              0.3745,
+              0.88817,
+              0.45453
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(iii) নির্ণায়কের দুটি কলাম বা সারি পরস্পর স্থান বিনিময় করলে নির্ণায়কের সংখ্যামানের চিহ্নের পরিবর্তন হয়।",
+            "pdf_page": 20,
+            "bbox_normalized": [
+              0.12029,
+              0.34838,
+              0.82365,
+              0.36646
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(v) নির্ণায়কের কোন সারি বা কলাম প্রত্যেক ভূক্তিকে কোন সংখ্যা দ্বারা গুণ করলে নির্ণায়কের মানকেও সেই সংখ্যা দ্বারা গুণ করতে হয়।",
+            "pdf_page": 20,
+            "bbox_normalized": [
+              0.11765,
+              0.52027,
+              0.88809,
+              0.55858
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্ণায়কের ধর্মাবলী: (i) যদি কোন নির্ণায়কের কোন কলাম বা সারির প্রত্যেক ভূক্তি শূন্য হয় তবে নির্ণায়কের মান শূন্য হবে।",
+            "pdf_page": 20,
+            "bbox_normalized": [
+              0.11765,
+              0.15684,
+              0.77121,
+              0.1929
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "নির্ণায়কের অনুরাশি এবং সহগুণক: যে সকল সংখ্যা বা প্রতীক দ্বারা নির্ণায়ক গঠন করা হয় তারা নির্ণায়কের ভূক্তি।",
+            "pdf_page": 19,
+            "bbox_normalized": [
+              0.11764,
+              0.3745,
+              0.88817,
+              0.45453
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুরাশি ও সহগুণকের সাহায্যে নির্ণায়কের বিস্তৃতি: কোন নির্ণায়কের যে কোন সারি বা কলামের ভূক্তিসমূহ ও তাদের নিজ নিজ সহগুণকের সমষ্টিই নির্ণায়কের মান।",
+            "pdf_page": 19,
+            "bbox_normalized": [
+              0.11765,
+              0.64609,
+              0.88823,
+              0.68199
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রত্যেক ভূক্তি যে সারি এবং কলামে অবস্থান করে সেই সারি ও কলাম বাদ দিয়ে অবশিষ্ট নির্ণায়কই ঐ ভূক্তির অনুরাশি।",
+            "pdf_page": 19,
+            "bbox_normalized": [
+              0.11764,
+              0.3745,
+              0.88817,
+              0.45453
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(iii) নির্ণায়কের দুটি কলাম বা সারি পরস্পর স্থান বিনিময় করলে নির্ণায়কের সংখ্যামানের চিহ্নের পরিবর্তন হয়।",
+            "pdf_page": 20,
+            "bbox_normalized": [
+              0.12029,
+              0.34838,
+              0.82365,
+              0.36646
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "চিহ্নের ছক + − + দিয়ে শুরু।"
+      ],
+      "memory_cue": "চিহ্নের ছক + − + দিয়ে শুরু।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Determinants and Coefficients of Determinants",
+      "overview_en": "Anurashi is made by omitting certain rows and columns; Coefficients also have signs.",
+      "memory_cue_en": "চিহ্নের ছক + − + দিয়ে শুরু।",
+      "description_blocks_en": [
+        {
+          "text": "Cᵢⱼ=(−1)ⁱ⁺ʲMᵢⱼ. The adjugate is obtained by transposing the table of coefficients.",
+          "pdf_page": 19,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_4_recall01",
+          "question": "What is the sign of the coefficient of the first column in the second row?",
+          "answer": "negative"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Inverse Matrix",
+            "bn": "বিপরীত ম্যাট্রিক্স"
+          },
+          "expression": "A^{-1} = \\frac{1}{|A|} \\operatorname{Adj}(A) \\quad (|A| \\neq 0)",
+          "breakdown": [
+            {
+              "symbol": "\\operatorname{Adj}(A)",
+              "meaning": {
+                "en": "Transpose of cofactor matrix",
+                "bn": "সহগুণক ম্যাট্রিক্সের ট্রান্সপোজ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Cramer's Rule",
+            "bn": "ক্রেমারের নিয়ম"
+          },
+          "expression": "x = \\frac{D_x}{D},\\; y = \\frac{D_y}{D},\\; z = \\frac{D_z}{D}",
+          "breakdown": [
+            {
+              "symbol": "D \\neq 0",
+              "meaning": {
+                "en": "Coefficient determinant",
+                "bn": "সহগ নির্ণায়ক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Matrix Multiplication",
+            "bn": "ম্যাট্রিক্স গুণন"
+          },
+          "expression": "(AB)_{ij} = \\sum_{k=1}^{n} A_{ik} B_{kj}",
+          "breakdown": [
+            {
+              "symbol": "A_{m\\times n}, B_{n\\times p}",
+              "meaning": {
+                "en": "Conformable matrices",
+                "bn": "গুণনযোগ্য ম্যাট্রিক্স"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "2×2 Determinant",
+            "bn": "২×২ নির্ণায়কের মান"
+          },
+          "expression": "|A| = ad - bc",
+          "breakdown": [
+            {
+              "symbol": "a, d",
+              "meaning": {
+                "en": "Main diagonal elements",
+                "bn": "মুখ্য কর্ণের ভুক্তি"
+              }
+            },
+            {
+              "symbol": "b, c",
+              "meaning": {
+                "en": "Secondary diagonal elements",
+                "bn": "গৌণ কর্ণের ভুক্তি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "3×3 Determinant Expansion",
+            "bn": "৩×৩ নির্ণায়কের বিস্তার"
+          },
+          "expression": "|A| = a_1(b_2c_3 - b_3c_2) - a_2(b_1c_3 - b_3c_1) + a_3(b_1c_2 - b_2c_1)",
+          "breakdown": [
+            {
+              "symbol": "a_i, b_i, c_i",
+              "meaning": {
+                "en": "Elements of 3×3 matrix",
+                "bn": "৩×৩ ম্যাট্রিক্সের ভুক্তি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_4_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-1.1",
+          "statement": {
+            "bn": "যদি A = [[2, 3], [1, 4]] হয়, তবে |A| এবং A⁻¹ নির্ণয় করো।",
+            "en": "If A = [[2, 3], [1, 4]], find |A| and A⁻¹."
+          },
+          "hint": {
+            "bn": "|A| = ad - bc এবং A⁻¹ = Adj(A)/|A| ব্যবহার করো।",
+            "en": "Use |A| = ad - bc and A⁻¹ = Adj(A)/|A|."
+          },
+          "solution_steps": {
+            "bn": [
+              "|A| = (2×4) - (3×1) = 8 - 3 = 5 ≠ 0",
+              "Adj(A) = [[4, -3], [-1, 2]]",
+              "A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+            ],
+            "en": [
+              "|A| = (2×4) - (3×1) = 8 - 3 = 5 ≠ 0",
+              "Adj(A) = [[4, -3], [-1, 2]]",
+              "A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+            ]
+          },
+          "answer": {
+            "bn": "|A| = 5, A⁻¹ = (1/5)[[4, -3], [-1, 2]]",
+            "en": "|A| = 5, A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_4_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-1(b)",
+          "statement": {
+            "bn": "ক্রেমারের নিয়মে সমাধান করো: 2x + 3y = 8, 3x - y = 1।",
+            "en": "Solve using Cramer's rule: 2x + 3y = 8, 3x - y = 1."
+          },
+          "hint": {
+            "bn": "D, D_x এবং D_y নির্ণয়াক বের করো।",
+            "en": "Compute determinants D, D_x, and D_y."
+          },
+          "solution_steps": {
+            "bn": [
+              "D = |2  3; 3  -1| = -2 - 9 = -11",
+              "D_x = |8  3; 1  -1| = -8 - 3 = -11",
+              "D_y = |2  8; 3  1| = 2 - 24 = -22",
+              "x = D_x/D = 1, y = D_y/D = 2"
+            ],
+            "en": [
+              "D = |2  3; 3  -1| = -2 - 9 = -11",
+              "D_x = |8  3; 1  -1| = -8 - 3 = -11",
+              "D_y = |2  8; 3  1| = 2 - 24 = -22",
+              "x = D_x/D = 1, y = D_y/D = 2"
+            ]
+          },
+          "answer": {
+            "bn": "(x, y) = (1, 2)",
+            "en": "(x, y) = (1, 2)"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_4_p3",
+          "type": "creative",
+          "difficulty": "Hard",
+          "book_reference": "Board CQ-2(c)",
+          "statement": {
+            "bn": "প্রমাণ করো যে, |1 a a²; 1 b b²; 1 c c²| = (a-b)(b-c)(c-a)।",
+            "en": "Prove that |1 a a²; 1 b b²; 1 c c²| = (a-b)(b-c)(c-a)."
+          },
+          "hint": {
+            "bn": "R₁' = R₁ - R₂ এবং R₂' = R₂ - R₃ প্রয়োগ করো।",
+            "en": "Apply row operations R₁' = R₁ - R₂ and R₂' = R₂ - R₃."
+          },
+          "solution_steps": {
+            "bn": [
+              "প্রথম ও দ্বিতীয় সারি থেকে যথাক্রমে (a-b) ও (b-c) কমন নাও।",
+              "অবশিষ্ট ২×২ নির্ণায়ক বিস্তার করে (c-a) পাওয়া যায়।"
+            ],
+            "en": [
+              "Factor (a-b) from row 1 and (b-c) from row 2.",
+              "Expand the remaining 2×2 determinant to get (c-a)."
+            ]
+          },
+          "answer": {
+            "bn": "প্রমাণিত: (a-b)(b-c)(c-a)",
+            "en": "Proved: (a-b)(b-c)(c-a)"
+          }
+        }
+      ]
+    },
+    {
+      "number": "1.5",
+      "title": "ব্যতিক্রমী ও অব্যতিক্রমী ম্যাট্রিক্স, বর্গ ম্যাট্রিক্সের বিপরীত ম্যাট্রিক্স নির্ণয়",
+      "printed_page": 13,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 23,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_5",
+      "pdf_page_end": 28,
+      "overview": "নির্ণায়ক শূন্য হলে বর্গম্যাট্রিক্স ব্যতিক্রমী বা singular।",
+      "description_blocks": [
+        {
+          "text": "অশূন্য নির্ণায়কে A⁻¹=adj(A)/det(A)। A ও তার বিপরীতের গুণফল একই আদেশের একক ম্যাট্রিক্স হয়।",
+          "pdf_page": 23,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বিপরীতের আগে det(A)≠০ পরীক্ষা।",
+          "pdf_page": 23,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ব্যতিক্রমী ও অব্যতিক্রমী ম্যাট্রিক্সের সংজ্ঞা লিখতে পারবেন,",
+          "pdf_page": 23
+        },
+        {
+          "text": "• বর্গ ম্যাট্রিক্সের বিপরীত ম্যাট্রিক্স নির্ণয় করতে পারবেন,",
+          "pdf_page": 23
+        },
+        {
+          "text": "• অ্যাডজয়েন্ট ম্যাট্রিক্স নির্ণয় করতে পারবেন।",
+          "pdf_page": 23
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_5_recall01",
+          "question": "singular ম্যাট্রিক্সের বিপরীত থাকে?",
+          "answer": "না।",
+          "source_pdf_page": 23,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0023.webp",
+      "source_pdf_pages": [
+        23,
+        24
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0023_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0023_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0024_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0024_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0025_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0026_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0027_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0028_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অব্যতিক্রমী ম্যাট্রিক্স (Non Singular Matrix): কোন বর্গ ম্যাট্রিক্সের নির্ণায়কের মান অশূন্য হলে ম্যাট্রিক্সটিকে অব্যতিক্রমী বা নন সিংগুলার ম্যাট্রিক্স বলা হয়।",
+            "pdf_page": 23,
+            "bbox_normalized": [
+              0.11765,
+              0.70112,
+              0.88804,
+              0.73903
+            ],
+            "score": 12,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ব্যতিক্রমী ম্যাট্রিক্স (Singular Matrix): কোন বর্গ ম্যাটিক্সের নির্ণায়কের মান শূন্য হলে ম্যাট্রিক্সটিকে ব্যতিক্রমী বা সিংগুলার ম্যাট্রিক্স বলা হয়।",
+            "pdf_page": 23,
+            "bbox_normalized": [
+              0.11765,
+              0.55983,
+              0.88813,
+              0.59775
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিপরীত ম্যাট্রিক্স (Inverse of a Matrix): কোন অব্যতিক্রমী (Non Singular) ম্যাট্রিক্স A এর অ্যাডজয়েন্ট ম্যাট্রিক্সকে তার নির্ণায়ক A এর মান দ্বারা ভাগ করে যে ম্যাট্রিক্স পাওয়া যায় তাকে A ম্যাট্রিক্স এর বিপরীত ম্যাট্রিক্স বলা হয়।",
+            "pdf_page": 24,
+            "bbox_normalized": [
+              0.11765,
+              0.64703,
+              0.88812,
+              0.69063
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যাডজয়েন্ট ম্যাট্রিক্স (Adjoint Matrix): কোন বর্গ ম্যাট্রিক্স দ্বারা গঠিত নির্ণায়ক A এর সহগুণক দ্বারা গঠিত ম্যাট্রিক্সের ট্রান্সপোজ ম্যাট্রিক্সকে A এর অ্যাডজয়েন্ট ম্যাট্রিক্স বলা হয়।",
+            "pdf_page": 24,
+            "bbox_normalized": [
+              0.11765,
+              0.59251,
+              0.88813,
+              0.63692
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "A এর ট্রান্সপোজ ম্যাট্রিক্সকে T A দ্বারা প্রকাশ করা হয়।",
+            "pdf_page": 24,
+            "bbox_normalized": [
+              0.11755,
+              0.18282,
+              0.88808,
+              0.31237
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অব্যতিক্রমী ম্যাট্রিক্স (Non Singular Matrix): কোন বর্গ ম্যাট্রিক্সের নির্ণায়কের মান অশূন্য হলে ম্যাট্রিক্সটিকে অব্যতিক্রমী বা নন সিংগুলার ম্যাট্রিক্স বলা হয়।",
+            "pdf_page": 23,
+            "bbox_normalized": [
+              0.11765,
+              0.70112,
+              0.88804,
+              0.73903
+            ],
+            "score": 12,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ব্যতিক্রমী ম্যাট্রিক্স (Singular Matrix): কোন বর্গ ম্যাটিক্সের নির্ণায়কের মান শূন্য হলে ম্যাট্রিক্সটিকে ব্যতিক্রমী বা সিংগুলার ম্যাট্রিক্স বলা হয়।",
+            "pdf_page": 23,
+            "bbox_normalized": [
+              0.11765,
+              0.55983,
+              0.88813,
+              0.59775
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিপরীত ম্যাট্রিক্স (Inverse of a Matrix): কোন অব্যতিক্রমী (Non Singular) ম্যাট্রিক্স A এর অ্যাডজয়েন্ট ম্যাট্রিক্সকে তার নির্ণায়ক A এর মান দ্বারা ভাগ করে যে ম্যাট্রিক্স পাওয়া যায় তাকে A ম্যাট্রিক্স এর বিপরীত ম্যাট্রিক্স বলা হয়।",
+            "pdf_page": 24,
+            "bbox_normalized": [
+              0.11765,
+              0.64703,
+              0.88812,
+              0.69063
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যাডজয়েন্ট ম্যাট্রিক্স (Adjoint Matrix): কোন বর্গ ম্যাট্রিক্স দ্বারা গঠিত নির্ণায়ক A এর সহগুণক দ্বারা গঠিত ম্যাট্রিক্সের ট্রান্সপোজ ম্যাট্রিক্সকে A এর অ্যাডজয়েন্ট ম্যাট্রিক্স বলা হয়।",
+            "pdf_page": 24,
+            "bbox_normalized": [
+              0.11765,
+              0.59251,
+              0.88813,
+              0.63692
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বিপরীতের আগে det(A)≠০ পরীক্ষা।"
+      ],
+      "memory_cue": "বিপরীতের আগে det(A)≠০ পরীক্ষা।",
+      "formula_ids": [
+        "matrix_det"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Determining exceptional and non-exceptional matrices, inverse matrices of square matrices",
+      "overview_en": "নির্ণায়ক শূন্য হলে বর্গম্যাট্রিক্স ব্যতিক্রমী বা singular।",
+      "memory_cue_en": "Test det(A)≠0 before inversion.",
+      "description_blocks_en": [
+        {
+          "text": "A⁻¹=adj(A)/det(A) in the non-zero determinant. The product of A and its inverse is a unitary matrix of the same order.",
+          "pdf_page": 23,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_5_recall01",
+          "question": "singular ম্যাট্রিক্সের বিপরীত থাকে?",
+          "answer": "no"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Cramer's Rule",
+            "bn": "ক্রেমারের নিয়ম"
+          },
+          "expression": "x = \\frac{D_x}{D},\\; y = \\frac{D_y}{D},\\; z = \\frac{D_z}{D}",
+          "breakdown": [
+            {
+              "symbol": "D \\neq 0",
+              "meaning": {
+                "en": "Coefficient determinant",
+                "bn": "সহগ নির্ণায়ক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Matrix Multiplication",
+            "bn": "ম্যাট্রিক্স গুণন"
+          },
+          "expression": "(AB)_{ij} = \\sum_{k=1}^{n} A_{ik} B_{kj}",
+          "breakdown": [
+            {
+              "symbol": "A_{m\\times n}, B_{n\\times p}",
+              "meaning": {
+                "en": "Conformable matrices",
+                "bn": "গুণনযোগ্য ম্যাট্রিক্স"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "2×2 Determinant",
+            "bn": "২×২ নির্ণায়কের মান"
+          },
+          "expression": "|A| = ad - bc",
+          "breakdown": [
+            {
+              "symbol": "a, d",
+              "meaning": {
+                "en": "Main diagonal elements",
+                "bn": "মুখ্য কর্ণের ভুক্তি"
+              }
+            },
+            {
+              "symbol": "b, c",
+              "meaning": {
+                "en": "Secondary diagonal elements",
+                "bn": "গৌণ কর্ণের ভুক্তি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "3×3 Determinant Expansion",
+            "bn": "৩×৩ নির্ণায়কের বিস্তার"
+          },
+          "expression": "|A| = a_1(b_2c_3 - b_3c_2) - a_2(b_1c_3 - b_3c_1) + a_3(b_1c_2 - b_2c_1)",
+          "breakdown": [
+            {
+              "symbol": "a_i, b_i, c_i",
+              "meaning": {
+                "en": "Elements of 3×3 matrix",
+                "bn": "৩×৩ ম্যাট্রিক্সের ভুক্তি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Inverse Matrix",
+            "bn": "বিপরীত ম্যাট্রিক্স"
+          },
+          "expression": "A^{-1} = \\frac{1}{|A|} \\operatorname{Adj}(A) \\quad (|A| \\neq 0)",
+          "breakdown": [
+            {
+              "symbol": "\\operatorname{Adj}(A)",
+              "meaning": {
+                "en": "Transpose of cofactor matrix",
+                "bn": "সহগুণক ম্যাট্রিক্সের ট্রান্সপোজ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_5_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-1.1",
+          "statement": {
+            "bn": "যদি A = [[2, 3], [1, 4]] হয়, তবে |A| এবং A⁻¹ নির্ণয় করো।",
+            "en": "If A = [[2, 3], [1, 4]], find |A| and A⁻¹."
+          },
+          "hint": {
+            "bn": "|A| = ad - bc এবং A⁻¹ = Adj(A)/|A| ব্যবহার করো।",
+            "en": "Use |A| = ad - bc and A⁻¹ = Adj(A)/|A|."
+          },
+          "solution_steps": {
+            "bn": [
+              "|A| = (2×4) - (3×1) = 8 - 3 = 5 ≠ 0",
+              "Adj(A) = [[4, -3], [-1, 2]]",
+              "A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+            ],
+            "en": [
+              "|A| = (2×4) - (3×1) = 8 - 3 = 5 ≠ 0",
+              "Adj(A) = [[4, -3], [-1, 2]]",
+              "A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+            ]
+          },
+          "answer": {
+            "bn": "|A| = 5, A⁻¹ = (1/5)[[4, -3], [-1, 2]]",
+            "en": "|A| = 5, A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_5_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-1(b)",
+          "statement": {
+            "bn": "ক্রেমারের নিয়মে সমাধান করো: 2x + 3y = 8, 3x - y = 1।",
+            "en": "Solve using Cramer's rule: 2x + 3y = 8, 3x - y = 1."
+          },
+          "hint": {
+            "bn": "D, D_x এবং D_y নির্ণয়াক বের করো।",
+            "en": "Compute determinants D, D_x, and D_y."
+          },
+          "solution_steps": {
+            "bn": [
+              "D = |2  3; 3  -1| = -2 - 9 = -11",
+              "D_x = |8  3; 1  -1| = -8 - 3 = -11",
+              "D_y = |2  8; 3  1| = 2 - 24 = -22",
+              "x = D_x/D = 1, y = D_y/D = 2"
+            ],
+            "en": [
+              "D = |2  3; 3  -1| = -2 - 9 = -11",
+              "D_x = |8  3; 1  -1| = -8 - 3 = -11",
+              "D_y = |2  8; 3  1| = 2 - 24 = -22",
+              "x = D_x/D = 1, y = D_y/D = 2"
+            ]
+          },
+          "answer": {
+            "bn": "(x, y) = (1, 2)",
+            "en": "(x, y) = (1, 2)"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_5_p3",
+          "type": "creative",
+          "difficulty": "Hard",
+          "book_reference": "Board CQ-2(c)",
+          "statement": {
+            "bn": "প্রমাণ করো যে, |1 a a²; 1 b b²; 1 c c²| = (a-b)(b-c)(c-a)।",
+            "en": "Prove that |1 a a²; 1 b b²; 1 c c²| = (a-b)(b-c)(c-a)."
+          },
+          "hint": {
+            "bn": "R₁' = R₁ - R₂ এবং R₂' = R₂ - R₃ প্রয়োগ করো।",
+            "en": "Apply row operations R₁' = R₁ - R₂ and R₂' = R₂ - R₃."
+          },
+          "solution_steps": {
+            "bn": [
+              "প্রথম ও দ্বিতীয় সারি থেকে যথাক্রমে (a-b) ও (b-c) কমন নাও।",
+              "অবশিষ্ট ২×২ নির্ণায়ক বিস্তার করে (c-a) পাওয়া যায়।"
+            ],
+            "en": [
+              "Factor (a-b) from row 1 and (b-c) from row 2.",
+              "Expand the remaining 2×2 determinant to get (c-a)."
+            ]
+          },
+          "answer": {
+            "bn": "প্রমাণিত: (a-b)(b-c)(c-a)",
+            "en": "Proved: (a-b)(b-c)(c-a)"
+          }
+        }
+      ]
+    },
+    {
+      "number": "1.6",
+      "title": "ক্রেমার নিয়মের সাহায্যে একঘাত বিশিষ্ট সমীকরণ জোটের সমাধান",
+      "printed_page": 18,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 28,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch01",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_6",
+      "pdf_page_end": 30,
+      "overview": "ক্রেমারের নিয়ম অশূন্য সহগ-নির্ণায়কে সরল সমীকরণজোটের একক সমাধান দেয়।",
+      "description_blocks": [
+        {
+          "text": "প্রতিটি অজ্ঞাতের স্তম্ভকে ধ্রুবক স্তম্ভ দিয়ে বদলে সংশ্লিষ্ট নির্ণায়ক তৈরি করো। মূল নির্ণায়ক শূন্য হলে এই ভাগের সূত্র সরাসরি চলে না।",
+          "pdf_page": 28,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "xᵢ=Δᵢ/Δ; Δ≠০।",
+          "pdf_page": 28,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ক্রেমারের নিয়ম কি তা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 28
+        },
+        {
+          "text": "• ক্রেমারের নিয়মের সাহায্যে একঘাত বিশিষ্ট সমীকরণ জোটের সমাধান নির্ণয় করতে পারবেন।",
+          "pdf_page": 28
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_6_recall01",
+          "question": "Δ=০ হলে ক্রেমারের ভাগের সূত্র ব্যবহার করা যায়?",
+          "answer": "না।",
+          "source_pdf_page": 28,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0028.webp",
+      "source_pdf_pages": [
+        28
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0028_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0029_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0030_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0030_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "একই পদ্ধতিতে ত্রিচলক বিশিষ্ট সমীকরণ জোটের সমাধান পাওয়া যায়।",
+            "pdf_page": 28,
+            "bbox_normalized": [
+              0.11765,
+              0.59882,
+              0.56902,
+              0.67778
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "একই পদ্ধতিতে ত্রিচলক বিশিষ্ট সমীকরণ জোটের সমাধান পাওয়া যায়।",
+            "pdf_page": 28,
+            "bbox_normalized": [
+              0.11765,
+              0.59882,
+              0.56902,
+              0.67778
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "xᵢ=Δᵢ/Δ; Δ≠০।"
+      ],
+      "memory_cue": "xᵢ=Δᵢ/Δ; Δ≠০।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "ক্রেমার নিয়মের সাহায্যে একঘাত বিশিষ্ট সমীকরণ জোটের সমাধান",
+      "overview_en": "ক্রেমারের নিয়ম অশূন্য সহগ-নির্ণায়কে সরল সমীকরণজোটের একক সমাধান দেয়।",
+      "memory_cue_en": "xᵢ=Δᵢ/Δ; Δ≠০।",
+      "description_blocks_en": [
+        {
+          "text": "প্রতিটি অজ্ঞাতের স্তম্ভকে ধ্রুবক স্তম্ভ দিয়ে বদলে সংশ্লিষ্ট নির্ণায়ক তৈরি করো। মূল নির্ণায়ক শূন্য হলে এই ভাগের সূত্র সরাসরি চলে না।",
+          "pdf_page": 28,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_6_recall01",
+          "question": "Δ=০ হলে ক্রেমারের ভাগের সূত্র ব্যবহার করা যায়?",
+          "answer": "no"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Matrix Multiplication",
+            "bn": "ম্যাট্রিক্স গুণন"
+          },
+          "expression": "(AB)_{ij} = \\sum_{k=1}^{n} A_{ik} B_{kj}",
+          "breakdown": [
+            {
+              "symbol": "A_{m\\times n}, B_{n\\times p}",
+              "meaning": {
+                "en": "Conformable matrices",
+                "bn": "গুণনযোগ্য ম্যাট্রিক্স"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "2×2 Determinant",
+            "bn": "২×২ নির্ণায়কের মান"
+          },
+          "expression": "|A| = ad - bc",
+          "breakdown": [
+            {
+              "symbol": "a, d",
+              "meaning": {
+                "en": "Main diagonal elements",
+                "bn": "মুখ্য কর্ণের ভুক্তি"
+              }
+            },
+            {
+              "symbol": "b, c",
+              "meaning": {
+                "en": "Secondary diagonal elements",
+                "bn": "গৌণ কর্ণের ভুক্তি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "3×3 Determinant Expansion",
+            "bn": "৩×৩ নির্ণায়কের বিস্তার"
+          },
+          "expression": "|A| = a_1(b_2c_3 - b_3c_2) - a_2(b_1c_3 - b_3c_1) + a_3(b_1c_2 - b_2c_1)",
+          "breakdown": [
+            {
+              "symbol": "a_i, b_i, c_i",
+              "meaning": {
+                "en": "Elements of 3×3 matrix",
+                "bn": "৩×৩ ম্যাট্রিক্সের ভুক্তি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Inverse Matrix",
+            "bn": "বিপরীত ম্যাট্রিক্স"
+          },
+          "expression": "A^{-1} = \\frac{1}{|A|} \\operatorname{Adj}(A) \\quad (|A| \\neq 0)",
+          "breakdown": [
+            {
+              "symbol": "\\operatorname{Adj}(A)",
+              "meaning": {
+                "en": "Transpose of cofactor matrix",
+                "bn": "সহগুণক ম্যাট্রিক্সের ট্রান্সপোজ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Cramer's Rule",
+            "bn": "ক্রেমারের নিয়ম"
+          },
+          "expression": "x = \\frac{D_x}{D},\\; y = \\frac{D_y}{D},\\; z = \\frac{D_z}{D}",
+          "breakdown": [
+            {
+              "symbol": "D \\neq 0",
+              "meaning": {
+                "en": "Coefficient determinant",
+                "bn": "সহগ নির্ণায়ক"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_6_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-1.1",
+          "statement": {
+            "bn": "যদি A = [[2, 3], [1, 4]] হয়, তবে |A| এবং A⁻¹ নির্ণয় করো।",
+            "en": "If A = [[2, 3], [1, 4]], find |A| and A⁻¹."
+          },
+          "hint": {
+            "bn": "|A| = ad - bc এবং A⁻¹ = Adj(A)/|A| ব্যবহার করো।",
+            "en": "Use |A| = ad - bc and A⁻¹ = Adj(A)/|A|."
+          },
+          "solution_steps": {
+            "bn": [
+              "|A| = (2×4) - (3×1) = 8 - 3 = 5 ≠ 0",
+              "Adj(A) = [[4, -3], [-1, 2]]",
+              "A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+            ],
+            "en": [
+              "|A| = (2×4) - (3×1) = 8 - 3 = 5 ≠ 0",
+              "Adj(A) = [[4, -3], [-1, 2]]",
+              "A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+            ]
+          },
+          "answer": {
+            "bn": "|A| = 5, A⁻¹ = (1/5)[[4, -3], [-1, 2]]",
+            "en": "|A| = 5, A⁻¹ = (1/5)[[4, -3], [-1, 2]]"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_6_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-1(b)",
+          "statement": {
+            "bn": "ক্রেমারের নিয়মে সমাধান করো: 2x + 3y = 8, 3x - y = 1।",
+            "en": "Solve using Cramer's rule: 2x + 3y = 8, 3x - y = 1."
+          },
+          "hint": {
+            "bn": "D, D_x এবং D_y নির্ণয়াক বের করো।",
+            "en": "Compute determinants D, D_x, and D_y."
+          },
+          "solution_steps": {
+            "bn": [
+              "D = |2  3; 3  -1| = -2 - 9 = -11",
+              "D_x = |8  3; 1  -1| = -8 - 3 = -11",
+              "D_y = |2  8; 3  1| = 2 - 24 = -22",
+              "x = D_x/D = 1, y = D_y/D = 2"
+            ],
+            "en": [
+              "D = |2  3; 3  -1| = -2 - 9 = -11",
+              "D_x = |8  3; 1  -1| = -8 - 3 = -11",
+              "D_y = |2  8; 3  1| = 2 - 24 = -22",
+              "x = D_x/D = 1, y = D_y/D = 2"
+            ]
+          },
+          "answer": {
+            "bn": "(x, y) = (1, 2)",
+            "en": "(x, y) = (1, 2)"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_1_6_p3",
+          "type": "creative",
+          "difficulty": "Hard",
+          "book_reference": "Board CQ-2(c)",
+          "statement": {
+            "bn": "প্রমাণ করো যে, |1 a a²; 1 b b²; 1 c c²| = (a-b)(b-c)(c-a)।",
+            "en": "Prove that |1 a a²; 1 b b²; 1 c c²| = (a-b)(b-c)(c-a)."
+          },
+          "hint": {
+            "bn": "R₁' = R₁ - R₂ এবং R₂' = R₂ - R₃ প্রয়োগ করো।",
+            "en": "Apply row operations R₁' = R₁ - R₂ and R₂' = R₂ - R₃."
+          },
+          "solution_steps": {
+            "bn": [
+              "প্রথম ও দ্বিতীয় সারি থেকে যথাক্রমে (a-b) ও (b-c) কমন নাও।",
+              "অবশিষ্ট ২×২ নির্ণায়ক বিস্তার করে (c-a) পাওয়া যায়।"
+            ],
+            "en": [
+              "Factor (a-b) from row 1 and (b-c) from row 2.",
+              "Expand the remaining 2×2 determinant to get (c-a)."
+            ]
+          },
+          "answer": {
+            "bn": "প্রমাণিত: (a-b)(b-c)(c-a)",
+            "en": "Proved: (a-b)(b-c)(c-a)"
+          }
+        }
+      ]
+    }
+  ]
+}

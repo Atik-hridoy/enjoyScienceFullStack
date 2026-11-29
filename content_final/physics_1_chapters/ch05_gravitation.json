@@ -359,6 +359,22 @@
           "value": "F = Gm₁m₂/r²",
           "unit": "G = 6.674×10⁻¹¹ N·m²/kg²"
         }
+      ],
+      "memory_cue_en": "F∝1/r².\nGravitation: F = Gm₁m₂/r² [G = 6.674×10⁻¹¹ N·m²/kg²]",
+      "description_blocks_en": [
+        {
+          "text": "The inverse-square formula works on points or suitable spherically symmetric masses. Use center distance, not just surface spacing.",
+          "pdf_page": 161,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_5_1_recall01",
+          "question": "What happens to the force when the distance is halved?",
+          "answer": "চার গুণ।"
+        }
       ]
     },
     {
@@ -686,6 +702,22 @@
           "value": "g = GM/R²; gh = gR²/(R+h)²; gd = g(1-d/R)",
           "unit": "9.8 m/s²"
         }
+      ],
+      "memory_cue_en": "মহাকর্ষ ধ্রুবক G ও স্থানীয় g আলাদা।\ng-এর মান (Gravity g): g = GM/R²; gh = gR²/(R+h)²; gd = g(1-d/R) [9.8 m/s²]",
+      "description_blocks_en": [
+        {
+          "text": "Outside spherical mass g=GM/r². g varies with height and internal mass distribution; The whole M cannot be fitted directly to the depth formula.",
+          "pdf_page": 166,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_5_2_recall01",
+          "question": "উচ্চতায় গেলে g সাধারণত কী হয়?",
+          "answer": "less"
+        }
       ]
     },
     {
@@ -1012,6 +1044,22 @@
           "value": "E = GM/r²; V = -GM/r",
           "unit": "N/kg, J/kg"
         }
+      ],
+      "memory_cue_en": "ক্ষেত্র বল/ভর, বিভব শক্তি/ভর।\nপ্রাবল্য ও বিভব (E & V): E = GM/r²; V = -GM/r [N/kg, J/kg]",
+      "description_blocks_en": [
+        {
+          "text": "Potential energy of unit mass and scalar. The potential outside the attractive spherical mass, taken zero at infinity, is −GM/r.",
+          "pdf_page": 172,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_5_3_recall01",
+          "question": "দুটি উৎসের বিভব কীভাবে যোগ হয়?",
+          "answer": "In scalar addition."
+        }
       ]
     },
     {
@@ -1331,6 +1379,22 @@
           "value": "M = gR²/G ≈ 5.97×10²⁴ kg",
           "unit": "T² ∝ r³"
         }
+      ],
+      "memory_cue_en": "Without symmetry the shell results not blindly.\nEarth Mass: M = gR²/G ≈ 5.97×10²⁴ kg [T² ∝ r³]",
+      "description_blocks_en": [
+        {
+          "text": "If necessary, write mass in terms of density and volume. The inside-outside behavior of the shell differs in terms of spherical symmetry.",
+          "pdf_page": 177,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_5_4_recall01",
+          "question": "How to detect field outside concentric sphere?",
+          "answer": "All as point masses at the center of mass."
+        }
       ]
     },
     {
@@ -1624,6 +1688,22 @@
           "label_en": "Escape Vel.",
           "value": "ve = √(2gR) = √2·vo",
           "unit": "11.2 km/s (Earth)"
+        }
+      ],
+      "memory_cue_en": "At the same r the release velocity is √2 times the orbital velocity.\nEscape Vel.: ve = √(2gR) = √2·vo [11.2 km/s (Earth)]",
+      "description_blocks_en": [
+        {
+          "text": "বৃত্তীয় কক্ষে v=√(GM/r); মুক্তিবেগ √(২GM/r)। বায়ুপ্রতিরোধ ও অন্য বস্তুর প্রভাব উপেক্ষিত এবং r কেন্দ্র থেকে মাপা।",
+          "pdf_page": 182,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_5_5_recall01",
+          "question": "Does the velocity of the small object depend on its own mass?",
+          "answer": "আদর্শ মডেলে না।"
         }
       ]
     }

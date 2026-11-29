@@ -1,0 +1,3427 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_2_bn_ch03",
+  "number": "3",
+  "title": "তড়িৎ প্রবাহের চৌম্বক ক্রিয়া",
+  "pdf_page_start": 99,
+  "pdf_page_end": 145,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Magnetic action of current",
+  "book_id": "hsc_bou_physics_paper_2_bn",
+  "lessons": [
+    {
+      "number": "3.1",
+      "title": "তড়িৎ প্রবাহের ফলে সৃষ্ট চৌম্বক ক্ষেত্র : ওয়েবস্টেডের পরীক্ষা",
+      "printed_page": 89,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 99,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_3_1",
+      "pdf_page_end": 103,
+      "overview": "ওয়েরস্টেডের পরীক্ষায় প্রবাহবাহী তারের পাশে কম্পাস বেঁকে চৌম্বক প্রভাব দেখায়।",
+      "description_blocks": [
+        {
+          "text": "প্রবাহ উল্টালে বিক্ষেপও উল্টায়। সোজা তারের ক্ষেত্ররেখা তারকে ঘিরে বৃত্তাকার।",
+          "pdf_page": 99,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রবাহ চৌম্বক ক্ষেত্রের উৎস।",
+          "pdf_page": 99,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পরীক্ষার সাহায্যে ওয়েরস্টেডের চৌম্বক ক্ষেত্রের ধারণা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 99
+        },
+        {
+          "text": "• চৌম্বক ক্ষেত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 99
+        },
+        {
+          "text": "ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 99
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_1_recall01",
+          "question": "সোজা তারের ক্ষেত্রের দিক কীভাবে বোঝা যায়?",
+          "answer": "ডানহাতের গ্রিপ নিয়মে।",
+          "source_pdf_page": 99,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0099.webp",
+      "source_pdf_pages": [
+        99,
+        100,
+        102
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_3_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            99,
+            100,
+            101,
+            102,
+            103
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0101_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0101_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0103_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো পরিবাহীর মধ্য দিয়ে তড়িৎ প্রবাহিত হলে এর চারপাশে একটি চৌম্বকক্ষেত্রের সৃষ্টি হয়, একে তড়িৎ প্রবাহের চৌম্বক ক্রিয়া বলে।",
+            "pdf_page": 99,
+            "bbox_normalized": [
+              0.11765,
+              0.27842,
+              0.88805,
+              0.42952
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরিবাহীরর মধ্য দিয়ে তড়িৎ প্রবাহ চালনা করা হলে দেখা যায় যে, শলাকাটি চৌম্বক মধ্যতল হতে বিচ্যুত হচ্ছে এবং তারের সাথে সমকোণে স্থাপিত হওয়ার চেষ্টা করছে (চিত্র: ৩.১খ)।",
+            "pdf_page": 99,
+            "bbox_normalized": [
+              0.11765,
+              0.65024,
+              0.8884,
+              0.76721
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো তড়িৎবাহী তারের চতুর্দিকে যে অঞ্চল জুড়ে একটি চৌম্বক শলাকা বিক্ষেপ দেখায় তাকে ঐ তড়িৎবাহী তারের চৌম্বক ক্ষেত্র বলে।",
+            "pdf_page": 100,
+            "bbox_normalized": [
+              0.11765,
+              0.35055,
+              0.88805,
+              0.3863
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চৌম্বকক্ষেত্র: কোনো তড়িৎবাহী তারের চতুর্দিকে যে অঞ্চল জুড়ে একটি চৌম্বক শলাকা বিক্ষেপ দেখায় তাকে ঐ তড়িৎবাহী তারের চৌম্বক ক্ষেত্র বলে।",
+            "pdf_page": 102,
+            "bbox_normalized": [
+              0.1251,
+              0.58024,
+              0.87785,
+              0.69812
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চৌম্বক ক্ষেত্রের মান; একটি একক চার্জ একক বেগে চৌম্বকক্ষেত্রের সাথে সমকোণে গতিশীল হলে যে বল লাভ করে তাই চৌম্বক ক্ষেত্রের মান।",
+            "pdf_page": 102,
+            "bbox_normalized": [
+              0.1251,
+              0.58024,
+              0.87785,
+              0.69812
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "চৌম্বক ক্ষেত্রের দিক : একটি চুম্বক শলাকাকে চৌম্বক ক্ষেত্রের মধ্যে স্থাপন করলে তার উত্তর মেরু যে দিক নির্দেশ করে তাই চৌম্বক ক্ষেত্রের দিক।",
+            "pdf_page": 102,
+            "bbox_normalized": [
+              0.1251,
+              0.58024,
+              0.87785,
+              0.69812
+            ],
+            "score": 11,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো পরিবাহীর মধ্য দিয়ে তড়িৎ প্রবাহিত হলে এর চারপাশে একটি চৌম্বকক্ষেত্রের সৃষ্টি হয়, একে তড়িৎ প্রবাহের চৌম্বক ক্রিয়া বলে।",
+            "pdf_page": 99,
+            "bbox_normalized": [
+              0.11765,
+              0.27842,
+              0.88805,
+              0.42952
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরিবাহীরর মধ্য দিয়ে তড়িৎ প্রবাহ চালনা করা হলে দেখা যায় যে, শলাকাটি চৌম্বক মধ্যতল হতে বিচ্যুত হচ্ছে এবং তারের সাথে সমকোণে স্থাপিত হওয়ার চেষ্টা করছে (চিত্র: ৩.১খ)।",
+            "pdf_page": 99,
+            "bbox_normalized": [
+              0.11765,
+              0.65024,
+              0.8884,
+              0.76721
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো তড়িৎবাহী তারের চতুর্দিকে যে অঞ্চল জুড়ে একটি চৌম্বক শলাকা বিক্ষেপ দেখায় তাকে ঐ তড়িৎবাহী তারের চৌম্বক ক্ষেত্র বলে।",
+            "pdf_page": 100,
+            "bbox_normalized": [
+              0.11765,
+              0.35055,
+              0.88805,
+              0.3863
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চৌম্বকক্ষেত্র: কোনো তড়িৎবাহী তারের চতুর্দিকে যে অঞ্চল জুড়ে একটি চৌম্বক শলাকা বিক্ষেপ দেখায় তাকে ঐ তড়িৎবাহী তারের চৌম্বক ক্ষেত্র বলে।",
+            "pdf_page": 102,
+            "bbox_normalized": [
+              0.1251,
+              0.58024,
+              0.87785,
+              0.69812
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোনো পরিবাহীর মধ্য দিয়ে তড়িৎ প্রবাহিত হলে এর চারপাশে একটি চৌম্বকক্ষেত্রের সৃষ্টি হয়, একে তড়িৎ প্রবাহের চৌম্বক ক্রিয়া বলে।",
+            "pdf_page": 99,
+            "bbox_normalized": [
+              0.11765,
+              0.27842,
+              0.88805,
+              0.42952
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরিবাহীরর মধ্য দিয়ে তড়িৎ প্রবাহ চালনা করা হলে দেখা যায় যে, শলাকাটি চৌম্বক মধ্যতল হতে বিচ্যুত হচ্ছে এবং তারের সাথে সমকোণে স্থাপিত হওয়ার চেষ্টা করছে (চিত্র: ৩.১খ)।",
+            "pdf_page": 99,
+            "bbox_normalized": [
+              0.11765,
+              0.65024,
+              0.8884,
+              0.76721
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো তড়িৎবাহী তারের চতুর্দিকে যে অঞ্চল জুড়ে একটি চৌম্বক শলাকা বিক্ষেপ দেখায় তাকে ঐ তড়িৎবাহী তারের চৌম্বক ক্ষেত্র বলে।",
+            "pdf_page": 100,
+            "bbox_normalized": [
+              0.11765,
+              0.35055,
+              0.88805,
+              0.3863
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চৌম্বকক্ষেত্র: কোনো তড়িৎবাহী তারের চতুর্দিকে যে অঞ্চল জুড়ে একটি চৌম্বক শলাকা বিক্ষেপ দেখায় তাকে ঐ তড়িৎবাহী তারের চৌম্বক ক্ষেত্র বলে।",
+            "pdf_page": 102,
+            "bbox_normalized": [
+              0.1251,
+              0.58024,
+              0.87785,
+              0.69812
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রবাহ চৌম্বক ক্ষেত্রের উৎস।"
+      ],
+      "memory_cue": "প্রবাহ চৌম্বক ক্ষেত্রের উৎস।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "তড়িৎ প্রবাহের ফলে সৃষ্ট চৌম্বক ক্ষেত্র : ওয়েবস্টেডের পরীক্ষা",
+      "overview_en": "Woerstedt's experiment showed the magnetic effect of bending a compass next to a conducting wire.",
+      "memory_cue_en": "The current is the source of the magnetic field.",
+      "description_blocks_en": [
+        {
+          "text": "Reversing the flow also reverses the distraction. The field of straight wire is circular around the wire.",
+          "pdf_page": 99,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_1_recall01",
+          "question": "How to understand the direction of field of straight wire?",
+          "answer": "ডানহাতের গ্রিপ নিয়মে।"
+        }
+      ]
+    },
+    {
+      "number": "3.2",
+      "title": "বিয়োঁ-স্যাভাঁর সূত্র ও অ্যাম্পিয়ারের সূত্র",
+      "printed_page": 93,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 103,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_3_2",
+      "pdf_page_end": 106,
+      "overview": "বিয়ো-স্যাভাঁ ও অ্যাম্পিয়ারের নিয়ম স্থির প্রবাহের চৌম্বক ক্ষেত্রের সম্পর্ক দেয়।",
+      "description_blocks": [
+        {
+          "text": "Biot–Savart-এ ক্ষুদ্র প্রবাহখণ্ডের অবদান যোগ হয়। Magnetostatic Ampère law-এ বন্ধ পথে ক্ষেত্রের line integral আবদ্ধ প্রবাহের সঙ্গে যুক্ত।",
+          "pdf_page": 103,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অ্যাম্পিয়ারের সরল রূপ স্থির প্রবাহের জন্য।",
+          "pdf_page": 103,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "বিয়োঁ-স্যার্ভার সূত্র বর্ণনা করতে পারবেন।",
+          "pdf_page": 103
+        },
+        {
+          "text": "অ্যাম্পিয়ারের সূত্র ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 103
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_2_recall01",
+          "question": "সূত্রে dℓ ও r সমান্তরাল হলে Biot–Savart অবদান কত?",
+          "answer": "শূন্য।",
+          "source_pdf_page": 103,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0103.webp",
+      "source_pdf_pages": [
+        103,
+        104,
+        105
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_3_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            103,
+            104,
+            106
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0103_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0104_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0104_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0105_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0105_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0105_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0106_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0106_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "জীন ব্যাপ্টিস্ট বিয়োঁ এবং ফেলিন্স স্যাভাঁ সর্বপ্রথম পরীক্ষার মাধ্যমে লাপ্লাসের সূত্রের সত্যতা প্রমাণ করেন।",
+            "pdf_page": 103,
+            "bbox_normalized": [
+              0.11765,
+              0.33752,
+              0.88841,
+              0.41176
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ তড়িৎ প্রবাহের জন্য পরিবাহীর চারপাশে একটি চৌম্বকক্ষেত্রের সৃষ্টি হয়।",
+            "pdf_page": 103,
+            "bbox_normalized": [
+              0.11765,
+              0.52661,
+              0.68216,
+              0.60119
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তেমনি তড়িৎ চৌম্বকত্বের ক্ষেত্রে সহজ সমস্যা সমাধানের জন্য বিয়োঁ- স্যাভার সূত্র ব্যবহার করা হয়।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.11765,
+              0.56782,
+              0.88789,
+              0.62267
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু জটিল সমস্যা সমাধানের জন্য অ্যাম্পিয়ারের সূত্র প্রয়োগ করা হয়।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.11765,
+              0.56782,
+              0.88789,
+              0.62267
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্থির তড়িতে যেমন কুলম্ব সূত্রের সাহায্যে স্থির তড়িৎ ক্ষেত্র সংক্রান্ত সহজ সমস্যার সমাধান করা সম্ভব কিন্তু জটিল সমস্যা সমাধানের জন্য গাউস-এর সূত্রের প্রয়োজন হয়।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.11765,
+              0.56782,
+              0.88789,
+              0.62267
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিয়োঁ-স্যাভার সূত্র : কোনো পরিবাহীর ক্ষুদ্র দৈর্ঘ্যের মধ্য দিয়ে তড়িৎ প্রবাহিত হলে এর চারপাশে যে চৌম্বকক্ষেত্রের সৃষ্টি হয় তার কোনো বিন্দুতে চৌম্বকক্ষেত্রের মান পরিবাহীর দৈর্ঘ্যের সমানুপাতিক, তড়িৎ প্রবাহের সমানুপাতিক, প্রবাহের দিক এবং পরিবাহীর ঐ অংশের মধ্যবিন্দু ও বিবেচিত বিন্দুর সংযোগ সরলরেখার মধ্যবর্তী কোণের সাইনের সমানুপাতিক এবং দূরত্বের বর্গের ব্যস্তানুপাতিক।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.1251,
+              0.61115,
+              0.87782,
+              0.68539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "জীন ব্যাপ্টিস্ট বিয়োঁ এবং ফেলিন্স স্যাভাঁ সর্বপ্রথম পরীক্ষার মাধ্যমে লাপ্লাসের সূত্রের সত্যতা প্রমাণ করেন।",
+            "pdf_page": 103,
+            "bbox_normalized": [
+              0.11765,
+              0.33752,
+              0.88841,
+              0.41176
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ তড়িৎ প্রবাহের জন্য পরিবাহীর চারপাশে একটি চৌম্বকক্ষেত্রের সৃষ্টি হয়।",
+            "pdf_page": 103,
+            "bbox_normalized": [
+              0.11765,
+              0.52661,
+              0.68216,
+              0.60119
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তেমনি তড়িৎ চৌম্বকত্বের ক্ষেত্রে সহজ সমস্যা সমাধানের জন্য বিয়োঁ- স্যাভার সূত্র ব্যবহার করা হয়।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.11765,
+              0.56782,
+              0.88789,
+              0.62267
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু জটিল সমস্যা সমাধানের জন্য অ্যাম্পিয়ারের সূত্র প্রয়োগ করা হয়।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.11765,
+              0.56782,
+              0.88789,
+              0.62267
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": [
+          {
+            "text": "জীন ব্যাপ্টিস্ট বিয়োঁ এবং ফেলিন্স স্যাভাঁ সর্বপ্রথম পরীক্ষার মাধ্যমে লাপ্লাসের সূত্রের সত্যতা প্রমাণ করেন।",
+            "pdf_page": 103,
+            "bbox_normalized": [
+              0.11765,
+              0.33752,
+              0.88841,
+              0.41176
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তেমনি তড়িৎ চৌম্বকত্বের ক্ষেত্রে সহজ সমস্যা সমাধানের জন্য বিয়োঁ- স্যাভার সূত্র ব্যবহার করা হয়।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.11765,
+              0.56782,
+              0.88789,
+              0.62267
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু জটিল সমস্যা সমাধানের জন্য অ্যাম্পিয়ারের সূত্র প্রয়োগ করা হয়।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.11765,
+              0.56782,
+              0.88789,
+              0.62267
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্থির তড়িতে যেমন কুলম্ব সূত্রের সাহায্যে স্থির তড়িৎ ক্ষেত্র সংক্রান্ত সহজ সমস্যার সমাধান করা সম্ভব কিন্তু জটিল সমস্যা সমাধানের জন্য গাউস-এর সূত্রের প্রয়োজন হয়।",
+            "pdf_page": 104,
+            "bbox_normalized": [
+              0.11765,
+              0.56782,
+              0.88789,
+              0.62267
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিয়োঁ-স্যাভার সূত্র : কোনো পরিবাহীর ক্ষুদ্র দৈর্ঘ্যের মধ্য দিয়ে তড়িৎ প্রবাহিত হলে এর চারপাশে যে চৌম্বকক্ষেত্রের সৃষ্টি হয় তার কোনো বিন্দুতে চৌম্বকক্ষেত্রের মান পরিবাহীর দৈর্ঘ্যের সমানুপাতিক, তড়িৎ প্রবাহের সমানুপাতিক, প্রবাহের দিক এবং পরিবাহীর ঐ অংশের মধ্যবিন্দু ও বিবেচিত বিন্দুর সংযোগ সরলরেখার মধ্যবর্তী কোণের সাইনের সমানুপাতিক এবং দূরত্বের বর্গের ব্যস্তানুপাতিক।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.1251,
+              0.61115,
+              0.87782,
+              0.68539
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "অ্যাম্পিয়ারের সরল রূপ স্থির প্রবাহের জন্য।"
+      ],
+      "memory_cue": "অ্যাম্পিয়ারের সরল রূপ স্থির প্রবাহের জন্য।",
+      "formula_ids": [
+        "biot_savart"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Bion-Sauvant's law and Ampere's law",
+      "overview_en": "বিয়ো-স্যাভাঁ ও অ্যাম্পিয়ারের নিয়ম স্থির প্রবাহের চৌম্বক ক্ষেত্রের সম্পর্ক দেয়।",
+      "memory_cue_en": "অ্যাম্পিয়ারের সরল রূপ স্থির প্রবাহের জন্য।",
+      "description_blocks_en": [
+        {
+          "text": "In Biot–Savart, the contribution of small fluxes is added. In the magnetostatic Ampère law the line integral of the field in a closed path is associated with the enclosed flux.",
+          "pdf_page": 103,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_2_recall01",
+          "question": "সূত্রে dℓ ও r সমান্তরাল হলে Biot–Savart অবদান কত?",
+          "answer": "zero"
+        }
+      ]
+    },
+    {
+      "number": "3.3",
+      "title": "বিয়োঁ-স্যাভাঁর সূত্রের প্রয়োগ",
+      "printed_page": 96,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 106,
+      "heading_line": 55,
+      "heading_bbox": [
+        0.11765,
+        0.35103,
+        0.44078,
+        0.37133
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_3_3",
+      "pdf_page_end": 111,
+      "overview": "উপযুক্ত জ্যামিতিতে প্রবাহের ক্ষেত্র সহজ সূত্রে পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "দীর্ঘ সরল তারে B∝I/r; বৃত্তাকার লুপের কেন্দ্রে ব্যাসার্ধ বাড়লে ক্ষেত্র কমে। সোলেনয়েডের আদর্শ অভ্যন্তরীণ ক্ষেত্র দৈর্ঘ্যপ্রতি পাকসংখ্যায় নির্ভর করে।",
+          "pdf_page": 106,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "জ্যামিতির সীমা: দীর্ঘ তার বা আদর্শ সোলেনয়েড।",
+          "pdf_page": 106,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "পারবেন।",
+          "pdf_page": 106
+        },
+        {
+          "text": "• বিয়োঁ-স্যাভাঁর সূত্রের সাহায্যে তড়িৎবাহী বৃত্তাকার কুণ্ডুলীর কেন্দ্রে চৌম্বক ক্ষেত্র হিসাব করতে পারবেন।",
+          "pdf_page": 106
+        },
+        {
+          "text": "• দুটি তড়িৎবাহী সমান্তরাল পরিবাহীর মধ্যে ক্রিয়াশীল বল হিসাব করতে পারবেন।",
+          "pdf_page": 106
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_3_recall01",
+          "question": "দীর্ঘ তার থেকে দূরত্ব দ্বিগুণে B কত হয়?",
+          "answer": "অর্ধেক।",
+          "source_pdf_page": 106,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0106.webp",
+      "source_pdf_pages": [
+        106,
+        107,
+        108,
+        109
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_3_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            106,
+            107,
+            108,
+            109
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0106_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0106_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0107_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0108_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0108_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0108_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0109_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0109_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0109_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0110_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0110_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0111_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0111_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0111_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ধরা যাক, শূন্য মাধ্যমে অবস্থিত একটি দীর্ঘ সোজা পরিবাহী তার XY-এর মধ্য দিয়ে I A প্রবাহমাত্রার তড়িৎ প্রবাহিত হচ্ছে।",
+            "pdf_page": 106,
+            "bbox_normalized": [
+              0.11765,
+              0.63691,
+              0.88839,
+              0.71119
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক, একটি বৃত্তাকার পরিবাহীর মধ্য দিয়ে ঘড়ির গতির বিপরীত দিকে তড়িৎ প্রবাহিত হচ্ছে (চিত্র : ৩.১১)।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.11765,
+              0.81085,
+              0.65078,
+              0.86573
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক, শূন্যস্থানে অবস্থিত RS ও TU লম্বা সোজা সমান্তরাল দুটি পরিবাহী তারে যথাক্রমে I1 ও I2 তড়িৎ প্রবাহিত হচ্ছে।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.11765,
+              0.46418,
+              0.88802,
+              0.49998
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "I1-এর জন্য TU তারের l দৈর্ঘ্যের উপর প্রযুক্ত বলের মানও একই হবে (চিত্র ৩.১২ খ)।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.11765,
+              0.20448,
+              0.67667,
+              0.22148
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই বলের অভিমুখ হবে প্রথম তারের (RS) দিকে (চিত্র ৩.১২ খ)।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.11765,
+              0.23145,
+              0.54333,
+              0.24785
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "[৩.১২ (গ)] নং চিত্রে সমমুখী সমান্তরাল প্রবাহের জন্য সমন্বিত চৌম্বক ক্ষেত্রের বলরেখা দেখানো হলো।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.11765,
+              0.31206,
+              0.78647,
+              0.32842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ধরা যাক, শূন্য মাধ্যমে অবস্থিত একটি দীর্ঘ সোজা পরিবাহী তার XY-এর মধ্য দিয়ে I A প্রবাহমাত্রার তড়িৎ প্রবাহিত হচ্ছে।",
+            "pdf_page": 106,
+            "bbox_normalized": [
+              0.11765,
+              0.63691,
+              0.88839,
+              0.71119
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক, একটি বৃত্তাকার পরিবাহীর মধ্য দিয়ে ঘড়ির গতির বিপরীত দিকে তড়িৎ প্রবাহিত হচ্ছে (চিত্র : ৩.১১)।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.11765,
+              0.81085,
+              0.65078,
+              0.86573
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক, শূন্যস্থানে অবস্থিত RS ও TU লম্বা সোজা সমান্তরাল দুটি পরিবাহী তারে যথাক্রমে I1 ও I2 তড়িৎ প্রবাহিত হচ্ছে।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.11765,
+              0.46418,
+              0.88802,
+              0.49998
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "I1-এর জন্য TU তারের l দৈর্ঘ্যের উপর প্রযুক্ত বলের মানও একই হবে (চিত্র ৩.১২ খ)।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.11765,
+              0.20448,
+              0.67667,
+              0.22148
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ধরা যাক, শূন্য মাধ্যমে অবস্থিত একটি দীর্ঘ সোজা পরিবাহী তার XY-এর মধ্য দিয়ে I A প্রবাহমাত্রার তড়িৎ প্রবাহিত হচ্ছে।",
+            "pdf_page": 106,
+            "bbox_normalized": [
+              0.11765,
+              0.63691,
+              0.88839,
+              0.71119
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক, একটি বৃত্তাকার পরিবাহীর মধ্য দিয়ে ঘড়ির গতির বিপরীত দিকে তড়িৎ প্রবাহিত হচ্ছে (চিত্র : ৩.১১)।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.11765,
+              0.81085,
+              0.65078,
+              0.86573
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক, শূন্যস্থানে অবস্থিত RS ও TU লম্বা সোজা সমান্তরাল দুটি পরিবাহী তারে যথাক্রমে I1 ও I2 তড়িৎ প্রবাহিত হচ্ছে।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.11765,
+              0.46418,
+              0.88802,
+              0.49998
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "I1-এর জন্য TU তারের l দৈর্ঘ্যের উপর প্রযুক্ত বলের মানও একই হবে (চিত্র ৩.১২ খ)।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.11765,
+              0.20448,
+              0.67667,
+              0.22148
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই বলের অভিমুখ হবে প্রথম তারের (RS) দিকে (চিত্র ৩.১২ খ)।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.11765,
+              0.23145,
+              0.54333,
+              0.24785
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "[৩.১২ (গ)] নং চিত্রে সমমুখী সমান্তরাল প্রবাহের জন্য সমন্বিত চৌম্বক ক্ষেত্রের বলরেখা দেখানো হলো।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.11765,
+              0.31206,
+              0.78647,
+              0.32842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "জ্যামিতির সীমা: দীর্ঘ তার বা আদর্শ সোলেনয়েড।"
+      ],
+      "memory_cue": "জ্যামিতির সীমা: দীর্ঘ তার বা আদর্শ সোলেনয়েড।",
+      "formula_ids": [
+        "long_wire_field"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Application of minus-savant formula",
+      "overview_en": "In suitable geometry the flow field is obtained by simple formulas.",
+      "memory_cue_en": "জ্যামিতির সীমা: দীর্ঘ তার বা আদর্শ সোলেনয়েড।",
+      "description_blocks_en": [
+        {
+          "text": "B∝I/r in long straight wires; As the radius at the center of the circular loop increases, the area decreases. The ideal internal field of a solenoid depends on the number of turns per length.",
+          "pdf_page": 106,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_3_recall01",
+          "question": "How much does B double the distance from the long wire?",
+          "answer": "অর্ধেক।"
+        }
+      ]
+    },
+    {
+      "number": "3.4",
+      "title": "চৌম্বক ক্ষেত্রে গতিশীল আধান : লরেন্টজ বল",
+      "printed_page": 101,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 111,
+      "heading_line": 92,
+      "heading_bbox": [
+        0.11765,
+        0.54255,
+        0.57411,
+        0.56285
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_3_4",
+      "pdf_page_end": 114,
+      "overview": "লরেন্টজ বল বৈদ্যুতিক ও চৌম্বক ক্ষেত্রের যৌথ প্রভাব।",
+      "description_blocks": [
+        {
+          "text": "F=q(E+v×B)। কেবল চৌম্বক অংশ বেগের লম্ব বলে কাজ করে না; সমবৈশিষ্ট্যের B-তে উপযুক্ত চলন বৃত্ত বা হেলিক্স হতে পারে।",
+          "pdf_page": 111,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "চৌম্বক বল দিক বদলায়, সরাসরি দ্রুতি নয়।",
+          "pdf_page": 111,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• চৌম্বক ক্ষেত্রে গতিশীল আধানের উপর ক্রিয়াশীল লরেন্টজ বল ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 111
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_4_recall01",
+          "question": "v সমান্তরাল B হলে চৌম্বক বল কত?",
+          "answer": "শূন্য।",
+          "source_pdf_page": 111,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0111.webp",
+      "source_pdf_pages": [
+        111,
+        113,
+        114
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_3_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            112,
+            113
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0111_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0111_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0111_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0112_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0113_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0114_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0114_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো সুষম চৌম্বক ক্ষেত্রে একটি চার্জকে গতিশীল করলে চার্জটি একটি বল অনুভব করে কারণ গতিশীল চার্জও একটি চৌম্বক ক্ষেত্র সৃষ্টি করে।",
+            "pdf_page": 111,
+            "bbox_normalized": [
+              0.11765,
+              0.75812,
+              0.88847,
+              0.8327
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা: কোনো স্থানে তড়িৎক্ষেত্র ও চৌম্বকক্ষেত্র যুগপৎ বিদ্যমান থাকলে সেখানে একটি গতিশীল চার্জ যে লব্ধি বল অনুভব করে, তাকে লরেন্টজ বল (Lorentz force) বলা হয়।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.11873,
+              0.88797,
+              0.15452
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফ্লেমিঙের বাম হস্ত নিয়ম বাম হাতের তর্জনী, মধ্যমা ও বৃদ্ধাঙুলি পরস্পর সমকোণে প্রসারিত করে তর্জনীকে চৌম্বকক্ষেত্রের দিকে এবং মধ্যমাকে প্রবাহের অভিমুখে স্থাপন করলে বৃদ্ধাঙুলি পরিবাহকের উপর প্রযুক্ত বলের অভিমুখ নির্দেশ করে।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.19176,
+              0.88803,
+              0.24691
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লরেন্টজ বলের দিক ফ্লেমিঙের বামহস্ত নিয়ম দ্বারা নির্ধারিত হয়।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.16479,
+              0.53941,
+              0.18115
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনে স্থানে তড়িত ক্ষেত্র ও চৌম্বক ক্ষেত্র যুগপৎ বিদ্যমান থাকলে সেখানে একটি গতিশীল চার্জ যে লব্ধি বল অনুভব করে তাকে লরেন্টজ বল (Lorentz force) বলা হয়।",
+            "pdf_page": 114,
+            "bbox_normalized": [
+              0.1251,
+              0.20055,
+              0.8778,
+              0.23604
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো সুষম চৌম্বক ক্ষেত্রে একটি চার্জকে গতিশীল করলে চার্জটি একটি বল অনুভব করে কারণ গতিশীল চার্জও একটি চৌম্বক ক্ষেত্র সৃষ্টি করে।",
+            "pdf_page": 111,
+            "bbox_normalized": [
+              0.11765,
+              0.75812,
+              0.88847,
+              0.8327
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা: কোনো স্থানে তড়িৎক্ষেত্র ও চৌম্বকক্ষেত্র যুগপৎ বিদ্যমান থাকলে সেখানে একটি গতিশীল চার্জ যে লব্ধি বল অনুভব করে, তাকে লরেন্টজ বল (Lorentz force) বলা হয়।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.11873,
+              0.88797,
+              0.15452
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফ্লেমিঙের বাম হস্ত নিয়ম বাম হাতের তর্জনী, মধ্যমা ও বৃদ্ধাঙুলি পরস্পর সমকোণে প্রসারিত করে তর্জনীকে চৌম্বকক্ষেত্রের দিকে এবং মধ্যমাকে প্রবাহের অভিমুখে স্থাপন করলে বৃদ্ধাঙুলি পরিবাহকের উপর প্রযুক্ত বলের অভিমুখ নির্দেশ করে।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.19176,
+              0.88803,
+              0.24691
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লরেন্টজ বলের দিক ফ্লেমিঙের বামহস্ত নিয়ম দ্বারা নির্ধারিত হয়।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.16479,
+              0.53941,
+              0.18115
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ফ্লেমিঙের বাম হস্ত নিয়ম বাম হাতের তর্জনী, মধ্যমা ও বৃদ্ধাঙুলি পরস্পর সমকোণে প্রসারিত করে তর্জনীকে চৌম্বকক্ষেত্রের দিকে এবং মধ্যমাকে প্রবাহের অভিমুখে স্থাপন করলে বৃদ্ধাঙুলি পরিবাহকের উপর প্রযুক্ত বলের অভিমুখ নির্দেশ করে।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.19176,
+              0.88803,
+              0.24691
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লরেন্টজ বলের দিক ফ্লেমিঙের বামহস্ত নিয়ম দ্বারা নির্ধারিত হয়।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.16479,
+              0.53941,
+              0.18115
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "ফ্লেমিঙের বাম হস্ত নিয়ম বাম হাতের তর্জনী, মধ্যমা ও বৃদ্ধাঙুলি পরস্পর সমকোণে প্রসারিত করে তর্জনীকে চৌম্বকক্ষেত্রের দিকে এবং মধ্যমাকে প্রবাহের অভিমুখে স্থাপন করলে বৃদ্ধাঙুলি পরিবাহকের উপর প্রযুক্ত বলের অভিমুখ নির্দেশ করে।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.19176,
+              0.88803,
+              0.24691
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লরেন্টজ বলের দিক ফ্লেমিঙের বামহস্ত নিয়ম দ্বারা নির্ধারিত হয়।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.16479,
+              0.53941,
+              0.18115
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "চৌম্বক বল দিক বদলায়, সরাসরি দ্রুতি নয়।"
+      ],
+      "memory_cue": "চৌম্বক বল দিক বদলায়, সরাসরি দ্রুতি নয়।",
+      "formula_ids": [
+        "lorentz"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Dynamic charge in magnetic field : Lorentz force",
+      "overview_en": "Lorentz force is the combined effect of electric and magnetic fields.",
+      "memory_cue_en": "চৌম্বক বল দিক বদলায়, সরাসরি দ্রুতি নয়।",
+      "description_blocks_en": [
+        {
+          "text": "F=q(E+v×B)। কেবল চৌম্বক অংশ বেগের লম্ব বলে কাজ করে না; সমবৈশিষ্ট্যের B-তে উপযুক্ত চলন বৃত্ত বা হেলিক্স হতে পারে।",
+          "pdf_page": 111,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_4_recall01",
+          "question": "v সমান্তরাল B হলে চৌম্বক বল কত?",
+          "answer": "zero"
+        }
+      ]
+    },
+    {
+      "number": "3.5",
+      "title": "হল প্রভাব",
+      "printed_page": 104,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 114,
+      "heading_line": 119,
+      "heading_bbox": [
+        0.11765,
+        0.47679,
+        0.30156,
+        0.49709
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_3_5",
+      "pdf_page_end": 118,
+      "overview": "হল প্রভাবে প্রবাহবাহী পদার্থের আড়াআড়ি বিভব পার্থক্য সৃষ্টি হয়।",
+      "description_blocks": [
+        {
+          "text": "চৌম্বক বল বাহককে পাশে সরিয়ে transverse electric field গড়ে তোলে। চিহ্ন থেকে সংখ্যাগরিষ্ঠ বাহকের তথ্য পাওয়া যেতে পারে।",
+          "pdf_page": 114,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "একক-বাহক মডেলে RH=১/(nq)।",
+          "pdf_page": 114,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• হল প্রভাব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 114
+        },
+        {
+          "text": "• হল প্রভাবের সাহায্যে আধানের প্রকৃতি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 114
+        },
+        {
+          "text": "• হল ভোল্টেজের রাশিমালা প্রতিপাদন করতে পারবেন।",
+          "pdf_page": 114
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_5_recall01",
+          "question": "ইলেকট্রন বাহকে Hall coefficient-এর চিহ্ন কেমন?",
+          "answer": "নির্ধারিত প্রচলিত রীতিতে ঋণাত্মক।",
+          "source_pdf_page": 114,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0114.webp",
+      "source_pdf_pages": [
+        114,
+        115,
+        118
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_3_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            115,
+            118
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0114_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0114_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0116_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0117_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0117_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0118_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0118_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এ ঘটনাকে হল প্রভাব এবং উৎপন্ন বিভব পার্থক্যকে হল বিভব বা হল ভোল্টেজ বলা হয়।",
+            "pdf_page": 114,
+            "bbox_normalized": [
+              0.11765,
+              0.72994,
+              0.88842,
+              0.78479
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা: কোনো তড়িৎবাহী পরিবাহীকে চৌম্বকক্ষেত্রে স্থাপন করলে তড়িৎপ্রবাহ ও চৌম্বকক্ষেত্র উভয়ের সমকোণে একটি বিভব পার্থক্য সৃষ্টি হয়।",
+            "pdf_page": 114,
+            "bbox_normalized": [
+              0.11765,
+              0.79539,
+              0.88805,
+              0.83115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ব্যাখ্যা: হল ক্রিয়া পর্যবেক্ষণের জন্য একটি আয়তাকার পাতলা ধাতব পরিবাহী পাত নিয়ে পাতের দৈর্ঘ্য বরাবর (ধরা যাক X-অক্ষ) I তড়িৎ প্রবাহিত হচ্ছে।",
+            "pdf_page": 114,
+            "bbox_normalized": [
+              0.11765,
+              0.84176,
+              0.88802,
+              0.87725
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃষ্ঠদ্বয়ের মধ্যে সৃষ্ট বিভব পার্থক্যকে হল ভোল্টেজ বলা হয়।",
+            "pdf_page": 115,
+            "bbox_normalized": [
+              0.11765,
+              0.1491,
+              0.88805,
+              0.21448
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধরা যাক, ধাতব পাতে ধনাত্মক চার্জের সঞ্চালনের জন্য তড়িৎ প্রবাহ সৃষ্টি হয়েছে।",
+            "pdf_page": 115,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.888,
+              0.12752
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই ক্রিয়াকে হল প্রভাব এবং সৃষ্ট বিভব পার্থক্যকে হল ভোল্টেজ বলা হয়।",
+            "pdf_page": 118,
+            "bbox_normalized": [
+              0.15451,
+              0.22388,
+              0.87782,
+              0.25964
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এ ঘটনাকে হল প্রভাব এবং উৎপন্ন বিভব পার্থক্যকে হল বিভব বা হল ভোল্টেজ বলা হয়।",
+            "pdf_page": 114,
+            "bbox_normalized": [
+              0.11765,
+              0.72994,
+              0.88842,
+              0.78479
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা: কোনো তড়িৎবাহী পরিবাহীকে চৌম্বকক্ষেত্রে স্থাপন করলে তড়িৎপ্রবাহ ও চৌম্বকক্ষেত্র উভয়ের সমকোণে একটি বিভব পার্থক্য সৃষ্টি হয়।",
+            "pdf_page": 114,
+            "bbox_normalized": [
+              0.11765,
+              0.79539,
+              0.88805,
+              0.83115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ব্যাখ্যা: হল ক্রিয়া পর্যবেক্ষণের জন্য একটি আয়তাকার পাতলা ধাতব পরিবাহী পাত নিয়ে পাতের দৈর্ঘ্য বরাবর (ধরা যাক X-অক্ষ) I তড়িৎ প্রবাহিত হচ্ছে।",
+            "pdf_page": 114,
+            "bbox_normalized": [
+              0.11765,
+              0.84176,
+              0.88802,
+              0.87725
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পৃষ্ঠদ্বয়ের মধ্যে সৃষ্ট বিভব পার্থক্যকে হল ভোল্টেজ বলা হয়।",
+            "pdf_page": 115,
+            "bbox_normalized": [
+              0.11765,
+              0.1491,
+              0.88805,
+              0.21448
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ব্যাখ্যা: হল ক্রিয়া পর্যবেক্ষণের জন্য একটি আয়তাকার পাতলা ধাতব পরিবাহী পাত নিয়ে পাতের দৈর্ঘ্য বরাবর (ধরা যাক X-অক্ষ) I তড়িৎ প্রবাহিত হচ্ছে।",
+            "pdf_page": 114,
+            "bbox_normalized": [
+              0.11765,
+              0.84176,
+              0.88802,
+              0.87725
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একক-বাহক মডেলে RH=১/(nq)।"
+      ],
+      "memory_cue": "একক-বাহক মডেলে RH=১/(nq)।",
+      "formula_ids": [
+        "hall_coefficient"
+      ],
+      "external_reference_ids": [],
+      "title_en": "হল প্রভাব",
+      "overview_en": "The Hall effect causes the cross-sectional potential difference of the conducting material.",
+      "memory_cue_en": "একক-বাহক মডেলে RH=১/(nq)।",
+      "description_blocks_en": [
+        {
+          "text": "চৌম্বক বল বাহককে পাশে সরিয়ে transverse electric field গড়ে তোলে। চিহ্ন থেকে সংখ্যাগরিষ্ঠ বাহকের তথ্য পাওয়া যেতে পারে।",
+          "pdf_page": 114,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_5_recall01",
+          "question": "What is the sign of the Hall coefficient in the electron beam?",
+          "answer": "Negative in prescribed conventional manner."
+        }
+      ]
+    },
+    {
+      "number": "3.6",
+      "title": "চৌম্বক ক্ষেত্রে তড়িৎবাহী পরিবাহী ও কু-ুলীর উপর বল ও টর্ক",
+      "printed_page": 108,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 118,
+      "heading_line": 26,
+      "heading_bbox": [
+        0.11765,
+        0.55012,
+        0.88719,
+        0.57042
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_3_6",
+      "pdf_page_end": 122,
+      "overview": "চৌম্বক ক্ষেত্রে প্রবাহবাহী তারে বল ও কুণ্ডলীতে টর্ক হতে পারে।",
+      "description_blocks": [
+        {
+          "text": "সমবৈশিষ্ট্যের ক্ষেত্রে পূর্ণ লুপের নিট বল শূন্য হলেও ঘূর্ণনপ্রভাব থাকে। কুণ্ডলীর normal-এর সঙ্গে কোণ ব্যবহার করতে হয়।",
+          "pdf_page": 118,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "টর্কে পৃষ্ঠের সঙ্গে নয়, অভিলম্বের সঙ্গে কোণ।",
+          "pdf_page": 118,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• চৌম্বক ক্ষেত্রে তড়িৎবাহী পরিবাহীর উপর বল হিসাব করত পারবেন।",
+          "pdf_page": 118
+        },
+        {
+          "text": "• চৌম্বক ক্ষেত্রে কোনো ক্ষুদ্র লুপের উপর টর্ক ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 118
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_6_recall01",
+          "question": "লুপের চৌম্বক ভ্রামক কী?",
+          "answer": "NIA, অভিলম্ব দিকে।",
+          "source_pdf_page": 118,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0118.webp",
+      "source_pdf_pages": [
+        118,
+        119,
+        120,
+        121
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_3_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            118,
+            119,
+            120,
+            122
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0118_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0118_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0119_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0119_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0120_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0120_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0120_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0121_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0122_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0122_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ধরা যাক, l দৈর্ঘ্যের একটি পরিবাহী সোজা তার যার মধ্য দিয়ে I প্রবাহমাত্রার তড়িৎ প্রবাহিত হচ্ছে।",
+            "pdf_page": 118,
+            "bbox_normalized": [
+              0.11765,
+              0.79206,
+              0.88801,
+              0.82999
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি তড়িৎ প্রবাহ তথা পরিবাহী চৌম্বকক্ষেত্রের সমকোণে থাকে, তাহলে বলের দিক ফ্লেমিঙের বামহস্ত সূত্র থেকে পাওয় যায়।",
+            "pdf_page": 119,
+            "bbox_normalized": [
+              0.11765,
+              0.57941,
+              0.62334,
+              0.73933
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু বাহুদুটির মধ্য দিয়ে তড়িৎপ্রবাহের দিক পরস্পরের বিপরীত; ফ্লেমিং এর বাম হস্ত সূত্রানুযায়ী PQ ও RS বাহুর উপর প্রযুক্ত বলের দিক পরস্পরের বিপরীত হবে।",
+            "pdf_page": 120,
+            "bbox_normalized": [
+              0.11765,
+              0.17691,
+              0.88803,
+              0.27055
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ৩.৯: পূর্বমুখী এবং 1T ফ্লাক্স ঘনত্বের একটি সুষম চৌম্বক ক্ষেত্রে 8A তড়িৎবাহী ও 1.5m দীর্ঘ একটি সোজা তারকে পশ্চিম দিকে স্থাপন করলে কত মানের বল অনুভব করবে?",
+            "pdf_page": 121,
+            "bbox_normalized": [
+              0.11765,
+              0.14594,
+              0.88801,
+              0.32937
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক্ষেত্রে, পরিবাহী তারটি চৌম্বকক্ষেত্রের সাথে সমান্তরালে অবস্থান করে।",
+            "pdf_page": 121,
+            "bbox_normalized": [
+              0.11765,
+              0.14594,
+              0.88801,
+              0.32937
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ৩.১০: 20 পাক ও 3cm ব্যাসার্ধবিশিষ্ট একটি বৃত্তাকার কুণ্ডুলীতে 6A বিদ্যুৎ প্রবাহিত হলে কুণ্ডুলীর চৌম্বক ভ্রামক কত?",
+            "pdf_page": 121,
+            "bbox_normalized": [
+              0.11765,
+              0.34018,
+              0.888,
+              0.37721
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ধরা যাক, l দৈর্ঘ্যের একটি পরিবাহী সোজা তার যার মধ্য দিয়ে I প্রবাহমাত্রার তড়িৎ প্রবাহিত হচ্ছে।",
+            "pdf_page": 118,
+            "bbox_normalized": [
+              0.11765,
+              0.79206,
+              0.88801,
+              0.82999
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি তড়িৎ প্রবাহ তথা পরিবাহী চৌম্বকক্ষেত্রের সমকোণে থাকে, তাহলে বলের দিক ফ্লেমিঙের বামহস্ত সূত্র থেকে পাওয় যায়।",
+            "pdf_page": 119,
+            "bbox_normalized": [
+              0.11765,
+              0.57941,
+              0.62334,
+              0.73933
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু বাহুদুটির মধ্য দিয়ে তড়িৎপ্রবাহের দিক পরস্পরের বিপরীত; ফ্লেমিং এর বাম হস্ত সূত্রানুযায়ী PQ ও RS বাহুর উপর প্রযুক্ত বলের দিক পরস্পরের বিপরীত হবে।",
+            "pdf_page": 120,
+            "bbox_normalized": [
+              0.11765,
+              0.17691,
+              0.88803,
+              0.27055
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ৩.৯: পূর্বমুখী এবং 1T ফ্লাক্স ঘনত্বের একটি সুষম চৌম্বক ক্ষেত্রে 8A তড়িৎবাহী ও 1.5m দীর্ঘ একটি সোজা তারকে পশ্চিম দিকে স্থাপন করলে কত মানের বল অনুভব করবে?",
+            "pdf_page": 121,
+            "bbox_normalized": [
+              0.11765,
+              0.14594,
+              0.88801,
+              0.32937
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ধরা যাক, l দৈর্ঘ্যের একটি পরিবাহী সোজা তার যার মধ্য দিয়ে I প্রবাহমাত্রার তড়িৎ প্রবাহিত হচ্ছে।",
+            "pdf_page": 118,
+            "bbox_normalized": [
+              0.11765,
+              0.79206,
+              0.88801,
+              0.82999
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি তড়িৎ প্রবাহ তথা পরিবাহী চৌম্বকক্ষেত্রের সমকোণে থাকে, তাহলে বলের দিক ফ্লেমিঙের বামহস্ত সূত্র থেকে পাওয় যায়।",
+            "pdf_page": 119,
+            "bbox_normalized": [
+              0.11765,
+              0.57941,
+              0.62334,
+              0.73933
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু বাহুদুটির মধ্য দিয়ে তড়িৎপ্রবাহের দিক পরস্পরের বিপরীত; ফ্লেমিং এর বাম হস্ত সূত্রানুযায়ী PQ ও RS বাহুর উপর প্রযুক্ত বলের দিক পরস্পরের বিপরীত হবে।",
+            "pdf_page": 120,
+            "bbox_normalized": [
+              0.11765,
+              0.17691,
+              0.88803,
+              0.27055
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "যদি তড়িৎ প্রবাহ তথা পরিবাহী চৌম্বকক্ষেত্রের সমকোণে থাকে, তাহলে বলের দিক ফ্লেমিঙের বামহস্ত সূত্র থেকে পাওয় যায়।",
+            "pdf_page": 119,
+            "bbox_normalized": [
+              0.11765,
+              0.57941,
+              0.62334,
+              0.73933
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু বাহুদুটির মধ্য দিয়ে তড়িৎপ্রবাহের দিক পরস্পরের বিপরীত; ফ্লেমিং এর বাম হস্ত সূত্রানুযায়ী PQ ও RS বাহুর উপর প্রযুক্ত বলের দিক পরস্পরের বিপরীত হবে।",
+            "pdf_page": 120,
+            "bbox_normalized": [
+              0.11765,
+              0.17691,
+              0.88803,
+              0.27055
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "টর্কে পৃষ্ঠের সঙ্গে নয়, অভিলম্বের সঙ্গে কোণ।"
+      ],
+      "memory_cue": "টর্কে পৃষ্ঠের সঙ্গে নয়, অভিলম্বের সঙ্গে কোণ।",
+      "formula_ids": [
+        "wire_force",
+        "coil_torque"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Force and torque on conductors and coils in magnetic fields",
+      "overview_en": "A magnetic field can cause a force on the conducting wire and a torque on the coil.",
+      "memory_cue_en": "Torque is the angle with the perpendicular, not with the surface.",
+      "description_blocks_en": [
+        {
+          "text": "In case of symmetry, the net force of the full loop is zero, but there is a rotational effect. The angle with the normal of the coil is to be used.",
+          "pdf_page": 118,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_6_recall01",
+          "question": "What is the magnetic field of the loop?",
+          "answer": "NIA, perpendicular direction."
+        }
+      ]
+    },
+    {
+      "number": "3.7",
+      "title": "কক্ষপথে ইলেকট্রন ঘূর্ণনের জন্য সৃষ্ট চৌম্বকক্ষেত্র",
+      "printed_page": 112,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 122,
+      "heading_line": 67,
+      "heading_bbox": [
+        0.11765,
+        0.30224,
+        0.59803,
+        0.32255
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_3_7",
+      "pdf_page_end": 124,
+      "overview": "কক্ষীয় আধানকে ধ্রুপদি মডেলে ক্ষুদ্র প্রবাহলুপ হিসেবে দেখা যায়।",
+      "description_blocks": [
+        {
+          "text": "এতে চৌম্বক ভ্রামক ও কৌণিক ভরবেগের সম্পর্ক বোঝানো হয়। প্রকৃত ইলেকট্রনের পরমাণবিক আচরণ কোয়ান্টাম মডেলনির্ভর; গ্রহীয় কক্ষপথের ছবি আক্ষরিক নয়।",
+          "pdf_page": 122,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মডেলের ব্যাখ্যা ও প্রকৃত গঠন আলাদা।",
+          "pdf_page": 122,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• কক্ষপথে ইলেকট্রন ঘূর্ণনের জন্য সৃষ্ট চৌম্বকক্ষেত্র বর্ণনা করতে পারবেন;",
+          "pdf_page": 122
+        },
+        {
+          "text": "• ইলেকট্রন স্পিনের জন্য চৌম্বকক্ষেত্র বর্ণনা করতে পারবেন।",
+          "pdf_page": 122
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_7_recall01",
+          "question": "ঘূর্ণায়মান ঋণাত্মক আধানের প্রচলিত প্রবাহের দিক কেমন?",
+          "answer": "আধানের চলনের বিপরীত।",
+          "source_pdf_page": 122,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0122.webp",
+      "source_pdf_pages": [
+        122,
+        123,
+        124
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_3_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            122
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0122_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0122_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0123_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0123_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0124_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0124_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আবার কোনো পরিবাহীর মধ্য দিয়ে তড়িৎ প্রবাহিত হলে এর চারদিকে একটি চৌম্বক ক্ষেত্রের উদ্ভব হয়।",
+            "pdf_page": 122,
+            "bbox_normalized": [
+              0.11765,
+              0.61388,
+              0.88806,
+              0.70752
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু চৌম্বক দ্বিপোল ভ্রামকের দিক দক্ষিণ মেরু থেকে উত্তর মেরুর দিকে, অতএব বলা যায় যে, ইলেকট্রনের ঘূর্ণনের জন্য সৃষ্ট চৌম্বক ভ্রামকের অভিমুখ লুপের সমতলের সাথে লম্ব বরাবর নিচের দিকে।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.11765,
+              0.47842,
+              0.88804,
+              0.55267
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই স্পিনকে কণিকাটির কোয়ান্টাম বলবিদ্যার ধর্ম বলেই অভিহিত করা হয়।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.11765,
+              0.6063,
+              0.88803,
+              0.68055
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন: ইলেকট্রনের ভর চার্জ দ্বারা মৌলিক বৈশিষ্ট্য প্রকাশ করা হয়।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.11765,
+              0.27641,
+              0.88797,
+              0.32327
+            ],
+            "score": 13,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ ধরনের পরমাণু দ্বারা গঠিত পদার্থ অচৌম্বক পদার্থ, এ সকল পদার্থকে শক্তিশালী চৌম্বকক্ষেত্রে স্থাপন করলে পদার্থের পরমাণুর ইলেকট্রনের ঘূর্ণন সামান্য প্রভাবিত হয়ে খুব ক্ষীণ চৌম্বকত্ব দেখা দিতে পারে, যাকে ডায়াচৌম্বকত্ব বলা হয়।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88803,
+              0.14691
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরমাণু লব্ধি চৌম্বকক্ষেত্র লাভ করে এবং ক্ষুদ্র চুম্বকের মতো আচরণ করে যাকে চৌম্বক দ্বিমেরু বলা হয়।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.11765,
+              0.15721,
+              0.88803,
+              0.23176
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আবার কোনো পরিবাহীর মধ্য দিয়ে তড়িৎ প্রবাহিত হলে এর চারদিকে একটি চৌম্বক ক্ষেত্রের উদ্ভব হয়।",
+            "pdf_page": 122,
+            "bbox_normalized": [
+              0.11765,
+              0.61388,
+              0.88806,
+              0.70752
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু চৌম্বক দ্বিপোল ভ্রামকের দিক দক্ষিণ মেরু থেকে উত্তর মেরুর দিকে, অতএব বলা যায় যে, ইলেকট্রনের ঘূর্ণনের জন্য সৃষ্ট চৌম্বক ভ্রামকের অভিমুখ লুপের সমতলের সাথে লম্ব বরাবর নিচের দিকে।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.11765,
+              0.47842,
+              0.88804,
+              0.55267
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই স্পিনকে কণিকাটির কোয়ান্টাম বলবিদ্যার ধর্ম বলেই অভিহিত করা হয়।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.11765,
+              0.6063,
+              0.88803,
+              0.68055
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন: ইলেকট্রনের ভর চার্জ দ্বারা মৌলিক বৈশিষ্ট্য প্রকাশ করা হয়।",
+            "pdf_page": 124,
+            "bbox_normalized": [
+              0.11765,
+              0.27641,
+              0.88797,
+              0.32327
+            ],
+            "score": 13,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তাই স্পিনকে কণিকাটির কোয়ান্টাম বলবিদ্যার ধর্ম বলেই অভিহিত করা হয়।",
+            "pdf_page": 123,
+            "bbox_normalized": [
+              0.11765,
+              0.6063,
+              0.88803,
+              0.68055
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মডেলের ব্যাখ্যা ও প্রকৃত গঠন আলাদা।"
+      ],
+      "memory_cue": "মডেলের ব্যাখ্যা ও প্রকৃত গঠন আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "The magnetic field created by the orbiting electrons",
+      "overview_en": "কক্ষীয় আধানকে ধ্রুপদি মডেলে ক্ষুদ্র প্রবাহলুপ হিসেবে দেখা যায়।",
+      "memory_cue_en": "The interpretation of the model and the actual structure are different.",
+      "description_blocks_en": [
+        {
+          "text": "এতে চৌম্বক ভ্রামক ও কৌণিক ভরবেগের সম্পর্ক বোঝানো হয়। প্রকৃত ইলেকট্রনের পরমাণবিক আচরণ কোয়ান্টাম মডেলনির্ভর; গ্রহীয় কক্ষপথের ছবি আক্ষরিক নয়।",
+          "pdf_page": 122,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_7_recall01",
+          "question": "What is the direction of current in the rotating negative charge?",
+          "answer": "Reverse the flow of infusion."
+        }
+      ]
+    },
+    {
+      "number": "3.8",
+      "title": "গ্যালভানোমিটার: চল কু-লী গ্যালভানোমিটার",
+      "printed_page": 114,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 124,
+      "heading_line": 138,
+      "heading_bbox": [
+        0.11765,
+        0.80527,
+        0.58078,
+        0.82558
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_3_8",
+      "pdf_page_end": 127,
+      "overview": "চল কুণ্ডলী গ্যালভানোমিটার চৌম্বক টর্ক ও পুনঃস্থাপন টর্কের সাম্য ব্যবহার করে।",
+      "description_blocks": [
+        {
+          "text": "উপযুক্ত radial field-এ বিক্ষেপ প্রবাহের সমানুপাতিক হয়। কুণ্ডলীর পাক, ক্ষেত্র ও restoring constant sensitivity নির্ধারণ করে।",
+          "pdf_page": 124,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মাপা সংকেত হলো বিক্ষেপ, উৎস হলো প্রবাহ।",
+          "pdf_page": 124,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• একটি চল কুণ্ডলীর গঠন ও কার্যাবলী বর্ণনা করতে পারবেন।",
+          "pdf_page": 125
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_8_recall01",
+          "question": "পুনঃস্থাপন টর্কের কাজ কী?",
+          "answer": "বিক্ষেপের বিরুদ্ধে সাম্য সৃষ্টি করা।",
+          "source_pdf_page": 124,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0124.webp",
+      "source_pdf_pages": [
+        124,
+        125,
+        127
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_3_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            125,
+            126
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0124_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0124_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0126_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "(১) চল চুম্বক গ্যালভানোমিটার : যে গ্যালভানোমিটারে কুণ্ডলী স্থির থাকে, কিন্তু চুম্বক শলাকা মুক্ত অবস্থায় থাকে, তাকে চল চুম্বক গ্যালভানোমিটার বলে।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.25812,
+              0.88806,
+              0.31327
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(২) চল কুন্ডলী গ্যালভানোমিটার : যে গ্যালভানোমিটার কুন্ডলী মুক্ত অবস্থায় থাকে, কিন্তু চুম্বক স্থির থাকে তাকে চল কুন্ডলী গ্যালভানোমিটার বলে।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.32358,
+              0.88796,
+              0.35933
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচে বহুল ব্যবহৃত একটি চল কুণ্ডলী গ্যালভানোমিটারের বর্ণনা দেয়া হলো।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.36994,
+              0.59941,
+              0.3863
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চলকুণ্ডলী গ্যালভানোমিটার (Moving coil galvanometer) : ফরাসি বিজ্ঞানী ডি আরসোঁভাল (D. Arsonval) এ যন্ত্রটি আবিষ্কার করেন বলে একে ডি আরসোঁভ্যাল গ্যালভানোমিটারও বলা হয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.39691,
+              0.88806,
+              0.45179
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চল কুণ্ডলী গ্যালভানোমিটার : যে গ্যালভানোমিটারে কুণ্ডলী মুক্ত অবস্থায় থাকে, কিন্তু চুম্বক স্থির থাকে- তাকে চল কুণ্ডলী গ্যালভানোমিটার বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.1251,
+              0.42024,
+              0.87782,
+              0.4557
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গ্যালভানোমিটার ধ্রুবক : চল কুণ্ডলী গ্যালভানোমিটারের মধ্য দিয়ে যে পরিমাণ বিদ্যুৎ প্রবাহিত হলে কুণ্ডলীর বিক্ষেপ এক একক হয় তাকে গ্যালভানোমিটার ধ্রুবক বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.1251,
+              0.46145,
+              0.87784,
+              0.49691
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "(১) চল চুম্বক গ্যালভানোমিটার : যে গ্যালভানোমিটারে কুণ্ডলী স্থির থাকে, কিন্তু চুম্বক শলাকা মুক্ত অবস্থায় থাকে, তাকে চল চুম্বক গ্যালভানোমিটার বলে।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.25812,
+              0.88806,
+              0.31327
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(২) চল কুন্ডলী গ্যালভানোমিটার : যে গ্যালভানোমিটার কুন্ডলী মুক্ত অবস্থায় থাকে, কিন্তু চুম্বক স্থির থাকে তাকে চল কুন্ডলী গ্যালভানোমিটার বলে।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.32358,
+              0.88796,
+              0.35933
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচে বহুল ব্যবহৃত একটি চল কুণ্ডলী গ্যালভানোমিটারের বর্ণনা দেয়া হলো।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.36994,
+              0.59941,
+              0.3863
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চলকুণ্ডলী গ্যালভানোমিটার (Moving coil galvanometer) : ফরাসি বিজ্ঞানী ডি আরসোঁভাল (D. Arsonval) এ যন্ত্রটি আবিষ্কার করেন বলে একে ডি আরসোঁভ্যাল গ্যালভানোমিটারও বলা হয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.39691,
+              0.88806,
+              0.45179
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "(১) চল চুম্বক গ্যালভানোমিটার : যে গ্যালভানোমিটারে কুণ্ডলী স্থির থাকে, কিন্তু চুম্বক শলাকা মুক্ত অবস্থায় থাকে, তাকে চল চুম্বক গ্যালভানোমিটার বলে।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.25812,
+              0.88806,
+              0.31327
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(২) চল কুন্ডলী গ্যালভানোমিটার : যে গ্যালভানোমিটার কুন্ডলী মুক্ত অবস্থায় থাকে, কিন্তু চুম্বক স্থির থাকে তাকে চল কুন্ডলী গ্যালভানোমিটার বলে।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.32358,
+              0.88796,
+              0.35933
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচে বহুল ব্যবহৃত একটি চল কুণ্ডলী গ্যালভানোমিটারের বর্ণনা দেয়া হলো।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.36994,
+              0.59941,
+              0.3863
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চলকুণ্ডলী গ্যালভানোমিটার (Moving coil galvanometer) : ফরাসি বিজ্ঞানী ডি আরসোঁভাল (D. Arsonval) এ যন্ত্রটি আবিষ্কার করেন বলে একে ডি আরসোঁভ্যাল গ্যালভানোমিটারও বলা হয়।",
+            "pdf_page": 125,
+            "bbox_normalized": [
+              0.11765,
+              0.39691,
+              0.88806,
+              0.45179
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চল কুণ্ডলী গ্যালভানোমিটার : যে গ্যালভানোমিটারে কুণ্ডলী মুক্ত অবস্থায় থাকে, কিন্তু চুম্বক স্থির থাকে- তাকে চল কুণ্ডলী গ্যালভানোমিটার বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.1251,
+              0.42024,
+              0.87782,
+              0.4557
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "গ্যালভানোমিটার ধ্রুবক : চল কুণ্ডলী গ্যালভানোমিটারের মধ্য দিয়ে যে পরিমাণ বিদ্যুৎ প্রবাহিত হলে কুণ্ডলীর বিক্ষেপ এক একক হয় তাকে গ্যালভানোমিটার ধ্রুবক বলে।",
+            "pdf_page": 127,
+            "bbox_normalized": [
+              0.1251,
+              0.46145,
+              0.87784,
+              0.49691
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মাপা সংকেত হলো বিক্ষেপ, উৎস হলো প্রবাহ।"
+      ],
+      "memory_cue": "মাপা সংকেত হলো বিক্ষেপ, উৎস হলো প্রবাহ।",
+      "formula_ids": [
+        "coil_torque"
+      ],
+      "external_reference_ids": [],
+      "title_en": "গ্যালভানোমিটার: চল কু-লী গ্যালভানোমিটার",
+      "overview_en": "The current coil galvanometer uses the equation of magnetic torque and restoring torque.",
+      "memory_cue_en": "মাপা সংকেত হলো বিক্ষেপ, উৎস হলো প্রবাহ।",
+      "description_blocks_en": [
+        {
+          "text": "In the appropriate radial field the perturbation is proportional to the flux. Determines the coil's pitch, field and restoring constant sensitivity.",
+          "pdf_page": 124,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_8_recall01",
+          "question": "পুনঃস্থাপন টর্কের কাজ কী?",
+          "answer": "Creating balance against distraction."
+        }
+      ]
+    },
+    {
+      "number": "3.9",
+      "title": "অ্যামমিটার ও ভোল্টমিটার",
+      "printed_page": 117,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 127,
+      "heading_line": 32,
+      "heading_bbox": [
+        0.11765,
+        0.76618,
+        0.69607,
+        0.78667
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_3_9",
+      "pdf_page_end": 132,
+      "overview": "অ্যামিটার শ্রেণিতে এবং ভোল্টমিটার সমান্তরালে বসে।",
+      "description_blocks": [
+        {
+          "text": "আদর্শ অ্যামিটারের রোধ শূন্যের কাছে, ভোল্টমিটারের খুব বড়। বাস্তব যন্ত্র বর্তনীকে কিছুটা প্রভাবিত করে।",
+          "pdf_page": 127,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অ্যামিটার কম R; ভোল্টমিটার বড় R।",
+          "pdf_page": 127,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অ্যামমিটারের গঠন ও কার্যাবলী বর্ণনা করতে পারবেন;",
+          "pdf_page": 127
+        },
+        {
+          "text": "• ভোল্টমিটারের গঠন ও কার্যাবলী বর্ণনা করতে পারবেন।",
+          "pdf_page": 128
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_9_recall01",
+          "question": "ভোল্টমিটার সিরিজে বসালে সঠিক পদ্ধতি হবে?",
+          "answer": "না।",
+          "source_pdf_page": 127,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0127.webp",
+      "source_pdf_pages": [
+        127,
+        128,
+        129,
+        131
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_3_9_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            128,
+            129,
+            130,
+            132
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0128_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0129_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0130_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0130_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0131_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0131_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0132_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যে যন্ত্রের সাহায্যে কোনো বর্তনীর তড়িৎ প্রবাহমাত্রা সরাসরি অ্যাম্পিয়ার এককে পরিমাপ করা হয়, তাকে অ্যামমিটার বলে।",
+            "pdf_page": 128,
+            "bbox_normalized": [
+              0.11765,
+              0.16055,
+              0.88805,
+              0.21539
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তনীর প্রবাহমাত্রা নির্ণয়ের জন্য অ্যামমিটারকে বর্তনীর সাথে শ্রেণী সমবায়ে যুক্ত করা হয়।",
+            "pdf_page": 128,
+            "bbox_normalized": [
+              0.11765,
+              0.16055,
+              0.88805,
+              0.21539
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে যন্ত্রের সাহায্যে বর্তনীর যেকোনো দু'বিন্দুর মধ্যকার বিভব পার্থক্য সরাসরি ভোল্ট এককে পরিমাপ করা হয়, তাকে ভোল্টমিটার বলে।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.11765,
+              0.59085,
+              0.88803,
+              0.6457
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যামমিটার: যে যন্ত্রের সাহায্যে কোনো বর্তনীর তড়িৎ প্রবাহমাত্রা সরাসরি অ্যাম্পিয়ার এককে পরিমাপ করা হয়, তাকে অ্যামমিটার বলে।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.1251,
+              0.62327,
+              0.87776,
+              0.65873
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ভোল্টমিটার : যে যন্ত্রের সাহায্যে বর্তনীর যেকোনো দুই বিন্দুর মধ্যকার বিভব পার্থক্য সরাসরি ভোল্ট এককে পরিমাপ করা হয়, তাকে ভোল্টমিটার বলে।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.1251,
+              0.6657,
+              0.87784,
+              0.70115
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে যন্ত্রের সাহায্যে কোনো বর্তনীর তড়িৎ প্রবাহমাত্রা সরাসরি পরিমাপ করা হয় তাকে বলে, ক. গ্যালভানোমিটার খ. ভোল্টমিটার গ. অ্যামমিটার ঘ. ভোল্টামিটার ২।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.11765,
+              0.76509,
+              0.79314,
+              0.89725
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যে যন্ত্রের সাহায্যে কোনো বর্তনীর তড়িৎ প্রবাহমাত্রা সরাসরি অ্যাম্পিয়ার এককে পরিমাপ করা হয়, তাকে অ্যামমিটার বলে।",
+            "pdf_page": 128,
+            "bbox_normalized": [
+              0.11765,
+              0.16055,
+              0.88805,
+              0.21539
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তনীর প্রবাহমাত্রা নির্ণয়ের জন্য অ্যামমিটারকে বর্তনীর সাথে শ্রেণী সমবায়ে যুক্ত করা হয়।",
+            "pdf_page": 128,
+            "bbox_normalized": [
+              0.11765,
+              0.16055,
+              0.88805,
+              0.21539
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে যন্ত্রের সাহায্যে বর্তনীর যেকোনো দু'বিন্দুর মধ্যকার বিভব পার্থক্য সরাসরি ভোল্ট এককে পরিমাপ করা হয়, তাকে ভোল্টমিটার বলে।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.11765,
+              0.59085,
+              0.88803,
+              0.6457
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যামমিটার: যে যন্ত্রের সাহায্যে কোনো বর্তনীর তড়িৎ প্রবাহমাত্রা সরাসরি অ্যাম্পিয়ার এককে পরিমাপ করা হয়, তাকে অ্যামমিটার বলে।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.1251,
+              0.62327,
+              0.87776,
+              0.65873
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যে যন্ত্রের সাহায্যে কোনো বর্তনীর তড়িৎ প্রবাহমাত্রা সরাসরি অ্যাম্পিয়ার এককে পরিমাপ করা হয়, তাকে অ্যামমিটার বলে।",
+            "pdf_page": 128,
+            "bbox_normalized": [
+              0.11765,
+              0.16055,
+              0.88805,
+              0.21539
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে যন্ত্রের সাহায্যে বর্তনীর যেকোনো দু'বিন্দুর মধ্যকার বিভব পার্থক্য সরাসরি ভোল্ট এককে পরিমাপ করা হয়, তাকে ভোল্টমিটার বলে।",
+            "pdf_page": 129,
+            "bbox_normalized": [
+              0.11765,
+              0.59085,
+              0.88803,
+              0.6457
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অ্যামমিটার: যে যন্ত্রের সাহায্যে কোনো বর্তনীর তড়িৎ প্রবাহমাত্রা সরাসরি অ্যাম্পিয়ার এককে পরিমাপ করা হয়, তাকে অ্যামমিটার বলে।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.1251,
+              0.62327,
+              0.87776,
+              0.65873
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ভোল্টমিটার : যে যন্ত্রের সাহায্যে বর্তনীর যেকোনো দুই বিন্দুর মধ্যকার বিভব পার্থক্য সরাসরি ভোল্ট এককে পরিমাপ করা হয়, তাকে ভোল্টমিটার বলে।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.1251,
+              0.6657,
+              0.87784,
+              0.70115
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে যন্ত্রের সাহায্যে কোনো বর্তনীর তড়িৎ প্রবাহমাত্রা সরাসরি পরিমাপ করা হয় তাকে বলে, ক. গ্যালভানোমিটার খ. ভোল্টমিটার গ. অ্যামমিটার ঘ. ভোল্টামিটার ২।",
+            "pdf_page": 131,
+            "bbox_normalized": [
+              0.11765,
+              0.76509,
+              0.79314,
+              0.89725
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অ্যামিটার কম R; ভোল্টমিটার বড় R।"
+      ],
+      "memory_cue": "অ্যামিটার কম R; ভোল্টমিটার বড় R।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "অ্যামমিটার ও ভোল্টমিটার",
+      "overview_en": "Ammeter sits in series and voltmeter in parallel.",
+      "memory_cue_en": "ammeter less R; The voltmeter is large R.",
+      "description_blocks_en": [
+        {
+          "text": "The resistance of an ideal ammeter is close to zero, that of a voltmeter is very large. The actual instrument affects the circuit somewhat.",
+          "pdf_page": 127,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_9_recall01",
+          "question": "Is the correct method of placing the voltmeter in series?",
+          "answer": "no"
+        }
+      ]
+    },
+    {
+      "number": "3.10",
+      "title": "মিটার ব্রিজ ব্যবহার করে কোনো তারের আপেক্ষিক রোধ নির্ণয়",
+      "printed_page": 122,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 132,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.11765,
+        0.13588,
+        0.72549,
+        0.15618
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_3_10",
+      "pdf_page_end": 135,
+      "overview": "মিটার ব্রিজে তারের দৈর্ঘ্যের অনুপাত দিয়ে অজানা রোধ পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "সুষম তার ও null অবস্থার শর্তে known ও unknown শাখার অনুপাত বসাও। রোধাঙ্ক পেতে নমুনাতারের দৈর্ঘ্য ও প্রস্থচ্ছেদও লাগে।",
+          "pdf_page": 132,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "রোধ থেকে রোধাঙ্কে ρ=RA/L।",
+          "pdf_page": 132,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• মিটার ব্রিজের সাহায্যে একটি তারের আপেক্ষিক রোধ নির্ণয় করতে পারবেন।",
+          "pdf_page": 132
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_10_recall01",
+          "question": "তারের ব্যাস মাপা দরকার কেন?",
+          "answer": "প্রস্থচ্ছেদের ক্ষেত্রফল নির্ণয়ে।",
+          "source_pdf_page": 132,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0132.webp",
+      "source_pdf_pages": [
+        132,
+        133
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_3_10_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            132,
+            133,
+            135
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0132_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0133_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0134_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0134_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0135_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "(২) সংযোজনী তারের প্রান্তগুলো সিরিশ কাগজ দিয়ে ঘষে পরিষ্কার করা হয়।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11725,
+              0.54327,
+              0.88804,
+              0.62608
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৩) অজানা রোধ X ও রোধ বাক্স যথাক্রমে ব্রিজের বাম ও ডান ফাঁকে সংযুক্ত করা হয়।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11725,
+              0.54327,
+              0.88804,
+              0.62608
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৪) তড়িৎ কোষ E (চাবিসহ) ব্রিজের দুই প্রান্ত A ও C এর মধ্যে যুক্ত করা হয়।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11725,
+              0.62842,
+              0.88961,
+              0.66699
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর ফলে, এই পাত ও L পাতের মধ্যে বামদিকে একটি ও ডানদিকে একটি ফাঁক সৃষ্টি হয়।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.31964,
+              0.88806,
+              0.43267
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কার্যপ্রণালী: (১) প্রথমে খাতায় বর্তনী চিত্র (চিত্র: ৩.২৭) অঙ্কন করা হয়।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11725,
+              0.54327,
+              0.88804,
+              0.62608
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(চাবি বন্ধ করে, একবার জকিকে ব্রিজ তারের বাম প্রান্তে ও আরেক বার ডান প্রান্তে স্পর্শ করে গ্যালভানোমিটারে বিপরীতমুখী বিক্ষেপ পাওয়া গেলে বুঝা যায় যে, সংযোগ সঠিক হয়েছে)।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11725,
+              0.67236,
+              0.88806,
+              0.73033
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "(২) সংযোজনী তারের প্রান্তগুলো সিরিশ কাগজ দিয়ে ঘষে পরিষ্কার করা হয়।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11725,
+              0.54327,
+              0.88804,
+              0.62608
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৩) অজানা রোধ X ও রোধ বাক্স যথাক্রমে ব্রিজের বাম ও ডান ফাঁকে সংযুক্ত করা হয়।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11725,
+              0.54327,
+              0.88804,
+              0.62608
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৪) তড়িৎ কোষ E (চাবিসহ) ব্রিজের দুই প্রান্ত A ও C এর মধ্যে যুক্ত করা হয়।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11725,
+              0.62842,
+              0.88961,
+              0.66699
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর ফলে, এই পাত ও L পাতের মধ্যে বামদিকে একটি ও ডানদিকে একটি ফাঁক সৃষ্টি হয়।",
+            "pdf_page": 133,
+            "bbox_normalized": [
+              0.11765,
+              0.31964,
+              0.88806,
+              0.43267
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "রোধ থেকে রোধাঙ্কে ρ=RA/L।"
+      ],
+      "memory_cue": "রোধ থেকে রোধাঙ্কে ρ=RA/L।",
+      "formula_ids": [
+        "resistance"
+      ],
+      "external_reference_ids": [],
+      "title_en": "মিটার ব্রিজ ব্যবহার করে কোনো তারের আপেক্ষিক রোধ নির্ণয়",
+      "overview_en": "মিটার ব্রিজে তারের দৈর্ঘ্যের অনুপাত দিয়ে অজানা রোধ পাওয়া যায়।",
+      "memory_cue_en": "Resistance to resistance ρ=RA/L.",
+      "description_blocks_en": [
+        {
+          "text": "সুষম তার ও null অবস্থার শর্তে known ও unknown শাখার অনুপাত বসাও। রোধাঙ্ক পেতে নমুনাতারের দৈর্ঘ্য ও প্রস্থচ্ছেদও লাগে।",
+          "pdf_page": 132,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_10_recall01",
+          "question": "তারের ব্যাস মাপা দরকার কেন?",
+          "answer": "প্রস্থচ্ছেদের ক্ষেত্রফল নির্ণয়ে।"
+        }
+      ]
+    },
+    {
+      "number": "3.11",
+      "title": "পোস্ট অফিস বাক্স ব্যবহার করে রোধ নির্ণয়",
+      "printed_page": 125,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 135,
+      "heading_line": 19,
+      "heading_bbox": [
+        0.11765,
+        0.49315,
+        0.58705,
+        0.51345
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_3_11",
+      "pdf_page_end": 139,
+      "overview": "পোস্ট অফিস বক্স Wheatstone নীতিতে অজানা রোধ নির্ণয় করে।",
+      "description_blocks": [
+        {
+          "text": "ratio arms ও adjustable resistance মিলিয়ে null পাও। উপযুক্ত গুণক ভুল করলে সঠিক null থেকেও ভুল ফল হতে পারে।",
+          "pdf_page": 135,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ratio arm-এর অবস্থান লিখে সমীকরণ।",
+          "pdf_page": 135,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পোস্ট অফিস বাক্স ব্যবহার করে রোধ নির্ণয় করতে পারবেন।",
+          "pdf_page": 135
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_11_recall01",
+          "question": "null-এ কোন যন্ত্রের বিক্ষেপ শূন্য?",
+          "answer": "গ্যালভানোমিটার।",
+          "source_pdf_page": 135,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0135.webp",
+      "source_pdf_pages": [
+        135,
+        136,
+        138
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_3_11_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            135,
+            136,
+            139
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0135_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0137_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0137_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0137_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0137_04",
+        "hsc_bou_physics_paper_2_bn_eq_p0138_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0138_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0138_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0139_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0139_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পরীক্ষণের নাম: পোস্ট অফিস বাক্স ব্যবহার করে অজানা রোধ নির্ণয় তত্ত্ব: পোস্ট অফিস বাক্স হুইটস্টোন ব্রিজের একটি বিশেষ রূপ।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11765,
+              0.66964,
+              0.62334,
+              0.78267
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুপাত বাহুদ্বয়ে P ও Q রোধ স্থাপন করে তৃতীয় বাহুর রোধ R এমনভাবে নিয়ন্ত্রণ করা হয় যাতে গ্যালভানোমিটারে শূন্য বিক্ষেপ হয়।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11765,
+              0.79327,
+              0.62333,
+              0.84842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পোস্ট অফিস বাক্সের এ দুটি অংশকে অনুপাত বাহু (ratio arm) বলা হয়।",
+            "pdf_page": 136,
+            "bbox_normalized": [
+              0.11765,
+              0.16752,
+              0.88806,
+              0.53448
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যন্ত্রপাতি পোস্ট অফিস বাক্স, তড়িৎ কোষ, গ্যালভানোমিটার, কয়েকটি অজানা রোধ, সংযোজনী তার, সিরিশ কাগজ ইত্যাদি।",
+            "pdf_page": 136,
+            "bbox_normalized": [
+              0.11765,
+              0.11873,
+              0.84608,
+              0.15721
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যন্ত্রের বর্ণনা পোস্ট অফিস বাক্স দেখতে অনেকটা রোধ বক্সের ন্যায় (চিত্র: ৩.২৯)।",
+            "pdf_page": 136,
+            "bbox_normalized": [
+              0.11765,
+              0.16752,
+              0.88806,
+              0.53448
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রোধ মাপার যন্ত্র হলো: ক. অ্যামমিটার খ. ভোল্টমিটার গ. পোস্ট অফিস বক্স ঘ. পোটেনশিও মিটার ২।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11765,
+              0.706,
+              0.88802,
+              0.85725
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পরীক্ষণের নাম: পোস্ট অফিস বাক্স ব্যবহার করে অজানা রোধ নির্ণয় তত্ত্ব: পোস্ট অফিস বাক্স হুইটস্টোন ব্রিজের একটি বিশেষ রূপ।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11765,
+              0.66964,
+              0.62334,
+              0.78267
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুপাত বাহুদ্বয়ে P ও Q রোধ স্থাপন করে তৃতীয় বাহুর রোধ R এমনভাবে নিয়ন্ত্রণ করা হয় যাতে গ্যালভানোমিটারে শূন্য বিক্ষেপ হয়।",
+            "pdf_page": 135,
+            "bbox_normalized": [
+              0.11765,
+              0.79327,
+              0.62333,
+              0.84842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পোস্ট অফিস বাক্সের এ দুটি অংশকে অনুপাত বাহু (ratio arm) বলা হয়।",
+            "pdf_page": 136,
+            "bbox_normalized": [
+              0.11765,
+              0.16752,
+              0.88806,
+              0.53448
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যন্ত্রপাতি পোস্ট অফিস বাক্স, তড়িৎ কোষ, গ্যালভানোমিটার, কয়েকটি অজানা রোধ, সংযোজনী তার, সিরিশ কাগজ ইত্যাদি।",
+            "pdf_page": 136,
+            "bbox_normalized": [
+              0.11765,
+              0.11873,
+              0.84608,
+              0.15721
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "রোধ মাপার যন্ত্র হলো: ক. অ্যামমিটার খ. ভোল্টমিটার গ. পোস্ট অফিস বক্স ঘ. পোটেনশিও মিটার ২।",
+            "pdf_page": 138,
+            "bbox_normalized": [
+              0.11765,
+              0.706,
+              0.88802,
+              0.85725
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ratio arm-এর অবস্থান লিখে সমীকরণ।"
+      ],
+      "memory_cue": "ratio arm-এর অবস্থান লিখে সমীকরণ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Determining resistance using post office boxes",
+      "overview_en": "The post office box determines the unknown resistance on the Wheatstone principle.",
+      "memory_cue_en": "ratio arm-এর অবস্থান লিখে সমীকরণ।",
+      "description_blocks_en": [
+        {
+          "text": "Find null by combining ratio arms and adjustable resistance. Getting the appropriate multiplier wrong can lead to wrong results even from the correct null.",
+          "pdf_page": 135,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_11_recall01",
+          "question": "null-এ কোন যন্ত্রের বিক্ষেপ শূন্য?",
+          "answer": "গ্যালভানোমিটার।"
+        }
+      ]
+    },
+    {
+      "number": "3.12",
+      "title": "পোটেনশিওমিটার ব্যবহার করে দুটি কোষের তড়িচ্চালক শক্তির তুলনা",
+      "printed_page": 129,
+      "toc_pdf_page": 6,
+      "pdf_page_start": 139,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.11765,
+        0.09709,
+        0.78784,
+        0.11739
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch03",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_3_12",
+      "pdf_page_end": 145,
+      "overview": "পোটেনশিওমিটারে একই potential gradient-এ emf-এর অনুপাত balance length-এর অনুপাত।",
+      "description_blocks": [
+        {
+          "text": "driver current স্থির রাখো ও উভয় পাঠ একই তারে নাও। cell থেকে null-এ প্রবাহ না নিলে অভ্যন্তরীণ রোধজনিত পতন এড়ানো যায়।",
+          "pdf_page": 139,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ε₁/ε₂=l₁/l₂, একই gradient-এ।",
+          "pdf_page": 139,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পোটেনশিওমিটার ব্যবহার করে দুটি কোষের তড়িচ্চালক শক্তির তুলনা করতে পারবেন।",
+          "pdf_page": 139
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_12_recall01",
+          "question": "দ্বিগুণ balance length কোন তুলনা জানায়?",
+          "answer": "দ্বিগুণ emf, একই শর্তে।",
+          "source_pdf_page": 139,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0139.webp",
+      "source_pdf_pages": [
+        139,
+        140,
+        141,
+        142
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_3_12_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            139,
+            140
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0139_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0139_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0140_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0141_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0142_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0142_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0143_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0144_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0144_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0145_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0145_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তত্ত্ব (Theory) : মুক্ত বর্তনীতে কোনো তড়িৎ কোষের দুটি মেরুর বিভব পার্থক্যকে ঐ কোষের তড়িচ্চালক শক্তি (e.m.f) বলা হয়।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.31479,
+              0.89392,
+              0.35055
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সঞ্চয়ী কোষের ঋণাত্মক মেরু (-বন্ধনী) পরিবর্তন ীয় রোধ (Rh) এবং চাবি (K2) সহ শ্রেণি সমবায়ে পোটেনশিওমিটারের B প্রান্তের সাথে সংযোগ করা হয়।",
+            "pdf_page": 140,
+            "bbox_normalized": [
+              0.14706,
+              0.83964,
+              0.88804,
+              0.87513
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি জকির মাধ্যমে গ্যালভােেনামিটারের সাথে পোটেনশিওমিটার তারের যে কোনো বিন্দুর সংযোগ ঘটানো হয়।",
+            "pdf_page": 140,
+            "bbox_normalized": [
+              0.11765,
+              0.63055,
+              0.89392,
+              0.6663
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৫) সঞ্চয়ী কোষের বর্তনীতে চাবি (K2) স্থাপন করে তড়িৎ প্রবাহ চালনা করা হয়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.11765,
+              0.13812,
+              0.88806,
+              0.15512
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পোটেনশিওমিটার: যে যন্ত্রের সাহায্যে বিভব পতন পদ্ধতিতে বিভব পার্থক্য ও তড়িচ্চালক শক্তি পরিমাপ করা হয় তাকে পোটেনশিওমিটার বলে।",
+            "pdf_page": 142,
+            "bbox_normalized": [
+              0.1251,
+              0.46661,
+              0.87784,
+              0.52145
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পোটেনশিওমিটার তারের মধ্য দিয়ে ধ্রুব মাত্রার তড়িৎ প্রবাহ চললে তারের যে কোনো দুই অংশের বিভব পার্থক্য ঐ অংশদ্বয়ের দৈর্ঘ্যের সমানুপাতিক।",
+            "pdf_page": 142,
+            "bbox_normalized": [
+              0.1251,
+              0.46661,
+              0.87784,
+              0.52145
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তত্ত্ব (Theory) : মুক্ত বর্তনীতে কোনো তড়িৎ কোষের দুটি মেরুর বিভব পার্থক্যকে ঐ কোষের তড়িচ্চালক শক্তি (e.m.f) বলা হয়।",
+            "pdf_page": 139,
+            "bbox_normalized": [
+              0.11765,
+              0.31479,
+              0.89392,
+              0.35055
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সঞ্চয়ী কোষের ঋণাত্মক মেরু (-বন্ধনী) পরিবর্তন ীয় রোধ (Rh) এবং চাবি (K2) সহ শ্রেণি সমবায়ে পোটেনশিওমিটারের B প্রান্তের সাথে সংযোগ করা হয়।",
+            "pdf_page": 140,
+            "bbox_normalized": [
+              0.14706,
+              0.83964,
+              0.88804,
+              0.87513
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি জকির মাধ্যমে গ্যালভােেনামিটারের সাথে পোটেনশিওমিটার তারের যে কোনো বিন্দুর সংযোগ ঘটানো হয়।",
+            "pdf_page": 140,
+            "bbox_normalized": [
+              0.11765,
+              0.63055,
+              0.89392,
+              0.6663
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৫) সঞ্চয়ী কোষের বর্তনীতে চাবি (K2) স্থাপন করে তড়িৎ প্রবাহ চালনা করা হয়।",
+            "pdf_page": 141,
+            "bbox_normalized": [
+              0.11765,
+              0.13812,
+              0.88806,
+              0.15512
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পোটেনশিওমিটার: যে যন্ত্রের সাহায্যে বিভব পতন পদ্ধতিতে বিভব পার্থক্য ও তড়িচ্চালক শক্তি পরিমাপ করা হয় তাকে পোটেনশিওমিটার বলে।",
+            "pdf_page": 142,
+            "bbox_normalized": [
+              0.1251,
+              0.46661,
+              0.87784,
+              0.52145
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "পোটেনশিওমিটার তারের মধ্য দিয়ে ধ্রুব মাত্রার তড়িৎ প্রবাহ চললে তারের যে কোনো দুই অংশের বিভব পার্থক্য ঐ অংশদ্বয়ের দৈর্ঘ্যের সমানুপাতিক।",
+            "pdf_page": 142,
+            "bbox_normalized": [
+              0.1251,
+              0.46661,
+              0.87784,
+              0.52145
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "ε₁/ε₂=l₁/l₂, একই gradient-এ।"
+      ],
+      "memory_cue": "ε₁/ε₂=l₁/l₂, একই gradient-এ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Comparison of electromagnetic force of two cells using potentiometer",
+      "overview_en": "পোটেনশিওমিটারে একই potential gradient-এ emf-এর অনুপাত balance length-এর অনুপাত।",
+      "memory_cue_en": "ε₁/ε₂=l₁/l₂, একই gradient-এ।",
+      "description_blocks_en": [
+        {
+          "text": "Keep the driver current constant and take both readings on the same wire. Internal resistive collapse is avoided by not taking current from cell to null.",
+          "pdf_page": 139,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_12_recall01",
+          "question": "Doubly balance length informs any comparison?",
+          "answer": "Double the emf, under the same conditions."
+        }
+      ]
+    }
+  ]
+}

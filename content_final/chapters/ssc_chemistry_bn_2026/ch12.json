@@ -6,6 +6,7 @@
   "pdf_page_end": 310,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "আমাদের জীবনে রসায়ন",
   "book_id": "ssc_chemistry_bn_2026",
   "lessons": [
     {
@@ -202,7 +203,25 @@
       ],
       "memory_cue": "নাম, সংকেত ও কাজ পাশাপাশি পড়ো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Household chemistry",
+      "overview_en": "Chemistry involves the action of substances such as salt, baking soda, and vinegar.",
+      "memory_cue_en": "Read names, signs and works together.",
+      "description_blocks_en": [
+        {
+          "text": "NaCl-এর সংগ্রহ, NaHCO₃-এর গ্যাস সৃষ্টি ও ভিনেগারের অম্লতা আলাদা ধর্মের ব্যবহার। একই চেহারার সব সাদা পদার্থ একই নয়।",
+          "pdf_page": 294,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_12_1_recall01",
+          "question": "বেকিং সোডার সংকেত কী?",
+          "answer": "NaHCO₃।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_12_2",
@@ -431,7 +450,25 @@
       ],
       "memory_cue": "তেলপ্রিয় লেজ ভেতরে, পানিপ্রিয় মাথা বাইরে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Chemistry in cleanliness",
+      "overview_en": "Soaps and detergents contain water-loving and oil-loving parts.",
+      "memory_cue_en": "তেলপ্রিয় লেজ ভেতরে, পানিপ্রিয় মাথা বাইরে।",
+      "description_blocks_en": [
+        {
+          "text": "Oil and dirt can be dispersed in water to form micelles and washed away. In hard water, insoluble salts of soap are formed and the effectiveness is reduced.",
+          "pdf_page": 297,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_12_2_recall01",
+          "question": "মাইসেলের কেন্দ্রে সাধারণত কী থাকে?",
+          "answer": "Oily or greasy dirt."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_12_3",
@@ -640,7 +677,25 @@
       ],
       "memory_cue": "উৎপাদন + মান + পরিবেশগত প্রভাব।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Chemistry in agriculture and industry",
+      "overview_en": "কৃষি ও শিল্পে সার, সংরক্ষণ ও উপকরণ তৈরিতে রাসায়নিক প্রক্রিয়া ব্যবহৃত হয়।",
+      "memory_cue_en": "Production + Value + Environmental Impact.",
+      "description_blocks_en": [
+        {
+          "text": "উপকারী উৎপাদনের সঙ্গে বর্জ্য ও দূষণের হিসাবও প্রয়োজন। ফল পাকার স্বাভাবিক সংকেত ও অনিরাপদ ভেজাল পদার্থের ব্যবহার এক নয়।",
+          "pdf_page": 306,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_12_3_recall01",
+          "question": "সার ও কীটনাশকের কাজ কি একই?",
+          "answer": "না; সার পুষ্টি দেয়, কীটনাশক নির্দিষ্ট ক্ষতিকর জীব নিয়ন্ত্রণে ব্যবহৃত হয়।"
+        }
+      ]
     }
   ]
 }

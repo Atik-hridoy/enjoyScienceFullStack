@@ -6,6 +6,7 @@
   "pdf_page_end": 102,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "বল",
   "book_id": "ssc_physics_bn_2026",
   "lessons": [
     {
@@ -269,7 +270,25 @@
       ],
       "memory_cue": "লব্ধি বল শূন্য মানে বেগ অপরিবর্তিত।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Inertia and force: Newton's first law of motion",
+      "overview_en": "If the external force is zero, the object is stationary or moving in a straight line.",
+      "memory_cue_en": "A positive force of zero means the velocity is unchanged.",
+      "description_blocks_en": [
+        {
+          "text": "Inertia is the tendency to resist changing conditions; Mass is its measure. Due to friction in everyday movement, external forces are also required to maintain motion.",
+          "pdf_page": 69,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_1_recall01",
+          "question": "The first formula applies to which structure?",
+          "answer": "জড় প্রসঙ্গ কাঠামোয়।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_2",
@@ -501,7 +520,25 @@
       "formula_ids": [
         "gravity"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Nature of fundamental forces",
+      "overview_en": "চার মৌলিক পারস্পরিক ক্রিয়া হলো মহাকর্ষ, তড়িৎচৌম্বক, সবল ও দুর্বল ক্রিয়া।",
+      "memory_cue_en": "Explanation of many known forces from four basic actions.",
+      "description_blocks_en": [
+        {
+          "text": "দৈনন্দিন স্পর্শবল ও ঘর্ষণের পেছনে প্রধানত তড়িৎচৌম্বক ক্রিয়া কাজ করে। নিউক্লিয়াসে সবল ও কিছু ক্ষয়ে দুর্বল ক্রিয়া গুরুত্বপূর্ণ।",
+          "pdf_page": 72,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_2_recall01",
+          "question": "Gravity is mainly associated with which properties?",
+          "answer": "ভর-শক্তির উপস্থিতির সঙ্গে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_3",
@@ -790,7 +827,25 @@
       "formula_ids": [
         "newton2"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Ball balance and imbalance",
+      "overview_en": "লব্ধি বল শূন্য হলে কণার সাম্যাবস্থা, অশূন্য হলে ত্বরণ হয়।",
+      "memory_cue_en": "Equilibrium → acceleration is zero, velocity is not always zero.",
+      "description_blocks_en": [
+        {
+          "text": "বিপরীতমুখী সমান বল একই বস্তুর ওপর পড়লে লব্ধি শূন্য হতে পারে। সাম্যাবস্থা মানেই স্থির থাকা নয়; সরল সমবেগেও সাম্য থাকতে পারে।",
+          "pdf_page": 74,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_3_recall01",
+          "question": "সমবেগে চলা বস্তু কি সাম্যাবস্থায় থাকতে পারে?",
+          "answer": "yes"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_4",
@@ -1008,7 +1063,25 @@
         "momentum",
         "impulse"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "momentum",
+      "overview_en": "ভরবেগ বস্তুর ভর ও বেগের গুণফল।",
+      "memory_cue_en": "ভরবেগে ভর ও বেগ দুটোই গুরুত্বপূর্ণ।",
+      "description_blocks_en": [
+        {
+          "text": "It's a vector, so add along the directions. Objects with greater mass have greater momentum in momentum; The resulting external shock changes the total momentum.",
+          "pdf_page": 76,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_4_recall01",
+          "question": "একই ভরে বেগ দ্বিগুণ হলে ভরবেগ কী হয়?",
+          "answer": "double"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_5",
@@ -1237,7 +1310,25 @@
       "formula_ids": [
         "momentum"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "সংঘর্ষ",
+      "overview_en": "সংঘর্ষে বস্তুগুলো পরস্পর বল দিয়ে ভরবেগ আদানপ্রদান করে।",
+      "memory_cue_en": "মোট ভরবেগ বনাম মোট গতিশক্তির শর্ত আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "বাহ্যিক ঘাত উপেক্ষণীয় হলে মোট ভরবেগ সংরক্ষিত হয়। সব সংঘর্ষে গতিশক্তি সংরক্ষিত হয় না; স্থিতিস্থাপক সংঘর্ষে হয়।",
+          "pdf_page": 77,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_5_recall01",
+          "question": "What special events occur in perfectly inelastic collisions?",
+          "answer": "Objects can stick together and move together."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_6",
@@ -1533,7 +1624,25 @@
       "formula_ids": [
         "newton2"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Effect of force on motion: Newton's second law of motion",
+      "overview_en": "Newton's second law relates the buoyant force to the rate of change of momentum.",
+      "memory_cue_en": "Acceleration is in the direction of the resulting ball.",
+      "description_blocks_en": [
+        {
+          "text": "ধ্রুব ভরে লব্ধি বল ma। কোনো একটি বলের বদলে একই বস্তুর সব বাহ্যিক বলের ভেক্টর যোগফল বসাতে হয়।",
+          "pdf_page": 80,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_6_recall01",
+          "question": "What is the acceleration if the mass is doubled while keeping the force the same?",
+          "answer": "অর্ধেক।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_7",
@@ -1833,7 +1942,25 @@
         "gravity",
         "gravity_field"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Gravitational force",
+      "overview_en": "Gravitational attraction of objects with mass.",
+      "memory_cue_en": "weight mg; Mass is generally unchanged when space is changed.",
+      "description_blocks_en": [
+        {
+          "text": "Doubling the distance between two point masses equals one-fourth the force. Mass and weight are different; Changing g on the same object changes the weight.",
+          "pdf_page": 83,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_7_recall01",
+          "question": "Does the moon lose weight or lose weight?",
+          "answer": "Weight loss."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_8",
@@ -2099,7 +2226,25 @@
       ],
       "memory_cue": "এক জোড়া, দুই বস্তু।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "নিউটনের তৃতীয় গতিসূত্র",
+      "overview_en": "ক্রিয়া ও প্রতিক্রিয়া সমান মানের বিপরীতমুখী বল, যা ভিন্ন বস্তুর ওপর কাজ করে।",
+      "memory_cue_en": "A pair, two objects.",
+      "description_blocks_en": [
+        {
+          "text": "দুটি বল একই পারস্পরিক ক্রিয়ার অংশ এবং একসঙ্গে থাকে। ভিন্ন বস্তুর বল বলে একই বস্তুর বলচিত্রে তারা পরস্পর বাতিল হয় না।",
+          "pdf_page": 89,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_8_recall01",
+          "question": "হাঁটার সময় মাটিকে পিছনে ঠেললে মানুষ এগোয় কেন?",
+          "answer": "মাটি মানুষের ওপর সামনের দিকে প্রতিক্রিয়া বল দেয়।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_9",
@@ -2365,7 +2510,25 @@
       "formula_ids": [
         "friction"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "friction force",
+      "overview_en": "Friction opposes relative sliding or its tendency to contact.",
+      "memory_cue_en": "Status friction does not always have a maximum value.",
+      "description_blocks_en": [
+        {
+          "text": "স্থিতি ঘর্ষণ প্রয়োজনমতো সীমা পর্যন্ত বদলায়। সীমান্তিক ও গতিশীল ঘর্ষণ আলাদা; অভিলম্ব প্রতিক্রিয়া সব পরিস্থিতিতে mg নয়।",
+          "pdf_page": 93,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_9_recall01",
+          "question": "When is static friction equal to μsN?",
+          "answer": "স্খলনের ঠিক প্রান্তে সীমান্তিক অবস্থায়।"
+        }
+      ]
     }
   ]
 }

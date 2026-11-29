@@ -1,0 +1,3908 @@
+{
+  "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch04",
+  "number": "4",
+  "title": "সরলরেখা",
+  "pdf_page_start": 79,
+  "pdf_page_end": 126,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "straight line",
+  "key_formulas": [
+    "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+    "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+    "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+    "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+    "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+    "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}"
+  ],
+  "book_id": "hsc_bou_higher_math_paper_1_bn",
+  "lessons": [
+    {
+      "number": "4.1",
+      "title": "সমতলে কার্তেসীয় ও পোলার স্থানাঙ্ক",
+      "printed_page": 70,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 80,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12461,
+        0.09839,
+        0.22008,
+        0.12318
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_1",
+      "pdf_page_end": 84,
+      "overview": "কার্তেসীয় স্থানাঙ্কে দুই লম্ব দূরত্ব, পোলারে মূলবিন্দু থেকে দূরত্ব ও কোণ ব্যবহৃত হয়।",
+      "description_blocks": [
+        {
+          "text": "x=r cosθ, y=r sinθ। পোলার কোণ পূর্ণ ঘূর্ণন যোগে সমতুল্য হতে পারে; মূলবিন্দুর কোণ একক নয়।",
+          "pdf_page": 80,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পোলারে কোণের পরিসর ও r-এর রীতি জানাও।",
+          "pdf_page": 80,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• সমতলে কার্তেসীয় ও পোলার স্থানাঙ্কের ধারণা ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 80
+        },
+        {
+          "text": "• কার্তেসীয় ও পোলার স্থানাঙ্কের মধ্যে সম্পর্ক প্রতিষ্ঠা ও প্রয়োগ করতে পারবেন,",
+          "pdf_page": 80
+        },
+        {
+          "text": "• দুইটি বিন্দুর মধ্যবর্তী দূরত্ব নিণয়ের্র সূত্র প্রতিষ্ঠা ও প্রয়োগ করতে পারবেন।",
+          "pdf_page": 80
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_1_recall01",
+          "question": "কার্তেসীয় (১,০)-এর একটি পোলার রূপ কী?",
+          "answer": "(১,০)।",
+          "source_pdf_page": 80,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0080.webp",
+      "source_pdf_pages": [
+        80
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0080_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0080_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0081_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0082_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0083_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0084_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0084_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সমতলে x -অক্ষ থেকে b দূরত্বে এবং y -অক্ষ থেকে a দূরত্বে কোনো বিন্দুকে (a, b) ক্রমজোড় দ্বারা চিহ্নিত করা হয় এবং একে ঐ বিন্দুর স্থানাঙ্ক বলে।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.35709,
+              0.88815,
+              0.53464
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো সমতলের উপর লম্বভাবে অবস্থিত পরস্পরচ্ছেদী দুইটি সরলরেখাকে আয়ত অক্ষ (Rectangular axes) এবং তাদের ছেদবিন্দুকে মূলবিন্দু (Origin) বলে।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.35709,
+              0.88815,
+              0.53464
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উক্ত রেখাদ্বয়ের অনুভূমিক রেখাটিকে x -অক্ষ, উলম্ব রেখাকে y -অক্ষ এবং এই সমতলকে কার্তেসীয় সমতল (Cartesian Plane) বলে।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.35709,
+              0.88815,
+              0.53464
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো তলে অবস্থিত যে কোনো দুইটি বিন্দুর সংযোজক সরলরেখা যদি ঐ তলে থাকে তবে ঐ তলকে সমতল (Plane) বলে।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.35709,
+              0.88815,
+              0.53464
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রেনে দেকার্ত এর নামানুসারে কার্তেসীয় সমতল নামকরন করা হয়েছে।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.35709,
+              0.88815,
+              0.53464
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এভাবে সমতলের প্রত্যেকটি বিন্দুর একটি ক্রমজোড় পাওয়া যায় যার প্রথম ও দ্বিতীয় উভয় পদই বাস্তব সংখ্যা।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.53257,
+              0.6057,
+              0.67078
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সমতলে x -অক্ষ থেকে b দূরত্বে এবং y -অক্ষ থেকে a দূরত্বে কোনো বিন্দুকে (a, b) ক্রমজোড় দ্বারা চিহ্নিত করা হয় এবং একে ঐ বিন্দুর স্থানাঙ্ক বলে।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.35709,
+              0.88815,
+              0.53464
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো সমতলের উপর লম্বভাবে অবস্থিত পরস্পরচ্ছেদী দুইটি সরলরেখাকে আয়ত অক্ষ (Rectangular axes) এবং তাদের ছেদবিন্দুকে মূলবিন্দু (Origin) বলে।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.35709,
+              0.88815,
+              0.53464
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উক্ত রেখাদ্বয়ের অনুভূমিক রেখাটিকে x -অক্ষ, উলম্ব রেখাকে y -অক্ষ এবং এই সমতলকে কার্তেসীয় সমতল (Cartesian Plane) বলে।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.35709,
+              0.88815,
+              0.53464
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো তলে অবস্থিত যে কোনো দুইটি বিন্দুর সংযোজক সরলরেখা যদি ঐ তলে থাকে তবে ঐ তলকে সমতল (Plane) বলে।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.35709,
+              0.88815,
+              0.53464
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সমতলে x -অক্ষ থেকে b দূরত্বে এবং y -অক্ষ থেকে a দূরত্বে কোনো বিন্দুকে (a, b) ক্রমজোড় দ্বারা চিহ্নিত করা হয় এবং একে ঐ বিন্দুর স্থানাঙ্ক বলে।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.35709,
+              0.88815,
+              0.53464
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো সমতলের উপর লম্বভাবে অবস্থিত পরস্পরচ্ছেদী দুইটি সরলরেখাকে আয়ত অক্ষ (Rectangular axes) এবং তাদের ছেদবিন্দুকে মূলবিন্দু (Origin) বলে।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.35709,
+              0.88815,
+              0.53464
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উক্ত রেখাদ্বয়ের অনুভূমিক রেখাটিকে x -অক্ষ, উলম্ব রেখাকে y -অক্ষ এবং এই সমতলকে কার্তেসীয় সমতল (Cartesian Plane) বলে।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.35709,
+              0.88815,
+              0.53464
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো তলে অবস্থিত যে কোনো দুইটি বিন্দুর সংযোজক সরলরেখা যদি ঐ তলে থাকে তবে ঐ তলকে সমতল (Plane) বলে।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.11765,
+              0.35709,
+              0.88815,
+              0.53464
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পোলারে কোণের পরিসর ও r-এর রীতি জানাও।"
+      ],
+      "memory_cue": "পোলারে কোণের পরিসর ও r-এর রীতি জানাও।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Cartesian and polar coordinates in the plane",
+      "overview_en": "কার্তেসীয় স্থানাঙ্কে দুই লম্ব দূরত্ব, পোলারে মূলবিন্দু থেকে দূরত্ব ও কোণ ব্যবহৃত হয়।",
+      "memory_cue_en": "State the range of angles and the form of r in polar.",
+      "description_blocks_en": [
+        {
+          "text": "x=r cosθ, y=r sinθ. Polar angles can be equivalent to full rotations; The vertex angle is not unit.",
+          "pdf_page": 80,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_1_recall01",
+          "question": "What is a polar form of Cartesian (1,0)?",
+          "answer": "(১,০)।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Section Formula",
+            "bn": "বিভক্তিকরণ সূত্র"
+          },
+          "expression": "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "m_1 : m_2",
+              "meaning": {
+                "en": "Internal (+) or External (-) ratio",
+                "bn": "অন্তঃ বা বহির্বিভক্তি অনুপাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Area of Triangle",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+          "breakdown": [
+            {
+              "symbol": "(x_i, y_i)",
+              "meaning": {
+                "en": "Three vertices",
+                "bn": "ত্রিভুজের তিন শীর্ষবিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Forms of Straight Line",
+            "bn": "সরলরেখার বিভিন্ন সমীকরণ"
+          },
+          "expression": "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+          "breakdown": [
+            {
+              "symbol": "m, a, b, p",
+              "meaning": {
+                "en": "Slope, intercepts, normal length",
+                "bn": "ঢাল, ছেদক, লম্ব দূরত্ব"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Angle Between Two Lines",
+            "bn": "দুই রেখার মধ্যবর্তী কোণ"
+          },
+          "expression": "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "m_1, m_2",
+              "meaning": {
+                "en": "Slopes of two lines",
+                "bn": "রেখাদ্বয়ের ঢাল"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Perpendicular Distance",
+            "bn": "বিন্দু থেকে রেখার লম্ব দূরত্ব"
+          },
+          "expression": "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "breakdown": [
+            {
+              "symbol": "Ax+By+C=0",
+              "meaning": {
+                "en": "General line equation",
+                "bn": "সাধারণ সরলরেখা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Distance & Midpoint",
+            "bn": "দূরত্ব ও মধ্যবিন্দু"
+          },
+          "expression": "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Two points in plane",
+                "bn": "সমতলের দুই বিন্দু"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_1_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-4.1",
+          "statement": {
+            "bn": "A(2, -3) এবং B(5, 3) বিন্দুদ্বয়ের সংযোগ রেখার ঢাল ও সমীকরণ নির্ণয় করো।",
+            "en": "Find the slope and equation of the line joining A(2, -3) and B(5, 3)."
+          },
+          "hint": {
+            "bn": "m = (y₂ - y₁)/(x₂ - x₁) ব্যবহার করো।",
+            "en": "Use m = (y₂ - y₁)/(x₂ - x₁)."
+          },
+          "solution_steps": {
+            "bn": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ],
+            "en": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "m = 2, সমীকরণ: 2x - y - 7 = 0",
+            "en": "m = 2, Equation: 2x - y - 7 = 0"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_1_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-4(c)",
+          "statement": {
+            "bn": "(1, -2) বিন্দু থেকে 3x - 4y + 9 = 0 রেখার লম্ব দূরত্ব নির্ণয় করো।",
+            "en": "Find the perpendicular distance from (1, -2) to the line 3x - 4y + 9 = 0."
+          },
+          "hint": {
+            "bn": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+            "en": "Apply d = |Ax₁ + By₁ + C| / √(A² + B²)"
+          },
+          "solution_steps": {
+            "bn": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 একক"
+            ],
+            "en": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 units"
+            ]
+          },
+          "answer": {
+            "bn": "4 একক",
+            "en": "4 units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "4.2",
+      "title": "রেখা বিভক্তিকারী বিন্দুর স্থানাঙ্ক",
+      "printed_page": 74,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 84,
+      "heading_line": 65,
+      "heading_bbox": [
+        0.12471,
+        0.25907,
+        0.22421,
+        0.28386
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_2",
+      "pdf_page_end": 87,
+      "overview": "বিভাজন সূত্র অনুপাতে রেখাংশের বিন্দুর স্থানাঙ্ক দেয়।",
+      "description_blocks": [
+        {
+          "text": "অভ্যন্তরীণ ও বহিঃবিভাজনের হর আলাদা। মধ্যবিন্দুতে দুই প্রান্তের ওজন সমান।",
+          "pdf_page": 84,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বিপরীত প্রান্তের ওজন সঠিকভাবে বসাও।",
+          "pdf_page": 84,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• কোনো রেখাংশকে নির্দিষ্ট অনুপাতে বিভক্তকারী বিন্দুর স্থানাঙ্ক নির্ণয় করতে পারবেন।",
+          "pdf_page": 84
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_2_recall01",
+          "question": "(২,৪) ও (৬,৮)-এর মধ্যবিন্দু কী?",
+          "answer": "(৪,৬)।",
+          "source_pdf_page": 84,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0084.webp",
+      "source_pdf_pages": [
+        84,
+        86
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0084_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0084_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0085_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0086_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0087_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0087_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এখন AD, BE, এবং CF বাহুগুলো যোগ করুন এবং মনে করুন তারা পরস্পর G বিন্দুতে মিলিত হয়।",
+            "pdf_page": 86,
+            "bbox_normalized": [
+              0.11765,
+              0.35752,
+              0.58506,
+              0.51434
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এখন AD, BE, এবং CF বাহুগুলো যোগ করুন এবং মনে করুন তারা পরস্পর G বিন্দুতে মিলিত হয়।",
+            "pdf_page": 86,
+            "bbox_normalized": [
+              0.11765,
+              0.35752,
+              0.58506,
+              0.51434
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বিপরীত প্রান্তের ওজন সঠিকভাবে বসাও।"
+      ],
+      "memory_cue": "বিপরীত প্রান্তের ওজন সঠিকভাবে বসাও।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Coordinates of the point that intersects the line",
+      "overview_en": "The bisection formula gives the coordinates of the points on the line in proportion.",
+      "memory_cue_en": "Place the opposite end weight correctly.",
+      "description_blocks_en": [
+        {
+          "text": "The denominator of internal and external division is different. Both ends have equal weights at the midpoint.",
+          "pdf_page": 84,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_2_recall01",
+          "question": "What is the midpoint of (2,4) and (6,8)?",
+          "answer": "(4,6)."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Area of Triangle",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+          "breakdown": [
+            {
+              "symbol": "(x_i, y_i)",
+              "meaning": {
+                "en": "Three vertices",
+                "bn": "ত্রিভুজের তিন শীর্ষবিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Forms of Straight Line",
+            "bn": "সরলরেখার বিভিন্ন সমীকরণ"
+          },
+          "expression": "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+          "breakdown": [
+            {
+              "symbol": "m, a, b, p",
+              "meaning": {
+                "en": "Slope, intercepts, normal length",
+                "bn": "ঢাল, ছেদক, লম্ব দূরত্ব"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Angle Between Two Lines",
+            "bn": "দুই রেখার মধ্যবর্তী কোণ"
+          },
+          "expression": "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "m_1, m_2",
+              "meaning": {
+                "en": "Slopes of two lines",
+                "bn": "রেখাদ্বয়ের ঢাল"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Perpendicular Distance",
+            "bn": "বিন্দু থেকে রেখার লম্ব দূরত্ব"
+          },
+          "expression": "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "breakdown": [
+            {
+              "symbol": "Ax+By+C=0",
+              "meaning": {
+                "en": "General line equation",
+                "bn": "সাধারণ সরলরেখা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Distance & Midpoint",
+            "bn": "দূরত্ব ও মধ্যবিন্দু"
+          },
+          "expression": "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Two points in plane",
+                "bn": "সমতলের দুই বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Section Formula",
+            "bn": "বিভক্তিকরণ সূত্র"
+          },
+          "expression": "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "m_1 : m_2",
+              "meaning": {
+                "en": "Internal (+) or External (-) ratio",
+                "bn": "অন্তঃ বা বহির্বিভক্তি অনুপাত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_2_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-4.1",
+          "statement": {
+            "bn": "A(2, -3) এবং B(5, 3) বিন্দুদ্বয়ের সংযোগ রেখার ঢাল ও সমীকরণ নির্ণয় করো।",
+            "en": "Find the slope and equation of the line joining A(2, -3) and B(5, 3)."
+          },
+          "hint": {
+            "bn": "m = (y₂ - y₁)/(x₂ - x₁) ব্যবহার করো।",
+            "en": "Use m = (y₂ - y₁)/(x₂ - x₁)."
+          },
+          "solution_steps": {
+            "bn": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ],
+            "en": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "m = 2, সমীকরণ: 2x - y - 7 = 0",
+            "en": "m = 2, Equation: 2x - y - 7 = 0"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_2_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-4(c)",
+          "statement": {
+            "bn": "(1, -2) বিন্দু থেকে 3x - 4y + 9 = 0 রেখার লম্ব দূরত্ব নির্ণয় করো।",
+            "en": "Find the perpendicular distance from (1, -2) to the line 3x - 4y + 9 = 0."
+          },
+          "hint": {
+            "bn": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+            "en": "Apply d = |Ax₁ + By₁ + C| / √(A² + B²)"
+          },
+          "solution_steps": {
+            "bn": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 একক"
+            ],
+            "en": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 units"
+            ]
+          },
+          "answer": {
+            "bn": "4 একক",
+            "en": "4 units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "4.3",
+      "title": "ত্রিভুজের ক্ষেত্রফল",
+      "printed_page": 77,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 87,
+      "heading_line": 150,
+      "heading_bbox": [
+        0.12647,
+        0.6165,
+        0.22886,
+        0.64129
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_3",
+      "pdf_page_end": 90,
+      "overview": "তিন স্থানাঙ্ক থেকে ত্রিভুজের ক্ষেত্রফল নির্ণায়ক দিয়ে পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "নির্দেশিত ক্ষেত্রফলের পরমমান নাও। শূন্য হলে বিন্দুগুলো সমরেখ বা পুনরাবৃত্ত।",
+          "pdf_page": 87,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পরমমান ছাড়া ক্ষেত্রফল ঋণাত্মক হতে পারে না।",
+          "pdf_page": 87,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ত্রিভুজের শীর্ষবিন্দুর স্থানাংকের মাধ্যমে ত্রিভুজের ক্ষেত্রফল নির্ণয়ের সূত্র প্রতিষ্ঠা ও প্রয়োগ করতে পারবেন।",
+          "pdf_page": 87
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_3_recall01",
+          "question": "(০,০),(৪,০),(০,৩)-এর ক্ষেত্রফল কত?",
+          "answer": "৬ বর্গ একক।",
+          "source_pdf_page": 87,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0087.webp",
+      "source_pdf_pages": [
+        87,
+        88,
+        89
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0087_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0087_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0088_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0088_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0089_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0090_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0090_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অনুসিদ্ধান্ত: A, B, C বিন্দুত্রয় সমরেখ হলে, ABC ত্রিভুজের ক্ষেত্রফল শূন্য হবে।",
+            "pdf_page": 88,
+            "bbox_normalized": [
+              0.11765,
+              0.38722,
+              0.88817,
+              0.5185
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রমাণ করুন যে, ত্রিভুজ দুইটির ক্ষেত্রফল সমান এবং তাদের ভরকেন্দ্র একই বিন্দু।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.7106,
+              0.88817,
+              0.81851
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "অনুসিদ্ধান্ত: A, B, C বিন্দুত্রয় সমরেখ হলে, ABC ত্রিভুজের ক্ষেত্রফল শূন্য হবে।",
+            "pdf_page": 88,
+            "bbox_normalized": [
+              0.11765,
+              0.38722,
+              0.88817,
+              0.5185
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রমাণ করুন যে, ত্রিভুজ দুইটির ক্ষেত্রফল সমান এবং তাদের ভরকেন্দ্র একই বিন্দু।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.11765,
+              0.7106,
+              0.88817,
+              0.81851
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পরমমান ছাড়া ক্ষেত্রফল ঋণাত্মক হতে পারে না।"
+      ],
+      "memory_cue": "পরমমান ছাড়া ক্ষেত্রফল ঋণাত্মক হতে পারে না।",
+      "formula_ids": [
+        "triangle_area"
+      ],
+      "external_reference_ids": [],
+      "title_en": "ত্রিভুজের ক্ষেত্রফল",
+      "overview_en": "From the three coordinates the area of ​​the triangle is found with the determinant.",
+      "memory_cue_en": "Area cannot be negative without absolute values.",
+      "description_blocks_en": [
+        {
+          "text": "নির্দেশিত ক্ষেত্রফলের পরমমান নাও। শূন্য হলে বিন্দুগুলো সমরেখ বা পুনরাবৃত্ত।",
+          "pdf_page": 87,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_3_recall01",
+          "question": "(০,০),(৪,০),(০,৩)-এর ক্ষেত্রফল কত?",
+          "answer": "৬ বর্গ একক।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Forms of Straight Line",
+            "bn": "সরলরেখার বিভিন্ন সমীকরণ"
+          },
+          "expression": "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+          "breakdown": [
+            {
+              "symbol": "m, a, b, p",
+              "meaning": {
+                "en": "Slope, intercepts, normal length",
+                "bn": "ঢাল, ছেদক, লম্ব দূরত্ব"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Angle Between Two Lines",
+            "bn": "দুই রেখার মধ্যবর্তী কোণ"
+          },
+          "expression": "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "m_1, m_2",
+              "meaning": {
+                "en": "Slopes of two lines",
+                "bn": "রেখাদ্বয়ের ঢাল"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Perpendicular Distance",
+            "bn": "বিন্দু থেকে রেখার লম্ব দূরত্ব"
+          },
+          "expression": "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "breakdown": [
+            {
+              "symbol": "Ax+By+C=0",
+              "meaning": {
+                "en": "General line equation",
+                "bn": "সাধারণ সরলরেখা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Distance & Midpoint",
+            "bn": "দূরত্ব ও মধ্যবিন্দু"
+          },
+          "expression": "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Two points in plane",
+                "bn": "সমতলের দুই বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Section Formula",
+            "bn": "বিভক্তিকরণ সূত্র"
+          },
+          "expression": "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "m_1 : m_2",
+              "meaning": {
+                "en": "Internal (+) or External (-) ratio",
+                "bn": "অন্তঃ বা বহির্বিভক্তি অনুপাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Area of Triangle",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+          "breakdown": [
+            {
+              "symbol": "(x_i, y_i)",
+              "meaning": {
+                "en": "Three vertices",
+                "bn": "ত্রিভুজের তিন শীর্ষবিন্দু"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_3_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-4.1",
+          "statement": {
+            "bn": "A(2, -3) এবং B(5, 3) বিন্দুদ্বয়ের সংযোগ রেখার ঢাল ও সমীকরণ নির্ণয় করো।",
+            "en": "Find the slope and equation of the line joining A(2, -3) and B(5, 3)."
+          },
+          "hint": {
+            "bn": "m = (y₂ - y₁)/(x₂ - x₁) ব্যবহার করো।",
+            "en": "Use m = (y₂ - y₁)/(x₂ - x₁)."
+          },
+          "solution_steps": {
+            "bn": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ],
+            "en": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "m = 2, সমীকরণ: 2x - y - 7 = 0",
+            "en": "m = 2, Equation: 2x - y - 7 = 0"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_3_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-4(c)",
+          "statement": {
+            "bn": "(1, -2) বিন্দু থেকে 3x - 4y + 9 = 0 রেখার লম্ব দূরত্ব নির্ণয় করো।",
+            "en": "Find the perpendicular distance from (1, -2) to the line 3x - 4y + 9 = 0."
+          },
+          "hint": {
+            "bn": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+            "en": "Apply d = |Ax₁ + By₁ + C| / √(A² + B²)"
+          },
+          "solution_steps": {
+            "bn": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 একক"
+            ],
+            "en": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 units"
+            ]
+          },
+          "answer": {
+            "bn": "4 একক",
+            "en": "4 units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "4.4",
+      "title": "সঞ্চারপথ",
+      "printed_page": 80,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 90,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12569,
+        0.09839,
+        0.22265,
+        0.12318
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_4",
+      "pdf_page_end": 92,
+      "overview": "নির্দিষ্ট শর্ত পূরণকারী সব বিন্দুর সমষ্টি সঞ্চারপথ।",
+      "description_blocks": [
+        {
+          "text": "চলমান বিন্দু (x,y) ধরে শর্তকে সমীকরণে লেখো। সমীকরণের অতিরিক্ত শাখা বা নিষিদ্ধ বিন্দু আছে কি না যাচাই করো।",
+          "pdf_page": 90,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শর্ত থেকে সমীকরণ; সমীকরণ থেকে শর্তও মিলাও।",
+          "pdf_page": 90,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• সঞ্চারপথ কী ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 90
+        },
+        {
+          "text": "• দূরত্ব সূত্র প্রয়োগ করে সঞ্চারপথের সমীকরণ নির্ণয় করতে পারবেন।",
+          "pdf_page": 90
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_4_recall01",
+          "question": "দুই স্থির বিন্দু থেকে সমদূরের সঞ্চারপথ কী?",
+          "answer": "যোগরেখাংশের লম্বদ্বিখণ্ডক।",
+          "source_pdf_page": 90,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0090.webp",
+      "source_pdf_pages": [
+        90,
+        91
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0090_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0090_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0091_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0092_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যদি কোনো বিন্দু এক বা একাধিক নির্দিষ্ট শর্তে একটি সমতলে গতিশীল থাকে তবে যে পথে ইহা সঞ্চারণ বা বিচরন করে তাকে উক্ত বিন্দুর সঞ্চারপথ বলে এবং ঐ বিন্দুকে চলমান বিন্দু বলে।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11764,
+              0.34017,
+              0.78799,
+              0.77214
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্দিষ্ট শর্ত সমূহকে x ও y এর সাহায্যে প্রকাশ করলে আমরা x ও y এর মধ্যে একটি সম্বন্ধ (relation) পাব, যাকে চলমান বিন্দুটির সঞ্চারপথের সমীকরণ বলে।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11764,
+              0.34017,
+              0.78799,
+              0.77214
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গতিশীল বা চলমান বিন্দুর স্থানাঙ্ক (x,y) দ্বারা সূচিত করা হয়।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11764,
+              0.34017,
+              0.78799,
+              0.77214
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন: মূলবিন্দুর চতুর্দিকে a একক দূরত্ব বজায় রেখে অবস্থিত সকল বিন্দুসমূহের সেট একটি সঞ্চারপথ তৈরি করে।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11764,
+              0.34017,
+              0.78799,
+              0.77214
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একই ভাবে একটি নির্দিষ্ট কোণ এর বাহু দুইটি হতে যে চলমান বিন্দুর লম্ব দূরত্ব সমান, তার সঞ্চারপথ উক্ত কোণের সমদ্বিখন্ডক সরলরেখার সমীকরণ নির্দেশ করে।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11764,
+              0.34017,
+              0.78799,
+              0.77214
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহারণ 2: A(2,0) বিন্দু থেকে একটি সেটের বিন্দু সমূহের দূরত্ব, B(-2,1) থেকে তাদের দূরত্বের দ্বিগুণ।",
+            "pdf_page": 91,
+            "bbox_normalized": [
+              0.11765,
+              0.16299,
+              0.88812,
+              0.22033
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যদি কোনো বিন্দু এক বা একাধিক নির্দিষ্ট শর্তে একটি সমতলে গতিশীল থাকে তবে যে পথে ইহা সঞ্চারণ বা বিচরন করে তাকে উক্ত বিন্দুর সঞ্চারপথ বলে এবং ঐ বিন্দুকে চলমান বিন্দু বলে।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11764,
+              0.34017,
+              0.78799,
+              0.77214
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্দিষ্ট শর্ত সমূহকে x ও y এর সাহায্যে প্রকাশ করলে আমরা x ও y এর মধ্যে একটি সম্বন্ধ (relation) পাব, যাকে চলমান বিন্দুটির সঞ্চারপথের সমীকরণ বলে।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11764,
+              0.34017,
+              0.78799,
+              0.77214
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গতিশীল বা চলমান বিন্দুর স্থানাঙ্ক (x,y) দ্বারা সূচিত করা হয়।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11764,
+              0.34017,
+              0.78799,
+              0.77214
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন: মূলবিন্দুর চতুর্দিকে a একক দূরত্ব বজায় রেখে অবস্থিত সকল বিন্দুসমূহের সেট একটি সঞ্চারপথ তৈরি করে।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11764,
+              0.34017,
+              0.78799,
+              0.77214
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যদি কোনো বিন্দু এক বা একাধিক নির্দিষ্ট শর্তে একটি সমতলে গতিশীল থাকে তবে যে পথে ইহা সঞ্চারণ বা বিচরন করে তাকে উক্ত বিন্দুর সঞ্চারপথ বলে এবং ঐ বিন্দুকে চলমান বিন্দু বলে।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11764,
+              0.34017,
+              0.78799,
+              0.77214
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্দিষ্ট শর্ত সমূহকে x ও y এর সাহায্যে প্রকাশ করলে আমরা x ও y এর মধ্যে একটি সম্বন্ধ (relation) পাব, যাকে চলমান বিন্দুটির সঞ্চারপথের সমীকরণ বলে।",
+            "pdf_page": 90,
+            "bbox_normalized": [
+              0.11764,
+              0.34017,
+              0.78799,
+              0.77214
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শর্ত থেকে সমীকরণ; সমীকরণ থেকে শর্তও মিলাও।"
+      ],
+      "memory_cue": "শর্ত থেকে সমীকরণ; সমীকরণ থেকে শর্তও মিলাও।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "channel",
+      "overview_en": "নির্দিষ্ট শর্ত পূরণকারী সব বিন্দুর সমষ্টি সঞ্চারপথ।",
+      "memory_cue_en": "equation from conditions; Match the terms from the equation.",
+      "description_blocks_en": [
+        {
+          "text": "Write the equation in terms of moving point (x,y). Check if the equation has extra branches or forbidden points.",
+          "pdf_page": 90,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_4_recall01",
+          "question": "What is the equidistant path from two fixed points?",
+          "answer": "যোগরেখাংশের লম্বদ্বিখণ্ডক।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Angle Between Two Lines",
+            "bn": "দুই রেখার মধ্যবর্তী কোণ"
+          },
+          "expression": "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "m_1, m_2",
+              "meaning": {
+                "en": "Slopes of two lines",
+                "bn": "রেখাদ্বয়ের ঢাল"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Perpendicular Distance",
+            "bn": "বিন্দু থেকে রেখার লম্ব দূরত্ব"
+          },
+          "expression": "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "breakdown": [
+            {
+              "symbol": "Ax+By+C=0",
+              "meaning": {
+                "en": "General line equation",
+                "bn": "সাধারণ সরলরেখা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Distance & Midpoint",
+            "bn": "দূরত্ব ও মধ্যবিন্দু"
+          },
+          "expression": "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Two points in plane",
+                "bn": "সমতলের দুই বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Section Formula",
+            "bn": "বিভক্তিকরণ সূত্র"
+          },
+          "expression": "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "m_1 : m_2",
+              "meaning": {
+                "en": "Internal (+) or External (-) ratio",
+                "bn": "অন্তঃ বা বহির্বিভক্তি অনুপাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Area of Triangle",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+          "breakdown": [
+            {
+              "symbol": "(x_i, y_i)",
+              "meaning": {
+                "en": "Three vertices",
+                "bn": "ত্রিভুজের তিন শীর্ষবিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Forms of Straight Line",
+            "bn": "সরলরেখার বিভিন্ন সমীকরণ"
+          },
+          "expression": "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+          "breakdown": [
+            {
+              "symbol": "m, a, b, p",
+              "meaning": {
+                "en": "Slope, intercepts, normal length",
+                "bn": "ঢাল, ছেদক, লম্ব দূরত্ব"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_4_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-4.1",
+          "statement": {
+            "bn": "A(2, -3) এবং B(5, 3) বিন্দুদ্বয়ের সংযোগ রেখার ঢাল ও সমীকরণ নির্ণয় করো।",
+            "en": "Find the slope and equation of the line joining A(2, -3) and B(5, 3)."
+          },
+          "hint": {
+            "bn": "m = (y₂ - y₁)/(x₂ - x₁) ব্যবহার করো।",
+            "en": "Use m = (y₂ - y₁)/(x₂ - x₁)."
+          },
+          "solution_steps": {
+            "bn": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ],
+            "en": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "m = 2, সমীকরণ: 2x - y - 7 = 0",
+            "en": "m = 2, Equation: 2x - y - 7 = 0"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_4_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-4(c)",
+          "statement": {
+            "bn": "(1, -2) বিন্দু থেকে 3x - 4y + 9 = 0 রেখার লম্ব দূরত্ব নির্ণয় করো।",
+            "en": "Find the perpendicular distance from (1, -2) to the line 3x - 4y + 9 = 0."
+          },
+          "hint": {
+            "bn": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+            "en": "Apply d = |Ax₁ + By₁ + C| / √(A² + B²)"
+          },
+          "solution_steps": {
+            "bn": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 একক"
+            ],
+            "en": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 units"
+            ]
+          },
+          "answer": {
+            "bn": "4 একক",
+            "en": "4 units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "4.5",
+      "title": "সরলরেখার ঢাল",
+      "printed_page": 82,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 92,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.13029,
+        0.09993,
+        0.21388,
+        0.12253
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_5",
+      "pdf_page_end": 94,
+      "overview": "সরলরেখার ঢাল উল্লম্ব ও অনুভূমিক পরিবর্তনের অনুপাত।",
+      "description_blocks": [
+        {
+          "text": "m=tanθ, উপযুক্ত অভিমুখ ও একই অক্ষরীতিতে। উল্লম্ব রেখায় Δx=০ বলে ঢাল সংজ্ঞায়িত নয়।",
+          "pdf_page": 92,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "Δy/Δx; উল্লম্ব রেখা আলাদা।",
+          "pdf_page": 92,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• সরলরেখার ঢাল ব্যাখ্যা করতে পারবেন,",
+          "pdf_page": 92
+        },
+        {
+          "text": "• দুইটি বিন্দুর সংযোজক রেখার ঢাল নির্ণয় করতে পারবেন,",
+          "pdf_page": 92
+        },
+        {
+          "text": "• দুইটি সরলরেখা লম্ব ও সমান্তরাল হবার শর্ত বর্ণনা করতে পারবেন।",
+          "pdf_page": 92
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_5_recall01",
+          "question": "অনুভূমিক রেখার ঢাল কত?",
+          "answer": "০।",
+          "source_pdf_page": 92,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0092.webp",
+      "source_pdf_pages": [
+        92
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0092_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0093_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0094_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0094_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোন সরলরেখা x-অক্ষের ধনাত্বক দিকের সাথে যে কোণ উৎপন্ন করে তার ত্রিকোনমিতিক ট্যানজেট (tangent) এর মানকে ঐ সরলরেখার ঢাল বলে।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.11765,
+              0.36299,
+              0.57932,
+              0.43934
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোন সরলরেখা x-অক্ষের ধনাত্বক দিকের সাথে যে কোণ উৎপন্ন করে তার ত্রিকোনমিতিক ট্যানজেট (tangent) এর মানকে ঐ সরলরেখার ঢাল বলে।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.11765,
+              0.36299,
+              0.57932,
+              0.43934
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোন সরলরেখা x-অক্ষের ধনাত্বক দিকের সাথে যে কোণ উৎপন্ন করে তার ত্রিকোনমিতিক ট্যানজেট (tangent) এর মানকে ঐ সরলরেখার ঢাল বলে।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.11765,
+              0.36299,
+              0.57932,
+              0.43934
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "Δy/Δx; উল্লম্ব রেখা আলাদা।"
+      ],
+      "memory_cue": "Δy/Δx; উল্লম্ব রেখা আলাদা।",
+      "formula_ids": [
+        "slope"
+      ],
+      "external_reference_ids": [],
+      "title_en": "সরলরেখার ঢাল",
+      "overview_en": "সরলরেখার ঢাল উল্লম্ব ও অনুভূমিক পরিবর্তনের অনুপাত।",
+      "memory_cue_en": "Δy/Δx; উল্লম্ব রেখা আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "m=tanθ, in the appropriate direction and same direction. The slope of the vertical line is not defined as Δx=0.",
+          "pdf_page": 92,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_5_recall01",
+          "question": "What is the slope of the horizontal line?",
+          "answer": "০।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Perpendicular Distance",
+            "bn": "বিন্দু থেকে রেখার লম্ব দূরত্ব"
+          },
+          "expression": "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "breakdown": [
+            {
+              "symbol": "Ax+By+C=0",
+              "meaning": {
+                "en": "General line equation",
+                "bn": "সাধারণ সরলরেখা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Distance & Midpoint",
+            "bn": "দূরত্ব ও মধ্যবিন্দু"
+          },
+          "expression": "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Two points in plane",
+                "bn": "সমতলের দুই বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Section Formula",
+            "bn": "বিভক্তিকরণ সূত্র"
+          },
+          "expression": "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "m_1 : m_2",
+              "meaning": {
+                "en": "Internal (+) or External (-) ratio",
+                "bn": "অন্তঃ বা বহির্বিভক্তি অনুপাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Area of Triangle",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+          "breakdown": [
+            {
+              "symbol": "(x_i, y_i)",
+              "meaning": {
+                "en": "Three vertices",
+                "bn": "ত্রিভুজের তিন শীর্ষবিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Forms of Straight Line",
+            "bn": "সরলরেখার বিভিন্ন সমীকরণ"
+          },
+          "expression": "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+          "breakdown": [
+            {
+              "symbol": "m, a, b, p",
+              "meaning": {
+                "en": "Slope, intercepts, normal length",
+                "bn": "ঢাল, ছেদক, লম্ব দূরত্ব"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Angle Between Two Lines",
+            "bn": "দুই রেখার মধ্যবর্তী কোণ"
+          },
+          "expression": "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "m_1, m_2",
+              "meaning": {
+                "en": "Slopes of two lines",
+                "bn": "রেখাদ্বয়ের ঢাল"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_5_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-4.1",
+          "statement": {
+            "bn": "A(2, -3) এবং B(5, 3) বিন্দুদ্বয়ের সংযোগ রেখার ঢাল ও সমীকরণ নির্ণয় করো।",
+            "en": "Find the slope and equation of the line joining A(2, -3) and B(5, 3)."
+          },
+          "hint": {
+            "bn": "m = (y₂ - y₁)/(x₂ - x₁) ব্যবহার করো।",
+            "en": "Use m = (y₂ - y₁)/(x₂ - x₁)."
+          },
+          "solution_steps": {
+            "bn": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ],
+            "en": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "m = 2, সমীকরণ: 2x - y - 7 = 0",
+            "en": "m = 2, Equation: 2x - y - 7 = 0"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_5_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-4(c)",
+          "statement": {
+            "bn": "(1, -2) বিন্দু থেকে 3x - 4y + 9 = 0 রেখার লম্ব দূরত্ব নির্ণয় করো।",
+            "en": "Find the perpendicular distance from (1, -2) to the line 3x - 4y + 9 = 0."
+          },
+          "hint": {
+            "bn": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+            "en": "Apply d = |Ax₁ + By₁ + C| / √(A² + B²)"
+          },
+          "solution_steps": {
+            "bn": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 একক"
+            ],
+            "en": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 units"
+            ]
+          },
+          "answer": {
+            "bn": "4 একক",
+            "en": "4 units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "4.6",
+      "title": "সরলরেখার প্রমিত সমীকরণ সমূহ",
+      "printed_page": 84,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 94,
+      "heading_line": 35,
+      "heading_bbox": [
+        0.125,
+        0.46937,
+        0.227,
+        0.49416
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_6",
+      "pdf_page_end": 99,
+      "overview": "বিন্দু-ঢাল, দুই-বিন্দু ও অবচ্ছেদ রূপ একই রেখার ভিন্ন প্রকাশ।",
+      "description_blocks": [
+        {
+          "text": "সুবিধাজনক রূপ বেছে শেষে সাধারণ Ax+By+C=০-এ নেওয়া যায়। অবচ্ছেদ শূন্য হলে ভাগভিত্তিক intercept form সতর্কভাবে ব্যবহার করো।",
+          "pdf_page": 94,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "তথ্য অনুযায়ী রূপ বেছে নাও।",
+          "pdf_page": 94,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অক্ষের সমান্তরাল সরলরেখার সমীকরণ নির্ণয় করতে পারবেন,",
+          "pdf_page": 94
+        },
+        {
+          "text": "• বিভিন্ন আকারের সরলরেখার সমীকরণ নির্ণয় করতে পারবেন,",
+          "pdf_page": 94
+        },
+        {
+          "text": "• দুইটি চলকের একঘাত সমীকরণ একটি সরলরেখায় প্রকাশ ও প্রমাণ করতে পারবেন।",
+          "pdf_page": 94
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_6_recall01",
+          "question": "(১,২) দিয়ে ঢাল ৩-এর রেখা কী?",
+          "answer": "y−২=৩(x−১)।",
+          "source_pdf_page": 94,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0094.webp",
+      "source_pdf_pages": [
+        94,
+        95
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0094_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0094_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0095_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0096_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0097_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0098_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0099_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0099_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দ্রষ্টব্য: (i) b এর মান ধনাত্বক হলে, রেখাটি x-অক্ষের b একক উপরে এবং b এর মান ঋণাত্বক হলে রেখাটি x-অক্ষের b একক নিচে থাকবে।",
+            "pdf_page": 95,
+            "bbox_normalized": [
+              0.11765,
+              0.09336,
+              0.8881,
+              0.16767
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দ্রষ্টব্য: (i) b এর মান ধনাত্বক হলে, রেখাটি x-অক্ষের b একক উপরে এবং b এর মান ঋণাত্বক হলে রেখাটি x-অক্ষের b একক নিচে থাকবে।",
+            "pdf_page": 95,
+            "bbox_normalized": [
+              0.11765,
+              0.09336,
+              0.8881,
+              0.16767
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "তথ্য অনুযায়ী রূপ বেছে নাও।"
+      ],
+      "memory_cue": "তথ্য অনুযায়ী রূপ বেছে নাও।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "সরলরেখার প্রমিত সমীকরণ সমূহ",
+      "overview_en": "Point-slope, two-point and intercept forms are different expressions of the same line.",
+      "memory_cue_en": "Choose form according to data.",
+      "description_blocks_en": [
+        {
+          "text": "A convenient form can finally be taken to the general Ax+By+C=0. If the intercept is zero, use the quotient intercept form with caution.",
+          "pdf_page": 94,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_6_recall01",
+          "question": "(১,২) দিয়ে ঢাল ৩-এর রেখা কী?",
+          "answer": "y−২=৩(x−১)।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_6_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "4.7",
+      "title": "লেখচিত্রে সরলরেখা উপস্থাপন",
+      "printed_page": 89,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 99,
+      "heading_line": 133,
+      "heading_bbox": [
+        0.12696,
+        0.60793,
+        0.22381,
+        0.63273
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_7",
+      "pdf_page_end": 101,
+      "overview": "সরলরেখা আঁকতে দুটি পৃথক বিন্দু যথেষ্ট।",
+      "description_blocks": [
+        {
+          "text": "অক্ষছেদ বের করা সুবিধাজনক, তবে ছেদ দুটি একই হলে অন্য বিন্দু নাও। উল্লম্ব ও অনুভূমিক রেখা সহজ বিশেষ ক্ষেত্র।",
+          "pdf_page": 99,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "একই সমীকরণে সব আঁকা বিন্দু বসিয়ে মিলাও।",
+          "pdf_page": 99,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• লেখচিত্রে সরলরেখা উপস্থাপন করতে পারবেন।",
+          "pdf_page": 99
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_7_recall01",
+          "question": "x=২ রেখাটি কেমন?",
+          "answer": "y-অক্ষের সমান্তরাল উল্লম্ব রেখা।",
+          "source_pdf_page": 99,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0099.webp",
+      "source_pdf_pages": [
+        99,
+        100
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0099_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0099_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0100_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0100_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0101_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "লেখচিত্রে সরলরেখা উপস্থাপন সরলরেখা হল এক বা একাধিক চলক বিশিষ্ট একঘাত সমীকরণ।",
+            "pdf_page": 99,
+            "bbox_normalized": [
+              0.11765,
+              0.82836,
+              0.88805,
+              0.88351
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর সমান চাপ নিয়ে কোণ এঁকে উক্ত সরলরেখার লেখচিত্র অংকন করা হয়।",
+            "pdf_page": 100,
+            "bbox_normalized": [
+              0.11765,
+              0.82624,
+              0.49695,
+              0.86184
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে উল্লেখ্য যে সরলরেখা অঙ্কনের জন্য অন্তত দুইটি বিন্দু প্রয়োজন।",
+            "pdf_page": 100,
+            "bbox_normalized": [
+              0.11765,
+              0.12833,
+              0.88838,
+              0.16889
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই x ও y এর মান সম্বলিত অসংখ্য বিন্দু বা ক্রমজোড় পাওয়া যায়।",
+            "pdf_page": 100,
+            "bbox_normalized": [
+              0.11765,
+              0.08939,
+              0.89968,
+              0.14972
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "লেখচিত্রে সরলরেখা উপস্থাপন সরলরেখা হল এক বা একাধিক চলক বিশিষ্ট একঘাত সমীকরণ।",
+            "pdf_page": 99,
+            "bbox_normalized": [
+              0.11765,
+              0.82836,
+              0.88805,
+              0.88351
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর সমান চাপ নিয়ে কোণ এঁকে উক্ত সরলরেখার লেখচিত্র অংকন করা হয়।",
+            "pdf_page": 100,
+            "bbox_normalized": [
+              0.11765,
+              0.82624,
+              0.49695,
+              0.86184
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে উল্লেখ্য যে সরলরেখা অঙ্কনের জন্য অন্তত দুইটি বিন্দু প্রয়োজন।",
+            "pdf_page": 100,
+            "bbox_normalized": [
+              0.11765,
+              0.12833,
+              0.88838,
+              0.16889
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই x ও y এর মান সম্বলিত অসংখ্য বিন্দু বা ক্রমজোড় পাওয়া যায়।",
+            "pdf_page": 100,
+            "bbox_normalized": [
+              0.11765,
+              0.08939,
+              0.89968,
+              0.14972
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একই সমীকরণে সব আঁকা বিন্দু বসিয়ে মিলাও।"
+      ],
+      "memory_cue": "একই সমীকরণে সব আঁকা বিন্দু বসিয়ে মিলাও।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Representing straight lines in a diagram",
+      "overview_en": "Two separate points are enough to draw a straight line.",
+      "memory_cue_en": "একই সমীকরণে সব আঁকা বিন্দু বসিয়ে মিলাও।",
+      "description_blocks_en": [
+        {
+          "text": "অক্ষছেদ বের করা সুবিধাজনক, তবে ছেদ দুটি একই হলে অন্য বিন্দু নাও। উল্লম্ব ও অনুভূমিক রেখা সহজ বিশেষ ক্ষেত্র।",
+          "pdf_page": 99,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_7_recall01",
+          "question": "What is the line x=2?",
+          "answer": "y-অক্ষের সমান্তরাল উল্লম্ব রেখা।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Section Formula",
+            "bn": "বিভক্তিকরণ সূত্র"
+          },
+          "expression": "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "m_1 : m_2",
+              "meaning": {
+                "en": "Internal (+) or External (-) ratio",
+                "bn": "অন্তঃ বা বহির্বিভক্তি অনুপাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Area of Triangle",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+          "breakdown": [
+            {
+              "symbol": "(x_i, y_i)",
+              "meaning": {
+                "en": "Three vertices",
+                "bn": "ত্রিভুজের তিন শীর্ষবিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Forms of Straight Line",
+            "bn": "সরলরেখার বিভিন্ন সমীকরণ"
+          },
+          "expression": "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+          "breakdown": [
+            {
+              "symbol": "m, a, b, p",
+              "meaning": {
+                "en": "Slope, intercepts, normal length",
+                "bn": "ঢাল, ছেদক, লম্ব দূরত্ব"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Angle Between Two Lines",
+            "bn": "দুই রেখার মধ্যবর্তী কোণ"
+          },
+          "expression": "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "m_1, m_2",
+              "meaning": {
+                "en": "Slopes of two lines",
+                "bn": "রেখাদ্বয়ের ঢাল"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Perpendicular Distance",
+            "bn": "বিন্দু থেকে রেখার লম্ব দূরত্ব"
+          },
+          "expression": "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "breakdown": [
+            {
+              "symbol": "Ax+By+C=0",
+              "meaning": {
+                "en": "General line equation",
+                "bn": "সাধারণ সরলরেখা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Distance & Midpoint",
+            "bn": "দূরত্ব ও মধ্যবিন্দু"
+          },
+          "expression": "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Two points in plane",
+                "bn": "সমতলের দুই বিন্দু"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_7_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-4.1",
+          "statement": {
+            "bn": "A(2, -3) এবং B(5, 3) বিন্দুদ্বয়ের সংযোগ রেখার ঢাল ও সমীকরণ নির্ণয় করো।",
+            "en": "Find the slope and equation of the line joining A(2, -3) and B(5, 3)."
+          },
+          "hint": {
+            "bn": "m = (y₂ - y₁)/(x₂ - x₁) ব্যবহার করো।",
+            "en": "Use m = (y₂ - y₁)/(x₂ - x₁)."
+          },
+          "solution_steps": {
+            "bn": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ],
+            "en": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "m = 2, সমীকরণ: 2x - y - 7 = 0",
+            "en": "m = 2, Equation: 2x - y - 7 = 0"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_7_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-4(c)",
+          "statement": {
+            "bn": "(1, -2) বিন্দু থেকে 3x - 4y + 9 = 0 রেখার লম্ব দূরত্ব নির্ণয় করো।",
+            "en": "Find the perpendicular distance from (1, -2) to the line 3x - 4y + 9 = 0."
+          },
+          "hint": {
+            "bn": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+            "en": "Apply d = |Ax₁ + By₁ + C| / √(A² + B²)"
+          },
+          "solution_steps": {
+            "bn": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 একক"
+            ],
+            "en": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 units"
+            ]
+          },
+          "answer": {
+            "bn": "4 একক",
+            "en": "4 units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "4.8",
+      "title": "দুইটি সরলরেখার ছেদবিন্দু ও অন্তর্ভুক্ত কোণ",
+      "printed_page": 91,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 101,
+      "heading_line": 159,
+      "heading_bbox": [
+        0.1251,
+        0.72725,
+        0.22682,
+        0.75204
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_8",
+      "pdf_page_end": 104,
+      "overview": "দুই রেখার ছেদবিন্দু তাদের সমীকরণের যৌথ সমাধান।",
+      "description_blocks": [
+        {
+          "text": "অন্তর্ভুক্ত কোণ ঢালের পার্থক্যের সম্পর্ক থেকে পাওয়া যায়। ১+m₁m₂=০ হলে লম্বতার বিশেষ ক্ষেত্র আলাদা ধরো।",
+          "pdf_page": 101,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কোণের সূত্রে কোন কোণ চাই তা নির্ধারণ করো।",
+          "pdf_page": 101,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• দুইটি সরলরেখার ছেদবিন্দু নির্ণয় করতে পারবেন,",
+          "pdf_page": 101
+        },
+        {
+          "text": "• সমান্তরাল নয় এমন দুইটি সরলরেখার অন্তর্ভুক্ত কোণ নির্ণয় করতে পারবেন।",
+          "pdf_page": 101
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_8_recall01",
+          "question": "y=x ও y=−x রেখাদ্বয় কেমন?",
+          "answer": "পরস্পর লম্ব।",
+          "source_pdf_page": 101,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0101.webp",
+      "source_pdf_pages": [
+        101,
+        102
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0101_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0102_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0103_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0104_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সরলরেখা দুইটি সমান্তরাল না হলে তাদের একটি ছেদবিন্দু থাকবে।",
+            "pdf_page": 102,
+            "bbox_normalized": [
+              0.11765,
+              0.16756,
+              0.8881,
+              0.3079
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সরলরেখা দুইটি সমান্তরাল না হলে তাদের একটি ছেদবিন্দু থাকবে।",
+            "pdf_page": 102,
+            "bbox_normalized": [
+              0.11765,
+              0.16756,
+              0.8881,
+              0.3079
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কোণের সূত্রে কোন কোণ চাই তা নির্ধারণ করো।"
+      ],
+      "memory_cue": "কোণের সূত্রে কোন কোণ চাই তা নির্ধারণ করো।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Intersection of two straight lines and included angle",
+      "overview_en": "দুই রেখার ছেদবিন্দু তাদের সমীকরণের যৌথ সমাধান।",
+      "memory_cue_en": "Determine which angle is desired using the angle formula.",
+      "description_blocks_en": [
+        {
+          "text": "অন্তর্ভুক্ত কোণ ঢালের পার্থক্যের সম্পর্ক থেকে পাওয়া যায়। ১+m₁m₂=০ হলে লম্বতার বিশেষ ক্ষেত্র আলাদা ধরো।",
+          "pdf_page": 101,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_8_recall01",
+          "question": "y=x ও y=−x রেখাদ্বয় কেমন?",
+          "answer": "পরস্পর লম্ব।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Area of Triangle",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+          "breakdown": [
+            {
+              "symbol": "(x_i, y_i)",
+              "meaning": {
+                "en": "Three vertices",
+                "bn": "ত্রিভুজের তিন শীর্ষবিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Forms of Straight Line",
+            "bn": "সরলরেখার বিভিন্ন সমীকরণ"
+          },
+          "expression": "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+          "breakdown": [
+            {
+              "symbol": "m, a, b, p",
+              "meaning": {
+                "en": "Slope, intercepts, normal length",
+                "bn": "ঢাল, ছেদক, লম্ব দূরত্ব"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Angle Between Two Lines",
+            "bn": "দুই রেখার মধ্যবর্তী কোণ"
+          },
+          "expression": "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "m_1, m_2",
+              "meaning": {
+                "en": "Slopes of two lines",
+                "bn": "রেখাদ্বয়ের ঢাল"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Perpendicular Distance",
+            "bn": "বিন্দু থেকে রেখার লম্ব দূরত্ব"
+          },
+          "expression": "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "breakdown": [
+            {
+              "symbol": "Ax+By+C=0",
+              "meaning": {
+                "en": "General line equation",
+                "bn": "সাধারণ সরলরেখা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Distance & Midpoint",
+            "bn": "দূরত্ব ও মধ্যবিন্দু"
+          },
+          "expression": "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Two points in plane",
+                "bn": "সমতলের দুই বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Section Formula",
+            "bn": "বিভক্তিকরণ সূত্র"
+          },
+          "expression": "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "m_1 : m_2",
+              "meaning": {
+                "en": "Internal (+) or External (-) ratio",
+                "bn": "অন্তঃ বা বহির্বিভক্তি অনুপাত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_8_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-4.1",
+          "statement": {
+            "bn": "A(2, -3) এবং B(5, 3) বিন্দুদ্বয়ের সংযোগ রেখার ঢাল ও সমীকরণ নির্ণয় করো।",
+            "en": "Find the slope and equation of the line joining A(2, -3) and B(5, 3)."
+          },
+          "hint": {
+            "bn": "m = (y₂ - y₁)/(x₂ - x₁) ব্যবহার করো।",
+            "en": "Use m = (y₂ - y₁)/(x₂ - x₁)."
+          },
+          "solution_steps": {
+            "bn": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ],
+            "en": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "m = 2, সমীকরণ: 2x - y - 7 = 0",
+            "en": "m = 2, Equation: 2x - y - 7 = 0"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_8_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-4(c)",
+          "statement": {
+            "bn": "(1, -2) বিন্দু থেকে 3x - 4y + 9 = 0 রেখার লম্ব দূরত্ব নির্ণয় করো।",
+            "en": "Find the perpendicular distance from (1, -2) to the line 3x - 4y + 9 = 0."
+          },
+          "hint": {
+            "bn": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+            "en": "Apply d = |Ax₁ + By₁ + C| / √(A² + B²)"
+          },
+          "solution_steps": {
+            "bn": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 একক"
+            ],
+            "en": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 units"
+            ]
+          },
+          "answer": {
+            "bn": "4 একক",
+            "en": "4 units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "4.9",
+      "title": "দুইটি সরলরেখার পরস্পর সমান্তরাল বা লম্ব হওয়ার শর্ত",
+      "printed_page": 94,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 104,
+      "heading_line": 315,
+      "heading_bbox": [
+        0.12824,
+        0.73756,
+        0.22839,
+        0.76235
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_9",
+      "pdf_page_end": 107,
+      "overview": "সমান্তরাল রেখার দিক একই এবং লম্ব রেখার দিকের কোণ ৯০°।",
+      "description_blocks": [
+        {
+          "text": "সংজ্ঞায়িত ঢালে সমান্তরালে m₁=m₂, লম্বে m₁m₂=−১। উল্লম্ব-অনুভূমিক জোড়া আলাদা করে পরীক্ষা করো।",
+          "pdf_page": 104,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "উল্লম্ব রেখাকে ঢালের ভগ্নাংশে জোর করে ফেলো না।",
+          "pdf_page": 104,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• দুইটি সরলরেখার পরস্পর সমান্তরাল বা লম্ব হওয়ার শর্ত নির্ণয় করতে পারবেন।",
+          "pdf_page": 104
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_9_recall01",
+          "question": "ঢাল ২-এর লম্ব রেখার ঢাল কত?",
+          "answer": "−১/২।",
+          "source_pdf_page": 104,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0104.webp",
+      "source_pdf_pages": [
+        104,
+        105
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0104_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0105_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0106_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0107_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0107_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এর সহগ একই এবং ধ্রুবক পদদ্বয় ভিন্ন হলে তারা পরস্পর সমান্তরাল হবে।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.11765,
+              0.35858,
+              0.88807,
+              0.39419
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এর সহগ একই এবং ধ্রুবক পদদ্বয় ভিন্ন হলে তারা পরস্পর সমান্তরাল হবে।",
+            "pdf_page": 105,
+            "bbox_normalized": [
+              0.11765,
+              0.35858,
+              0.88807,
+              0.39419
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "উল্লম্ব রেখাকে ঢালের ভগ্নাংশে জোর করে ফেলো না।"
+      ],
+      "memory_cue": "উল্লম্ব রেখাকে ঢালের ভগ্নাংশে জোর করে ফেলো না।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "The condition of two straight lines being parallel or perpendicular to each other",
+      "overview_en": "Parallel lines have the same direction and perpendicular lines have an angle of 90°.",
+      "memory_cue_en": "উল্লম্ব রেখাকে ঢালের ভগ্নাংশে জোর করে ফেলো না।",
+      "description_blocks_en": [
+        {
+          "text": "Parallel to defined slope m₁=m₂, perpendicular m₁m₂=−1. Examine vertical-horizontal pairs separately.",
+          "pdf_page": 104,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_9_recall01",
+          "question": "ঢাল ২-এর লম্ব রেখার ঢাল কত?",
+          "answer": "−১/২।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Forms of Straight Line",
+            "bn": "সরলরেখার বিভিন্ন সমীকরণ"
+          },
+          "expression": "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+          "breakdown": [
+            {
+              "symbol": "m, a, b, p",
+              "meaning": {
+                "en": "Slope, intercepts, normal length",
+                "bn": "ঢাল, ছেদক, লম্ব দূরত্ব"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Angle Between Two Lines",
+            "bn": "দুই রেখার মধ্যবর্তী কোণ"
+          },
+          "expression": "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "m_1, m_2",
+              "meaning": {
+                "en": "Slopes of two lines",
+                "bn": "রেখাদ্বয়ের ঢাল"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Perpendicular Distance",
+            "bn": "বিন্দু থেকে রেখার লম্ব দূরত্ব"
+          },
+          "expression": "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "breakdown": [
+            {
+              "symbol": "Ax+By+C=0",
+              "meaning": {
+                "en": "General line equation",
+                "bn": "সাধারণ সরলরেখা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Distance & Midpoint",
+            "bn": "দূরত্ব ও মধ্যবিন্দু"
+          },
+          "expression": "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Two points in plane",
+                "bn": "সমতলের দুই বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Section Formula",
+            "bn": "বিভক্তিকরণ সূত্র"
+          },
+          "expression": "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "m_1 : m_2",
+              "meaning": {
+                "en": "Internal (+) or External (-) ratio",
+                "bn": "অন্তঃ বা বহির্বিভক্তি অনুপাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Area of Triangle",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+          "breakdown": [
+            {
+              "symbol": "(x_i, y_i)",
+              "meaning": {
+                "en": "Three vertices",
+                "bn": "ত্রিভুজের তিন শীর্ষবিন্দু"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_9_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-4.1",
+          "statement": {
+            "bn": "A(2, -3) এবং B(5, 3) বিন্দুদ্বয়ের সংযোগ রেখার ঢাল ও সমীকরণ নির্ণয় করো।",
+            "en": "Find the slope and equation of the line joining A(2, -3) and B(5, 3)."
+          },
+          "hint": {
+            "bn": "m = (y₂ - y₁)/(x₂ - x₁) ব্যবহার করো।",
+            "en": "Use m = (y₂ - y₁)/(x₂ - x₁)."
+          },
+          "solution_steps": {
+            "bn": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ],
+            "en": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "m = 2, সমীকরণ: 2x - y - 7 = 0",
+            "en": "m = 2, Equation: 2x - y - 7 = 0"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_9_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-4(c)",
+          "statement": {
+            "bn": "(1, -2) বিন্দু থেকে 3x - 4y + 9 = 0 রেখার লম্ব দূরত্ব নির্ণয় করো।",
+            "en": "Find the perpendicular distance from (1, -2) to the line 3x - 4y + 9 = 0."
+          },
+          "hint": {
+            "bn": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+            "en": "Apply d = |Ax₁ + By₁ + C| / √(A² + B²)"
+          },
+          "solution_steps": {
+            "bn": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 একক"
+            ],
+            "en": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 units"
+            ]
+          },
+          "answer": {
+            "bn": "4 একক",
+            "en": "4 units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "4.10",
+      "title": "বিভিন্ন শর্তাধীনে সরলরেখার সমীকরণ",
+      "printed_page": 97,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 107,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12716,
+        0.11809,
+        0.24134,
+        0.14288
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_10",
+      "pdf_page_end": 110,
+      "overview": "বিভিন্ন শর্তে রেখার অজানা সহগ নির্ণয় করা যায়।",
+      "description_blocks": [
+        {
+          "text": "বিন্দু দিয়ে যাওয়া, নির্দিষ্ট রেখার সমান্তরাল বা লম্ব হওয়া ও ছেদবিন্দু দিয়ে যাওয়ার শর্ত সমীকরণে বসাও। অপর্যাপ্ত শর্তে একাধিক রেখা থাকতে পারে।",
+          "pdf_page": 107,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শর্তের সংখ্যা ও স্বাধীনতা দেখো।",
+          "pdf_page": 107,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বিভিন্ন শর্তাধীনে সরলরেখার সমীকরণ নির্ণয় করতে পারবেন,",
+          "pdf_page": 107
+        },
+        {
+          "text": "• তিনটি সরলরেখা সমবিন্দু কিনা তা নির্ণয়ে দক্ষতা অর্জন করতে পারবেন।",
+          "pdf_page": 107
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_10_recall01",
+          "question": "একটি বিন্দু দিয়ে কয়টি রেখা যায়?",
+          "answer": "অসংখ্য।",
+          "source_pdf_page": 107,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0107.webp",
+      "source_pdf_pages": [
+        107
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0107_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0107_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0108_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0109_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0110_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সুতরাং (iv) নং সমীকরণটি (i) ও (ii) এর ছেদবিন্দুগামী যে কোনো সরলরেখার সাধারণ সমীকরণ নির্দেশ করে।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.11765,
+              0.55232,
+              0.88818,
+              0.66858
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং (iv) নং সমীকরণটি (i) ও (ii) এর ছেদবিন্দুগামী একটি সরলরেখা নির্দেশ করে।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.11765,
+              0.55232,
+              0.88818,
+              0.66858
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সুতরাং (iv) নং সমীকরণটি (i) ও (ii) এর ছেদবিন্দুগামী যে কোনো সরলরেখার সাধারণ সমীকরণ নির্দেশ করে।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.11765,
+              0.55232,
+              0.88818,
+              0.66858
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং (iv) নং সমীকরণটি (i) ও (ii) এর ছেদবিন্দুগামী একটি সরলরেখা নির্দেশ করে।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.11765,
+              0.55232,
+              0.88818,
+              0.66858
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শর্তের সংখ্যা ও স্বাধীনতা দেখো।"
+      ],
+      "memory_cue": "শর্তের সংখ্যা ও স্বাধীনতা দেখো।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "বিভিন্ন শর্তাধীনে সরলরেখার সমীকরণ",
+      "overview_en": "বিভিন্ন শর্তে রেখার অজানা সহগ নির্ণয় করা যায়।",
+      "memory_cue_en": "শর্তের সংখ্যা ও স্বাধীনতা দেখো।",
+      "description_blocks_en": [
+        {
+          "text": "বিন্দু দিয়ে যাওয়া, নির্দিষ্ট রেখার সমান্তরাল বা লম্ব হওয়া ও ছেদবিন্দু দিয়ে যাওয়ার শর্ত সমীকরণে বসাও। অপর্যাপ্ত শর্তে একাধিক রেখা থাকতে পারে।",
+          "pdf_page": 107,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_10_recall01",
+          "question": "একটি বিন্দু দিয়ে কয়টি রেখা যায়?",
+          "answer": "অসংখ্য।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_10_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "number": "4.11",
+      "title": "সরলরেখার লম্ব দূরত্ব নির্ণয়",
+      "printed_page": 100,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 110,
+      "heading_line": 220,
+      "heading_bbox": [
+        0.12765,
+        0.69793,
+        0.23818,
+        0.72273
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_11",
+      "pdf_page_end": 115,
+      "overview": "বিন্দু থেকে রেখার দূরত্ব হলো রেখায় নামানো লম্বের দৈর্ঘ্য।",
+      "description_blocks": [
+        {
+          "text": "Ax+By+C=০-এ প্রদত্ত বিন্দু বসিয়ে পরমমানকে √(A²+B²) দিয়ে ভাগ করো। A,B একসঙ্গে শূন্য হতে পারে না।",
+          "pdf_page": 110,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দূরত্ব অঋণাত্মক।",
+          "pdf_page": 110,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• কোনো বিন্দু থেকে একটি সরলরেখার লম্ব দূরত্ব নির্ণয় করতে পারবেন।",
+          "pdf_page": 110
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_11_recall01",
+          "question": "(০,০) থেকে ৩x+৪y−১০=০-এর দূরত্ব কত?",
+          "answer": "২।",
+          "source_pdf_page": 110,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0110.webp",
+      "source_pdf_pages": [
+        110,
+        113,
+        115
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0110_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0111_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0112_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0112_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0113_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0114_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0115_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ঋণাত্বক হয় তবে মূল বিন্দু সরলরেখাটির ঋণাত্বক পার্শ্বে অবস্থিত।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.23502,
+              0.53168,
+              0.25146
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মূলবিন্দু যে পার্শ্বে অবস্থিত সেই পার্শ্বের বিন্দু কোনটি?",
+            "pdf_page": 115,
+            "bbox_normalized": [
+              0.11764,
+              0.15293,
+              0.88817,
+              0.49396
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ঋণাত্বক হয় তবে মূল বিন্দু সরলরেখাটির ঋণাত্বক পার্শ্বে অবস্থিত।",
+            "pdf_page": 113,
+            "bbox_normalized": [
+              0.11765,
+              0.23502,
+              0.53168,
+              0.25146
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মূলবিন্দু যে পার্শ্বে অবস্থিত সেই পার্শ্বের বিন্দু কোনটি?",
+            "pdf_page": 115,
+            "bbox_normalized": [
+              0.11764,
+              0.15293,
+              0.88817,
+              0.49396
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "দূরত্ব অঋণাত্মক।"
+      ],
+      "memory_cue": "দূরত্ব অঋণাত্মক।",
+      "formula_ids": [
+        "point_line"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Find the perpendicular distance of a straight line",
+      "overview_en": "বিন্দু থেকে রেখার দূরত্ব হলো রেখায় নামানো লম্বের দৈর্ঘ্য।",
+      "memory_cue_en": "দূরত্ব অঋণাত্মক।",
+      "description_blocks_en": [
+        {
+          "text": "Place the given point at Ax+By+C=0 and divide the absolute value by √(A²+B²). A,B cannot be zero together.",
+          "pdf_page": 110,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_11_recall01",
+          "question": "What is the distance from (0,0) to 3x+4y−10=0?",
+          "answer": "২।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Perpendicular Distance",
+            "bn": "বিন্দু থেকে রেখার লম্ব দূরত্ব"
+          },
+          "expression": "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "breakdown": [
+            {
+              "symbol": "Ax+By+C=0",
+              "meaning": {
+                "en": "General line equation",
+                "bn": "সাধারণ সরলরেখা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Distance & Midpoint",
+            "bn": "দূরত্ব ও মধ্যবিন্দু"
+          },
+          "expression": "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Two points in plane",
+                "bn": "সমতলের দুই বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Section Formula",
+            "bn": "বিভক্তিকরণ সূত্র"
+          },
+          "expression": "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "m_1 : m_2",
+              "meaning": {
+                "en": "Internal (+) or External (-) ratio",
+                "bn": "অন্তঃ বা বহির্বিভক্তি অনুপাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Area of Triangle",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+          "breakdown": [
+            {
+              "symbol": "(x_i, y_i)",
+              "meaning": {
+                "en": "Three vertices",
+                "bn": "ত্রিভুজের তিন শীর্ষবিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Forms of Straight Line",
+            "bn": "সরলরেখার বিভিন্ন সমীকরণ"
+          },
+          "expression": "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+          "breakdown": [
+            {
+              "symbol": "m, a, b, p",
+              "meaning": {
+                "en": "Slope, intercepts, normal length",
+                "bn": "ঢাল, ছেদক, লম্ব দূরত্ব"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Angle Between Two Lines",
+            "bn": "দুই রেখার মধ্যবর্তী কোণ"
+          },
+          "expression": "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "m_1, m_2",
+              "meaning": {
+                "en": "Slopes of two lines",
+                "bn": "রেখাদ্বয়ের ঢাল"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_11_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-4.1",
+          "statement": {
+            "bn": "A(2, -3) এবং B(5, 3) বিন্দুদ্বয়ের সংযোগ রেখার ঢাল ও সমীকরণ নির্ণয় করো।",
+            "en": "Find the slope and equation of the line joining A(2, -3) and B(5, 3)."
+          },
+          "hint": {
+            "bn": "m = (y₂ - y₁)/(x₂ - x₁) ব্যবহার করো।",
+            "en": "Use m = (y₂ - y₁)/(x₂ - x₁)."
+          },
+          "solution_steps": {
+            "bn": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ],
+            "en": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "m = 2, সমীকরণ: 2x - y - 7 = 0",
+            "en": "m = 2, Equation: 2x - y - 7 = 0"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_11_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-4(c)",
+          "statement": {
+            "bn": "(1, -2) বিন্দু থেকে 3x - 4y + 9 = 0 রেখার লম্ব দূরত্ব নির্ণয় করো।",
+            "en": "Find the perpendicular distance from (1, -2) to the line 3x - 4y + 9 = 0."
+          },
+          "hint": {
+            "bn": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+            "en": "Apply d = |Ax₁ + By₁ + C| / √(A² + B²)"
+          },
+          "solution_steps": {
+            "bn": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 একক"
+            ],
+            "en": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 units"
+            ]
+          },
+          "answer": {
+            "bn": "4 একক",
+            "en": "4 units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "4.12",
+      "title": "ব্যবহারিক",
+      "printed_page": 105,
+      "toc_pdf_page": 5,
+      "pdf_page_start": 115,
+      "heading_line": 183,
+      "heading_bbox": [
+        0.13225,
+        0.56243,
+        0.20863,
+        0.58266
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_12",
+      "pdf_page_end": 126,
+      "overview": "ব্যবহারিকে সমীকরণ ও রেখার লেখচিত্র পরস্পর মিলিয়ে দেখা হয়।",
+      "description_blocks": [
+        {
+          "text": "ছক বানিয়ে অন্তত দুই বিন্দু বসাও এবং অক্ষ, স্কেল ও সমীকরণ লিখো। ছেদ বা ঢাল পাঠের সঙ্গে গণনার ফল মেলাও।",
+          "pdf_page": 115,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অক্ষ ও স্কেল ছাড়া গ্রাফ অসম্পূর্ণ।",
+          "pdf_page": 115,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• রেখা বিভক্তকারী বিন্দুর স্থানাঙ্ক নির্ণয় করতে পারবেন,",
+          "pdf_page": 115
+        },
+        {
+          "text": "• শীর্ষ বিন্দুর স্থানাঙ্কের মাধ্যমে ত্রিভুজের ক্ষেত্রফল নির্ণয় করতে পারবেন,",
+          "pdf_page": 115
+        },
+        {
+          "text": "• সরলরেখার সমীকরণের লেখচিত্র অঙ্কন করতে পারবেন,",
+          "pdf_page": 115
+        },
+        {
+          "text": "• লেখচিত্র হতে সরলরেখার সমীকরণ নির্ণয় করতে পারবেন,",
+          "pdf_page": 115
+        },
+        {
+          "text": "• অক্ষরেখার সাপেক্ষে বিন্দু ও রেখাংশের প্রতিচ্ছবি নির্ণয় করতে পারবেন,",
+          "pdf_page": 115
+        },
+        {
+          "text": "• নির্দিষ্ট রেখার সাপেক্ষে বিন্দু ও রেখাংশের প্রতিচ্ছবি নির্ণয় করতে পারবেন।",
+          "pdf_page": 115
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_12_recall01",
+          "question": "রেখার তৃতীয় বিন্দু নেওয়ার সুবিধা কী?",
+          "answer": "অঙ্কনের ভুল ধরতে সাহায্য করে।",
+          "source_pdf_page": 115,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0115.webp",
+      "source_pdf_pages": [
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0115_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0116_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0116_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0117_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0117_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0117_03",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0118_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0118_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0119_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0119_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0120_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0120_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0121_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0122_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0122_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0123_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0124_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0124_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0125_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0125_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উপকরণ: কাগজ, ছক কাগজ, কলম, পেন্সিল, রাবার, স্কেল, ক্যালকুলেটর ইত্যাদি।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.11765,
+              0.21457,
+              0.60136,
+              0.32639
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমস্যা নং 3 প্রদত্ত সরলরেখার সমীকরণের লেখচিত্র অঙ্কন করতে হবে।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.12647,
+              0.23855,
+              0.80247,
+              0.25692
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সতর্কতা: সতর্কতার সাথে বিন্দুগুলো স্থাপন করে সরলরেখা টানতে হবে।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.11765,
+              0.64374,
+              0.56943,
+              0.69167
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তত্ত্ব: কোনো বিন্দু ও এর প্রতিচ্ছবি বিন্দুগামী সংযাজক রেখা প্রতিফলন রেখার উপর লম্ব এবং প্রতিফলন রেখা হতে সমদূরবর্তী।",
+            "pdf_page": 118,
+            "bbox_normalized": [
+              0.11764,
+              0.36772,
+              0.60142,
+              0.49267
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্দিষ্ট রেখার সাপেক্ষে বিন্দু এবং রেখাংশের প্রতিচ্ছবি: একটি নির্দিষ্ট রেখার সাপেক্ষে কোনো বিন্দুর প্রতিচ্ছবি বলতে ঐ রেখা বরাবর একটি কাগজ ভাঁজ করলে বিন্দুটি কাগজের অপর পার্শ্বে যে বিন্দুতে স্পর্শ করে তাকে বুঝায়।",
+            "pdf_page": 119,
+            "bbox_normalized": [
+              0.11764,
+              0.5597,
+              0.89389,
+              0.65555
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বের করা যায় যেখানে 1 m ও 2 m হচ্ছে যথাক্রমে 1L ও 2 L এর ঢাল।",
+            "pdf_page": 120,
+            "bbox_normalized": [
+              0.11765,
+              0.67842,
+              0.56843,
+              0.69759
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উপকরণ: কাগজ, ছক কাগজ, কলম, পেন্সিল, রাবার, স্কেল, ক্যালকুলেটর ইত্যাদি।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.11765,
+              0.21457,
+              0.60136,
+              0.32639
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমস্যা নং 3 প্রদত্ত সরলরেখার সমীকরণের লেখচিত্র অঙ্কন করতে হবে।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.12647,
+              0.23855,
+              0.80247,
+              0.25692
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সতর্কতা: সতর্কতার সাথে বিন্দুগুলো স্থাপন করে সরলরেখা টানতে হবে।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.11765,
+              0.64374,
+              0.56943,
+              0.69167
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তত্ত্ব: কোনো বিন্দু ও এর প্রতিচ্ছবি বিন্দুগামী সংযাজক রেখা প্রতিফলন রেখার উপর লম্ব এবং প্রতিফলন রেখা হতে সমদূরবর্তী।",
+            "pdf_page": 118,
+            "bbox_normalized": [
+              0.11764,
+              0.36772,
+              0.60142,
+              0.49267
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "নির্দিষ্ট রেখার সাপেক্ষে বিন্দু এবং রেখাংশের প্রতিচ্ছবি: একটি নির্দিষ্ট রেখার সাপেক্ষে কোনো বিন্দুর প্রতিচ্ছবি বলতে ঐ রেখা বরাবর একটি কাগজ ভাঁজ করলে বিন্দুটি কাগজের অপর পার্শ্বে যে বিন্দুতে স্পর্শ করে তাকে বুঝায়।",
+            "pdf_page": 119,
+            "bbox_normalized": [
+              0.11764,
+              0.5597,
+              0.89389,
+              0.65555
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বের করা যায় যেখানে 1 m ও 2 m হচ্ছে যথাক্রমে 1L ও 2 L এর ঢাল।",
+            "pdf_page": 120,
+            "bbox_normalized": [
+              0.11765,
+              0.67842,
+              0.56843,
+              0.69759
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অক্ষ ও স্কেল ছাড়া গ্রাফ অসম্পূর্ণ।"
+      ],
+      "memory_cue": "অক্ষ ও স্কেল ছাড়া গ্রাফ অসম্পূর্ণ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "practical",
+      "overview_en": "ব্যবহারিকে সমীকরণ ও রেখার লেখচিত্র পরস্পর মিলিয়ে দেখা হয়।",
+      "memory_cue_en": "অক্ষ ও স্কেল ছাড়া গ্রাফ অসম্পূর্ণ।",
+      "description_blocks_en": [
+        {
+          "text": "Plot at least two points and write axes, scales and equations. Match the calculation result with the intercept or slope reading.",
+          "pdf_page": 115,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_12_recall01",
+          "question": "What is the advantage of taking the third point of the line?",
+          "answer": "অঙ্কনের ভুল ধরতে সাহায্য করে।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Distance & Midpoint",
+            "bn": "দূরত্ব ও মধ্যবিন্দু"
+          },
+          "expression": "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Two points in plane",
+                "bn": "সমতলের দুই বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Section Formula",
+            "bn": "বিভক্তিকরণ সূত্র"
+          },
+          "expression": "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "m_1 : m_2",
+              "meaning": {
+                "en": "Internal (+) or External (-) ratio",
+                "bn": "অন্তঃ বা বহির্বিভক্তি অনুপাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Area of Triangle",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+          "breakdown": [
+            {
+              "symbol": "(x_i, y_i)",
+              "meaning": {
+                "en": "Three vertices",
+                "bn": "ত্রিভুজের তিন শীর্ষবিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Forms of Straight Line",
+            "bn": "সরলরেখার বিভিন্ন সমীকরণ"
+          },
+          "expression": "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+          "breakdown": [
+            {
+              "symbol": "m, a, b, p",
+              "meaning": {
+                "en": "Slope, intercepts, normal length",
+                "bn": "ঢাল, ছেদক, লম্ব দূরত্ব"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Angle Between Two Lines",
+            "bn": "দুই রেখার মধ্যবর্তী কোণ"
+          },
+          "expression": "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "m_1, m_2",
+              "meaning": {
+                "en": "Slopes of two lines",
+                "bn": "রেখাদ্বয়ের ঢাল"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Perpendicular Distance",
+            "bn": "বিন্দু থেকে রেখার লম্ব দূরত্ব"
+          },
+          "expression": "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "breakdown": [
+            {
+              "symbol": "Ax+By+C=0",
+              "meaning": {
+                "en": "General line equation",
+                "bn": "সাধারণ সরলরেখা"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_12_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-4.1",
+          "statement": {
+            "bn": "A(2, -3) এবং B(5, 3) বিন্দুদ্বয়ের সংযোগ রেখার ঢাল ও সমীকরণ নির্ণয় করো।",
+            "en": "Find the slope and equation of the line joining A(2, -3) and B(5, 3)."
+          },
+          "hint": {
+            "bn": "m = (y₂ - y₁)/(x₂ - x₁) ব্যবহার করো।",
+            "en": "Use m = (y₂ - y₁)/(x₂ - x₁)."
+          },
+          "solution_steps": {
+            "bn": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ],
+            "en": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "m = 2, সমীকরণ: 2x - y - 7 = 0",
+            "en": "m = 2, Equation: 2x - y - 7 = 0"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_4_12_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-4(c)",
+          "statement": {
+            "bn": "(1, -2) বিন্দু থেকে 3x - 4y + 9 = 0 রেখার লম্ব দূরত্ব নির্ণয় করো।",
+            "en": "Find the perpendicular distance from (1, -2) to the line 3x - 4y + 9 = 0."
+          },
+          "hint": {
+            "bn": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+            "en": "Apply d = |Ax₁ + By₁ + C| / √(A² + B²)"
+          },
+          "solution_steps": {
+            "bn": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 একক"
+            ],
+            "en": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 units"
+            ]
+          },
+          "answer": {
+            "bn": "4 একক",
+            "en": "4 units"
+          }
+        }
+      ]
+    }
+  ]
+}

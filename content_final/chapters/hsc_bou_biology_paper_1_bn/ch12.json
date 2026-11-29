@@ -6,6 +6,7 @@
   "pdf_page_end": 263,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "উদ্ভিদ প্রজনন",
   "book_id": "hsc_bou_biology_paper_1_bn",
   "lessons": [
     {
@@ -245,7 +246,25 @@
       ],
       "memory_cue": "নতুন জীবের উৎপত্তির পথ নির্দিষ্ট করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বিভিন্ন প্রকার প্রজনন প্রক্রিয়া",
+      "overview_en": "Reproduction can be asexual, sexual and in various vegetative ways.",
+      "memory_cue_en": "Specify the origin of new organisms.",
+      "description_blocks_en": [
+        {
+          "text": "Differentiate on the basis of gamete fusion or not. Seed, spore and vegetative propagule are not the same thing.",
+          "pdf_page": 246,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_12_1_recall01",
+          "question": "কন্দ দিয়ে বংশবিস্তার কোন ধরন?",
+          "answer": "Vegetative অযৌন প্রজনন।"
+        }
+      ]
     },
     {
       "number": "12.2",
@@ -471,7 +490,25 @@
       ],
       "memory_cue": "অযৌনে একেবারেই variation নেই বলা ঠিক নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Comparison between different types of reproductive systems",
+      "overview_en": "যৌন ও অযৌন প্রজননে সময়,জনকের প্রয়োজন ও বৈচিত্র্য আলাদা হতে পারে।",
+      "memory_cue_en": "It is not correct to say that there is absolutely no variation in asexuality.",
+      "description_blocks_en": [
+        {
+          "text": "Asexually similar groups can grow rapidly. Genetic recombination occurs in sex; Mutation can introduce new changes in both methods.",
+          "pdf_page": 253,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_12_2_recall01",
+          "question": "যৌন প্রজননে বৈচিত্র্যের একটি উৎস কী?",
+          "answer": "Recombination in Meiosis."
+        }
+      ]
     },
     {
       "number": "12.3",
@@ -670,7 +707,25 @@
       ],
       "memory_cue": "প্রযুক্তি অনুযায়ী offspring-এর পরিচয় বিচার।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Concept of artificial insemination",
+      "overview_en": "In artificial reproduction, humans reproduce in a controlled manner.",
+      "memory_cue_en": "Judging the identity of the offspring according to technology.",
+      "description_blocks_en": [
+        {
+          "text": "There are vegetative techniques like cutting, grafting or tissue culture. Not all methods give the same genetic results even with the same goal.",
+          "pdf_page": 254,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_12_3_recall01",
+          "question": "In grafting, the genome of stock and scion are completely mixed?",
+          "answer": "Not in general."
+        }
+      ]
     },
     {
       "number": "12.4",
@@ -883,7 +938,25 @@
       ],
       "memory_cue": "cross করার পর selection লাগে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Hybridization of plants",
+      "overview_en": "In hybridization, the gametes of the selected parents are combined to bring about the desired combination.",
+      "memory_cue_en": "Selection takes place after crossing.",
+      "description_blocks_en": [
+        {
+          "text": "পরাগ নিয়ন্ত্রণ,অনাকাঙ্ক্ষিত pollination রোধ ও offspring মূল্যায়ন জরুরি। প্রতিটি hybrid-এ কাঙ্ক্ষিত সব ধর্ম নিশ্চিত নয়।",
+          "pdf_page": 255,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_12_4_recall01",
+          "question": "emasculation-এর উদ্দেশ্য কী?",
+          "answer": "Prevent unwanted self-pollination in selected flowers."
+        }
+      ]
     },
     {
       "number": "12.5",
@@ -1160,7 +1233,25 @@
       ],
       "memory_cue": "দ্রুত বিস্তার ও স্বাস্থ্যমান একসঙ্গে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Importance of artificial insemination",
+      "overview_en": "Artificial propagation helps to grow plants with specific qualities faster in agriculture.",
+      "memory_cue_en": "দ্রুত বিস্তার ও স্বাস্থ্যমান একসঙ্গে।",
+      "description_blocks_en": [
+        {
+          "text": "Vegetative methods can maintain quality, but can also spread disease. Utility depends on species and management.",
+          "pdf_page": 257,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_12_5_recall01",
+          "question": "একই ভালো জাত cloning-এর সুবিধা কী?",
+          "answer": "নির্বাচিত genotype দ্রুত বাড়ানো।"
+        }
+      ]
     }
   ]
 }

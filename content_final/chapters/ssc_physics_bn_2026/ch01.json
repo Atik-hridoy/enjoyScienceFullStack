@@ -6,6 +6,7 @@
   "pdf_page_end": 36,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "ভৌত রাশি এবং তাদের পরিমাপ",
   "book_id": "ssc_physics_bn_2026",
   "lessons": [
     {
@@ -214,7 +215,25 @@
       ],
       "memory_cue": "প্রমাণের সঙ্গে নিয়মের মিলই মুখ্য।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "physics",
+      "overview_en": "পদার্থবিজ্ঞান পদার্থ, শক্তি, গতি ও তাদের পারস্পরিক ক্রিয়ার নিয়ম অনুসন্ধান করে।",
+      "memory_cue_en": "Matching the rules with the evidence is key.",
+      "description_blocks_en": [
+        {
+          "text": "পর্যবেক্ষণ ও পরীক্ষার ফল থেকে গাণিতিক মডেল তৈরি হয়। নতুন প্রমাণে মডেলের প্রয়োগসীমা যাচাই বা সংশোধন করা যায়।",
+          "pdf_page": 8,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_1_recall01",
+          "question": "What is the role of experiment in physics?",
+          "answer": "ধারণার পূর্বানুমান বাস্তব ফলের সঙ্গে মেলানো।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_1_2",
@@ -440,7 +459,25 @@
       ],
       "memory_cue": "বস্তুর মাপ বদলালে প্রয়োজনীয় মডেলও বদলাতে পারে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পদার্থবিজ্ঞানের পরিসর",
+      "overview_en": "The scope of physics extends from tiny particles to the universe.",
+      "memory_cue_en": "Changing the size of the object can also change the required model.",
+      "description_blocks_en": [
+        {
+          "text": "বলবিদ্যা গতি, তাপবিদ্যা তাপ-শক্তি, তড়িৎচুম্বকত্ব আধান-ক্ষেত্র এবং আলোকবিদ্যা আলোর আচরণ নিয়ে কাজ করে। প্রযুক্তিতে এই শাখাগুলো যুক্ত হয়।",
+          "pdf_page": 8,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_2_recall01",
+          "question": "পরমাণুর আচরণ বুঝতে কোন ক্ষেত্র গুরুত্বপূর্ণ?",
+          "answer": "কোয়ান্টাম ও আধুনিক পদার্থবিজ্ঞান।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_1_3",
@@ -707,7 +744,25 @@
       ],
       "memory_cue": "নতুন তত্ত্ব পুরোনো মডেলের সীমা পরিষ্কার করে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পদার্থবিজ্ঞানের ক্রমবিকাশ",
+      "overview_en": "The development of physics is a history of continuous changes in observations, experiments and ideas.",
+      "memory_cue_en": "নতুন তত্ত্ব পুরোনো মডেলের সীমা পরিষ্কার করে।",
+      "description_blocks_en": [
+        {
+          "text": "ক্লাসিক্যাল বলবিদ্যা বহু দৈনন্দিন ঘটনা ব্যাখ্যা করে। উচ্চ বেগ ও অতিক্ষুদ্র জগতের ঘটনায় আপেক্ষিকতা ও কোয়ান্টাম তত্ত্ব প্রয়োজন হয়।",
+          "pdf_page": 10,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_3_recall01",
+          "question": "Is Newtonian mechanics ineffective in everyday work?",
+          "answer": "No; Very effective in its permissible limits."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_1_4",
@@ -988,7 +1043,25 @@
       ],
       "memory_cue": "কেন ঘটে + কী ঘটবে—দুই প্রশ্ন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Objectives of Physics",
+      "overview_en": "পদার্থবিজ্ঞানের লক্ষ্য প্রকৃতির ঘটনা ব্যাখ্যা ও পরীক্ষাযোগ্য পূর্বানুমান তৈরি করা।",
+      "memory_cue_en": "কেন ঘটে + কী ঘটবে—দুই প্রশ্ন।",
+      "description_blocks_en": [
+        {
+          "text": "Knowledge is concise and effective when many phenomena are understood with the same rules. Interpretation and the technical application of that knowledge are separate but related.",
+          "pdf_page": 16,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_4_recall01",
+          "question": "একটি মডেলের গ্রহণযোগ্যতা কীভাবে পরীক্ষা হয়?",
+          "answer": "তার পূর্বানুমান পর্যবেক্ষণ বা পরীক্ষার সঙ্গে মেলানো হয়।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_1_5",
@@ -1226,7 +1299,25 @@
       ],
       "memory_cue": "সংখ্যা একা নয়—এককও লেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "overview_en": "Physical quantities are properties that can be expressed in terms of numbers and units.",
+      "memory_cue_en": "Don't just write numbers — write ones too.",
+      "description_blocks_en": [
+        {
+          "text": "Derivatives are formed from the original. A change of unit can mean the same amount even if the number changes; Dimension describes the basic structure of the equation.",
+          "pdf_page": 19,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_5_recall01",
+          "question": "Velocity is not fundamental?",
+          "answer": "লব্ধ; দৈর্ঘ্য ও সময়ের অনুপাত।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_1_6",
@@ -1455,7 +1546,25 @@
       ],
       "memory_cue": "যন্ত্রের পাঠ + শূন্য সংশোধন = সংশোধিত মাপ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পরিমাপের যন্ত্রপাতি",
+      "overview_en": "The precision of measurement is determined by the smallest reading and limit of the instrument.",
+      "memory_cue_en": "যন্ত্রের পাঠ + শূন্য সংশোধন = সংশোধিত মাপ।",
+      "description_blocks_en": [
+        {
+          "text": "Scales, vernier calipers and screw gauges are useful for different measurements. Consider zero correction and correct eye position with readings.",
+          "pdf_page": 25,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_6_recall01",
+          "question": "What to do if there are zero errors?",
+          "answer": "Appropriate zero correction is to be applied according to the sign."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_1_7",
@@ -1672,7 +1781,25 @@
         "mean_error",
         "relative_error"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Measurement error and accuracy",
+      "overview_en": "No measurement is infinitely accurate; Uncertainty implies its limits.",
+      "memory_cue_en": "Accuracy, precision and uncertainty are different concepts.",
+      "description_blocks_en": [
+        {
+          "text": "দৈব বিচ্যুতি বারবার মাপের ছড়ানোতে দেখা যায়; সুশৃঙ্খল ত্রুটি সব পাঠকে একই দিকে সরাতে পারে। শুধু গড় নিলে দ্বিতীয়টি দূর হয় না।",
+          "pdf_page": 31,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_7_recall01",
+          "question": "The problem is solved by measuring the same wrong zero point many times?",
+          "answer": "না; যন্ত্রের সুশৃঙ্খল ত্রুটি সংশোধন করতে হবে।"
+        }
+      ]
     }
   ]
 }

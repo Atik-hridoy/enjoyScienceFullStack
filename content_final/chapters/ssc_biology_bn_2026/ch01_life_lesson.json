@@ -1,0 +1,1249 @@
+{
+  "chapter_id": "ssc_biology_bn_2026_ch01",
+  "number": "1",
+  "title": "জীবনপাঠ",
+  "pdf_page_start": 6,
+  "pdf_page_end": 21,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "title_en": "life lesson",
+  "book_id": "ssc_biology_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_biology_bn_2026_lesson_1_1",
+      "chapter_id": "ssc_biology_bn_2026_ch01",
+      "number": "1.1",
+      "title": "জীববিজ্ঞানের ধারণা",
+      "pdf_page_start": 8,
+      "heading_line": 4,
+      "heading_bbox": [
+        0.10483,
+        0.13368,
+        0.36897,
+        0.15632
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 11,
+      "ocr_title": "জীববিজ্ঞানের ধারণা",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "জীববিজ্ঞান জীবের গঠন, কাজ, বংশগতি ও পরিবেশগত সম্পর্কের বিজ্ঞান।",
+      "description_blocks": [
+        {
+          "text": "কোষ থেকে সম্পূর্ণ জীব এবং জীবসমাজ—সব স্তরে জীবন কীভাবে চলে তা এতে অনুসন্ধান করা হয়। চিকিৎসা, কৃষি ও সংরক্ষণে এই জ্ঞান কাজে লাগে।",
+          "pdf_page": 8,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "জীবের পরিচয় + জীবনপ্রক্রিয়া + পারস্পরিক সম্পর্ক।",
+          "pdf_page": 8,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_1_1_recall01",
+          "question": "জীববিজ্ঞানের কৃষিতে একটি প্রয়োগ বলো।",
+          "answer": "রোগপ্রতিরোধী ফসল বা উন্নত চাষপদ্ধতি নির্ধারণ।",
+          "source_pdf_page": 8,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_biology_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0008.webp",
+      "source_pdf_pages": [
+        8
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_biology_bn_2026_lesson_1_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            11
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_biology_bn_2026_eq_p0011_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কিন্তু এটা ভাবলে ভুল হবে যে ভৌতবিজ্ঞান জানলে আলাদা করে জীববিজ্ঞান পাঠ নিষ্প্য়োজন।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09724,
+              0.19632,
+              0.89862,
+              0.48316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু চিকিৎসা ও কৃষিসংক্রান্ত ব্যাপারে জীববিজ্ঞানের একটি গুরুত্বপূর্ণ ভূমিকা রয়েছে, সেহেতু সভ্যতার একেবারে আদিকাল থেকে গ্রিস, মিশর, মধ্যপ্রাচ্য, ভারতবর্ষ ও চীনসহ বিভিন্ন অঞ্চলের সভ্যতায় জীববিজ্ঞানের কিছু না কিছু চর্চা হয়েছে।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.1,
+              0.49789,
+              0.89724,
+              0.65158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা ছোটবেলা থেকে শুনে এসেছি যে যাদের জীবন আছে তারা জীব, আর যেসব জিনিসের জীবন নেই সেগুলো জড়।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09724,
+              0.19632,
+              0.89862,
+              0.48316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মোটা দাগে বোঝার জন্য বিশ্বের সব পদার্থকে এরকম দুটি ভাগে ভাগ করা যেতে পারে।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09724,
+              0.19632,
+              0.89862,
+              0.48316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু বিজ্ঞানের সুক্ষ বিচারে কোথায় জড়-অচেতনের শেষ আর কোথায় জীবনের শুরু, তা অনেক সময়ই বলা মুশকিল।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09724,
+              0.19632,
+              0.89862,
+              0.48316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আসলে, জীবনের ভিত্তিমূলে কাজ করে পদার্থবিজ্ঞান এবং রসায়নের সেই একই নিয়ম, যা কি না জড়জগৎকেও নিয়ন্ত্রণ করে।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09724,
+              0.19632,
+              0.89862,
+              0.48316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কিন্তু এটা ভাবলে ভুল হবে যে ভৌতবিজ্ঞান জানলে আলাদা করে জীববিজ্ঞান পাঠ নিষ্প্য়োজন।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09724,
+              0.19632,
+              0.89862,
+              0.48316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু চিকিৎসা ও কৃষিসংক্রান্ত ব্যাপারে জীববিজ্ঞানের একটি গুরুত্বপূর্ণ ভূমিকা রয়েছে, সেহেতু সভ্যতার একেবারে আদিকাল থেকে গ্রিস, মিশর, মধ্যপ্রাচ্য, ভারতবর্ষ ও চীনসহ বিভিন্ন অঞ্চলের সভ্যতায় জীববিজ্ঞানের কিছু না কিছু চর্চা হয়েছে।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.1,
+              0.49789,
+              0.89724,
+              0.65158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা ছোটবেলা থেকে শুনে এসেছি যে যাদের জীবন আছে তারা জীব, আর যেসব জিনিসের জীবন নেই সেগুলো জড়।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09724,
+              0.19632,
+              0.89862,
+              0.48316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মোটা দাগে বোঝার জন্য বিশ্বের সব পদার্থকে এরকম দুটি ভাগে ভাগ করা যেতে পারে।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09724,
+              0.19632,
+              0.89862,
+              0.48316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কিন্তু এটা ভাবলে ভুল হবে যে ভৌতবিজ্ঞান জানলে আলাদা করে জীববিজ্ঞান পাঠ নিষ্প্য়োজন।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09724,
+              0.19632,
+              0.89862,
+              0.48316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "জীবের পরিচয় + জীবনপ্রক্রিয়া + পারস্পরিক সম্পর্ক।"
+      ],
+      "memory_cue": "জীবের পরিচয় + জীবনপ্রক্রিয়া + পারস্পরিক সম্পর্ক।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "জীববিজ্ঞানের ধারণা",
+      "overview_en": "জীববিজ্ঞান জীবের গঠন, কাজ, বংশগতি ও পরিবেশগত সম্পর্কের বিজ্ঞান।",
+      "memory_cue_en": "Organism Identity + Life Processes + Interactions.",
+      "description_blocks_en": [
+        {
+          "text": "It explores how life works at all levels—from cells to whole organisms and organisms. This knowledge is useful in medicine, agriculture and conservation.",
+          "pdf_page": 8,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_1_1_recall01",
+          "question": "State one application of biology in agriculture.",
+          "answer": "রোগপ্রতিরোধী ফসল বা উন্নত চাষপদ্ধতি নির্ধারণ।"
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_biology_bn_2026_lesson_1_2",
+      "chapter_id": "ssc_biology_bn_2026_ch01",
+      "number": "1.2",
+      "title": "জীববিজ্ঞানের শাখাসমূহ",
+      "pdf_page_start": 8,
+      "heading_line": 22,
+      "heading_bbox": [
+        0.10276,
+        0.67263,
+        0.40897,
+        0.70632
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 11,
+      "ocr_title": "জীববিজ্ঞানের শাখাসমূহ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "জীববিজ্ঞানের শাখাগুলো জীবনের বিভিন্ন দিককে আলাদা গুরুত্ব দিয়ে পড়ে।",
+      "description_blocks": [
+        {
+          "text": "অঙ্গসংস্থান গঠন, শারীরতত্ত্ব কাজ, জিনতত্ত্ব বংশগতি এবং বাস্তুবিদ্যা পরিবেশের সঙ্গে সম্পর্ক আলোচনা করে। একই সমস্যা বুঝতে একাধিক শাখার সাহায্য লাগে।",
+          "pdf_page": 8,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শাখার নামের সঙ্গে আলোচ্য বিষয় মেলাও।",
+          "pdf_page": 8,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_1_2_recall01",
+          "question": "বংশগতি কোন শাখার আলোচ্য?",
+          "answer": "জিনতত্ত্ব।",
+          "source_pdf_page": 8,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_biology_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0008.webp",
+      "source_pdf_pages": [
+        8,
+        9,
+        11
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_biology_bn_2026_lesson_1_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            11
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_biology_bn_2026_eq_p0011_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তাই বহুদিন পর্যন্ত জীববিজ্ঞান পাঠের সুবিধার জন্য একে দুটি শাখায় ভাগ করে নেওয়ার প্রচলন ছিল: উদ্ভিদবিজ্ঞান এবং প্রাণিবিজ্ঞান।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09724,
+              0.71737,
+              0.89862,
+              0.95316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদিও জীববিজ্ঞান আজ এতটাই বিস্তৃতি লাভ করেছে যে শুধু দুটি শাখায় ভাগ করে এখন এর পাঠ আর চলবে না।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09724,
+              0.71737,
+              0.89862,
+              0.95316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(9) হিস্টোলজি (Histology): জীবদেহের টিস্যুসমূহের গঠন, বিন্যাস এবং কার্যাবলি এ শাখায় আলোচনা করা হয়।",
+            "pdf_page": 9,
+            "bbox_normalized": [
+              0.09793,
+              0.49158,
+              0.8931,
+              0.53579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৪) বংশগতিবিদ্যা (Genetics): জিন ও জীবের বংশগতিধারা সম্পর্কে এ শাখায় আলোচনা করা হয়।",
+            "pdf_page": 9,
+            "bbox_normalized": [
+              0.10069,
+              0.66789,
+              0.89724,
+              0.71368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(i) বাস্তুবিদ্যা (Ecology): এ শাখায় প্রাকৃতিক পরিবেশের সাথে জীবের আন্তঃসম্পর্ক নিয়ে আলোচনা করা হয়।",
+            "pdf_page": 9,
+            "bbox_normalized": [
+              0.09862,
+              0.78632,
+              0.89724,
+              0.83211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিটি দল দৈনিক পত্রিকা বা সাময়িকী থেকে একটি করে খবর খুঁজে বের করবে যেখানে জীববিজ্ঞানের একাধিক শাখার সম্পৃন্ততা রয়েছে এবং সেই খবরের সাথে সংশ্লিষ্ট জীববিজ্ঞানের ভৌত এবং ফলিত শাখার তালিকা করবে।",
+            "pdf_page": 11,
+            "bbox_normalized": [
+              0.1069,
+              0.65105,
+              0.87586,
+              0.76368
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তাই বহুদিন পর্যন্ত জীববিজ্ঞান পাঠের সুবিধার জন্য একে দুটি শাখায় ভাগ করে নেওয়ার প্রচলন ছিল: উদ্ভিদবিজ্ঞান এবং প্রাণিবিজ্ঞান।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09724,
+              0.71737,
+              0.89862,
+              0.95316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদিও জীববিজ্ঞান আজ এতটাই বিস্তৃতি লাভ করেছে যে শুধু দুটি শাখায় ভাগ করে এখন এর পাঠ আর চলবে না।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09724,
+              0.71737,
+              0.89862,
+              0.95316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(9) হিস্টোলজি (Histology): জীবদেহের টিস্যুসমূহের গঠন, বিন্যাস এবং কার্যাবলি এ শাখায় আলোচনা করা হয়।",
+            "pdf_page": 9,
+            "bbox_normalized": [
+              0.09793,
+              0.49158,
+              0.8931,
+              0.53579
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(৪) বংশগতিবিদ্যা (Genetics): জিন ও জীবের বংশগতিধারা সম্পর্কে এ শাখায় আলোচনা করা হয়।",
+            "pdf_page": 9,
+            "bbox_normalized": [
+              0.10069,
+              0.66789,
+              0.89724,
+              0.71368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শাখার নামের সঙ্গে আলোচ্য বিষয় মেলাও।"
+      ],
+      "memory_cue": "শাখার নামের সঙ্গে আলোচ্য বিষয় মেলাও।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "জীববিজ্ঞানের শাখাসমূহ",
+      "overview_en": "The branches of biology give different importance to different aspects of life.",
+      "memory_cue_en": "শাখার নামের সঙ্গে আলোচ্য বিষয় মেলাও।",
+      "description_blocks_en": [
+        {
+          "text": "Morphology deals with structure, physiology with function, genetics with heredity and ecology with environment. Understanding the same problem requires the help of multiple disciplines.",
+          "pdf_page": 8,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_1_2_recall01",
+          "question": "বংশগতি কোন শাখার আলোচ্য?",
+          "answer": "genetics"
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_biology_bn_2026_lesson_1_3",
+      "chapter_id": "ssc_biology_bn_2026_ch01",
+      "number": "1.3",
+      "title": "জীবের শ্রেণিবিন্যাস",
+      "pdf_page_start": 11,
+      "heading_line": 13,
+      "heading_bbox": [
+        0.10621,
+        0.77158,
+        0.36276,
+        0.80211
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 15,
+      "ocr_title": "জীবের শ্রেণিবিন্যাস",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "শ্রেণিবিন্যাসে মিল-অমিল ও সম্পর্ক অনুসারে জীবকে দলে সাজানো হয়।",
+      "description_blocks": [
+        {
+          "text": "এতে বিপুল জীববৈচিত্র্য চেনা ও তুলনা সহজ হয়। শুধু বাহ্যিক চেহারা নয়, কোষগঠন ও বিবর্তনীয় সম্পর্কও গুরুত্বপূর্ণ।",
+          "pdf_page": 11,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সাদৃশ্য ধরে দল, পার্থক্য ধরে উপদল।",
+          "pdf_page": 11,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_1_3_recall01",
+          "question": "শ্রেণিবিন্যাসের একটি সুবিধা কী?",
+          "answer": "অজানা জীবের পরিচয় ও অন্য জীবের সঙ্গে সম্পর্ক নির্ণয় সহজ হয়।",
+          "source_pdf_page": 11,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_biology_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0011.webp",
+      "source_pdf_pages": [
+        11,
+        12,
+        14
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_biology_bn_2026_lesson_1_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            11,
+            13,
+            14,
+            15
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_biology_bn_2026_eq_p0011_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "শ্রেণিবিন্যাসের উদ্দেশ্য হলো প্রতিটি জীবের দল ও উপদল সম্বন্ধে জ্ঞান আহরণ করা।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.1,
+              0.45789,
+              0.89448,
+              0.55632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তা হচ্ছে এই বিশাল এবং বৈচিত্র্যময় জীবজগৎকে সহজভাবে অল্প পরিশ্রমে এবং অল্প সময়ে সঠিকভাবে জানা।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.10069,
+              0.11421,
+              0.89586,
+              0.21053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিভিন্ন ধরনের উত্ভিদ, বিশেষ করে ফুল সংগ্রহ আর জীবের শ্রেণিবিন্যাসে তার অনেক আগ্রহ ছিল।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.09931,
+              0.23368,
+              0.89517,
+              0.38421
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তিনিই প্রথম জীবের পূর্ণ শ্রেণিবিন্যাসের এবং নামকরণের ভিত্তি প্রবর্তন করেন।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.09931,
+              0.23368,
+              0.89517,
+              0.38421
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এদের ভুণ সৃষ্টি হয় এবং তা থেকে ডিগ্লয়েড পর্যায় শুরু হয়।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.1,
+              0.58842,
+              0.52621,
+              0.79737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এদের যৌন জনন আ্যানাইসোগ্যামাস (anisogamous) অর্থাৎ আকার, আকৃতি অথবা শারীরবৃত্তীয় পার্থক্যবিশিষ্ট ভিন্নধর্মী দুটি গ্যামেটের মিলনের মাধ্যমে যৌন জনন সম্পন্ন হয়।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.1,
+              0.58842,
+              0.52621,
+              0.79737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "শ্রেণিবিন্যাসের উদ্দেশ্য হলো প্রতিটি জীবের দল ও উপদল সম্বন্ধে জ্ঞান আহরণ করা।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.1,
+              0.45789,
+              0.89448,
+              0.55632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তা হচ্ছে এই বিশাল এবং বৈচিত্র্যময় জীবজগৎকে সহজভাবে অল্প পরিশ্রমে এবং অল্প সময়ে সঠিকভাবে জানা।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.10069,
+              0.11421,
+              0.89586,
+              0.21053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিভিন্ন ধরনের উত্ভিদ, বিশেষ করে ফুল সংগ্রহ আর জীবের শ্রেণিবিন্যাসে তার অনেক আগ্রহ ছিল।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.09931,
+              0.23368,
+              0.89517,
+              0.38421
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তিনিই প্রথম জীবের পূর্ণ শ্রেণিবিন্যাসের এবং নামকরণের ভিত্তি প্রবর্তন করেন।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.09931,
+              0.23368,
+              0.89517,
+              0.38421
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "শ্রেণিবিন্যাসের উদ্দেশ্য হলো প্রতিটি জীবের দল ও উপদল সম্বন্ধে জ্ঞান আহরণ করা।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.1,
+              0.45789,
+              0.89448,
+              0.55632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তা হচ্ছে এই বিশাল এবং বৈচিত্র্যময় জীবজগৎকে সহজভাবে অল্প পরিশ্রমে এবং অল্প সময়ে সঠিকভাবে জানা।",
+            "pdf_page": 12,
+            "bbox_normalized": [
+              0.10069,
+              0.11421,
+              0.89586,
+              0.21053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সাদৃশ্য ধরে দল, পার্থক্য ধরে উপদল।"
+      ],
+      "memory_cue": "সাদৃশ্য ধরে দল, পার্থক্য ধরে উপদল।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Classification of organisms",
+      "overview_en": "শ্রেণিবিন্যাসে মিল-অমিল ও সম্পর্ক অনুসারে জীবকে দলে সাজানো হয়।",
+      "memory_cue_en": "সাদৃশ্য ধরে দল, পার্থক্য ধরে উপদল।",
+      "description_blocks_en": [
+        {
+          "text": "It makes it easy to identify and compare huge biodiversity. Not only external appearance is important, but also cell structure and evolutionary relationships.",
+          "pdf_page": 11,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_1_3_recall01",
+          "question": "What is an advantage of hierarchy?",
+          "answer": "অজানা জীবের পরিচয় ও অন্য জীবের সঙ্গে সম্পর্ক নির্ণয় সহজ হয়।"
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_biology_bn_2026_lesson_1_4",
+      "chapter_id": "ssc_biology_bn_2026_ch01",
+      "number": "1.4",
+      "title": "শ্রেণিবিন্যাসের বিভিন্ন ধাপ",
+      "pdf_page_start": 15,
+      "heading_line": 17,
+      "heading_bbox": [
+        0.10483,
+        0.56,
+        0.43655,
+        0.59
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 17,
+      "ocr_title": "শ্রেণিবিন্যাসের বিভিন্ন ধাপ",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "শ্রেণিবিন্যাসের ধাপ বড় গোষ্ঠী থেকে ক্রমে নির্দিষ্ট গোষ্ঠীতে পৌঁছায়।",
+      "description_blocks": [
+        {
+          "text": "পাঠ্যবইয়ের প্রধান ধাপ রাজ্য, পর্ব বা বিভাগ, শ্রেণি, বর্গ, গোত্র, গণ ও প্রজাতি। নিচের ধাপে সাধারণত সদস্য কমে এবং সাদৃশ্য বাড়ে।",
+          "pdf_page": 15,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বড় সমষ্টি → ছোট সমষ্টি → প্রজাতি।",
+          "pdf_page": 15,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_1_4_recall01",
+          "question": "গণের পরের প্রধান ধাপ কী?",
+          "answer": "প্রজাতি।",
+          "source_pdf_page": 15,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_biology_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0015.webp",
+      "source_pdf_pages": [
+        15,
+        16,
+        17
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_biology_bn_2026_lesson_1_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            15
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "শ্রেণিবিন্যাসের প্রতিটি ধাপে তার আগের ধাপের বৈশিষ্ট্যগুলোর সাথে নতুন কিছু বৈশিষ্ট্য যোগ হয়।",
+            "pdf_page": 15,
+            "bbox_normalized": [
+              0.09931,
+              0.60842,
+              0.89793,
+              0.71526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি জীবকে প্রজাতি পর্যায়ে বিন্যাসে মূলত আন্তর্জাতিক কোড চিহ্নিত সাতটি ধাপ আছে।",
+            "pdf_page": 15,
+            "bbox_normalized": [
+              0.09931,
+              0.60842,
+              0.89793,
+              0.71526
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শ্রেণিবিন্যাসের এই পদ্ধতিকে বলে নেস্টেড হায়ারার্কি (nested hierarchy) | অনেক সময় পুনরাবৃত্তি এড়ানোর জন্য আগের ধাপের যেসব বৈশিষ্ট্য পরের ধাপেও থাকে, সেগুলো উহ্য রাখা হয়।",
+            "pdf_page": 16,
+            "bbox_normalized": [
+              0.1,
+              0.10526,
+              0.89793,
+              0.23
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপরের ধাপ যেন বড় একটা সেট আর তার নিচের ধাপ হলো তার উপসেট।",
+            "pdf_page": 16,
+            "bbox_normalized": [
+              0.1,
+              0.10526,
+              0.89793,
+              0.23
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাজ্যের উপসেট হলো পর্ব, পর্বের উপসেট হলো শ্রেণি, শ্রেণির উপসেট হলো বর্গ ইত্যাদি।",
+            "pdf_page": 16,
+            "bbox_normalized": [
+              0.1,
+              0.10526,
+              0.89793,
+              0.23
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ কোনো একটা প্রজাতির শ্রেণিবিন্যাস লেখার সবচেয়ে প্রচলিত রীতি এটাই, যেখানে আলাদা করে কারণগুলো লেখা হয় না।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.10069,
+              0.09211,
+              0.90069,
+              0.16895
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "শ্রেণিবিন্যাসের প্রতিটি ধাপে তার আগের ধাপের বৈশিষ্ট্যগুলোর সাথে নতুন কিছু বৈশিষ্ট্য যোগ হয়।",
+            "pdf_page": 15,
+            "bbox_normalized": [
+              0.09931,
+              0.60842,
+              0.89793,
+              0.71526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি জীবকে প্রজাতি পর্যায়ে বিন্যাসে মূলত আন্তর্জাতিক কোড চিহ্নিত সাতটি ধাপ আছে।",
+            "pdf_page": 15,
+            "bbox_normalized": [
+              0.09931,
+              0.60842,
+              0.89793,
+              0.71526
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শ্রেণিবিন্যাসের এই পদ্ধতিকে বলে নেস্টেড হায়ারার্কি (nested hierarchy) | অনেক সময় পুনরাবৃত্তি এড়ানোর জন্য আগের ধাপের যেসব বৈশিষ্ট্য পরের ধাপেও থাকে, সেগুলো উহ্য রাখা হয়।",
+            "pdf_page": 16,
+            "bbox_normalized": [
+              0.1,
+              0.10526,
+              0.89793,
+              0.23
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপরের ধাপ যেন বড় একটা সেট আর তার নিচের ধাপ হলো তার উপসেট।",
+            "pdf_page": 16,
+            "bbox_normalized": [
+              0.1,
+              0.10526,
+              0.89793,
+              0.23
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "শ্রেণিবিন্যাসের এই পদ্ধতিকে বলে নেস্টেড হায়ারার্কি (nested hierarchy) | অনেক সময় পুনরাবৃত্তি এড়ানোর জন্য আগের ধাপের যেসব বৈশিষ্ট্য পরের ধাপেও থাকে, সেগুলো উহ্য রাখা হয়।",
+            "pdf_page": 16,
+            "bbox_normalized": [
+              0.1,
+              0.10526,
+              0.89793,
+              0.23
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপরের ধাপ যেন বড় একটা সেট আর তার নিচের ধাপ হলো তার উপসেট।",
+            "pdf_page": 16,
+            "bbox_normalized": [
+              0.1,
+              0.10526,
+              0.89793,
+              0.23
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাজ্যের উপসেট হলো পর্ব, পর্বের উপসেট হলো শ্রেণি, শ্রেণির উপসেট হলো বর্গ ইত্যাদি।",
+            "pdf_page": 16,
+            "bbox_normalized": [
+              0.1,
+              0.10526,
+              0.89793,
+              0.23
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বড় সমষ্টি → ছোট সমষ্টি → প্রজাতি।"
+      ],
+      "memory_cue": "বড় সমষ্টি → ছোট সমষ্টি → প্রজাতি।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "শ্রেণিবিন্যাসের বিভিন্ন ধাপ",
+      "overview_en": "Hierarchical steps proceed from large groups to specific groups in order.",
+      "memory_cue_en": "বড় সমষ্টি → ছোট সমষ্টি → প্রজাতি।",
+      "description_blocks_en": [
+        {
+          "text": "পাঠ্যবইয়ের প্রধান ধাপ রাজ্য, পর্ব বা বিভাগ, শ্রেণি, বর্গ, গোত্র, গণ ও প্রজাতি। নিচের ধাপে সাধারণত সদস্য কমে এবং সাদৃশ্য বাড়ে।",
+          "pdf_page": 15,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_1_4_recall01",
+          "question": "What is the next major step in mass?",
+          "answer": "the species"
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_biology_bn_2026_lesson_1_5",
+      "chapter_id": "ssc_biology_bn_2026_ch01",
+      "number": "1.5",
+      "title": "দ্বিপদ নামকরণ পদ্ধতি",
+      "pdf_page_start": 17,
+      "heading_line": 4,
+      "heading_bbox": [
+        0.10414,
+        0.20789,
+        0.39931,
+        0.23
+      ],
+      "boundary_status": "numbered_heading_in_source",
+      "english_title": null,
+      "pdf_page_end": 21,
+      "ocr_title": "farm নামকরণ পদ্ধতি",
+      "index_title_origin": "editorially_normalized_source_heading",
+      "overview": "দ্বিপদ নামকরণে জীবের নাম গণ ও প্রজাতির দুটি পদে লেখা হয়।",
+      "description_blocks": [
+        {
+          "text": "গণের প্রথম অক্ষর বড় এবং প্রজাতির পদ ছোট অক্ষরে থাকে। ছাপায় নাম ইটালিক; হাতে লিখলে পদ দুটি আলাদাভাবে দাগ দেওয়া হয়।",
+          "pdf_page": 17,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রথম পদ গণ, দ্বিতীয় পদ প্রজাতির বিশেষণ।",
+          "pdf_page": 17,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_1_5_recall01",
+          "question": "Homo sapiens-এ গণ কোনটি?",
+          "answer": "Homo।",
+          "source_pdf_page": 17,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_biology_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0017.webp",
+      "source_pdf_pages": [
+        17
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_biology_bn_2026_lesson_1_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            20
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দ্বিপদ নামকরণ পদ্ধতির লক্ষ্য একটাই, তা হচ্ছে এই বৈচিত্র্যময় জীবজগতের প্রতিটি জীবকে আলাদা নামে সঠিকভাবে জানা ।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.10069,
+              0.24895,
+              0.90069,
+              0.51316
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নামকরণ ল্যাটিন শব্দে হওয়ায় কোনো জীবের বৈজ্ঞানিক নাম সারা বিশ্বে একই নামে পরিচিত হয়।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.10069,
+              0.24895,
+              0.90069,
+              0.51316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি জীবের বৈজ্ঞানিক নাম দুটি অংশ বা পদ নিয়ে গঠিত হয়।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.10069,
+              0.24895,
+              0.90069,
+              0.51316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আন্তর্জাতিকভাবে কিছু সুনির্দিষ্ট নিয়মনীতি মেনে জীবের বৈজ্ঞানিক নাম নির্ধারণ করা হয়।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.10069,
+              0.24895,
+              0.90069,
+              0.51316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কারণ এর প্রকাশনার মাধ্যমে তিনি দ্বিপদ নামকরণ পদ্ধতির প্রবর্তন করেন এবং গণ ও প্রজাতির সংজ্ঞা দেন।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.10069,
+              0.52368,
+              0.89793,
+              0.65368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লিনিয়াসের এই দ্বিপদ নামকরণ পদ্ধতি নিঃসন্দেহে একটি অনন্য উদ্ভাবন।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.10069,
+              0.52368,
+              0.89793,
+              0.65368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দ্বিপদ নামকরণ পদ্ধতির লক্ষ্য একটাই, তা হচ্ছে এই বৈচিত্র্যময় জীবজগতের প্রতিটি জীবকে আলাদা নামে সঠিকভাবে জানা ।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.10069,
+              0.24895,
+              0.90069,
+              0.51316
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নামকরণ ল্যাটিন শব্দে হওয়ায় কোনো জীবের বৈজ্ঞানিক নাম সারা বিশ্বে একই নামে পরিচিত হয়।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.10069,
+              0.24895,
+              0.90069,
+              0.51316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি জীবের বৈজ্ঞানিক নাম দুটি অংশ বা পদ নিয়ে গঠিত হয়।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.10069,
+              0.24895,
+              0.90069,
+              0.51316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আন্তর্জাতিকভাবে কিছু সুনির্দিষ্ট নিয়মনীতি মেনে জীবের বৈজ্ঞানিক নাম নির্ধারণ করা হয়।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.10069,
+              0.24895,
+              0.90069,
+              0.51316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দ্বিপদ নামকরণ পদ্ধতির লক্ষ্য একটাই, তা হচ্ছে এই বৈচিত্র্যময় জীবজগতের প্রতিটি জীবকে আলাদা নামে সঠিকভাবে জানা ।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.10069,
+              0.24895,
+              0.90069,
+              0.51316
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "আন্তর্জাতিকভাবে কিছু সুনির্দিষ্ট নিয়মনীতি মেনে জীবের বৈজ্ঞানিক নাম নির্ধারণ করা হয়।",
+            "pdf_page": 17,
+            "bbox_normalized": [
+              0.10069,
+              0.24895,
+              0.90069,
+              0.51316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "প্রথম পদ গণ, দ্বিতীয় পদ প্রজাতির বিশেষণ।"
+      ],
+      "memory_cue": "প্রথম পদ গণ, দ্বিতীয় পদ প্রজাতির বিশেষণ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Binomial nomenclature",
+      "overview_en": "In binomial nomenclature, the name of the organism is written in two terms, genus and species.",
+      "memory_cue_en": "প্রথম পদ গণ, দ্বিতীয় পদ প্রজাতির বিশেষণ।",
+      "description_blocks_en": [
+        {
+          "text": "The first letter of the genus is capitalized and the name of the species is lowercase. Print names in italics; If written by hand the two terms are marked separately.",
+          "pdf_page": 17,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_1_5_recall01",
+          "question": "Which is the genus in Homo sapiens?",
+          "answer": "Homo।"
+        }
+      ]
+    }
+  ]
+}

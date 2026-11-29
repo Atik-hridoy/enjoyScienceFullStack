@@ -27,7 +27,8 @@
       "pdf_page_start": 6,
       "pdf_page_end": 36,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "ভৌত রাশি এবং তাদের পরিমাপ"
     },
     {
       "chapter_id": "ssc_physics_bn_2026_ch02",
@@ -36,7 +37,8 @@
       "pdf_page_start": 37,
       "pdf_page_end": 66,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "গতি"
     },
     {
       "chapter_id": "ssc_physics_bn_2026_ch03",
@@ -45,7 +47,8 @@
       "pdf_page_start": 67,
       "pdf_page_end": 102,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "বল"
     },
     {
       "chapter_id": "ssc_physics_bn_2026_ch04",
@@ -54,7 +57,8 @@
       "pdf_page_start": 103,
       "pdf_page_end": 131,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Work, power and energy"
     },
     {
       "chapter_id": "ssc_physics_bn_2026_ch05",
@@ -63,7 +67,8 @@
       "pdf_page_start": 132,
       "pdf_page_end": 163,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "State of matter and pressure"
     },
     {
       "chapter_id": "ssc_physics_bn_2026_ch06",
@@ -72,7 +77,8 @@
       "pdf_page_start": 164,
       "pdf_page_end": 190,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Effect of heat on matter"
     },
     {
       "chapter_id": "ssc_physics_bn_2026_ch07",
@@ -81,7 +87,8 @@
       "pdf_page_start": 191,
       "pdf_page_end": 214,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "তরঙ্গ ও শব্দ"
     },
     {
       "chapter_id": "ssc_physics_bn_2026_ch08",
@@ -90,7 +97,8 @@
       "pdf_page_start": 215,
       "pdf_page_end": 245,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Reflection of light"
     },
     {
       "chapter_id": "ssc_physics_bn_2026_ch09",
@@ -99,7 +107,8 @@
       "pdf_page_start": 246,
       "pdf_page_end": 274,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "আলোর প্রতিসরণ"
     },
     {
       "chapter_id": "ssc_physics_bn_2026_ch10",
@@ -108,7 +117,8 @@
       "pdf_page_start": 275,
       "pdf_page_end": 302,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "স্থির বিদ্যুৎ"
     },
     {
       "chapter_id": "ssc_physics_bn_2026_ch11",
@@ -117,7 +127,8 @@
       "pdf_page_start": 303,
       "pdf_page_end": 333,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Come on electricity"
     },
     {
       "chapter_id": "ssc_physics_bn_2026_ch12",
@@ -126,7 +137,8 @@
       "pdf_page_start": 334,
       "pdf_page_end": 350,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "বিদ্যুতের চৌম্বক ক্রিয়া"
     },
     {
       "chapter_id": "ssc_physics_bn_2026_ch13",
@@ -135,7 +147,8 @@
       "pdf_page_start": 351,
       "pdf_page_end": 366,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "তেজস্ক্রিয়তা ও ইলেকট্রনিকস"
     }
   ],
   "chapter_guides": [
@@ -766,7 +779,25 @@
       ],
       "memory_cue": "প্রমাণের সঙ্গে নিয়মের মিলই মুখ্য।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "physics",
+      "overview_en": "পদার্থবিজ্ঞান পদার্থ, শক্তি, গতি ও তাদের পারস্পরিক ক্রিয়ার নিয়ম অনুসন্ধান করে।",
+      "memory_cue_en": "Matching the rules with the evidence is key.",
+      "description_blocks_en": [
+        {
+          "text": "পর্যবেক্ষণ ও পরীক্ষার ফল থেকে গাণিতিক মডেল তৈরি হয়। নতুন প্রমাণে মডেলের প্রয়োগসীমা যাচাই বা সংশোধন করা যায়।",
+          "pdf_page": 8,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_1_recall01",
+          "question": "What is the role of experiment in physics?",
+          "answer": "ধারণার পূর্বানুমান বাস্তব ফলের সঙ্গে মেলানো।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_1_2",
@@ -992,7 +1023,25 @@
       ],
       "memory_cue": "বস্তুর মাপ বদলালে প্রয়োজনীয় মডেলও বদলাতে পারে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পদার্থবিজ্ঞানের পরিসর",
+      "overview_en": "The scope of physics extends from tiny particles to the universe.",
+      "memory_cue_en": "Changing the size of the object can also change the required model.",
+      "description_blocks_en": [
+        {
+          "text": "বলবিদ্যা গতি, তাপবিদ্যা তাপ-শক্তি, তড়িৎচুম্বকত্ব আধান-ক্ষেত্র এবং আলোকবিদ্যা আলোর আচরণ নিয়ে কাজ করে। প্রযুক্তিতে এই শাখাগুলো যুক্ত হয়।",
+          "pdf_page": 8,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_2_recall01",
+          "question": "পরমাণুর আচরণ বুঝতে কোন ক্ষেত্র গুরুত্বপূর্ণ?",
+          "answer": "কোয়ান্টাম ও আধুনিক পদার্থবিজ্ঞান।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_1_3",
@@ -1259,7 +1308,25 @@
       ],
       "memory_cue": "নতুন তত্ত্ব পুরোনো মডেলের সীমা পরিষ্কার করে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পদার্থবিজ্ঞানের ক্রমবিকাশ",
+      "overview_en": "The development of physics is a history of continuous changes in observations, experiments and ideas.",
+      "memory_cue_en": "নতুন তত্ত্ব পুরোনো মডেলের সীমা পরিষ্কার করে।",
+      "description_blocks_en": [
+        {
+          "text": "ক্লাসিক্যাল বলবিদ্যা বহু দৈনন্দিন ঘটনা ব্যাখ্যা করে। উচ্চ বেগ ও অতিক্ষুদ্র জগতের ঘটনায় আপেক্ষিকতা ও কোয়ান্টাম তত্ত্ব প্রয়োজন হয়।",
+          "pdf_page": 10,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_3_recall01",
+          "question": "Is Newtonian mechanics ineffective in everyday work?",
+          "answer": "No; Very effective in its permissible limits."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_1_4",
@@ -1540,7 +1607,25 @@
       ],
       "memory_cue": "কেন ঘটে + কী ঘটবে—দুই প্রশ্ন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Objectives of Physics",
+      "overview_en": "পদার্থবিজ্ঞানের লক্ষ্য প্রকৃতির ঘটনা ব্যাখ্যা ও পরীক্ষাযোগ্য পূর্বানুমান তৈরি করা।",
+      "memory_cue_en": "কেন ঘটে + কী ঘটবে—দুই প্রশ্ন।",
+      "description_blocks_en": [
+        {
+          "text": "Knowledge is concise and effective when many phenomena are understood with the same rules. Interpretation and the technical application of that knowledge are separate but related.",
+          "pdf_page": 16,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_4_recall01",
+          "question": "একটি মডেলের গ্রহণযোগ্যতা কীভাবে পরীক্ষা হয়?",
+          "answer": "তার পূর্বানুমান পর্যবেক্ষণ বা পরীক্ষার সঙ্গে মেলানো হয়।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_1_5",
@@ -1778,7 +1863,25 @@
       ],
       "memory_cue": "সংখ্যা একা নয়—এককও লেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ভৌত রাশি এবং তাদের পরিমাপ",
+      "overview_en": "Physical quantities are properties that can be expressed in terms of numbers and units.",
+      "memory_cue_en": "Don't just write numbers — write ones too.",
+      "description_blocks_en": [
+        {
+          "text": "Derivatives are formed from the original. A change of unit can mean the same amount even if the number changes; Dimension describes the basic structure of the equation.",
+          "pdf_page": 19,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_5_recall01",
+          "question": "Velocity is not fundamental?",
+          "answer": "লব্ধ; দৈর্ঘ্য ও সময়ের অনুপাত।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_1_6",
@@ -2007,7 +2110,25 @@
       ],
       "memory_cue": "যন্ত্রের পাঠ + শূন্য সংশোধন = সংশোধিত মাপ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পরিমাপের যন্ত্রপাতি",
+      "overview_en": "The precision of measurement is determined by the smallest reading and limit of the instrument.",
+      "memory_cue_en": "যন্ত্রের পাঠ + শূন্য সংশোধন = সংশোধিত মাপ।",
+      "description_blocks_en": [
+        {
+          "text": "Scales, vernier calipers and screw gauges are useful for different measurements. Consider zero correction and correct eye position with readings.",
+          "pdf_page": 25,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_6_recall01",
+          "question": "What to do if there are zero errors?",
+          "answer": "Appropriate zero correction is to be applied according to the sign."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_1_7",
@@ -2224,7 +2345,25 @@
         "mean_error",
         "relative_error"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Measurement error and accuracy",
+      "overview_en": "No measurement is infinitely accurate; Uncertainty implies its limits.",
+      "memory_cue_en": "Accuracy, precision and uncertainty are different concepts.",
+      "description_blocks_en": [
+        {
+          "text": "দৈব বিচ্যুতি বারবার মাপের ছড়ানোতে দেখা যায়; সুশৃঙ্খল ত্রুটি সব পাঠকে একই দিকে সরাতে পারে। শুধু গড় নিলে দ্বিতীয়টি দূর হয় না।",
+          "pdf_page": 31,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_1_7_recall01",
+          "question": "The problem is solved by measuring the same wrong zero point many times?",
+          "answer": "না; যন্ত্রের সুশৃঙ্খল ত্রুটি সংশোধন করতে হবে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_2_1",
@@ -2498,7 +2637,25 @@
       ],
       "memory_cue": "স্থিতি ও গতি আপেক্ষিক।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "স্থিতি এবং গতি",
+      "overview_en": "কোনো প্রসঙ্গ কাঠামোর তুলনায় অবস্থান বদলালে বস্তু গতিশীল।",
+      "memory_cue_en": "Position and speed are relative.",
+      "description_blocks_en": [
+        {
+          "text": "একই বস্তু একটি কাঠামোয় স্থির ও অন্যটিতে গতিশীল হতে পারে। গতি বর্ণনায় অবস্থান, দিক ও সময় নির্দিষ্ট করা প্রয়োজন।",
+          "pdf_page": 39,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_1_recall01",
+          "question": "চলন্ত বাসের যাত্রী পাশের আসনের তুলনায় কেমন?",
+          "answer": "Can remain stationary, although moving relative to the road."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_2_2",
@@ -2769,7 +2926,25 @@
       ],
       "memory_cue": "গতি চেনার আগে কোন অংশের পথ দেখছ তা ঠিক করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বিভিন্ন প্রকার গতি",
+      "overview_en": "Different modes of motion, rotation and vibration.",
+      "memory_cue_en": "Decide which part of the path you are looking at before you know the speed.",
+      "description_blocks_en": [
+        {
+          "text": "সরল পথে চলা, অক্ষের চারপাশে ঘোরা ও সাম্যাবস্থার দুই পাশে দোলা ভিন্ন বৈশিষ্ট্য প্রকাশ করে। একটি বস্তুর একসঙ্গে একাধিক ধরনের গতি থাকতে পারে।",
+          "pdf_page": 40,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_2_recall01",
+          "question": "What are the two types of motion of moving wheels?",
+          "answer": "Movement of the whole wheel and rotation about the axis."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_2_3",
@@ -3037,7 +3212,25 @@
       ],
       "memory_cue": "মান একই হলেই ভেক্টর একই নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "স্কেলার ও ভেক্টর রাশি",
+      "overview_en": "Values ​​in scalar are sufficient; Vectors require direction and vector addition rules along with values.",
+      "memory_cue_en": "Vectors are not the same if the values ​​are the same.",
+      "description_blocks_en": [
+        {
+          "text": "mass and time scalars; Displacement, velocity and force vectors. Inverse equal vectors can sum to zero.",
+          "pdf_page": 43,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_3_recall01",
+          "question": "দ্রুতি ভেক্টর কি?",
+          "answer": "না; দ্রুতি স্কেলার।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_2_4",
@@ -3307,7 +3500,25 @@
       ],
       "memory_cue": "পথ গোনো দূরত্বে, শুরু-শেষ দেখো সরণে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Distance and displacement",
+      "overview_en": "দূরত্ব মোট পথের দৈর্ঘ্য; সরণ শুরু থেকে শেষের নির্দেশিত অবস্থান পরিবর্তন।",
+      "memory_cue_en": "Count the distance, see the beginning and the end.",
+      "description_blocks_en": [
+        {
+          "text": "দূরত্ব কখনো ঋণাত্মক হয় না। বদ্ধ পথে ফিরে এলে সরণ শূন্য হয়, যদিও দূরত্ব অশূন্য হতে পারে।",
+          "pdf_page": 44,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_4_recall01",
+          "question": "এক চক্কর শেষে সরণ কত?",
+          "answer": "Returning to the starting point is zero."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_2_5",
@@ -3522,7 +3733,25 @@
       "formula_ids": [
         "velocity"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "speed and velocity",
+      "overview_en": "Speedway crossing rate; Rate of change of velocity gradient.",
+      "memory_cue_en": "গড় দ্রুতি ও গড় বেগে লব আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "Average speed is found by dividing total distance by total time. The total discharge is used at average velocity; The two values ​​are not always equal.",
+          "pdf_page": 45,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_5_recall01",
+          "question": "Can the average round-trip velocity be zero?",
+          "answer": "Yes; If the total discharge is zero."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_2_6",
@@ -3773,7 +4002,25 @@
       "formula_ids": [
         "acceleration"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "acceleration",
+      "overview_en": "বেগ পরিবর্তনের হার ত্বরণ।",
+      "memory_cue_en": "Look at changes in velocity, not just speed.",
+      "description_blocks_en": [
+        {
+          "text": "Velocity changes when either value or direction is changed. So there is acceleration even when rotating in a circle at constant speed.",
+          "pdf_page": 48,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_6_recall01",
+          "question": "সমবেগে সরল চলনে ত্বরণ কত?",
+          "answer": "zero"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_2_7",
@@ -3994,7 +4241,25 @@
         "kinematics2",
         "kinematics3"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "গতির সমীকরণ",
+      "overview_en": "Acceleration has specific relationships between initial velocity, final velocity, time and displacement.",
+      "memory_cue_en": "দিকের চিহ্ন আগে, সংখ্যা বসানো পরে।",
+      "description_blocks_en": [
+        {
+          "text": "Choose the equation without the required unknown by entering the known quantity in the question. These simple formulas cannot be applied directly if the acceleration is not constant.",
+          "pdf_page": 50,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_7_recall01",
+          "question": "Need to know time using v²=u²+2as?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_2_8",
@@ -4279,7 +4544,25 @@
         "kinematics2",
         "kinematics3"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Formula of falling objects",
+      "overview_en": "বায়ুপ্রতিরোধ উপেক্ষায় মুক্তপতনে পৃথিবীপৃষ্ঠের কাছে ত্বরণ প্রায় g।",
+      "memory_cue_en": "g does not change with mass in free fall—in the ideal model.",
+      "description_blocks_en": [
+        {
+          "text": "উপরের দিকে ধনাত্মক ধরলে ত্বরণ −g। সর্বোচ্চ উচ্চতায় বেগ শূন্য হলেও ত্বরণ শূন্য নয়।",
+          "pdf_page": 53,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_2_8_recall01",
+          "question": "উপরে ছোড়া বস্তুর শীর্ষে ত্বরণের দিক কী?",
+          "answer": "downwards"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_1",
@@ -4542,7 +4825,25 @@
       ],
       "memory_cue": "লব্ধি বল শূন্য মানে বেগ অপরিবর্তিত।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Inertia and force: Newton's first law of motion",
+      "overview_en": "If the external force is zero, the object is stationary or moving in a straight line.",
+      "memory_cue_en": "A positive force of zero means the velocity is unchanged.",
+      "description_blocks_en": [
+        {
+          "text": "Inertia is the tendency to resist changing conditions; Mass is its measure. Due to friction in everyday movement, external forces are also required to maintain motion.",
+          "pdf_page": 69,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_1_recall01",
+          "question": "The first formula applies to which structure?",
+          "answer": "জড় প্রসঙ্গ কাঠামোয়।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_2",
@@ -4774,7 +5075,25 @@
       "formula_ids": [
         "gravity"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Nature of fundamental forces",
+      "overview_en": "চার মৌলিক পারস্পরিক ক্রিয়া হলো মহাকর্ষ, তড়িৎচৌম্বক, সবল ও দুর্বল ক্রিয়া।",
+      "memory_cue_en": "Explanation of many known forces from four basic actions.",
+      "description_blocks_en": [
+        {
+          "text": "দৈনন্দিন স্পর্শবল ও ঘর্ষণের পেছনে প্রধানত তড়িৎচৌম্বক ক্রিয়া কাজ করে। নিউক্লিয়াসে সবল ও কিছু ক্ষয়ে দুর্বল ক্রিয়া গুরুত্বপূর্ণ।",
+          "pdf_page": 72,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_2_recall01",
+          "question": "Gravity is mainly associated with which properties?",
+          "answer": "ভর-শক্তির উপস্থিতির সঙ্গে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_3",
@@ -5063,7 +5382,25 @@
       "formula_ids": [
         "newton2"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Ball balance and imbalance",
+      "overview_en": "লব্ধি বল শূন্য হলে কণার সাম্যাবস্থা, অশূন্য হলে ত্বরণ হয়।",
+      "memory_cue_en": "Equilibrium → acceleration is zero, velocity is not always zero.",
+      "description_blocks_en": [
+        {
+          "text": "বিপরীতমুখী সমান বল একই বস্তুর ওপর পড়লে লব্ধি শূন্য হতে পারে। সাম্যাবস্থা মানেই স্থির থাকা নয়; সরল সমবেগেও সাম্য থাকতে পারে।",
+          "pdf_page": 74,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_3_recall01",
+          "question": "সমবেগে চলা বস্তু কি সাম্যাবস্থায় থাকতে পারে?",
+          "answer": "yes"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_4",
@@ -5281,7 +5618,25 @@
         "momentum",
         "impulse"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "momentum",
+      "overview_en": "ভরবেগ বস্তুর ভর ও বেগের গুণফল।",
+      "memory_cue_en": "ভরবেগে ভর ও বেগ দুটোই গুরুত্বপূর্ণ।",
+      "description_blocks_en": [
+        {
+          "text": "It's a vector, so add along the directions. Objects with greater mass have greater momentum in momentum; The resulting external shock changes the total momentum.",
+          "pdf_page": 76,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_4_recall01",
+          "question": "একই ভরে বেগ দ্বিগুণ হলে ভরবেগ কী হয়?",
+          "answer": "double"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_5",
@@ -5510,7 +5865,25 @@
       "formula_ids": [
         "momentum"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "সংঘর্ষ",
+      "overview_en": "সংঘর্ষে বস্তুগুলো পরস্পর বল দিয়ে ভরবেগ আদানপ্রদান করে।",
+      "memory_cue_en": "মোট ভরবেগ বনাম মোট গতিশক্তির শর্ত আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "বাহ্যিক ঘাত উপেক্ষণীয় হলে মোট ভরবেগ সংরক্ষিত হয়। সব সংঘর্ষে গতিশক্তি সংরক্ষিত হয় না; স্থিতিস্থাপক সংঘর্ষে হয়।",
+          "pdf_page": 77,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_5_recall01",
+          "question": "What special events occur in perfectly inelastic collisions?",
+          "answer": "Objects can stick together and move together."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_6",
@@ -5806,7 +6179,25 @@
       "formula_ids": [
         "newton2"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Effect of force on motion: Newton's second law of motion",
+      "overview_en": "Newton's second law relates the buoyant force to the rate of change of momentum.",
+      "memory_cue_en": "Acceleration is in the direction of the resulting ball.",
+      "description_blocks_en": [
+        {
+          "text": "ধ্রুব ভরে লব্ধি বল ma। কোনো একটি বলের বদলে একই বস্তুর সব বাহ্যিক বলের ভেক্টর যোগফল বসাতে হয়।",
+          "pdf_page": 80,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_6_recall01",
+          "question": "What is the acceleration if the mass is doubled while keeping the force the same?",
+          "answer": "অর্ধেক।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_7",
@@ -6106,7 +6497,25 @@
         "gravity",
         "gravity_field"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Gravitational force",
+      "overview_en": "Gravitational attraction of objects with mass.",
+      "memory_cue_en": "weight mg; Mass is generally unchanged when space is changed.",
+      "description_blocks_en": [
+        {
+          "text": "Doubling the distance between two point masses equals one-fourth the force. Mass and weight are different; Changing g on the same object changes the weight.",
+          "pdf_page": 83,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_7_recall01",
+          "question": "Does the moon lose weight or lose weight?",
+          "answer": "Weight loss."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_8",
@@ -6372,7 +6781,25 @@
       ],
       "memory_cue": "এক জোড়া, দুই বস্তু।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "নিউটনের তৃতীয় গতিসূত্র",
+      "overview_en": "ক্রিয়া ও প্রতিক্রিয়া সমান মানের বিপরীতমুখী বল, যা ভিন্ন বস্তুর ওপর কাজ করে।",
+      "memory_cue_en": "A pair, two objects.",
+      "description_blocks_en": [
+        {
+          "text": "দুটি বল একই পারস্পরিক ক্রিয়ার অংশ এবং একসঙ্গে থাকে। ভিন্ন বস্তুর বল বলে একই বস্তুর বলচিত্রে তারা পরস্পর বাতিল হয় না।",
+          "pdf_page": 89,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_8_recall01",
+          "question": "হাঁটার সময় মাটিকে পিছনে ঠেললে মানুষ এগোয় কেন?",
+          "answer": "মাটি মানুষের ওপর সামনের দিকে প্রতিক্রিয়া বল দেয়।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_3_9",
@@ -6638,7 +7065,25 @@
       "formula_ids": [
         "friction"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "friction force",
+      "overview_en": "Friction opposes relative sliding or its tendency to contact.",
+      "memory_cue_en": "Status friction does not always have a maximum value.",
+      "description_blocks_en": [
+        {
+          "text": "স্থিতি ঘর্ষণ প্রয়োজনমতো সীমা পর্যন্ত বদলায়। সীমান্তিক ও গতিশীল ঘর্ষণ আলাদা; অভিলম্ব প্রতিক্রিয়া সব পরিস্থিতিতে mg নয়।",
+          "pdf_page": 93,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_3_9_recall01",
+          "question": "When is static friction equal to μsN?",
+          "answer": "স্খলনের ঠিক প্রান্তে সীমান্তিক অবস্থায়।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_4_1",
@@ -6902,7 +7347,25 @@
       "formula_ids": [
         "work"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "work",
+      "overview_en": "বল সরণ ঘটালে বলের সরণদিকীয় উপাংশ কাজ করে।",
+      "memory_cue_en": "Balls don't do the trick—look at angles and angles.",
+      "description_blocks_en": [
+        {
+          "text": "The constant force function is Fs cosθ. If force and displacement are perpendicular, work is zero; Action can be positive or negative.",
+          "pdf_page": 105,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_1_recall01",
+          "question": "মাথায় বোঝা নিয়ে সমতলে চলায় উল্লম্ব ধারণ বলের কাজ কত?",
+          "answer": "Ideally zero."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_4_2",
@@ -7166,7 +7629,25 @@
       ],
       "memory_cue": "কাজ শক্তি স্থানান্তরের একটি পদ্ধতি।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "শক্তি",
+      "overview_en": "শক্তি একটি ব্যবস্থার কাজ করা বা পরিবর্তন ঘটানোর সামর্থ্যের পরিমাপ।",
+      "memory_cue_en": "কাজ শক্তি স্থানান্তরের একটি পদ্ধতি।",
+      "description_blocks_en": [
+        {
+          "text": "কাজের মাধ্যমে শক্তি স্থানান্তর হতে পারে। কাজ ও শক্তির SI একক জুল; শক্তি কোনো নির্দেশিত ভেক্টর নয়।",
+          "pdf_page": 107,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_2_recall01",
+          "question": "What is the SI unit of energy?",
+          "answer": "জুল।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_4_3",
@@ -7465,7 +7946,25 @@
         "kinetic",
         "potential"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "শক্তির বিভিন্ন রূপ",
+      "overview_en": "গতিশক্তি গতির সঙ্গে এবং বিভবশক্তি অবস্থান বা বিন্যাসের সঙ্গে সম্পর্কিত।",
+      "memory_cue_en": "গতি → K; অবস্থান/বিন্যাস → U।",
+      "description_blocks_en": [
+        {
+          "text": "These two forms can be exchanged in a dynamic process. The potential value refers to the selected vacuum level.",
+          "pdf_page": 108,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_3_recall01",
+          "question": "দ্রুতি দ্বিগুণ হলে গতিশক্তি কত গুণ?",
+          "answer": "চার গুণ।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_4_4",
@@ -7743,7 +8242,25 @@
       ],
       "memory_cue": "উৎস নবায়নযোগ্য হলেই সব প্রভাব শূন্য নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "source of energy",
+      "overview_en": "Energy sources can be compared by renewables and consumption effects.",
+      "memory_cue_en": "উৎস নবায়নযোগ্য হলেই সব প্রভাব শূন্য নয়।",
+      "description_blocks_en": [
+        {
+          "text": "Energy is available from solar, wind and water currents; Fossil fuels come from limited reserves. Energy collection and conversion also have efficiency and environmental impacts.",
+          "pdf_page": 114,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_4_recall01",
+          "question": "What is the main difference between solar and coal sources?",
+          "answer": "The sun is a source of renewable energy; Limited reserves of coal."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_4_5",
@@ -7982,7 +8499,25 @@
         "kinetic",
         "potential"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Continuity and transformation of energy",
+      "overview_en": "Total energy is conserved in an isolated system.",
+      "memory_cue_en": "যান্ত্রিক শক্তি কমা মানে মোট শক্তি ধ্বংস নয়।",
+      "description_blocks_en": [
+        {
+          "text": "ঘর্ষণে যান্ত্রিক শক্তি তাপসহ অন্য রূপে গেলে যান্ত্রিক অংশ কমে। সব রূপ ধরলে শক্তির হিসাব মেলে; শক্তি অদৃশ্য হয়ে যায় না।",
+          "pdf_page": 119,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_5_recall01",
+          "question": "ঘর্ষণে হারানো গতিশক্তি কোথায় যায়?",
+          "answer": "মূলত অভ্যন্তরীণ শক্তি বা তাপে, কিছু শব্দেও।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_4_6",
@@ -8220,7 +8755,25 @@
       "formula_ids": [
         "mass_energy"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ভর ও শক্তির সম্পর্ক",
+      "overview_en": "The relation between mass and rest energy is E₀=mc².",
+      "memory_cue_en": "Mass difference × c² → energy difference.",
+      "description_blocks_en": [
+        {
+          "text": "নিউক্লিয় বিক্রিয়ায় চূড়ান্ত ব্যবস্থার ভর কম হলে সেই পার্থক্যের সমতুল্য শক্তি মুক্ত হতে পারে। c-এর মান বড় বলে অল্প ভরপার্থক্যেও অনেক শক্তি হয়।",
+          "pdf_page": 123,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_6_recall01",
+          "question": "What is m in E₀=mc²?",
+          "answer": "full of rest"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_4_7",
@@ -8452,7 +9005,25 @@
       "formula_ids": [
         "power"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "power",
+      "overview_en": "Power is the rate of doing work or energy transfer.",
+      "memory_cue_en": "How much work, how fast the power.",
+      "description_blocks_en": [
+        {
+          "text": "একই কাজ কম সময়ে হলে গড় ক্ষমতা বেশি। কাজের একক জুল আর ক্ষমতার একক ওয়াট; ওয়াট একটি হার।",
+          "pdf_page": 125,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_7_recall01",
+          "question": "What does 1 watt mean?",
+          "answer": "Energy transfer of 1 joule per second."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_4_8",
@@ -8682,7 +9253,25 @@
       "formula_ids": [
         "efficiency"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "কর্মদক্ষতা",
+      "overview_en": "Efficiency tells how much of the supplied energy was used for useful work.",
+      "memory_cue_en": "একই ব্যবস্থার input ও useful output তুলনা করো।",
+      "description_blocks_en": [
+        {
+          "text": "একই সময়সীমায় উপযোগী বহির্গত শক্তিকে মোট ইনপুট দিয়ে ভাগ করো। তাপ বা শব্দে ছড়িয়ে যাওয়া শক্তি অনেক কাজে অনুপযোগী হতে পারে।",
+          "pdf_page": 125,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_4_8_recall01",
+          "question": "৫০ J ইনপুটে ৩০ J উপযোগী হলে দক্ষতা কত?",
+          "answer": "৬০%।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_5_1",
@@ -8959,7 +9548,25 @@
       "formula_ids": [
         "pressure"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "চাপ",
+      "overview_en": "চাপ পৃষ্ঠের ওপর লম্ব বলের ক্ষেত্রফলপ্রতি মান।",
+      "memory_cue_en": "Force is the same: less area → more pressure.",
+      "description_blocks_en": [
+        {
+          "text": "Applying the same force to a smaller area increases the pressure. pressure scalar; But due to the pressure on the surface the force acts in the perpendicular direction.",
+          "pdf_page": 134,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_5_1_recall01",
+          "question": "Why sharp knife cuts easily?",
+          "answer": "Creates more pressure in small contact areas."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_5_2",
@@ -9201,7 +9808,25 @@
       "formula_ids": [
         "density"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Density",
+      "overview_en": "ঘনত্ব একক আয়তনের ভর।",
+      "memory_cue_en": "ভর/আয়তন; একক kg m⁻³।",
+      "description_blocks_en": [
+        {
+          "text": "বস্তু বড় হলেই ঘনত্ব বেশি নয়; ভর ও আয়তনের অনুপাত বিচার করতে হয়। প্রসারণে ভর স্থির রেখে আয়তন বাড়লে ঘনত্ব কমে।",
+          "pdf_page": 136,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_5_2_recall01",
+          "question": "একই ভরে আয়তন দ্বিগুণ হলে ঘনত্ব কী হয়?",
+          "answer": "অর্ধেক।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_5_3",
@@ -9446,7 +10071,25 @@
         "hydrostatic",
         "buoyancy"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Pressure inside a liquid",
+      "overview_en": "Static fluid pressure increases with depth.",
+      "memory_cue_en": "গভীরতা, ঘনত্ব ও g দেখো।",
+      "description_blocks_en": [
+        {
+          "text": "The gauge pressure ρgh in a liquid of homogeneity. Surface pressure is also added to the total pressure; The pressure of the same fluid at the same depth is equal.",
+          "pdf_page": 139,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_5_3_recall01",
+          "question": "Does the shape of the container change the pressure at the same depth?",
+          "answer": "একই স্থির তরল ও পৃষ্ঠচাপে নয়।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_5_4",
@@ -9722,7 +10365,25 @@
       "formula_ids": [
         "pressure"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "air pressure",
+      "overview_en": "বায়ুমণ্ডলের ওজনের কারণে বাতাস চাপ দেয়।",
+      "memory_cue_en": "টেনে নেওয়া নয়—চাপের পার্থক্য ঠেলে দেয়।",
+      "description_blocks_en": [
+        {
+          "text": "বায়ুচাপ সব দিকেই ক্রিয়া করে এবং উচ্চতার সঙ্গে সাধারণত কমে। চাপের পার্থক্যেই স্ট্র বা সিরিঞ্জের মতো ব্যবস্থায় প্রবাহ ঘটে।",
+          "pdf_page": 147,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_5_4_recall01",
+          "question": "স্ট্র দিয়ে পানীয় ওঠে কেন?",
+          "answer": "স্ট্রের ভেতরের চাপ কমলে বাইরের বায়ুচাপ তরল ঠেলে তোলে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_5_5",
@@ -10008,7 +10669,25 @@
       "formula_ids": [
         "young"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "স্থিতিস্থাপকতা",
+      "overview_en": "Elasticity is the return to its original shape when a force is displaced.",
+      "memory_cue_en": "Persecution → Distortion; Keep the boundary conditions.",
+      "description_blocks_en": [
+        {
+          "text": "At the elastic limit the deformation of some materials is proportional to the strain. Exceeding the limits can cause permanent disfigurement; More stretch doesn't mean more elastic.",
+          "pdf_page": 152,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_5_5_recall01",
+          "question": "What is the unit of Young's modulus?",
+          "answer": "Pascal."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_5_6",
@@ -10235,7 +10914,25 @@
       ],
       "memory_cue": "কণার আকর্ষণ ও গতি মিলিয়ে অবস্থা বোঝো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Three states of matter: solid, liquid and gas",
+      "overview_en": "কঠিন, তরল ও গ্যাসে কণার বিন্যাস ও চলাচলের স্বাধীনতা ভিন্ন।",
+      "memory_cue_en": "Understand the situation by combining the attraction and speed of particles.",
+      "description_blocks_en": [
+        {
+          "text": "A solid has a definite shape, a liquid has a definite volume but takes the shape of a container, a gas expands to fill a container. Heat and pressure can change the state.",
+          "pdf_page": 155,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_5_6_recall01",
+          "question": "গ্যাস সহজে সংকুচিত হয় কেন?",
+          "answer": "The particles have relatively large spaces between them."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_6_1",
@@ -10515,7 +11212,25 @@
       ],
       "memory_cue": "তাপ যায়; তাপমাত্রা অবস্থা জানায়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Heat and temperature",
+      "overview_en": "The energy transferred by the temperature difference is heat.",
+      "memory_cue_en": "তাপ যায়; তাপমাত্রা অবস্থা জানায়।",
+      "description_blocks_en": [
+        {
+          "text": "তাপমাত্রা তাপীয় অবস্থার পরিমাপ; একই তাপমাত্রার ভিন্ন ভরের বস্তুর মোট অভ্যন্তরীণ শক্তি এক নাও হতে পারে। তাপের একক জুল, তাপমাত্রার SI একক কেলভিন।",
+          "pdf_page": 166,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_6_1_recall01",
+          "question": "তাপ ও তাপমাত্রা কি একই রাশি?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_6_2",
@@ -10788,7 +11503,25 @@
       ],
       "memory_cue": "ধর্মের পরিবর্তন → ক্যালিব্রেশন → তাপমাত্রা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Thermal religion of matter",
+      "overview_en": "A religion that changes regularly as the temperature changes can be used as a thermodynamic religion.",
+      "memory_cue_en": "ধর্মের পরিবর্তন → ক্যালিব্রেশন → তাপমাত্রা।",
+      "description_blocks_en": [
+        {
+          "text": "তরলের আয়তন বা বৈদ্যুতিক রোধের পরিবর্তন ক্যালিব্রেট করে থার্মোমিটার বানানো যায়। মাপের আগে তাপীয় সাম্য ও যন্ত্রের পরিসর বিবেচনা করতে হয়।",
+          "pdf_page": 168,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_6_2_recall01",
+          "question": "Why wait before reading the thermometer?",
+          "answer": "বস্তুর সঙ্গে প্রায় তাপীয় সাম্যে পৌঁছাতে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_6_3",
@@ -11054,7 +11787,25 @@
       "formula_ids": [
         "thermal_expansion"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Thermal expansion of materials",
+      "overview_en": "Most substances expand when temperature increases.",
+      "memory_cue_en": "মূল দৈর্ঘ্য ও তাপমাত্রা পরিবর্তন অনুযায়ী প্রসারণ।",
+      "description_blocks_en": [
+        {
+          "text": "দৈর্ঘ্য, ক্ষেত্রফল ও আয়তনের প্রসারণে আলাদা সহগ ব্যবহৃত হয়। ছোট তাপমাত্রা পরিসরে সহগ প্রায় ধ্রুব ধরা যায়; সব পদার্থে সব পরিসরে একই আচরণ হয় না।",
+          "pdf_page": 171,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_6_3_recall01",
+          "question": "রেললাইনে ফাঁক রাখা হয় কেন?",
+          "answer": "To allow room for thermal expansion."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_6_4",
@@ -11320,7 +12071,25 @@
       "formula_ids": [
         "latent_heat"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Change of status",
+      "overview_en": "দশা পরিবর্তনে তাপ বিনিময় হলেও তাপমাত্রা স্থির থাকতে পারে।",
+      "memory_cue_en": "দশা বদলালে Q=mL; শুধু তাপমাত্রা বদলালে Q=mcΔT।",
+      "description_blocks_en": [
+        {
+          "text": "নির্দিষ্ট চাপে বিশুদ্ধ পদার্থের গলন বা স্ফুটনের সময় শক্তি কণার বিন্যাস বদলাতে লাগে। এই তাপকে ভরপ্রতি প্রকাশ করলে সুপ্ততাপ পাওয়া যায়।",
+          "pdf_page": 180,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_6_4_recall01",
+          "question": "গলতে থাকা বরফে তাপ দিলে তাপমাত্রা কেন স্থির?",
+          "answer": "Energy is expended in change of state."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_6_5",
@@ -11546,7 +12315,25 @@
       "formula_ids": [
         "specific_heat"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "relative heat",
+      "overview_en": "Relative heat capacity is the heat required to raise the temperature of a unit mass by one kelvin.",
+      "memory_cue_en": "c is higher → ΔT is lower at the same heat.",
+      "description_blocks_en": [
+        {
+          "text": "For the same mass and the same heat, the temperature of a substance with more c increases less. C varies according to the substance and state.",
+          "pdf_page": 183,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_6_5_recall01",
+          "question": "What is one effect of water having a higher c?",
+          "answer": "তাপমাত্রা তুলনামূলক ধীরে বদলায়।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_6_6",
@@ -11752,7 +12539,25 @@
         "specific_heat",
         "latent_heat"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ক্যালোরিমিতির মূলনীতি",
+      "overview_en": "Calculation of total heat in discrete thermal exchange means energy conservation.",
+      "memory_cue_en": "ত্যাগ করা তাপ = গৃহীত তাপ, উপযুক্ত সীমায়।",
+      "description_blocks_en": [
+        {
+          "text": "Hot objects lose heat, cold objects and containers gain it. If there is corrosion or change in condition outside, they should also be considered.",
+          "pdf_page": 184,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_6_6_recall01",
+          "question": "মিশ্রণের হিসাবে পাত্রকে বাদ দেওয়া যায় সব সময়?",
+          "answer": "না; তার তাপধারণ ক্ষমতা উল্লেখযোগ্য হলে ধরতে হবে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_6_7",
@@ -11989,7 +12794,25 @@
       ],
       "memory_cue": "স্ফুটন তখনই, যখন বাষ্পচাপ বাইরের চাপের সমান।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Effect of pressure on melting and boiling points",
+      "overview_en": "চাপ বদলালে দশা পরিবর্তনের তাপমাত্রাও বদলাতে পারে।",
+      "memory_cue_en": "Evaporation occurs when the vapor pressure equals the external pressure.",
+      "description_blocks_en": [
+        {
+          "text": "বাইরের চাপ বাড়লে সাধারণত তরলের স্ফুটনাঙ্ক বাড়ে। বরফের ক্ষেত্রে চাপ বাড়ালে গলনাঙ্ক কমতে পারে; সব কঠিনের জন্য একই নিয়ম নয়।",
+          "pdf_page": 186,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_6_7_recall01",
+          "question": "Why is the boiling point of water low in high mountains?",
+          "answer": "Low air pressure."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_7_1",
@@ -12269,7 +13092,25 @@
         "period",
         "pendulum"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "simple pulse motion",
+      "overview_en": "In simple rhythmic motion acceleration is inversely proportional to displacement.",
+      "memory_cue_en": "sometimes faster; The repositioning effect is greater at the edges.",
+      "description_blocks_en": [
+        {
+          "text": "সাম্যাবস্থায় দ্রুতি সর্বোচ্চ এবং প্রান্তে শূন্য। ছোট কোণে সরল দোলকের গতি প্রায় SHM; তার সূত্রে ক্ষুদ্র-কোণ শর্ত আছে।",
+          "pdf_page": 193,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_7_1_recall01",
+          "question": "What is the equilibrium acceleration of SHM?",
+          "answer": "zero"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_7_2",
@@ -12563,7 +13404,25 @@
         "wave_speed",
         "period"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "তরঙ্গ",
+      "overview_en": "Waves can carry energy through periodic disturbances.",
+      "memory_cue_en": "One wavelength is advanced in one vibration.",
+      "description_blocks_en": [
+        {
+          "text": "মাধ্যমের কণার কম্পন ও তরঙ্গের অগ্রসর হওয়া আলাদা। অনুপ্রস্থ ও অনুদৈর্ঘ্য তরঙ্গে কম্পনের দিক তরঙ্গগতির তুলনায় আলাদা।",
+          "pdf_page": 195,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_7_2_recall01",
+          "question": "What is λ if the frequency is doubled and the speed is unchanged?",
+          "answer": "অর্ধেক।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_7_3",
@@ -12809,7 +13668,25 @@
         "echo",
         "wave_speed"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "শব্দ তরঙ্গ",
+      "overview_en": "শব্দ সাধারণত মাধ্যমে সংকোচন-প্রসারণের অনুদৈর্ঘ্য তরঙ্গ।",
+      "memory_cue_en": "Words take medium; Don't run in a vacuum.",
+      "description_blocks_en": [
+        {
+          "text": "Frequency is related to sharpness and intensity of energy flow. In echo, sound has to travel both ways.",
+          "pdf_page": 203,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_7_3_recall01",
+          "question": "Why divide the echo distance by 2?",
+          "answer": "The time is the total travel time."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_8_1",
@@ -13066,7 +13943,25 @@
       ],
       "memory_cue": "অদীপ্ত বস্তুকে দেখা যায় প্রতিফলিত আলোয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "The nature of light",
+      "overview_en": "আলোর সাহায্যে বস্তু দেখা যায় যখন সেখান থেকে আলো চোখে পৌঁছায়।",
+      "memory_cue_en": "Non-luminous objects are seen in reflected light.",
+      "description_blocks_en": [
+        {
+          "text": "Light can be emitted from a source or reflected from an object. Speed ​​of light, linear motion models, and wave-particle behavior are used in context.",
+          "pdf_page": 217,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_1_recall01",
+          "question": "What can be seen because the moon itself produces visible light?",
+          "answer": "না; প্রধানত সূর্যালোক প্রতিফলিত করে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_8_2",
@@ -13339,7 +14234,25 @@
       ],
       "memory_cue": "কোণ মাপো অভিলম্ব থেকে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "প্রতিফলন",
+      "overview_en": "In reflection light returns from a boundary through the previous medium.",
+      "memory_cue_en": "Angle measures from the perpendicular.",
+      "description_blocks_en": [
+        {
+          "text": "Angles of incidence and reflection are measured from the perpendicular and are equal. Regular reflection on smooth surfaces, diffuse reflection on uneven surfaces; Both mean rules locally.",
+          "pdf_page": 219,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_2_recall01",
+          "question": "আপতন কোণ ৩০° হলে প্রতিফলন কোণ কত?",
+          "answer": "৩০°।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_8_3",
@@ -13593,7 +14506,25 @@
       ],
       "memory_cue": "পর্দায় ধরা যায় না—অবাস্তব প্রতিবিম্ব।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "A mirror or a mirror",
+      "overview_en": "A plane mirror has an unreal, straight and uniform image.",
+      "memory_cue_en": "Not caught on screen—unreal reflection.",
+      "description_blocks_en": [
+        {
+          "text": "বস্তু ও প্রতিবিম্ব দর্পণ থেকে সমদূরে থাকে। বাস্তব রশ্মি নয়, প্রতিফলিত রশ্মির পশ্চাৎবর্ধিত অংশ মিলেছে বলে মনে হয়।",
+          "pdf_page": 223,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_3_recall01",
+          "question": "If the object is 2 m in front of the mirror, where is the reflection?",
+          "answer": "দর্পণের ২ m পেছনে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_8_4",
@@ -13780,7 +14711,25 @@
       "formula_ids": [
         "mirror"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "spherical mirror",
+      "overview_en": "A spherical mirror is part of the reflecting surface of the sphere.",
+      "memory_cue_en": "চিত্র আঁকার আগে অবতল না উত্তল চেনো।",
+      "description_blocks_en": [
+        {
+          "text": "Ray diagram can be done with major axis, pole, center of curvature and focus. In paraxial rays the focal distance is about half the radius of curvature.",
+          "pdf_page": 228,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_4_recall01",
+          "question": "গোলীয় দর্পণে প্যারাক্সিয়াল f ও R-এর সম্পর্ক কী?",
+          "answer": "f=R/২, সামঞ্জস্যপূর্ণ চিহ্নে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_8_5",
@@ -14033,7 +14982,25 @@
       "formula_ids": [
         "mirror"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "উত্তল আয়না",
+      "overview_en": "Convex mirror deflects incident rays.",
+      "memory_cue_en": "উত্তলে সাধারণ বাস্তব বস্তুর প্রতিবিম্ব ছোট ও অবাস্তব।",
+      "description_blocks_en": [
+        {
+          "text": "সাধারণ বাস্তব বস্তুর ক্ষেত্রে সোজা, ছোট ও অবাস্তব প্রতিবিম্ব পাওয়া যায়। বেশি এলাকা দেখা যায় বলে গাড়ির পাশের দর্পণে উপযোগী।",
+          "pdf_page": 229,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_5_recall01",
+          "question": "What are the advantages of convex mirror?",
+          "answer": "A wide field is seen."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_8_6",
@@ -14288,7 +15255,25 @@
       "formula_ids": [
         "mirror"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Concave spherical mirror",
+      "overview_en": "Concave mirrors can bring parallel near-axial light into focus.",
+      "memory_cue_en": "Object position is more important than focus.",
+      "description_blocks_en": [
+        {
+          "text": "If the position of the object changes, the reflection changes real-unreal and large-small. If the object is between the pole and the focus, there is a large unreal straight reflection.",
+          "pdf_page": 232,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_6_recall01",
+          "question": "ফোকাসের বাইরে বস্তুতে অবতল দর্পণ বাস্তব প্রতিবিম্ব দিতে পারে?",
+          "answer": "yes"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_8_7",
@@ -14439,7 +15424,25 @@
       ],
       "memory_cue": "বিবর্ধনের মান আকার, চিহ্ন অভিমুখ জানায়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "enlargement",
+      "overview_en": "রৈখিক বিবর্ধন প্রতিবিম্বের উচ্চতা ও বস্তুর উচ্চতার অনুপাত।",
+      "memory_cue_en": "Magnification value size, symbol indicates orientation.",
+      "description_blocks_en": [
+        {
+          "text": "Proportions with signs contain information about whether they are straight or inverted. Only values ​​greater than one mean greater, less than one means less.",
+          "pdf_page": 239,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_7_recall01",
+          "question": "বিবর্ধনের মান ০.৫ মানে কী?",
+          "answer": "প্রতিবিম্বের উচ্চতা বস্তুর অর্ধেক।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_8_8",
@@ -14681,7 +15684,25 @@
       ],
       "memory_cue": "প্রয়োজনীয় দৃশ্য → উপযুক্ত দর্পণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "আয়নার ব্যবহার",
+      "overview_en": "By choosing the type of mirror, its reflection and beam behavior are exploited.",
+      "memory_cue_en": "প্রয়োজনীয় দৃশ্য → উপযুক্ত দর্পণ।",
+      "description_blocks_en": [
+        {
+          "text": "উত্তল দর্পণ বিস্তৃত দৃশ্য দেখায়; অবতল দর্পণ উপযুক্ত অবস্থায় বড় প্রতিবিম্ব বা আলোকরশ্মি কেন্দ্রীভূত করতে পারে। সমতল দর্পণ সোজা সমান মাপের দৃশ্য দেয়।",
+          "pdf_page": 239,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_8_8_recall01",
+          "question": "Why is the face of the shaving mirror kept inside the focus?",
+          "answer": "সোজা বড় অবাস্তব প্রতিবিম্ব পেতে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_9_1",
@@ -14966,7 +15987,25 @@
         "snell",
         "refractive_index"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "আলোর প্রতিসরণ",
+      "overview_en": "Changing the medium changes the speed of light, and oblique incidence usually changes direction.",
+      "memory_cue_en": "গতি বদলায়; কম্পাঙ্ক একই থাকে।",
+      "description_blocks_en": [
+        {
+          "text": "প্রতিসরণে কম্পাঙ্ক অপরিবর্তিত থাকলেও তরঙ্গদৈর্ঘ্য বদলায়। বেশি প্রতিসরণাঙ্কের মাধ্যমে ঢুকলে আলো সাধারণত অভিলম্বের দিকে বেঁকে যায়।",
+          "pdf_page": 248,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_9_1_recall01",
+          "question": "Does the dip change direction along the perpendicular?",
+          "answer": "No, though the momentum may change."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_9_2",
@@ -15188,7 +16227,25 @@
       "formula_ids": [
         "critical_angle"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Total internal reflection",
+      "overview_en": "In total internal reflection, light is completely returned to the dense medium.",
+      "memory_cue_en": "Dense → thin and i>C—two conditions.",
+      "description_blocks_en": [
+        {
+          "text": "The angle of incidence must be greater than the angle of crisis when going from denser to thinner medium. At the critical angle the refracted ray passes along the boundary.",
+          "pdf_page": 253,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_9_2_recall01",
+          "question": "লঘু থেকে ঘন মাধ্যমে এই ঘটনা হয়?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_9_3",
@@ -15402,7 +16459,25 @@
       ],
       "memory_cue": "আলোর পথ নিয়ন্ত্রণই প্রয়োগের ভিত্তি।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Use of refraction",
+      "overview_en": "Refraction and total internal reflection are used in many optical systems.",
+      "memory_cue_en": "Controlling the path of light is the basis of application.",
+      "description_blocks_en": [
+        {
+          "text": "অপটিক্যাল ফাইবারে উপযুক্ত কোর-ক্ল্যাডিং সীমায় আলো বারবার প্রতিফলিত হয়ে যায়। প্রিজম ও লেন্স আলোর পথ বদলে চিত্র বা বর্ণালী তৈরি করে।",
+          "pdf_page": 257,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_9_3_recall01",
+          "question": "How is the refractive index of the core in an optical fiber compared to the cladding?",
+          "answer": "বেশি।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_9_4",
@@ -15663,7 +16738,25 @@
       "formula_ids": [
         "lens_power"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "লেন্সের প্রকারভেদ",
+      "overview_en": "The effect of convex and concave lenses depends on the refractive index of the surrounding medium.",
+      "memory_cue_en": "power 1/f; unit meter of f.",
+      "description_blocks_en": [
+        {
+          "text": "Convex lenses converge and concave lenses diverge in air. Determine the power of the lens by measuring the focal length in meters.",
+          "pdf_page": 260,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_9_4_recall01",
+          "question": "+২ D লেন্সের f কত?",
+          "answer": "+0.5 m."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_10_1",
@@ -15932,7 +17025,25 @@
       ],
       "memory_cue": "সমআধান বিকর্ষণ, বিপরীত আধান আকর্ষণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "charge or charge",
+      "overview_en": "Charge Positive or negative properties, which cause electrical action.",
+      "memory_cue_en": "Like charges repel, opposite charges attract.",
+      "description_blocks_en": [
+        {
+          "text": "The total positive and negative charges of a neutral object are equal. Electrons are transferred by simple friction or transport; The total infusion is saved.",
+          "pdf_page": 277,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_1_recall01",
+          "question": "Does neutral mean no conductive particles?",
+          "answer": "No; The net charge is zero."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_10_2",
@@ -16141,7 +17252,25 @@
       ],
       "memory_cue": "ইলেকট্রন গেল কোথায়, তা দিয়ে চিহ্ন বোঝো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Friction produces static electricity",
+      "overview_en": "Electron transfer by friction can lead to net static charge accumulation in the material.",
+      "memory_cue_en": "Understand the sign with where the electron went.",
+      "description_blocks_en": [
+        {
+          "text": "One object becomes positive when it loses electrons and negative when the other gains it. Friction does not create new total charge.",
+          "pdf_page": 279,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_2_recall01",
+          "question": "ইলেকট্রন গ্রহণ করলে বস্তু কী আধান পায়?",
+          "answer": "negative"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_10_3",
@@ -16365,7 +17494,25 @@
       ],
       "memory_cue": "পুনর্বিন্যাস আর নিট আধান পাওয়া এক নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "current induction",
+      "overview_en": "বাইরের আধানের প্রভাবে পরিবাহকের ভেতরের আধান পুনর্বিন্যস্ত হওয়াই তড়িৎ আবেশ।",
+      "memory_cue_en": "Restructuring is not the same as receiving net infusion.",
+      "description_blocks_en": [
+        {
+          "text": "স্পর্শ ছাড়াই কাছের ও দূরের অংশে আধানের ভারসাম্য বদলায়। আর্থিংসহ উপযুক্ত ধাপে স্থায়ী নিট আধানও দেওয়া যায়।",
+          "pdf_page": 281,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_3_recall01",
+          "question": "আবেশ ঘটাতে অবশ্যই স্পর্শ লাগে?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_10_4",
@@ -16663,7 +17810,25 @@
       "formula_ids": [
         "coulomb"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "কুলম্বের সূত্র",
+      "overview_en": "Coulomb's law gives the value of the force between fixed point charges.",
+      "memory_cue_en": "দূরত্ব দ্বিগুণ → বল এক-চতুর্থাংশ।",
+      "description_blocks_en": [
+        {
+          "text": "The force is proportional to the product of the charges and inversely proportional to the square of the distance. Consider the sign of infusion separately in determining the direction.",
+          "pdf_page": 285,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_4_recall01",
+          "question": "If both charges are doubled, how many times the force at the same distance?",
+          "answer": "চার গুণ।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_10_5",
@@ -16920,7 +18085,25 @@
       "formula_ids": [
         "electric_field"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "electric field",
+      "overview_en": "Electric field is a measure of the force on a single positive test charge.",
+      "memory_cue_en": "ক্ষেত্রের দিক ও আধানের চিহ্ন আলাদা রাখো।",
+      "description_blocks_en": [
+        {
+          "text": "The direction of the field is the direction of the positive test charge. A negative charge is in the opposite direction to the force field.",
+          "pdf_page": 288,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_5_recall01",
+          "question": "ঋণাত্মক q-এ E ডানে হলে বল কোন দিকে?",
+          "answer": "বামে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_10_6",
@@ -17146,7 +18329,25 @@
       ],
       "memory_cue": "ক্ষেত্র বলে বল/আধান; বিভব বলে শক্তি/আধান।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Current status",
+      "overview_en": "Electric potential is related to the electric potential of a single charge.",
+      "memory_cue_en": "force/influence in the field; Vibhava means energy/infusion.",
+      "description_blocks_en": [
+        {
+          "text": "The potential difference between two points tells the difference in the force of charge movement. Bihav scalar; Kshetra and Vibhava are not the same.",
+          "pdf_page": 292,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_6_recall01",
+          "question": "ভোল্টের সমতুল্য একক কী?",
+          "answer": "জুল প্রতি কুলম্ব।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_10_7",
@@ -17358,7 +18559,25 @@
       "formula_ids": [
         "capacitance"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "container",
+      "overview_en": "ধারক বিপরীত আধান আলাদা রেখে বৈদ্যুতিক শক্তি সঞ্চয় করে।",
+      "memory_cue_en": "ধারকত্বের একক ফ্যারাড।",
+      "description_blocks_en": [
+        {
+          "text": "ধারকত্ব Q/V দিয়ে প্রকাশ করা হয়। গঠন ও মধ্যবর্তী মাধ্যম বদলালে ধারকত্ব বদলাতে পারে।",
+          "pdf_page": 294,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_7_recall01",
+          "question": "একই ধারকত্বে V দ্বিগুণ করলে Q কী হয়?",
+          "answer": "double"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_10_8",
@@ -17570,7 +18789,25 @@
       ],
       "memory_cue": "কণা আহিত করো, ক্ষেত্র দিয়ে সরাও।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "স্থির বিদ্যুতের ব্যবহার",
+      "overview_en": "Particles and objects can be manipulated by exploiting the attraction-repulsion of static charges.",
+      "memory_cue_en": "Add particles, move them through the field.",
+      "description_blocks_en": [
+        {
+          "text": "ফটোকপি ও বৈদ্যুতিক ধূলি অপসারণে আধানের বিন্যাস গুরুত্বপূর্ণ। শুষ্ক পরিবেশে অনাকাঙ্ক্ষিত আধান জমে স্ফুলিঙ্গও হতে পারে।",
+          "pdf_page": 296,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_8_recall01",
+          "question": "Why are particles attracted to electrostatic dust collection?",
+          "answer": "To attract collectors with the help of fields."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_11_1",
@@ -17836,7 +19073,25 @@
       "formula_ids": [
         "current"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "electric current",
+      "overview_en": "Current is the rate of charge passing through a cross section.",
+      "memory_cue_en": "প্রচলিত I ও ইলেকট্রনের গতি বিপরীত।",
+      "description_blocks_en": [
+        {
+          "text": "প্রচলিত প্রবাহের দিক ধনাত্মক আধান চলার দিক ধরা হয়। ধাতুতে ইলেকট্রনের গড় সঞ্চালন তার বিপরীত দিকে।",
+          "pdf_page": 306,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_11_1_recall01",
+          "question": "প্রবাহের SI একক কী?",
+          "answer": "অ্যাম্পিয়ার।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_11_2",
@@ -18150,7 +19405,25 @@
         "series",
         "parallel"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Relationship between potential difference and current flow",
+      "overview_en": "V and I are proportional to ohmic conductance when the physical conditions are constant.",
+      "memory_cue_en": "ওমের সূত্রে তাপমাত্রাসহ শর্ত বজায় রাখো।",
+      "description_blocks_en": [
+        {
+          "text": "তাপমাত্রা বদলে রোধ বদলালে একটি স্থির R দিয়ে সব অবস্থার হিসাব চলে না। শ্রেণি সংযোগে I এবং সমান্তরালে V একই থাকে।",
+          "pdf_page": 309,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_11_2_recall01",
+          "question": "দুটি সমান R সমান্তরালে তুল্য রোধ কত?",
+          "answer": "R/2."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_11_3",
@@ -18388,7 +19661,25 @@
       "formula_ids": [
         "electric_power"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "তড়িৎ ক্ষমতা",
+      "overview_en": "বৈদ্যুতিক ক্ষমতা প্রতি সময়ে শক্তি রূপান্তরের হার।",
+      "memory_cue_en": "একই V ও একই I-তে রোধের প্রভাব একভাবে তুলনা নয়।",
+      "description_blocks_en": [
+        {
+          "text": "P=VI in DC; Pure ohmic resistors can also use I²R or V²/R. Compare which amounts are kept constant.",
+          "pdf_page": 322,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_11_3_recall01",
+          "question": "What is the power when R doubles at constant V?",
+          "answer": "অর্ধেক।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_11_4",
@@ -18593,7 +19884,25 @@
       "formula_ids": [
         "electric_energy"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "electricity",
+      "overview_en": "Electrical energy is the product of capacity and time of use.",
+      "memory_cue_en": "kWh শক্তি, kW ক্ষমতা।",
+      "description_blocks_en": [
+        {
+          "text": "kW ও ঘণ্টায় হিসাব করলে kWh পাওয়া যায়। পরিবহনে একই ক্ষমতায় বেশি ভোল্টেজে প্রবাহ কমালে তারের I²R ক্ষতি কমতে পারে।",
+          "pdf_page": 324,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_11_4_recall01",
+          "question": "How many joules in 1 kWh?",
+          "answer": "৩.৬×১০⁶ J।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_11_5",
@@ -18828,7 +20137,25 @@
       ],
       "memory_cue": "ভেজা অবস্থা শরীরের কার্যকর রোধ কমিয়ে ঝুঁকি বাড়াতে পারে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বিদ্যুতের নিরাপদ ব্যবহার",
+      "overview_en": "নিরোধন, আর্থিং ও সঠিক সুরক্ষাযন্ত্র বৈদ্যুতিক ঝুঁকি কমাতে সাহায্য করে।",
+      "memory_cue_en": "Wet conditions can increase the risk by reducing the body's effective resistance.",
+      "description_blocks_en": [
+        {
+          "text": "ফিউজ বা সার্কিট ব্রেকার অতিপ্রবাহে বিচ্ছিন্ন করে; আর্থিং ত্রুটিপ্রবাহের পথ দিতে পারে। এগুলো যথাযথ নকশা ও স্থাপনের অংশ।",
+          "pdf_page": 325,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_11_5_recall01",
+          "question": "Fuse is usually placed in which wire?",
+          "answer": "লাইভ বা ফেজ তারে, উপযুক্ত বর্তনী নকশায়।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_11_6",
@@ -19061,7 +20388,25 @@
       "formula_ids": [
         "parallel"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Home circuit design",
+      "overview_en": "Home appliances are usually connected in parallel.",
+      "memory_cue_en": "সমান্তরালে স্বাধীন শাখা, একই V।",
+      "description_blocks_en": [
+        {
+          "text": "Each branch receives approximately the same supply voltage and separate control is possible. Live, neutral and earth functions are different.",
+          "pdf_page": 328,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_11_6_recall01",
+          "question": "Home lamps are not placed in the class why?",
+          "answer": "একটির পরিবর্তন বা বিচ্ছিন্নতা অন্যগুলোর কাজকে প্রভাবিত করত।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_12_1",
@@ -19281,7 +20626,25 @@
       ],
       "memory_cue": "একটি সাধারণ চুম্বকের দুই মেরু আলাদা টুকরো করে বিচ্ছিন্ন করা যায় না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "magnet",
+      "overview_en": "চুম্বকের উত্তর ও দক্ষিণ মেরু থাকে এবং তার চারপাশে চৌম্বক ক্ষেত্র তৈরি হয়।",
+      "memory_cue_en": "একটি সাধারণ চুম্বকের দুই মেরু আলাদা টুকরো করে বিচ্ছিন্ন করা যায় না।",
+      "description_blocks_en": [
+        {
+          "text": "সমমেরু বিকর্ষণ ও বিপরীত মেরু আকর্ষণ করে। দণ্ডচুম্বক ভাঙলে সাধারণত প্রতিটি টুকরোয় আবার দুই মেরু পাওয়া যায়।",
+          "pdf_page": 336,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_12_1_recall01",
+          "question": "What is the direction of the field lines outside the magnet?",
+          "answer": "উত্তর থেকে দক্ষিণ মেরুর দিকে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_12_2",
@@ -19562,7 +20925,25 @@
         "flux",
         "faraday"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বিদ্যুতের চৌম্বক ক্রিয়া",
+      "overview_en": "Current creates a magnetic field and the field can induce force in the current carrying wire.",
+      "memory_cue_en": "flow → field; Changed flux → emf.",
+      "description_blocks_en": [
+        {
+          "text": "সোজা তার ও কুণ্ডলীর ক্ষেত্রের গঠন আলাদা। মোটরে চৌম্বক বল কাজে লাগে; জেনারেটরে পরিবর্তনশীল ফ্লাক্স থেকে আবেশ ঘটে।",
+          "pdf_page": 336,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_12_2_recall01",
+          "question": "প্রবাহের দিক পাল্টালে তারের চারপাশের ক্ষেত্রের দিক কী হয়?",
+          "answer": "turns upside down"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_13_1",
@@ -19812,7 +21193,25 @@
       "formula_ids": [
         "decay"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "radioactivity",
+      "overview_en": "Radioactivity is the spontaneous decay of unstable nuclei.",
+      "memory_cue_en": "এক অর্ধায়ুতে প্রত্যাশিত অবশিষ্ট অর্ধেক।",
+      "description_blocks_en": [
+        {
+          "text": "আলফা, বিটা ও গামার প্রকৃতি ও ভেদনক্ষমতা ভিন্ন। বড় নমুনার ক্ষয় পরিসংখ্যানগত নিয়ম মানে; অর্ধায়ু প্রতিটি নিউক্লিয়াসের নির্দিষ্ট আয়ু নয়।",
+          "pdf_page": 353,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_13_1_recall01",
+          "question": "দুই অর্ধায়ু পরে কত অংশ থাকে?",
+          "answer": "প্রত্যাশিতভাবে এক-চতুর্থাংশ।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_13_2",
@@ -20046,7 +21445,25 @@
       ],
       "memory_cue": "উপাদান বদল → ছোট আকারে বেশি কাজ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ইলেকট্রনিকসের ক্রমবিকাশ",
+      "overview_en": "ইলেকট্রনিকসের বিকাশে ভ্যাকুয়াম টিউব থেকে অর্ধপরিবাহক ও সমন্বিত বর্তনী এসেছে।",
+      "memory_cue_en": "Material change → more work in smaller size.",
+      "description_blocks_en": [
+        {
+          "text": "Smaller components make multitasking easier on a single chip. Compare device history with changes in signal handling, size and power consumption.",
+          "pdf_page": 359,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_13_2_recall01",
+          "question": "What is the full meaning of IC?",
+          "answer": "Integrated Circuit বা সমন্বিত বর্তনী।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_13_3",
@@ -20304,7 +21721,25 @@
       ],
       "memory_cue": "অ্যানালগ ধারাবাহিক, ডিজিটাল স্তরভিত্তিক উপস্থাপন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যানালগ ও ডিজিটাল ইলেকট্রনিকস",
+      "overview_en": "অ্যানালগ সংকেত ধারাবাহিক মান নেয়; ডিজিটাল সংকেত বিচ্ছিন্ন স্তরে তথ্য প্রকাশ করে।",
+      "memory_cue_en": "Analog sequential, digital layered representation.",
+      "description_blocks_en": [
+        {
+          "text": "In the binary system, data is organized by 0's and 1's. Digital means that time or voltage are completely discrete in every sense—not such a simple concept; The level of information is key here.",
+          "pdf_page": 361,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_13_3_recall01",
+          "question": "How many binary values ​​are in a bit?",
+          "answer": "দুটি—০ বা ১।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_13_4",
@@ -20572,7 +22007,25 @@
       ],
       "memory_cue": "n/p দিয়ে বাহক বোঝায়, সম্পূর্ণ পদার্থের নিট আধান নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "semiconductor",
+      "overview_en": "The conductivity of a semiconductor can be controlled.",
+      "memory_cue_en": "n/p refers to the carrier, not the net infusion of the entire substance.",
+      "description_blocks_en": [
+        {
+          "text": "In doping, n-type electrons and p-type holes are the majority carriers. A p–n junction diode allows relatively simple current in one direction.",
+          "pdf_page": 362,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_13_4_recall01",
+          "question": "What is the majority carrier in p-type?",
+          "answer": "hole"
+        }
+      ]
     }
   ],
   "source_math_regions": [

@@ -373,6 +373,22 @@
           "value": "P₁V₁/T₁ = P₂V₂/T₂",
           "unit": "T in Kelvin"
         }
+      ],
+      "memory_cue_en": "কোনটি স্থির তা সূত্রের অংশ।\nগ্যাস সূত্র (Gas Laws): P₁V₁/T₁ = P₂V₂/T₂ [T in Kelvin]",
+      "description_blocks_en": [
+        {
+          "text": "T in Boyle, p in Charles and V in pressure law are constant at fixed mass. Kelvin must be used.",
+          "pdf_page": 336,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_1_recall01",
+          "question": "স্থির T-তে V অর্ধেক হলে p কী হয়?",
+          "answer": "double, in ideal gases."
+        }
       ]
     },
     {
@@ -628,6 +644,22 @@
           "label_en": "Ideal Gas",
           "value": "PV = nRT = (m/M)RT",
           "unit": "R = 8.314 J/mol·K"
+        }
+      ],
+      "memory_cue_en": "Unit consistency and standard model conditions.\nIdeal Gas: PV = nRT = (m/M)RT [R = 8.314 J/mol·K]",
+      "description_blocks_en": [
+        {
+          "text": "p পরম চাপ, T কেলভিন এবং n মোল। বাস্তব গ্যাস বিশেষ করে উচ্চ চাপ বা ঘনীভবনের কাছে বিচ্যুত হতে পারে।",
+          "pdf_page": 342,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_2_recall01",
+          "question": "1 mol or 1 kg—n which one?",
+          "answer": "number of moles."
         }
       ]
     },
@@ -915,6 +947,22 @@
           "label_en": "Kinetic Theory",
           "value": "P = ⅓ρc²; c_rms = √(3RT/M)",
           "unit": "Ek = (3/2)kT"
+        }
+      ],
+      "memory_cue_en": "এলোমেলো গড়ে বেগ শূন্য হতে পারে, RMS নয়।\nগতিতত্ত্ব (Kinetic Theory): P = ⅓ρc²; c_rms = √(3RT/M) [Ek = (3/2)kT]",
+      "description_blocks_en": [
+        {
+          "text": "In the ideal model p=⅓ρ⟨v²⟩ and the mean transfer kinetic energy is proportional to T . RMS speed is not the same as average speed.",
+          "pdf_page": 346,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_3_recall01",
+          "question": "Why is the gas pressure even if the average velocity is zero?",
+          "answer": "Particles have separate motions and collisions."
         }
       ]
     },
@@ -1225,6 +1273,22 @@
           "label_en": "RH",
           "value": "RH = (f / F) × 100%",
           "unit": "%"
+        }
+      ],
+      "memory_cue_en": "Comparison of saturation at the same T\nRelative humidity (RH): RH = (f / F) × 100% [%]",
+      "description_blocks_en": [
+        {
+          "text": "আপেক্ষিক আর্দ্রতা একই তাপমাত্রায় প্রকৃত বাষ্পচাপকে সম্পৃক্ত বাষ্পচাপের সঙ্গে তুলনা করে। তাপমাত্রা বদলালে একই বাষ্পের পরিমাণেও অনুপাত বদলায়।",
+          "pdf_page": 353,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_4_recall01",
+          "question": "আপেক্ষিক আর্দ্রতা ১০০% মানে কী?",
+          "answer": "ঐ তাপমাত্রায় প্রায় সম্পৃক্ত অবস্থা।"
         }
       ]
     },
@@ -1549,6 +1613,22 @@
           "value": "E = eσT⁴",
           "unit": "σ = 5.67×10⁻⁸ W/m²K⁴"
         }
+      ],
+      "memory_cue_en": "T in Kelvin; Emitted and net power are different.\nEmissivity formula (Stefan-Boltzmann): E = eσT⁴ [σ = 5.67×10⁻⁸ W/m²K⁴]",
+      "description_blocks_en": [
+        {
+          "text": "An ideal blackbody absorbs all incident radiation. The fourth power of absolute temperature is important in total emission.",
+          "pdf_page": 363,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_5_recall01",
+          "question": "What formula means the total emission of ideal black matter?",
+          "answer": "Stefan-Boltzmann formula."
+        }
       ]
     },
     {
@@ -1822,6 +1902,22 @@
           "label_en": "Boyle's Law",
           "value": "P × V = constant",
           "unit": "T = constant"
+        }
+      ],
+      "memory_cue_en": "Mole is constant and temperature is almost constant.\nBoyle's Law: P × V = constant [T = constant]",
+      "description_blocks_en": [
+        {
+          "text": "প্রতিটি অবস্থায় সাম্যপাঠ নিয়ে pV তুলনা করো। গেজ চাপের বদলে প্রয়োজনীয় পরম চাপ ব্যবহার করতে হয়।",
+          "pdf_page": 368,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_6_recall01",
+          "question": "p বনাম ১/V গ্রাফ আদর্শভাবে কেমন?",
+          "answer": "straight line"
         }
       ]
     },
@@ -2108,6 +2204,22 @@
           "label_en": "Cooling Law",
           "value": "dQ/dt ∝ (T - T₀)",
           "unit": "S in J/(kg·K)"
+        }
+      ],
+      "memory_cue_en": "Compare rates at the same temperature.\nCooling Law: dQ/dt ∝ (T - T₀) [S in J/(kg·K)]",
+      "description_blocks_en": [
+        {
+          "text": "At the same temperature, in the same vessel and environment, the rate of heat loss is calculated assuming comparability. The temperature of the container and the stability of the environment are important.",
+          "pdf_page": 371,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_7_recall01",
+          "question": "What difference does Newton's law of cooling best approximate?",
+          "answer": "ছোট তাপমাত্রা পার্থক্য ও নিয়ন্ত্রিত পরিবেশে।"
         }
       ]
     }

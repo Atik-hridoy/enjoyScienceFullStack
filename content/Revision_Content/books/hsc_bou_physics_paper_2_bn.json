@@ -27,7 +27,8 @@
       "pdf_page_start": 11,
       "pdf_page_end": 68,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "constant current"
     },
     {
       "chapter_id": "hsc_bou_physics_paper_2_bn_ch02",
@@ -36,7 +37,8 @@
       "pdf_page_start": 69,
       "pdf_page_end": 98,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "let's go"
     },
     {
       "chapter_id": "hsc_bou_physics_paper_2_bn_ch03",
@@ -45,7 +47,8 @@
       "pdf_page_start": 99,
       "pdf_page_end": 145,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Magnetic action of current"
     },
     {
       "chapter_id": "hsc_bou_physics_paper_2_bn_ch04",
@@ -54,7 +57,8 @@
       "pdf_page_start": 146,
       "pdf_page_end": 168,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Electromagnetic induction and directional flux"
     },
     {
       "chapter_id": "hsc_bou_physics_paper_2_bn_ch05",
@@ -63,7 +67,8 @@
       "pdf_page_start": 169,
       "pdf_page_end": 192,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "চুম্বকত্ব"
     },
     {
       "chapter_id": "hsc_bou_physics_paper_2_bn_ch06",
@@ -72,7 +77,8 @@
       "pdf_page_start": 193,
       "pdf_page_end": 256,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "জ্যামিতিক আলোক বিজ্ঞান"
     },
     {
       "chapter_id": "hsc_bou_physics_paper_2_bn_ch07",
@@ -81,7 +87,8 @@
       "pdf_page_start": 257,
       "pdf_page_end": 289,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "ভৌত আলোক বিজ্ঞান"
     },
     {
       "chapter_id": "hsc_bou_physics_paper_2_bn_ch08",
@@ -90,7 +97,8 @@
       "pdf_page_start": 290,
       "pdf_page_end": 334,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Modern physics"
     },
     {
       "chapter_id": "hsc_bou_physics_paper_2_bn_ch09",
@@ -99,7 +107,8 @@
       "pdf_page_start": 335,
       "pdf_page_end": 372,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Nuclear Physics"
     },
     {
       "chapter_id": "hsc_bou_physics_paper_2_bn_ch10",
@@ -108,7 +117,8 @@
       "pdf_page_start": 373,
       "pdf_page_end": 427,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Electronics"
     },
     {
       "chapter_id": "hsc_bou_physics_paper_2_bn_ch11",
@@ -117,7 +127,8 @@
       "pdf_page_start": 428,
       "pdf_page_end": 446,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Astrophysics"
     }
   ],
   "chapter_guides": [
@@ -789,7 +800,25 @@
       "formula_ids": [
         "coulomb"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Adhan: Coulomb's law",
+      "overview_en": "কুলম্বের সূত্র স্থির বিন্দু আধানের মধ্যকার বৈদ্যুতিক বল দেয়।",
+      "memory_cue_en": "একটি বল নয়, সব উৎসের অবদান যোগ।",
+      "description_blocks_en": [
+        {
+          "text": "মান আধানের গুণফলের সমানুপাতিক ও দূরত্বের বর্গের ব্যস্তানুপাতিক। দিক আধানের চিহ্ন থেকে এবং একাধিক বল ভেক্টর যোগে নির্ণয় করো।",
+          "pdf_page": 11,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_1_1_recall01",
+          "question": "How much is the distance tripled?",
+          "answer": "এক-নবমাংশ।"
+        }
+      ]
     },
     {
       "number": "1.2",
@@ -1140,7 +1169,25 @@
       "formula_ids": [
         "electric_field"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Electric field: The strength of the electric field and the potential of the electric field",
+      "overview_en": "ক্ষেত্র একক আধানে বল এবং বিভব একক আধানের শক্তির পরিমাপ।",
+      "memory_cue_en": "বল-আধান ও শক্তি-আধান আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "Field vectors, scalars. In constant electric field E=−grad V; The potential decreases towards the field.",
+          "pdf_page": 20,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_1_2_recall01",
+          "question": "In which direction is the force E on the negative charge at the same point?",
+          "answer": "on the opposite side."
+        }
+      ]
     },
     {
       "number": "1.3",
@@ -1450,7 +1497,25 @@
       "formula_ids": [
         "dipole_torque"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Current is bipolar",
+      "overview_en": "তড়িৎ দ্বিমেরু সমান বিপরীত দুই আধানের ক্ষুদ্র ব্যবধানের বিন্যাস।",
+      "memory_cue_en": "দ্বিমেরুর নিট আধান শূন্য, ক্ষেত্রপ্রভাব শূন্য নয়।",
+      "description_blocks_en": [
+        {
+          "text": "The dipole current p=qℓ is negative to positive. A torque can exist even if the total force is zero in case of homogeneity.",
+          "pdf_page": 37,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_1_3_recall01",
+          "question": "দ্বিমেরু ভ্রামকের একক কী?",
+          "answer": "C m।"
+        }
+      ]
     },
     {
       "number": "1.4",
@@ -1753,7 +1818,25 @@
         "capacitance",
         "parallel_plate"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "container",
+      "overview_en": "Capacitance is the ratio of charge to potential difference.",
+      "memory_cue_en": "The container and the current infusion are not the same.",
+      "description_blocks_en": [
+        {
+          "text": "রৈখিক ধারকে C=Q/V গঠনের ধর্ম। সমান্তরাল পাতের আদর্শ মডেলে ক্ষেত্রফল ও মাধ্যম বাড়লে C বাড়ে, দূরত্ব বাড়লে কমে।",
+          "pdf_page": 44,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_1_4_recall01",
+          "question": "What is the SI unit of capacitance?",
+          "answer": "ফ্যারাড।"
+        }
+      ]
     },
     {
       "number": "1.5",
@@ -2070,7 +2153,25 @@
       "formula_ids": [
         "capacitor_energy"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Container: Insertion and strength of container",
+      "overview_en": "Equal Q or equal V in the capacitor connection gives comparable capacitance.",
+      "memory_cue_en": "রোধের সংযোগসূত্রের সঙ্গে ধারকের সূত্র উল্টোভাবে মেলে।",
+      "description_blocks_en": [
+        {
+          "text": "শ্রেণিতে বিপরীতগুলোর যোগ, সমান্তরালে সরাসরি যোগ হয়। সঞ্চিত শক্তি ½CV²; battery যুক্ত না বিচ্ছিন্ন তা পরিবর্তনের হিসাবে গুরুত্বপূর্ণ।",
+          "pdf_page": 47,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_1_5_recall01",
+          "question": "How many parallels are two equal C?",
+          "answer": "২C।"
+        }
+      ]
     },
     {
       "number": "1.6",
@@ -2383,7 +2484,25 @@
       "formula_ids": [
         "gauss_electric"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "গাউসের সূত্র",
+      "overview_en": "গাউসের সূত্র বন্ধ পৃষ্ঠের মোট বৈদ্যুতিক ফ্লাক্সকে আবদ্ধ আধানের সঙ্গে যুক্ত করে।",
+      "memory_cue_en": "closed surface; closed infusion",
+      "description_blocks_en": [
+        {
+          "text": "শূন্যস্থানে ∮E·dA=Qenc/ε₀। বাইরে থাকা আধান স্থানীয় E বদলালেও মোট আবদ্ধ আধানের হিসাবে যোগ হয় না।",
+          "pdf_page": 55,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_1_6_recall01",
+          "question": "If the bound charge is zero, E is zero everywhere?",
+          "answer": "No; Only the total flux is zero."
+        }
+      ]
     },
     {
       "number": "1.7",
@@ -2643,7 +2762,25 @@
       "formula_ids": [
         "gauss_electric"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Gauss's Law: Its Uses",
+      "overview_en": "The field is easily determined by Gauss's formula in appropriate symmetry.",
+      "memory_cue_en": "সূত্র সর্বজনীন, সহজ গণনা সমমিতিনির্ভর।",
+      "description_blocks_en": [
+        {
+          "text": "গোলীয়, নলীয় বা সমতল সমমিতি দেখে Gaussian surface বেছে নাও। সমমিতি ছাড়া সূত্র সত্য থাকলেও E-কে integral-এর বাইরে নেওয়া যায় না।",
+          "pdf_page": 60,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_1_7_recall01",
+          "question": "স্থির তড়িতে পরিবাহকের ভেতরে ক্ষেত্র কেমন?",
+          "answer": "zero in the electrostatic equation."
+        }
+      ]
     },
     {
       "number": "2.1",
@@ -2884,7 +3021,25 @@
         "ohms_law",
         "resistance_temperature"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Effect of temperature on resistance : Joule's thermal action",
+      "overview_en": "Conductor resistance can change with temperature.",
+      "memory_cue_en": "তাপমাত্রা সহগ পদার্থভেদে ভিন্ন।",
+      "description_blocks_en": [
+        {
+          "text": "সীমিত পরিসরে R=R₀[১+αΔT] সন্নিকর্ষ ব্যবহার হয়। ধাতুতে সাধারণত তাপমাত্রা বাড়লে রোধ বাড়ে; অর্ধপরিবাহকে একই সাধারণ নিয়ম চলে না।",
+          "pdf_page": 69,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_2_1_recall01",
+          "question": "Ohm's formula to keep the temperature constant why?",
+          "answer": "To keep resistance changes separate."
+        }
+      ]
     },
     {
       "number": "2.2",
@@ -3168,7 +3323,25 @@
       "formula_ids": [
         "joule_heat"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "জুলের তাপ উৎপাদন সূত্র",
+      "overview_en": "When current flows through a resistor, electrical energy is converted into heat.",
+      "memory_cue_en": "Flux errors due to the I² effect have a large effect.",
+      "description_blocks_en": [
+        {
+          "text": "Q=I²Rt at constant I,R. Power must be added over time to the variable sum.",
+          "pdf_page": 71,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_2_2_recall01",
+          "question": "I দ্বিগুণ হলে একই R,t-তে তাপ কত গুণ?",
+          "answer": "চার গুণ।"
+        }
+      ]
     },
     {
       "number": "2.3",
@@ -3430,7 +3603,25 @@
       "formula_ids": [
         "cell_terminal"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "তড়িৎ কোষ : কোষের সন্নিবেশ",
+      "overview_en": "বাস্তব তড়িৎ কোষে emf ও অভ্যন্তরীণ রোধ থাকে।",
+      "memory_cue_en": "emf ও চলমান terminal voltage সব সময় সমান নয়।",
+      "description_blocks_en": [
+        {
+          "text": "The terminal voltage is usually ε−Ir during conduction. Specify the condition of equal cells in cell class or parallel connection.",
+          "pdf_page": 76,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_2_3_recall01",
+          "question": "খোলা বর্তনীতে I≈০ হলে V কেমন?",
+          "answer": "আদর্শভাবে emf-এর সমান।"
+        }
+      ]
     },
     {
       "number": "2.4",
@@ -3709,7 +3900,25 @@
       ],
       "memory_cue": "ঋণাত্মক I মানে আসল দিক অনুমানের বিপরীত।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "কির্শফের সূত্র : হুইটস্টোন ব্রীজ নীতি",
+      "overview_en": "Kirchhoff's junction formula follows the induction and loop formula for energy calculations.",
+      "memory_cue_en": "A negative I means the opposite of the original direction hypothesis.",
+      "description_blocks_en": [
+        {
+          "text": "Maintain direction of catch flow. In Wheatstone bridge equilibrium the flow in the middle branch is zero and the arm ratio matches.",
+          "pdf_page": 82,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_2_4_recall01",
+          "question": "What is the current in the galvanometer at the null state of the bridge?",
+          "answer": "zero"
+        }
+      ]
     },
     {
       "number": "2.5",
@@ -3948,7 +4157,25 @@
       "formula_ids": [
         "shunt_resistance"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "শান্ট",
+      "overview_en": "The shunt diverts most of the current through a low resistance in parallel with the galvanometer.",
+      "memory_cue_en": "অ্যামিটার বানাতে সমান্তরাল শান্ট।",
+      "description_blocks_en": [
+        {
+          "text": "দুই শাখায় একই V থাকে; IgG=(I−Ig)S থেকে শান্টের মান পাওয়া যায়। এতে যন্ত্রের প্রবাহপরিসর বাড়ে।",
+          "pdf_page": 86,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_2_5_recall01",
+          "question": "Does the shunt resistance need to be bigger or smaller?",
+          "answer": "তুলনামূলক ছোট।"
+        }
+      ]
     },
     {
       "number": "2.6",
@@ -4208,7 +4435,25 @@
       ],
       "memory_cue": "সাম্যপাঠে পরীক্ষিত শাখায় প্রবাহ শূন্য বা নগণ্য।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Meter Bridge, Post Office Box and Potentiometer",
+      "overview_en": "Meter bridges, post office boxes and potentiometers compare in the null method.",
+      "memory_cue_en": "সাম্যপাঠে পরীক্ষিত শাখায় প্রবাহ শূন্য বা নগণ্য।",
+      "description_blocks_en": [
+        {
+          "text": "The impedance ratio of the bridge, the voltage drop according to the length of the homogeneous wire in the potentiometer. Cable balance and constant driver current are essential.",
+          "pdf_page": 89,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_2_6_recall01",
+          "question": "পোটেনশিওমিটারে balance length কী নির্দেশ করে?",
+          "answer": "পরীক্ষিত emf বা বিভবের তুলনামূলক মান।"
+        }
+      ]
     },
     {
       "number": "2.7",
@@ -4436,7 +4681,25 @@
         "electric_energy",
         "specific_heat"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Practical : Determination of heat mechanical equivalent",
+      "overview_en": "The mechanical equivalent of heat is determined by comparing electrical work and calorimetric heat.",
+      "memory_cue_en": "SI-তে কাজ ও তাপ দুটোই জুল।",
+      "description_blocks_en": [
+        {
+          "text": "Calculate the heat rise of the liquid and container with VIt. The difference between bias and singularity has to be corrected outside.",
+          "pdf_page": 94,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_2_7_recall01",
+          "question": "What kind of mistake will happen if the unit does not match?",
+          "answer": "জুল ও ক্যালরির মানকে একই ধরে ভুল অনুপাত আসবে।"
+        }
+      ]
     },
     {
       "number": "3.1",
@@ -4707,7 +4970,25 @@
       ],
       "memory_cue": "প্রবাহ চৌম্বক ক্ষেত্রের উৎস।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "তড়িৎ প্রবাহের ফলে সৃষ্ট চৌম্বক ক্ষেত্র : ওয়েবস্টেডের পরীক্ষা",
+      "overview_en": "Woerstedt's experiment showed the magnetic effect of bending a compass next to a conducting wire.",
+      "memory_cue_en": "The current is the source of the magnetic field.",
+      "description_blocks_en": [
+        {
+          "text": "Reversing the flow also reverses the distraction. The field of straight wire is circular around the wire.",
+          "pdf_page": 99,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_1_recall01",
+          "question": "How to understand the direction of field of straight wire?",
+          "answer": "ডানহাতের গ্রিপ নিয়মে।"
+        }
+      ]
     },
     {
       "number": "3.2",
@@ -4991,7 +5272,25 @@
       "formula_ids": [
         "biot_savart"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Bion-Sauvant's law and Ampere's law",
+      "overview_en": "বিয়ো-স্যাভাঁ ও অ্যাম্পিয়ারের নিয়ম স্থির প্রবাহের চৌম্বক ক্ষেত্রের সম্পর্ক দেয়।",
+      "memory_cue_en": "অ্যাম্পিয়ারের সরল রূপ স্থির প্রবাহের জন্য।",
+      "description_blocks_en": [
+        {
+          "text": "In Biot–Savart, the contribution of small fluxes is added. In the magnetostatic Ampère law the line integral of the field in a closed path is associated with the enclosed flux.",
+          "pdf_page": 103,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_2_recall01",
+          "question": "সূত্রে dℓ ও r সমান্তরাল হলে Biot–Savart অবদান কত?",
+          "answer": "zero"
+        }
+      ]
     },
     {
       "number": "3.3",
@@ -5305,7 +5604,25 @@
       "formula_ids": [
         "long_wire_field"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Application of minus-savant formula",
+      "overview_en": "In suitable geometry the flow field is obtained by simple formulas.",
+      "memory_cue_en": "জ্যামিতির সীমা: দীর্ঘ তার বা আদর্শ সোলেনয়েড।",
+      "description_blocks_en": [
+        {
+          "text": "B∝I/r in long straight wires; As the radius at the center of the circular loop increases, the area decreases. The ideal internal field of a solenoid depends on the number of turns per length.",
+          "pdf_page": 106,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_3_recall01",
+          "question": "How much does B double the distance from the long wire?",
+          "answer": "অর্ধেক।"
+        }
+      ]
     },
     {
       "number": "3.4",
@@ -5566,7 +5883,25 @@
       "formula_ids": [
         "lorentz"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Dynamic charge in magnetic field : Lorentz force",
+      "overview_en": "Lorentz force is the combined effect of electric and magnetic fields.",
+      "memory_cue_en": "চৌম্বক বল দিক বদলায়, সরাসরি দ্রুতি নয়।",
+      "description_blocks_en": [
+        {
+          "text": "F=q(E+v×B)। কেবল চৌম্বক অংশ বেগের লম্ব বলে কাজ করে না; সমবৈশিষ্ট্যের B-তে উপযুক্ত চলন বৃত্ত বা হেলিক্স হতে পারে।",
+          "pdf_page": 111,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_4_recall01",
+          "question": "v সমান্তরাল B হলে চৌম্বক বল কত?",
+          "answer": "zero"
+        }
+      ]
     },
     {
       "number": "3.5",
@@ -5810,7 +6145,25 @@
       "formula_ids": [
         "hall_coefficient"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "হল প্রভাব",
+      "overview_en": "The Hall effect causes the cross-sectional potential difference of the conducting material.",
+      "memory_cue_en": "একক-বাহক মডেলে RH=১/(nq)।",
+      "description_blocks_en": [
+        {
+          "text": "চৌম্বক বল বাহককে পাশে সরিয়ে transverse electric field গড়ে তোলে। চিহ্ন থেকে সংখ্যাগরিষ্ঠ বাহকের তথ্য পাওয়া যেতে পারে।",
+          "pdf_page": 114,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_5_recall01",
+          "question": "What is the sign of the Hall coefficient in the electron beam?",
+          "answer": "Negative in prescribed conventional manner."
+        }
+      ]
     },
     {
       "number": "3.6",
@@ -6106,7 +6459,25 @@
         "wire_force",
         "coil_torque"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Force and torque on conductors and coils in magnetic fields",
+      "overview_en": "A magnetic field can cause a force on the conducting wire and a torque on the coil.",
+      "memory_cue_en": "Torque is the angle with the perpendicular, not with the surface.",
+      "description_blocks_en": [
+        {
+          "text": "In case of symmetry, the net force of the full loop is zero, but there is a rotational effect. The angle with the normal of the coil is to be used.",
+          "pdf_page": 118,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_6_recall01",
+          "question": "What is the magnetic field of the loop?",
+          "answer": "NIA, perpendicular direction."
+        }
+      ]
     },
     {
       "number": "3.7",
@@ -6342,7 +6713,25 @@
       ],
       "memory_cue": "মডেলের ব্যাখ্যা ও প্রকৃত গঠন আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "The magnetic field created by the orbiting electrons",
+      "overview_en": "কক্ষীয় আধানকে ধ্রুপদি মডেলে ক্ষুদ্র প্রবাহলুপ হিসেবে দেখা যায়।",
+      "memory_cue_en": "The interpretation of the model and the actual structure are different.",
+      "description_blocks_en": [
+        {
+          "text": "এতে চৌম্বক ভ্রামক ও কৌণিক ভরবেগের সম্পর্ক বোঝানো হয়। প্রকৃত ইলেকট্রনের পরমাণবিক আচরণ কোয়ান্টাম মডেলনির্ভর; গ্রহীয় কক্ষপথের ছবি আক্ষরিক নয়।",
+          "pdf_page": 122,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_7_recall01",
+          "question": "What is the direction of current in the rotating negative charge?",
+          "answer": "Reverse the flow of infusion."
+        }
+      ]
     },
     {
       "number": "3.8",
@@ -6634,7 +7023,25 @@
       "formula_ids": [
         "coil_torque"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "গ্যালভানোমিটার: চল কু-লী গ্যালভানোমিটার",
+      "overview_en": "The current coil galvanometer uses the equation of magnetic torque and restoring torque.",
+      "memory_cue_en": "মাপা সংকেত হলো বিক্ষেপ, উৎস হলো প্রবাহ।",
+      "description_blocks_en": [
+        {
+          "text": "In the appropriate radial field the perturbation is proportional to the flux. Determines the coil's pitch, field and restoring constant sensitivity.",
+          "pdf_page": 124,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_8_recall01",
+          "question": "পুনঃস্থাপন টর্কের কাজ কী?",
+          "answer": "Creating balance against distraction."
+        }
+      ]
     },
     {
       "number": "3.9",
@@ -6923,7 +7330,25 @@
       ],
       "memory_cue": "অ্যামিটার কম R; ভোল্টমিটার বড় R।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যামমিটার ও ভোল্টমিটার",
+      "overview_en": "Ammeter sits in series and voltmeter in parallel.",
+      "memory_cue_en": "ammeter less R; The voltmeter is large R.",
+      "description_blocks_en": [
+        {
+          "text": "The resistance of an ideal ammeter is close to zero, that of a voltmeter is very large. The actual instrument affects the circuit somewhat.",
+          "pdf_page": 127,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_9_recall01",
+          "question": "Is the correct method of placing the voltmeter in series?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "3.10",
@@ -7144,7 +7569,25 @@
       "formula_ids": [
         "resistance"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "মিটার ব্রিজ ব্যবহার করে কোনো তারের আপেক্ষিক রোধ নির্ণয়",
+      "overview_en": "মিটার ব্রিজে তারের দৈর্ঘ্যের অনুপাত দিয়ে অজানা রোধ পাওয়া যায়।",
+      "memory_cue_en": "Resistance to resistance ρ=RA/L.",
+      "description_blocks_en": [
+        {
+          "text": "সুষম তার ও null অবস্থার শর্তে known ও unknown শাখার অনুপাত বসাও। রোধাঙ্ক পেতে নমুনাতারের দৈর্ঘ্য ও প্রস্থচ্ছেদও লাগে।",
+          "pdf_page": 132,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_10_recall01",
+          "question": "তারের ব্যাস মাপা দরকার কেন?",
+          "answer": "প্রস্থচ্ছেদের ক্ষেত্রফল নির্ণয়ে।"
+        }
+      ]
     },
     {
       "number": "3.11",
@@ -7382,7 +7825,25 @@
       ],
       "memory_cue": "ratio arm-এর অবস্থান লিখে সমীকরণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Determining resistance using post office boxes",
+      "overview_en": "The post office box determines the unknown resistance on the Wheatstone principle.",
+      "memory_cue_en": "ratio arm-এর অবস্থান লিখে সমীকরণ।",
+      "description_blocks_en": [
+        {
+          "text": "Find null by combining ratio arms and adjustable resistance. Getting the appropriate multiplier wrong can lead to wrong results even from the correct null.",
+          "pdf_page": 135,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_11_recall01",
+          "question": "null-এ কোন যন্ত্রের বিক্ষেপ শূন্য?",
+          "answer": "গ্যালভানোমিটার।"
+        }
+      ]
     },
     {
       "number": "3.12",
@@ -7634,7 +8095,25 @@
       ],
       "memory_cue": "ε₁/ε₂=l₁/l₂, একই gradient-এ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Comparison of electromagnetic force of two cells using potentiometer",
+      "overview_en": "পোটেনশিওমিটারে একই potential gradient-এ emf-এর অনুপাত balance length-এর অনুপাত।",
+      "memory_cue_en": "ε₁/ε₂=l₁/l₂, একই gradient-এ।",
+      "description_blocks_en": [
+        {
+          "text": "Keep the driver current constant and take both readings on the same wire. Internal resistive collapse is avoided by not taking current from cell to null.",
+          "pdf_page": 139,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_3_12_recall01",
+          "question": "Doubly balance length informs any comparison?",
+          "answer": "Double the emf, under the same conditions."
+        }
+      ]
     },
     {
       "number": "4.1",
@@ -7881,7 +8360,25 @@
       "formula_ids": [
         "faraday"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "তাড়িতচৌম্বক আবেশ: আবিষ্ট তড়িচ্চালক শক্তি",
+      "overview_en": "The changing magnetic flux creates induced emf.",
+      "memory_cue_en": "ফ্লাক্সের পরিবর্তনের হার।",
+      "description_blocks_en": [
+        {
+          "text": "Changing the speed, field, or area of ​​the magnet or coil—all can change the flux. Just having a fixed big B is not enough.",
+          "pdf_page": 146,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_1_recall01",
+          "question": "কুণ্ডলী খোলা থাকলে emf হতে পারে?",
+          "answer": "হ্যাঁ; প্রবাহ না চললেও emf হতে পারে।"
+        }
+      ]
     },
     {
       "number": "4.2",
@@ -8132,7 +8629,25 @@
       "formula_ids": [
         "flux"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "magnetic flux",
+      "overview_en": "চৌম্বক ফ্লাক্স একটি তল দিয়ে ক্ষেত্রের নির্দেশিত অবদান।",
+      "memory_cue_en": "Not the floor, but normal to θ.",
+      "description_blocks_en": [
+        {
+          "text": "সুষম ক্ষেত্রে Φ=BA cosθ, θ তলের অভিলম্ব থেকে। তলের ক্ষেত্রভেক্টরের দিক বেছে চিহ্ন ঠিক করো।",
+          "pdf_page": 148,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_2_recall01",
+          "question": "What is Φ if B is parallel to the plane?",
+          "answer": "zero"
+        }
+      ]
     },
     {
       "number": "4.3",
@@ -8413,7 +8928,25 @@
       "formula_ids": [
         "faraday"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "তাড়িতচৌম্বক আবেশ সংক্রান্ত সূত্রাবলি",
+      "overview_en": "Farad's law determines the value of the induced emf and the direction of the lens's law.",
+      "memory_cue_en": "পরিবর্তনকে বাধা, ক্ষেত্রকে সব সময় নয়।",
+      "description_blocks_en": [
+        {
+          "text": "আবিষ্ট প্রভাব কারণী ফ্লাক্স-পরিবর্তনের বিরোধিতা করে। ঋণচিহ্ন শক্তি সংরক্ষণের সঙ্গে সামঞ্জস্যপূর্ণ।",
+          "pdf_page": 151,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_3_recall01",
+          "question": "প্রবেশকারী চুম্বকের গতি বাড়ালে সাধারণত emf কী হয়?",
+          "answer": "Increases if the flux changes rapidly."
+        }
+      ]
     },
     {
       "number": "4.4",
@@ -8678,7 +9211,25 @@
       "formula_ids": [
         "self_induction"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "স্বকীয় আবেশ ও পারস্পরিক আবেশ",
+      "overview_en": "Self inductance is the result of change in own current and mutual inductance is the result of change in other circuits.",
+      "memory_cue_en": "Not constant I—dI/dt is key.",
+      "description_blocks_en": [
+        {
+          "text": "In own coil emf=−L dI/dt. The coupling, geometry and medium of the two coils affect the mutual inductance.",
+          "pdf_page": 154,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_4_recall01",
+          "question": "What is the unit of L?",
+          "answer": "henry"
+        }
+      ]
     },
     {
       "number": "4.5",
@@ -8938,7 +9489,25 @@
       "formula_ids": [
         "period"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "দিক পরিবর্তী তড়িৎ প্রবাহ ও তড়িচ্চালক শক্তি",
+      "overview_en": "Directional alternating current and emf change sign with time.",
+      "memory_cue_en": "শীর্ষমান ও কার্যকর মান এক নয়।",
+      "description_blocks_en": [
+        {
+          "text": "I=I₀sinωt in sinusoidal form. frequency, peak and phase give separate information; The voltage-current phase depends on the circuit components.",
+          "pdf_page": 158,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_5_recall01",
+          "question": "What is the average pure sine flux in one full cycle?",
+          "answer": "zero"
+        }
+      ]
     },
     {
       "number": "4.6",
@@ -9227,7 +9796,25 @@
       "formula_ids": [
         "ac_rms"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "দিক পরিবর্তী তড়িচ্চালক বল ও তড়িৎ প্রবাহের গড়মান ও বর্গমূলীয় গড়মান",
+      "overview_en": "The RMS value is the equivalent average thermal DC value across the same resistor.",
+      "memory_cue_en": "Not the square of the mean—the root of the squared mean.",
+      "description_blocks_en": [
+        {
+          "text": "বিশুদ্ধ sine wave-এ Irms=I₀/√২। পূর্ণচক্রের গড় শূন্য হলেও RMS অশূন্য।",
+          "pdf_page": 162,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_4_6_recall01",
+          "question": "What is RMS if I₀=√2 A?",
+          "answer": "1 A."
+        }
+      ]
     },
     {
       "number": "5.1",
@@ -9499,7 +10086,25 @@
       ],
       "memory_cue": "চৌম্বক ক্ষেত্ররেখা বন্ধ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Magnets and magnetism",
+      "overview_en": "Magnetism is related to moving charge and the tiny magnetic flux of matter.",
+      "memory_cue_en": "চৌম্বক ক্ষেত্ররেখা বন্ধ।",
+      "description_blocks_en": [
+        {
+          "text": "Outside the bar magnet the lines run from north to south and the full field line is closed. An ordinary magnet cannot be broken and isolated from one pole.",
+          "pdf_page": 169,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_1_recall01",
+          "question": "What is the ball of equinox?",
+          "answer": "repulsion"
+        }
+      ]
     },
     {
       "number": "5.2",
@@ -9743,7 +10348,25 @@
       ],
       "memory_cue": "এক ডোমেন সজ্জিত, সব ডোমেন সব সময় নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "চৌম্বক ডোমেন",
+      "overview_en": "ফেরোম্যাগনেটিক পদার্থে বহু ক্ষুদ্র ভ্রামক ডোমেনে একদিকে সজ্জিত থাকে।",
+      "memory_cue_en": "এক ডোমেন সজ্জিত, সব ডোমেন সব সময় নয়।",
+      "description_blocks_en": [
+        {
+          "text": "অচুম্বকিত অবস্থায় বিভিন্ন ডোমেনের নিট প্রভাব বাতিল হতে পারে। বাহ্যিক ক্ষেত্রে ডোমেনের বিন্যাস বদলে চুম্বকায়ন বাড়ে।",
+          "pdf_page": 173,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_2_recall01",
+          "question": "গরমে চুম্বকত্ব কমতে পারে কেন?",
+          "answer": "তাপীয় গতিতে সজ্জা বিঘ্নিত হয়।"
+        }
+      ]
     },
     {
       "number": "5.3",
@@ -9961,7 +10584,25 @@
       ],
       "memory_cue": "সাড়ার দিক ও মাত্রা দিয়ে তুলনা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Classification of Magnetic Materials",
+      "overview_en": "Dia, para and ferromagnetic materials have different field-response.",
+      "memory_cue_en": "সাড়ার দিক ও মাত্রা দিয়ে তুলনা।",
+      "description_blocks_en": [
+        {
+          "text": "Dia is weakly antagonistic, para is weakly favorable and ferro can respond to strong reinforcement. Temperature and composition change behavior.",
+          "pdf_page": 176,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_3_recall01",
+          "question": "ডায়াম্যাগনেটিক পদার্থ ক্ষেত্রের শক্ত অঞ্চলের দিকে কেমন সাড়া দেয়?",
+          "answer": "Weakly wants to move."
+        }
+      ]
     },
     {
       "number": "5.4",
@@ -10211,7 +10852,25 @@
       ],
       "memory_cue": "স্মৃতি-প্রভাব ও শক্তিক্ষয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "হিস্টেরেসিস লেখচিত্র",
+      "overview_en": "হিস্টেরেসিসে চুম্বকায়নের বর্তমান মান অতীত ক্ষেত্রের ওপরও নির্ভর করে।",
+      "memory_cue_en": "Memory-effects and energy loss.",
+      "description_blocks_en": [
+        {
+          "text": "Remanence remains even when the field is moved; It can be reduced by reverse coercive field. The area of ​​the loop is related to the power loss per cycle.",
+          "pdf_page": 179,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_4_recall01",
+          "question": "সংকীর্ণ loop কোথায় সুবিধাজনক?",
+          "answer": "বারবার চুম্বকায়িত core-এ কম ক্ষয়ের জন্য।"
+        }
+      ]
     },
     {
       "number": "5.5",
@@ -10488,7 +11147,25 @@
       ],
       "memory_cue": "কাজ অনুযায়ী পদার্থ বাছো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Temporary and permanent magnets",
+      "overview_en": "Permanent and temporary magnets require different magnetism.",
+      "memory_cue_en": "Substance according to work.",
+      "description_blocks_en": [
+        {
+          "text": "Remanence and coercivity are more desirable in permanent magnets. Simple magnetization-demagnetization is useful in electromagnet core.",
+          "pdf_page": 182,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_5_recall01",
+          "question": "soft iron কোন কাজে বেশি উপযোগী?",
+          "answer": "Temporary electromagnet core."
+        }
+      ]
     },
     {
       "number": "5.6",
@@ -10765,7 +11442,25 @@
       ],
       "memory_cue": "পৃথিবীকে নিখুঁত স্থির দণ্ডচুম্বক ভেবো না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Earth's magnetism",
+      "overview_en": "Earth's magnetic field varies in magnitude and direction from place to place.",
+      "memory_cue_en": "পৃথিবীকে নিখুঁত স্থির দণ্ডচুম্বক ভেবো না।",
+      "description_blocks_en": [
+        {
+          "text": "কম্পাস ক্ষেত্রের অনুভূমিক উপাংশে সাড়া দেয়। চৌম্বক মেরু ও ভৌগোলিক মেরু একই বিন্দু নয়।",
+          "pdf_page": 184,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_6_recall01",
+          "question": "Which direction does the compass follow directly?",
+          "answer": "Horizontal direction of the local field."
+        }
+      ]
     },
     {
       "number": "5.7",
@@ -11063,7 +11758,25 @@
       ],
       "memory_cue": "dip উল্লম্ব ঢাল, declination অনুভূমিক দিকভেদ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পৃথিবীর চৌম্বক উপাদান",
+      "overview_en": "The local field of the earth is described by declination, dip and horizontal component.",
+      "memory_cue_en": "dip উল্লম্ব ঢাল, declination অনুভূমিক দিকভেদ।",
+      "description_blocks_en": [
+        {
+          "text": "dip is the total field angle from the horizontal; BH=B cosδ and BV=B sinδ. declination Angle of geographic and magnetic meridian.",
+          "pdf_page": 186,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_7_recall01",
+          "question": "dip শূন্য হলে উল্লম্ব উপাংশ কত?",
+          "answer": "zero"
+        }
+      ]
     },
     {
       "number": "6.1",
@@ -11355,7 +12068,25 @@
       "formula_ids": [
         "snell"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "আলোর প্রতিফলন ও প্রতিসরণের সূত্রাবলি",
+      "overview_en": "The law of reflection and refraction measures angles from the perpendicular.",
+      "memory_cue_en": "All angles from the same normal.",
+      "description_blocks_en": [
+        {
+          "text": "In reflection i=r; Refraction requires the refractive index of the medium. The frequency remains the same when the medium changes.",
+          "pdf_page": 193,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_1_recall01",
+          "question": "Which is generally unchanged in refraction—speed or frequency?",
+          "answer": "the frequency"
+        }
+      ]
     },
     {
       "number": "6.2",
@@ -11637,7 +12368,25 @@
         "snell",
         "refractive_index"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Refractive index and general form of Snell's law",
+      "overview_en": "স্নেলের সাধারণ রূপ n₁sin i=n₂sin r।",
+      "memory_cue_en": "Determine the pairs of indices and angles.",
+      "description_blocks_en": [
+        {
+          "text": "n=c/v is taken at the specified frequency. The relative refractive index of two media is the ratio of their absolute indices.",
+          "pdf_page": 198,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_2_recall01",
+          "question": "If n₂>n₁, in which direction does the oblique light bend?",
+          "answer": "Looking forward."
+        }
+      ]
     },
     {
       "number": "6.3",
@@ -11946,7 +12695,25 @@
       ],
       "memory_cue": "সব পরিস্থিতিতে সর্বনিম্ন বলার চেয়ে stationary বলা যথাযথ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Fermat's principle and reflection and refraction of light",
+      "overview_en": "According to Fermat's principle, the path of light satisfies the constant condition of travel time.",
+      "memory_cue_en": "সব পরিস্থিতিতে সর্বনিম্ন বলার চেয়ে stationary বলা যথাযথ।",
+      "description_blocks_en": [
+        {
+          "text": "The first-order change is zero compared to the nearest allowed path; Time is minimal in most cases. From this principle the relationship of reflection and refraction is obtained.",
+          "pdf_page": 203,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_3_recall01",
+          "question": "What is the geometrically shortest distance through all the paths of light?",
+          "answer": "না; সময় ও মাধ্যমের গতি গুরুত্বপূর্ণ।"
+        }
+      ]
     },
     {
       "number": "6.4",
@@ -12185,7 +12952,25 @@
       "formula_ids": [
         "prism_minimum"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "প্রিজমে আলোর প্রতিসরণ",
+      "overview_en": "Light is deflected by refraction at two surfaces in a prism.",
+      "memory_cue_en": "Standard deviation and minimum deviation are different.",
+      "description_blocks_en": [
+        {
+          "text": "Prism angle A and minimum deviation Dm can determine n in certain environment. The minimum state is symmetric path.",
+          "pdf_page": 208,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_4_recall01",
+          "question": "What is the angle of incidence and emission at minimum deviation?",
+          "answer": "equal to"
+        }
+      ]
     },
     {
       "number": "6.5",
@@ -12455,7 +13240,25 @@
       ],
       "memory_cue": "n তরঙ্গদৈর্ঘ্যনির্ভর।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "প্রিজমে আলোর বিচ্ছুরণ",
+      "overview_en": "Diffraction causes different wavelengths of light to refract differently.",
+      "memory_cue_en": "n is wavelength dependent.",
+      "description_blocks_en": [
+        {
+          "text": "Visible violet light bends more than red in ordinary glass. The color separation of white light and the production of light are separate phenomena.",
+          "pdf_page": 213,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_5_recall01",
+          "question": "সাধারণ কাচের প্রিজমে কোনটি বেশি বেঁকে যায়—লাল না বেগুনি?",
+          "answer": "বেগুনি।"
+        }
+      ]
     },
     {
       "number": "6.6",
@@ -12713,7 +13516,25 @@
       "formula_ids": [
         "spherical_refraction"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "গোলীয় পৃষ্ঠে আলোর প্রতিসরণ",
+      "overview_en": "গোলীয় সীমানায় প্রতিসরণে প্রতিবিম্বের অবস্থান ও বক্রতার সম্পর্ক থাকে।",
+      "memory_cue_en": "চিহ্নরীতি না মিশিয়ে ব্যবহার।",
+      "description_blocks_en": [
+        {
+          "text": "প্যারাক্সিয়াল রশ্মি ও সামঞ্জস্যপূর্ণ Cartesian sign convention দরকার। দুই পাশে মাধ্যমের সূচক আলাদা রাখা হয়।",
+          "pdf_page": 217,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_6_recall01",
+          "question": "পৃষ্ঠ সমতল হলে বক্রতার ব্যাসার্ধের বিপরীত মান কী?",
+          "answer": "শূন্য, সীমা হিসেবে।"
+        }
+      ]
     },
     {
       "number": "6.7",
@@ -13013,7 +13834,25 @@
       "formula_ids": [
         "lens_power"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "লেন্স",
+      "overview_en": "লেন্সের দুই প্রতিসরক পৃষ্ঠ আলোকে সমবেত বা অপসারিত করে।",
+      "memory_cue_en": "লেন্সের আকৃতি ও আপেক্ষিক সূচক দুটো দেখো।",
+      "description_blocks_en": [
+        {
+          "text": "Thickness, curvature and surrounding medium determine the result. Use normal thin-lens models to the extent appropriate.",
+          "pdf_page": 220,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_7_recall01",
+          "question": "বাতাসে সাধারণ কাচের অবতল লেন্স কেমন?",
+          "answer": "indispensible"
+        }
+      ]
     },
     {
       "number": "6.8",
@@ -13258,7 +14097,25 @@
       "formula_ids": [
         "lensmaker"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "লেন্স তৈরির সমীকরণ",
+      "overview_en": "The lensmaker equation relates the radius of curvature and the relative index to the focus.",
+      "memory_cue_en": "দুই R-কে একই অচিহ্নিত দৈর্ঘ্য ধরে বসিয়ো না।",
+      "description_blocks_en": [
+        {
+          "text": "পাতলা লেন্স ও প্যারাক্সিয়াল সীমার সূত্র ব্যবহার করো। প্রথম ও দ্বিতীয় পৃষ্ঠের R-এর চিহ্ন নির্বাচিত নিয়মে নির্ধারিত।",
+          "pdf_page": 225,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_8_recall01",
+          "question": "মাধ্যমের সূচক বদলালে একই লেন্সের f বদলায়?",
+          "answer": "yes"
+        }
+      ]
     },
     {
       "number": "6.9",
@@ -13521,7 +14378,25 @@
       "formula_ids": [
         "thin_lens"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "General equation of lens : Magnification",
+      "overview_en": "The lens equation connects the object, the reflection and the focus.",
+      "memory_cue_en": "First write the symbols.",
+      "description_blocks_en": [
+        {
+          "text": "In Cartesian terms 1/f=1/v−1/u and m=v/u. Do not mix with other unsigned distance formulas.",
+          "pdf_page": 228,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_9_recall01",
+          "question": "Can unreal reflections be caught directly on the screen?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "6.10",
@@ -13776,7 +14651,25 @@
       "formula_ids": [
         "lens_power"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "লেন্সের ক্ষমতা : লেন্সের সন্নিবেশ",
+      "overview_en": "The power of the lens is 1/f and the power is added to the adjacent thinner lens.",
+      "memory_cue_en": "ক্ষমতার যোগে contact/নিকট সংযোগের শর্ত।",
+      "description_blocks_en": [
+        {
+          "text": "Taking f in meters gives D units. Simple addition is not sufficient if the distance between the lenses is significant.",
+          "pdf_page": 233,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_10_recall01",
+          "question": "+২ D ও −১ D সংলগ্ন লেন্সের তুল্য ক্ষমতা কত?",
+          "answer": "+১ D।"
+        }
+      ]
     },
     {
       "number": "6.11",
@@ -14006,7 +14899,25 @@
       ],
       "memory_cue": "objective ও eyepiece-এর কাজ আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Microscopes: Simple and compound microscopes",
+      "overview_en": "Microscopes provide large-angle views of small objects.",
+      "memory_cue_en": "objective ও eyepiece-এর কাজ আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "In compound instruments the objective produces the first real large image, the eyepiece magnifies it. The magnification formula changes depending on where the final image is placed.",
+          "pdf_page": 236,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_11_recall01",
+          "question": "What is the objective of the compound microscope?",
+          "answer": "ছোট focal length-এর।"
+        }
+      ]
     },
     {
       "number": "6.12",
@@ -14251,7 +15162,25 @@
       ],
       "memory_cue": "আলোকসংগ্রহ ও কৌণিক বিবর্ধন ভিন্ন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "দূরবীক্ষণ যন্ত্র : প্রতিসারক ও প্রতিফলক দূরবীক্ষণ যন্ত্র",
+      "overview_en": "Binoculars magnify the angular view of distant objects.",
+      "memory_cue_en": "আলোকসংগ্রহ ও কৌণিক বিবর্ধন ভিন্ন।",
+      "description_blocks_en": [
+        {
+          "text": "Distant nearly parallel light is collected by the objective and the eyepiece magnifies the view. The main collector mirror in reflecting telescopes.",
+          "pdf_page": 241,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_12_recall01",
+          "question": "reflecting telescope-এর প্রধান সুবিধার একটি কী?",
+          "answer": "The main mirror does not have refractive chromatic aberration."
+        }
+      ]
     },
     {
       "number": "6.13",
@@ -14467,7 +15396,25 @@
       ],
       "memory_cue": "সুস্পষ্ট no-parallax অবস্থান খুঁজো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ব্যবহারিক-৫ : দর্পণ ও উত্তল লেন্স ব্যবহার করে তরলের প্রতিসরণাঙ্ক নির্ণয়",
+      "overview_en": "Optical effect of liquid can be measured by auto-collimation of convex lens and flat mirror.",
+      "memory_cue_en": "Look for clear no-parallax positions.",
+      "description_blocks_en": [
+        {
+          "text": "Equivalent focus readings of systems with blanks and liquids are compared. Use the lens equation in the correct format; Addition of liquid changes the composition.",
+          "pdf_page": 246,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_13_recall01",
+          "question": "parallax না থাকা মানে কী?",
+          "answer": "Relative displacement of comparable images and indicators is not seen when moving the eyes."
+        }
+      ]
     },
     {
       "number": "6.14",
@@ -14701,7 +15648,25 @@
         "lens_power",
         "thin_lens"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ব্যবহারিক-২ : লেন্সের ফোকাস দূরত্ব ও ক্ষমতা নির্ণয়",
+      "overview_en": "ফোকাস দূরত্ব মাপলে লেন্সের ক্ষমতা নির্ণয় করা যায়।",
+      "memory_cue_en": "Convert units of measure.",
+      "description_blocks_en": [
+        {
+          "text": "বাস্তব প্রতিবিম্বে u,v পাঠ নিয়ে উপযুক্ত সূত্রে f বের করো এবং কয়েকটি পাঠ মেলাও। f-কে মিটারে রূপান্তর ছাড়া D পাওয়া যাবে না।",
+          "pdf_page": 248,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_14_recall01",
+          "question": "২০ cm f-এর অভিসারী লেন্সের ক্ষমতা কত?",
+          "answer": "+5 D."
+        }
+      ]
     },
     {
       "number": "7.1",
@@ -14979,7 +15944,25 @@
       "formula_ids": [
         "wave_speed"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "electromagnetic waves",
+      "overview_en": "তড়িৎচৌম্বক তরঙ্গে পরিবর্তনশীল বৈদ্যুতিক ও চৌম্বক ক্ষেত্র একসঙ্গে অগ্রসর হয়।",
+      "memory_cue_en": "Light is part of the broader EM spectrum.",
+      "description_blocks_en": [
+        {
+          "text": "Space does not require medium; E,B and propagation direction are perpendicular to each other. Not all electromagnetic radiation is visible.",
+          "pdf_page": 257,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_1_recall01",
+          "question": "Can radio waves travel in vacuum?",
+          "answer": "yes"
+        }
+      ]
     },
     {
       "number": "7.2",
@@ -15222,7 +16205,25 @@
       ],
       "memory_cue": "নতুন wavefront হলো গৌণ তরঙ্গের envelope।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Waves: Huygens' principle",
+      "overview_en": "হাইগেনসের মডেলে তরঙ্গমুখের প্রতিটি বিন্দু গৌণ তরঙ্গের উৎস হিসেবে কাজ করে।",
+      "memory_cue_en": "নতুন wavefront হলো গৌণ তরঙ্গের envelope।",
+      "description_blocks_en": [
+        {
+          "text": "Later the envelope of the secondary waves gives the new waveform. This principle is useful in understanding geometric wave propagation.",
+          "pdf_page": 262,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_2_recall01",
+          "question": "What is the relationship between ray and wavefront through symmetry?",
+          "answer": "রশ্মি wavefront-এর লম্ব।"
+        }
+      ]
     },
     {
       "number": "7.3",
@@ -15509,7 +16510,25 @@
       "formula_ids": [
         "snell"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Explain reflection and refraction of light with Huygens' principle",
+      "overview_en": "The reflection-refraction law is derived from the propagation times of different parts of the wavefront.",
+      "memory_cue_en": "Change in velocity → change in direction of wavefront.",
+      "description_blocks_en": [
+        {
+          "text": "সীমানায় গতির পরিবর্তনে wavefront ঘোরে। একই কম্পাঙ্ক ও ভিন্ন বেগের অনুপাত Snell-এর সম্পর্ক দেয়।",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_3_recall01",
+          "question": "What is the angle of incidence and reflection in reflection?",
+          "answer": "equal to"
+        }
+      ]
     },
     {
       "number": "7.4",
@@ -15766,7 +16785,25 @@
       "formula_ids": [
         "fringe"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "আলোর ব্যতিচার : ইয়ং এর দ্বি-চিড় পরীক্ষা",
+      "overview_en": "Distortion occurs in the superposition of two coherent light waves.",
+      "memory_cue_en": "Path difference → Tensile difference → Intensity.",
+      "description_blocks_en": [
+        {
+          "text": "If there is a fixed relative position, the light-dark pattern is permanently visible. Young's bifurcation creates coherence from the same source.",
+          "pdf_page": 266,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_4_recall01",
+          "question": "How much is the difference in constructive adultery?",
+          "answer": "mλ, in the same initial state."
+        }
+      ]
     },
     {
       "number": "7.5",
@@ -15996,7 +17033,25 @@
       "formula_ids": [
         "fringe"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Deviation stripe width",
+      "overview_en": "ইয়ং পরীক্ষায় পাশাপাশি ডোরার ব্যবধান β=λD/d।",
+      "memory_cue_en": "β increases as λ or D increases; decreases as d increases.",
+      "description_blocks_en": [
+        {
+          "text": "It is close to small angle and far screen. Keep the gap d and screen distance D different.",
+          "pdf_page": 271,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_5_recall01",
+          "question": "What is the width of the stripe if d is doubled?",
+          "answer": "অর্ধেক।"
+        }
+      ]
     },
     {
       "number": "7.6",
@@ -16298,7 +17353,25 @@
       "formula_ids": [
         "malus_law"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Refraction and convergence of light",
+      "overview_en": "অপবর্তনে আলো সরু বাধা বা ছিদ্রের কাছে ছড়ায়; সমবর্তন কম্পনের দিক বাছাই করে।",
+      "memory_cue_en": "Convergence direction selection; Diffraction spreading.",
+      "description_blocks_en": [
+        {
+          "text": "সমবর্তন আলোর অনুপ্রস্থ প্রকৃতির প্রমাণ। অপবর্তন ও ব্যতিচার সম্পর্কিত হলেও জ্যামিতিক পরিস্থিতি আলাদা।",
+          "pdf_page": 276,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_6_recall01",
+          "question": "অনুদৈর্ঘ্য শব্দ কি আলোর মতো plane-polarized হয়?",
+          "answer": "Generally not."
+        }
+      ]
     },
     {
       "number": "8.1",
@@ -16591,7 +17664,25 @@
       ],
       "memory_cue": "পরিমাপ ও কাঠামো একসঙ্গে উল্লেখ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "context framework",
+      "overview_en": "In modern dynamism it is important that the context in which results are measured.",
+      "memory_cue_en": "Measurement and structure are mentioned together.",
+      "description_blocks_en": [
+        {
+          "text": "সমবেগে আপেক্ষিক চলা জড় কাঠামোর নিয়ম এক; আলোর বেগের স্থিরতা ক্লাসিক্যাল সরল বেগযোগ বদলায়।",
+          "pdf_page": 290,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_1_recall01",
+          "question": "Does the time of an event have to be the same in all inert structures?",
+          "answer": "Not in special relativity."
+        }
+      ]
     },
     {
       "number": "8.2",
@@ -16864,7 +17955,25 @@
       ],
       "memory_cue": "পরীক্ষার প্রত্যাশা ও পর্যবেক্ষিত ফল আলাদা রাখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "মাইকেলসন-মোরলে পরীক্ষা",
+      "overview_en": "The Michelson-Morley test did not find the expected directionality of the assumed stationary ether.",
+      "memory_cue_en": "Keep test expectations and observed results separate.",
+      "description_blocks_en": [
+        {
+          "text": "The difference in the travel time of the perpendicular arms is measured with an interferometer. Null results cause problems for older ether-wind models.",
+          "pdf_page": 292,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_2_recall01",
+          "question": "পরীক্ষায় কোন pattern-এর স্থানান্তর খোঁজা হয়েছিল?",
+          "answer": "Adultery fringe shift."
+        }
+      ]
     },
     {
       "number": "8.3",
@@ -17145,7 +18254,25 @@
       "formula_ids": [
         "lorentz_factor"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Einstein's theory of relativity",
+      "overview_en": "বিশেষ আপেক্ষিকতা জড় কাঠামোয় ভৌত নিয়মের সমতা ও শূন্যস্থানে আলোর বেগের স্থিরতার ওপর দাঁড়ায়।",
+      "memory_cue_en": "দুই postulate থেকে পরিবর্তিত space-time সম্পর্ক।",
+      "description_blocks_en": [
+        {
+          "text": "From this comes the relativity of simultaneity, time dilation and length contraction. Results are not simple illusions, but measurement relationships.",
+          "pdf_page": 296,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_3_recall01",
+          "question": "Does c add simply to the velocity of the source in vacuum?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "8.4",
@@ -17363,7 +18490,25 @@
       ],
       "memory_cue": "কম বেগের মডেল।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Galileo conversion",
+      "overview_en": "Galilean transformations are classically time invariant.",
+      "memory_cue_en": "Low velocity model.",
+      "description_blocks_en": [
+        {
+          "text": "x′=x−vt ও t′=t সমবেগ কাঠামোর জন্য প্রচলিত রূপ। v≪c সীমায় এটি ভালো সন্নিকর্ষ।",
+          "pdf_page": 298,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_4_recall01",
+          "question": "What is the time relation of the two structures in the Galilean transformation?",
+          "answer": "t′=t।"
+        }
+      ]
     },
     {
       "number": "8.5",
@@ -17584,7 +18729,25 @@
       "formula_ids": [
         "lorentz_factor"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Lorentz transformation",
+      "overview_en": "Lorentz transformation transforms space and time simultaneously.",
+      "memory_cue_en": "v<c and fixed arrangement of inert structures.",
+      "description_blocks_en": [
+        {
+          "text": "One-axis coefficient structure takes γ=1/√(1−v²/c²). Specify the origin, axis and sign of the relative velocity.",
+          "pdf_page": 300,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_5_recall01",
+          "question": "v/c খুব ছোট হলে γ প্রায় কত?",
+          "answer": "1."
+        }
+      ]
     },
     {
       "number": "8.6",
@@ -17815,7 +18978,25 @@
         "time_dilation",
         "length_contraction"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "দৈর্ঘ্য ও সময়ের আপেক্ষিকতা : দৈর্ঘ্য সংকোচন, কাল দীর্ঘায়ন",
+      "overview_en": "সময় দীর্ঘায়ন ও দৈর্ঘ্য সংকোচনে proper মান নির্ধারণ করতে হয়।",
+      "memory_cue_en": "proper মান কোন কাঠামোয় তা আগে।",
+      "description_blocks_en": [
+        {
+          "text": "In the framework in which events occur in the same place, there is proper time; In structures where objects are fixed, there is proper length. Contraction occurs along the length parallel to the movement.",
+          "pdf_page": 303,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_6_recall01",
+          "question": "চলনের লম্ব দৈর্ঘ্য কি standard Lorentz contraction পায়?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "8.7",
@@ -18062,7 +19243,25 @@
         "mass_energy",
         "relativistic_energy"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Relativity of mass: Mass and mass-energy relationship",
+      "overview_en": "In relativity the total energy is E=γmc², where m is the constant rest mass.",
+      "memory_cue_en": "Do not mix mass and energy without changing the definition.",
+      "description_blocks_en": [
+        {
+          "text": "Some textbooks call γm the velocity-dependent relativistic mass. It is not right to understand this definition as self-exaggeration.",
+          "pdf_page": 307,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_7_recall01",
+          "question": "বিশ্রামে শক্তি কত?",
+          "answer": "mc²।"
+        }
+      ]
     },
     {
       "number": "8.8",
@@ -18331,7 +19530,25 @@
         "photon",
         "stefan_boltzmann"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Black Matter Radiation: Planck's Quantum Theory",
+      "overview_en": "কৃষ্ণবস্তুর বর্ণালী ব্যাখ্যায় প্ল্যাঙ্ক শক্তির বিচ্ছিন্ন quantum ধারণা ব্যবহার করেন।",
+      "memory_cue_en": "Quantum hf of energy.",
+      "description_blocks_en": [
+        {
+          "text": "ফোটনের শক্তি hf। তাপমাত্রায় বর্ণালীর peak ও মোট নিঃসরণ বদলায়; ক্লাসিক্যাল বর্ণনা সব কম্পাঙ্কে সফল হয়নি।",
+          "pdf_page": 312,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_8_recall01",
+          "question": "What is the energy of a photon when f doubles?",
+          "answer": "double"
+        }
+      ]
     },
     {
       "number": "8.9",
@@ -18599,7 +19816,25 @@
       "formula_ids": [
         "photoelectric"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Photoelectricity",
+      "overview_en": "In photoelectric action, light of sufficient frequency can eject electrons.",
+      "memory_cue_en": "Frequency determines power; Intensity affects numbers.",
+      "description_blocks_en": [
+        {
+          "text": "Maximum kinetic energy hf−φ. Below the threshold, emission does not simply increase in intensity in the simple one-photon model.",
+          "pdf_page": 317,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_9_recall01",
+          "question": "কার্য-অপেক্ষক কী?",
+          "answer": "পৃষ্ঠ থেকে ইলেকট্রন মুক্ত করার ন্যূনতম শক্তি।"
+        }
+      ]
     },
     {
       "number": "8.10",
@@ -18847,7 +20082,25 @@
         "debroglie",
         "uncertainty"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Important topics in modern physics",
+      "overview_en": "Matter-waves and uncertainty are important in modern physics.",
+      "memory_cue_en": "Fundamental uncertainty and quantification of the model are different.",
+      "description_blocks_en": [
+        {
+          "text": "de Broglie λ=h/p; অবস্থান ও ভরবেগের অনিশ্চয়তার কোয়ান্টাম সীমা আছে। এটি শুধু খারাপ যন্ত্রের ত্রুটি নয়।",
+          "pdf_page": 322,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_8_10_recall01",
+          "question": "ভরবেগ বাড়লে de Broglie λ কী হয়?",
+          "answer": "less"
+        }
+      ]
     },
     {
       "number": "9.1",
@@ -19098,7 +20351,25 @@
       "formula_ids": [
         "photon"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পরমাণু গঠনের ক্রম বিকাশ",
+      "overview_en": "The model of the atom changed in light of new experimental evidence.",
+      "memory_cue_en": "Changing the evidence also improves model interpretation.",
+      "description_blocks_en": [
+        {
+          "text": "ইলেকট্রনের সন্ধান, scattering ও রেখাবর্ণালী পৃথক সীমা দেখায়। আধুনিক orbital-কে নির্দিষ্ট গ্রহীয় কক্ষপথ মনে করা যায় না।",
+          "pdf_page": 335,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_1_recall01",
+          "question": "What concept is line spectrum related to?",
+          "answer": "নির্দিষ্ট শক্তিস্তরের মধ্যে শক্তি পরিবর্তন।"
+        }
+      ]
     },
     {
       "number": "9.2",
@@ -19335,7 +20606,25 @@
       ],
       "memory_cue": "অধিকাংশ স্থান তুলনামূলক ফাঁকা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Rutherford's atomic model",
+      "overview_en": "In Rutherford scattering comes the idea of ​​the tiny dense nucleus of an atom.",
+      "memory_cue_en": "অধিকাংশ স্থান তুলনামূলক ফাঁকা।",
+      "description_blocks_en": [
+        {
+          "text": "বেশির ভাগ কণা সোজা যায়, অল্প কয়েকটি বড় কোণে বেঁকে যায়। ক্লাসিক্যাল মডেল একা পরমাণুর স্থায়িত্ব পুরো ব্যাখ্যা করতে পারে না।",
+          "pdf_page": 335,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_2_recall01",
+          "question": "বড় বিচ্যুতি কী নির্দেশ করে?",
+          "answer": "Dense positive charge and mass in small areas."
+        }
+      ]
     },
     {
       "number": "9.3",
@@ -19550,7 +20839,25 @@
         "bohr_energy",
         "photon"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বোরের পরমাণু মডেল",
+      "overview_en": "বোর মডেলে হাইড্রোজেনসদৃশ এক-ইলেকট্রন ব্যবস্থার শক্তিস্তর quantized।",
+      "memory_cue_en": "উচ্চ স্তর থেকে নিম্নে গেলে ফোটন নির্গত।",
+      "description_blocks_en": [
+        {
+          "text": "The energy of the photon at the transition is equal to the difference between the two layers. The simple Bohr formula is limited to many-electron atoms.",
+          "pdf_page": 337,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_3_recall01",
+          "question": "What is hf equal to in stratification?",
+          "answer": "Value of energy level difference."
+        }
+      ]
     },
     {
       "number": "9.4",
@@ -19766,7 +21073,25 @@
       "formula_ids": [
         "mass_energy"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Structure of nucleus",
+      "overview_en": "The nucleus contains protons and neutrons; The identity is expressed by Z and A.",
+      "memory_cue_en": "A=Z+N।",
+      "description_blocks_en": [
+        {
+          "text": "The binding energy is related to the mass loss relative to the free nucleon. Binding energy per nucleon is useful compared to stability.",
+          "pdf_page": 345,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_4_recall01",
+          "question": "আইসোটোপে কোন সংখ্যা একই?",
+          "answer": "Z।"
+        }
+      ]
     },
     {
       "number": "9.5",
@@ -19998,7 +21323,25 @@
       "formula_ids": [
         "decay"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "radioactivity",
+      "overview_en": "Radioactive decay is probabilistic in individual nuclei but gives regular behavior in large samples.",
+      "memory_cue_en": "অর্ধায়ু ব্যক্তিগত নিউক্লিয়াসের নির্দিষ্ট আয়ু নয়।",
+      "description_blocks_en": [
+        {
+          "text": "N=N₀e⁻λt and activity=λN. A single exponential may not run directly in a mixture of multiple decay chains.",
+          "pdf_page": 352,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_5_recall01",
+          "question": "What is the activity after one half-life?",
+          "answer": "About half in the same unit erosion."
+        }
+      ]
     },
     {
       "number": "9.6",
@@ -20257,7 +21600,25 @@
       "formula_ids": [
         "mass_energy"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Nuclear reaction",
+      "overview_en": "In nuclear reactions charge, nucleon number and energy-momentum have to be taken into account.",
+      "memory_cue_en": "সমীকরণে উপরের A ও নিচের Z মিলাও।",
+      "description_blocks_en": [
+        {
+          "text": "The Q-value can be determined from the difference in total mass before and after the reaction. Treat the emitted particles and energy in the same unitary manner.",
+          "pdf_page": 358,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_6_recall01",
+          "question": "What does the reaction indicate if Q > 0?",
+          "answer": "শক্তি মুক্তি পেতে পারে।"
+        }
+      ]
     },
     {
       "number": "9.7",
@@ -20491,7 +21852,25 @@
       ],
       "memory_cue": "বন্ধনশক্তির পার্থক্য মূল।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "নিউক্লিয় ফিশন ও নিউক্লিয় ফিউশন",
+      "overview_en": "Fission breaks heavy nuclei; Fusion involves the joining of light nuclei.",
+      "memory_cue_en": "Differences in bond strength are key.",
+      "description_blocks_en": [
+        {
+          "text": "Energy is released by increasing the binding energy per nucleon in the appropriate process. Not all additions or breaks will give strength.",
+          "pdf_page": 361,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_7_recall01",
+          "question": "নক্ষত্রের দীর্ঘস্থায়ী শক্তির প্রধান প্রক্রিয়া কী?",
+          "answer": "Nuclear fusion."
+        }
+      ]
     },
     {
       "number": "9.8",
@@ -20748,7 +22127,25 @@
       ],
       "memory_cue": "শক্তি উৎপাদন, নিয়ন্ত্রণ ও সুরক্ষা পৃথক ব্যবস্থা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Nuclear reactor",
+      "overview_en": "Heat is obtained from controlled chain reactions in nuclear reactors.",
+      "memory_cue_en": "শক্তি উৎপাদন, নিয়ন্ত্রণ ও সুরক্ষা পৃথক ব্যবস্থা।",
+      "description_blocks_en": [
+        {
+          "text": "The balance of neutron production, absorption and decay is controlled. Work of coolant, control rod and shielding is different.",
+          "pdf_page": 363,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_9_8_recall01",
+          "question": "What is the main function of control rod?",
+          "answer": "নিউট্রন শোষণ করে বিক্রিয়ার হার নিয়ন্ত্রণ।"
+        }
+      ]
     },
     {
       "number": "10.1",
@@ -20966,7 +22363,25 @@
       ],
       "memory_cue": "গঠন ও বাহকের উৎস দেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পরিবাহী, অপরিবাহী ও অর্ধপরিবাহী",
+      "overview_en": "পরিবাহী, অপরিবাহী ও অর্ধপরিবাহকের বাহক ও শক্তিস্তরের গঠন ভিন্ন।",
+      "memory_cue_en": "গঠন ও বাহকের উৎস দেখো।",
+      "description_blocks_en": [
+        {
+          "text": "অর্ধপরিবাহকের পরিবাহিতা তাপ, আলো ও impurity দিয়ে উল্লেখযোগ্য বদলানো যায়। শুধু মাঝারি resistance দিয়েই পূর্ণ পরিচয় নয়।",
+          "pdf_page": 373,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_1_recall01",
+          "question": "What class of material is silicon generally?",
+          "answer": "অর্ধপরিবাহী।"
+        }
+      ]
     },
     {
       "number": "10.2",
@@ -21184,7 +22599,25 @@
       ],
       "memory_cue": "ব্যান্ড gap ও বাহকসংখ্যা সম্পর্কিত।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "band theory",
+      "overview_en": "In band theory transport is defined by the allowed energy region and the forbidden gap.",
+      "memory_cue_en": "ব্যান্ড gap ও বাহকসংখ্যা সম্পর্কিত।",
+      "description_blocks_en": [
+        {
+          "text": "The valence and conduction band gaps affect the carrier excitation. A conductor may have partially full band or overlap.",
+          "pdf_page": 373,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_2_recall01",
+          "question": "বড় gap-এ কক্ষতাপে conduction সাধারণত কেমন?",
+          "answer": "কম।"
+        }
+      ]
     },
     {
       "number": "10.3",
@@ -21395,7 +22828,25 @@
       ],
       "memory_cue": "হোল কোনো নতুন প্রোটন নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "আধান বাহক : ইলেকট্রন ও হোলের ধারণা",
+      "overview_en": "Electron and hole semiconductors are effective carriers of charge transport.",
+      "memory_cue_en": "Holes are not new protons.",
+      "description_blocks_en": [
+        {
+          "text": "Hole Electron Deficiency Effective Positive Conduction. Electron-hole pair creation and recombination can occur.",
+          "pdf_page": 374,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_3_recall01",
+          "question": "What is the sign of effective injection of holes?",
+          "answer": "positive"
+        }
+      ]
     },
     {
       "number": "10.4",
@@ -21661,7 +23112,25 @@
       ],
       "memory_cue": "বাহকের নাম ≠ নমুনার নিট আধান।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Types of Semiconductors",
+      "overview_en": "Intrinsic semiconductors are pure and extrinsic contain controlled dopant.",
+      "memory_cue_en": "Name of Carrier ≠ Net Infusion of Sample.",
+      "description_blocks_en": [
+        {
+          "text": "n-type-এ electron ও p-type-এ hole সংখ্যাগরিষ্ঠ। দুটিই মোটামুটি নিট আধাননিরপেক্ষ bulk পদার্থ হতে পারে।",
+          "pdf_page": 377,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_4_recall01",
+          "question": "What type of donor doping usually produces?",
+          "answer": "n-type।"
+        }
+      ]
     },
     {
       "number": "10.5",
@@ -21935,7 +23404,25 @@
       ],
       "memory_cue": "বৈশিষ্ট্যরেখায় nonlinear আচরণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ডায়োড : p−n জাংশনের বৈশিষ্ট্য লেখ",
+      "overview_en": "p–n junction-এ depletion অঞ্চল ও potential barrier গড়ে ওঠে।",
+      "memory_cue_en": "বৈশিষ্ট্যরেখায় nonlinear আচরণ।",
+      "description_blocks_en": [
+        {
+          "text": "Increases flow by reducing the effect of forward bias barrier; Reverse bias usually has small leakage before breakdown.",
+          "pdf_page": 380,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_5_recall01",
+          "question": "Does the diode mean constant R at all V?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "10.6",
@@ -22176,7 +23663,25 @@
       ],
       "memory_cue": "দিক এক হলেও মান স্থির নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "একমুখীকরণ : পূর্ণ তরঙ্গ ব্রিজ রেকটিফায়ার",
+      "overview_en": "পূর্ণ তরঙ্গ bridge rectifier AC-এর দুই অর্ধচক্রকে একইমুখী output-এ ব্যবহার করে।",
+      "memory_cue_en": "দিক এক হলেও মান স্থির নয়।",
+      "description_blocks_en": [
+        {
+          "text": "আউটপুট প্রথমে pulsating DC; smoothing-এ capacitor কাজে লাগতে পারে। আদর্শ full-wave-এ ripple frequency input-এর দ্বিগুণ।",
+          "pdf_page": 385,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_6_recall01",
+          "question": "৫০ Hz input-এ মূল ripple কত?",
+          "answer": "100 Hz."
+        }
+      ]
     },
     {
       "number": "10.7",
@@ -22433,7 +23938,25 @@
       ],
       "memory_cue": "সঠিক bias-এ কাঙ্ক্ষিত কাজ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ট্রানজিস্টর",
+      "overview_en": "ট্রানজিস্টরে ছোট নিয়ন্ত্রণ সংকেত দিয়ে বড় প্রবাহ নিয়ন্ত্রণ করা যায়।",
+      "memory_cue_en": "সঠিক bias-এ কাঙ্ক্ষিত কাজ।",
+      "description_blocks_en": [
+        {
+          "text": "BJT consists of emitter, base and collector. Bias conditions for amplification and switching are different; Just knowing the terminal name is not enough.",
+          "pdf_page": 389,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_7_recall01",
+          "question": "common-emitter current gain-এর সাধারণ অনুপাত কী?",
+          "answer": "Ic/Ib, in the active region."
+        }
+      ]
     },
     {
       "number": "10.8",
@@ -22708,7 +24231,25 @@
       ],
       "memory_cue": "ডান থেকে ভিত্তির শূন্য ঘাত।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Different numbering systems",
+      "overview_en": "In numerology, the base determines the local value rules.",
+      "memory_cue_en": "ডান থেকে ভিত্তির শূন্য ঘাত।",
+      "description_blocks_en": [
+        {
+          "text": "binary-তে ০,১ এবং hexadecimal-এ ১৬টি অঙ্কচিহ্ন ব্যবহৃত হয়। ভিত্তি বদলালে মান একই রেখে প্রকাশ বদলায়।",
+          "pdf_page": 396,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_8_recall01",
+          "question": "How much is 101 decimal in binary?",
+          "answer": "5."
+        }
+      ]
     },
     {
       "number": "10.9",
@@ -22912,7 +24453,25 @@
       ],
       "memory_cue": "Boolean ১+১=১; binary arithmetic-এ ১০।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Binary and Boolean operations",
+      "overview_en": "Binary arithmetic and Boolean logic follow different rules.",
+      "memory_cue_en": "Boolean ১+১=১; binary arithmetic-এ ১০।",
+      "description_blocks_en": [
+        {
+          "text": "Arithmetic contains carry; OR, AND, NOT operate on logical values ​​in Boolean. Misunderstanding the context of the same + sign is wrong.",
+          "pdf_page": 405,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_9_recall01",
+          "question": "Boolean AND-এ ১·০ কত?",
+          "answer": "০।"
+        }
+      ]
     },
     {
       "number": "10.10",
@@ -23164,7 +24723,25 @@
       ],
       "memory_cue": "নাম, symbol ও truth table মেলাও।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Logic gate",
+      "overview_en": "Logic gate gives output according to truth table of input.",
+      "memory_cue_en": "Match the name, symbol and truth table.",
+      "description_blocks_en": [
+        {
+          "text": "AND all inputs are 1, OR output is 1 if at least one is 1; NOT reverses the value. NAND and NOR universal gates.",
+          "pdf_page": 408,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_10_recall01",
+          "question": "How much is NOT(1)?",
+          "answer": "০।"
+        }
+      ]
     },
     {
       "number": "10.11",
@@ -23415,7 +24992,25 @@
       ],
       "memory_cue": "প্রতিটি intermediate signal স্পষ্ট করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Gate Cooperative",
+      "overview_en": "The required Boolean function can be implemented by adding multiple gates.",
+      "memory_cue_en": "Explain each intermediate signal.",
+      "description_blocks_en": [
+        {
+          "text": "First write the expression and truth table and get the output step by step. De Morgan's rule gives the equivalent circuit.",
+          "pdf_page": 411,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_11_recall01",
+          "question": "NOT(A AND B) function of which gate?",
+          "answer": "NAND।"
+        }
+      ]
     },
     {
       "number": "11.1",
@@ -23697,7 +25292,25 @@
       ],
       "memory_cue": "স্থান নিজে প্রসারিত হওয়ার মডেল।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "The creation of the universe is a mystery",
+      "overview_en": "The Big Bang model describes the expansion of the universe from a hot dense initial state.",
+      "memory_cue_en": "স্থান নিজে প্রসারিত হওয়ার মডেল।",
+      "description_blocks_en": [
+        {
+          "text": "Important observations of galaxy redshift and cosmic microwave background. This is not a simple picture of a bomb blast in a common place.",
+          "pdf_page": 428,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_11_1_recall01",
+          "question": "What is the importance of CMB?",
+          "answer": "Important evidence of the initial warm state of the universe."
+        }
+      ]
     },
     {
       "number": "11.2",
@@ -23992,7 +25605,25 @@
       ],
       "memory_cue": "মডেলনির্ভর সিদ্ধান্তকে অবধারিত ঘটনা বলো না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পদার্থবিজ্ঞানের আলোকে মহাবিশ্বের চূড়ান্ত পরিণতি",
+      "overview_en": "The future expansion of the universe depends on the behavior of gravity, matter and dark energy.",
+      "memory_cue_en": "Don't take model-based decisions for granted.",
+      "description_blocks_en": [
+        {
+          "text": "বিভিন্ন তাত্ত্বিক পরিণতি মডেলের শর্তে নির্ধারিত হয়। পর্যবেক্ষণসমর্থিত প্রবণতা এবং চূড়ান্ত নিশ্চিত ভবিষ্যদ্বাণী আলাদা।",
+          "pdf_page": 428,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_11_2_recall01",
+          "question": "Why is dark energy important in determining the outcome?",
+          "answer": "প্রসারণের গতিবিদ্যাকে প্রভাবিত করে।"
+        }
+      ]
     },
     {
       "number": "11.3",
@@ -24200,7 +25831,25 @@
       ],
       "memory_cue": "দূরত্ব মানে look-back time-ও।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "The main objects and events of the universe",
+      "overview_en": "নক্ষত্র, গ্যালাক্সি ও অন্যান্য মহাজাগতিক বস্তু ভিন্ন গঠন ও বিকাশধারা অনুসরণ করে।",
+      "memory_cue_en": "Distance also means look-back time.",
+      "description_blocks_en": [
+        {
+          "text": "নক্ষত্রের রং তাপমাত্রা ও spectrum রাসায়নিক উপাদানের তথ্য দেয়। আলো আসতে সময় লাগায় দূরের বস্তু অতীত অবস্থায় দেখা হয়।",
+          "pdf_page": 431,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_11_3_recall01",
+          "question": "What unit of time is the light year?",
+          "answer": "না; দূরত্বের।"
+        }
+      ]
     },
     {
       "number": "11.4",
@@ -24443,7 +26092,25 @@
       ],
       "memory_cue": "বিভিন্ন band ভিন্ন তথ্য দেয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Modern instruments used in space observation",
+      "overview_en": "The universe is seen at different wavelengths with telescopes and detectors.",
+      "memory_cue_en": "বিভিন্ন band ভিন্ন তথ্য দেয়।",
+      "description_blocks_en": [
+        {
+          "text": "The atmosphere does not allow all radiation to pass through, so some observations have to be made in space. The roles of aperture, resolution and wavelength are different.",
+          "pdf_page": 435,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_11_4_recall01",
+          "question": "মহাকাশ দূরবীক্ষণের একটি সুবিধা কী?",
+          "answer": "Avoid atmospheric obstruction and some distortions."
+        }
+      ]
     }
   ],
   "source_math_regions": [

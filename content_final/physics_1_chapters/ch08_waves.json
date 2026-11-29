@@ -321,6 +321,22 @@
           "value": "v = fλ",
           "unit": "m/s"
         }
+      ],
+      "memory_cue_en": "Direction of Vibration vs. Direction of Progress.\nWave Speed: v = fλ [m/s]",
+      "description_blocks_en": [
+        {
+          "text": "Oscillation of particles in a medium and propagation of waves are different things. A typical aerial wave of sound is longitudinal.",
+          "pdf_page": 290,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_1_recall01",
+          "question": "টানা তারের আড় কম্পন কোন ধরন?",
+          "answer": "transverse"
+        }
       ]
     },
     {
@@ -631,6 +647,22 @@
           "value": "y=A sin(ωt-kx); y=2A cos(kx)sin(ωt)",
           "unit": "Node spacing = λ/2"
         }
+      ],
+      "memory_cue_en": "Also the node distance is λ/2.\nEquations (Wave Equations): y=A sin(ωt-kx); y=2A cos(kx)sin(ωt) [Node spacing = λ/2]",
+      "description_blocks_en": [
+        {
+          "text": "Ideal standing waves can be created by superposing equal inverse harmonic waves. Vibration propagation at the node is zero.",
+          "pdf_page": 298,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_2_recall01",
+          "question": "What is the distance from the node to the nearest antinode?",
+          "answer": "λ/4."
+        }
       ]
     },
     {
@@ -908,6 +940,22 @@
           "value": "β = 10 log₁₀(I/I₀)",
           "unit": "dB (I₀=10⁻¹² W/m²)"
         }
+      ],
+      "memory_cue_en": "The ratio is logarithmic in dB difference.\nIntensity Level (Decibel Level): β = 10 log₁₀(I/I₀) [dB (I₀=10⁻¹² W/m²)]",
+      "description_blocks_en": [
+        {
+          "text": "The intensity level is 10log₁₀(I/I₀) dB on a logarithmic scale. Sharpness is related to frequency, not just intensity.",
+          "pdf_page": 305,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_3_recall01",
+          "question": "তীব্রতা দশগুণে লেভেল কত বাড়ে?",
+          "answer": "১০ dB।"
+        }
       ]
     },
     {
@@ -1169,6 +1217,22 @@
           "label_en": "Beat Freq.",
           "value": "N = |f₁ - f₂|",
           "unit": "beats/s (Hz)"
+        }
+      ],
+      "memory_cue_en": "বিটে পার্থক্য, গড় নয়।\nবিট সংখ্যা (Beat Freq.): N = |f₁ - f₂| [beats/s (Hz)]",
+      "description_blocks_en": [
+        {
+          "text": "বিট কম্পাঙ্ক abs(f₁−f₂)। সুর মেলাতে পার্থক্য শূন্যের দিকে কমানো হয়।",
+          "pdf_page": 311,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_4_recall01",
+          "question": "What is the bit frequency at 256 Hz and 260 Hz?",
+          "answer": "৪ Hz।"
         }
       ]
     },
@@ -1473,6 +1537,22 @@
           "value": "f = (1/2L)√(T/μ)",
           "unit": "Hz"
         }
+      ],
+      "memory_cue_en": "টান বাড়লে f বাড়ে; দৈর্ঘ্য বাড়লে কমে।\nতারের কম্পাঙ্ক (String Freq.): f = (1/2L)√(T/μ) [Hz]",
+      "description_blocks_en": [
+        {
+          "text": "If both ends are fixed fₙ=n/(2L)√(T/μ). Not all strings or instruments have the same pitch at the same length.",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_5_recall01",
+          "question": "দৈর্ঘ্য দ্বিগুণ করলে মৌলিক কম্পাঙ্ক কী হয়?",
+          "answer": "half, if other sums remain constant."
+        }
       ]
     },
     {
@@ -1767,6 +1847,22 @@
           "value": "fn = n·f₁ = (n/2L)√(T/μ)",
           "unit": "n = 1, 2, 3..."
         }
+      ],
+      "memory_cue_en": "Harmonic number and overtone number are not the same.\nHarmonic (n-th Harmonic): fn = n·f₁ = (n/2L)√(T/μ) [n = 1, 2, 3...]",
+      "description_blocks_en": [
+        {
+          "text": "প্রথম overtone মানে মৌলিকের পরের অনুমোদিত সুর। সব ব্যবস্থায় সব হারমোনিক অনুমোদিত নয়।",
+          "pdf_page": 323,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_6_recall01",
+          "question": "দুই প্রান্ত স্থির তারের দ্বিতীয় হারমোনিক কত?",
+          "answer": "twice the fundamental frequency."
+        }
       ]
     },
     {
@@ -2030,6 +2126,22 @@
           "label_en": "Melde's Eq.",
           "value": "f = (p/2L)√(T/μ) (transverse)",
           "unit": "Hz"
+        }
+      ],
+      "memory_cue_en": "উত্তেজনার বিন্যাস না দেখে factor বসিয়ো না।\nমেলডির সূত্র (Melde's Eq.): f = (p/2L)√(T/μ) (transverse) [Hz]",
+      "description_blocks_en": [
+        {
+          "text": "Determine the correct mode by measuring length, tension and mass per length. According to the driving direction of the tuner, the frequency relationship of the driver and the wire has to be checked.",
+          "pdf_page": 329,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_7_recall01",
+          "question": "তারটির দৈর্ঘ্যপ্রতি ভর কেন মাপে?",
+          "answer": "তরঙ্গের গতি √(T/μ) নির্ণয়ের জন্য।"
         }
       ]
     }

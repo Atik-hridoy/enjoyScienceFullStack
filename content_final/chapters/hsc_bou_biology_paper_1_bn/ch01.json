@@ -6,6 +6,7 @@
   "pdf_page_end": 17,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "উদ্ভিদ শ্রেণিবিন্যাস",
   "book_id": "hsc_bou_biology_paper_1_bn",
   "lessons": [
     {
@@ -244,7 +245,25 @@
       ],
       "memory_cue": "শ্রেণিবিন্যাস মডেল, অপরিবর্তনীয় চূড়ান্ত তালিকা নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Modern classification of organisms",
+      "overview_en": "শ্রেণিবিন্যাসে জীবের কোষগঠন, পুষ্টি ও সম্পর্কের ভিত্তিতে দল তৈরি হয়।",
+      "memory_cue_en": "শ্রেণিবিন্যাস মডেল, অপরিবর্তনীয় চূড়ান্ত তালিকা নয়।",
+      "description_blocks_en": [
+        {
+          "text": "The textbook five-state model is a historically effective framework. Three domains and evolutionary relationships are also important in modern molecular classification.",
+          "pdf_page": 11,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_1_1_recall01",
+          "question": "প্রজাতির দ্বিপদ নামের প্রথম পদ কী?",
+          "answer": "গণ।"
+        }
+      ]
     }
   ]
 }

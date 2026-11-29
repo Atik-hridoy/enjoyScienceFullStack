@@ -6,6 +6,7 @@
   "pdf_page_end": 309,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "জীবের পরিবেশ",
   "book_id": "ssc_biology_bn_2026",
   "lessons": [
     {
@@ -244,7 +245,25 @@
       ],
       "memory_cue": "শক্তির প্রবাহ একমুখী, পুষ্টির চক্রায়ন হয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ecosystem",
+      "overview_en": "বাস্তুতন্ত্রে জীব ও অজীব উপাদান পারস্পরিক ক্রিয়ায় যুক্ত থাকে।",
+      "memory_cue_en": "Energy flow is unidirectional, nutrient cycling occurs.",
+      "description_blocks_en": [
+        {
+          "text": "Producers, consumers and pollinators are connected through food and nutrition. Energy flows, and matter returns in cycles.",
+          "pdf_page": 289,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_13_1_recall01",
+          "question": "What is the main role of the director?",
+          "answer": "মৃত জৈব পদার্থ ভেঙে পুষ্টি পরিবেশে ফিরিয়ে দেওয়া।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_13_2",
@@ -500,7 +519,25 @@
       ],
       "memory_cue": "অজীব পরিবেশ ও জীবসমাজ একসঙ্গে পড়ো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পুকুরের বাস্তুতন্ত্র",
+      "overview_en": "পুকুর একটি জলজ বাস্তুতন্ত্রের সহজ উদাহরণ।",
+      "memory_cue_en": "Abiotic environment and living society read together.",
+      "description_blocks_en": [
+        {
+          "text": "Algae and aquatic plant producers; Eats zooplankton, fish and other animals. Light, water, gases and nutrients influence their life cycle.",
+          "pdf_page": 292,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_13_2_recall01",
+          "question": "পুকুরে ফাইটোপ্ল্যাঙ্কটন সাধারণত কোন পুষ্টিস্তরে?",
+          "answer": "উৎপাদক স্তরে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_13_3",
@@ -696,7 +733,25 @@
       ],
       "memory_cue": "খাদ্য → যে খায়, শক্তির তির সেদিকে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Food chain or food chain",
+      "overview_en": "A food chain is a simple pathway for energy to pass from one organism to another through food intake.",
+      "memory_cue_en": "Food → He who eats, the arrow of energy.",
+      "description_blocks_en": [
+        {
+          "text": "Levels develop from producers to primary and higher consumers. The diagonal usually shows the direction of energy flow from the food to the consumer.",
+          "pdf_page": 293,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_13_3_recall01",
+          "question": "Who is the primary eater in grass → grasshopper → frog?",
+          "answer": "grasshopper"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_13_4",
@@ -945,7 +1000,25 @@
       ],
       "memory_cue": "একাধিক সংযোগ খাদ্যের বিকল্প পথ তৈরি করে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "food web",
+      "overview_en": "বহু খাদ্যশৃঙ্খল পরস্পর যুক্ত হয়ে খাদ্যজাল তৈরি করে।",
+      "memory_cue_en": "একাধিক সংযোগ খাদ্যের বিকল্প পথ তৈরি করে।",
+      "description_blocks_en": [
+        {
+          "text": "An organism can consume more than one food and can be the food of more than one organism. So the real relationship is more complicated than a simple line.",
+          "pdf_page": 294,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_13_4_recall01",
+          "question": "খাদ্যজাল ও খাদ্যশৃঙ্খলের পার্থক্য কী?",
+          "answer": "A network consists of multiple interconnected chains."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_13_5",
@@ -1182,7 +1255,25 @@
       ],
       "memory_cue": "জিনগত + প্রজাতিগত + বাস্তুতান্ত্রিক বৈচিত্র্য।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "জীববৈচিত্র্য",
+      "overview_en": "জীববৈচিত্র্য জিন, প্রজাতি ও বাস্তুতন্ত্রের বৈচিত্র্যকে অন্তর্ভুক্ত করে।",
+      "memory_cue_en": "Genetic + Species + Ecological Diversity.",
+      "description_blocks_en": [
+        {
+          "text": "Genetic differences among members of the same species and differences between species and habitats are all important. The total diversity is not understood by the number of species alone.",
+          "pdf_page": 299,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_13_5_recall01",
+          "question": "What level of diversity in different varieties of the same crop?",
+          "answer": "Genetic diversity."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_13_6",
@@ -1440,7 +1531,25 @@
       ],
       "memory_cue": "জীবের সঙ্গে তার আবাস ও সম্পর্কও রক্ষা করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Importance and methods of conservation of biodiversity and environment",
+      "overview_en": "Conservation involves protecting the habitat and long-term existence of organisms.",
+      "memory_cue_en": "Protect the habitat and relationship with the living being.",
+      "description_blocks_en": [
+        {
+          "text": "Conservation in natural habitats and conservation in seed banks or controlled places are different methods. Reducing pollution, over-extraction and habitat destruction is important.",
+          "pdf_page": 305,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_13_6_recall01",
+          "question": "জাতীয় উদ্যানে প্রাকৃতিক আবাসে সংরক্ষণ কোন ধরন?",
+          "answer": "In situ বা স্বস্থানে সংরক্ষণ।"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,1211 @@
+{
+  "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch04",
+  "number": "4",
+  "title": "দ্বিপদী বিস্তৃতি",
+  "pdf_page_start": 106,
+  "pdf_page_end": 121,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Binomial expansion",
+  "key_formulas": [
+    "(a+b)^n = \\sum_{r=0}^n {}^nC_r a^{n-r}b^r,\\; T_{r+1} = {}^nC_r a^{n-r}b^r",
+    "(1+x)^n = 1 + nx + \\frac{n(n-1)}{2!}x^2 + \\frac{n(n-1)(n-2)}{3!}x^3 + \\cdots \\;(|x|<1)"
+  ],
+  "book_id": "hsc_bou_higher_math_paper_2_bn",
+  "lessons": [
+    {
+      "number": "4.1",
+      "title": "গাণিতিক আরোহ বিধি",
+      "printed_page": 96,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 107,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12,
+        0.10679,
+        0.22142,
+        0.12709
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_1",
+      "pdf_page_end": 109,
+      "overview": "গাণিতিক আরোহে ভিত্তি ও এক ধাপ অগ্রগতির সাহায্যে পূর্ণসংখ্যার বক্তব্য প্রমাণ করা হয়।",
+      "description_blocks": [
+        {
+          "text": "প্রথম মানে সত্য দেখাও। n=k-তে সত্য ধরে n=k+১-এ সত্য প্রমাণ করলে নির্ধারিত সব পরবর্তী পূর্ণসংখ্যায় ফল মেলে।",
+          "pdf_page": 107,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ভিত্তি ছাড়া ধাপ যথেষ্ট নয়।",
+          "pdf_page": 107,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• গাণিতিক আরোহ পদ্ধতিতে দ্বিপদী উপপাদ্যের প্রমাণ করতে পারবেন,",
+          "pdf_page": 107
+        },
+        {
+          "text": "• দ্বিপদী উপপাদ্যের বৈশিষ্ট বর্ণনা করতে পারবেন।",
+          "pdf_page": 107
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_1_recall01",
+          "question": "শুধু কয়েকটি উদাহরণ কি আরোহ-প্রমাণ?",
+          "answer": "না।",
+          "source_pdf_page": 107,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0107.webp",
+      "source_pdf_pages": [
+        107,
+        108
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0107_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0107_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0108_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0108_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0109_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দ্বিপদী রাশি দুইটি পদের যোগফল বা বিয়োগফল আকারে প্রকাশিত যে কোন রাশিকে দ্বিপদী রাশি বলা হয়।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.11765,
+              0.49448,
+              0.88802,
+              0.53024
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্বিপদী উপপাদ্য: যে বীজগণিতীয় সূত্রের সাহায্যে একটি দ্বিপদ রাশির যে কোন শক্তি বা মূলকে একটি ধারায় প্রকাশ করা যায় তাকে দ্বিপদী উপপাদ্য বলে।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.11765,
+              0.56479,
+              0.88798,
+              0.60055
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাংnএর সকল ধনাত্মক পূর্ণ সংখ্যার জন্য উপপাদ্যটি সত্য।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.11765,
+              0.13964,
+              0.88803,
+              0.23785
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii) বিস্তৃতির প্রত্যেক পদে a এবং xএর ঘাতের সমষ্টি সমান থাকে।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.13255,
+              0.31085,
+              0.68961,
+              0.34664
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(iii) বিস্তৃতির প্রথম ও শেষ পদ হতে সমদূরবর্তী পদগুলোর সহগ পরষ্পর সমান থাকে।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.13255,
+              0.31085,
+              0.68961,
+              0.34664
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দ্বিপদী রাশি দুইটি পদের যোগফল বা বিয়োগফল আকারে প্রকাশিত যে কোন রাশিকে দ্বিপদী রাশি বলা হয়।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.11765,
+              0.49448,
+              0.88802,
+              0.53024
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্বিপদী উপপাদ্য: যে বীজগণিতীয় সূত্রের সাহায্যে একটি দ্বিপদ রাশির যে কোন শক্তি বা মূলকে একটি ধারায় প্রকাশ করা যায় তাকে দ্বিপদী উপপাদ্য বলে।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.11765,
+              0.56479,
+              0.88798,
+              0.60055
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাংnএর সকল ধনাত্মক পূর্ণ সংখ্যার জন্য উপপাদ্যটি সত্য।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.11765,
+              0.13964,
+              0.88803,
+              0.23785
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ii) বিস্তৃতির প্রত্যেক পদে a এবং xএর ঘাতের সমষ্টি সমান থাকে।",
+            "pdf_page": 108,
+            "bbox_normalized": [
+              0.13255,
+              0.31085,
+              0.68961,
+              0.34664
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দ্বিপদী উপপাদ্য: যে বীজগণিতীয় সূত্রের সাহায্যে একটি দ্বিপদ রাশির যে কোন শক্তি বা মূলকে একটি ধারায় প্রকাশ করা যায় তাকে দ্বিপদী উপপাদ্য বলে।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.11765,
+              0.56479,
+              0.88798,
+              0.60055
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "দ্বিপদী উপপাদ্য: যে বীজগণিতীয় সূত্রের সাহায্যে একটি দ্বিপদ রাশির যে কোন শক্তি বা মূলকে একটি ধারায় প্রকাশ করা যায় তাকে দ্বিপদী উপপাদ্য বলে।",
+            "pdf_page": 107,
+            "bbox_normalized": [
+              0.11765,
+              0.56479,
+              0.88798,
+              0.60055
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "ভিত্তি ছাড়া ধাপ যথেষ্ট নয়।"
+      ],
+      "memory_cue": "ভিত্তি ছাড়া ধাপ যথেষ্ট নয়।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Mathematical Ascension Rule",
+      "overview_en": "In arithmetical ascent, integer theorems are proved using bases and one-step progression.",
+      "memory_cue_en": "ভিত্তি ছাড়া ধাপ যথেষ্ট নয়।",
+      "description_blocks_en": [
+        {
+          "text": "প্রথম মানে সত্য দেখাও। n=k-তে সত্য ধরে n=k+১-এ সত্য প্রমাণ করলে নির্ধারিত সব পরবর্তী পূর্ণসংখ্যায় ফল মেলে।",
+          "pdf_page": 107,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_1_recall01",
+          "question": "শুধু কয়েকটি উদাহরণ কি আরোহ-প্রমাণ?",
+          "answer": "no"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "General Binomial (Any Index)",
+            "bn": "যেকোনো ঘাতের দ্বিপদী বিস্তৃতি"
+          },
+          "expression": "(1+x)^n = 1 + nx + \\frac{n(n-1)}{2!}x^2 + \\frac{n(n-1)(n-2)}{3!}x^3 + \\cdots \\;(|x|<1)",
+          "breakdown": [
+            {
+              "symbol": "n",
+              "meaning": {
+                "en": "Rational or negative index",
+                "bn": "ভগ্নাংশ বা ঋণাত্মক ঘাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Binomial Theorem & General Term",
+            "bn": "দ্বিপদী বিস্তৃতি ও সাধারণ পদ"
+          },
+          "expression": "(a+b)^n = \\sum_{r=0}^n {}^nC_r a^{n-r}b^r,\\; T_{r+1} = {}^nC_r a^{n-r}b^r",
+          "breakdown": [
+            {
+              "symbol": "T_{r+1}",
+              "meaning": {
+                "en": "(r+1)-th term",
+                "bn": "(r+1)-তম পদ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_1_p1",
+          "type": "example",
+          "difficulty": "Medium",
+          "book_reference": "NCTB Ex-4 (2nd)",
+          "statement": {
+            "bn": "(x² + 2/x)⁶ এর বিস্তৃতিতে x মুক্ত পদটি নির্ণয় করো।",
+            "en": "Find the term independent of x in the expansion of (x² + 2/x)⁶."
+          },
+          "hint": {
+            "bn": "সাধারণ পদ T_{r+1} = ⁶C_r (x²)^(6-r) (2/x)^r-এ x-এর ঘাত 0 ধরো।",
+            "en": "Set the exponent of x in T_{r+1} = ⁶C_r (x²)^(6-r) (2/x)^r to 0."
+          },
+          "solution_steps": {
+            "bn": [
+              "x-এর ঘাত = 12 - 2r - r = 12 - 3r = 0 ⇒ r = 4",
+              "T₅ = ⁶C₄ · 2⁴ = 15 × 16 = 240"
+            ],
+            "en": [
+              "Power of x = 12 - 3r = 0 ⇒ r = 4",
+              "T₅ = ⁶C₄ · 2⁴ = 15 × 16 = 240"
+            ]
+          },
+          "answer": {
+            "bn": "240",
+            "en": "240"
+          }
+        }
+      ]
+    },
+    {
+      "number": "4.2",
+      "title": "প্যাসকেলের ত্রিভুজ সূত্র",
+      "printed_page": 98,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 109,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.11922,
+        0.10527,
+        0.22224,
+        0.12558
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_2",
+      "pdf_page_end": 111,
+      "overview": "প্যাসকেলের ত্রিভুজে ভেতরের প্রতিটি সংখ্যা ওপরের দুই প্রতিবেশীর যোগ।",
+      "description_blocks": [
+        {
+          "text": "সারিগুলো পূর্ণসংখ্যা ঘাতের দ্বিপদী সহগ দেয়। ধার বরাবর মান ১ এবং সারির যোগ ২ⁿ।",
+          "pdf_page": 109,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পাশাপাশি দুইয়ের যোগে নিচের সহগ।",
+          "pdf_page": 109,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• প্যাসকেল ত্রিভুজের সাহায্যে দ্বিপদী বিস্তৃতি করতে পারবেন,",
+          "pdf_page": 109
+        },
+        {
+          "text": "• প্যাসকেল ত্রিভুজের সাহায্যে দ্বিপদী বিস্তৃতির সহগ নির্ণয় করতে পারবেন।",
+          "pdf_page": 109
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_2_recall01",
+          "question": "(a+b)⁴-এর সহগ কী?",
+          "answer": "১,৪,৬,৪,১।",
+          "source_pdf_page": 109,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0109.webp",
+      "source_pdf_pages": [
+        109
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0109_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0110_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0111_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্যাসকেল ত্রিভুজ নিম্নের ত্রিভুজাকার সংখ্যা বিন্যাসকে প্যাসকেলের ত্রিভুজ বলা হয়।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.11765,
+              0.41055,
+              0.88803,
+              0.60937
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো সারির ১ম ও ২য় পদের সহগদ্বয়ের যোগফল ঐ সারির পরবর্তী সারির ২য় পদের সহগ।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.11765,
+              0.6857,
+              0.88804,
+              0.8957
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো সারির ২য় ও ৩য় পদের সহগদ্বয়ের যোগফল ঐ সারির পরবর্তী সারির ৩য় পদের সহগ।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.11765,
+              0.6857,
+              0.88804,
+              0.8957
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্যাসকেল ত্রিভুজ নিম্নের ত্রিভুজাকার সংখ্যা বিন্যাসকে প্যাসকেলের ত্রিভুজ বলা হয়।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.11765,
+              0.41055,
+              0.88803,
+              0.60937
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো সারির ১ম ও ২য় পদের সহগদ্বয়ের যোগফল ঐ সারির পরবর্তী সারির ২য় পদের সহগ।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.11765,
+              0.6857,
+              0.88804,
+              0.8957
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো সারির ২য় ও ৩য় পদের সহগদ্বয়ের যোগফল ঐ সারির পরবর্তী সারির ৩য় পদের সহগ।",
+            "pdf_page": 109,
+            "bbox_normalized": [
+              0.11765,
+              0.6857,
+              0.88804,
+              0.8957
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পাশাপাশি দুইয়ের যোগে নিচের সহগ।"
+      ],
+      "memory_cue": "পাশাপাশি দুইয়ের যোগে নিচের সহগ।",
+      "formula_ids": [
+        "combination"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Pascal's triangle formula",
+      "overview_en": "Each number inside Pascal's triangle is the sum of its two neighbors above.",
+      "memory_cue_en": "As well as the sum of the two is the following coefficient.",
+      "description_blocks_en": [
+        {
+          "text": "সারিগুলো পূর্ণসংখ্যা ঘাতের দ্বিপদী সহগ দেয়। ধার বরাবর মান ১ এবং সারির যোগ ২ⁿ।",
+          "pdf_page": 109,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_2_recall01",
+          "question": "What is the coefficient of (a+b)⁴?",
+          "answer": "1,4,6,4,1."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Binomial Theorem & General Term",
+            "bn": "দ্বিপদী বিস্তৃতি ও সাধারণ পদ"
+          },
+          "expression": "(a+b)^n = \\sum_{r=0}^n {}^nC_r a^{n-r}b^r,\\; T_{r+1} = {}^nC_r a^{n-r}b^r",
+          "breakdown": [
+            {
+              "symbol": "T_{r+1}",
+              "meaning": {
+                "en": "(r+1)-th term",
+                "bn": "(r+1)-তম পদ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "General Binomial (Any Index)",
+            "bn": "যেকোনো ঘাতের দ্বিপদী বিস্তৃতি"
+          },
+          "expression": "(1+x)^n = 1 + nx + \\frac{n(n-1)}{2!}x^2 + \\frac{n(n-1)(n-2)}{3!}x^3 + \\cdots \\;(|x|<1)",
+          "breakdown": [
+            {
+              "symbol": "n",
+              "meaning": {
+                "en": "Rational or negative index",
+                "bn": "ভগ্নাংশ বা ঋণাত্মক ঘাত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_2_p1",
+          "type": "example",
+          "difficulty": "Medium",
+          "book_reference": "NCTB Ex-4 (2nd)",
+          "statement": {
+            "bn": "(x² + 2/x)⁶ এর বিস্তৃতিতে x মুক্ত পদটি নির্ণয় করো।",
+            "en": "Find the term independent of x in the expansion of (x² + 2/x)⁶."
+          },
+          "hint": {
+            "bn": "সাধারণ পদ T_{r+1} = ⁶C_r (x²)^(6-r) (2/x)^r-এ x-এর ঘাত 0 ধরো।",
+            "en": "Set the exponent of x in T_{r+1} = ⁶C_r (x²)^(6-r) (2/x)^r to 0."
+          },
+          "solution_steps": {
+            "bn": [
+              "x-এর ঘাত = 12 - 2r - r = 12 - 3r = 0 ⇒ r = 4",
+              "T₅ = ⁶C₄ · 2⁴ = 15 × 16 = 240"
+            ],
+            "en": [
+              "Power of x = 12 - 3r = 0 ⇒ r = 4",
+              "T₅ = ⁶C₄ · 2⁴ = 15 × 16 = 240"
+            ]
+          },
+          "answer": {
+            "bn": "240",
+            "en": "240"
+          }
+        }
+      ]
+    },
+    {
+      "number": "4.3",
+      "title": "(a+x) n-এর বিস্তৃতিতে সাধারণ পদ নির্ণয়",
+      "printed_page": 100,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 111,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.11882,
+        0.10527,
+        0.22298,
+        0.12558
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_3",
+      "pdf_page_end": 113,
+      "overview": "(a+x)ⁿ-এর সাধারণ পদ ব্যবহার করে নির্দিষ্ট পদের সহগ ও ঘাত পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "অঋণাত্মক পূর্ণসংখ্যা n-এর জন্য r+১-তম পদ হলো nCr·aⁿ⁻ʳxʳ। চাওয়া চলকের ঘাতের সঙ্গে এই ঘাত মিলিয়ে r নির্ণয় করো।",
+          "pdf_page": 111,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পদের অবস্থান r+১, শুধু r নয়।",
+          "pdf_page": 111,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• কোনো দ্বিপদী বিস্তৃতির সাধারণ পদ নির্ণয় করতে পারবেন,",
+          "pdf_page": 111
+        },
+        {
+          "text": "• দ্বিপদী রাশির পদসংখ্যা ও সহগ নির্ণয় করতে পারবেন।",
+          "pdf_page": 111
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_3_recall01",
+          "question": "পঞ্চম পদের জন্য r কত?",
+          "answer": "৪।",
+          "source_pdf_page": 111,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0111.webp",
+      "source_pdf_pages": [
+        111
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "পদের অবস্থান r+১, শুধু r নয়।"
+      ],
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0111_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0112_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0113_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0113_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "অঋণাত্মক পূর্ণসংখ্যা n-এর জন্য r+১-তম পদ হলো nCr·aⁿ⁻ʳxʳ। চাওয়া চলকের ঘাতের সঙ্গে এই ঘাত মিলিয়ে r নির্ণয় করো।",
+            "pdf_page": 111,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "পদের অবস্থান r+১, শুধু r নয়।",
+      "formula_ids": [
+        "binomial"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Find common terms in the expansion of (a+x) n",
+      "overview_en": "Using the common term of (a+x)ⁿ the coefficients and exponents of certain terms are found.",
+      "memory_cue_en": "The term position is r+1, not just r.",
+      "description_blocks_en": [
+        {
+          "text": "অঋণাত্মক পূর্ণসংখ্যা n-এর জন্য r+১-তম পদ হলো nCr·aⁿ⁻ʳxʳ। চাওয়া চলকের ঘাতের সঙ্গে এই ঘাত মিলিয়ে r নির্ণয় করো।",
+          "pdf_page": 111,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_3_recall01",
+          "question": "What is r for the fifth term?",
+          "answer": "4."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "General Binomial (Any Index)",
+            "bn": "যেকোনো ঘাতের দ্বিপদী বিস্তৃতি"
+          },
+          "expression": "(1+x)^n = 1 + nx + \\frac{n(n-1)}{2!}x^2 + \\frac{n(n-1)(n-2)}{3!}x^3 + \\cdots \\;(|x|<1)",
+          "breakdown": [
+            {
+              "symbol": "n",
+              "meaning": {
+                "en": "Rational or negative index",
+                "bn": "ভগ্নাংশ বা ঋণাত্মক ঘাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Binomial Theorem & General Term",
+            "bn": "দ্বিপদী বিস্তৃতি ও সাধারণ পদ"
+          },
+          "expression": "(a+b)^n = \\sum_{r=0}^n {}^nC_r a^{n-r}b^r,\\; T_{r+1} = {}^nC_r a^{n-r}b^r",
+          "breakdown": [
+            {
+              "symbol": "T_{r+1}",
+              "meaning": {
+                "en": "(r+1)-th term",
+                "bn": "(r+1)-তম পদ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_3_p1",
+          "type": "example",
+          "difficulty": "Medium",
+          "book_reference": "NCTB Ex-4 (2nd)",
+          "statement": {
+            "bn": "(x² + 2/x)⁶ এর বিস্তৃতিতে x মুক্ত পদটি নির্ণয় করো।",
+            "en": "Find the term independent of x in the expansion of (x² + 2/x)⁶."
+          },
+          "hint": {
+            "bn": "সাধারণ পদ T_{r+1} = ⁶C_r (x²)^(6-r) (2/x)^r-এ x-এর ঘাত 0 ধরো।",
+            "en": "Set the exponent of x in T_{r+1} = ⁶C_r (x²)^(6-r) (2/x)^r to 0."
+          },
+          "solution_steps": {
+            "bn": [
+              "x-এর ঘাত = 12 - 2r - r = 12 - 3r = 0 ⇒ r = 4",
+              "T₅ = ⁶C₄ · 2⁴ = 15 × 16 = 240"
+            ],
+            "en": [
+              "Power of x = 12 - 3r = 0 ⇒ r = 4",
+              "T₅ = ⁶C₄ · 2⁴ = 15 × 16 = 240"
+            ]
+          },
+          "answer": {
+            "bn": "240",
+            "en": "240"
+          }
+        }
+      ]
+    },
+    {
+      "number": "4.4",
+      "title": "(a+x) n-এর বিস্তৃতিতে মধ্যপদ নির্ণয়",
+      "printed_page": 102,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 113,
+      "heading_line": 25,
+      "heading_bbox": [
+        0.11882,
+        0.25739,
+        0.22255,
+        0.2777
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_4",
+      "pdf_page_end": 115,
+      "overview": "সসীম দ্বিপদী বিস্তৃতির মোট পদসংখ্যা থেকে মধ্যপদ নির্ধারিত হয়।",
+      "description_blocks": [
+        {
+          "text": "n জোড় হলে n+১টি পদের একটিমাত্র মধ্যপদ, অবস্থান n/২+১। n বিজোড় হলে দুটি মধ্যপদ, অবস্থান (n+১)/২ ও (n+৩)/২।",
+          "pdf_page": 113,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আগে মোট পদসংখ্যা n+১ লেখো।",
+          "pdf_page": 113,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• কোনো দ্বিপদী বিস্তৃতির মধ্যপদ নির্ণয় করতে পারবেন।",
+          "pdf_page": 113
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_4_recall01",
+          "question": "ঘাত ৫ হলে মধ্যপদ কোনগুলো?",
+          "answer": "মোট ৬ পদ; তৃতীয় ও চতুর্থ পদ।",
+          "source_pdf_page": 113,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0113.webp",
+      "source_pdf_pages": [
+        113
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "আগে মোট পদসংখ্যা n+১ লেখো।"
+      ],
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0113_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0113_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0114_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0115_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "n জোড় হলে n+১টি পদের একটিমাত্র মধ্যপদ, অবস্থান n/২+১। n বিজোড় হলে দুটি মধ্যপদ, অবস্থান (n+১)/২ ও (n+৩)/২।",
+            "pdf_page": 113,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "আগে মোট পদসংখ্যা n+১ লেখো।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Find the middle term in the expansion of (a+x) n",
+      "overview_en": "সসীম দ্বিপদী বিস্তৃতির মোট পদসংখ্যা থেকে মধ্যপদ নির্ধারিত হয়।",
+      "memory_cue_en": "আগে মোট পদসংখ্যা n+১ লেখো।",
+      "description_blocks_en": [
+        {
+          "text": "n জোড় হলে n+১টি পদের একটিমাত্র মধ্যপদ, অবস্থান n/২+১। n বিজোড় হলে দুটি মধ্যপদ, অবস্থান (n+১)/২ ও (n+৩)/২।",
+          "pdf_page": 113,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_4_recall01",
+          "question": "If the power is 5, what are the middle terms?",
+          "answer": "মোট ৬ পদ; তৃতীয় ও চতুর্থ পদ।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Binomial Theorem & General Term",
+            "bn": "দ্বিপদী বিস্তৃতি ও সাধারণ পদ"
+          },
+          "expression": "(a+b)^n = \\sum_{r=0}^n {}^nC_r a^{n-r}b^r,\\; T_{r+1} = {}^nC_r a^{n-r}b^r",
+          "breakdown": [
+            {
+              "symbol": "T_{r+1}",
+              "meaning": {
+                "en": "(r+1)-th term",
+                "bn": "(r+1)-তম পদ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "General Binomial (Any Index)",
+            "bn": "যেকোনো ঘাতের দ্বিপদী বিস্তৃতি"
+          },
+          "expression": "(1+x)^n = 1 + nx + \\frac{n(n-1)}{2!}x^2 + \\frac{n(n-1)(n-2)}{3!}x^3 + \\cdots \\;(|x|<1)",
+          "breakdown": [
+            {
+              "symbol": "n",
+              "meaning": {
+                "en": "Rational or negative index",
+                "bn": "ভগ্নাংশ বা ঋণাত্মক ঘাত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_4_p1",
+          "type": "example",
+          "difficulty": "Medium",
+          "book_reference": "NCTB Ex-4 (2nd)",
+          "statement": {
+            "bn": "(x² + 2/x)⁶ এর বিস্তৃতিতে x মুক্ত পদটি নির্ণয় করো।",
+            "en": "Find the term independent of x in the expansion of (x² + 2/x)⁶."
+          },
+          "hint": {
+            "bn": "সাধারণ পদ T_{r+1} = ⁶C_r (x²)^(6-r) (2/x)^r-এ x-এর ঘাত 0 ধরো।",
+            "en": "Set the exponent of x in T_{r+1} = ⁶C_r (x²)^(6-r) (2/x)^r to 0."
+          },
+          "solution_steps": {
+            "bn": [
+              "x-এর ঘাত = 12 - 2r - r = 12 - 3r = 0 ⇒ r = 4",
+              "T₅ = ⁶C₄ · 2⁴ = 15 × 16 = 240"
+            ],
+            "en": [
+              "Power of x = 12 - 3r = 0 ⇒ r = 4",
+              "T₅ = ⁶C₄ · 2⁴ = 15 × 16 = 240"
+            ]
+          },
+          "answer": {
+            "bn": "240",
+            "en": "240"
+          }
+        }
+      ]
+    },
+    {
+      "number": "4.5",
+      "title": "দ্বিপদী ধারা",
+      "printed_page": 104,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 115,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.11882,
+        0.10527,
+        0.22271,
+        0.12558
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch04",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_5",
+      "pdf_page_end": 121,
+      "overview": "সাধারণীকৃত দ্বিপদী ধারা অপূর্ণ বা ঋণাত্মক ঘাতে অসীম হতে পারে।",
+      "description_blocks": [
+        {
+          "text": "সাধারণ রূপে (১+x)ⁿ বিস্তৃতির জন্য abs(x)<১-এ পরিচিত ধারা ব্যবহার করা হয়। প্রথমে রাশিকে উপযুক্ত ১+u রূপে আনো।",
+          "pdf_page": 115,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অসীম বিস্তৃতিতে অভিসরণের শর্ত দাও।",
+          "pdf_page": 115,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• দ্বিপদী ধারা কী তা বর্ণনা করতে পারবেন,",
+          "pdf_page": 115
+        },
+        {
+          "text": "• দ্বিপদী ধারা সম্পর্কিত সমস্যা সমাধান করতে পারবেন।",
+          "pdf_page": 115
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_5_recall01",
+          "question": "(১+x)⁻¹-এর প্রথম তিন পদ কী?",
+          "answer": "১−x+x², abs(x)<১-এ।",
+          "source_pdf_page": 115,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0115.webp",
+      "source_pdf_pages": [
+        115,
+        116,
+        117,
+        120
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0115_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0116_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0117_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0118_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0118_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0119_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0120_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0121_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সুতরাং, n ঋণাত্মক পূর্ণ সংখ্যা বা ভগ্নাংশ এর জন্য (a+x)nকে অসীম ধারায় প্রকাশ করতে 1এবং দ্বিতীয় পদ 1 অপেক্ষা ক্ষুদ্রতম নিতে হয়।",
+            "pdf_page": 115,
+            "bbox_normalized": [
+              0.11765,
+              0.79665,
+              0.89467,
+              0.87691
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে, (ক)(1+x)nএর বিস্তৃতিতে n ধনাত্মক পূর্ণসংখ্যা হলে ধারাটি সমীম হবে এবং nঋণাত্মক পূর্ণ সংখ্যা বা ভগ্নাংশ (ধনাত্মক বা ঋণাত্মক)হলে ধারাটি অসীম হবে।",
+            "pdf_page": 115,
+            "bbox_normalized": [
+              0.11765,
+              0.39933,
+              0.88804,
+              0.50158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন অসীম ধারার যোগফল একটি নির্দিষ্ট সসীম সংখ্যা হলেতাকে অভিসারী ধারা বলা হয়।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.11765,
+              0.28297,
+              0.88804,
+              0.36379
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার, কোন অনন্ত ধারার যোগফল একটি নির্দিষ্ট সসীম সংখ্যা না হলে তাকে অপসারী ধারা বলা হয়।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.11765,
+              0.28297,
+              0.88804,
+              0.36379
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভগ্নাংশ হলে পরবর্তী পূর্ণসংখ্যা তম পদটির সাংখ্যমান বৃহত্তম।",
+            "pdf_page": 117,
+            "bbox_normalized": [
+              0.11765,
+              0.32964,
+              0.77391,
+              0.40119
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(খ) ) (x f এর বিস্তৃতিতে কততম পদ x বর্জিত এবং পদটি নিণয় করুন।",
+            "pdf_page": 120,
+            "bbox_normalized": [
+              0.14706,
+              0.62267,
+              0.62529,
+              0.6788
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সুতরাং, n ঋণাত্মক পূর্ণ সংখ্যা বা ভগ্নাংশ এর জন্য (a+x)nকে অসীম ধারায় প্রকাশ করতে 1এবং দ্বিতীয় পদ 1 অপেক্ষা ক্ষুদ্রতম নিতে হয়।",
+            "pdf_page": 115,
+            "bbox_normalized": [
+              0.11765,
+              0.79665,
+              0.89467,
+              0.87691
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে, (ক)(1+x)nএর বিস্তৃতিতে n ধনাত্মক পূর্ণসংখ্যা হলে ধারাটি সমীম হবে এবং nঋণাত্মক পূর্ণ সংখ্যা বা ভগ্নাংশ (ধনাত্মক বা ঋণাত্মক)হলে ধারাটি অসীম হবে।",
+            "pdf_page": 115,
+            "bbox_normalized": [
+              0.11765,
+              0.39933,
+              0.88804,
+              0.50158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন অসীম ধারার যোগফল একটি নির্দিষ্ট সসীম সংখ্যা হলেতাকে অভিসারী ধারা বলা হয়।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.11765,
+              0.28297,
+              0.88804,
+              0.36379
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার, কোন অনন্ত ধারার যোগফল একটি নির্দিষ্ট সসীম সংখ্যা না হলে তাকে অপসারী ধারা বলা হয়।",
+            "pdf_page": 116,
+            "bbox_normalized": [
+              0.11765,
+              0.28297,
+              0.88804,
+              0.36379
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অসীম বিস্তৃতিতে অভিসরণের শর্ত দাও।"
+      ],
+      "memory_cue": "অসীম বিস্তৃতিতে অভিসরণের শর্ত দাও।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "দ্বিপদী ধারা",
+      "overview_en": "সাধারণীকৃত দ্বিপদী ধারা অপূর্ণ বা ঋণাত্মক ঘাতে অসীম হতে পারে।",
+      "memory_cue_en": "অসীম বিস্তৃতিতে অভিসরণের শর্ত দাও।",
+      "description_blocks_en": [
+        {
+          "text": "সাধারণ রূপে (১+x)ⁿ বিস্তৃতির জন্য abs(x)<১-এ পরিচিত ধারা ব্যবহার করা হয়। প্রথমে রাশিকে উপযুক্ত ১+u রূপে আনো।",
+          "pdf_page": 115,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_5_recall01",
+          "question": "What are the first three terms of (1+x)⁻¹?",
+          "answer": "১−x+x², abs(x)<১-এ।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "General Binomial (Any Index)",
+            "bn": "যেকোনো ঘাতের দ্বিপদী বিস্তৃতি"
+          },
+          "expression": "(1+x)^n = 1 + nx + \\frac{n(n-1)}{2!}x^2 + \\frac{n(n-1)(n-2)}{3!}x^3 + \\cdots \\;(|x|<1)",
+          "breakdown": [
+            {
+              "symbol": "n",
+              "meaning": {
+                "en": "Rational or negative index",
+                "bn": "ভগ্নাংশ বা ঋণাত্মক ঘাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Binomial Theorem & General Term",
+            "bn": "দ্বিপদী বিস্তৃতি ও সাধারণ পদ"
+          },
+          "expression": "(a+b)^n = \\sum_{r=0}^n {}^nC_r a^{n-r}b^r,\\; T_{r+1} = {}^nC_r a^{n-r}b^r",
+          "breakdown": [
+            {
+              "symbol": "T_{r+1}",
+              "meaning": {
+                "en": "(r+1)-th term",
+                "bn": "(r+1)-তম পদ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_4_5_p1",
+          "type": "example",
+          "difficulty": "Medium",
+          "book_reference": "NCTB Ex-4 (2nd)",
+          "statement": {
+            "bn": "(x² + 2/x)⁶ এর বিস্তৃতিতে x মুক্ত পদটি নির্ণয় করো।",
+            "en": "Find the term independent of x in the expansion of (x² + 2/x)⁶."
+          },
+          "hint": {
+            "bn": "সাধারণ পদ T_{r+1} = ⁶C_r (x²)^(6-r) (2/x)^r-এ x-এর ঘাত 0 ধরো।",
+            "en": "Set the exponent of x in T_{r+1} = ⁶C_r (x²)^(6-r) (2/x)^r to 0."
+          },
+          "solution_steps": {
+            "bn": [
+              "x-এর ঘাত = 12 - 2r - r = 12 - 3r = 0 ⇒ r = 4",
+              "T₅ = ⁶C₄ · 2⁴ = 15 × 16 = 240"
+            ],
+            "en": [
+              "Power of x = 12 - 3r = 0 ⇒ r = 4",
+              "T₅ = ⁶C₄ · 2⁴ = 15 × 16 = 240"
+            ]
+          },
+          "answer": {
+            "bn": "240",
+            "en": "240"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -6,6 +6,7 @@
   "pdf_page_end": 115,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "ভাইরাস",
   "book_id": "hsc_bou_biology_paper_1_bn",
   "lessons": [
     {
@@ -229,7 +230,25 @@
       ],
       "memory_cue": "host ছাড়া replication সম্ভব নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Characteristics, structure and importance of viruses",
+      "overview_en": "ভাইরাস কোষীয় গঠনবিহীন এবং প্রতিলিপিতে host-এর ওপর নির্ভরশীল।",
+      "memory_cue_en": "Replication is not possible without a host.",
+      "description_blocks_en": [
+        {
+          "text": "genome consists of DNA or RNA and protein capsid; Some have envelopes. Cannot be directly compared to normal cells due to lack of independent cellular metabolism.",
+          "pdf_page": 105,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_5_1_recall01",
+          "question": "সব ভাইরাসে DNA থাকে?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "5.2",
@@ -463,7 +482,25 @@
       ],
       "memory_cue": "lytic-এ নতুন phage ও host lysis।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Illustrated life cycle of a bacteriophage virus",
+      "overview_en": "ব্যাকটেরিওফাজ ব্যাকটেরিয়াকে সংক্রমিত করে।",
+      "memory_cue_en": "New phage and host lysis in lytic.",
+      "description_blocks_en": [
+        {
+          "text": "The lytic cycle involves attachment, entry into the genome, formation of new components, assembly and release. Integration of the lysogenic pathway is different.",
+          "pdf_page": 109,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_5_2_recall01",
+          "question": "What is a fudge host?",
+          "answer": "ব্যাকটেরিয়া।"
+        }
+      ]
     },
     {
       "number": "5.3",
@@ -688,6 +725,24 @@
       "formula_ids": [],
       "external_reference_ids": [
         "aps_prsv"
+      ],
+      "title_en": "Papaya ring spot causes, symptoms, treatment and prevention",
+      "overview_en": "Papaya ring spot disease is associated with Papaya ringspot virus.",
+      "memory_cue_en": "Viruses and vectors are separate organisms.",
+      "description_blocks_en": [
+        {
+          "text": "পাতা ও ফলে ring patternসহ বিভিন্ন লক্ষণ দেখা যায়; aphid বাহক হিসেবে সংক্রমণ ছড়াতে পারে। শুধু একটি লক্ষণে চূড়ান্ত রোগ নির্ণয় নয়।",
+          "pdf_page": 113,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_5_3_recall01",
+          "question": "What are the known carriers of PRSV?",
+          "answer": "Aphid।"
+        }
       ]
     }
   ]

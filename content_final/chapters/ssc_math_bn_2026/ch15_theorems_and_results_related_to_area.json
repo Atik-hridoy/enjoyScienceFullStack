@@ -1,0 +1,702 @@
+{
+  "chapter_id": "ssc_math_bn_2026_ch15",
+  "number": "15",
+  "title": "ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য",
+  "pdf_page_start": 290,
+  "pdf_page_end": 298,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "title_en": "Theorems and results related to area",
+  "key_formulas": [
+    "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+    "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+    "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2"
+  ],
+  "book_id": "ssc_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_math_bn_2026_ch15_concept01",
+      "chapter_id": "ssc_math_bn_2026_ch15",
+      "number": "15.1",
+      "title": "ত্রিভুজের ক্ষেত্রফল সম্পর্কিত উপপাদ্য",
+      "pdf_page_start": 290,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.10138,
+        0.22421,
+        0.73931,
+        0.26474
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 298,
+      "overview": "একই ভূমি ও একই সমান্তরালের মধ্যে ত্রিভুজের ক্ষেত্রফল সমান।",
+      "description_blocks": [
+        {
+          "text": "কারণ তাদের লম্ব উচ্চতা সমান। ক্ষেত্রফলের তুলনায় অভিন্ন ভূমি বা উচ্চতা খুঁজে অন্য অংশের অনুপাত ব্যবহার করো।",
+          "pdf_page": 290,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "A=½×ভূমি×লম্ব উচ্চতা।",
+          "pdf_page": 290,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "> বহুভূজক্ষেত্রের ক্ষেত্রফলের ধারণা ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 290
+        },
+        {
+          "text": "৯ ক্ষেত্রফল সংক্রান্ত উপপাদ্য যাচাই ও প্রমাণ করতে পারবে;",
+          "pdf_page": 290
+        },
+        {
+          "text": "৯ প্রদত্ত উপাত্ত ব্যবহার করে বহুভুজক্ষেত্র অঙ্কন ও অঙ্কনের যথার্থতা যাচাই করতে পারবে;",
+          "pdf_page": 290
+        },
+        {
+          "text": "৯ ব্রিভূজক্ষেত্রের ক্ষেত্রফলের সমান চতুভূজক্ষেত্র অঙ্কন করতে পারবে;",
+          "pdf_page": 290
+        },
+        {
+          "text": "৯» চতুর্ভূজক্ষেত্রের ক্ষেত্রফলের সমান ব্রিভূজক্ষেত্র অঙ্কন করতে পারবে।",
+          "pdf_page": 290
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch15_concept01_recall01",
+          "question": "একই উচ্চতায় ভূমি দ্বিগুণ হলে ক্ষেত্রফল কী হয়?",
+          "answer": "দ্বিগুণ।",
+          "source_pdf_page": 290,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch15_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0290.webp",
+      "source_pdf_pages": [
+        290,
+        291,
+        292
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0291_01",
+        "ssc_math_bn_2026_eq_p0292_01",
+        "ssc_math_bn_2026_eq_p0292_02",
+        "ssc_math_bn_2026_eq_p0293_01",
+        "ssc_math_bn_2026_eq_p0293_02",
+        "ssc_math_bn_2026_eq_p0293_03",
+        "ssc_math_bn_2026_eq_p0294_01",
+        "ssc_math_bn_2026_eq_p0294_02",
+        "ssc_math_bn_2026_eq_p0295_01",
+        "ssc_math_bn_2026_eq_p0297_01",
+        "ssc_math_bn_2026_eq_p0298_01",
+        "ssc_math_bn_2026_eq_p0298_02",
+        "ssc_math_bn_2026_eq_p0298_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রত্যেক সীমাবদ্ধ সমতলক্ষেত্রের নির্দিষ্ট পরিমাপ আছে যাকে ক্ষেত্রফল বলে অভিহিত করা হয়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমাদের দৈনন্দিন জীবনের প্রয়োজন মেটাতে বহুভূজক্ষেত্রের ক্ষেত্রফল জানতে ও পরিমাপ করতে হয়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে বহুভূজক্ষেত্রের ক্ষেত্রফলের ধারণা এবং এতদসংক্রান্ত কতিপয় উপপাদ্য ও সম্পাদ্য বিষয়ক বিষয়বস্ত উপস্থাপন করা হয়ছে।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন, বাংলাদেশের ক্ষেত্রফল 147 হাজার বর্গ কিলোমিটার (প্রায়)।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপপাদ্য ৩৬. একই ভূমির উপর এবং একই সমান্তরাল রেখাযুগলের মধ্যে অবস্থিত সকল ত্রিভূজক্ষেত্রের ক্ষেত্রফল সমান।",
+            "pdf_page": 291,
+            "bbox_normalized": [
+              0.1069,
+              0.67947,
+              0.89586,
+              0.72526
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপপাদ্য ৩৭. একই ভূমির উপর এবং একই সমান্তরাল রেখাযুগলের মধ্যে অবস্থিত সামান্তরিকক্ষেত্রসমূহের ক্ষেত্রফল সমান।",
+            "pdf_page": 292,
+            "bbox_normalized": [
+              0.1,
+              0.57789,
+              0.82138,
+              0.62684
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রত্যেক সীমাবদ্ধ সমতলক্ষেত্রের নির্দিষ্ট পরিমাপ আছে যাকে ক্ষেত্রফল বলে অভিহিত করা হয়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমাদের দৈনন্দিন জীবনের প্রয়োজন মেটাতে বহুভূজক্ষেত্রের ক্ষেত্রফল জানতে ও পরিমাপ করতে হয়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে বহুভূজক্ষেত্রের ক্ষেত্রফলের ধারণা এবং এতদসংক্রান্ত কতিপয় উপপাদ্য ও সম্পাদ্য বিষয়ক বিষয়বস্ত উপস্থাপন করা হয়ছে।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন, বাংলাদেশের ক্ষেত্রফল 147 হাজার বর্গ কিলোমিটার (প্রায়)।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "প্রত্যেক সীমাবদ্ধ সমতলক্ষেত্রের নির্দিষ্ট পরিমাপ আছে যাকে ক্ষেত্রফল বলে অভিহিত করা হয়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "A=½×ভূমি×লম্ব উচ্চতা।"
+      ],
+      "memory_cue": "A=½×ভূমি×লম্ব উচ্চতা।",
+      "formula_ids": [
+        "triangle_area"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Triangle Area Theorem",
+      "overview_en": "একই ভূমি ও একই সমান্তরালের মধ্যে ত্রিভুজের ক্ষেত্রফল সমান।",
+      "memory_cue_en": "A=½×ভূমি×লম্ব উচ্চতা।",
+      "description_blocks_en": [
+        {
+          "text": "Because their perpendicular height is equal. Use the ratio of other parts to find the same area or height as compared to the area.",
+          "pdf_page": 290,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch15_concept01_recall01",
+          "question": "What is the area if the land is doubled at the same height?",
+          "answer": "double"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Triangle Area Formulas",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadrilateral & Circle Area",
+            "bn": "চতুর্ভুজ ও বৃত্তের ক্ষেত্রফল"
+          },
+          "expression": "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+          "breakdown": [
+            {
+              "symbol": "d_1, d_2, r",
+              "meaning": {
+                "en": "Diagonals and radius",
+                "bn": "কর্ণ ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "3D Solid Volumes & Areas",
+            "bn": "ঘনবস্তুর আয়তন ও পৃষ্ঠতল"
+          },
+          "expression": "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2",
+          "breakdown": [
+            {
+              "symbol": "r, h",
+              "meaning": {
+                "en": "Radius and height",
+                "bn": "ব্যাসার্ধ ও উচ্চতা"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch15_concept01_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-16.1",
+          "statement": {
+            "bn": "একটি ত্রিভুজের বাহুগুলো 5 cm, 12 cm ও 13 cm হলে ক্ষেত্রফল কত? এবং r=7 cm, h=10 cm সিলিন্ডারের আয়তন কত?",
+            "en": "Find the area of a triangle with sides 5 cm, 12 cm, 13 cm, and the volume of a cylinder with r=7 cm, h=10 cm."
+          },
+          "hint": {
+            "bn": "5²+12²=13² (সমকোণী) এবং V = πr²h।",
+            "en": "Note 5²+12²=13² (right triangle) and V = πr²h."
+          },
+          "solution_steps": {
+            "bn": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ],
+            "en": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ]
+          },
+          "answer": {
+            "bn": "30 cm² এবং 1539.38 cm³",
+            "en": "30 cm² and 1539.38 cm³"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch15_concept02",
+      "chapter_id": "ssc_math_bn_2026_ch15",
+      "number": "15.2",
+      "title": "ক্ষেত্রফল সম্পর্কিত সম্পাদ্য",
+      "pdf_page_start": 290,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.10138,
+        0.22421,
+        0.73931,
+        0.26474
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 298,
+      "overview": "ক্ষেত্রফল-সম্পর্কিত অঙ্কনে সমান ভূমি বা উচ্চতার বৈশিষ্ট্য কাজে লাগে।",
+      "description_blocks": [
+        {
+          "text": "প্রদত্ত ক্ষেত্রফলের সমান অন্য আকৃতি গড়তে সমান্তরাল রেখা ও ত্রিভুজে বিভাজন ব্যবহার করা যায়। শুধু চোখে সমান মনে হওয়া প্রমাণ নয়।",
+          "pdf_page": 290,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অঙ্কনের পর ক্ষেত্রফল-সমতার কারণ দেখাও।",
+          "pdf_page": 290,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "> বহুভূজক্ষেত্রের ক্ষেত্রফলের ধারণা ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 290
+        },
+        {
+          "text": "৯ ক্ষেত্রফল সংক্রান্ত উপপাদ্য যাচাই ও প্রমাণ করতে পারবে;",
+          "pdf_page": 290
+        },
+        {
+          "text": "৯ প্রদত্ত উপাত্ত ব্যবহার করে বহুভুজক্ষেত্র অঙ্কন ও অঙ্কনের যথার্থতা যাচাই করতে পারবে;",
+          "pdf_page": 290
+        },
+        {
+          "text": "৯ ব্রিভূজক্ষেত্রের ক্ষেত্রফলের সমান চতুভূজক্ষেত্র অঙ্কন করতে পারবে;",
+          "pdf_page": 290
+        },
+        {
+          "text": "৯» চতুর্ভূজক্ষেত্রের ক্ষেত্রফলের সমান ব্রিভূজক্ষেত্র অঙ্কন করতে পারবে।",
+          "pdf_page": 290
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch15_concept02_recall01",
+          "question": "সমান ভূমি-উচ্চতার দুই ত্রিভুজের ক্ষেত্রফল কেমন?",
+          "answer": "সমান।",
+          "source_pdf_page": 290,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch15_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0290.webp",
+      "source_pdf_pages": [
+        290,
+        294,
+        295
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0291_01",
+        "ssc_math_bn_2026_eq_p0292_01",
+        "ssc_math_bn_2026_eq_p0292_02",
+        "ssc_math_bn_2026_eq_p0293_01",
+        "ssc_math_bn_2026_eq_p0293_02",
+        "ssc_math_bn_2026_eq_p0293_03",
+        "ssc_math_bn_2026_eq_p0294_01",
+        "ssc_math_bn_2026_eq_p0294_02",
+        "ssc_math_bn_2026_eq_p0295_01",
+        "ssc_math_bn_2026_eq_p0297_01",
+        "ssc_math_bn_2026_eq_p0298_01",
+        "ssc_math_bn_2026_eq_p0298_02",
+        "ssc_math_bn_2026_eq_p0298_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রত্যেক সীমাবদ্ধ সমতলক্ষেত্রের নির্দিষ্ট পরিমাপ আছে যাকে ক্ষেত্রফল বলে অভিহিত করা হয়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমাদের দৈনন্দিন জীবনের প্রয়োজন মেটাতে বহুভূজক্ষেত্রের ক্ষেত্রফল জানতে ও পরিমাপ করতে হয়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে বহুভূজক্ষেত্রের ক্ষেত্রফলের ধারণা এবং এতদসংক্রান্ত কতিপয় উপপাদ্য ও সম্পাদ্য বিষয়ক বিষয়বস্ত উপস্থাপন করা হয়ছে।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্পাদ্য ১৩. এমন একটি সামান্তরিক আঁকতে হবে, যার একটি কোণ একটি নির্দিষ্ট কোণের সমান এবং যা দ্বারা সীমাবদ্ধ ক্ষেত্র একটি ব্রিভূজক্ষেত্রের ক্ষেত্রফলের সমান।",
+            "pdf_page": 294,
+            "bbox_normalized": [
+              0.10207,
+              0.29053,
+              0.89862,
+              0.33842
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্পাদ্য ১৪. এমন একটি ত্রিভুজ আঁকতে হবে যা দ্বারা সীমাবদ্ধ ক্ষেত্রের ক্ষেত্রফল একটি নির্দিষ্ট চতুর্ভূজক্ষেত্রের ক্ষেত্রফলের সমান।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.1,
+              0.12526,
+              0.89448,
+              0.17
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্পাদ্য ১৫. এমন একটি সামান্তরিক আকতে হবে যার একটি কোণ দেওয়া আছে এবং তা দ্বারা সীমাবদ্ধ ক্ষেত্র একটি নির্দিষ্ট চতুর্ভূজক্ষেত্রের ক্ষেত্রফলের সমান।",
+            "pdf_page": 295,
+            "bbox_normalized": [
+              0.09724,
+              0.67316,
+              0.89655,
+              0.71789
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রত্যেক সীমাবদ্ধ সমতলক্ষেত্রের নির্দিষ্ট পরিমাপ আছে যাকে ক্ষেত্রফল বলে অভিহিত করা হয়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমাদের দৈনন্দিন জীবনের প্রয়োজন মেটাতে বহুভূজক্ষেত্রের ক্ষেত্রফল জানতে ও পরিমাপ করতে হয়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে বহুভূজক্ষেত্রের ক্ষেত্রফলের ধারণা এবং এতদসংক্রান্ত কতিপয় উপপাদ্য ও সম্পাদ্য বিষয়ক বিষয়বস্ত উপস্থাপন করা হয়ছে।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্পাদ্য ১৩. এমন একটি সামান্তরিক আঁকতে হবে, যার একটি কোণ একটি নির্দিষ্ট কোণের সমান এবং যা দ্বারা সীমাবদ্ধ ক্ষেত্র একটি ব্রিভূজক্ষেত্রের ক্ষেত্রফলের সমান।",
+            "pdf_page": 294,
+            "bbox_normalized": [
+              0.10207,
+              0.29053,
+              0.89862,
+              0.33842
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "প্রত্যেক সীমাবদ্ধ সমতলক্ষেত্রের নির্দিষ্ট পরিমাপ আছে যাকে ক্ষেত্রফল বলে অভিহিত করা হয়।",
+            "pdf_page": 290,
+            "bbox_normalized": [
+              0.09931,
+              0.35474,
+              0.89931,
+              0.61053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অঙ্কনের পর ক্ষেত্রফল-সমতার কারণ দেখাও।"
+      ],
+      "memory_cue": "অঙ্কনের পর ক্ষেত্রফল-সমতার কারণ দেখাও।",
+      "formula_ids": [
+        "triangle_area"
+      ],
+      "external_reference_ids": [],
+      "title_en": "ক্ষেত্রফল সম্পর্কিত সম্পাদ্য",
+      "overview_en": "ক্ষেত্রফল-সম্পর্কিত অঙ্কনে সমান ভূমি বা উচ্চতার বৈশিষ্ট্য কাজে লাগে।",
+      "memory_cue_en": "Show the reason for area-equality after drawing.",
+      "description_blocks_en": [
+        {
+          "text": "প্রদত্ত ক্ষেত্রফলের সমান অন্য আকৃতি গড়তে সমান্তরাল রেখা ও ত্রিভুজে বিভাজন ব্যবহার করা যায়। শুধু চোখে সমান মনে হওয়া প্রমাণ নয়।",
+          "pdf_page": 290,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch15_concept02_recall01",
+          "question": "সমান ভূমি-উচ্চতার দুই ত্রিভুজের ক্ষেত্রফল কেমন?",
+          "answer": "equal to"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Quadrilateral & Circle Area",
+            "bn": "চতুর্ভুজ ও বৃত্তের ক্ষেত্রফল"
+          },
+          "expression": "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+          "breakdown": [
+            {
+              "symbol": "d_1, d_2, r",
+              "meaning": {
+                "en": "Diagonals and radius",
+                "bn": "কর্ণ ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "3D Solid Volumes & Areas",
+            "bn": "ঘনবস্তুর আয়তন ও পৃষ্ঠতল"
+          },
+          "expression": "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2",
+          "breakdown": [
+            {
+              "symbol": "r, h",
+              "meaning": {
+                "en": "Radius and height",
+                "bn": "ব্যাসার্ধ ও উচ্চতা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Triangle Area Formulas",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch15_concept02_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-16.1",
+          "statement": {
+            "bn": "একটি ত্রিভুজের বাহুগুলো 5 cm, 12 cm ও 13 cm হলে ক্ষেত্রফল কত? এবং r=7 cm, h=10 cm সিলিন্ডারের আয়তন কত?",
+            "en": "Find the area of a triangle with sides 5 cm, 12 cm, 13 cm, and the volume of a cylinder with r=7 cm, h=10 cm."
+          },
+          "hint": {
+            "bn": "5²+12²=13² (সমকোণী) এবং V = πr²h।",
+            "en": "Note 5²+12²=13² (right triangle) and V = πr²h."
+          },
+          "solution_steps": {
+            "bn": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ],
+            "en": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ]
+          },
+          "answer": {
+            "bn": "30 cm² এবং 1539.38 cm³",
+            "en": "30 cm² and 1539.38 cm³"
+          }
+        }
+      ]
+    }
+  ]
+}

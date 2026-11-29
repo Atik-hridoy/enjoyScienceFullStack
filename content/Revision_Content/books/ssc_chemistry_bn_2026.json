@@ -27,7 +27,8 @@
       "pdf_page_start": 6,
       "pdf_page_end": 21,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "রসায়নের ধারণা"
     },
     {
       "chapter_id": "ssc_chemistry_bn_2026_ch02",
@@ -36,7 +37,8 @@
       "pdf_page_start": 22,
       "pdf_page_end": 39,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "state of matter"
     },
     {
       "chapter_id": "ssc_chemistry_bn_2026_ch03",
@@ -45,7 +47,8 @@
       "pdf_page_start": 40,
       "pdf_page_end": 63,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Structure of matter"
     },
     {
       "chapter_id": "ssc_chemistry_bn_2026_ch04",
@@ -54,7 +57,8 @@
       "pdf_page_start": 64,
       "pdf_page_end": 86,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "পর্যায় সারণি"
     },
     {
       "chapter_id": "ssc_chemistry_bn_2026_ch05",
@@ -63,7 +67,8 @@
       "pdf_page_start": 87,
       "pdf_page_end": 113,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "chemical bonding"
     },
     {
       "chapter_id": "ssc_chemistry_bn_2026_ch06",
@@ -72,7 +77,8 @@
       "pdf_page_start": 114,
       "pdf_page_end": 146,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Mole concepts and chemical calculations"
     },
     {
       "chapter_id": "ssc_chemistry_bn_2026_ch07",
@@ -81,7 +87,8 @@
       "pdf_page_start": 147,
       "pdf_page_end": 172,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "রাসায়নিক বিক্রিয়া"
     },
     {
       "chapter_id": "ssc_chemistry_bn_2026_ch08",
@@ -90,7 +97,8 @@
       "pdf_page_start": 173,
       "pdf_page_end": 210,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Chemistry and energy"
     },
     {
       "chapter_id": "ssc_chemistry_bn_2026_ch09",
@@ -99,7 +107,8 @@
       "pdf_page_start": 211,
       "pdf_page_end": 237,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "এসিড-ক্ষারক সমতা"
     },
     {
       "chapter_id": "ssc_chemistry_bn_2026_ch10",
@@ -108,7 +117,8 @@
       "pdf_page_start": 238,
       "pdf_page_end": 265,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Mineral Resources: Metals and Non-Metals"
     },
     {
       "chapter_id": "ssc_chemistry_bn_2026_ch11",
@@ -117,7 +127,8 @@
       "pdf_page_start": 266,
       "pdf_page_end": 291,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "খনিজ সম্পদ: জীবাশ্ম"
     },
     {
       "chapter_id": "ssc_chemistry_bn_2026_ch12",
@@ -126,7 +137,8 @@
       "pdf_page_start": 292,
       "pdf_page_end": 310,
       "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "আমাদের জীবনে রসায়ন"
     }
   ],
   "chapter_guides": [
@@ -716,7 +728,25 @@
       ],
       "memory_cue": "পদার্থ + পরিবর্তন + শক্তি।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রসায়নের ধারণা",
+      "overview_en": "Chemistry deals with the composition, religion and transformation of matter and associated energies.",
+      "memory_cue_en": "Matter + Change + Energy.",
+      "description_blocks_en": [
+        {
+          "text": "Changes in visible color, heat, or gas can be explained by changes in the particle layer. Separate the observation and its cause.",
+          "pdf_page": 8,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_1_1_recall01",
+          "question": "Is melting ice and burning paper the same change?",
+          "answer": "না; প্রথমটি ভৌত, দ্বিতীয়টি রাসায়নিক।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_1_2",
@@ -950,7 +980,25 @@
       ],
       "memory_cue": "ধর্ম বুঝে প্রয়োগ বোঝো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রসায়নের পরিধি বা ক্ষেত্রসমূহ",
+      "overview_en": "Chemistry is related to food, environment, materials, energy and medicine.",
+      "memory_cue_en": "Understand the application of religion.",
+      "description_blocks_en": [
+        {
+          "text": "একই রাসায়নিক ধারণা গবেষণাগার ও শিল্পে ভিন্ন পরিসরে প্রয়োগ হয়। ব্যবহার বুঝতে পদার্থের ধর্ম ও পরিবর্তন চিনতে হয়।",
+          "pdf_page": 10,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_1_2_recall01",
+          "question": "Why is chemistry needed in water treatment?",
+          "answer": "To understand the process of mixing and microbial control."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_1_3",
@@ -1171,7 +1219,25 @@
       ],
       "memory_cue": "একই ঘটনার একাধিক স্তরের ব্যাখ্যা থাকতে পারে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রসায়নের সাথে বিজ্ঞানের অন্যান্য শাখার সম্পর্ক",
+      "overview_en": "রসায়ন পদার্থবিজ্ঞান, জীববিজ্ঞান ও অন্যান্য বিজ্ঞানের সঙ্গে যুক্ত।",
+      "memory_cue_en": "একই ঘটনার একাধিক স্তরের ব্যাখ্যা থাকতে পারে।",
+      "description_blocks_en": [
+        {
+          "text": "The energy levels of atoms are related to physics and the reactions of living cells are related to biology. Although separate branches, they work together in practical processes.",
+          "pdf_page": 12,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_1_3_recall01",
+          "question": "What is the field of chemical processes in living cells?",
+          "answer": "biochemistry"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_1_4",
@@ -1397,7 +1463,25 @@
       ],
       "memory_cue": "পদার্থের নাম নয়—ধর্ম ও ব্যবহার বিচার করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Importance of chemistry lessons",
+      "overview_en": "Learning chemistry helps judge the uses and effects of everyday substances.",
+      "memory_cue_en": "Not the name of substance—judge religion and practice.",
+      "description_blocks_en": [
+        {
+          "text": "পণ্য তৈরি, মান যাচাই ও দূষণ নিয়ন্ত্রণে রাসায়নিক জ্ঞান দরকার। কোনো পদার্থের উপকার ও ক্ষতি তার ধর্ম, মাত্রা ও ব্যবহারের ওপর নির্ভর করে।",
+          "pdf_page": 13,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_1_4_recall01",
+          "question": "What is the purpose of quality control in chemistry?",
+          "answer": "পণ্যের উপাদান ও প্রয়োজনীয় মান নিশ্চিত করা।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_1_5",
@@ -1654,7 +1738,25 @@
       ],
       "memory_cue": "একবারে কী বদলানো হচ্ছে তা নির্দিষ্ট রাখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রসায়নে অনুসন্ধান বা গবেষণা প্রক্রিয়া",
+      "overview_en": "বৈজ্ঞানিক অনুসন্ধানে প্রশ্ন থেকে পরীক্ষা ও তথ্যভিত্তিক সিদ্ধান্তে পৌঁছানো হয়।",
+      "memory_cue_en": "Specify what is being changed at a time.",
+      "description_blocks_en": [
+        {
+          "text": "Design experiments with controlled variables by generating testable hypotheses. See if the results repeat themselves and if there are alternative explanations.",
+          "pdf_page": 14,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_1_5_recall01",
+          "question": "Why are control variables needed?",
+          "answer": "চাওয়া পরিবর্তনের প্রভাব আলাদা করতে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_1_6",
@@ -1912,7 +2014,25 @@
       ],
       "memory_cue": "পরিচয় ও ঝুঁকি জেনে কাজ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রসায়ন পরীক্ষাগারের ব্যবহার ও নিরাপত্তা",
+      "overview_en": "The hazards of materials and equipment use in the laboratory must first be understood.",
+      "memory_cue_en": "Know identity and risk.",
+      "description_blocks_en": [
+        {
+          "text": "লেবেল, বিপদচিহ্ন ও নির্দেশনা অনুসরণ করো। সরাসরি স্বাদ নেওয়া, মুখ দিয়ে পিপেট টানা বা অজানা পদার্থ মেশানো পরীক্ষার গ্রহণযোগ্য পদ্ধতি নয়।",
+          "pdf_page": 16,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_1_6_recall01",
+          "question": "Is it correct to confirm the identity of a solution by smelling or tasting it?",
+          "answer": "না; নির্ধারিত পরীক্ষাপদ্ধতি অনুসরণ করতে হয়।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_2_1",
@@ -2143,7 +2263,25 @@
       ],
       "memory_cue": "কণার বিন্যাস দিয়ে স্থূল ধর্ম বোঝো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Matter and state of matter",
+      "overview_en": "Matter has mass and occupies space.",
+      "memory_cue_en": "Understand gross religion by arrangement of particles.",
+      "description_blocks_en": [
+        {
+          "text": "The position of particles in a solid is relatively fixed, in a liquid the particles can move and in a gas they are spread far apart. Heat and pressure can change the state.",
+          "pdf_page": 24,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_2_1_recall01",
+          "question": "Why is the volume of the liquid not fixed?",
+          "answer": "কণাগুলো পরস্পরের পাশ দিয়ে চলতে পারে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_2_2",
@@ -2365,7 +2503,25 @@
       "formula_ids": [
         "ideal_gas"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "কণার গতিতত্ত্ব",
+      "overview_en": "গতিতত্ত্বে পদার্থের কণাগুলো অবিরাম গতিশীল।",
+      "memory_cue_en": "তাপমাত্রা ↔ গড় কণাগত গতি।",
+      "description_blocks_en": [
+        {
+          "text": "An increase in temperature generally increases the average kinetic energy. The properties of the state are explained by the balance of particle motion and mutual attraction.",
+          "pdf_page": 25,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_2_2_recall01",
+          "question": "Why can pressure increase in a closed container when heating gas?",
+          "answer": "The effect of particle wall collision increases."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_2_3",
@@ -2587,7 +2743,25 @@
       ],
       "memory_cue": "নিট প্রবাহ বেশি থেকে কম ঘনমাত্রার দিকে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "coverage",
+      "overview_en": "ব্যাপনে কণা ঘনমাত্রার পার্থক্যজনিত নিট প্রবাহে ছড়িয়ে পড়ে।",
+      "memory_cue_en": "The net flow is from higher to lower density.",
+      "description_blocks_en": [
+        {
+          "text": "কণার এলোমেলো গতি দুই দিকেই চলে, কিন্তু অসম ঘনমাত্রায় নিট বিস্তার দেখা যায়। তাপমাত্রা ও মাধ্যম ব্যাপনের হারকে প্রভাবিত করে।",
+          "pdf_page": 26,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_2_3_recall01",
+          "question": "Any mechanism to spread the aroma away?",
+          "answer": "ব্যাপন।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_2_4",
@@ -2758,7 +2932,25 @@
       ],
       "memory_cue": "নিঃসরণে ক্ষুদ্র ছিদ্র মুখ্য।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "discharge",
+      "overview_en": "ক্ষুদ্র ছিদ্র দিয়ে গ্যাস বেরিয়ে যাওয়াকে নিঃসরণ বলে।",
+      "memory_cue_en": "Small pores are important for secretion.",
+      "description_blocks_en": [
+        {
+          "text": "একই তাপমাত্রা ও উপযুক্ত তুলনীয় অবস্থায় হালকা গ্যাস সাধারণত দ্রুত নিঃসৃত হয়। এটি মাধ্যমজুড়ে মিশে যাওয়ার ব্যাপন থেকে আলাদা।",
+          "pdf_page": 29,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_2_4_recall01",
+          "question": "What is the difference between secretion and diffusion?",
+          "answer": "The gas escapes through holes in the first; In the second, particles mix and diffuse."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_2_5",
@@ -2937,7 +3129,25 @@
       ],
       "memory_cue": "দশা পরিবর্তন ও দহন আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "মোমবাতির প্রজ্বলন এবং মোমের তিন অবস্থা",
+      "overview_en": "The solid, liquid and vapor states of wax can be seen in a burning candle.",
+      "memory_cue_en": "দশা পরিবর্তন ও দহন আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "শিখার তাপে মোম গলে সলতে বেয়ে ওঠে, পরে বাষ্প হয়ে জ্বলে। গলন-বাষ্পীভবন ভৌত এবং দহন রাসায়নিক পরিবর্তন।",
+          "pdf_page": 30,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_2_5_recall01",
+          "question": "Candles mainly burn wax under what conditions?",
+          "answer": "Vapor wax."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_2_6",
@@ -3192,7 +3402,25 @@
       "formula_ids": [
         "latent_heat"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Melting and Evaporation",
+      "overview_en": "A solid turns into a liquid on melting and a liquid turns into a gas on boiling.",
+      "memory_cue_en": "দশা বদলানোর শক্তি ও তাপমাত্রা বাড়ানোর শক্তি আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "A pure substance at a given pressure requires heat to change state, but the temperature may remain constant. Evaporation can occur at the surface; Evaporation occurs throughout the liquid.",
+          "pdf_page": 30,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_2_6_recall01",
+          "question": "বাষ্পীভবন কি শুধু স্ফুটনাঙ্কে হয়?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_2_7",
@@ -3463,7 +3691,25 @@
       ],
       "memory_cue": "ধর্মের পার্থক্যকে কাজে লাগিয়ে পৃথক করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পাতন এবং ঊর্ধ্বপাতন",
+      "overview_en": "In distillation, substances are separated by evaporation and condensation.",
+      "memory_cue_en": "ধর্মের পার্থক্যকে কাজে লাগিয়ে পৃথক করো।",
+      "description_blocks_en": [
+        {
+          "text": "ঊর্ধ্বপাতনে কঠিন সরাসরি গ্যাসে যায়। পৃথকীকরণ পদ্ধতি বেছে নিতে উপাদানগুলোর উদ্বায়িতা ও দশা পরিবর্তনের পার্থক্য দেখো।",
+          "pdf_page": 36,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_2_7_recall01",
+          "question": "পানি থেকে অনুদ্বায়ী লবণ আলাদা বিশুদ্ধ পানি পেতে কোন পদ্ধতি?",
+          "answer": "Petni."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_3_1",
@@ -3697,7 +3943,25 @@
       ],
       "memory_cue": "নির্দিষ্ট রাসায়নিক অনুপাত যৌগের বৈশিষ্ট্য।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Elements and compounds",
+      "overview_en": "Elements contain one type of atom and compounds contain different elements in specific proportions.",
+      "memory_cue_en": "নির্দিষ্ট রাসায়নিক অনুপাত যৌগের বৈশিষ্ট্য।",
+      "description_blocks_en": [
+        {
+          "text": "মিশ্রণে উপাদানের অনুপাত পরিবর্তনশীল হতে পারে। যৌগের ধর্ম উপাদান মৌলের ধর্মের সরল যোগফল নয়।",
+          "pdf_page": 42,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_3_1_recall01",
+          "question": "বায়ু যৌগ না মিশ্রণ?",
+          "answer": "মিশ্রণ।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_3_2",
@@ -3944,7 +4208,25 @@
       ],
       "memory_cue": "পরমাণু, অণু ও আয়ন এক নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Atoms and molecules",
+      "overview_en": "Atom is the smallest unit of chemical identity of an element; A molecule is a closed group of atoms.",
+      "memory_cue_en": "Atoms, molecules and ions are not the same.",
+      "description_blocks_en": [
+        {
+          "text": "অক্সিজেনের সাধারণ অণু O₂-তে একই মৌলের দুই পরমাণু থাকে। সব পদার্থ পৃথক অণু দিয়ে গঠিত নয়; আয়নিক স্ফটিকে বিস্তৃত জালক থাকে।",
+          "pdf_page": 42,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_3_2_recall01",
+          "question": "H₂O অণুতে মোট কয়টি পরমাণু?",
+          "answer": "Three."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_3_3",
@@ -4093,7 +4375,25 @@
       ],
       "memory_cue": "বড়-ছোট অক্ষর অর্থ বদলায়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "মৌলের প্রতীক",
+      "overview_en": "Maul's symbol is his brief international identity.",
+      "memory_cue_en": "Uppercase and lowercase letters change the meaning.",
+      "description_blocks_en": [
+        {
+          "text": "If the first letter is uppercase and the second letter is lowercase. CO and Co are different—one stands for the compound, the other for cobalt.",
+          "pdf_page": 43,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_3_3_recall01",
+          "question": "Na is the symbol of which element?",
+          "answer": "Sodium."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_3_4",
@@ -4242,7 +4542,25 @@
       ],
       "memory_cue": "২H₂O-তে সহগ ২, হাইড্রোজেনের সূচক ২।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "signal",
+      "overview_en": "Chemical signals reveal the basic structure of substances.",
+      "memory_cue_en": "Coefficient 2 in 2H₂O, exponent 2 for hydrogen.",
+      "description_blocks_en": [
+        {
+          "text": "The subscript refers to the ratio or number of atoms and the front coefficient refers to the number or mole ratio of individual particles. The result of changing coefficient and exponent is different.",
+          "pdf_page": 44,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_3_4_recall01",
+          "question": "২H₂O-তে মোট H পরমাণু কয়টি?",
+          "answer": "চারটি।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_3_5",
@@ -4512,7 +4830,25 @@
       ],
       "memory_cue": "Z=প্রোটন; A=প্রোটন+নিউট্রন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পরমাণুর সাংগঠনিক কণা",
+      "overview_en": "পরমাণুতে প্রোটন, নিউট্রন ও ইলেকট্রন প্রধান গঠনকারী কণা।",
+      "memory_cue_en": "Z=proton; A=proton+neutron.",
+      "description_blocks_en": [
+        {
+          "text": "প্রোটন ধনাত্মক, ইলেকট্রন ঋণাত্মক ও নিউট্রন নিরপেক্ষ। পারমাণবিক সংখ্যা প্রোটনসংখ্যা; ভরসংখ্যা প্রোটন ও নিউট্রনের যোগফল।",
+          "pdf_page": 44,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_3_5_recall01",
+          "question": "How many electrons in a neutral Z=8 atom?",
+          "answer": "আটটি।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_3_6",
@@ -4761,7 +5097,25 @@
       ],
       "memory_cue": "প্রতিটি মডেলের সাফল্য ও সীমা আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Model of the atom",
+      "overview_en": "পরমাণুর মডেল পরীক্ষার ফল ব্যাখ্যার জন্য তৈরি ধারণাগত কাঠামো।",
+      "memory_cue_en": "Each model has different successes and limitations.",
+      "description_blocks_en": [
+        {
+          "text": "Rutherford introduced the concept of the nucleus and Bohr's concept of specific energy levels. Modern models do not treat electrons as particles moving along fixed planetary paths.",
+          "pdf_page": 47,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_3_6_recall01",
+          "question": "Rutherford's test can be understood as a small area?",
+          "answer": "নিউক্লিয়াস।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_3_7",
@@ -5027,7 +5381,25 @@
       ],
       "memory_cue": "সর্বোচ্চ ধারণক্ষমতা ও পূরণের ক্রম আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পরমাণুর শক্তিস্তরে ইলেকট্রন বিন্যাস",
+      "overview_en": "ইলেকট্রন বিন্যাসে শক্তিস্তর ও উপস্তরে ইলেকট্রনের বণ্টন প্রকাশ করা হয়।",
+      "memory_cue_en": "Maximum capacity and filling order are different.",
+      "description_blocks_en": [
+        {
+          "text": "প্রথমে অনুমোদিত নিম্নশক্তির অবস্থা পূরণ হয়। সরল খোলক মডেল পরিচিতির জন্য উপযোগী, তবে সব মৌলের প্রকৃত বিন্যাস শুধু ২n² নিয়ম দিয়ে নির্ধারিত হয় না।",
+          "pdf_page": 50,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_3_7_recall01",
+          "question": "The maximum number of electrons in the first shell?",
+          "answer": "দুটি।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_3_8",
@@ -5190,7 +5562,25 @@
       ],
       "memory_cue": "একই Z, ভিন্ন A।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Isotopes",
+      "overview_en": "আইসোটোপে প্রোটনসংখ্যা একই কিন্তু নিউট্রনসংখ্যা ভিন্ন।",
+      "memory_cue_en": "একই Z, ভিন্ন A।",
+      "description_blocks_en": [
+        {
+          "text": "So isotopes of the same element have the same atomic number but different mass numbers. Mass and nuclear stability can be different even if the chemical religion is close.",
+          "pdf_page": 55,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_3_8_recall01",
+          "question": "কার্বন-১২ ও কার্বন-১৪ কি একই মৌল?",
+          "answer": "yes"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_3_9",
@@ -5426,7 +5816,25 @@
       ],
       "memory_cue": "ওজনযুক্ত গড়; শুধু সাধারণ গড় নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পারমাণবিক ভর বা আপেক্ষিক পারমাণবিক ভর",
+      "overview_en": "Relative atomic mass is the abundance-based average of the masses of natural isotopes.",
+      "memory_cue_en": "weighted average; Not just the general average.",
+      "description_blocks_en": [
+        {
+          "text": "The relative mass of each isotope is added by multiplying it by its fractional abundance. So the average value is not mandatory to be an integer.",
+          "pdf_page": 56,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_3_9_recall01",
+          "question": "What is the average of isotopes of mass 10 and 12 by 50%?",
+          "answer": "১১।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_3_10",
@@ -5647,7 +6055,25 @@
       "formula_ids": [
         "decay"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Radioactive isotopes and their uses",
+      "overview_en": "Radioactive isotopes emit radiation during decay.",
+      "memory_cue_en": "আইসোটোপের বৈশিষ্ট্য অনুযায়ী ব্যবহার।",
+      "description_blocks_en": [
+        {
+          "text": "May be used in tracers, age determinations and certain technologies. Half-life and mode of radiation are important in choosing the application.",
+          "pdf_page": 59,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_3_10_recall01",
+          "question": "What is the expected remainder of the initial sample after two half-lives?",
+          "answer": "one-fourth"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_4_1",
@@ -5868,7 +6294,25 @@
       ],
       "memory_cue": "ঐতিহাসিক ভিত্তি ভর; আধুনিক ভিত্তি Z।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Background of the periodic table",
+      "overview_en": "Repetition in elemental religions was identified in the development of the periodic table.",
+      "memory_cue_en": "ঐতিহাসিক ভিত্তি ভর; আধুনিক ভিত্তি Z।",
+      "description_blocks_en": [
+        {
+          "text": "Mendeleev places spaces for unknown elements in mass order. The basis of the modern table is the atomic number.",
+          "pdf_page": 66,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_1_recall01",
+          "question": "Which sum is important in the modern phase formula?",
+          "answer": "পারমাণবিক সংখ্যা।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_4_2",
@@ -6077,7 +6521,25 @@
       ],
       "memory_cue": "সারি পর্যায়, স্তম্ভ গ্রুপ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Properties of the Periodic Table",
+      "overview_en": "পর্যায় সারণির অনুভূমিক সারি পর্যায় ও উল্লম্ব স্তম্ভ গ্রুপ।",
+      "memory_cue_en": "Row phase, column group.",
+      "description_blocks_en": [
+        {
+          "text": "In the same group, chemical religions are close due to similarity in outer layer arrangement. The position in the table indicates the identity of the element as well as the possible religion.",
+          "pdf_page": 69,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_2_recall01",
+          "question": "Which number usually stays the same at the same stage?",
+          "answer": "Number of principal electron shells used."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_4_3",
@@ -6276,7 +6738,25 @@
       ],
       "memory_cue": "এক নিয়ম সব ব্লকে যান্ত্রিকভাবে বসিয়ো না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Determining the position of an element in the periodic table from its electron arrangement",
+      "overview_en": "ইলেকট্রন বিন্যাস থেকে মৌলের পর্যায় ও ব্লক নির্ণয় করা যায়।",
+      "memory_cue_en": "এক নিয়ম সব ব্লকে যান্ত্রিকভাবে বসিয়ো না।",
+      "description_blocks_en": [
+        {
+          "text": "সর্বোচ্চ অধিকৃত প্রধান শক্তিস্তর পর্যায় জানায়। গ্রুপ নির্ণয়ে s/p ও d-ব্লকের জন্য প্রযোজ্য নিয়ম আলাদা।",
+          "pdf_page": 71,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_3_recall01",
+          "question": "২,৮,১ বিন্যাসের মৌল কোন পর্যায়ে?",
+          "answer": "তৃতীয় পর্যায়ে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_4_4",
@@ -6466,7 +6946,25 @@
       ],
       "memory_cue": "বহিঃস্তরের সাদৃশ্য → ধর্মের সাদৃশ্য।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ইলেকট্রন বিন্যাসই পর্যায় সারণির মূল ভিত্তি",
+      "overview_en": "ইলেকট্রন বিন্যাসের পুনরাবৃত্তিই পর্যাবৃত্ত ধর্মের প্রধান কারণ।",
+      "memory_cue_en": "Similarity of outer layer → similarity of religion.",
+      "description_blocks_en": [
+        {
+          "text": "Electrons in the outer layer play a role in bonding and ion formation. Therefore, the bridge to understanding the relationship between location and religion is arrangement.",
+          "pdf_page": 73,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_4_recall01",
+          "question": "Why Li and Na's religion is close?",
+          "answer": "উভয়ের বহিঃস্তরে একটি ইলেকট্রন।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_4_5",
@@ -6662,7 +7160,25 @@
       ],
       "memory_cue": "অবস্থান ও সব ধর্মের অভিন্নতা এক কথা নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পর্যায় সারণির কিছু ব্যতিক্রম",
+      "overview_en": "Some elemental religions do not fit perfectly into simple group-rules.",
+      "memory_cue_en": "Location and uniformity of all religions are not the same thing.",
+      "description_blocks_en": [
+        {
+          "text": "Note the similarity with multiple groups of hydrogen and the special arrangement of helium. Exceptions do not invalidate the original idea, but show its limits.",
+          "pdf_page": 74,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_5_recall01",
+          "question": "He-এর বহিঃস্তরে ২ ইলেকট্রন হলেও তাকে কোথায় রাখা হয়?",
+          "answer": "Inert or noble gas group."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_4_6",
@@ -6924,7 +7440,25 @@
       ],
       "memory_cue": "দিক মনে রাখার পাশাপাশি কারণ বোঝো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Periodicity of the elements",
+      "overview_en": "There are general periodic trends in atomic size, ionization energy and electronegativity.",
+      "memory_cue_en": "দিক মনে রাখার পাশাপাশি কারণ বোঝো।",
+      "description_blocks_en": [
+        {
+          "text": "At one point effective nuclear attraction and change in number of shells in a group are important. Along with the trend are familiar exceptions.",
+          "pdf_page": 75,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_6_recall01",
+          "question": "এক গ্রুপে নিচে নামলে আকার সাধারণত কী হয়?",
+          "answer": "increases"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_4_7",
@@ -7181,7 +7715,25 @@
       ],
       "memory_cue": "গ্রুপের নাম তার পরিচিত পরিবারের নাম।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Special names of elements present in different groups",
+      "overview_en": "Some groups of elements have common special names.",
+      "memory_cue_en": "The name of the group is his familiar family name.",
+      "description_blocks_en": [
+        {
+          "text": "গ্রুপ ১ ক্ষার ধাতু, ২ মৃৎক্ষার ধাতু, ১৭ হ্যালোজেন ও ১৮ noble gas নামে পরিচিত। নামের সঙ্গে অবস্থান ও সাধারণ বৈশিষ্ট্য মেলাও।",
+          "pdf_page": 78,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_7_recall01",
+          "question": "Halogen is in which group?",
+          "answer": "১৭।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_4_8",
@@ -7455,7 +8007,25 @@
       ],
       "memory_cue": "অনুমান করো, প্রয়োজন হলে পরীক্ষা দিয়ে যাচাই করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পর্যায় সারণির সুবিধা",
+      "overview_en": "The periodic table helps with unknown religion estimates and elemental comparisons.",
+      "memory_cue_en": "অনুমান করো, প্রয়োজন হলে পরীক্ষা দিয়ে যাচাই করো।",
+      "description_blocks_en": [
+        {
+          "text": "Some general trends in solubility, metallurgical character and reactivity can be found from the location. Not all behavior of a particular compound can be ascertained by position alone.",
+          "pdf_page": 80,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_8_recall01",
+          "question": "What is the benefit of knowing the same group in the table?",
+          "answer": "সদৃশ রাসায়নিক আচরণ তুলনা করা সহজ হয়।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_5_1",
@@ -7615,7 +8185,25 @@
       ],
       "memory_cue": "বাইরের সক্রিয় ইলেকট্রন দেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Continuity Electron",
+      "overview_en": "Valence plays a major role in electron bond formation and chemical behavior.",
+      "memory_cue_en": "বাইরের সক্রিয় ইলেকট্রন দেখো।",
+      "description_blocks_en": [
+        {
+          "text": "প্রধান গ্রুপের মৌলে সাধারণত বাইরের খোলকের ইলেকট্রনকে এভাবে গণনা করা হয়। স্থানান্তর মৌলে d-ইলেকট্রনের ভূমিকাও থাকে।",
+          "pdf_page": 89,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_5_1_recall01",
+          "question": "How many valence electrons of sodium?",
+          "answer": "একটি।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_5_2",
@@ -7827,7 +8415,25 @@
       ],
       "memory_cue": "যোজনীতে সংযোজনক্ষমতা; জারণ সংখ্যায় আনুষ্ঠানিক ইলেকট্রন হিসাব।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "যোজনী বা যোজ্যতা",
+      "overview_en": "A number of additive chemical combinations.",
+      "memory_cue_en": "যোজনীতে সংযোজনক্ষমতা; জারণ সংখ্যায় আনুষ্ঠানিক ইলেকট্রন হিসাব।",
+      "description_blocks_en": [
+        {
+          "text": "Different compounds of the same element can have different coefficients. Coefficient and signed oxidation number are different concepts.",
+          "pdf_page": 90,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_5_2_recall01",
+          "question": "What is the general coefficient of oxygen?",
+          "answer": "two"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_5_3",
@@ -7952,7 +8558,25 @@
       ],
       "memory_cue": "মূলকের ভেতরের সূচক না বদলে প্রয়োজনমতো বন্ধনী দাও।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "যৌগমূলক ও তাদের যোজনী",
+      "overview_en": "A compound is an ion of more than one atom that behaves as a unit.",
+      "memory_cue_en": "Add parentheses as needed without changing the index inside the parentheses.",
+      "description_blocks_en": [
+        {
+          "text": "সালফেট SO₄²⁻ ও অ্যামোনিয়াম NH₄⁺ উদাহরণ। সংকেত লেখায় পরমাণুর অনুপাতের পাশাপাশি মোট আধান শূন্য করতে হয়।",
+          "pdf_page": 92,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_5_3_recall01",
+          "question": "What is the signal for neutral compounds of Ca²⁺ and NO₃⁻?",
+          "answer": "Ca(NO₃)₂।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_5_4",
@@ -8163,7 +8787,25 @@
       ],
       "memory_cue": "আয়নিক সংকেতে মোট ধনাত্মক ও ঋণাত্মক আধান সমান।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Chemical symbols of compounds",
+      "overview_en": "A compound signal contains the type and ratio of the elements.",
+      "memory_cue_en": "The total positive and negative charges in the ionic signal are equal.",
+      "description_blocks_en": [
+        {
+          "text": "আয়নিক যৌগে বিপরীত আধানের সর্বনিম্ন পূর্ণসংখ্যার অনুপাতে নিট আধান শূন্য হয়। অনুমান করে পরমাণুর সূচক বদলে অন্য যৌগ বানিয়ো না।",
+          "pdf_page": 92,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_5_4_recall01",
+          "question": "What is the signal from Al³⁺ and O²⁻?",
+          "answer": "Al₂O₃।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_5_5",
@@ -8419,7 +9061,25 @@
       ],
       "memory_cue": "কত পরমাণু বনাম কীভাবে যুক্ত।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "আণবিক সংকেত ও গাঠনিক সংকেত",
+      "overview_en": "Molecular signal gives information on the number of atoms, structural signal linkage.",
+      "memory_cue_en": "How many atoms vs. how attached.",
+      "description_blocks_en": [
+        {
+          "text": "The same molecular signal can have multiple conformations. So all religions are not determined by just looking at the total number of atoms.",
+          "pdf_page": 94,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_5_5_recall01",
+          "question": "সমাণুর আণবিক সংকেত কেমন?",
+          "answer": "একই, কিন্তু গঠন বা স্থানিক বিন্যাস ভিন্ন।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_5_6",
@@ -8650,7 +9310,25 @@
       ],
       "memory_cue": "দুই/আট একটি উপযোগী মডেল, সর্বজনীন বিধান নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Rule of octaves and twos",
+      "overview_en": "The two-and-eight rule helps to understand some stable electron configurations.",
+      "memory_cue_en": "Two/eight is a utilitarian model, not a universal provision.",
+      "description_blocks_en": [
+        {
+          "text": "প্রথম খোলকে দুই এবং অনেক প্রধান গ্রুপের পরমাণু বহিঃস্তরে আট ইলেকট্রনের বিন্যাসে যায়। এটি সব যৌগের অব্যর্থ নিয়ম নয়।",
+          "pdf_page": 95,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_5_6_recall01",
+          "question": "Why does H generally follow the rule of two?",
+          "answer": "প্রথম খোলকের ধারণক্ষমতা দুই।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_5_7",
@@ -8858,7 +9536,25 @@
       ],
       "memory_cue": "তুলনামূলক স্থিতিশীল মানে সম্পূর্ণ অক্রিয় নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "নিষ্ক্রিয় গ্যাস এবং এর স্থিতিশীলতা",
+      "overview_en": "A full outer layer in a noble gas causes relatively low reactivity.",
+      "memory_cue_en": "তুলনামূলক স্থিতিশীল মানে সম্পূর্ণ অক্রিয় নয়।",
+      "description_blocks_en": [
+        {
+          "text": "হিলিয়ামে দুই, অন্য পরিচিত noble gas-এ আট বহিঃস্তর ইলেকট্রন থাকে। কিছু noble gas যৌগ গঠন করতে পারে, তাই কখনোই বিক্রিয়া করে না বলা ভুল।",
+          "pdf_page": 96,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_5_7_recall01",
+          "question": "How many electrons in the outer layer of Ne?",
+          "answer": "আটটি।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_5_8",
@@ -9078,7 +9774,25 @@
       ],
       "memory_cue": "স্থিতিশীলতা মোট শক্তির সঙ্গে সম্পর্কিত।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Chemical bonds and causes of bond formation",
+      "overview_en": "Aggregation of atoms to form bonds can obtain low energy configurations in suitable conditions.",
+      "memory_cue_en": "Stability is related to total energy.",
+      "description_blocks_en": [
+        {
+          "text": "ইলেকট্রন স্থানান্তর, ভাগাভাগি ও বিস্তৃত চলাচলের মডেলে বিভিন্ন বন্ধন বোঝা যায়। বন্ধন ভাঙতে শক্তি লাগে এবং বন্ধন গঠনে শক্তি নির্গত হয়।",
+          "pdf_page": 97,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_5_8_recall01",
+          "question": "Does bond breaking absorb or emit energy?",
+          "answer": "শোষণ।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_5_9",
@@ -9324,7 +10038,25 @@
       ],
       "memory_cue": "ইলেকট্রন হারাও → ধনাত্মক; গ্রহণ করো → ঋণাত্মক।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Cation and anion",
+      "overview_en": "ক্যাটায়ন ধনাত্মক ও অ্যানায়ন ঋণাত্মক আয়ন।",
+      "memory_cue_en": "Lose electrons → positive; accept → negative.",
+      "description_blocks_en": [
+        {
+          "text": "সাধারণ পরমাণু ইলেকট্রন হারালে ক্যাটায়ন ও পেলে অ্যানায়ন হয়। সাধারণ রাসায়নিক আয়ন গঠনে নিউক্লিয়াসের প্রোটনসংখ্যা বদলায় না।",
+          "pdf_page": 97,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_5_9_recall01",
+          "question": "What happens when Cl gains an electron?",
+          "answer": "Cl⁻।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_5_10",
@@ -9561,7 +10293,25 @@
       ],
       "memory_cue": "আয়নের জালক; বিচ্ছিন্ন NaCl অণুর মডেল নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "আয়নিক বন্ধন বা তড়িৎযোজী বন্ধন",
+      "overview_en": "Ionic bonding is the electrical attraction of ions of opposite charge.",
+      "memory_cue_en": "আয়নের জালক; বিচ্ছিন্ন NaCl অণুর মডেল নয়।",
+      "description_blocks_en": [
+        {
+          "text": "Each ion in a crystal forms a lattice with many counterions. Conductivity can occur as the ions are stationary in the solid, but moving in the melt or solution.",
+          "pdf_page": 99,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_5_10_recall01",
+          "question": "গলিত NaCl বিদ্যুৎ চালায় কেন?",
+          "answer": "চলমান আয়ন আধান বহন করে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_5_11",
@@ -9796,7 +10546,25 @@
       ],
       "memory_cue": "ইলেকট্রনজোড় ভাগাভাগি।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "covalent bond",
+      "overview_en": "সমযোজী বন্ধনে পরমাণুগুলো ইলেকট্রনজোড় ভাগ করে।",
+      "memory_cue_en": "ইলেকট্রনজোড় ভাগাভাগি।",
+      "description_blocks_en": [
+        {
+          "text": "এক, দুই বা তিন ভাগ করা জোড় থেকে একক, দ্বি ও ত্রিবন্ধন হতে পারে। ভাগাভাগি সমান না হলে বন্ধনে মেরুতা তৈরি হয়।",
+          "pdf_page": 102,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_5_11_recall01",
+          "question": "O₂-তে সাধারণ গাঠনিক মডেলে কী বন্ধন?",
+          "answer": "double bond"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_5_12",
@@ -10026,7 +10794,25 @@
       ],
       "memory_cue": "আয়নিক, আণবিক ও জালক গঠন আলাদা করে তুলনা করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "আয়নিক ও সমযোজী যৌগের ধর্ম",
+      "overview_en": "In addition to bonding, the religion of compounds depends on structure and interparticle attraction.",
+      "memory_cue_en": "আয়নিক, আণবিক ও জালক গঠন আলাদা করে তুলনা করো।",
+      "description_blocks_en": [
+        {
+          "text": "Ionic lattices, individual covalent molecules and large covalent structures differ in religion. All covalent substances have low melting points—there is no such rule.",
+          "pdf_page": 104,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_5_12_recall01",
+          "question": "Why is diamond hard to melt/break?",
+          "answer": "have extensive strong covalent networks."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_5_13",
@@ -10259,7 +11045,25 @@
       ],
       "memory_cue": "বিস্তৃত ইলেকট্রন ধাতুর বহু ধর্মের ভিত্তি।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "metal bond",
+      "overview_en": "ধাতব বন্ধনে ধাতব কেন্দ্রগুলোর সঙ্গে বিস্তৃত ইলেকট্রনের আকর্ষণ কাজ করে।",
+      "memory_cue_en": "বিস্তৃত ইলেকট্রন ধাতুর বহু ধর্মের ভিত্তি।",
+      "description_blocks_en": [
+        {
+          "text": "চলমান ইলেকট্রন বৈদ্যুতিক পরিবহনে সহায়তা করে। বন্ধনের অদিকনির্ভর প্রকৃতি দিয়ে নমনীয়তা ও প্রসারণশীলতার অনেকটা ব্যাখ্যা হয়।",
+          "pdf_page": 109,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_5_13_recall01",
+          "question": "ধাতু বিদ্যুৎ চালায় কী দিয়ে?",
+          "answer": "by moving electrons."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_6_1",
@@ -10514,7 +11318,25 @@
         "moles",
         "particles"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Mol",
+      "overview_en": "One mole of matter contains exactly 6.02214076×10²³ of specific particles.",
+      "memory_cue_en": "ভর → মোল → কণাসংখ্যা।",
+      "description_blocks_en": [
+        {
+          "text": "State whether the particle is an atom, molecule or ion. Calculate moles by dividing the mass by the molar mass and the number of particles from moles.",
+          "pdf_page": 116,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_6_1_recall01",
+          "question": "How many mol H atoms are there in 1 mol H₂O?",
+          "answer": "2 mol."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_6_2",
@@ -10738,7 +11560,25 @@
       ],
       "memory_cue": "অংশের ভর/মোট ভর ×১০০।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "যৌগে মৌলের শতকরা সংযুতি",
+      "overview_en": "শতকরা সংযুতি যৌগের মোট ভরের কত অংশ একটি মৌল তা জানায়।",
+      "memory_cue_en": "অংশের ভর/মোট ভর ×১০০।",
+      "description_blocks_en": [
+        {
+          "text": "মৌলের অবদানকে যৌগের মোলার ভর দিয়ে ভাগ করে ১০০ গুণ করো। ভর-শতকরা ও পরমাণুসংখ্যার অনুপাত এক নয়।",
+          "pdf_page": 124,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_6_2_recall01",
+          "question": "H₂O-তে O-এর ভরভাগ প্রায় কত?",
+          "answer": "১৬/১৮ বা প্রায় ৮৮.৯%।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_6_3",
@@ -10970,7 +11810,25 @@
       ],
       "memory_cue": "পরমাণু ও আধান সংরক্ষণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Chemical reactions and chemical equations",
+      "overview_en": "সমতা করা রাসায়নিক সমীকরণ পরমাণুর হিসাব ও মোলের অনুপাত দেয়।",
+      "memory_cue_en": "Conservation of atoms and charges.",
+      "description_blocks_en": [
+        {
+          "text": "Substitute the coefficients for each element; Not index within signal. The charge equation must also match the total charge.",
+          "pdf_page": 130,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_6_3_recall01",
+          "question": "What is the mole ratio of H₂:O₂ in 2H₂+O₂→2H₂O?",
+          "answer": "2:1."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_6_4",
@@ -11207,7 +12065,25 @@
       "formula_ids": [
         "moles"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "লিমিটিং বিক্রিয়ক",
+      "overview_en": "লিমিটিং বিক্রিয়ক শেষ হয়ে সম্ভাব্য উৎপাদের সর্বোচ্চ পরিমাণ সীমিত করে।",
+      "memory_cue_en": "মোল কম হলেই লিমিটিং নয়—সহগও ধরো।",
+      "description_blocks_en": [
+        {
+          "text": "প্রতিটি বিক্রিয়কের মোলকে সমীকরণের নিজ সহগ দিয়ে ভাগ করে তুলনা করো। যার অনুপাত কম, সেটি সীমাকারী।",
+          "pdf_page": 137,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_6_4_recall01",
+          "question": "২ mol H₂ ও ২ mol O₂-এ পানির জন্য লিমিটিং কোনটি?",
+          "answer": "H₂।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_6_5",
@@ -11472,7 +12348,25 @@
       "formula_ids": [
         "yield"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Calculate the percentage of production",
+      "overview_en": "Percent yield compares actual yield with theoretical yield.",
+      "memory_cue_en": "Actual/Theoretical ×100.",
+      "description_blocks_en": [
+        {
+          "text": "The theoretical yield is derived from the limiting reactant and equalized equation. Actual quantities may be lower due to incomplete reactions and collection losses.",
+          "pdf_page": 139,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_6_5_recall01",
+          "question": "If theoretical 10 g, actual 8 g, what is the product?",
+          "answer": "৮০%।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_7_1",
@@ -11692,7 +12586,25 @@
       ],
       "memory_cue": "নতুন পদার্থ তৈরি হলো কি না দেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Change in substance",
+      "overview_en": "ভৌত পরিবর্তনে পদার্থের রাসায়নিক পরিচয় বজায় থাকে; রাসায়নিক পরিবর্তনে নতুন পদার্থ হয়।",
+      "memory_cue_en": "See if new substances are formed.",
+      "description_blocks_en": [
+        {
+          "text": "রং বা দশা বদল একটি লক্ষণ হতে পারে, একক প্রমাণ নয়। পরিবর্তনের আগে-পরে গঠন ও উপাদানের পরিচয় বিচার করতে হয়।",
+          "pdf_page": 149,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_7_1_recall01",
+          "question": "চিনি পানিতে দ্রবীভূত হওয়া কোন পরিবর্তন?",
+          "answer": "সাধারণভাবে ভৌত পরিবর্তন।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_7_2",
@@ -11921,7 +12833,25 @@
       ],
       "memory_cue": "একাধিক শ্রেণিবিভাগের ভিত্তি আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রাসায়নিক বিক্রিয়ার শ্রেণিবিভাগ",
+      "overview_en": "বিক্রিয়াকে সংযোজন, বিযোজন, প্রতিস্থাপনসহ বিভিন্নভাবে শ্রেণিবদ্ধ করা যায়।",
+      "memory_cue_en": "একাধিক শ্রেণিবিভাগের ভিত্তি আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "On the other hand, redox, exothermic or reversible classes assume other characteristics. A reaction can fall into more than one category.",
+          "pdf_page": 150,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_7_2_recall01",
+          "question": "Can a reaction be both addition and oxidation?",
+          "answer": "yes"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_7_3",
@@ -12168,7 +13098,25 @@
       ],
       "memory_cue": "লক্ষণ নয় শুধু—পরিবর্তনের ধরনও দেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Special types of chemical reactions",
+      "overview_en": "কিছু বিশেষ বিক্রিয়ায় নির্দিষ্ট বৈশিষ্ট্য দেখে প্রক্রিয়া চেনা যায়।",
+      "memory_cue_en": "Not just the symptoms—look at the pattern of change.",
+      "description_blocks_en": [
+        {
+          "text": "Insoluble substances in precipitation, acid-base reactions in reduction and oxidation-reduction change the electron balance. Match the name with an equivalent example.",
+          "pdf_page": 161,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_7_3_recall01",
+          "question": "Ag⁺ ও Cl⁻ মিশে AgCl তৈরি কোন ধরনের উদাহরণ?",
+          "answer": "অধঃক্ষেপণ।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_7_4",
@@ -12400,7 +13348,25 @@
       ],
       "memory_cue": "বৈজ্ঞানিক মডেলের ব্যবহারসীমা আছে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বাস্তব ক্ষেত্রে সংঘটিত কয়েকটি রাসায়নিক বিক্রিয়ার উদাহরণ",
+      "overview_en": "In everyday reactions the same chemical principle can be seen in different contexts.",
+      "memory_cue_en": "বৈজ্ঞানিক মডেলের ব্যবহারসীমা আছে।",
+      "description_blocks_en": [
+        {
+          "text": "Analyze corrosion, combustion, and food transformations with reactants, products, and required environments. It is not appropriate to apply the acid-base example of the classroom as a treatment to all organic wounds.",
+          "pdf_page": 163,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_7_4_recall01",
+          "question": "What kind of changes occur in iron rust?",
+          "answer": "জারণ-সংক্রান্ত রাসায়নিক পরিবর্তন।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_7_5",
@@ -12675,7 +13641,25 @@
       ],
       "memory_cue": "হার কত দ্রুত, সাম্য কতদূর।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বিক্রিয়ার গতিবেগ বা হার",
+      "overview_en": "বিক্রিয়ার হার সময়প্রতি বিক্রিয়ক ক্ষয় বা উৎপাদ সৃষ্টির পরিমাপ।",
+      "memory_cue_en": "How fast is the rate, how far is the equality.",
+      "description_blocks_en": [
+        {
+          "text": "ঘনমাত্রা, তাপমাত্রা, পৃষ্ঠতল ও অনুঘটক হার বদলাতে পারে। সাম্যাবস্থার পরিমাণ ও সাম্যে পৌঁছানোর গতি আলাদা।",
+          "pdf_page": 165,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_7_5_recall01",
+          "question": "Why can the reaction in the powder solid be faster?",
+          "answer": "More exposed surface."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_8_1",
@@ -12942,7 +13926,25 @@
       ],
       "memory_cue": "শুধু বন্ধন ভাঙাকে শক্তি উৎপাদন বলো না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "chemical energy",
+      "overview_en": "Chemical energy change is the difference in total energy of reactants and products.",
+      "memory_cue_en": "Just don't call bond breaking energy production.",
+      "description_blocks_en": [
+        {
+          "text": "বন্ধন ভাঙতে শক্তি লাগে, নতুন বন্ধনে শক্তি বের হয়। দুইয়ের নিট ফল অনুযায়ী তাপ শোষিত বা নির্গত হয়।",
+          "pdf_page": 175,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_8_1_recall01",
+          "question": "What is the sign of ΔH in an exothermic reaction?",
+          "answer": "negative"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_8_2",
@@ -13165,7 +14167,25 @@
       ],
       "memory_cue": "শক্তির উৎস ও রূপান্তরের যন্ত্র আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রাসায়নিক শক্তির ব্যবহার",
+      "overview_en": "Chemical energy can be converted into heat, electricity or mechanical work.",
+      "memory_cue_en": "শক্তির উৎস ও রূপান্তরের যন্ত্র আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "Fuel burning and electric cells are different conversion methods of the same energy. Efficiency and waste are important in the amount of usable energy.",
+          "pdf_page": 181,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_8_2_recall01",
+          "question": "ব্যাটারিতে প্রধান শক্তি রূপান্তর কী?",
+          "answer": "Chemical to electrical."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_8_3",
@@ -13413,7 +14433,25 @@
       "formula_ids": [
         "faraday_mass"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Electro-chemical process",
+      "overview_en": "তড়িৎরাসায়নিক প্রক্রিয়ায় ইলেকট্রন স্থানান্তর ও বৈদ্যুতিক শক্তি সম্পর্কিত।",
+      "memory_cue_en": "অ্যানোডে জারণ, ক্যাথোডে বিজারণ।",
+      "description_blocks_en": [
+        {
+          "text": "In electrolysis, reactions are carried out with external electricity. Oxidation at the anode and oxidation at the cathode—this rule also holds for cells.",
+          "pdf_page": 186,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_8_3_recall01",
+          "question": "Does the cathode accept or release electrons?",
+          "answer": "গ্রহণ।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_8_4",
@@ -13653,7 +14691,25 @@
       ],
       "memory_cue": "ইলেকট্রন তারে, আয়ন দ্রবণে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রাসায়নিক বিক্রিয়ার মাধ্যমে বিদ্যুৎ উৎপাদন",
+      "overview_en": "গ্যালভানিক কোষ স্বতঃস্ফূর্ত জারণ-বিজারণ থেকে বিদ্যুৎ দেয়।",
+      "memory_cue_en": "In electron wires, ions are in solution.",
+      "description_blocks_en": [
+        {
+          "text": "ইলেকট্রন বাইরের পথে অ্যানোড থেকে ক্যাথোডে যায়। আয়নের গতি বা লবণসেতু ভেতরের চার্জের ভারসাম্য বজায় রাখতে সাহায্য করে।",
+          "pdf_page": 195,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_8_4_recall01",
+          "question": "ডেনিয়েল কোষে Zn-এর কী হয়?",
+          "answer": "oxidized to Zn²⁺."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_8_5",
@@ -13906,7 +14962,25 @@
       "formula_ids": [
         "mass_energy"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Nuclear Reactors and Electricity Generation",
+      "overview_en": "নিউক্লিয় বিক্রিয়ায় নিউক্লিয়াসের গঠন বদলায়।",
+      "memory_cue_en": "রাসায়নিক বদল বনাম নিউক্লিয় পরিবর্তন আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "বিভাজন ও সংযোজন রাসায়নিক বন্ধন পরিবর্তনের বিক্রিয়া থেকে আলাদা। ভরপার্থক্য ও শক্তির সম্পর্ক দিয়ে শক্তি মুক্তি বোঝা যায়।",
+          "pdf_page": 202,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_8_5_recall01",
+          "question": "What is the relationship between nuclear energy and mass difference?",
+          "answer": "ΔE=Δmc²।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_9_1",
@@ -14152,7 +15226,25 @@
       ],
       "memory_cue": "শক্তিশালী ও গাঢ় এক নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "acid",
+      "overview_en": "Aqueous acids can form H₃O⁺ or donate protons in solution.",
+      "memory_cue_en": "Strong and dark are not the same.",
+      "description_blocks_en": [
+        {
+          "text": "The degree of ionization strength of an acid, the concept of concentration in solution. Weak acids can also darken.",
+          "pdf_page": 213,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_1_recall01",
+          "question": "পাতলা HCl কি দুর্বল এসিড?",
+          "answer": "No; Although dilute, HCl is a strong acid."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_9_2",
@@ -14387,7 +15479,25 @@
       ],
       "memory_cue": "সব ক্ষার ক্ষারক, সব ক্ষারক ক্ষার নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ক্ষারক এবং ক্ষার",
+      "overview_en": "Alkalies can accept protons; Alkalis that are soluble in water are called alkalis.",
+      "memory_cue_en": "সব ক্ষার ক্ষারক, সব ক্ষারক ক্ষার নয়।",
+      "description_blocks_en": [
+        {
+          "text": "পাঠ্যবইয়ের সাধারণ ক্ষার দ্রবণে OH⁻ বাড়ায়। সব ক্ষারক পানিতে দ্রবণীয় নয়।",
+          "pdf_page": 218,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_2_recall01",
+          "question": "CuO ক্ষারক হলেও ক্ষার নয় কেন?",
+          "answer": "Not soluble in water."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_9_3",
@@ -14586,7 +15696,25 @@
       ],
       "memory_cue": "লেবেল ও নির্দেশনা দেখে ব্যবহার।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "গাঢ় এসিড ও গাঢ় ক্ষারের ক্ষয়কারী ধর্ম",
+      "overview_en": "Corrosive acids and alkalis can be dangerous.",
+      "memory_cue_en": "Use according to label and directions.",
+      "description_blocks_en": [
+        {
+          "text": "পাতলা করার সময় তাপ উৎপন্ন হতে পারে; নির্ধারিত নিরাপদ পদ্ধতি জরুরি। শক্তি, ঘনমাত্রা ও ক্ষয়ক্ষমতা সম্পর্কিত হলেও এক রাশি নয়।",
+          "pdf_page": 223,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_3_recall01",
+          "question": "গাঢ় এসিড পাতলা করলে তাপের হিসাব কেন জরুরি?",
+          "answer": "The solution may generate excessive heat."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_9_4",
@@ -14827,7 +15955,25 @@
         "ph",
         "kw"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "pH-এর ধারণা",
+      "overview_en": "pH জলীয় দ্রবণের অম্লতার লগারিদমিক পরিমাপ।",
+      "memory_cue_en": "pH কম → H⁺ বেশি।",
+      "description_blocks_en": [
+        {
+          "text": "Ten times the concentration of H⁺ in a dilute solution decreases the pH by about one. pH of neutrality is temperature dependent; About 7 at 25°C.",
+          "pdf_page": 224,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_4_recall01",
+          "question": "What is the concentration ratio of H⁺ at pH 3 and 4?",
+          "answer": "প্রায় ১০:১।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_9_5",
@@ -15037,7 +16183,25 @@
       ],
       "memory_cue": "প্রশমন মানেই সব ক্ষেত্রে শেষ pH ৭ নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "mitigation reaction",
+      "overview_en": "প্রশমন এসিড ও ক্ষারকের পারস্পরিক বিক্রিয়া।",
+      "memory_cue_en": "Mitigation does not mean a final pH of 7 in all cases.",
+      "description_blocks_en": [
+        {
+          "text": "শক্তিশালী এসিড-ক্ষারের সরল জলীয় বিক্রিয়ায় H⁺ ও OH⁻ থেকে পানি হয়। সব লবণের দ্রবণ নিরপেক্ষ হয় না; মূল এসিড-ক্ষারের প্রকৃতি গুরুত্বপূর্ণ।",
+          "pdf_page": 227,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_5_recall01",
+          "question": "What is the net reaction of strong acid-base?",
+          "answer": "H⁺+OH⁻→H₂O।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_9_6",
@@ -15246,7 +16410,25 @@
       ],
       "memory_cue": "স্বাভাবিক সামান্য অম্লতা ও দূষণজনিত এসিডবৃষ্টি আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "acid rain",
+      "overview_en": "The conversion of air pollutants into acid rain increases the acidity of rain abnormally.",
+      "memory_cue_en": "স্বাভাবিক সামান্য অম্লতা ও দূষণজনিত এসিডবৃষ্টি আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "SO₂ ও নাইট্রোজেনের অক্সাইড থেকে অম্লীয় পদার্থ তৈরি হতে পারে। স্বাভাবিক বৃষ্টিও CO₂-এর জন্য সামান্য অম্লীয় হতে পারে।",
+          "pdf_page": 229,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_6_recall01",
+          "question": "এসিডবৃষ্টির দুটি গুরুত্বপূর্ণ পূর্বসূরি কী?",
+          "answer": "SO₂ ও NOₓ।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_9_7",
@@ -15479,7 +16661,25 @@
       ],
       "memory_cue": "স্বচ্ছতা বিশুদ্ধতার পূর্ণ পরীক্ষা নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "the water",
+      "overview_en": "The use depends on the solvent religion and purity of the water.",
+      "memory_cue_en": "স্বচ্ছতা বিশুদ্ধতার পূর্ণ পরীক্ষা নয়।",
+      "description_blocks_en": [
+        {
+          "text": "Ca²⁺ ও Mg²⁺ খরতার প্রধান কারণ; কিছু খরতা ফুটিয়ে কমে, কিছু কমে না। স্বচ্ছ দেখালেই পানি জীবাণু বা দ্রবীভূত দূষকমুক্ত নিশ্চিত নয়।",
+          "pdf_page": 230,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_7_recall01",
+          "question": "খর পানিতে সাবান কম ফেনা দেয় কেন?",
+          "answer": "Calcium-magnesium insoluble soaps are formed."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_10_1",
@@ -15724,7 +16924,25 @@
       ],
       "memory_cue": "খনিজের চেয়ে আকরিকের সংজ্ঞা সংকীর্ণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Mineral resources",
+      "overview_en": "খনিজ প্রাকৃতিক ভূতাত্ত্বিক পদার্থ; আকরিক থেকে লাভজনকভাবে ধাতু পাওয়া যায়।",
+      "memory_cue_en": "The definition of ore is narrower than mineral.",
+      "description_blocks_en": [
+        {
+          "text": "Not all minerals are ores. The amount of material, the cost of extraction and the technology determine the economic importance.",
+          "pdf_page": 240,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_10_1_recall01",
+          "question": "সব লৌহসমৃদ্ধ খনিজ কি আকরিক?",
+          "answer": "না; লাভজনক নিষ্কাশনের শর্তও লাগে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_10_2",
@@ -15977,7 +17195,25 @@
       ],
       "memory_cue": "সক্রিয়তা অনুযায়ী নিষ্কাশনপথ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ধাতু নিষ্কাশন",
+      "overview_en": "ধাতু নিষ্কাশনে আকরিক ঘনীকরণ, রূপান্তর, বিজারণ ও বিশোধনের ধাপ থাকে।",
+      "memory_cue_en": "সক্রিয়তা অনুযায়ী নিষ্কাশনপথ।",
+      "description_blocks_en": [
+        {
+          "text": "The activation queue helps to choose the method. Very active metals may require electrolysis; Not all oxides oxidize readily to carbon.",
+          "pdf_page": 242,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_10_2_recall01",
+          "question": "What is the general method for aluminum?",
+          "answer": "Electrolysis of molten compounds."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_10_3",
@@ -16186,7 +17422,25 @@
       ],
       "memory_cue": "উপাদান ও অনুপাত বদলে ধর্ম বদলায়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "নির্বাচিত সংকর ধাতু",
+      "overview_en": "In alloys, metals are mixed with other elements to achieve desired properties.",
+      "memory_cue_en": "Religion changes by changing ingredients and proportions.",
+      "description_blocks_en": [
+        {
+          "text": "কঠোরতা, ক্ষয়প্রতিরোধ বা গলনধর্ম বদলাতে পারে। সংকর ধাতুতে অধাতুও থাকতে পারে, যেমন ইস্পাতে কার্বন।",
+          "pdf_page": 253,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_10_3_recall01",
+          "question": "What are the main components of brass?",
+          "answer": "Copper and zinc."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_10_4",
@@ -16407,7 +17661,25 @@
       ],
       "memory_cue": "পরিবেশের সংস্পর্শ বা তড়িৎরাসায়নিক পথ নিয়ন্ত্রণ করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ধাতু ও সংকর ধাতুর ক্ষয় এবং প্রতিরোধ",
+      "overview_en": "In corrosion, metals react with the environment to form undesirable compounds.",
+      "memory_cue_en": "Control environmental exposure or electrochemical pathways.",
+      "description_blocks_en": [
+        {
+          "text": "Water and oxygen are important in iron rusting. Plating, galvanizing and protection of scrap metal reduce corrosion differently.",
+          "pdf_page": 255,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_10_4_recall01",
+          "question": "দস্তার প্রলেপ লোহাকে সাহায্য করে কীভাবে?",
+          "answer": "বাধা তৈরি করে এবং দস্তা নিজে আগে জারিত হতে পারে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_10_5",
@@ -16653,7 +17925,25 @@
       ],
       "memory_cue": "মৌল একই, গঠন ভিন্ন হলে ধর্ম ভিন্ন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Minerals are non-metals",
+      "overview_en": "সালফার, কার্বনসহ বিভিন্ন অধাতু ও তাদের খনিজের শিল্পগত গুরুত্ব আছে।",
+      "memory_cue_en": "The principle is the same, the structure is different, but the religion is different.",
+      "description_blocks_en": [
+        {
+          "text": "Different formations or polymorphisms of the same element may be different. For example, in diamond and graphite, the dharma changes depending on the bonding of carbon.",
+          "pdf_page": 259,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_10_5_recall01",
+          "question": "Graphite and diamond are polymorphs of which element?",
+          "answer": "কার্বন।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_11_1",
@@ -16898,7 +18188,25 @@
       ],
       "memory_cue": "ভূতাত্ত্বিক সময়ে গঠিত, দ্রুত পুনরায় পূরণ হয় না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "জীবাশ্ম জ্বালানি",
+      "overview_en": "Fossil fuels are made of long geological transformations of ancient organic matter.",
+      "memory_cue_en": "Formed in geologic time, does not replenish rapidly.",
+      "description_blocks_en": [
+        {
+          "text": "কয়লা, পেট্রোলিয়াম ও প্রাকৃতিক গ্যাস সীমিত মজুদ। দহনে শক্তির পাশাপাশি CO₂ ও অন্যান্য নির্গমন হতে পারে।",
+          "pdf_page": 268,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_1_recall01",
+          "question": "What is a pure compound of petroleum?",
+          "answer": "না; বিভিন্ন হাইড্রোকার্বনের মিশ্রণ।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_11_2",
@@ -17133,7 +18441,25 @@
       ],
       "memory_cue": "শুধু C ও H থাকলেই হাইড্রোকার্বন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Hydrocarbons",
+      "overview_en": "হাইড্রোকার্বন শুধু কার্বন ও হাইড্রোজেন দিয়ে গঠিত যৌগ।",
+      "memory_cue_en": "শুধু C ও H থাকলেই হাইড্রোকার্বন।",
+      "description_blocks_en": [
+        {
+          "text": "Classified according to the type of chain, ring and bond. If another element is added to the functional group, the compound is no longer just a hydrocarbon.",
+          "pdf_page": 271,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_2_recall01",
+          "question": "What is ethanol hydrocarbon?",
+          "answer": "No; It also contains oxygen."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_11_3",
@@ -17359,7 +18685,25 @@
       ],
       "memory_cue": "সাধারণ সংকেতের শর্ত মনে রাখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "সম্পৃক্ত হাইড্রোকার্বন: অ্যালকেন",
+      "overview_en": "Alkanes are open-chain saturated hydrocarbons.",
+      "memory_cue_en": "Remember the general signal terms.",
+      "description_blocks_en": [
+        {
+          "text": "It contains carbon-carbon single bonds. The general symbol CₙH₂ₙ₊₂ applies only to open-chain saturated alkanes.",
+          "pdf_page": 274,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_3_recall01",
+          "question": "প্রোপেনের সংকেত কী?",
+          "answer": "C₃H₈।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_11_4",
@@ -17595,7 +18939,25 @@
       ],
       "memory_cue": "বন্ধনের ধরন ও সংখ্যা দিয়ে শ্রেণি চিনো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Unsaturated Hydrocarbons: Alkynes and Alkynes",
+      "overview_en": "Alkynes have C=C bonds and alkynes have C≡C bonds.",
+      "memory_cue_en": "বন্ধনের ধরন ও সংখ্যা দিয়ে শ্রেণি চিনো।",
+      "description_blocks_en": [
+        {
+          "text": "Addition reactions can occur at unsaturated bonds. A double-bonded open chain alkyne is CₙH₂ₙ and a triple-bonded alkyne is CₙH₂ₙ₋₂.",
+          "pdf_page": 277,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_4_recall01",
+          "question": "ইথিন ও ইথাইনের সংকেত কী?",
+          "answer": "C₂H₄ and C₂H₂."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_11_5",
@@ -17831,7 +19193,25 @@
       ],
       "memory_cue": "কার্বন কঙ্কাল + মূলক = পরিচয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যালকোহল, অ্যালডিহাইড ও ফ্যাটি এসিড",
+      "overview_en": "Functional groups distinguish alcohols, aldehydes and carboxylic acids.",
+      "memory_cue_en": "কার্বন কঙ্কাল + মূলক = পরিচয়।",
+      "description_blocks_en": [
+        {
+          "text": "অ্যালকোহলে উপযুক্ত কার্বনে –OH, অ্যালডিহাইডে –CHO এবং কার্বক্সিলিক এসিডে –COOH থাকে। মূলক বদলালে রাসায়নিক আচরণ বদলায়।",
+          "pdf_page": 281,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_5_recall01",
+          "question": "What is the functional principle of ethanoic acid?",
+          "answer": "–COOH।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_11_6",
@@ -18040,7 +19420,25 @@
       ],
       "memory_cue": "ধর্ম দিয়ে ব্যবহার ব্যাখ্যা করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যালকোহল, অ্যালডিহাইড ও জৈব এসিডের ব্যবহার",
+      "overview_en": "জৈব যৌগের ব্যবহার তার দ্রাবকতা, বিক্রিয়াশীলতা ও অন্যান্য ধর্মের ওপর নির্ভর করে।",
+      "memory_cue_en": "ধর্ম দিয়ে ব্যবহার ব্যাখ্যা করো।",
+      "description_blocks_en": [
+        {
+          "text": "As an ethanol solvent and fuel, ethanoic acid is used in various industrial and food applications. Appropriate use depends on specific purity and dosage.",
+          "pdf_page": 284,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_6_recall01",
+          "question": "Which is the main acid of vinegar?",
+          "answer": "Dilute ethanoic or acetic acid."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_11_7",
@@ -18290,7 +19688,25 @@
       ],
       "memory_cue": "মনোমার পুনরাবৃত্তি → পলিমার।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পলিমার",
+      "overview_en": "পলিমারে অনেক মনোমার একত্রে দীর্ঘ অণু বা জালক গঠন করে।",
+      "memory_cue_en": "মনোমার পুনরাবৃত্তি → পলিমার।",
+      "description_blocks_en": [
+        {
+          "text": "সংযোজন ও ঘনীভবন পলিমারকরণ ভিন্ন পথে হয়। সব পলিমার একইভাবে পচে বা পুনর্ব্যবহার হয় না।",
+          "pdf_page": 285,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_7_recall01",
+          "question": "What is the monomer of polyethylene?",
+          "answer": "ইথিন।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_12_1",
@@ -18486,7 +19902,25 @@
       ],
       "memory_cue": "নাম, সংকেত ও কাজ পাশাপাশি পড়ো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Household chemistry",
+      "overview_en": "Chemistry involves the action of substances such as salt, baking soda, and vinegar.",
+      "memory_cue_en": "Read names, signs and works together.",
+      "description_blocks_en": [
+        {
+          "text": "NaCl-এর সংগ্রহ, NaHCO₃-এর গ্যাস সৃষ্টি ও ভিনেগারের অম্লতা আলাদা ধর্মের ব্যবহার। একই চেহারার সব সাদা পদার্থ একই নয়।",
+          "pdf_page": 294,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_12_1_recall01",
+          "question": "বেকিং সোডার সংকেত কী?",
+          "answer": "NaHCO₃।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_12_2",
@@ -18715,7 +20149,25 @@
       ],
       "memory_cue": "তেলপ্রিয় লেজ ভেতরে, পানিপ্রিয় মাথা বাইরে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Chemistry in cleanliness",
+      "overview_en": "Soaps and detergents contain water-loving and oil-loving parts.",
+      "memory_cue_en": "তেলপ্রিয় লেজ ভেতরে, পানিপ্রিয় মাথা বাইরে।",
+      "description_blocks_en": [
+        {
+          "text": "Oil and dirt can be dispersed in water to form micelles and washed away. In hard water, insoluble salts of soap are formed and the effectiveness is reduced.",
+          "pdf_page": 297,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_12_2_recall01",
+          "question": "মাইসেলের কেন্দ্রে সাধারণত কী থাকে?",
+          "answer": "Oily or greasy dirt."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_12_3",
@@ -18924,7 +20376,25 @@
       ],
       "memory_cue": "উৎপাদন + মান + পরিবেশগত প্রভাব।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Chemistry in agriculture and industry",
+      "overview_en": "কৃষি ও শিল্পে সার, সংরক্ষণ ও উপকরণ তৈরিতে রাসায়নিক প্রক্রিয়া ব্যবহৃত হয়।",
+      "memory_cue_en": "Production + Value + Environmental Impact.",
+      "description_blocks_en": [
+        {
+          "text": "উপকারী উৎপাদনের সঙ্গে বর্জ্য ও দূষণের হিসাবও প্রয়োজন। ফল পাকার স্বাভাবিক সংকেত ও অনিরাপদ ভেজাল পদার্থের ব্যবহার এক নয়।",
+          "pdf_page": 306,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_12_3_recall01",
+          "question": "সার ও কীটনাশকের কাজ কি একই?",
+          "answer": "না; সার পুষ্টি দেয়, কীটনাশক নির্দিষ্ট ক্ষতিকর জীব নিয়ন্ত্রণে ব্যবহৃত হয়।"
+        }
+      ]
     }
   ],
   "source_math_regions": [

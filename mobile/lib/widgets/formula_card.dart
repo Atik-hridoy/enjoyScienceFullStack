@@ -1,3 +1,4 @@
+import 'formula_figure.dart';
 import 'localized_text.dart';
 // Stable GetX 4 uses Flutter's Material compatibility types.
 // ignore: deprecated_member_use
@@ -38,7 +39,13 @@ class FormulaCard extends StatelessWidget {
               ),
             ),
           ),
-          const SizedBox(height: 20),
+          const SizedBox(height: 12),
+          FormulaFigure(
+            title: formula['title'].toString(),
+            latex: formula['latex'].toString(),
+            figureKind: formula['figure']?.toString(),
+          ),
+          const SizedBox(height: 16),
           ...maps(formula['symbols']).map(
             (s) => Padding(
               padding: const EdgeInsets.only(bottom: 7),

@@ -6,6 +6,7 @@
   "pdf_page_end": 289,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "ভৌত আলোক বিজ্ঞান",
   "book_id": "hsc_bou_physics_paper_2_bn",
   "lessons": [
     {
@@ -284,7 +285,25 @@
       "formula_ids": [
         "wave_speed"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "electromagnetic waves",
+      "overview_en": "তড়িৎচৌম্বক তরঙ্গে পরিবর্তনশীল বৈদ্যুতিক ও চৌম্বক ক্ষেত্র একসঙ্গে অগ্রসর হয়।",
+      "memory_cue_en": "Light is part of the broader EM spectrum.",
+      "description_blocks_en": [
+        {
+          "text": "Space does not require medium; E,B and propagation direction are perpendicular to each other. Not all electromagnetic radiation is visible.",
+          "pdf_page": 257,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_1_recall01",
+          "question": "Can radio waves travel in vacuum?",
+          "answer": "yes"
+        }
+      ]
     },
     {
       "number": "7.2",
@@ -527,7 +546,25 @@
       ],
       "memory_cue": "নতুন wavefront হলো গৌণ তরঙ্গের envelope।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Waves: Huygens' principle",
+      "overview_en": "হাইগেনসের মডেলে তরঙ্গমুখের প্রতিটি বিন্দু গৌণ তরঙ্গের উৎস হিসেবে কাজ করে।",
+      "memory_cue_en": "নতুন wavefront হলো গৌণ তরঙ্গের envelope।",
+      "description_blocks_en": [
+        {
+          "text": "Later the envelope of the secondary waves gives the new waveform. This principle is useful in understanding geometric wave propagation.",
+          "pdf_page": 262,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_2_recall01",
+          "question": "What is the relationship between ray and wavefront through symmetry?",
+          "answer": "রশ্মি wavefront-এর লম্ব।"
+        }
+      ]
     },
     {
       "number": "7.3",
@@ -814,7 +851,25 @@
       "formula_ids": [
         "snell"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Explain reflection and refraction of light with Huygens' principle",
+      "overview_en": "The reflection-refraction law is derived from the propagation times of different parts of the wavefront.",
+      "memory_cue_en": "Change in velocity → change in direction of wavefront.",
+      "description_blocks_en": [
+        {
+          "text": "সীমানায় গতির পরিবর্তনে wavefront ঘোরে। একই কম্পাঙ্ক ও ভিন্ন বেগের অনুপাত Snell-এর সম্পর্ক দেয়।",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_3_recall01",
+          "question": "What is the angle of incidence and reflection in reflection?",
+          "answer": "equal to"
+        }
+      ]
     },
     {
       "number": "7.4",
@@ -1071,7 +1126,25 @@
       "formula_ids": [
         "fringe"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "আলোর ব্যতিচার : ইয়ং এর দ্বি-চিড় পরীক্ষা",
+      "overview_en": "Distortion occurs in the superposition of two coherent light waves.",
+      "memory_cue_en": "Path difference → Tensile difference → Intensity.",
+      "description_blocks_en": [
+        {
+          "text": "If there is a fixed relative position, the light-dark pattern is permanently visible. Young's bifurcation creates coherence from the same source.",
+          "pdf_page": 266,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_4_recall01",
+          "question": "How much is the difference in constructive adultery?",
+          "answer": "mλ, in the same initial state."
+        }
+      ]
     },
     {
       "number": "7.5",
@@ -1301,7 +1374,25 @@
       "formula_ids": [
         "fringe"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Deviation stripe width",
+      "overview_en": "ইয়ং পরীক্ষায় পাশাপাশি ডোরার ব্যবধান β=λD/d।",
+      "memory_cue_en": "β increases as λ or D increases; decreases as d increases.",
+      "description_blocks_en": [
+        {
+          "text": "It is close to small angle and far screen. Keep the gap d and screen distance D different.",
+          "pdf_page": 271,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_5_recall01",
+          "question": "What is the width of the stripe if d is doubled?",
+          "answer": "অর্ধেক।"
+        }
+      ]
     },
     {
       "number": "7.6",
@@ -1603,7 +1694,25 @@
       "formula_ids": [
         "malus_law"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Refraction and convergence of light",
+      "overview_en": "অপবর্তনে আলো সরু বাধা বা ছিদ্রের কাছে ছড়ায়; সমবর্তন কম্পনের দিক বাছাই করে।",
+      "memory_cue_en": "Convergence direction selection; Diffraction spreading.",
+      "description_blocks_en": [
+        {
+          "text": "সমবর্তন আলোর অনুপ্রস্থ প্রকৃতির প্রমাণ। অপবর্তন ও ব্যতিচার সম্পর্কিত হলেও জ্যামিতিক পরিস্থিতি আলাদা।",
+          "pdf_page": 276,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_7_6_recall01",
+          "question": "অনুদৈর্ঘ্য শব্দ কি আলোর মতো plane-polarized হয়?",
+          "answer": "Generally not."
+        }
+      ]
     }
   ]
 }

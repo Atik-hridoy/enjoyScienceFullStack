@@ -6,6 +6,7 @@
   "pdf_page_end": 325,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "জীবপ্রযুক্তি",
   "book_id": "ssc_biology_bn_2026",
   "lessons": [
     {
@@ -188,7 +189,25 @@
       ],
       "memory_cue": "জীবকে কাজে লাগানো বৃহত্তর ধারণা; জিনপ্রকৌশল তার অংশ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Biotechnology or Biotechnology",
+      "overview_en": "জীবপ্রযুক্তিতে জীব, কোষ বা জৈব উপাদান ব্যবহার করে প্রয়োজনীয় পণ্য বা প্রক্রিয়া তৈরি হয়।",
+      "memory_cue_en": "জীবকে কাজে লাগানো বৃহত্তর ধারণা; জিনপ্রকৌশল তার অংশ।",
+      "description_blocks_en": [
+        {
+          "text": "গাঁজন, টিস্যু কালচার ও জিনপ্রযুক্তি এর ভিন্ন উদাহরণ। সব জীবপ্রযুক্তি জিন পরিবর্তন করে না।",
+          "pdf_page": 312,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_14_1_recall01",
+          "question": "Why making yogurt is an example of biotechnology?",
+          "answer": "Food products are made using the work of microorganisms."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_14_2",
@@ -446,7 +465,25 @@
       ],
       "memory_cue": "জীবাণুমুক্ত মাধ্যম + উপযুক্ত নিয়ন্ত্রক + কোষের বিকাশক্ষমতা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Tissue culture",
+      "overview_en": "In tissue culture, cells or tissues are grown in a sterile medium.",
+      "memory_cue_en": "Sterile medium + appropriate regulators + cell viability.",
+      "description_blocks_en": [
+        {
+          "text": "Optimal nutrition and plant regulation can allow a few plant cells to develop into full plants. Rapid propagation is possible but requires prevention of contamination and controlled environment.",
+          "pdf_page": 312,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_14_2_recall01",
+          "question": "What is the problem if the culture is contaminated?",
+          "answer": "অণুজীব পুষ্টি ব্যবহার করে কাঙ্ক্ষিত টিস্যুর বৃদ্ধি নষ্ট করতে পারে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_14_3",
@@ -718,7 +755,25 @@
       ],
       "memory_cue": "জিন বদলানো আর তার কার্যকর প্রকাশ পাওয়া আলাদা ধাপ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "জেনেটিক ইঞ্জিনিয়ারিং",
+      "overview_en": "Genetic engineering involves making desired traits by making planned changes in DNA.",
+      "memory_cue_en": "জিন বদলানো আর তার কার্যকর প্রকাশ পাওয়া আলাদা ধাপ।",
+      "description_blocks_en": [
+        {
+          "text": "কোনো জিন স্থানান্তর, অপসারণ বা সম্পাদনা করা যেতে পারে। ভেক্টর DNA বহনে সাহায্য করতে পারে; পরিবর্তনের ফল পরীক্ষা করে নিশ্চিত হতে হয়।",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_14_3_recall01",
+          "question": "What is the function of vectors in gene transfer?",
+          "answer": "Helping to reach the desired DNA target."
+        }
+      ]
     }
   ]
 }

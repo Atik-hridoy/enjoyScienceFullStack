@@ -1,0 +1,1443 @@
+{
+  "chapter_id": "ssc_math_bn_2026_ch03",
+  "number": "3",
+  "title": "বীজগাণিতিক রাশি",
+  "pdf_page_start": 48,
+  "pdf_page_end": 79,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "title_en": "Algebraic Expressions",
+  "key_formulas": [
+    "(a\\pm b)^2 = a^2 \\pm 2ab + b^2,\\; a^2-b^2 = (a+b)(a-b),\\; 4ab = (a+b)^2 - (a-b)^2",
+    "(a\\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3,\\; a^3\\pm b^3 = (a\\pm b)(a^2 \\mp ab + b^2)",
+    "(a+b+c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)"
+  ],
+  "book_id": "ssc_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_math_bn_2026_ch03_concept01",
+      "chapter_id": "ssc_math_bn_2026_ch03",
+      "number": "3.1",
+      "title": "বীজগাণিতিক সূত্রাবলি",
+      "pdf_page_start": 48,
+      "heading_line": 19,
+      "heading_bbox": [
+        0.10069,
+        0.74158,
+        0.31103,
+        0.76579
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 60,
+      "overview": "বীজগাণিতিক অভেদ সব অনুমোদিত মানে সত্য সম্পর্ক।",
+      "description_blocks": [
+        {
+          "text": "বর্গ ও ঘনের সূত্র ব্যবহার করে বিস্তৃতি বা উৎপাদকে বিশ্লেষণ সহজ হয়। অভেদ এবং নির্দিষ্ট মূলযুক্ত সমীকরণ এক নয়।",
+          "pdf_page": 48,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সূত্র দুই দিকেই কাজে লাগে।",
+          "pdf_page": 48,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch03_concept01_recall01",
+          "question": "(a+b)²-এ মধ্যপদ কী?",
+          "answer": "২ab।",
+          "source_pdf_page": 48,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0048.webp",
+      "source_pdf_pages": [
+        48,
+        49
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0049_01",
+        "ssc_math_bn_2026_eq_p0050_01",
+        "ssc_math_bn_2026_eq_p0050_02",
+        "ssc_math_bn_2026_eq_p0051_01",
+        "ssc_math_bn_2026_eq_p0051_02",
+        "ssc_math_bn_2026_eq_p0052_01",
+        "ssc_math_bn_2026_eq_p0053_01",
+        "ssc_math_bn_2026_eq_p0053_02",
+        "ssc_math_bn_2026_eq_p0054_01",
+        "ssc_math_bn_2026_eq_p0055_01",
+        "ssc_math_bn_2026_eq_p0056_01",
+        "ssc_math_bn_2026_eq_p0057_01",
+        "ssc_math_bn_2026_eq_p0058_01",
+        "ssc_math_bn_2026_eq_p0059_01",
+        "ssc_math_bn_2026_eq_p0060_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সংখ্যা নির্দেশক প্রতীক এবং প্রক্রিয়া চিত এর অর্থবোধক বিন্যাসকে বীজগাণিতিক রাশি বলা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগাণিতিক রাশিতে a, 0, ৫ 1), GT) M,N, 2, Ys 2, ... ইত্যাদি বর্ণের মাধ্যমে বিভিন্ন তথ্য প্রকাশ করা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগাণিতিক রাশি সংবলিত বিভিন্ন সমস্যা সমাধানে এই সমস্ত বর্ণকে ব্যবহার করা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগণিতকে পাটিগণিতের সর্বায়নকৃত (generalized) রূপ বলা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগাণিতিক প্রতীক দ্বারা প্রকাশিত যেকোনো সাধারণ নিয়ম বা সিদ্ধান্তকে বীজগাণিতিক সূত্র বলা হয়।",
+            "pdf_page": 49,
+            "bbox_normalized": [
+              0.09931,
+              0.23895,
+              0.89862,
+              0.31053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ অধ্যায়ে এগুলো পুনরুল্লেখ করে কতিপয় প্রয়োগ দেখানো হলো।",
+            "pdf_page": 49,
+            "bbox_normalized": [
+              0.09931,
+              0.23895,
+              0.89862,
+              0.31053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সংখ্যা নির্দেশক প্রতীক এবং প্রক্রিয়া চিত এর অর্থবোধক বিন্যাসকে বীজগাণিতিক রাশি বলা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগাণিতিক রাশিতে a, 0, ৫ 1), GT) M,N, 2, Ys 2, ... ইত্যাদি বর্ণের মাধ্যমে বিভিন্ন তথ্য প্রকাশ করা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগাণিতিক রাশি সংবলিত বিভিন্ন সমস্যা সমাধানে এই সমস্ত বর্ণকে ব্যবহার করা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগণিতকে পাটিগণিতের সর্বায়নকৃত (generalized) রূপ বলা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এ অধ্যায়ে এগুলো পুনরুল্লেখ করে কতিপয় প্রয়োগ দেখানো হলো।",
+            "pdf_page": 49,
+            "bbox_normalized": [
+              0.09931,
+              0.23895,
+              0.89862,
+              0.31053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "বীজগাণিতিক প্রতীক দ্বারা প্রকাশিত যেকোনো সাধারণ নিয়ম বা সিদ্ধান্তকে বীজগাণিতিক সূত্র বলা হয়।",
+            "pdf_page": 49,
+            "bbox_normalized": [
+              0.09931,
+              0.23895,
+              0.89862,
+              0.31053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "সূত্র দুই দিকেই কাজে লাগে।"
+      ],
+      "memory_cue": "সূত্র দুই দিকেই কাজে লাগে।",
+      "formula_ids": [
+        "square_sum",
+        "square_diff",
+        "cube_sum",
+        "cube_diff"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Algebraic formulas",
+      "overview_en": "বীজগাণিতিক অভেদ সব অনুমোদিত মানে সত্য সম্পর্ক।",
+      "memory_cue_en": "সূত্র দুই দিকেই কাজে লাগে।",
+      "description_blocks_en": [
+        {
+          "text": "Analyzing expansion or product is easy using the formula of squares and cubes. Undifferentiated and fixed-root equations are not the same.",
+          "pdf_page": 48,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch03_concept01_recall01",
+          "question": "What is the median of (a+b)²?",
+          "answer": "2ab."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Cube Identities",
+            "bn": "ঘনের সূত্রাবলি"
+          },
+          "expression": "(a\\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3,\\; a^3\\pm b^3 = (a\\pm b)(a^2 \\mp ab + b^2)",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Algebraic terms",
+                "bn": "বীজগাণিতিক রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Three-Term Identity",
+            "bn": "তিন পদের বর্গ সূত্র"
+          },
+          "expression": "(a+b+c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Real expressions",
+                "bn": "বাস্তব রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Square Identities",
+            "bn": "বর্গের সূত্রাবলি"
+          },
+          "expression": "(a\\pm b)^2 = a^2 \\pm 2ab + b^2,\\; a^2-b^2 = (a+b)(a-b),\\; 4ab = (a+b)^2 - (a-b)^2",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Algebraic terms",
+                "bn": "বীজগাণিতিক রাশি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch03_concept01_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-3.1",
+          "statement": {
+            "bn": "x + 1/x = 4 হলে x² + 1/x² এবং x³ + 1/x³ এর মান নির্ণয় করো।",
+            "en": "If x + 1/x = 4, find x² + 1/x² and x³ + 1/x³."
+          },
+          "hint": {
+            "bn": "(a+b)² - 2ab এবং (a+b)³ - 3ab(a+b) ব্যবহার করো।",
+            "en": "Use (a+b)² - 2ab and (a+b)³ - 3ab(a+b)."
+          },
+          "solution_steps": {
+            "bn": [
+              "x² + 1/x² = 4² - 2 = 14",
+              "x³ + 1/x³ = 4³ - 3(4) = 64 - 12 = 52"
+            ],
+            "en": [
+              "x² + 1/x² = 4² - 2 = 14",
+              "x³ + 1/x³ = 4³ - 3(4) = 64 - 12 = 52"
+            ]
+          },
+          "answer": {
+            "bn": "14 এবং 52",
+            "en": "14 and 52"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch03_concept02",
+      "chapter_id": "ssc_math_bn_2026_ch03",
+      "number": "3.2",
+      "title": "উৎপাদকে বিশ্লেষণ",
+      "pdf_page_start": 60,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.10207,
+        0.09684,
+        0.5269,
+        0.12421
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 79,
+      "overview": "উৎপাদকে বিশ্লেষণে রাশিকে গুণফলের আকারে লেখা হয়।",
+      "description_blocks": [
+        {
+          "text": "সাধারণ গুণনীয়ক, দলবদ্ধকরণ ও বর্গ-ঘনের অভেদ দেখো। শেষে গুণ করে মূল রাশি ফিরে আসে কি না যাচাই করো।",
+          "pdf_page": 60,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আগে সাধারণ গুণনীয়ক খুঁজো।",
+          "pdf_page": 60,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch03_concept02_recall01",
+          "question": "x²−৯-এর উৎপাদক কী?",
+          "answer": "(x−৩)(x+৩)।",
+          "source_pdf_page": 60,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0060.webp",
+      "source_pdf_pages": [
+        60,
+        61,
+        65
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0060_01",
+        "ssc_math_bn_2026_eq_p0061_01",
+        "ssc_math_bn_2026_eq_p0061_02",
+        "ssc_math_bn_2026_eq_p0061_03",
+        "ssc_math_bn_2026_eq_p0062_01",
+        "ssc_math_bn_2026_eq_p0063_01",
+        "ssc_math_bn_2026_eq_p0064_01",
+        "ssc_math_bn_2026_eq_p0064_02",
+        "ssc_math_bn_2026_eq_p0065_01",
+        "ssc_math_bn_2026_eq_p0065_02",
+        "ssc_math_bn_2026_eq_p0065_03",
+        "ssc_math_bn_2026_eq_p0066_01",
+        "ssc_math_bn_2026_eq_p0066_02",
+        "ssc_math_bn_2026_eq_p0067_01",
+        "ssc_math_bn_2026_eq_p0067_02",
+        "ssc_math_bn_2026_eq_p0068_01",
+        "ssc_math_bn_2026_eq_p0070_01",
+        "ssc_math_bn_2026_eq_p0070_02",
+        "ssc_math_bn_2026_eq_p0071_01",
+        "ssc_math_bn_2026_eq_p0071_02",
+        "ssc_math_bn_2026_eq_p0072_01",
+        "ssc_math_bn_2026_eq_p0073_01",
+        "ssc_math_bn_2026_eq_p0074_01",
+        "ssc_math_bn_2026_eq_p0074_02",
+        "ssc_math_bn_2026_eq_p0075_01",
+        "ssc_math_bn_2026_eq_p0075_02",
+        "ssc_math_bn_2026_eq_p0076_01",
+        "ssc_math_bn_2026_eq_p0076_02",
+        "ssc_math_bn_2026_eq_p0076_03",
+        "ssc_math_bn_2026_eq_p0079_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো রাশি দুই বা ততোধিক রাশির গুণফলের সমান হলে, শেষোক্ত রাশিগুলোর প্রত্যেকটিকে প্রথমোক্ত রাশির উৎপাদক বা গুণনীয়ক বলা হয়।",
+            "pdf_page": 60,
+            "bbox_normalized": [
+              0.10138,
+              0.15526,
+              0.9,
+              0.27105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাধারণ উৎপাদক: কোনো বহুপদীর প্রত্যেক পদে কোনো সাধারণ উৎপাদক থাকলে তা বের করে নিতে হয়।",
+            "pdf_page": 60,
+            "bbox_normalized": [
+              0.10276,
+              0.28105,
+              0.89517,
+              0.32158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর সহগ এবং x বর্জিত পদের গুণফলকে এমন দুইটি উৎপাদকে প্রকাশ করতে হবে, যাদের বীজগাণিতিক সমষ্টি x এর AVA b এর সমান হয়।",
+            "pdf_page": 61,
+            "bbox_normalized": [
+              0.10207,
+              0.55316,
+              0.89862,
+              0.69368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এজন্য ৫ এর দুইটি AS উৎপাদক নিতে হয় যাদের বীজগাণিতিক সমষ্টি p হয়।",
+            "pdf_page": 61,
+            "bbox_normalized": [
+              0.10069,
+              0.28316,
+              0.90138,
+              0.40105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আকারের বহুপদী দ্বারা ভাগ করলে ভাগশেষ কত হবে তা ভাগ না করে বের করার FS হলো ভাগশেষ উপপাদ্য।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.09931,
+              0.09421,
+              0.89655,
+              0.14263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে সাধারণভাবে বলতে গেলে ভাগফল ভাজকের থেকে কম মাত্রার একটি বহুপদী হবে।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.09931,
+              0.14842,
+              0.89931,
+              0.24316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো রাশি দুই বা ততোধিক রাশির গুণফলের সমান হলে, শেষোক্ত রাশিগুলোর প্রত্যেকটিকে প্রথমোক্ত রাশির উৎপাদক বা গুণনীয়ক বলা হয়।",
+            "pdf_page": 60,
+            "bbox_normalized": [
+              0.10138,
+              0.15526,
+              0.9,
+              0.27105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাধারণ উৎপাদক: কোনো বহুপদীর প্রত্যেক পদে কোনো সাধারণ উৎপাদক থাকলে তা বের করে নিতে হয়।",
+            "pdf_page": 60,
+            "bbox_normalized": [
+              0.10276,
+              0.28105,
+              0.89517,
+              0.32158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর সহগ এবং x বর্জিত পদের গুণফলকে এমন দুইটি উৎপাদকে প্রকাশ করতে হবে, যাদের বীজগাণিতিক সমষ্টি x এর AVA b এর সমান হয়।",
+            "pdf_page": 61,
+            "bbox_normalized": [
+              0.10207,
+              0.55316,
+              0.89862,
+              0.69368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এজন্য ৫ এর দুইটি AS উৎপাদক নিতে হয় যাদের বীজগাণিতিক সমষ্টি p হয়।",
+            "pdf_page": 61,
+            "bbox_normalized": [
+              0.10069,
+              0.28316,
+              0.90138,
+              0.40105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আকারের বহুপদী দ্বারা ভাগ করলে ভাগশেষ কত হবে তা ভাগ না করে বের করার FS হলো ভাগশেষ উপপাদ্য।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.09931,
+              0.09421,
+              0.89655,
+              0.14263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে সাধারণভাবে বলতে গেলে ভাগফল ভাজকের থেকে কম মাত্রার একটি বহুপদী হবে।",
+            "pdf_page": 65,
+            "bbox_normalized": [
+              0.09931,
+              0.14842,
+              0.89931,
+              0.24316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আগে সাধারণ গুণনীয়ক খুঁজো।"
+      ],
+      "memory_cue": "আগে সাধারণ গুণনীয়ক খুঁজো।",
+      "formula_ids": [
+        "square_diff"
+      ],
+      "external_reference_ids": [],
+      "title_en": "উৎপাদকে বিশ্লেষণ",
+      "overview_en": "In analyzing the product, the sum is written as a product.",
+      "memory_cue_en": "আগে সাধারণ গুণনীয়ক খুঁজো।",
+      "description_blocks_en": [
+        {
+          "text": "See common factors, grouping, and square-cube indifference. At the end, check whether the original sum is returned by multiplying.",
+          "pdf_page": 60,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch03_concept02_recall01",
+          "question": "x²−৯-এর উৎপাদক কী?",
+          "answer": "(x−৩)(x+৩)।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Three-Term Identity",
+            "bn": "তিন পদের বর্গ সূত্র"
+          },
+          "expression": "(a+b+c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Real expressions",
+                "bn": "বাস্তব রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Square Identities",
+            "bn": "বর্গের সূত্রাবলি"
+          },
+          "expression": "(a\\pm b)^2 = a^2 \\pm 2ab + b^2,\\; a^2-b^2 = (a+b)(a-b),\\; 4ab = (a+b)^2 - (a-b)^2",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Algebraic terms",
+                "bn": "বীজগাণিতিক রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Cube Identities",
+            "bn": "ঘনের সূত্রাবলি"
+          },
+          "expression": "(a\\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3,\\; a^3\\pm b^3 = (a\\pm b)(a^2 \\mp ab + b^2)",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Algebraic terms",
+                "bn": "বীজগাণিতিক রাশি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch03_concept02_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-3.1",
+          "statement": {
+            "bn": "x + 1/x = 4 হলে x² + 1/x² এবং x³ + 1/x³ এর মান নির্ণয় করো।",
+            "en": "If x + 1/x = 4, find x² + 1/x² and x³ + 1/x³."
+          },
+          "hint": {
+            "bn": "(a+b)² - 2ab এবং (a+b)³ - 3ab(a+b) ব্যবহার করো।",
+            "en": "Use (a+b)² - 2ab and (a+b)³ - 3ab(a+b)."
+          },
+          "solution_steps": {
+            "bn": [
+              "x² + 1/x² = 4² - 2 = 14",
+              "x³ + 1/x³ = 4³ - 3(4) = 64 - 12 = 52"
+            ],
+            "en": [
+              "x² + 1/x² = 4² - 2 = 14",
+              "x³ + 1/x³ = 4³ - 3(4) = 64 - 12 = 52"
+            ]
+          },
+          "answer": {
+            "bn": "14 এবং 52",
+            "en": "14 and 52"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch03_concept03",
+      "chapter_id": "ssc_math_bn_2026_ch03",
+      "number": "3.3",
+      "title": "বীজগাণিতিক রাশির গসাগু ও লসাগু",
+      "pdf_page_start": 48,
+      "heading_line": 19,
+      "heading_bbox": [
+        0.10069,
+        0.74158,
+        0.31103,
+        0.76579
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 79,
+      "overview": "গসাগুতে সাধারণ উৎপাদকের ক্ষুদ্রতম ঘাত, লসাগুতে প্রয়োজনীয় সব উৎপাদকের বৃহত্তম ঘাত লাগে।",
+      "description_blocks": [
+        {
+          "text": "প্রথমে প্রতিটি রাশি পূর্ণ উৎপাদকে ভাঙো। সহগ ও চলকের উৎপাদক আলাদা করে হিসাব করলে ভুল কমে।",
+          "pdf_page": 48,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "গসাগু সাধারণ অংশ, লসাগু পূর্ণ আচ্ছাদন।",
+          "pdf_page": 48,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch03_concept03_recall01",
+          "question": "x² ও x³-এর গসাগু ও লসাগু কী?",
+          "answer": "x² ও x³।",
+          "source_pdf_page": 48,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0048.webp",
+      "source_pdf_pages": [
+        48,
+        49
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0049_01",
+        "ssc_math_bn_2026_eq_p0050_01",
+        "ssc_math_bn_2026_eq_p0050_02",
+        "ssc_math_bn_2026_eq_p0051_01",
+        "ssc_math_bn_2026_eq_p0051_02",
+        "ssc_math_bn_2026_eq_p0052_01",
+        "ssc_math_bn_2026_eq_p0053_01",
+        "ssc_math_bn_2026_eq_p0053_02",
+        "ssc_math_bn_2026_eq_p0054_01",
+        "ssc_math_bn_2026_eq_p0055_01",
+        "ssc_math_bn_2026_eq_p0056_01",
+        "ssc_math_bn_2026_eq_p0057_01",
+        "ssc_math_bn_2026_eq_p0058_01",
+        "ssc_math_bn_2026_eq_p0059_01",
+        "ssc_math_bn_2026_eq_p0060_01",
+        "ssc_math_bn_2026_eq_p0061_01",
+        "ssc_math_bn_2026_eq_p0061_02",
+        "ssc_math_bn_2026_eq_p0061_03",
+        "ssc_math_bn_2026_eq_p0062_01",
+        "ssc_math_bn_2026_eq_p0063_01",
+        "ssc_math_bn_2026_eq_p0064_01",
+        "ssc_math_bn_2026_eq_p0064_02",
+        "ssc_math_bn_2026_eq_p0065_01",
+        "ssc_math_bn_2026_eq_p0065_02",
+        "ssc_math_bn_2026_eq_p0065_03",
+        "ssc_math_bn_2026_eq_p0066_01",
+        "ssc_math_bn_2026_eq_p0066_02",
+        "ssc_math_bn_2026_eq_p0067_01",
+        "ssc_math_bn_2026_eq_p0067_02",
+        "ssc_math_bn_2026_eq_p0068_01",
+        "ssc_math_bn_2026_eq_p0070_01",
+        "ssc_math_bn_2026_eq_p0070_02",
+        "ssc_math_bn_2026_eq_p0071_01",
+        "ssc_math_bn_2026_eq_p0071_02",
+        "ssc_math_bn_2026_eq_p0072_01",
+        "ssc_math_bn_2026_eq_p0073_01",
+        "ssc_math_bn_2026_eq_p0074_01",
+        "ssc_math_bn_2026_eq_p0074_02",
+        "ssc_math_bn_2026_eq_p0075_01",
+        "ssc_math_bn_2026_eq_p0075_02",
+        "ssc_math_bn_2026_eq_p0076_01",
+        "ssc_math_bn_2026_eq_p0076_02",
+        "ssc_math_bn_2026_eq_p0076_03",
+        "ssc_math_bn_2026_eq_p0079_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সংখ্যা নির্দেশক প্রতীক এবং প্রক্রিয়া চিত এর অর্থবোধক বিন্যাসকে বীজগাণিতিক রাশি বলা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগাণিতিক রাশিতে a, 0, ৫ 1), GT) M,N, 2, Ys 2, ... ইত্যাদি বর্ণের মাধ্যমে বিভিন্ন তথ্য প্রকাশ করা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগাণিতিক রাশি সংবলিত বিভিন্ন সমস্যা সমাধানে এই সমস্ত বর্ণকে ব্যবহার করা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগণিতকে পাটিগণিতের সর্বায়নকৃত (generalized) রূপ বলা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগাণিতিক প্রতীক দ্বারা প্রকাশিত যেকোনো সাধারণ নিয়ম বা সিদ্ধান্তকে বীজগাণিতিক সূত্র বলা হয়।",
+            "pdf_page": 49,
+            "bbox_normalized": [
+              0.09931,
+              0.23895,
+              0.89862,
+              0.31053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ অধ্যায়ে এগুলো পুনরুল্লেখ করে কতিপয় প্রয়োগ দেখানো হলো।",
+            "pdf_page": 49,
+            "bbox_normalized": [
+              0.09931,
+              0.23895,
+              0.89862,
+              0.31053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সংখ্যা নির্দেশক প্রতীক এবং প্রক্রিয়া চিত এর অর্থবোধক বিন্যাসকে বীজগাণিতিক রাশি বলা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগাণিতিক রাশিতে a, 0, ৫ 1), GT) M,N, 2, Ys 2, ... ইত্যাদি বর্ণের মাধ্যমে বিভিন্ন তথ্য প্রকাশ করা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগাণিতিক রাশি সংবলিত বিভিন্ন সমস্যা সমাধানে এই সমস্ত বর্ণকে ব্যবহার করা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগণিতকে পাটিগণিতের সর্বায়নকৃত (generalized) রূপ বলা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এ অধ্যায়ে এগুলো পুনরুল্লেখ করে কতিপয় প্রয়োগ দেখানো হলো।",
+            "pdf_page": 49,
+            "bbox_normalized": [
+              0.09931,
+              0.23895,
+              0.89862,
+              0.31053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "বীজগাণিতিক প্রতীক দ্বারা প্রকাশিত যেকোনো সাধারণ নিয়ম বা সিদ্ধান্তকে বীজগাণিতিক সূত্র বলা হয়।",
+            "pdf_page": 49,
+            "bbox_normalized": [
+              0.09931,
+              0.23895,
+              0.89862,
+              0.31053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "গসাগু সাধারণ অংশ, লসাগু পূর্ণ আচ্ছাদন।"
+      ],
+      "memory_cue": "গসাগু সাধারণ অংশ, লসাগু পূর্ণ আচ্ছাদন।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Algebraic Equations and Equations",
+      "overview_en": "গসাগুতে সাধারণ উৎপাদকের ক্ষুদ্রতম ঘাত, লসাগুতে প্রয়োজনীয় সব উৎপাদকের বৃহত্তম ঘাত লাগে।",
+      "memory_cue_en": "Gasagu general part, Lasagu full coverage.",
+      "description_blocks_en": [
+        {
+          "text": "প্রথমে প্রতিটি রাশি পূর্ণ উৎপাদকে ভাঙো। সহগ ও চলকের উৎপাদক আলাদা করে হিসাব করলে ভুল কমে।",
+          "pdf_page": 48,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch03_concept03_recall01",
+          "question": "What are the diagonals and diagonals of x² and x³?",
+          "answer": "x² and x³."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Square Identities",
+            "bn": "বর্গের সূত্রাবলি"
+          },
+          "expression": "(a\\pm b)^2 = a^2 \\pm 2ab + b^2,\\; a^2-b^2 = (a+b)(a-b),\\; 4ab = (a+b)^2 - (a-b)^2",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Algebraic terms",
+                "bn": "বীজগাণিতিক রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Cube Identities",
+            "bn": "ঘনের সূত্রাবলি"
+          },
+          "expression": "(a\\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3,\\; a^3\\pm b^3 = (a\\pm b)(a^2 \\mp ab + b^2)",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Algebraic terms",
+                "bn": "বীজগাণিতিক রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Three-Term Identity",
+            "bn": "তিন পদের বর্গ সূত্র"
+          },
+          "expression": "(a+b+c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Real expressions",
+                "bn": "বাস্তব রাশি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch03_concept03_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-3.1",
+          "statement": {
+            "bn": "x + 1/x = 4 হলে x² + 1/x² এবং x³ + 1/x³ এর মান নির্ণয় করো।",
+            "en": "If x + 1/x = 4, find x² + 1/x² and x³ + 1/x³."
+          },
+          "hint": {
+            "bn": "(a+b)² - 2ab এবং (a+b)³ - 3ab(a+b) ব্যবহার করো।",
+            "en": "Use (a+b)² - 2ab and (a+b)³ - 3ab(a+b)."
+          },
+          "solution_steps": {
+            "bn": [
+              "x² + 1/x² = 4² - 2 = 14",
+              "x³ + 1/x³ = 4³ - 3(4) = 64 - 12 = 52"
+            ],
+            "en": [
+              "x² + 1/x² = 4² - 2 = 14",
+              "x³ + 1/x³ = 4³ - 3(4) = 64 - 12 = 52"
+            ]
+          },
+          "answer": {
+            "bn": "14 এবং 52",
+            "en": "14 and 52"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch03_concept04",
+      "chapter_id": "ssc_math_bn_2026_ch03",
+      "number": "3.4",
+      "title": "ভগ্নাংশের সরলীকরণ",
+      "pdf_page_start": 48,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 79,
+      "overview": "বীজগাণিতিক ভগ্নাংশে উৎপাদক কাটতে হয়, যোগের আলাদা পদ নয়।",
+      "description_blocks": [
+        {
+          "text": "লব-হর ভেঙে সাধারণ গুণনীয়ক বাতিল করো। সরল রাশিতে বাধা না থাকলেও মূল হর শূন্য হওয়ার মান নিষিদ্ধ থাকবে।",
+          "pdf_page": 48,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মূল ডোমেনের শর্ত রেখো।",
+          "pdf_page": 48,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "৯ বীজগাণিতিক সূত্র প্রয়োগ করে বর্গ ও ঘন রাশির সম্প্রসারণ করতে পারবে;",
+          "pdf_page": 48
+        },
+        {
+          "text": "৯ ভাগশেষ উপপাদ্য কী ব্যাখ্যা করতে পারবে এবং তা প্রয়োগ করে উৎপাদকে বিশ্লেষণ করতে",
+          "pdf_page": 48
+        },
+        {
+          "text": "৯ বাস্তব সমস্যা সমাধানের জন্য বীজগাণিতিক সূত্র গঠন করতে পারবে এবং সুত্র প্রয়োগ করে",
+          "pdf_page": 48
+        },
+        {
+          "text": "সমস্যা সমাধান করতে পারবে।",
+          "pdf_page": 48
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch03_concept04_recall01",
+          "question": "(x²−১)/(x−১) সরল করলে কী শর্ত?",
+          "answer": "x+১; তবে x≠১।",
+          "source_pdf_page": 48,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0048.webp",
+      "source_pdf_pages": [
+        48
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0049_01",
+        "ssc_math_bn_2026_eq_p0050_01",
+        "ssc_math_bn_2026_eq_p0050_02",
+        "ssc_math_bn_2026_eq_p0051_01",
+        "ssc_math_bn_2026_eq_p0051_02",
+        "ssc_math_bn_2026_eq_p0052_01",
+        "ssc_math_bn_2026_eq_p0053_01",
+        "ssc_math_bn_2026_eq_p0053_02",
+        "ssc_math_bn_2026_eq_p0054_01",
+        "ssc_math_bn_2026_eq_p0055_01",
+        "ssc_math_bn_2026_eq_p0056_01",
+        "ssc_math_bn_2026_eq_p0057_01",
+        "ssc_math_bn_2026_eq_p0058_01",
+        "ssc_math_bn_2026_eq_p0059_01",
+        "ssc_math_bn_2026_eq_p0060_01",
+        "ssc_math_bn_2026_eq_p0061_01",
+        "ssc_math_bn_2026_eq_p0061_02",
+        "ssc_math_bn_2026_eq_p0061_03",
+        "ssc_math_bn_2026_eq_p0062_01",
+        "ssc_math_bn_2026_eq_p0063_01",
+        "ssc_math_bn_2026_eq_p0064_01",
+        "ssc_math_bn_2026_eq_p0064_02",
+        "ssc_math_bn_2026_eq_p0065_01",
+        "ssc_math_bn_2026_eq_p0065_02",
+        "ssc_math_bn_2026_eq_p0065_03",
+        "ssc_math_bn_2026_eq_p0066_01",
+        "ssc_math_bn_2026_eq_p0066_02",
+        "ssc_math_bn_2026_eq_p0067_01",
+        "ssc_math_bn_2026_eq_p0067_02",
+        "ssc_math_bn_2026_eq_p0068_01",
+        "ssc_math_bn_2026_eq_p0070_01",
+        "ssc_math_bn_2026_eq_p0070_02",
+        "ssc_math_bn_2026_eq_p0071_01",
+        "ssc_math_bn_2026_eq_p0071_02",
+        "ssc_math_bn_2026_eq_p0072_01",
+        "ssc_math_bn_2026_eq_p0073_01",
+        "ssc_math_bn_2026_eq_p0074_01",
+        "ssc_math_bn_2026_eq_p0074_02",
+        "ssc_math_bn_2026_eq_p0075_01",
+        "ssc_math_bn_2026_eq_p0075_02",
+        "ssc_math_bn_2026_eq_p0076_01",
+        "ssc_math_bn_2026_eq_p0076_02",
+        "ssc_math_bn_2026_eq_p0076_03",
+        "ssc_math_bn_2026_eq_p0079_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বীজগণিতে অনেক সমস্যা সমাধানে বীজগাণিতিক সূত্র ব্যবহৃত হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09862,
+              0.30842,
+              0.9,
+              0.52053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ অধ্যায়ে এগুলো পুনরুল্লেখ করা হলো এবং উদাহরণের মাধ্যমে এদের কতিপয় প্রয়োগ দেখানো হলো।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09862,
+              0.30842,
+              0.9,
+              0.52053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংখ্যা নির্দেশক প্রতীক এবং প্রক্রিয়া চিত এর অর্থবোধক বিন্যাসকে বীজগাণিতিক রাশি বলা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগাণিতিক রাশিতে a, 0, ৫ 1), GT) M,N, 2, Ys 2, ... ইত্যাদি বর্ণের মাধ্যমে বিভিন্ন তথ্য প্রকাশ করা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগাণিতিক রাশি সংবলিত বিভিন্ন সমস্যা সমাধানে এই সমস্ত বর্ণকে ব্যবহার করা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগণিতকে পাটিগণিতের সর্বায়নকৃত (generalized) রূপ বলা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বীজগণিতে অনেক সমস্যা সমাধানে বীজগাণিতিক সূত্র ব্যবহৃত হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09862,
+              0.30842,
+              0.9,
+              0.52053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ অধ্যায়ে এগুলো পুনরুল্লেখ করা হলো এবং উদাহরণের মাধ্যমে এদের কতিপয় প্রয়োগ দেখানো হলো।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09862,
+              0.30842,
+              0.9,
+              0.52053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংখ্যা নির্দেশক প্রতীক এবং প্রক্রিয়া চিত এর অর্থবোধক বিন্যাসকে বীজগাণিতিক রাশি বলা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বীজগাণিতিক রাশিতে a, 0, ৫ 1), GT) M,N, 2, Ys 2, ... ইত্যাদি বর্ণের মাধ্যমে বিভিন্ন তথ্য প্রকাশ করা হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09931,
+              0.78526,
+              0.9,
+              0.92737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এ অধ্যায়ে এগুলো পুনরুল্লেখ করা হলো এবং উদাহরণের মাধ্যমে এদের কতিপয় প্রয়োগ দেখানো হলো।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09862,
+              0.30842,
+              0.9,
+              0.52053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "বীজগণিতে অনেক সমস্যা সমাধানে বীজগাণিতিক সূত্র ব্যবহৃত হয়।",
+            "pdf_page": 48,
+            "bbox_normalized": [
+              0.09862,
+              0.30842,
+              0.9,
+              0.52053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "মূল ডোমেনের শর্ত রেখো।"
+      ],
+      "memory_cue": "মূল ডোমেনের শর্ত রেখো।",
+      "formula_ids": [
+        "square_diff"
+      ],
+      "external_reference_ids": [],
+      "title_en": "ভগ্নাংশের সরলীকরণ",
+      "overview_en": "Algebraic fractions must subtract the product, not the individual terms of the sum.",
+      "memory_cue_en": "Keep the original domain terms.",
+      "description_blocks_en": [
+        {
+          "text": "লব-হর ভেঙে সাধারণ গুণনীয়ক বাতিল করো। সরল রাশিতে বাধা না থাকলেও মূল হর শূন্য হওয়ার মান নিষিদ্ধ থাকবে।",
+          "pdf_page": 48,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch03_concept04_recall01",
+          "question": "What is the condition of simplifying (x²−1)/(x−1)?",
+          "answer": "x+1; But x≠1."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Cube Identities",
+            "bn": "ঘনের সূত্রাবলি"
+          },
+          "expression": "(a\\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3,\\; a^3\\pm b^3 = (a\\pm b)(a^2 \\mp ab + b^2)",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Algebraic terms",
+                "bn": "বীজগাণিতিক রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Three-Term Identity",
+            "bn": "তিন পদের বর্গ সূত্র"
+          },
+          "expression": "(a+b+c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Real expressions",
+                "bn": "বাস্তব রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Square Identities",
+            "bn": "বর্গের সূত্রাবলি"
+          },
+          "expression": "(a\\pm b)^2 = a^2 \\pm 2ab + b^2,\\; a^2-b^2 = (a+b)(a-b),\\; 4ab = (a+b)^2 - (a-b)^2",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Algebraic terms",
+                "bn": "বীজগাণিতিক রাশি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch03_concept04_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-3.1",
+          "statement": {
+            "bn": "x + 1/x = 4 হলে x² + 1/x² এবং x³ + 1/x³ এর মান নির্ণয় করো।",
+            "en": "If x + 1/x = 4, find x² + 1/x² and x³ + 1/x³."
+          },
+          "hint": {
+            "bn": "(a+b)² - 2ab এবং (a+b)³ - 3ab(a+b) ব্যবহার করো।",
+            "en": "Use (a+b)² - 2ab and (a+b)³ - 3ab(a+b)."
+          },
+          "solution_steps": {
+            "bn": [
+              "x² + 1/x² = 4² - 2 = 14",
+              "x³ + 1/x³ = 4³ - 3(4) = 64 - 12 = 52"
+            ],
+            "en": [
+              "x² + 1/x² = 4² - 2 = 14",
+              "x³ + 1/x³ = 4³ - 3(4) = 64 - 12 = 52"
+            ]
+          },
+          "answer": {
+            "bn": "14 এবং 52",
+            "en": "14 and 52"
+          }
+        }
+      ]
+    }
+  ]
+}

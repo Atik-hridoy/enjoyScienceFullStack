@@ -27,7 +27,8 @@
       "pdf_page_start": 10,
       "pdf_page_end": 17,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "উদ্ভিদ শ্রেণিবিন্যাস"
     },
     {
       "chapter_id": "hsc_bou_biology_paper_1_bn_ch02",
@@ -36,7 +37,8 @@
       "pdf_page_start": 18,
       "pdf_page_end": 61,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Cell and its structure"
     },
     {
       "chapter_id": "hsc_bou_biology_paper_1_bn_ch03",
@@ -45,7 +47,8 @@
       "pdf_page_start": 62,
       "pdf_page_end": 80,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "cell division"
     },
     {
       "chapter_id": "hsc_bou_biology_paper_1_bn_ch04",
@@ -54,7 +57,8 @@
       "pdf_page_start": 81,
       "pdf_page_end": 103,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Cell chemistry"
     },
     {
       "chapter_id": "hsc_bou_biology_paper_1_bn_ch05",
@@ -63,7 +67,8 @@
       "pdf_page_start": 104,
       "pdf_page_end": 115,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "ভাইরাস"
     },
     {
       "chapter_id": "hsc_bou_biology_paper_1_bn_ch06",
@@ -72,7 +77,8 @@
       "pdf_page_start": 116,
       "pdf_page_end": 131,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "অণুজীব"
     },
     {
       "chapter_id": "hsc_bou_biology_paper_1_bn_ch07",
@@ -81,7 +87,8 @@
       "pdf_page_start": 132,
       "pdf_page_end": 155,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Algae and fungi"
     },
     {
       "chapter_id": "hsc_bou_biology_paper_1_bn_ch08",
@@ -90,7 +97,8 @@
       "pdf_page_start": 156,
       "pdf_page_end": 161,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Bryophyta"
     },
     {
       "chapter_id": "hsc_bou_biology_paper_1_bn_ch09",
@@ -99,7 +107,8 @@
       "pdf_page_start": 162,
       "pdf_page_end": 182,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "ট্রাকিওফাইটা"
     },
     {
       "chapter_id": "hsc_bou_biology_paper_1_bn_ch10",
@@ -108,7 +117,8 @@
       "pdf_page_start": 183,
       "pdf_page_end": 200,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "টিস্যু ও টিস্যুতন্ত্র"
     },
     {
       "chapter_id": "hsc_bou_biology_paper_1_bn_ch11",
@@ -117,7 +127,8 @@
       "pdf_page_start": 201,
       "pdf_page_end": 245,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Plant Physiology"
     },
     {
       "chapter_id": "hsc_bou_biology_paper_1_bn_ch12",
@@ -126,7 +137,8 @@
       "pdf_page_start": 246,
       "pdf_page_end": 263,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "উদ্ভিদ প্রজনন"
     },
     {
       "chapter_id": "hsc_bou_biology_paper_1_bn_ch13",
@@ -135,7 +147,8 @@
       "pdf_page_start": 264,
       "pdf_page_end": 275,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "জীবপ্রযুক্তি"
     },
     {
       "chapter_id": "hsc_bou_biology_paper_1_bn_ch14",
@@ -144,7 +157,8 @@
       "pdf_page_start": 276,
       "pdf_page_end": 303,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Environment, distribution and conservation of organisms"
     }
   ],
   "chapter_guides": [
@@ -769,7 +783,25 @@
       ],
       "memory_cue": "শ্রেণিবিন্যাস মডেল, অপরিবর্তনীয় চূড়ান্ত তালিকা নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Modern classification of organisms",
+      "overview_en": "শ্রেণিবিন্যাসে জীবের কোষগঠন, পুষ্টি ও সম্পর্কের ভিত্তিতে দল তৈরি হয়।",
+      "memory_cue_en": "শ্রেণিবিন্যাস মডেল, অপরিবর্তনীয় চূড়ান্ত তালিকা নয়।",
+      "description_blocks_en": [
+        {
+          "text": "The textbook five-state model is a historically effective framework. Three domains and evolutionary relationships are also important in modern molecular classification.",
+          "pdf_page": 11,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_1_1_recall01",
+          "question": "প্রজাতির দ্বিপদ নামের প্রথম পদ কী?",
+          "answer": "গণ।"
+        }
+      ]
     },
     {
       "number": "2.1",
@@ -998,7 +1030,25 @@
       ],
       "memory_cue": "গঠন ও অবস্থান মিলিয়ে শনাক্ত করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Structure of a plant cell seen in an electron microscope",
+      "overview_en": "Electron microscopy shows the delicate organelles and membranes of plant cells.",
+      "memory_cue_en": "গঠন ও অবস্থান মিলিয়ে শনাক্ত করো।",
+      "description_blocks_en": [
+        {
+          "text": "Cell wall, membrane, vacuole, nucleus and plastid are different structures. Not all cell types are equally visible in any plant cell.",
+          "pdf_page": 19,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_1_recall01",
+          "question": "What is the cell wall and plasma membrane?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "2.2",
@@ -1251,7 +1301,25 @@
       ],
       "memory_cue": "বাইরের দৃঢ় প্রাচীর, ভেতরের নিয়ন্ত্রক membrane।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Cell wall and plasma membrane",
+      "overview_en": "Provides cell wall support; The plasma membrane controls the movement of substances.",
+      "memory_cue_en": "Outer solid wall, inner regulatory membrane.",
+      "description_blocks_en": [
+        {
+          "text": "Cellulose is important in plant walls. The membrane's lipid bilayer and protein function in selective transport.",
+          "pdf_page": 21,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_2_recall01",
+          "question": "নির্বাচনী ভেদ্যতা কোনটির প্রধান বৈশিষ্ট্য?",
+          "answer": "Plasma membrane।"
+        }
+      ]
     },
     {
       "number": "2.3",
@@ -1503,7 +1571,25 @@
       ],
       "memory_cue": "কোষের ভেতরে সংগঠিত বিক্রিয়ার পরিবেশ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "সাইটোপ্লাজম",
+      "overview_en": "Cytosol and various cellular structures in the cytoplasm are where life takes place.",
+      "memory_cue_en": "কোষের ভেতরে সংগঠিত বিক্রিয়ার পরিবেশ।",
+      "description_blocks_en": [
+        {
+          "text": "Many reactions occur in the cytosol and others in specific organelles. It's not just passive filler.",
+          "pdf_page": 24,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_3_recall01",
+          "question": "Where does glycolysis occur?",
+          "answer": "in the cytosol."
+        }
+      ]
     },
     {
       "number": "2.4",
@@ -1754,7 +1840,25 @@
       ],
       "memory_cue": "তৈরি → প্রক্রিয়া/বণ্টন → ভাঙন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রাইবোসোম, গলগি বডি, লাইসোসোম এবং সেন্ট্রিয়োল",
+      "overview_en": "Ribosomes, Golgi, lysosomes and centrioles have different functions.",
+      "memory_cue_en": "তৈরি → প্রক্রিয়া/বণ্টন → ভাঙন।",
+      "description_blocks_en": [
+        {
+          "text": "রাইবোসোম protein বানায়, Golgi modify ও sort করে, lysosome intracellular digestion-এ কাজ করে। centriole কিছু কোষে microtubule organization-এ ভূমিকা রাখে।",
+          "pdf_page": 26,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_4_recall01",
+          "question": "What is a function of Golgi?",
+          "answer": "Protein and lipid processing and sorting."
+        }
+      ]
     },
     {
       "number": "2.5",
@@ -1995,7 +2099,25 @@
       ],
       "memory_cue": "ribosome থাকায় rough নাম।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Smooth and rough endoplasmic reticulum",
+      "overview_en": "ER কোষের ঝিল্লিবেষ্টিত জালিকা, rough ও smooth ধরন আছে।",
+      "memory_cue_en": "ribosome থাকায় rough নাম।",
+      "description_blocks_en": [
+        {
+          "text": "The rough ER contains ribosomes and the processing of many secreted or membrane proteins. Smooth ER performs lipid metabolism and other functions.",
+          "pdf_page": 30,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_5_recall01",
+          "question": "RER ও SER-এর দৃশ্যমান প্রধান পার্থক্য কী?",
+          "answer": "RER-এ ribosome যুক্ত থাকে।"
+        }
+      ]
     },
     {
       "number": "2.6",
@@ -2256,7 +2378,25 @@
       ],
       "memory_cue": "matrix ও inner membrane আলাদা স্থান।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "মাইটোকন্ড্রিয়া",
+      "overview_en": "Important steps in aerobic respiration and ATP production occur in mitochondria.",
+      "memory_cue_en": "matrix ও inner membrane আলাদা স্থান।",
+      "description_blocks_en": [
+        {
+          "text": "The function of matrix and inner membrane is different; cristae increase the surface. Although it has its own DNA, the organ is dependent on the cell.",
+          "pdf_page": 33,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_6_recall01",
+          "question": "electron transport-এর প্রধান স্থান কী?",
+          "answer": "মাইটোকন্ড্রিয়ার inner membrane।"
+        }
+      ]
     },
     {
       "number": "2.7",
@@ -2510,7 +2650,25 @@
       "formula_ids": [
         "photosynthesis"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Chloroplast",
+      "overview_en": "Chloroplast is a specialized plastid for photosynthesis.",
+      "memory_cue_en": "thylakoid আলো, stroma carbon fixation।",
+      "description_blocks_en": [
+        {
+          "text": "thylakoid membrane-এ light reaction এবং stroma-তে Calvin cycle হয়। সব উদ্ভিদকোষে chloroplast থাকে না।",
+          "pdf_page": 36,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_7_recall01",
+          "question": "গাছের মূলের সব কোষে chloroplast থাকে?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "2.8",
@@ -2754,7 +2912,25 @@
       ],
       "memory_cue": "nucleus আর nucleolus আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "নিউক্লিয়াস",
+      "overview_en": "The nucleus is important in the storage and regulation of genetic information.",
+      "memory_cue_en": "Nucleus and nucleolus are different.",
+      "description_blocks_en": [
+        {
+          "text": "nuclear envelope, chromatin ও nucleolus ভিন্ন অংশ। nucleolus-এ ribosome তৈরির উপাদান প্রস্তুতির গুরুত্বপূর্ণ কাজ হয়।",
+          "pdf_page": 37,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_8_recall01",
+          "question": "nuclear pore-এর ভূমিকা কী?",
+          "answer": "Selective exchange of nucleus and cytoplasm."
+        }
+      ]
     },
     {
       "number": "2.9",
@@ -2981,7 +3157,25 @@
       ],
       "memory_cue": "কোষ একটি সমন্বিত ব্যবস্থা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Contribution of cells to various functions of the organism",
+      "overview_en": "Cells are interdependent.",
+      "memory_cue_en": "কোষ একটি সমন্বিত ব্যবস্থা।",
+      "description_blocks_en": [
+        {
+          "text": "Integrating regulation, protein synthesis, energy supply and substance transport. It is not correct to think of the name of an anganu as the sole cause of the whole process.",
+          "pdf_page": 41,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_9_recall01",
+          "question": "Which two structures are involved in the production of secreted protein?",
+          "answer": "Ribosome and rough ER; Later Golgi also plays a role."
+        }
+      ]
     },
     {
       "number": "2.10",
@@ -3229,7 +3423,25 @@
       ],
       "memory_cue": "centromere-ভিত্তিক গণনার রীতি বোঝো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ক্রোমোসোম",
+      "overview_en": "ক্রোমোসোম DNA ও সংশ্লিষ্ট protein-এর সংগঠিত গঠন।",
+      "memory_cue_en": "Understand centromere-based counting techniques.",
+      "description_blocks_en": [
+        {
+          "text": "প্রতিলিপির পর sister chromatid থাকে; centromere তাদের পৃথক হওয়ার বিন্যাসে গুরুত্বপূর্ণ। chromatid সংখ্যা ও chromosome গণনা একই নয়।",
+          "pdf_page": 43,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_10_recall01",
+          "question": "Homologous chromosome and sister chromatid are the same?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "2.11",
@@ -3500,7 +3712,25 @@
       ],
       "memory_cue": "শর্করা ও base-এর পার্থক্য।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Structure and function of DNA and RNA",
+      "overview_en": "Informational molecules made up of DNA and RNA nucleotides.",
+      "memory_cue_en": "Difference between sugar and base.",
+      "description_blocks_en": [
+        {
+          "text": "DNA-তে deoxyribose ও সাধারণত thymine; RNA-তে ribose ও uracil থাকে। কোষীয় DNA সাধারণত দ্বিসূত্রী, RNA প্রায়ই একসূত্রী।",
+          "pdf_page": 47,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_11_recall01",
+          "question": "RNA-তে thymine-এর বদলে কোন base?",
+          "answer": "Uracil।"
+        }
+      ]
     },
     {
       "number": "2.12",
@@ -3742,7 +3972,25 @@
       ],
       "memory_cue": "বার্তা, বাহক, ribosome।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Types of RNA",
+      "overview_en": "mRNA, tRNA and rRNA have different functions in protein synthesis.",
+      "memory_cue_en": "Message, carrier, ribosome.",
+      "description_blocks_en": [
+        {
+          "text": "mRNA carries coding information, tRNA carries amino acids and rRNA is important in the structure and catalysis of the ribosome.",
+          "pdf_page": 50,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_12_recall01",
+          "question": "What is the anticodon in RNA?",
+          "answer": "in tRNA."
+        }
+      ]
     },
     {
       "number": "2.13",
@@ -4023,7 +4271,25 @@
       ],
       "memory_cue": "প্রতি অপত্য DNA-তে এক পুরোনো ও এক নতুন strand।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ডিএনএ রেপ্লিকেশন প্রক্রিয়া",
+      "overview_en": "DNA replication-এ প্রতিটি পুরোনো strand নতুন complementary strand-এর template হয়।",
+      "memory_cue_en": "প্রতি অপত্য DNA-তে এক পুরোনো ও এক নতুন strand।",
+      "description_blocks_en": [
+        {
+          "text": "এটি semiconservative প্রক্রিয়া। নতুন DNA ৫′→৩′ দিকে তৈরি হয়; leading ও lagging synthesis-এর বিন্যাস ভিন্ন।",
+          "pdf_page": 52,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_13_recall01",
+          "question": "What does semiconservative mean?",
+          "answer": "Of the two formulas one is old, the other is new."
+        }
+      ]
     },
     {
       "number": "2.14",
@@ -4233,7 +4499,25 @@
       ],
       "memory_cue": "এক ধরনের জীবের ফলকে সব ভাইরাসে সাধারণীকরণ নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Contribution of DNA as hereditary material",
+      "overview_en": "কোষীয় জীবের বংশগত তথ্যের প্রধান বাহক DNA।",
+      "memory_cue_en": "এক ধরনের জীবের ফলকে সব ভাইরাসে সাধারণীকরণ নয়।",
+      "description_blocks_en": [
+        {
+          "text": "Various transformation and bacteriophage studies provide evidence for this role. The genome of all viruses is not DNA; There are also RNA viruses.",
+          "pdf_page": 54,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_14_recall01",
+          "question": "Why is DNA useful in heredity?",
+          "answer": "তথ্য সংরক্ষণ, প্রতিলিপি ও পরিবর্তন বহন করতে পারে।"
+        }
+      ]
     },
     {
       "number": "2.15",
@@ -4470,7 +4754,25 @@
       ],
       "memory_cue": "DNA→RNA→protein একটি প্রধান প্রবাহ, সব ব্যতিক্রম বাদ নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Transcription and Translation",
+      "overview_en": "transcription-এ DNA থেকে RNA এবং translation-এ mRNA থেকে polypeptide তৈরি হয়।",
+      "memory_cue_en": "DNA→RNA→protein is a major flow, not all exceptions.",
+      "description_blocks_en": [
+        {
+          "text": "The ribosome determines the sequence of amino acids by reading the codon. Gene expression may have additional processing and regulation.",
+          "pdf_page": 55,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_15_recall01",
+          "question": "translation কোথায় হয়?",
+          "answer": "Ribosome-এ।"
+        }
+      ]
     },
     {
       "number": "2.16",
@@ -4721,7 +5023,25 @@
       ],
       "memory_cue": "codon ও anticodon আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "জিন ও জেনেটিক কোড",
+      "overview_en": "A gene is a functional piece of genetic information and determines the meaning of codons in the genetic code.",
+      "memory_cue_en": "codon ও anticodon আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "A codon of three nucleotides indicates the amino acid or stop. An amino acid can have more than one codon.",
+          "pdf_page": 58,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_2_16_recall01",
+          "question": "এক codon কয়টি nucleotide-এর?",
+          "answer": "Three."
+        }
+      ]
     },
     {
       "number": "3.1",
@@ -4954,7 +5274,25 @@
       ],
       "memory_cue": "প্রো-মেটা-অ্যানা-টেলো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "মাইটোসিসের পর্যায়সমূহ",
+      "overview_en": "In mitosis the replicated chromosome divides in an orderly manner.",
+      "memory_cue_en": "Pro-meta-ana-telo.",
+      "description_blocks_en": [
+        {
+          "text": "prophase-এ ঘনীভবন, metaphase-এ সারিবিন্যাস, anaphase-এ chromatid পৃথক এবং telophase-এ নতুন nuclear organization দেখা যায়।",
+          "pdf_page": 63,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_3_1_recall01",
+          "question": "chromosome মাঝ বরাবর সাজে কখন?",
+          "answer": "In Metaphase."
+        }
+      ]
     },
     {
       "number": "3.2",
@@ -5191,7 +5529,25 @@
       ],
       "memory_cue": "Meiosis-I হ্রাসমূলক বিভাজন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "মায়োসিসের পর্যায়সমূহ",
+      "overview_en": "In meiosis, DNA replication is followed by two divisions.",
+      "memory_cue_en": "Meiosis-I হ্রাসমূলক বিভাজন।",
+      "description_blocks_en": [
+        {
+          "text": "First the homologous chromosome and then the sister chromatid separate. Synapsis and crossing over are important in prophase-I.",
+          "pdf_page": 69,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_3_2_recall01",
+          "question": "crossing over সাধারণত কোন পর্যায়ে?",
+          "answer": "Between non-sister chromatids of homologous chromosomes in Prophase-I."
+        }
+      ]
     },
     {
       "number": "3.3",
@@ -5414,7 +5770,25 @@
       ],
       "memory_cue": "হ্রাস → নিষেকে পুনঃস্থাপন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Importance of Meiosis in Organisms",
+      "overview_en": "মিয়োসিস ক্রোমোসোমসংখ্যা অর্ধেক করে ও বৈচিত্র্য তৈরি করে।",
+      "memory_cue_en": "Depletion → Replenishment of fertilizers.",
+      "description_blocks_en": [
+        {
+          "text": "Gametes may return to the diploid state. Independent assortment and crossing over change the genetic composition of the offspring.",
+          "pdf_page": 77,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_3_3_recall01",
+          "question": "মিয়োসিস ছাড়া প্রতি প্রজন্মে সংখ্যা বাড়তে পারত কেন?",
+          "answer": "Two complete chromosome sets are matched repeatedly."
+        }
+      ]
     },
     {
       "number": "3.4",
@@ -5613,7 +5987,25 @@
       ],
       "memory_cue": "শুধু নাম নয়, দৃশ্যমান লক্ষণ দিয়ে শনাক্ত।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Practical- Observing mitosis cell division",
+      "overview_en": "The stage of mitosis can be recognized by the arrangement of chromosomes on fixed or prepared slides.",
+      "memory_cue_en": "Identified by visible signs, not just names.",
+      "description_blocks_en": [
+        {
+          "text": "Dividing tissue like onion root tip is useful. Interphase cannot be considered the phase of visible condensed chromosomes.",
+          "pdf_page": 79,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_3_4_recall01",
+          "question": "Two poles of the chromatid to see the signs of what stage?",
+          "answer": "Anaphase।"
+        }
+      ]
     },
     {
       "number": "4.1",
@@ -5837,7 +6229,25 @@
       ],
       "memory_cue": "গঠন দিয়ে কাজের সম্ভাবনা বোঝো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "জীবের রাসায়নিক উপাদান",
+      "overview_en": "Organisms are composed of water, ions and carbon-based molecules.",
+      "memory_cue_en": "গঠন দিয়ে কাজের সম্ভাবনা বোঝো।",
+      "description_blocks_en": [
+        {
+          "text": "কার্বোহাইড্রেট, lipid, protein ও nucleic acid ভিন্ন গঠন ও কাজের শ্রেণি। সব বড় জৈব অণু একই ধরনের polymer নয়।",
+          "pdf_page": 82,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_4_1_recall01",
+          "question": "protein-এর monomer কী?",
+          "answer": "Amino acid।"
+        }
+      ]
     },
     {
       "number": "4.2",
@@ -6061,7 +6471,25 @@
       ],
       "memory_cue": "সব শ্রেণির বিভাজনের ভিত্তি একই নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Classification of carbohydrates, proteins and lipids",
+      "overview_en": "Carbohydrates, proteins and lipids are divided into different structural subclasses.",
+      "memory_cue_en": "The basis of division of all classes is not the same.",
+      "description_blocks_en": [
+        {
+          "text": "Carbohydrates include mono-,di-,polysaccharide; composition and shape in proteins; There are types of lipids like triglyceride and phospholipid.",
+          "pdf_page": 83,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_4_2_recall01",
+          "question": "starch কোন শ্রেণির শর্করা?",
+          "answer": "Polysaccharide।"
+        }
+      ]
     },
     {
       "number": "4.3",
@@ -6317,7 +6745,25 @@
       ],
       "memory_cue": "এক অণুশ্রেণি শুধু একটি কাজ করে না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Role of carbohydrates, proteins and lipids in living organisms",
+      "overview_en": "জৈব অণু শক্তি, গঠন, সঞ্চয় ও নিয়ন্ত্রণে কাজ করে।",
+      "memory_cue_en": "এক অণুশ্রেণি শুধু একটি কাজ করে না।",
+      "description_blocks_en": [
+        {
+          "text": "protein enzyme বা structural উপাদান হতে পারে। lipid membrane ও সঞ্চয়ে এবং carbohydrate শক্তি ও structural ভূমিকা রাখে।",
+          "pdf_page": 94,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_4_3_recall01",
+          "question": "cellulose-এর প্রধান ভূমিকা কী?",
+          "answer": "Structure of plant cell wall."
+        }
+      ]
     },
     {
       "number": "4.4",
@@ -6541,7 +6987,25 @@
       ],
       "memory_cue": "rate বদলায়, ΔG বা equilibrium নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Nature of enzyme action",
+      "overview_en": "Increases reaction rate by reducing enzyme activity.",
+      "memory_cue_en": "rate changes, not ΔG or equilibrium.",
+      "description_blocks_en": [
+        {
+          "text": "substrate নির্দিষ্ট active site-এ মিথস্ক্রিয়া করে। enzyme equilibrium বদলায় না; তাপমাত্রা,pH ও inhibitor কাজ প্রভাবিত করে।",
+          "pdf_page": 97,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_4_4_recall01",
+          "question": "অতিরিক্ত তাপে enzyme কম কাজ করতে পারে কেন?",
+          "answer": "The structure and active site may change."
+        }
+      ]
     },
     {
       "number": "4.5",
@@ -6743,6 +7207,24 @@
       "formula_ids": [],
       "external_reference_ids": [
         "iubmb_ec7"
+      ],
+      "title_en": "এনজাইমের শ্রেণিবিভাগ",
+      "overview_en": "Enzymes are classified according to the type of reaction catalyzed.",
+      "memory_cue_en": "The classification may expand over time.",
+      "description_blocks_en": [
+        {
+          "text": "oxidoreductase,transferase,hydrolase প্রভৃতি reaction-based নাম। পুরোনো ছয়-শ্রেণির তালিকার বাইরে আধুনিক EC-তে translocase-ও আছে।",
+          "pdf_page": 99,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_4_5_recall01",
+          "question": "What kind of work does hydrolase do?",
+          "answer": "পানি ব্যবহার করে বন্ধন ভাঙা।"
+        }
       ]
     },
     {
@@ -6956,7 +7438,25 @@
       ],
       "memory_cue": "enzyme নির্বাচন reaction ও condition অনুযায়ী।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Use of enzymes in various biological activities",
+      "overview_en": "Enzyme specificity is useful in industry and research.",
+      "memory_cue_en": "Enzyme selection according to reaction and condition.",
+      "description_blocks_en": [
+        {
+          "text": "Different enzymes are used in food processing, detergents and analysis. It is important whether the enzyme is stable in the working environment.",
+          "pdf_page": 101,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_4_6_recall01",
+          "question": "detergent-এ protease কোন দাগে সাহায্য করতে পারে?",
+          "answer": "Protein-জাতীয় দাগে।"
+        }
+      ]
     },
     {
       "number": "5.1",
@@ -7179,7 +7679,25 @@
       ],
       "memory_cue": "host ছাড়া replication সম্ভব নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Characteristics, structure and importance of viruses",
+      "overview_en": "ভাইরাস কোষীয় গঠনবিহীন এবং প্রতিলিপিতে host-এর ওপর নির্ভরশীল।",
+      "memory_cue_en": "Replication is not possible without a host.",
+      "description_blocks_en": [
+        {
+          "text": "genome consists of DNA or RNA and protein capsid; Some have envelopes. Cannot be directly compared to normal cells due to lack of independent cellular metabolism.",
+          "pdf_page": 105,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_5_1_recall01",
+          "question": "সব ভাইরাসে DNA থাকে?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "5.2",
@@ -7413,7 +7931,25 @@
       ],
       "memory_cue": "lytic-এ নতুন phage ও host lysis।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Illustrated life cycle of a bacteriophage virus",
+      "overview_en": "ব্যাকটেরিওফাজ ব্যাকটেরিয়াকে সংক্রমিত করে।",
+      "memory_cue_en": "New phage and host lysis in lytic.",
+      "description_blocks_en": [
+        {
+          "text": "The lytic cycle involves attachment, entry into the genome, formation of new components, assembly and release. Integration of the lysogenic pathway is different.",
+          "pdf_page": 109,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_5_2_recall01",
+          "question": "What is a fudge host?",
+          "answer": "ব্যাকটেরিয়া।"
+        }
+      ]
     },
     {
       "number": "5.3",
@@ -7638,6 +8174,24 @@
       "formula_ids": [],
       "external_reference_ids": [
         "aps_prsv"
+      ],
+      "title_en": "Papaya ring spot causes, symptoms, treatment and prevention",
+      "overview_en": "Papaya ring spot disease is associated with Papaya ringspot virus.",
+      "memory_cue_en": "Viruses and vectors are separate organisms.",
+      "description_blocks_en": [
+        {
+          "text": "পাতা ও ফলে ring patternসহ বিভিন্ন লক্ষণ দেখা যায়; aphid বাহক হিসেবে সংক্রমণ ছড়াতে পারে। শুধু একটি লক্ষণে চূড়ান্ত রোগ নির্ণয় নয়।",
+          "pdf_page": 113,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_5_3_recall01",
+          "question": "What are the known carriers of PRSV?",
+          "answer": "Aphid।"
+        }
       ]
     },
     {
@@ -7875,7 +8429,25 @@
       ],
       "memory_cue": "shape একটি পরিচয়-লক্ষণ, পূর্ণ পরিচয় নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Classification of bacteria based on cell size",
+      "overview_en": "Bacteria can be classified by shape into cocci, bacilli and spiral-like groups.",
+      "memory_cue_en": "shape is an identity, not a full identity.",
+      "description_blocks_en": [
+        {
+          "text": "আকৃতি ও কোষের arrangement আলাদা বৈশিষ্ট্য। শুধু shape দেখে species নিশ্চিত করা যায় না।",
+          "pdf_page": 117,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_6_1_recall01",
+          "question": "গোলাকার ব্যাকটেরিয়াকে কী বলে?",
+          "answer": "Coccus; cocci in plural."
+        }
+      ]
     },
     {
       "number": "6.2",
@@ -8121,6 +8693,24 @@
       "formula_ids": [],
       "external_reference_ids": [
         "mesosome_1981"
+      ],
+      "title_en": "ব্যাকটেরিয়ার গঠন ও জনন",
+      "overview_en": "Bacteria have nucleoid, ribosome and membrane; No true membranous nucleus.",
+      "memory_cue_en": "Revised the old functional organelle concept with the mesosome.",
+      "description_blocks_en": [
+        {
+          "text": "Binary fission is common reproduction. The interpretation of artefacts in microscopy preparations should be viewed in older books rather than treating the mesosome as a normal organelle.",
+          "pdf_page": 119,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_6_2_recall01",
+          "question": "What is plasmid in bacteria?",
+          "answer": "A small piece of DNA outside the main chromosome."
+        }
       ]
     },
     {
@@ -8361,7 +8951,25 @@
       ],
       "memory_cue": "প্রজাতি ও কাজভেদে প্রভাব।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Importance of bacteria",
+      "overview_en": "Bacteria play both beneficial and harmful roles in the environment, food and industry.",
+      "memory_cue_en": "প্রজাতি ও কাজভেদে প্রভাব।",
+      "description_blocks_en": [
+        {
+          "text": "পচন, nitrogen cycle ও fermentation-এর ভিন্ন ধাপে কাজ করে। সব ব্যাকটেরিয়া pathogen নয়।",
+          "pdf_page": 124,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_6_3_recall01",
+          "question": "সব ব্যাকটেরিয়া ধ্বংস করা পরিবেশের জন্য ভালো?",
+          "answer": "No; There are many essential roles."
+        }
+      ]
     },
     {
       "number": "6.4",
@@ -8600,6 +9208,24 @@
       "formula_ids": [],
       "external_reference_ids": [
         "eppo_rice_blight"
+      ],
+      "title_en": "ধান গাছের ব্লাইট রোগের কারণ, লক্ষণ, প্রতিকার ও প্রতিরোধ",
+      "overview_en": "Bacterial blight of rice is caused by Xanthomonas oryzae pv. oryzae.",
+      "memory_cue_en": "রোগজীবাণু ও লক্ষণ আলাদা করে চেনো।",
+      "description_blocks_en": [
+        {
+          "text": "Symptoms like discoloration and wilting of leaves are seen. Concepts of host resistance and appropriate field management are important in prevention.",
+          "pdf_page": 127,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_6_4_recall01",
+          "question": "এটি ভাইরাস না ব্যাকটেরিয়াজনিত রোগ?",
+          "answer": "ব্যাকটেরিয়াজনিত।"
+        }
       ]
     },
     {
@@ -8823,7 +9449,25 @@
       ],
       "memory_cue": "চিহ্নিত চিত্রে যা দেখা যায় সেটাই আঁকো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Practical – Identification and drawing of bacteria",
+      "overview_en": "The shape and arrangement of the bacteria on the slide is observed.",
+      "memory_cue_en": "চিহ্নিত চিত্রে যা দেখা যায় সেটাই আঁকো।",
+      "description_blocks_en": [
+        {
+          "text": "উপযুক্ত magnification ও contrast দরকার। স্থায়ী slide বা অনুমোদিত শিক্ষণনমুনায় দেখা shape থেকে পূর্ণ species diagnosis করা যায় না।",
+          "pdf_page": 129,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_6_5_recall01",
+          "question": "bacillus বলতে কী আকৃতি বোঝায়?",
+          "answer": "rod shaped"
+        }
+      ]
     },
     {
       "number": "7.1",
@@ -9048,7 +9692,25 @@
       ],
       "memory_cue": "প্রচলিত নাম ও আধুনিক শ্রেণি আলাদা হতে পারে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "শৈবালের বৈশিষ্ট্য, গঠন ও জনন",
+      "overview_en": "Many photosynthetic aquatic or wetland groups are called algae.",
+      "memory_cue_en": "প্রচলিত নাম ও আধুনিক শ্রেণি আলাদা হতে পারে।",
+      "description_blocks_en": [
+        {
+          "text": "এরা গঠন ও জননে বৈচিত্র্যময়; আধুনিক শ্রেণিতে সব শৈবাল এক natural lineage নয়। নীলাভ-সবুজ algae নামে পরিচিত cyanobacteria আসলে bacteria।",
+          "pdf_page": 133,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_7_1_recall01",
+          "question": "cyanobacteria-তে প্রকৃত nucleus থাকে?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "7.2",
@@ -9287,7 +9949,25 @@
       ],
       "memory_cue": "filament ও chloroplast-এর আকৃতি দেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Ulothrix এর আবাস, গঠন ও জনন",
+      "overview_en": "Ulothrix তন্তুময় সবুজ শৈবাল।",
+      "memory_cue_en": "Look at the shape of filament and chloroplast.",
+      "description_blocks_en": [
+        {
+          "text": "Cell filaments, basal attachment and belt-like chloroplasts are identifying features. Asexual, asexual and sexual modes of reproduction are linked to the life cycle.",
+          "pdf_page": 136,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_7_2_recall01",
+          "question": "Ulothrix এককোষী না তন্তুময়?",
+          "answer": "fibrous"
+        }
+      ]
     },
     {
       "number": "7.3",
@@ -9498,7 +10178,25 @@
       ],
       "memory_cue": "স্লাইডের প্রমাণভিত্তিক চিত্র।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Practical- Identification and drawing of Ulothrix by observing permanent slides",
+      "overview_en": "Ulothrix স্লাইডে ধারাবাহিক কোষ ও chloroplast দেখে চেনা যায়।",
+      "memory_cue_en": "Evidence based diagram on slide.",
+      "description_blocks_en": [
+        {
+          "text": "Identify the filament, cell wall and visible chloroplast in the figure. Don't assume an organelle that hasn't been seen.",
+          "pdf_page": 140,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_7_3_recall01",
+          "question": "কোন লক্ষণ filament বুঝতে সাহায্য করে?",
+          "answer": "একটির পর একটি সারিবদ্ধ কোষ।"
+        }
+      ]
     },
     {
       "number": "7.4",
@@ -9728,7 +10426,25 @@
       ],
       "memory_cue": "ছত্রাকে photosynthesis নয়, absorption।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ছত্রাকের বৈশিষ্ট্য, গঠন, প্রজনন ও গুরুত্ব",
+      "overview_en": "Fungi are mainly absorptive parasitic eukaryotes.",
+      "memory_cue_en": "Absorption is not photosynthesis in fungi.",
+      "description_blocks_en": [
+        {
+          "text": "Many hyphae form mycelium; There are also unicellular types like yeast. Chitin-rich walls and spore reproduction are important.",
+          "pdf_page": 141,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_7_4_recall01",
+          "question": "Are all fungi multicellular?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "7.5",
@@ -9973,7 +10689,25 @@
       ],
       "memory_cue": "দৃশ্যমান mushroom পুরো জীবের একমাত্র অংশ নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Agaricus",
+      "overview_en": "Agaricus একটি mushroom-গঠনকারী ছত্রাকের গণ।",
+      "memory_cue_en": "দৃশ্যমান mushroom পুরো জীবের একমাত্র অংশ নয়।",
+      "description_blocks_en": [
+        {
+          "text": "mycelium থেকে reproductive fruiting body তৈরি হয়। gill-এ basidium ও basidiospore-এর সম্পর্ক পড়ে গঠন চেনো।",
+          "pdf_page": 147,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_7_5_recall01",
+          "question": "Which is the known spore of Agaricus?",
+          "answer": "Basidiospore।"
+        }
+      ]
     },
     {
       "number": "7.6",
@@ -10197,7 +10931,25 @@
       ],
       "memory_cue": "শিক্ষণ শনাক্তকরণ খাদ্য-নিরাপত্তার পরীক্ষা নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Practical- Fruitbody identification of Agaricus",
+      "overview_en": "Agaricus fruit body-তে pileus,stipe ও gill শনাক্ত করা হয়।",
+      "memory_cue_en": "শিক্ষণ শনাক্তকরণ খাদ্য-নিরাপত্তার পরীক্ষা নয়।",
+      "description_blocks_en": [
+        {
+          "text": "Draw mycelium and fruiting body separately. Edibility cannot be determined by looking at a mushroom's general appearance alone.",
+          "pdf_page": 149,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_7_6_recall01",
+          "question": "What is the importance of the gill below the pileus?",
+          "answer": "Spore-producing structure বহন করে।"
+        }
+      ]
     },
     {
       "number": "7.7",
@@ -10448,6 +11200,24 @@
       "formula_ids": [],
       "external_reference_ids": [
         "cornell_late_blight"
+      ],
+      "title_en": "Late blight disease of potato",
+      "overview_en": "Potato late blight is caused by Phytophthora infestans.",
+      "memory_cue_en": "The old fungus-like name and the modern identity are different.",
+      "description_blocks_en": [
+        {
+          "text": "এটি water mold বা oomycete, প্রকৃত fungus নয়। আর্দ্র উপযোগী পরিবেশে পাতা ও কন্দে দ্রুত ক্ষতি হতে পারে।",
+          "pdf_page": 151,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_7_7_recall01",
+          "question": "late blight pathogen কি true fungus?",
+          "answer": "না; oomycete।"
+        }
       ]
     },
     {
@@ -10675,7 +11445,25 @@
       ],
       "memory_cue": "ভিন্ন অংশীদারের পরস্পরসম্পর্ক।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Lichen: Coexistence of algae and fungi",
+      "overview_en": "Lichens have close symbiosis with fungi and photosynthetic partners.",
+      "memory_cue_en": "ভিন্ন অংশীদারের পরস্পরসম্পর্ক।",
+      "description_blocks_en": [
+        {
+          "text": "Fungi provide structure and environmental support, the photobiont produces organic food. Algae or cyanobacteria can be photobiont.",
+          "pdf_page": 153,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_7_8_recall01",
+          "question": "What is the photosynthetic partner of lichen called?",
+          "answer": "Photobiont।"
+        }
+      ]
     },
     {
       "number": "8.1",
@@ -10928,7 +11716,25 @@
       ],
       "memory_cue": "gametophyte প্রধান, sporophyte নির্ভরশীল।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ব্রায়োফাইটার বৈশিষ্ট্য",
+      "overview_en": "ব্রায়োফাইটায় প্রকৃত vascular tissue অনুপস্থিত ও gametophyte প্রধান।",
+      "memory_cue_en": "gametophyte প্রধান, sporophyte নির্ভরশীল।",
+      "description_blocks_en": [
+        {
+          "text": "rhizoid সংযুক্তিতে সাহায্য করে; প্রকৃত root-এর সমার্থক নয়। নিষেকে পানি সাধারণত প্রয়োজন।",
+          "pdf_page": 157,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_8_1_recall01",
+          "question": "Which is the main haploid state of bryophytes?",
+          "answer": "Gametophyte।"
+        }
+      ]
     },
     {
       "number": "8.2",
@@ -11165,7 +11971,25 @@
       ],
       "memory_cue": "thallus, true root নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Habitat, structure and identifying features of Riccia",
+      "overview_en": "Riccia একটি thalloid liverwort।",
+      "memory_cue_en": "thallus, true root নয়।",
+      "description_blocks_en": [
+        {
+          "text": "চ্যাপ্টা দ্বিখণ্ডিত thallus ও rhizoid শনাক্তকরণে উপযোগী। প্রকৃত root,stem,leaf-এর উন্নত বিভাজন থাকে না।",
+          "pdf_page": 159,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_8_2_recall01",
+          "question": "Riccia কোন গোষ্ঠীর উদাহরণ?",
+          "answer": "ব্রায়োফাইটা; liverwort।"
+        }
+      ]
     },
     {
       "number": "9.1",
@@ -11368,7 +12192,25 @@
       ],
       "memory_cue": "vascular কিন্তু seedless।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "টেরিডোফাইটার বৈশিষ্ট্য",
+      "overview_en": "টেরিডোফাইটায় vascular tissue ও প্রধান sporophyte থাকে।",
+      "memory_cue_en": "vascular কিন্তু seedless।",
+      "description_blocks_en": [
+        {
+          "text": "A spore replaces a flower-seed. The gametophyte and sporophyte have generational stages.",
+          "pdf_page": 163,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_9_1_recall01",
+          "question": "Do pteridophyta produce seeds?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "9.2",
@@ -11601,7 +12443,25 @@
       ],
       "memory_cue": "বড় fern sporophyte, ছোট prothallus gametophyte।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Habitat, structure, genera of Pteris",
+      "overview_en": "Pteris is a fern, whose visible large plant is the sporophyte.",
+      "memory_cue_en": "বড় fern sporophyte, ছোট prothallus gametophyte।",
+      "description_blocks_en": [
+        {
+          "text": "পাতার reproductive অঞ্চলে sporangia ও spore থাকে। ছোট prothallus gametophyte; দুই প্রজন্মের কাজ আলাদা।",
+          "pdf_page": 165,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_9_2_recall01",
+          "question": "In which generation does the sporangium live?",
+          "answer": "Sporophyte-এ।"
+        }
+      ]
     },
     {
       "number": "9.3",
@@ -11767,7 +12627,25 @@
       ],
       "memory_cue": "অঙ্গ ও reproductive cluster আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ব্যবহারিক- Pteris এর স্পোরোফাইট শনাক্তকরণ",
+      "overview_en": "Root, rhizome, frond and sori are observed to identify Pteris sporophyte.",
+      "memory_cue_en": "Organs and reproductive cluster are separate.",
+      "description_blocks_en": [
+        {
+          "text": "Show which parts have spore-producing structures. Not all parts of the vegetative leaflet can be called sorus.",
+          "pdf_page": 171,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_9_3_recall01",
+          "question": "sorus কী?",
+          "answer": "Sporangia-র গুচ্ছ।"
+        }
+      ]
     },
     {
       "number": "9.4",
@@ -12003,7 +12881,25 @@
       ],
       "memory_cue": "ফল-আবরণে বীজের অবস্থান।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Characteristics of gymnosperms and gymnosperms",
+      "overview_en": "নগ্নবীজীতে বীজ ফলের মধ্যে আবদ্ধ নয়; আবৃতবীজীতে ডিম্বক গর্ভাশয়ে আবদ্ধ।",
+      "memory_cue_en": "Location of seed in fruit-coat.",
+      "description_blocks_en": [
+        {
+          "text": "Flowering, fruiting and double fertilization are the important features of the vegetable. Having seeds alone does not distinguish two groups.",
+          "pdf_page": 172,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_9_4_recall01",
+          "question": "pine কোন গোষ্ঠীর পরিচিত উদাহরণ?",
+          "answer": "nudibranch"
+        }
+      ]
     },
     {
       "number": "9.5",
@@ -12228,7 +13124,25 @@
       ],
       "memory_cue": "চেহারার মিলেই একই গোষ্ঠী নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Cycas এর গঠন ও শনাক্তকারী বৈশিষ্ট্য",
+      "overview_en": "Cycas is a gymnosperm, palm-like in appearance but not a palm.",
+      "memory_cue_en": "Looks are not the same group.",
+      "description_blocks_en": [
+        {
+          "text": "Thick stems, large pinnate leaves and special root characteristics are seen. The seeds are not enclosed in the endosperm.",
+          "pdf_page": 174,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_9_5_recall01",
+          "question": "Are Cycas an angiosperm?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "9.6",
@@ -12471,7 +13385,25 @@
       ],
       "memory_cue": "ঘাসের family, spikelet তার মূল clue।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Identifying features of the family Poaceae",
+      "overview_en": "Poaceae is a family of herbaceous monocots.",
+      "memory_cue_en": "ঘাসের family, spikelet তার মূল clue।",
+      "description_blocks_en": [
+        {
+          "text": "leaf sheath, parallel venation ও spikelet-এ ক্ষুদ্র ফুল গুরুত্বপূর্ণ লক্ষণ। floral detail-এ প্রজাতিভেদে ব্যতিক্রম থাকতে পারে।",
+          "pdf_page": 176,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_9_6_recall01",
+          "question": "ধান কোন গোত্রের?",
+          "answer": "Poaceae।"
+        }
+      ]
     },
     {
       "number": "9.7",
@@ -12688,7 +13620,25 @@
       ],
       "memory_cue": "বৈশিষ্ট্যের সমন্বয়ে পরিচয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Malvaceae গোত্রের শনাক্তকারী বৈশিষ্ট্য",
+      "overview_en": "A single staminal column occurs in many known members of the Malvaceae.",
+      "memory_cue_en": "Identity by combination of features.",
+      "description_blocks_en": [
+        {
+          "text": "জবা শনাক্তে epicalyx,petal,staminal column ও gynoecium লক্ষ্য করো। একটিমাত্র সাধারণ লক্ষণে family নিশ্চিত নয়।",
+          "pdf_page": 179,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_9_7_recall01",
+          "question": "জবার গোত্র কী?",
+          "answer": "Malvaceae।"
+        }
+      ]
     },
     {
       "number": "9.8",
@@ -12891,7 +13841,25 @@
       ],
       "memory_cue": "পর্যবেক্ষণ, floral formula ও diagram মিলাও।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Practical- Identification of Malvaceae family",
+      "overview_en": "Characteristics of Malvaceae can be recognized by observing the parts of jaba flowers.",
+      "memory_cue_en": "Match observation, floral formula and diagram.",
+      "description_blocks_en": [
+        {
+          "text": "বহিরাবরণ থেকে reproductive অংশে ক্রমে চিহ্ন দাও। floral diagram-এ অবস্থান ও সংযুক্তির সম্পর্ক প্রকাশ করো।",
+          "pdf_page": 181,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_9_8_recall01",
+          "question": "What is the staminal column composed of?",
+          "answer": "সংযুক্ত পুংদণ্ডসমূহ দিয়ে।"
+        }
+      ]
     },
     {
       "number": "10.1",
@@ -13140,7 +14108,25 @@
       ],
       "memory_cue": "অবস্থান অনুযায়ী বৃদ্ধির ভূমিকা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "dividing tissue",
+      "overview_en": "Dividing tissue actively divides to produce new cells.",
+      "memory_cue_en": "Role of positional growth.",
+      "description_blocks_en": [
+        {
+          "text": "Apical, lateral and intercalary positions are associated with different types of growth. The cells of the meristem are generally less specialized.",
+          "pdf_page": 184,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_10_1_recall01",
+          "question": "কাণ্ডের দৈর্ঘ্য বৃদ্ধিতে কোন meristem মুখ্য?",
+          "answer": "Apical meristem।"
+        }
+      ]
     },
     {
       "number": "10.2",
@@ -13392,7 +14378,25 @@
       ],
       "memory_cue": "সুরক্ষা, ভেতরের কাজ, পরিবহন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "এপিডার্মাল, গ্রাউন্ড ও ভাস্কুলার টিস্যুতন্ত্রের অবস্থান, গঠন ও কাজ",
+      "overview_en": "epidermal,ground ও vascular তিন প্রধান tissue system ভিন্ন কাজ করে।",
+      "memory_cue_en": "সুরক্ষা, ভেতরের কাজ, পরিবহন।",
+      "description_blocks_en": [
+        {
+          "text": "Protects epidermis, stores ground tissue and transports vascular tissue. The position and proportion varies from limb to limb.",
+          "pdf_page": 188,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_10_2_recall01",
+          "question": "What system is xylem-phloem?",
+          "answer": "Vascular tissue system।"
+        }
+      ]
     },
     {
       "number": "10.3",
@@ -13639,7 +14643,25 @@
       ],
       "memory_cue": "root-এর radial ও stem-এর scattered bundle গুলিয়ো না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "একবীজপত্রী উদ্ভিদের মূল ও কান্ডের প্রস্থচ্ছেদ",
+      "overview_en": "The vascular arrangement of monocot root and stem is different.",
+      "memory_cue_en": "root-এর radial ও stem-এর scattered bundle গুলিয়ো না।",
+      "description_blocks_en": [
+        {
+          "text": "সাধারণ stem-এ bundles ছড়ানো ও closed; root-এ radial arrangement ও কেন্দ্রীয় pith দেখা যায়। নির্দিষ্ট নমুনার লক্ষণ দেখে সিদ্ধান্ত নাও।",
+          "pdf_page": 195,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_10_3_recall01",
+          "question": "monocot stem-এর bundles সাধারণত ring-এ না ছড়ানো?",
+          "answer": "to spread"
+        }
+      ]
     },
     {
       "number": "10.4",
@@ -13850,7 +14872,25 @@
       ],
       "memory_cue": "সুস্পষ্ট সমতল section জরুরি।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Practical- Identification of roots and stems of monocots by cross-section",
+      "overview_en": "Organs and groups can be identified by looking at the position of the tissue in the cross-section.",
+      "memory_cue_en": "সুস্পষ্ট সমতল section জরুরি।",
+      "description_blocks_en": [
+        {
+          "text": "epidermis,ground region,xylem-phloem ও pith চিহ্নিত করো। খুব মোটা বা তির্যক section গঠন ভুল বোঝাতে পারে।",
+          "pdf_page": 200,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_10_4_recall01",
+          "question": "section তির্যক হলে সমস্যা কী?",
+          "answer": "Spacing and shape may appear distorted."
+        }
+      ]
     },
     {
       "number": "11.1",
@@ -14053,7 +15093,25 @@
       ],
       "memory_cue": "ion uptake আর osmosis আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Mineral salt absorption process in plants",
+      "overview_en": "Roots selectively take up mineral ions from the soil.",
+      "memory_cue_en": "ion uptake আর osmosis আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "পানি ও খনিজ শোষণ সম্পর্কিত হলেও এক প্রক্রিয়া নয়। membrane transporter ও electrochemical gradient গুরুত্বপূর্ণ।",
+          "pdf_page": 202,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_1_recall01",
+          "question": "Osmosis is mainly the movement of which substances?",
+          "answer": "পানির।"
+        }
+      ]
     },
     {
       "number": "11.2",
@@ -14309,7 +15367,25 @@
       ],
       "memory_cue": "শক্তি ও gradient-এর দিক দেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Active and passive absorption process including modern theory",
+      "overview_en": "নিষ্ক্রিয় পরিবহনে অনুকূল gradient, সক্রিয়তে শক্তিনির্ভর বিপরীত gradient পরিবহন হতে পারে।",
+      "memory_cue_en": "Look at the direction of strength and gradient.",
+      "description_blocks_en": [
+        {
+          "text": "Active transport can use direct ATP or indirect coupling. The role of channel and carrier may be different.",
+          "pdf_page": 204,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_2_recall01",
+          "question": "What does it take to accumulate ions against a gradient?",
+          "answer": "Appropriate powered transport."
+        }
+      ]
     },
     {
       "number": "11.3",
@@ -14524,7 +15600,25 @@
       ],
       "memory_cue": "পরিবহনের পথ ও চালক আলাদা করে পড়ো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "সক্রিয় ও নিষ্ক্রিয় লবণ পরিশোষণ প্রক্রিয়ার মধ্যে তুলনা",
+      "overview_en": "Active and passive adsorption differ in energy dependence and gradient.",
+      "memory_cue_en": "Separate the mode of transport and the driver.",
+      "description_blocks_en": [
+        {
+          "text": "Not all membrane transport can be called simple diffusion. Respiratory inhibition may affect active uptake.",
+          "pdf_page": 206,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_3_recall01",
+          "question": "facilitated diffusion কি ATP-নির্ভর uphill transport?",
+          "answer": "না; অনুকূল gradient-এ চলে।"
+        }
+      ]
     },
     {
       "number": "11.4",
@@ -14769,7 +15863,25 @@
       ],
       "memory_cue": "pore ও guard cell আলাদা অংশ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "pore",
+      "overview_en": "পত্ররন্ধ্র epidermis-এর pore, যা guard cell ঘিরে রাখে।",
+      "memory_cue_en": "Pore ​​and guard cell are separate parts.",
+      "description_blocks_en": [
+        {
+          "text": "Major regulated pathways of gaseous exchange and transpiration. Guard cell structure and turgor pore size change.",
+          "pdf_page": 208,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_4_recall01",
+          "question": "What are the cells on both sides of the stoma?",
+          "answer": "Guard cell।"
+        }
+      ]
     },
     {
       "number": "11.5",
@@ -15014,7 +16126,25 @@
       ],
       "memory_cue": "ion movement → water movement → turgor।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Mechanism of stomatal opening and closing",
+      "overview_en": "guard cell-এর জলীয় অবস্থা ও ion পরিবর্তনে stomata খোলে-বন্ধ হয়।",
+      "memory_cue_en": "ion movement → water movement → turgor।",
+      "description_blocks_en": [
+        {
+          "text": "Increased solute may increase water uptake and turgor. Regulates processes in the environment and signal pathway; Not always open only when there is light.",
+          "pdf_page": 210,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_5_recall01",
+          "question": "জলাভাবের signal কী ফল দিতে পারে?",
+          "answer": "Stomatal closure।"
+        }
+      ]
     },
     {
       "number": "11.6",
@@ -15284,7 +16414,25 @@
       ],
       "memory_cue": "জলীয়বাষ্পের gradient মুখ্য।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Perforation mechanism",
+      "overview_en": "পত্ররন্ধ্র দিয়ে জলীয়বাষ্প বের হওয়া stomatal transpiration।",
+      "memory_cue_en": "জলীয়বাষ্পের gradient মুখ্য।",
+      "description_blocks_en": [
+        {
+          "text": "পাতার সিক্ত ভেতর ও বাইরের বাতাসের gradient-এ vapor যায়। তাপ,বায়ু,আর্দ্রতা ও pore opening হার প্রভাবিত করে।",
+          "pdf_page": 212,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_6_recall01",
+          "question": "What happens to transpiration when the outside humidity increases?",
+          "answer": "may decrease, other conditions being equal."
+        }
+      ]
     },
     {
       "number": "11.7",
@@ -15494,7 +16642,25 @@
       ],
       "memory_cue": "চিত্র গঠনের সম্পর্ক দেখায়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ব্যবহারিক- পত্ররন্ধ্রের চিত্র অঙ্কন করে বিভিন্ন অংশ চিহ্নিতকরণ",
+      "overview_en": "stomatal চিত্রে guard cell,pore ও epidermal cell দেখাতে হয়।",
+      "memory_cue_en": "The figure shows the structure relationship.",
+      "description_blocks_en": [
+        {
+          "text": "স্থায়ী slide বা উপযুক্ত epidermal preparation-এ যা দেখা যায় তা পর্যবেক্ষণ করো। diagram-এ অংশের অনুপাত ও label পরিষ্কার রাখো।",
+          "pdf_page": 214,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_7_recall01",
+          "question": "What does guard cell do?",
+          "answer": "Pore ​​opening control."
+        }
+      ]
     },
     {
       "number": "11.8",
@@ -15753,7 +16919,25 @@
       "formula_ids": [
         "photosynthesis"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "সালোকসংশ্লেষণ",
+      "overview_en": "In photosynthesis, light energy is converted into chemical energy.",
+      "memory_cue_en": "আলোধাপ ও carbon fixation পরস্পরনির্ভর।",
+      "description_blocks_en": [
+        {
+          "text": "light reaction ATP,NADPH ও O₂ সরবরাহে যুক্ত। Calvin cycle সেই শক্তি ও reducing power দিয়ে CO₂ স্থিতিকরণে কাজ করে।",
+          "pdf_page": 215,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_8_recall01",
+          "question": "নির্গত O₂-এর উৎস কী?",
+          "answer": "the water"
+        }
+      ]
     },
     {
       "number": "11.9",
@@ -16007,7 +17191,25 @@
       ],
       "memory_cue": "C₄ মানে Calvin cycle নেই নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Calvin cycle and hatch and slack cycle of photosynthesis",
+      "overview_en": "In the Calvin cycle, CO₂ to organic carbon and C₄ pathway leads to excess carbon concentration.",
+      "memory_cue_en": "C₄ means no Calvin cycle.",
+      "description_blocks_en": [
+        {
+          "text": "The Hatch–Slack pathway first produces four-carbon compounds. Calvin cycle also occurs in C₄ plants.",
+          "pdf_page": 220,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_9_recall01",
+          "question": "How many carbons is the first permanent fixation product in C₄?",
+          "answer": "চার।"
+        }
+      ]
     },
     {
       "number": "11.10",
@@ -16169,7 +17371,25 @@
       ],
       "memory_cue": "C₄ অতিরিক্ত ব্যবস্থা, Calvin-এর বিকল্পহীন বাদ নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Comparison between Calvin cycle and Hatch and Slack cycle",
+      "overview_en": "C₃ ও C₄ carbon fixation-এ প্রথম acceptor,স্থান ও photorespiration-এর প্রভাব আলাদা।",
+      "memory_cue_en": "C₄ অতিরিক্ত ব্যবস্থা, Calvin-এর বিকল্পহীন বাদ নয়।",
+      "description_blocks_en": [
+        {
+          "text": "C₄-এ প্রাথমিক fixation ও Calvin reaction-এর স্থানিক পৃথকীকরণ থাকে। এ ব্যবস্থা CO₂ concentration বাড়িয়ে Rubisco-র oxygenation কমাতে সাহায্য করে।",
+          "pdf_page": 225,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_10_recall01",
+          "question": "What is the Calvin cycle in C₄?",
+          "answer": "yes"
+        }
+      ]
     },
     {
       "number": "11.11",
@@ -16388,7 +17608,25 @@
       ],
       "memory_cue": "একটি চলক বদল, অন্যগুলো নিয়ন্ত্রিত।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Practical- Examining the essentiality of carbon dioxide gas in photosynthesis",
+      "overview_en": "CO₂ requirement tests compare CO₂-present and -absent conditions.",
+      "memory_cue_en": "One variable changes, the others are controlled.",
+      "description_blocks_en": [
+        {
+          "text": "পাতাকে পূর্বে starchমুক্ত ও আলো-পানি সমান রেখে নিয়ন্ত্রণ সাজাতে হয়। পরে starch test-এর ফল তুলনা করে সিদ্ধান্ত দাও।",
+          "pdf_page": 227,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_11_recall01",
+          "question": "control পাতার কাজ কী?",
+          "answer": "Showing the effect of having CO₂ under the same other conditions."
+        }
+      ]
     },
     {
       "number": "11.12",
@@ -16643,7 +17881,25 @@
       "formula_ids": [
         "respiration"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "সবাত শ্বসন প্রক্রিয়া",
+      "overview_en": "In aerobic respiration, glycolysis, Krebs and electron transport alternately convert energy.",
+      "memory_cue_en": "Separate the space and product of each step.",
+      "description_blocks_en": [
+        {
+          "text": "অক্সিজেন শেষ electron acceptor হিসেবে ভূমিকা রাখে। ATP-এর মোট yield মডেল ও কোষীয় অবস্থাননির্ভর, এক চিরস্থায়ী সংখ্যা নয়।",
+          "pdf_page": 229,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_12_recall01",
+          "question": "glycolysis-এ glucose থেকে প্রধান carbon product কী?",
+          "answer": "দুটি pyruvate।"
+        }
+      ]
     },
     {
       "number": "11.13",
@@ -16901,7 +18157,25 @@
       ],
       "memory_cue": "fermentation-এর ATP প্রধানত glycolysis থেকে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অবাত শ্বসন প্রক্রিয়া এবং শিল্পে অবাত শ্বসনের ব্যবহার",
+      "overview_en": "অক্সিজেনহীন অবস্থায় fermentation-এ NAD⁺ পুনরুদ্ধার করে glycolysis চলতে পারে।",
+      "memory_cue_en": "ATP in fermentation is mainly from glycolysis.",
+      "description_blocks_en": [
+        {
+          "text": "Ethanol and CO₂ are produced in yeast and lactate in some cells. In industry, organisms and conditions are chosen depending on the product of fermentation.",
+          "pdf_page": 237,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_13_recall01",
+          "question": "yeast fermentation-এ পরিচিত gas কী?",
+          "answer": "CO₂।"
+        }
+      ]
     },
     {
       "number": "11.14",
@@ -17141,7 +18415,25 @@
       ],
       "memory_cue": "শর্ত ও জীবন্ত enzyme-এর সীমা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "শ্বসনের প্রভাবকসমূহ",
+      "overview_en": "শ্বসনের হার substrate,temperature,oxygen ও কোষীয় প্রয়োজন দ্বারা প্রভাবিত হয়।",
+      "memory_cue_en": "শর্ত ও জীবন্ত enzyme-এর সীমা।",
+      "description_blocks_en": [
+        {
+          "text": "Being an enzymatic process, there is a limit and suitable range of heat. Rate does not increase infinitely as temperature increases.",
+          "pdf_page": 240,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_14_recall01",
+          "question": "Why can respiration decrease in too much heat?",
+          "answer": "Enzyme ও কোষীয় গঠন ক্ষতিগ্রস্ত হতে পারে।"
+        }
+      ]
     },
     {
       "number": "11.15",
@@ -17360,7 +18652,25 @@
       ],
       "memory_cue": "পর্যবেক্ষণ ও chemical confirmation আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ব্যবহারিক- অবাত শ্বসন প্রক্রিয়াটি পরীক্ষণ",
+      "overview_en": "fermentation পরীক্ষায় উপযুক্ত জৈব substrate ও জীবের উৎপন্ন product দেখা হয়।",
+      "memory_cue_en": "পর্যবেক্ষণ ও chemical confirmation আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "oxygen availability ও control তুলনা দরকার। gas দেখা একা সব molecular pathway নিশ্চিত করে না।",
+          "pdf_page": 242,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_11_15_recall01",
+          "question": "What known solution is used to confirm CO₂?",
+          "answer": "চুনপানি; উপযুক্ত পরীক্ষায় দুধের মতো হতে পারে।"
+        }
+      ]
     },
     {
       "number": "12.1",
@@ -17599,7 +18909,25 @@
       ],
       "memory_cue": "নতুন জীবের উৎপত্তির পথ নির্দিষ্ট করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বিভিন্ন প্রকার প্রজনন প্রক্রিয়া",
+      "overview_en": "Reproduction can be asexual, sexual and in various vegetative ways.",
+      "memory_cue_en": "Specify the origin of new organisms.",
+      "description_blocks_en": [
+        {
+          "text": "Differentiate on the basis of gamete fusion or not. Seed, spore and vegetative propagule are not the same thing.",
+          "pdf_page": 246,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_12_1_recall01",
+          "question": "কন্দ দিয়ে বংশবিস্তার কোন ধরন?",
+          "answer": "Vegetative অযৌন প্রজনন।"
+        }
+      ]
     },
     {
       "number": "12.2",
@@ -17825,7 +19153,25 @@
       ],
       "memory_cue": "অযৌনে একেবারেই variation নেই বলা ঠিক নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Comparison between different types of reproductive systems",
+      "overview_en": "যৌন ও অযৌন প্রজননে সময়,জনকের প্রয়োজন ও বৈচিত্র্য আলাদা হতে পারে।",
+      "memory_cue_en": "It is not correct to say that there is absolutely no variation in asexuality.",
+      "description_blocks_en": [
+        {
+          "text": "Asexually similar groups can grow rapidly. Genetic recombination occurs in sex; Mutation can introduce new changes in both methods.",
+          "pdf_page": 253,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_12_2_recall01",
+          "question": "যৌন প্রজননে বৈচিত্র্যের একটি উৎস কী?",
+          "answer": "Recombination in Meiosis."
+        }
+      ]
     },
     {
       "number": "12.3",
@@ -18024,7 +19370,25 @@
       ],
       "memory_cue": "প্রযুক্তি অনুযায়ী offspring-এর পরিচয় বিচার।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Concept of artificial insemination",
+      "overview_en": "In artificial reproduction, humans reproduce in a controlled manner.",
+      "memory_cue_en": "Judging the identity of the offspring according to technology.",
+      "description_blocks_en": [
+        {
+          "text": "There are vegetative techniques like cutting, grafting or tissue culture. Not all methods give the same genetic results even with the same goal.",
+          "pdf_page": 254,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_12_3_recall01",
+          "question": "In grafting, the genome of stock and scion are completely mixed?",
+          "answer": "Not in general."
+        }
+      ]
     },
     {
       "number": "12.4",
@@ -18237,7 +19601,25 @@
       ],
       "memory_cue": "cross করার পর selection লাগে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Hybridization of plants",
+      "overview_en": "In hybridization, the gametes of the selected parents are combined to bring about the desired combination.",
+      "memory_cue_en": "Selection takes place after crossing.",
+      "description_blocks_en": [
+        {
+          "text": "পরাগ নিয়ন্ত্রণ,অনাকাঙ্ক্ষিত pollination রোধ ও offspring মূল্যায়ন জরুরি। প্রতিটি hybrid-এ কাঙ্ক্ষিত সব ধর্ম নিশ্চিত নয়।",
+          "pdf_page": 255,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_12_4_recall01",
+          "question": "emasculation-এর উদ্দেশ্য কী?",
+          "answer": "Prevent unwanted self-pollination in selected flowers."
+        }
+      ]
     },
     {
       "number": "12.5",
@@ -18514,7 +19896,25 @@
       ],
       "memory_cue": "দ্রুত বিস্তার ও স্বাস্থ্যমান একসঙ্গে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Importance of artificial insemination",
+      "overview_en": "Artificial propagation helps to grow plants with specific qualities faster in agriculture.",
+      "memory_cue_en": "দ্রুত বিস্তার ও স্বাস্থ্যমান একসঙ্গে।",
+      "description_blocks_en": [
+        {
+          "text": "Vegetative methods can maintain quality, but can also spread disease. Utility depends on species and management.",
+          "pdf_page": 257,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_12_5_recall01",
+          "question": "একই ভালো জাত cloning-এর সুবিধা কী?",
+          "answer": "নির্বাচিত genotype দ্রুত বাড়ানো।"
+        }
+      ]
     },
     {
       "number": "13.1",
@@ -18716,7 +20116,25 @@
       ],
       "memory_cue": "sterile culture থেকে স্বাভাবিক পরিবেশে ধীরে অভিযোজন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Steps in tissue culture technique",
+      "overview_en": "tissue culture-এ ছোট explant থেকে নিয়ন্ত্রিত মাধ্যমে উদ্ভিদ তৈরি করা হয়।",
+      "memory_cue_en": "Slow adaptation from sterile culture to normal environment.",
+      "description_blocks_en": [
+        {
+          "text": "Sterilization, culture, shoot-root development and acclimatization are separate steps. Moving abroad requires adaptation to the environment.",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_13_1_recall01",
+          "question": "acclimatization কেন প্রয়োজন?",
+          "answer": "To adapt to outside environment from controlled culture."
+        }
+      ]
     },
     {
       "number": "13.2",
@@ -18954,7 +20372,25 @@
       ],
       "memory_cue": "transfer,expression ও কার্যকারিতা আলাদা যাচাই।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "জেনেটিক ইঞ্জিনিয়ারিং এর ধাপসমূহ",
+      "overview_en": "জিনপ্রকৌশলে DNA পরিবর্তন ও তার ফল যাচাই করা হয়।",
+      "memory_cue_en": "transfer,expression ও কার্যকারিতা আলাদা যাচাই।",
+      "description_blocks_en": [
+        {
+          "text": "Gene collection, transfer to suitable vector/method, selection and expression analysis are conceptual steps. The presence of a marker is not always absolute proof of the desired function.",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_13_2_recall01",
+          "question": "What is the role of vector?",
+          "answer": "DNA বহন বা স্থানান্তরে সাহায্য।"
+        }
+      ]
     },
     {
       "number": "13.3",
@@ -19181,7 +20617,25 @@
       ],
       "memory_cue": "gene-এর উৎস ও সম্পূর্ণ জীব স্থানান্তর এক নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Recombinant DNA technology in insulin and Bt-eggplant preparation",
+      "overview_en": "recombinant DNA দিয়ে নির্দিষ্ট protein বা বৈশিষ্ট্য প্রকাশ করানো যায়।",
+      "memory_cue_en": "Gene source and whole organism transfer are not the same.",
+      "description_blocks_en": [
+        {
+          "text": "Insulin production requires gene expression and purification in a suitable host. In Bt-eggplant, proteins from specific genes of bacterial origin are expressed against target pests.",
+          "pdf_page": 268,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_13_3_recall01",
+          "question": "What is the full source-name of Bt?",
+          "answer": "Bacillus thuringiensis।"
+        }
+      ]
     },
     {
       "number": "14.1",
@@ -19346,7 +20800,25 @@
       ],
       "memory_cue": "community-তে জীব, ecosystem-এ অজীবও।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "প্রজাতি, জীবগোষ্ঠী ও জীবসম্প্রদায়",
+      "overview_en": "species,population ও community জীবসমষ্টির ভিন্ন স্তর।",
+      "memory_cue_en": "community-তে জীব, ecosystem-এ অজীবও।",
+      "description_blocks_en": [
+        {
+          "text": "একই অঞ্চলের একই species-এর সদস্য population; বহু species-এর population মিলে community। ecosystem-এ অজীব পরিবেশও থাকে।",
+          "pdf_page": 276,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_14_1_recall01",
+          "question": "An example of a level of all rui in a pond?",
+          "answer": "একটি population।"
+        }
+      ]
     },
     {
       "number": "14.2",
@@ -19437,7 +20909,25 @@
       },
       "memory_cue": "সংখ্যা, জীবভর ও শক্তির পিরামিড এক নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ইকোলজিক্যাল পিরামিডের প্রকারভেদ",
+      "overview_en": "An ecological pyramid compares the number, biomass or energy of different nutrient levels.",
+      "memory_cue_en": "সংখ্যা, জীবভর ও শক্তির পিরামিড এক নয়।",
+      "description_blocks_en": [
+        {
+          "text": "সংখ্যা ও জীবভরের পিরামিড পরিবেশভেদে উল্টো হতে পারে। নির্দিষ্ট সময়প্রতি শক্তিপ্রবাহের পিরামিডে পরবর্তী স্তরে ব্যবহারযোগ্য শক্তি কমে।",
+          "pdf_page": 276,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_14_2_recall01",
+          "question": "Why is the pyramid of energy usually straight?",
+          "answer": "প্রতি স্তরে শ্বসন ও অন্যান্য প্রক্রিয়ায় শক্তি ছড়িয়ে পড়ে, সব শক্তি পরের স্তরে যায় না।"
+        }
+      ]
     },
     {
       "number": "14.3",
@@ -19691,7 +21181,25 @@
       ],
       "memory_cue": "পরিবেশের চাপ → বৈশিষ্ট্যের সুবিধা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Comparison of adaptation processes of organisms in aquatic, frozen and saline environments",
+      "overview_en": "Genetic traits associated with survival and reproduction in adaptive environments.",
+      "memory_cue_en": "পরিবেশের চাপ → বৈশিষ্ট্যের সুবিধা।",
+      "description_blocks_en": [
+        {
+          "text": "Ion control can be important in water flotation, frozen water storage and saline environments. Not all organisms take the same strategy.",
+          "pdf_page": 276,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_14_3_recall01",
+          "question": "xerophyte-এ পাতা ছোট হওয়ার সুবিধা কী?",
+          "answer": "পানিহ্রাস কমাতে সাহায্য।"
+        }
+      ]
     },
     {
       "number": "14.4",
@@ -19949,7 +21457,25 @@
       ],
       "memory_cue": "জলবায়ু-প্রধান vegetation-এর সম্পর্ক।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Different types of biomes",
+      "overview_en": "biome Large climatic and major biological ecological region.",
+      "memory_cue_en": "জলবায়ু-প্রধান vegetation-এর সম্পর্ক।",
+      "description_blocks_en": [
+        {
+          "text": "Temperature and rainfall are associated with plant type. Local ecosystems can vary even within the same biome.",
+          "pdf_page": 281,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_14_4_recall01",
+          "question": "desert-এ প্রধান সীমাবদ্ধ উপাদান কী?",
+          "answer": "Availability of water."
+        }
+      ]
     },
     {
       "number": "14.5",
@@ -20199,7 +21725,25 @@
       ],
       "memory_cue": "বনের নামের সঙ্গে পরিবেশ মেলাও।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Characteristics and major flora of different forest areas of Bangladesh",
+      "overview_en": "In the forests of Bangladesh, vegetation changes with climate, soil and salinity.",
+      "memory_cue_en": "Match the environment with the name of the forest.",
+      "description_blocks_en": [
+        {
+          "text": "mangrove,পাহাড়ি ও শালবনের বৈশিষ্ট্য আলাদা। অঞ্চল শনাক্তে মাটি,জল ও প্রধান vegetation একসঙ্গে দেখো।",
+          "pdf_page": 283,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_14_5_recall01",
+          "question": "সুন্দরবন কোন ধরনের বন?",
+          "answer": "Mangrove or tidal salt tolerant forest."
+        }
+      ]
     },
     {
       "number": "14.6",
@@ -20421,7 +21965,25 @@
       ],
       "memory_cue": "অভিযোজন speciesভেদে আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "উপকূলীয় বনাঞ্চল উপযোগী উদ্ভিদের বৈশিষ্ট্য",
+      "overview_en": "Coastal plants have to cope with the stress of salt, tides and low-oxygen soils.",
+      "memory_cue_en": "Adaptations differ from species to species.",
+      "description_blocks_en": [
+        {
+          "text": "শ্বাসমূল,বিশেষ root support বা salt control ভিন্ন species-এ দেখা যায়। সব mangrove-এ সব অভিযোজন থাকে না।",
+          "pdf_page": 286,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_14_6_recall01",
+          "question": "What is a function of respiration?",
+          "answer": "অক্সিজেনস্বল্প মাটিতে gas exchange-এ সাহায্য।"
+        }
+      ]
     },
     {
       "number": "14.7",
@@ -20630,7 +22192,25 @@
       ],
       "memory_cue": "স্থানউপযোগী বন, শুধু গাছের সংখ্যা নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Need for afforestation in coastal areas",
+      "overview_en": "Coastal forests contribute to soil stability, habitat and mitigation of storm impacts.",
+      "memory_cue_en": "Spatial forests, not just the number of trees.",
+      "description_blocks_en": [
+        {
+          "text": "ভুল species বা স্থান বেছে লাগালে প্রত্যাশিত ফল নাও আসতে পারে। স্থানীয় পরিবেশ ও জীববৈচিত্র্য বিবেচনায় restoration দরকার।",
+          "pdf_page": 288,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_14_7_recall01",
+          "question": "How does the root network help reduce erosion?",
+          "answer": "Influences soil retention and flow speed."
+        }
+      ]
     },
     {
       "number": "14.8",
@@ -20829,7 +22409,25 @@
       ],
       "memory_cue": "ঝুঁকির কারণ ও বিস্তৃতির মাত্রা স্পষ্ট করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Endangered species, causes of extinction and need for conservation of endangered species",
+      "overview_en": "Extinction risk can increase with habitat loss, over-harvesting, pollution and other changes.",
+      "memory_cue_en": "ঝুঁকির কারণ ও বিস্তৃতির মাত্রা স্পষ্ট করো।",
+      "description_blocks_en": [
+        {
+          "text": "একটি species হারালে সম্পর্কিত ecological function-ও প্রভাবিত হয়। স্থানীয় বিলুপ্তি ও বৈশ্বিক বিলুপ্তি আলাদা।",
+          "pdf_page": 290,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_14_8_recall01",
+          "question": "Is the species extinct in the world if it is lost from a region?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "14.9",
@@ -21027,7 +22625,25 @@
       ],
       "memory_cue": "জীবের সঙ্গে habitat ও genetic diversity রক্ষা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "জীববৈচিত্র্য সংরক্ষণ পদ্ধতি ও গুরুত্ব",
+      "overview_en": "সংরক্ষণে আবাসভিত্তিক ও বাইরের নিয়ন্ত্রিত পদ্ধতি মিলিয়ে কাজ হয়।",
+      "memory_cue_en": "জীবের সঙ্গে habitat ও genetic diversity রক্ষা।",
+      "description_blocks_en": [
+        {
+          "text": "In situ may have natural ecosystems and ex situ may have seed bank or breeding support. No single system addresses all risks.",
+          "pdf_page": 293,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_14_9_recall01",
+          "question": "seed bank সাধারণত কোন ধরনের সংরক্ষণ?",
+          "answer": "Ex situ।"
+        }
+      ]
     },
     {
       "number": "14.10",
@@ -21300,7 +22916,25 @@
       ],
       "memory_cue": "সচেতনতা থেকে মাপযোগ্য কাজ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Awareness about conservation of endangered species",
+      "overview_en": "Conservation-awareness requires accurate information, local participation and effective action.",
+      "memory_cue_en": "সচেতনতা থেকে মাপযোগ্য কাজ।",
+      "description_blocks_en": [
+        {
+          "text": "species-এর পরিচয় ও হুমকি যাচাই করো। পুরোনো population বা threat status-কে বর্তমান তথ্য না দেখে অপরিবর্তিত ধরো না।",
+          "pdf_page": 297,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_14_10_recall01",
+          "question": "কোনো species-এর বর্তমান অবস্থা কীভাবে যাচাই করবে?",
+          "answer": "With reliable up-to-date conservation assessments and local information."
+        }
+      ]
     }
   ],
   "source_math_regions": [

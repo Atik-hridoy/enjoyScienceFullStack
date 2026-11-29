@@ -6,6 +6,7 @@
   "pdf_page_end": 131,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "অণুজীব",
   "book_id": "hsc_bou_biology_paper_1_bn",
   "lessons": [
     {
@@ -243,7 +244,25 @@
       ],
       "memory_cue": "shape একটি পরিচয়-লক্ষণ, পূর্ণ পরিচয় নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Classification of bacteria based on cell size",
+      "overview_en": "Bacteria can be classified by shape into cocci, bacilli and spiral-like groups.",
+      "memory_cue_en": "shape is an identity, not a full identity.",
+      "description_blocks_en": [
+        {
+          "text": "আকৃতি ও কোষের arrangement আলাদা বৈশিষ্ট্য। শুধু shape দেখে species নিশ্চিত করা যায় না।",
+          "pdf_page": 117,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_6_1_recall01",
+          "question": "গোলাকার ব্যাকটেরিয়াকে কী বলে?",
+          "answer": "Coccus; cocci in plural."
+        }
+      ]
     },
     {
       "number": "6.2",
@@ -489,6 +508,24 @@
       "formula_ids": [],
       "external_reference_ids": [
         "mesosome_1981"
+      ],
+      "title_en": "ব্যাকটেরিয়ার গঠন ও জনন",
+      "overview_en": "Bacteria have nucleoid, ribosome and membrane; No true membranous nucleus.",
+      "memory_cue_en": "Revised the old functional organelle concept with the mesosome.",
+      "description_blocks_en": [
+        {
+          "text": "Binary fission is common reproduction. The interpretation of artefacts in microscopy preparations should be viewed in older books rather than treating the mesosome as a normal organelle.",
+          "pdf_page": 119,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_6_2_recall01",
+          "question": "What is plasmid in bacteria?",
+          "answer": "A small piece of DNA outside the main chromosome."
+        }
       ]
     },
     {
@@ -729,7 +766,25 @@
       ],
       "memory_cue": "প্রজাতি ও কাজভেদে প্রভাব।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Importance of bacteria",
+      "overview_en": "Bacteria play both beneficial and harmful roles in the environment, food and industry.",
+      "memory_cue_en": "প্রজাতি ও কাজভেদে প্রভাব।",
+      "description_blocks_en": [
+        {
+          "text": "পচন, nitrogen cycle ও fermentation-এর ভিন্ন ধাপে কাজ করে। সব ব্যাকটেরিয়া pathogen নয়।",
+          "pdf_page": 124,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_6_3_recall01",
+          "question": "সব ব্যাকটেরিয়া ধ্বংস করা পরিবেশের জন্য ভালো?",
+          "answer": "No; There are many essential roles."
+        }
+      ]
     },
     {
       "number": "6.4",
@@ -968,6 +1023,24 @@
       "formula_ids": [],
       "external_reference_ids": [
         "eppo_rice_blight"
+      ],
+      "title_en": "ধান গাছের ব্লাইট রোগের কারণ, লক্ষণ, প্রতিকার ও প্রতিরোধ",
+      "overview_en": "Bacterial blight of rice is caused by Xanthomonas oryzae pv. oryzae.",
+      "memory_cue_en": "রোগজীবাণু ও লক্ষণ আলাদা করে চেনো।",
+      "description_blocks_en": [
+        {
+          "text": "Symptoms like discoloration and wilting of leaves are seen. Concepts of host resistance and appropriate field management are important in prevention.",
+          "pdf_page": 127,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_6_4_recall01",
+          "question": "এটি ভাইরাস না ব্যাকটেরিয়াজনিত রোগ?",
+          "answer": "ব্যাকটেরিয়াজনিত।"
+        }
       ]
     },
     {
@@ -1191,7 +1264,25 @@
       ],
       "memory_cue": "চিহ্নিত চিত্রে যা দেখা যায় সেটাই আঁকো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Practical – Identification and drawing of bacteria",
+      "overview_en": "The shape and arrangement of the bacteria on the slide is observed.",
+      "memory_cue_en": "চিহ্নিত চিত্রে যা দেখা যায় সেটাই আঁকো।",
+      "description_blocks_en": [
+        {
+          "text": "উপযুক্ত magnification ও contrast দরকার। স্থায়ী slide বা অনুমোদিত শিক্ষণনমুনায় দেখা shape থেকে পূর্ণ species diagnosis করা যায় না।",
+          "pdf_page": 129,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_6_5_recall01",
+          "question": "bacillus বলতে কী আকৃতি বোঝায়?",
+          "answer": "rod shaped"
+        }
+      ]
     }
   ]
 }

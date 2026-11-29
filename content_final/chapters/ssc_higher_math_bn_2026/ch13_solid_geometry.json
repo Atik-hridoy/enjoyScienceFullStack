@@ -1,0 +1,1367 @@
+{
+  "chapter_id": "ssc_higher_math_bn_2026_ch13",
+  "number": "13",
+  "title": "ঘন জ্যামিতি",
+  "pdf_page_start": 292,
+  "pdf_page_end": 310,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "title_en": "Solid Geometry",
+  "key_formulas": [
+    "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+    "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+    "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2"
+  ],
+  "book_id": "ssc_higher_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch13_concept01",
+      "chapter_id": "ssc_higher_math_bn_2026_ch13",
+      "number": "13.1",
+      "title": "ঘনবস্তুর পৃষ্ঠতল ও আয়তন",
+      "pdf_page_start": 292,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 310,
+      "overview": "ঘনবস্তুর পৃষ্ঠতল দৃশ্যমান তলগুলোর ক্ষেত্রফল এবং আয়তন অন্তর্গত স্থান।",
+      "description_blocks": [
+        {
+          "text": "সমন্বিত বস্তুকে পরিচিত অংশে ভাঙো। যুক্ত অংশের গোপন তল মোট বাহ্যিক পৃষ্ঠতলে গোনা যাবে না।",
+          "pdf_page": 292,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বর্গ একক ও ঘন একক আলাদা।",
+          "pdf_page": 292,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "৯৮ ঘনবস্তুর প্রতীকীয় চিত্র অঙ্কন করতে পারবে;",
+          "pdf_page": 292
+        },
+        {
+          "text": "৯» ঘন জ্যামিতির ধারণা প্রয়োগ করে সমস্যা সমাধান করতে পারবে;",
+          "pdf_page": 292
+        },
+        {
+          "text": "> যৌগিক ঘনবস্তুর আয়তন ও পৃষ্ঠতলের ক্ষেত্রফল পরিমাপ করতে পারবে;",
+          "pdf_page": 292
+        },
+        {
+          "text": "> ঘন জ্যামিতির ধারণা ব্যবহারিক ক্ষেত্রে প্রয়োগ করতে পারবে।",
+          "pdf_page": 292
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch13_concept01_recall01",
+          "question": "লম্ব মাপ দ্বিগুণ হলে সদৃশ ঘনবস্তুর আয়তন কত গুণ?",
+          "answer": "আট গুণ।",
+          "source_pdf_page": 292,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch13_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0292.webp",
+      "source_pdf_pages": [
+        292,
+        293,
+        297,
+        298,
+        299
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0298_01",
+        "ssc_higher_math_bn_2026_eq_p0299_01",
+        "ssc_higher_math_bn_2026_eq_p0300_01",
+        "ssc_higher_math_bn_2026_eq_p0301_01",
+        "ssc_higher_math_bn_2026_eq_p0301_02",
+        "ssc_higher_math_bn_2026_eq_p0302_01",
+        "ssc_higher_math_bn_2026_eq_p0302_02",
+        "ssc_higher_math_bn_2026_eq_p0303_01",
+        "ssc_higher_math_bn_2026_eq_p0303_02",
+        "ssc_higher_math_bn_2026_eq_p0304_01",
+        "ssc_higher_math_bn_2026_eq_p0304_02",
+        "ssc_higher_math_bn_2026_eq_p0305_01",
+        "ssc_higher_math_bn_2026_eq_p0306_01",
+        "ssc_higher_math_bn_2026_eq_p0307_01",
+        "ssc_higher_math_bn_2026_eq_p0307_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ঘন জ্যামিতিতেও বিন্দু, রেখা ও তলকে মৌলিক ধারণা হিসেবে গ্রহণ করা হয়।",
+            "pdf_page": 292,
+            "bbox_normalized": [
+              0.09448,
+              0.64263,
+              0.88897,
+              0.69158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমতল (Plane surface): কোনো তলের উপরস্থ যেকোনো দুটি বিন্দুর সংযোজক সরলরেখা সম্পূর্ণরূপে এ তলের উপর অবস্থিত হলে, এ তলকে সমতল বলা হয়।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.15724,
+              0.40053,
+              0.89655,
+              0.51789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই তলগুলো ঘনবস্তুর তল বা পৃষ্ঠতল (surface) এবং এদের দুটি সমতল যে রেখায় ছেদ করে, তাকে এঁ ঘনবস্তুর ধার (edge) বলা হয়।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.1,
+              0.59316,
+              0.89931,
+              0.73316
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে সামান্তরিক ঘনবস্তুর পৃষ্ঠতলগুলো আয়তক্ষেত্র, তাকে আয়তাকার ঘনবস্তু বলা হয়।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.15862,
+              0.40158,
+              0.89724,
+              0.53789
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে আয়তাকার ঘনবস্তুর পৃষ্ঠতলগুলো বর্ণক্ষেত্র, তাকে ঘনক বলা হয়।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.15862,
+              0.40158,
+              0.89724,
+              0.53789
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে ঘনবস্তুর দুই প্রান্ত সর্বসম ও সমান্তরাল বহুভুজ দ্বারা আবদ্ধ এবং অন্য তলগুলো সামান্তরিক তাকে প্রিজম বলে।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.15586,
+              0.50895,
+              0.89931,
+              0.64842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ঘন জ্যামিতিতেও বিন্দু, রেখা ও তলকে মৌলিক ধারণা হিসেবে গ্রহণ করা হয়।",
+            "pdf_page": 292,
+            "bbox_normalized": [
+              0.09448,
+              0.64263,
+              0.88897,
+              0.69158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমতল (Plane surface): কোনো তলের উপরস্থ যেকোনো দুটি বিন্দুর সংযোজক সরলরেখা সম্পূর্ণরূপে এ তলের উপর অবস্থিত হলে, এ তলকে সমতল বলা হয়।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.15724,
+              0.40053,
+              0.89655,
+              0.51789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই তলগুলো ঘনবস্তুর তল বা পৃষ্ঠতল (surface) এবং এদের দুটি সমতল যে রেখায় ছেদ করে, তাকে এঁ ঘনবস্তুর ধার (edge) বলা হয়।",
+            "pdf_page": 297,
+            "bbox_normalized": [
+              0.1,
+              0.59316,
+              0.89931,
+              0.73316
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে সামান্তরিক ঘনবস্তুর পৃষ্ঠতলগুলো আয়তক্ষেত্র, তাকে আয়তাকার ঘনবস্তু বলা হয়।",
+            "pdf_page": 298,
+            "bbox_normalized": [
+              0.15862,
+              0.40158,
+              0.89724,
+              0.53789
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যে ঘনবস্তুর দুই প্রান্ত সর্বসম ও সমান্তরাল বহুভুজ দ্বারা আবদ্ধ এবং অন্য তলগুলো সামান্তরিক তাকে প্রিজম বলে।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.15586,
+              0.50895,
+              0.89931,
+              0.64842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বর্গ একক ও ঘন একক আলাদা।"
+      ],
+      "memory_cue": "বর্গ একক ও ঘন একক আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "ঘনবস্তুর পৃষ্ঠতল ও আয়তন",
+      "overview_en": "ঘনবস্তুর পৃষ্ঠতল দৃশ্যমান তলগুলোর ক্ষেত্রফল এবং আয়তন অন্তর্গত স্থান।",
+      "memory_cue_en": "Square units and cubic units are different.",
+      "description_blocks_en": [
+        {
+          "text": "সমন্বিত বস্তুকে পরিচিত অংশে ভাঙো। যুক্ত অংশের গোপন তল মোট বাহ্যিক পৃষ্ঠতলে গোনা যাবে না।",
+          "pdf_page": 292,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch13_concept01_recall01",
+          "question": "লম্ব মাপ দ্বিগুণ হলে সদৃশ ঘনবস্তুর আয়তন কত গুণ?",
+          "answer": "আট গুণ।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Triangle Area Formulas",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadrilateral & Circle Area",
+            "bn": "চতুর্ভুজ ও বৃত্তের ক্ষেত্রফল"
+          },
+          "expression": "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+          "breakdown": [
+            {
+              "symbol": "d_1, d_2, r",
+              "meaning": {
+                "en": "Diagonals and radius",
+                "bn": "কর্ণ ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "3D Solid Volumes & Areas",
+            "bn": "ঘনবস্তুর আয়তন ও পৃষ্ঠতল"
+          },
+          "expression": "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2",
+          "breakdown": [
+            {
+              "symbol": "r, h",
+              "meaning": {
+                "en": "Radius and height",
+                "bn": "ব্যাসার্ধ ও উচ্চতা"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch13_concept01_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-16.1",
+          "statement": {
+            "bn": "একটি ত্রিভুজের বাহুগুলো 5 cm, 12 cm ও 13 cm হলে ক্ষেত্রফল কত? এবং r=7 cm, h=10 cm সিলিন্ডারের আয়তন কত?",
+            "en": "Find the area of a triangle with sides 5 cm, 12 cm, 13 cm, and the volume of a cylinder with r=7 cm, h=10 cm."
+          },
+          "hint": {
+            "bn": "5²+12²=13² (সমকোণী) এবং V = πr²h।",
+            "en": "Note 5²+12²=13² (right triangle) and V = πr²h."
+          },
+          "solution_steps": {
+            "bn": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ],
+            "en": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ]
+          },
+          "answer": {
+            "bn": "30 cm² এবং 1539.38 cm³",
+            "en": "30 cm² and 1539.38 cm³"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch13_concept02",
+      "chapter_id": "ssc_higher_math_bn_2026_ch13",
+      "number": "13.2",
+      "title": "পিরামিড",
+      "pdf_page_start": 300,
+      "heading_line": 13,
+      "heading_bbox": [
+        0.13241,
+        0.43263,
+        0.32483,
+        0.45263
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 303,
+      "overview": "পিরামিডের আয়তন একই ভূমি ও উচ্চতার প্রিজমের এক-তৃতীয়াংশ।",
+      "description_blocks": [
+        {
+          "text": "লম্ব উচ্চতা ও পার্শ্বতলের তির্যক উচ্চতা আলাদা। নিয়মিত পিরামিডের পাশের ত্রিভুজগুলোর ক্ষেত্রফল যোগে পার্শ্বতল পাওয়া যায়।",
+          "pdf_page": 300,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আয়তনে লম্ব উচ্চতা।",
+          "pdf_page": 300,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch13_concept02_recall01",
+          "question": "ভূমির ক্ষেত্রফল B ও উচ্চতা h হলে আয়তন কত?",
+          "answer": "Bh/৩।",
+          "source_pdf_page": 300,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch13_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0300.webp",
+      "source_pdf_pages": [
+        300,
+        301
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0300_01",
+        "ssc_higher_math_bn_2026_eq_p0301_01",
+        "ssc_higher_math_bn_2026_eq_p0301_02",
+        "ssc_higher_math_bn_2026_eq_p0302_01",
+        "ssc_higher_math_bn_2026_eq_p0302_02",
+        "ssc_higher_math_bn_2026_eq_p0303_01",
+        "ssc_higher_math_bn_2026_eq_p0303_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ভূমি যেকোনো আকারের ASS এবং তার পার্শতলগুলোও যেকোনো ধরনের ত্রিভুজ হা কার তুলো wm ব্রিভুজ হলে তাকে সুষম পিরামিড বলা হয়।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.15448,
+              0.70368,
+              0.89931,
+              0.84421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শীর্ষবিন্দু ও ভূমির যেকোনো কৌণিক বিন্দুর সংযোজক রেখাকে পিরামিডের ধার বলে।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.15448,
+              0.70368,
+              0.89931,
+              0.84421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শীর্ষ হতে ভূমির উপর অঙ্কিত লম্বদৈর্ঘ্কে পিরামিডের উচ্চতা বলা হয়।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.15448,
+              0.70368,
+              0.89931,
+              0.84421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে আমরা পিরামিড বলতে সচরাচর বর্গাকার ভূমির উপর অবস্থিত চারটি সর্বসম ত্রিভুজ দ্বারা বেষ্টিত ঘনবস্তুকেই বুঝি।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.15448,
+              0.70368,
+              0.89931,
+              0.84421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো সমকোণী ত্রিভুজের সমকোণ সংলগ্ন একটি বাহুকে অক্ষ (axis) ধরে তার চতুর্দিকে ত্রিভুজটিকে একবার ঘুরিয়ে আনলে যে ঘনবস্তু উৎপন্ন হয়, তাকে সমবৃত্তভূমিক কোণক বলা হয়।",
+            "pdf_page": 301,
+            "bbox_normalized": [
+              0.15724,
+              0.88368,
+              0.89586,
+              0.94737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ৩. 10 সে.মি. বাহুবিশিষ্ট বর্গাকার ভূমির উপর অবস্থিত একটি পিরামিডের উচ্চতা 12 সেমি.।",
+            "pdf_page": 301,
+            "bbox_normalized": [
+              0.15724,
+              0.30263,
+              0.89655,
+              0.34526
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ভূমি যেকোনো আকারের ASS এবং তার পার্শতলগুলোও যেকোনো ধরনের ত্রিভুজ হা কার তুলো wm ব্রিভুজ হলে তাকে সুষম পিরামিড বলা হয়।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.15448,
+              0.70368,
+              0.89931,
+              0.84421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শীর্ষবিন্দু ও ভূমির যেকোনো কৌণিক বিন্দুর সংযোজক রেখাকে পিরামিডের ধার বলে।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.15448,
+              0.70368,
+              0.89931,
+              0.84421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "শীর্ষ হতে ভূমির উপর অঙ্কিত লম্বদৈর্ঘ্কে পিরামিডের উচ্চতা বলা হয়।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.15448,
+              0.70368,
+              0.89931,
+              0.84421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে আমরা পিরামিড বলতে সচরাচর বর্গাকার ভূমির উপর অবস্থিত চারটি সর্বসম ত্রিভুজ দ্বারা বেষ্টিত ঘনবস্তুকেই বুঝি।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.15448,
+              0.70368,
+              0.89931,
+              0.84421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "শীর্ষবিন্দু ও ভূমির যেকোনো কৌণিক বিন্দুর সংযোজক রেখাকে পিরামিডের ধার বলে।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.15448,
+              0.70368,
+              0.89931,
+              0.84421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে আমরা পিরামিড বলতে সচরাচর বর্গাকার ভূমির উপর অবস্থিত চারটি সর্বসম ত্রিভুজ দ্বারা বেষ্টিত ঘনবস্তুকেই বুঝি।",
+            "pdf_page": 300,
+            "bbox_normalized": [
+              0.15448,
+              0.70368,
+              0.89931,
+              0.84421
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আয়তনে লম্ব উচ্চতা।"
+      ],
+      "memory_cue": "আয়তনে লম্ব উচ্চতা।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "The pyramid",
+      "overview_en": "The volume of the pyramid is one-third of a prism of the same area and height.",
+      "memory_cue_en": "Perpendicular height to volume.",
+      "description_blocks_en": [
+        {
+          "text": "Vertical height and lateral height are different. The sides of a regular pyramid are found by adding the areas of the side triangles.",
+          "pdf_page": 300,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch13_concept02_recall01",
+          "question": "If the area of ​​the land is B and the height is h, what is the volume?",
+          "answer": "Bh/3."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Quadrilateral & Circle Area",
+            "bn": "চতুর্ভুজ ও বৃত্তের ক্ষেত্রফল"
+          },
+          "expression": "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+          "breakdown": [
+            {
+              "symbol": "d_1, d_2, r",
+              "meaning": {
+                "en": "Diagonals and radius",
+                "bn": "কর্ণ ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "3D Solid Volumes & Areas",
+            "bn": "ঘনবস্তুর আয়তন ও পৃষ্ঠতল"
+          },
+          "expression": "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2",
+          "breakdown": [
+            {
+              "symbol": "r, h",
+              "meaning": {
+                "en": "Radius and height",
+                "bn": "ব্যাসার্ধ ও উচ্চতা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Triangle Area Formulas",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch13_concept02_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-16.1",
+          "statement": {
+            "bn": "একটি ত্রিভুজের বাহুগুলো 5 cm, 12 cm ও 13 cm হলে ক্ষেত্রফল কত? এবং r=7 cm, h=10 cm সিলিন্ডারের আয়তন কত?",
+            "en": "Find the area of a triangle with sides 5 cm, 12 cm, 13 cm, and the volume of a cylinder with r=7 cm, h=10 cm."
+          },
+          "hint": {
+            "bn": "5²+12²=13² (সমকোণী) এবং V = πr²h।",
+            "en": "Note 5²+12²=13² (right triangle) and V = πr²h."
+          },
+          "solution_steps": {
+            "bn": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ],
+            "en": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ]
+          },
+          "answer": {
+            "bn": "30 cm² এবং 1539.38 cm³",
+            "en": "30 cm² and 1539.38 cm³"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch13_concept03",
+      "chapter_id": "ssc_higher_math_bn_2026_ch13",
+      "number": "13.3",
+      "title": "কোণক",
+      "pdf_page_start": 292,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 310,
+      "overview": "লম্ব বৃত্তাকার কোণকের ভূমি বৃত্ত এবং শীর্ষ একটি বিন্দু।",
+      "description_blocks": [
+        {
+          "text": "তির্যক উচ্চতা l²=r²+h²। আয়তনে h এবং পার্শ্বতলে l ব্যবহার করো।",
+          "pdf_page": 292,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আয়তন πr²h/৩; পার্শ্বতল πrl।",
+          "pdf_page": 292,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "৯৮ ঘনবস্তুর প্রতীকীয় চিত্র অঙ্কন করতে পারবে;",
+          "pdf_page": 292
+        },
+        {
+          "text": "৯» ঘন জ্যামিতির ধারণা প্রয়োগ করে সমস্যা সমাধান করতে পারবে;",
+          "pdf_page": 292
+        },
+        {
+          "text": "> যৌগিক ঘনবস্তুর আয়তন ও পৃষ্ঠতলের ক্ষেত্রফল পরিমাপ করতে পারবে;",
+          "pdf_page": 292
+        },
+        {
+          "text": "> ঘন জ্যামিতির ধারণা ব্যবহারিক ক্ষেত্রে প্রয়োগ করতে পারবে।",
+          "pdf_page": 292
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch13_concept03_recall01",
+          "question": "কোণকের আয়তনে তির্যক উচ্চতা বসানো যাবে?",
+          "answer": "না; লম্ব উচ্চতা লাগে।",
+          "source_pdf_page": 292,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch13_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0292.webp",
+      "source_pdf_pages": [
+        292,
+        293,
+        301,
+        305
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0298_01",
+        "ssc_higher_math_bn_2026_eq_p0299_01",
+        "ssc_higher_math_bn_2026_eq_p0300_01",
+        "ssc_higher_math_bn_2026_eq_p0301_01",
+        "ssc_higher_math_bn_2026_eq_p0301_02",
+        "ssc_higher_math_bn_2026_eq_p0302_01",
+        "ssc_higher_math_bn_2026_eq_p0302_02",
+        "ssc_higher_math_bn_2026_eq_p0303_01",
+        "ssc_higher_math_bn_2026_eq_p0303_02",
+        "ssc_higher_math_bn_2026_eq_p0304_01",
+        "ssc_higher_math_bn_2026_eq_p0304_02",
+        "ssc_higher_math_bn_2026_eq_p0305_01",
+        "ssc_higher_math_bn_2026_eq_p0306_01",
+        "ssc_higher_math_bn_2026_eq_p0307_01",
+        "ssc_higher_math_bn_2026_eq_p0307_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ঘন জ্যামিতিতেও বিন্দু, রেখা ও তলকে মৌলিক ধারণা হিসেবে গ্রহণ করা হয়।",
+            "pdf_page": 292,
+            "bbox_normalized": [
+              0.09448,
+              0.64263,
+              0.88897,
+              0.69158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমতল (Plane surface): কোনো তলের উপরস্থ যেকোনো দুটি বিন্দুর সংযোজক সরলরেখা সম্পূর্ণরূপে এ তলের উপর অবস্থিত হলে, এ তলকে সমতল বলা হয়।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.15724,
+              0.40053,
+              0.89655,
+              0.51789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সিমেন্ট দিয়ে নির্মিত বা মোজাইককৃত ঘরের মেঝেকে আমরা সমতল বলে থাকি।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.15724,
+              0.40053,
+              0.89655,
+              0.51789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রষ্টব্য: অন্য কিছু উল্লেখ না থাকলে ঘন জ্যমিতিতে রেখা বা দৈর্ঘ্য এবং তলের বিস্তার অসীম (infinite) বা অনির্দিষ্ট মনে করা হয়।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.15448,
+              0.52158,
+              0.89793,
+              0.61526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো সমকোণী ত্রিভুজের সমকোণ সংলগ্ন একটি বাহুকে অক্ষ (axis) ধরে তার চতুর্দিকে ত্রিভুজটিকে একবার ঘুরিয়ে আনলে যে ঘনবস্তু উৎপন্ন হয়, তাকে সমবৃত্তভূমিক কোণক বলা হয়।",
+            "pdf_page": 301,
+            "bbox_normalized": [
+              0.15724,
+              0.88368,
+              0.89586,
+              0.94737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ) একটি অর্ধগোলকের ব্যাসার্ধ ও একটি সমবৃত্তভূমিক কোণকের ভূমির ব্যাসার্ধ সমান হলে এবং কোণকটিকে অর্গোলকের উপর বসালে একটি নতুন ঘনবস্তু সৃষ্টি হয়।",
+            "pdf_page": 305,
+            "bbox_normalized": [
+              0.17034,
+              0.85105,
+              0.87724,
+              0.89789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ঘন জ্যামিতিতেও বিন্দু, রেখা ও তলকে মৌলিক ধারণা হিসেবে গ্রহণ করা হয়।",
+            "pdf_page": 292,
+            "bbox_normalized": [
+              0.09448,
+              0.64263,
+              0.88897,
+              0.69158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমতল (Plane surface): কোনো তলের উপরস্থ যেকোনো দুটি বিন্দুর সংযোজক সরলরেখা সম্পূর্ণরূপে এ তলের উপর অবস্থিত হলে, এ তলকে সমতল বলা হয়।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.15724,
+              0.40053,
+              0.89655,
+              0.51789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সিমেন্ট দিয়ে নির্মিত বা মোজাইককৃত ঘরের মেঝেকে আমরা সমতল বলে থাকি।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.15724,
+              0.40053,
+              0.89655,
+              0.51789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রষ্টব্য: অন্য কিছু উল্লেখ না থাকলে ঘন জ্যমিতিতে রেখা বা দৈর্ঘ্য এবং তলের বিস্তার অসীম (infinite) বা অনির্দিষ্ট মনে করা হয়।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.15448,
+              0.52158,
+              0.89793,
+              0.61526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সিমেন্ট দিয়ে নির্মিত বা মোজাইককৃত ঘরের মেঝেকে আমরা সমতল বলে থাকি।",
+            "pdf_page": 293,
+            "bbox_normalized": [
+              0.15724,
+              0.40053,
+              0.89655,
+              0.51789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আয়তন πr²h/৩; পার্শ্বতল πrl।"
+      ],
+      "memory_cue": "আয়তন πr²h/৩; পার্শ্বতল πrl।",
+      "formula_ids": [
+        "cone"
+      ],
+      "external_reference_ids": [],
+      "title_en": "the corner",
+      "overview_en": "The base of a right circular angle is the circle and the vertex is a point.",
+      "memory_cue_en": "volume πr²h/3; Lateral πrl.",
+      "description_blocks_en": [
+        {
+          "text": "তির্যক উচ্চতা l²=r²+h²। আয়তনে h এবং পার্শ্বতলে l ব্যবহার করো।",
+          "pdf_page": 292,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch13_concept03_recall01",
+          "question": "কোণকের আয়তনে তির্যক উচ্চতা বসানো যাবে?",
+          "answer": "No; Takes vertical height."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "3D Solid Volumes & Areas",
+            "bn": "ঘনবস্তুর আয়তন ও পৃষ্ঠতল"
+          },
+          "expression": "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2",
+          "breakdown": [
+            {
+              "symbol": "r, h",
+              "meaning": {
+                "en": "Radius and height",
+                "bn": "ব্যাসার্ধ ও উচ্চতা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Triangle Area Formulas",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadrilateral & Circle Area",
+            "bn": "চতুর্ভুজ ও বৃত্তের ক্ষেত্রফল"
+          },
+          "expression": "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+          "breakdown": [
+            {
+              "symbol": "d_1, d_2, r",
+              "meaning": {
+                "en": "Diagonals and radius",
+                "bn": "কর্ণ ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch13_concept03_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-16.1",
+          "statement": {
+            "bn": "একটি ত্রিভুজের বাহুগুলো 5 cm, 12 cm ও 13 cm হলে ক্ষেত্রফল কত? এবং r=7 cm, h=10 cm সিলিন্ডারের আয়তন কত?",
+            "en": "Find the area of a triangle with sides 5 cm, 12 cm, 13 cm, and the volume of a cylinder with r=7 cm, h=10 cm."
+          },
+          "hint": {
+            "bn": "5²+12²=13² (সমকোণী) এবং V = πr²h।",
+            "en": "Note 5²+12²=13² (right triangle) and V = πr²h."
+          },
+          "solution_steps": {
+            "bn": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ],
+            "en": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ]
+          },
+          "answer": {
+            "bn": "30 cm² এবং 1539.38 cm³",
+            "en": "30 cm² and 1539.38 cm³"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch13_concept04",
+      "chapter_id": "ssc_higher_math_bn_2026_ch13",
+      "number": "13.4",
+      "title": "গোলক",
+      "pdf_page_start": 303,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.15655,
+        0.09789,
+        0.29724,
+        0.11526
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 310,
+      "overview": "গোলকের সব পৃষ্ঠবিন্দু কেন্দ্র থেকে সমদূরে।",
+      "description_blocks": [
+        {
+          "text": "পৃষ্ঠতল ৪πr² এবং আয়তন ৪πr³/৩। অর্ধগোলকে বাঁকানো পৃষ্ঠ ও সমতল ভূমি আলাদা করে গোনো।",
+          "pdf_page": 303,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অর্ধগোলকের মোট তল শুধু গোলকের অর্ধেক নয়।",
+          "pdf_page": 303,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch13_concept04_recall01",
+          "question": "অর্ধগোলকের মোট পৃষ্ঠতল কত?",
+          "answer": "৩πr²।",
+          "source_pdf_page": 303,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch13_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0303.webp",
+      "source_pdf_pages": [
+        303,
+        305,
+        306,
+        308,
+        310
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0303_01",
+        "ssc_higher_math_bn_2026_eq_p0303_02",
+        "ssc_higher_math_bn_2026_eq_p0304_01",
+        "ssc_higher_math_bn_2026_eq_p0304_02",
+        "ssc_higher_math_bn_2026_eq_p0305_01",
+        "ssc_higher_math_bn_2026_eq_p0306_01",
+        "ssc_higher_math_bn_2026_eq_p0307_01",
+        "ssc_higher_math_bn_2026_eq_p0307_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো অর্ধবৃত্ত ক্ষেত্রের ব্যাসকে অক্ষ ধরে এ ব্যাসের চতুর্দিকে অর্ধবৃত্ত ক্ষেত্রকে একবার ঘুরিয়ে আনলে যে ঘনবস্তু উৎপন্ন হয় তাকে গোলক বলে।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.15517,
+              0.12316,
+              0.8931,
+              0.19526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ) একটি অর্ধগোলকের ব্যাসার্ধ ও একটি সমবৃত্তভূমিক কোণকের ভূমির ব্যাসার্ধ সমান হলে এবং কোণকটিকে অর্গোলকের উপর বসালে একটি নতুন ঘনবস্তু সৃষ্টি হয়।",
+            "pdf_page": 305,
+            "bbox_normalized": [
+              0.17034,
+              0.85105,
+              0.87724,
+              0.89789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "খ) একটি প্রিজমের ভূমি ও একটি চতুস্তলকের ভূমি সর্বসম হলে এবং চতুস্তলকটিকে প্রিজমের উপর বসালে একটি যৌগিক ঘনবস্তু হয়।",
+            "pdf_page": 305,
+            "bbox_normalized": [
+              0.16966,
+              0.79263,
+              0.89931,
+              0.84
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "খ) গোলকে ব্যবহৃত লোহা দিয়ে একটি নিরেট গোলক তৈরি করা হলো ।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.11724,
+              0.81053,
+              0.8931,
+              0.85105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ গোলকে ব্যবহৃত লোহা দিয়ে একটি নিরেট গোলক তৈরি করা হলো।",
+            "pdf_page": 308,
+            "bbox_normalized": [
+              0.15586,
+              0.50632,
+              0.89793,
+              0.55316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর লোহা থেকে 8 সেমি, দৈর্ঘ্য ও 6 সেমি. ব্যাসের কয়েকটি নিরেট সমবৃত্তভূমিক সিলিন্ডার প্রস্তুত করা হলো।",
+            "pdf_page": 310,
+            "bbox_normalized": [
+              0.11724,
+              0.64053,
+              0.89931,
+              0.77158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো অর্ধবৃত্ত ক্ষেত্রের ব্যাসকে অক্ষ ধরে এ ব্যাসের চতুর্দিকে অর্ধবৃত্ত ক্ষেত্রকে একবার ঘুরিয়ে আনলে যে ঘনবস্তু উৎপন্ন হয় তাকে গোলক বলে।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.15517,
+              0.12316,
+              0.8931,
+              0.19526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ) একটি অর্ধগোলকের ব্যাসার্ধ ও একটি সমবৃত্তভূমিক কোণকের ভূমির ব্যাসার্ধ সমান হলে এবং কোণকটিকে অর্গোলকের উপর বসালে একটি নতুন ঘনবস্তু সৃষ্টি হয়।",
+            "pdf_page": 305,
+            "bbox_normalized": [
+              0.17034,
+              0.85105,
+              0.87724,
+              0.89789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "খ) একটি প্রিজমের ভূমি ও একটি চতুস্তলকের ভূমি সর্বসম হলে এবং চতুস্তলকটিকে প্রিজমের উপর বসালে একটি যৌগিক ঘনবস্তু হয়।",
+            "pdf_page": 305,
+            "bbox_normalized": [
+              0.16966,
+              0.79263,
+              0.89931,
+              0.84
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "খ) গোলকে ব্যবহৃত লোহা দিয়ে একটি নিরেট গোলক তৈরি করা হলো ।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.11724,
+              0.81053,
+              0.8931,
+              0.85105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোনো অর্ধবৃত্ত ক্ষেত্রের ব্যাসকে অক্ষ ধরে এ ব্যাসের চতুর্দিকে অর্ধবৃত্ত ক্ষেত্রকে একবার ঘুরিয়ে আনলে যে ঘনবস্তু উৎপন্ন হয় তাকে গোলক বলে।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.15517,
+              0.12316,
+              0.8931,
+              0.19526
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "খ) গোলকে ব্যবহৃত লোহা দিয়ে একটি নিরেট গোলক তৈরি করা হলো ।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.11724,
+              0.81053,
+              0.8931,
+              0.85105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ গোলকে ব্যবহৃত লোহা দিয়ে একটি নিরেট গোলক তৈরি করা হলো।",
+            "pdf_page": 308,
+            "bbox_normalized": [
+              0.15586,
+              0.50632,
+              0.89793,
+              0.55316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এর লোহা থেকে 8 সেমি, দৈর্ঘ্য ও 6 সেমি. ব্যাসের কয়েকটি নিরেট সমবৃত্তভূমিক সিলিন্ডার প্রস্তুত করা হলো।",
+            "pdf_page": 310,
+            "bbox_normalized": [
+              0.11724,
+              0.64053,
+              0.89931,
+              0.77158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অর্ধগোলকের মোট তল শুধু গোলকের অর্ধেক নয়।"
+      ],
+      "memory_cue": "অর্ধগোলকের মোট তল শুধু গোলকের অর্ধেক নয়।",
+      "formula_ids": [
+        "sphere"
+      ],
+      "external_reference_ids": [],
+      "title_en": "the sphere",
+      "overview_en": "গোলকের সব পৃষ্ঠবিন্দু কেন্দ্র থেকে সমদূরে।",
+      "memory_cue_en": "The total area of ​​a hemisphere is not just half of the sphere.",
+      "description_blocks_en": [
+        {
+          "text": "Surface area is 4πr² and volume is 4πr³/3. Separate curved surfaces and flat surfaces of hemispheres.",
+          "pdf_page": 303,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch13_concept04_recall01",
+          "question": "What is the total surface area of ​​the hemisphere?",
+          "answer": "3πr²."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Triangle Area Formulas",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadrilateral & Circle Area",
+            "bn": "চতুর্ভুজ ও বৃত্তের ক্ষেত্রফল"
+          },
+          "expression": "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+          "breakdown": [
+            {
+              "symbol": "d_1, d_2, r",
+              "meaning": {
+                "en": "Diagonals and radius",
+                "bn": "কর্ণ ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "3D Solid Volumes & Areas",
+            "bn": "ঘনবস্তুর আয়তন ও পৃষ্ঠতল"
+          },
+          "expression": "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2",
+          "breakdown": [
+            {
+              "symbol": "r, h",
+              "meaning": {
+                "en": "Radius and height",
+                "bn": "ব্যাসার্ধ ও উচ্চতা"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch13_concept04_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-16.1",
+          "statement": {
+            "bn": "একটি ত্রিভুজের বাহুগুলো 5 cm, 12 cm ও 13 cm হলে ক্ষেত্রফল কত? এবং r=7 cm, h=10 cm সিলিন্ডারের আয়তন কত?",
+            "en": "Find the area of a triangle with sides 5 cm, 12 cm, 13 cm, and the volume of a cylinder with r=7 cm, h=10 cm."
+          },
+          "hint": {
+            "bn": "5²+12²=13² (সমকোণী) এবং V = πr²h।",
+            "en": "Note 5²+12²=13² (right triangle) and V = πr²h."
+          },
+          "solution_steps": {
+            "bn": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ],
+            "en": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ]
+          },
+          "answer": {
+            "bn": "30 cm² এবং 1539.38 cm³",
+            "en": "30 cm² and 1539.38 cm³"
+          }
+        }
+      ]
+    }
+  ]
+}

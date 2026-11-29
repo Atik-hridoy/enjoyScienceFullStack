@@ -6,6 +6,7 @@
   "pdf_page_end": 291,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "খনিজ সম্পদ: জীবাশ্ম",
   "book_id": "ssc_chemistry_bn_2026",
   "lessons": [
     {
@@ -251,7 +252,25 @@
       ],
       "memory_cue": "ভূতাত্ত্বিক সময়ে গঠিত, দ্রুত পুনরায় পূরণ হয় না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "জীবাশ্ম জ্বালানি",
+      "overview_en": "Fossil fuels are made of long geological transformations of ancient organic matter.",
+      "memory_cue_en": "Formed in geologic time, does not replenish rapidly.",
+      "description_blocks_en": [
+        {
+          "text": "কয়লা, পেট্রোলিয়াম ও প্রাকৃতিক গ্যাস সীমিত মজুদ। দহনে শক্তির পাশাপাশি CO₂ ও অন্যান্য নির্গমন হতে পারে।",
+          "pdf_page": 268,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_1_recall01",
+          "question": "What is a pure compound of petroleum?",
+          "answer": "না; বিভিন্ন হাইড্রোকার্বনের মিশ্রণ।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_11_2",
@@ -486,7 +505,25 @@
       ],
       "memory_cue": "শুধু C ও H থাকলেই হাইড্রোকার্বন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Hydrocarbons",
+      "overview_en": "হাইড্রোকার্বন শুধু কার্বন ও হাইড্রোজেন দিয়ে গঠিত যৌগ।",
+      "memory_cue_en": "শুধু C ও H থাকলেই হাইড্রোকার্বন।",
+      "description_blocks_en": [
+        {
+          "text": "Classified according to the type of chain, ring and bond. If another element is added to the functional group, the compound is no longer just a hydrocarbon.",
+          "pdf_page": 271,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_2_recall01",
+          "question": "What is ethanol hydrocarbon?",
+          "answer": "No; It also contains oxygen."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_11_3",
@@ -712,7 +749,25 @@
       ],
       "memory_cue": "সাধারণ সংকেতের শর্ত মনে রাখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "সম্পৃক্ত হাইড্রোকার্বন: অ্যালকেন",
+      "overview_en": "Alkanes are open-chain saturated hydrocarbons.",
+      "memory_cue_en": "Remember the general signal terms.",
+      "description_blocks_en": [
+        {
+          "text": "It contains carbon-carbon single bonds. The general symbol CₙH₂ₙ₊₂ applies only to open-chain saturated alkanes.",
+          "pdf_page": 274,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_3_recall01",
+          "question": "প্রোপেনের সংকেত কী?",
+          "answer": "C₃H₈।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_11_4",
@@ -948,7 +1003,25 @@
       ],
       "memory_cue": "বন্ধনের ধরন ও সংখ্যা দিয়ে শ্রেণি চিনো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Unsaturated Hydrocarbons: Alkynes and Alkynes",
+      "overview_en": "Alkynes have C=C bonds and alkynes have C≡C bonds.",
+      "memory_cue_en": "বন্ধনের ধরন ও সংখ্যা দিয়ে শ্রেণি চিনো।",
+      "description_blocks_en": [
+        {
+          "text": "Addition reactions can occur at unsaturated bonds. A double-bonded open chain alkyne is CₙH₂ₙ and a triple-bonded alkyne is CₙH₂ₙ₋₂.",
+          "pdf_page": 277,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_4_recall01",
+          "question": "ইথিন ও ইথাইনের সংকেত কী?",
+          "answer": "C₂H₄ and C₂H₂."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_11_5",
@@ -1184,7 +1257,25 @@
       ],
       "memory_cue": "কার্বন কঙ্কাল + মূলক = পরিচয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যালকোহল, অ্যালডিহাইড ও ফ্যাটি এসিড",
+      "overview_en": "Functional groups distinguish alcohols, aldehydes and carboxylic acids.",
+      "memory_cue_en": "কার্বন কঙ্কাল + মূলক = পরিচয়।",
+      "description_blocks_en": [
+        {
+          "text": "অ্যালকোহলে উপযুক্ত কার্বনে –OH, অ্যালডিহাইডে –CHO এবং কার্বক্সিলিক এসিডে –COOH থাকে। মূলক বদলালে রাসায়নিক আচরণ বদলায়।",
+          "pdf_page": 281,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_5_recall01",
+          "question": "What is the functional principle of ethanoic acid?",
+          "answer": "–COOH।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_11_6",
@@ -1393,7 +1484,25 @@
       ],
       "memory_cue": "ধর্ম দিয়ে ব্যবহার ব্যাখ্যা করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যালকোহল, অ্যালডিহাইড ও জৈব এসিডের ব্যবহার",
+      "overview_en": "জৈব যৌগের ব্যবহার তার দ্রাবকতা, বিক্রিয়াশীলতা ও অন্যান্য ধর্মের ওপর নির্ভর করে।",
+      "memory_cue_en": "ধর্ম দিয়ে ব্যবহার ব্যাখ্যা করো।",
+      "description_blocks_en": [
+        {
+          "text": "As an ethanol solvent and fuel, ethanoic acid is used in various industrial and food applications. Appropriate use depends on specific purity and dosage.",
+          "pdf_page": 284,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_6_recall01",
+          "question": "Which is the main acid of vinegar?",
+          "answer": "Dilute ethanoic or acetic acid."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_11_7",
@@ -1643,7 +1752,25 @@
       ],
       "memory_cue": "মনোমার পুনরাবৃত্তি → পলিমার।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পলিমার",
+      "overview_en": "পলিমারে অনেক মনোমার একত্রে দীর্ঘ অণু বা জালক গঠন করে।",
+      "memory_cue_en": "মনোমার পুনরাবৃত্তি → পলিমার।",
+      "description_blocks_en": [
+        {
+          "text": "সংযোজন ও ঘনীভবন পলিমারকরণ ভিন্ন পথে হয়। সব পলিমার একইভাবে পচে বা পুনর্ব্যবহার হয় না।",
+          "pdf_page": 285,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_11_7_recall01",
+          "question": "What is the monomer of polyethylene?",
+          "answer": "ইথিন।"
+        }
+      ]
     }
   ]
 }

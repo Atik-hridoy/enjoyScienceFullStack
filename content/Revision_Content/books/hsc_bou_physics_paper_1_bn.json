@@ -826,6 +826,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "Remember: this is a scalar expression even though the current has both magnitude and direction, because it does not obey the rules of vector addition (normal algebraic addition does).",
+      "description_blocks_en": [
+        {
+          "text": "ভর, সময় বা তাপমাত্রার কোনো নির্দিষ্ট দিক নেই, তাই এগুলো স্কেলার রাশি। অন্যদিকে সরণ, বেগ বা বলের ক্ষেত্রে মানের পাশাপাশি কোন দিকে কাজ করছে তা জানা জরুরি, তাই এগুলো ভেক্টর রাশি। জ্যামিতিকভাবে একটি তীর চিহ্নযুক্ত সরলরেখা দিয়ে ভেক্টর প্রকাশ করা হয়, যেখানে রেখার দৈর্ঘ্য মান এবং তীরের মাথা দিক নির্দেশ করে।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_1_recall01",
+          "question": "স্কেলার ও ভেক্টর রাশি কী?",
+          "answer": "A physical expression that requires only the value to be fully expressed is called a scalar expression, while an expression that requires both value and direction to express and obeys the rules of vector addition is called a vector expression."
+        }
       ]
     },
     {
@@ -1001,6 +1017,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "মনে রেখো: একক ভেক্টরের কোনো মাত্রা বা একক নেই (Dimensionless), কারণ ভেক্টর ও তার মানের একক পরস্পরকে বাতিল করে দেয়।",
+      "description_blocks_en": [
+        {
+          "text": "Dividing a nonzero vector by its value gives a single vector in the direction of that vector, which only points in direction. Addition of two equal and opposite vectors gives zero or null vector. A position vector indicates the position of a point relative to the origin, and a displacement vector indicates the change in two positions.",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_2_recall01",
+          "question": "What are special types of vectors?",
+          "answer": "There are special classifications of vectors based on value, direction, and position—such as unit vectors (value 1), zero/null vectors (value 0), equal vectors, opposite vectors, position vectors, and displacement vectors."
+        }
       ]
     },
     {
@@ -1162,6 +1194,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "Remember: To find the angle a three-dimensional vector makes with the X, Y, or Z axes, directly cos α = Ax / |A| You have to use formula.",
+      "description_blocks_en": [
+        {
+          "text": "Any three-dimensional vector can be expressed in terms of components along the X, Y and Z axes. Its total value is found using the three-dimensional Pythagoras formula. The cosine of the angles that the vector makes with the positive X, Y and Z axes is called the direction cosine and the sum of their squares is always 1.",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_3_recall01",
+          "question": "What are three dimensional coordinates, unit vector and direction cosine?",
+          "answer": "ত্রিমাত্রিক কার্তেসীয় স্থানাঙ্ক ব্যবস্থায় পরস্পর লম্ব X, Y ও Z অক্ষ বরাবর যথাক্রমে î, ĵ ও k̂ একক ভেক্টরগুলোকে আয়ত একক ভেক্টর বলে।"
+        }
       ]
     },
     {
@@ -1263,6 +1311,22 @@
           "source_pdf_page": 10,
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
+        }
+      ],
+      "memory_cue_en": "Remember: If multiple vectors are arranged in the same order to form a closed polygon, their sum is always the null vector.",
+      "description_blocks_en": [
+        {
+          "text": "ত্রিভুজ সূত্র অনুযায়ী কোনো ত্রিভুজের দুটি সন্নিহিত বাহু একই ক্রমে দুটি ভেক্টর নির্দেশ করলে বিপরীত ক্রমে তৃতীয় বাহুটি তাদের লব্ধি নির্দেশ করে। তিন বা ততোধিক ভেক্টরের ক্ষেত্রে বহুভুজ সূত্র ব্যবহৃত হয়। ভেক্টর যোগ বিনিময় ও সংযোগ বিধি মেনে চলে।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_4_recall01",
+          "question": "What is the geometric formula of vector addition?",
+          "answer": "The geometric rules of vector addition determine the product by the triangle formula (for 2 vectors) or the polygon formula (for more than one vector) by placing the vertex of one vector at the foot of the next vector."
         }
       ]
     },
@@ -1439,6 +1503,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "Remember: by the formula for tan α, the vector below which cos θ does not exist (here P), the derivative always makes an angle α with that vector P. And P = Q bisects the intermediate angle and R = 2P cos(θ/2).",
+      "description_blocks_en": [
+        {
+          "text": "সামান্তরিকের জ্যামিতি ও ত্রিকোণমিতি ব্যবহার করে লব্ধির মান ও দিকের গাণিতিক সূত্র পাওয়া যায়। ভেক্টরদ্বয়ের মধ্যবর্তী কোণ ০° হলে লব্ধি সর্বোচ্চ (P + Q) এবং ১৮০° হলে লব্ধি সর্বনিম্ন (|P - Q|) হয়।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_5_recall01",
+          "question": "সামান্তরিক সূত্র ও লব্ধি নির্ণয় কী?",
+          "answer": "কোনো সামান্তরিকের একই বিন্দু থেকে অঙ্কিত দুটি সন্নিহিত বাহু যদি দুটি সমজাতীয় ভেক্টরের মান ও দিক নির্দেশ করে, তবে ওই বিন্দুগামী কর্ণটি তাদের লব্ধির মান ও দিক নির্দেশ করে।"
+        }
       ]
     },
     {
@@ -1614,6 +1694,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "Remember: Riverboats must sail at a 90° angle to the current to cross in minimum time. And to reach the other bank exactly (minimum distance) is to sail upstream at an angle such that v cos α + u = 0 (which is only possible if v > u).",
+      "description_blocks_en": [
+        {
+          "text": "আপেক্ষিক বেগের সূত্র ব্যবহার করে নদী-নৌকার অঙ্ক (স্রোতের বিপরীতে ন্যূনতম সময়ে বা ন্যূনতম দূরত্বে নদী পারাপার) এবং বৃষ্টি-ছাতার অঙ্ক (চলন্ত ব্যক্তির সাপেক্ষে বৃষ্টির আপেক্ষিক বেগ ও ছাতা ধরার কোণ) সমাধান করা হয়।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_6_recall01",
+          "question": "What is vector subtraction and relative velocity?",
+          "answer": "Adding a vector to the negative of another vector is called vector subtraction and the velocity of one object relative to another is called relative velocity."
+        }
       ]
     },
     {
@@ -1775,6 +1871,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "Remember: the quotient along the axis with which the vector makes an angle θ is always cos θ and the quotient along the axis perpendicular to it is always sin θ.",
+      "description_blocks_en": [
+        {
+          "text": "If a vector A makes an angle θ with the horizontal axis, the horizontal component is A cos θ and the vertical component is A sin θ. The easiest way to find the gain of multiple vectors is to add all the X-components and Y-components separately.",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_7_recall01",
+          "question": "What is the longitudinal division of a vector?",
+          "answer": "একটি ভেক্টরকে পরস্পর লম্ব দুটি বা ততোধিক অংশে বিভক্ত করার প্রক্রিয়াকে লম্বাংশ বিভাজন বলে।"
+        }
       ]
     },
     {
@@ -1890,6 +2002,22 @@
           "source_pdf_page": 10,
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
+        }
+      ],
+      "memory_cue_en": "Remember: in a boat with multiple pulls, keeping the rope longer makes the angle θ with the bank smaller, so the forward force F cos θ increases and the boat moves more smoothly.",
+      "description_blocks_en": [
+        {
+          "text": "The vertical component F sin θ of the applied force when pushing the lawn roller acts downward, increasing the apparent weight of the roller (W + F sin θ), thereby increasing friction. But when pulling F sin θ acts upwards reducing the apparent weight (W - F sin θ), so pulling is easier.",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_8_recall01",
+          "question": "ভেক্টর বিভাজনের বাস্তব প্রয়োগ কী?",
+          "answer": "Dividing vector fractions explains why pulling a lawn roller is easier than pushing it, multiplying the speed of the towing boat and the force acting on the object on the inclined surface."
         }
       ]
     },
@@ -2066,6 +2194,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "Remember: directly set A · B = 0 to prove two vectors are perpendicular or to find an unknown value (such as m) under the condition of being perpendicular.",
+      "description_blocks_en": [
+        {
+          "text": "ডট গুণন দিয়ে দুটি ভেক্টরের মধ্যবর্তী কোণ এবং একটি ভেক্টরের ওপর অপরটির অভিক্ষেপ (Projection) নির্ণয় করা যায়। দুটি অশূন্য ভেক্টর পরস্পর লম্ব হলে তাদের ডট গুণফল শূন্য হয়। পদার্থবিজ্ঞানে বল ও সরণের ডট গুণফল হলো কৃতকাজ।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_9_recall01",
+          "question": "What is scalar multiplication or dot multiplication?",
+          "answer": "The scalar product or dot product of two vectors is a scalar expression whose value is equal to the product of the values ​​of the two vectors and the cosine of the angle between them."
+        }
       ]
     },
     {
@@ -2241,6 +2385,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "Remember: To quickly check if two vectors are parallel in MCQs, instead of A × B = 0, see if the ratio of the segments is equal (Ax/Bx = Ay/By = Az/Bz) and get the answer instantly!",
+      "description_blocks_en": [
+        {
+          "text": "Cross multiplication does not obey the exchange rule (A × B = - B × A). Geometrically |A × B| is the area of ​​the parallelogram with sides A and B and half the area of ​​the triangle. If two vectors are parallel their cross product is zero. Prime examples are torque and angular momentum.",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_10_recall01",
+          "question": "ভেক্টর গুণন বা ক্রস গুণন কী?",
+          "answer": "Cross multiplication of two vectors yields a new vector expression, whose value is equal to the product of the values ​​of the two vectors and the sine of the angle between them, and the direction is perpendicular to the plane of both vectors (according to the right-hand screw rule)."
+        }
       ]
     },
     {
@@ -2370,6 +2530,22 @@
           "source_pdf_page": 10,
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
+        }
+      ],
+      "memory_cue_en": "Remember: if the value of a vector is constant (such as circular motion in equilibrium), its derivative with respect to time (dv/dt) is always perpendicular to the original vector.",
+      "description_blocks_en": [
+        {
+          "text": "In kinematics interpolating the position vector r(t) with respect to time gives the instantaneous velocity v(t) and interpolating the velocity gives the instantaneous acceleration a(t). In this case the î, ĵ and k̂ components are isolated separately.",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_11_recall01",
+          "question": "What is vector isolation?",
+          "answer": "Determining the rate of change of a vector function with respect to a scalar quantity such as time is called interpolation of a vector."
         }
       ]
     },
@@ -2517,6 +2693,22 @@
           "source_pdf_page": 10,
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
+        }
+      ],
+      "memory_cue_en": "Remember: the gradient transforms a scalar field into a vector field. y and z must be held constant when calculating ∂φ/∂x.",
+      "description_blocks_en": [
+        {
+          "text": "A scalar field is called a scalar field if each point in space has a scalar value (such as temperature or electric potential). Applying the del operator to a scalar field converts it to a vector field. For example, voltage is the negative gradient of electric field.",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_12_recall01",
+          "question": "What is vector operator del (∇) and gradient?",
+          "answer": "ডেল (∇) একটি ভেক্টর ব্যবকলন অপারেটর এবং কোনো স্কেলার ক্ষেত্রের গ্রেডিয়েন্ট (∇φ) হলো এমন একটি ভেক্টর যা ওই স্কেলার ক্ষেত্রের সর্বাধিক বৃদ্ধির হার ও দিক নির্দেশ করে।"
         }
       ]
     },
@@ -2693,6 +2885,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "Remember: Divergence = Dot (∇ · F) → result is scalar → solenoidal if zero. Curl = Cross (∇ × F) → Resultant vector → non-rotating or conservative if zero.",
+      "description_blocks_en": [
+        {
+          "text": "কোনো ভেক্টর ক্ষেত্রের ডাইভারজেন্স শূন্য হলে (∇ · F = 0) তাকে সলিনয়ডাল ক্ষেত্র বলে (যেমন চৌম্বক ক্ষেত্র)। আবার কার্ল শূন্য হলে (∇ × F = 0) ক্ষেত্রটিকে অঘূর্ণনশীল বা সংরক্ষণশীল ক্ষেত্র বলে (যেমন মহাকর্ষীয় ক্ষেত্র)।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_13_recall01",
+          "question": "ডাইভারজেন্স ও কার্ল কী?",
+          "answer": "The divergence (∇ · F) of a vector field is a scalar expression that indicates the outward expansion or contraction of the flux from a point, while the curl (∇ × F) is a vector expression that indicates the rotational tendency of the field."
+        }
       ]
     },
     {
@@ -2803,8 +3011,14 @@
       "memory_cue_en": "Remember: There is no absolute rest or absolute motion; all motion is relative to the observer's reference frame.",
       "recall_questions_en": [
         {
-          "question": "Are rest and motion absolute or relative?",
-          "answer": "All rest and motion are relative to the chosen reference frame."
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_2_1_recall01",
+          "question": "পরম স্থিতি বা পরম গতি কি সম্ভব?",
+          "answer": "না, মহাবিশ্বের সবকিছুই কোনো না কোনোভাবে গতিশীল হওয়ায় পরম স্থিতি বা পরম গতি সম্ভব নয়; সবই আপেক্ষিক।"
+        },
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_2_1_recall02",
+          "question": "প্রসঙ্গ কাঠামো কী?",
+          "answer": "The position and motion of an object relative to a fixed point or coordinate system is called a frame of reference."
         }
       ]
     },
@@ -4029,6 +4243,22 @@
           "value": "F = ma",
           "unit": "N (kg·m/s²)"
         }
+      ],
+      "memory_cue_en": "Force changes momentum; Inertia depends on mass.\nForce: F = ma [N (kg·m/s²)]",
+      "description_blocks_en": [
+        {
+          "text": "Inertia Tendency to maintain a state of motion or status; Mass is its measure. Force can change momentum, not necessarily inertia.",
+          "pdf_page": 84,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_1_recall01",
+          "question": "বাহ্যিক লব্ধি বল শূন্য হলে কী হয়?",
+          "answer": "ভরবেগ অপরিবর্তিত থাকে।"
+        }
       ]
     },
     {
@@ -4383,6 +4613,22 @@
           "value": "F = dp/dt = ma",
           "unit": "1 N = 10⁵ dyne"
         }
+      ],
+      "memory_cue_en": "Achievement, not just wishful thinking.\nNewton's 2nd law: F = dp/dt = ma [1 N = 10⁵ dyne]",
+      "description_blocks_en": [
+        {
+          "text": "At constant mass Fnet=ma. Find the gain by adding all the external forces on the same object.",
+          "pdf_page": 88,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_2_recall01",
+          "question": "১ N কী?",
+          "answer": "The resultant force causing an acceleration of 1 m s⁻² in a mass of 1 kg."
+        }
       ]
     },
     {
@@ -4672,6 +4918,22 @@
           "value": "F₁₂ = -F₂₁",
           "unit": "N"
         }
+      ],
+      "memory_cue_en": "দুই বল, দুই বস্তু।\n৩য় সূত্র (Newton's 3rd): F₁₂ = -F₂₁ [N]",
+      "description_blocks_en": [
+        {
+          "text": "তারা একই মিথস্ক্রিয়ার দুটি দিক এবং একই সময়ে থাকে। একটি বস্তুর সাম্য হিসাব করতে ভিন্ন বস্তুর বল একত্রে বাতিল করা যায় না।",
+          "pdf_page": 92,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_3_recall01",
+          "question": "তৃতীয় সূত্রের বলজোড়া কি একই বস্তুর সাম্য ঘটায়?",
+          "answer": "সরাসরি নয়।"
+        }
       ]
     },
     {
@@ -4960,6 +5222,22 @@
           "label_en": "p & J",
           "value": "p = mv; J = FΔt = m(v-u)",
           "unit": "kg·m/s (N·s)"
+        }
+      ],
+      "memory_cue_en": "ব্যবস্থা নির্বাচন ও বাহ্যিক ঘাতের শর্ত।\nভরবেগ ও ঘাত (p & J): p = mv; J = FΔt = m(v-u) [kg·m/s (N·s)]",
+      "description_blocks_en": [
+        {
+          "text": "The internal reciprocating force does not change the momentum of the total system. Equalize the sum of the beginning and the end over the vectors or fractions.",
+          "pdf_page": 96,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_4_recall01",
+          "question": "বন্দুকের পশ্চাদপসরণে কোন নীতি কাজ করে?",
+          "answer": "Conservation of total momentum."
         }
       ]
     },
@@ -5288,6 +5566,22 @@
           "value": "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂",
           "unit": "e = (v₂-v₁)/(u₁-u₂)"
         }
+      ],
+      "memory_cue_en": "ভরবেগ ও গতিশক্তির শর্ত আলাদা।\nসংঘর্ষ (Collision): m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ [e = (v₂-v₁)/(u₁-u₂)]",
+      "description_blocks_en": [
+        {
+          "text": "In the discrete model the total momentum is conserved in all collisions; Total kinetic energy is also conserved only in elasticity. Determine the direction of the relative velocity with the coefficient of restitution.",
+          "pdf_page": 100,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_5_recall01",
+          "question": "How is the collision of two objects?",
+          "answer": "সম্পূর্ণ অস্থিতিস্থাপক।"
+        }
       ]
     },
     {
@@ -5563,6 +5857,22 @@
           "value": "I = Σmr² = MK²",
           "unit": "kg·m²"
         }
+      ],
+      "memory_cue_en": "Both distribution and axis are important.\nMoment of Inertia: I = Σmr² = MK² [kg·m²]",
+      "description_blocks_en": [
+        {
+          "text": "বিন্দুসমষ্টিতে I=Σmr²। একই ভর অক্ষ থেকে দূরে সরালে I বাড়ে; তাই অক্ষ না বলে I সম্পূর্ণ নির্দিষ্ট নয়।",
+          "pdf_page": 105,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_6_recall01",
+          "question": "I-এর SI একক কী?",
+          "answer": "kg m²।"
+        }
       ]
     },
     {
@@ -5836,6 +6146,22 @@
           "label_en": "Angular Momentum",
           "value": "L = r×p = Iω",
           "unit": "kg·m²/s"
+        }
+      ],
+      "memory_cue_en": "Specify the axes and vertices.\nAngular Momentum: L = r×p = Iω [kg·m²/s]",
+      "description_blocks_en": [
+        {
+          "text": "L=r×p; L=Iω in suitable rigid rotation about specified axis. Angular momentum is conserved if the applied external torque is zero.",
+          "pdf_page": 109,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_7_recall01",
+          "question": "একই L-এ I কমলে ω কী হয়?",
+          "answer": "increases"
         }
       ]
     },
@@ -6165,6 +6491,22 @@
           "value": "τ = rF sin θ = Iα",
           "unit": "N·m"
         }
+      ],
+      "memory_cue_en": "Perpendicular arm × force.\nTorque: τ = rF sin θ = Iα [N·m]",
+      "description_blocks_en": [
+        {
+          "text": "τ=r×F and value rF sinθ. Arm is the distance perpendicular to the axis from the line of action of the ball; Not direct radial distance.",
+          "pdf_page": 113,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_8_recall01",
+          "question": "ক্রিয়ারেখা অক্ষ দিয়ে গেলে টর্ক কত?",
+          "answer": "zero"
+        }
       ]
     },
     {
@@ -6463,6 +6805,22 @@
           "value": "Fc = mv²/r = mω²r; tan θ = v²/(rg)",
           "unit": "N"
         }
+      ],
+      "memory_cue_en": "The name centripetal force refers to the role of work.\nCentripetal Force: Fc = mv²/r = mω²r; tan θ = v²/(rg) [N]",
+      "description_blocks_en": [
+        {
+          "text": "Value mv²/r. Tension, friction or gravity can provide this benefit depending on the situation.",
+          "pdf_page": 117,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_9_recall01",
+          "question": "Who gives the centripetal force of the satellite?",
+          "answer": "মহাকর্ষ।"
+        }
       ]
     },
     {
@@ -6740,6 +7098,22 @@
           "label_en": "Rotational KE",
           "value": "Ek = ½Iω²",
           "unit": "J"
+        }
+      ],
+      "memory_cue_en": "mgh-এর সবটুকু শুধু চাকার গতিশক্তি নয়।\nঘূর্ণন শক্তি (Rotational KE): Ek = ½Iω² [J]",
+      "description_blocks_en": [
+        {
+          "text": "The force of the falling mass is divided into the wheel, mass and friction. The effect of friction is evaluated in the rotation calculation after mass separation.",
+          "pdf_page": 122,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_10_recall01",
+          "question": "Why can the test be wrong if the friction is excluded?",
+          "answer": "A part of the energy goes into friction."
         }
       ]
     },
@@ -7067,6 +7441,22 @@
           "value": "W = Fs cos θ",
           "unit": "J (N·m)"
         }
+      ],
+      "memory_cue_en": "Look at the angle of deflection and ball.\nWork: W = Fs cos θ [J (N·m)]",
+      "description_blocks_en": [
+        {
+          "text": "The constant force function Fs cosθ; In general the function is linear integration. The presence of the ball alone is not evidence of action.",
+          "pdf_page": 128,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_1_recall01",
+          "question": "বল ও সরণ লম্ব হলে কাজ কত?",
+          "answer": "zero"
+        }
       ]
     },
     {
@@ -7385,6 +7775,22 @@
           "value": "W = ∫F dx = ½kx²",
           "unit": "J"
         }
+      ],
+      "memory_cue_en": "Force-displacement graph, not force-time.\nSpring Work: W = ∫F dx = ½kx² [J]",
+      "description_blocks_en": [
+        {
+          "text": "এক অক্ষে W=∫F(x)dx। F–x গ্রাফের নির্দেশিত ক্ষেত্রফল কাজ দেয়; ঋণাত্মক অংশ বাদ দিও না।",
+          "pdf_page": 133,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_2_recall01",
+          "question": "If F=kx what is the work done from 0 to x?",
+          "answer": "½kx²।"
+        }
       ]
     },
     {
@@ -7659,6 +8065,22 @@
           "label_en": "Kinetic Energy",
           "value": "Ek = ½mv² = p²/(2m)",
           "unit": "J"
+        }
+      ],
+      "memory_cue_en": "Wnet = ΔK.\nKinetic Energy: Ek = ½mv² = p²/(2m) [J]",
+      "description_blocks_en": [
+        {
+          "text": "In non-relativistic motion K=½mv². The work done by the applied force is equal to the change in kinetic energy—the work-energy theorem.",
+          "pdf_page": 139,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_3_recall01",
+          "question": "দ্রুতি তিনগুণ হলে K কত গুণ?",
+          "answer": "নয় গুণ।"
         }
       ]
     },
@@ -7954,6 +8376,22 @@
           "label_en": "Potential Energy",
           "value": "Ep = mgh; Espring = ½kx²",
           "unit": "J"
+        }
+      ],
+      "memory_cue_en": "U-এর শূন্যস্তর স্পষ্ট করো।\nবিভবশক্তি (Potential Energy): Ep = mgh; Espring = ½kx² [J]",
+      "description_blocks_en": [
+        {
+          "text": "ΔU=mgΔh in gravity near the surface. The vacuum level is optional, but the energy difference is important as a process.",
+          "pdf_page": 143,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_4_recall01",
+          "question": "What happens to the gravitational force when the height increases?",
+          "answer": "পৃথিবীপৃষ্ঠের কাছে বাড়ে।"
         }
       ]
     },
@@ -8308,6 +8746,22 @@
           "value": "∮ F·dr = 0 (conservative)",
           "unit": "e.g. Gravity, Spring"
         }
+      ],
+      "memory_cue_en": "বদ্ধ পথে W=০—সংরক্ষণশীল বলের বৈশিষ্ট্য।\nশর্ত (Closed Loop): ∮ F·dr = 0 (conservative) [e.g. Gravity, Spring]",
+      "description_blocks_en": [
+        {
+          "text": "বদ্ধ পথে তার মোট কাজ শূন্য এবং বিভবশক্তি সংজ্ঞায়িত করা যায়। ঘর্ষণের মতো অসংরক্ষণশীল বলের কাজ পথনির্ভর হতে পারে।",
+          "pdf_page": 146,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_5_recall01",
+          "question": "What kind of force is gravity?",
+          "answer": "conservative"
+        }
       ]
     },
     {
@@ -8624,6 +9078,22 @@
           "value": "Ek + Ep = ½mv² + mgh = const",
           "unit": "J"
         }
+      ],
+      "memory_cue_en": "যান্ত্রিক ও মোট শক্তি আলাদা।\nযান্ত্রিক শক্তি (Total Energy): Ek + Ep = ½mv² + mgh = const [J]",
+      "description_blocks_en": [
+        {
+          "text": "শুধু সংরক্ষণশীল বল কাজ করলে যান্ত্রিক K+U স্থির থাকে। ঘর্ষণে যান্ত্রিক অংশ কমলেও অভ্যন্তরীণ শক্তিসহ মোট হিসাব মেলে।",
+          "pdf_page": 149,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_6_recall01",
+          "question": "How is K+U in frictionless fall?",
+          "answer": "steady"
+        }
       ]
     },
     {
@@ -8919,6 +9389,22 @@
           "label_en": "Power",
           "value": "P = W/t = Fv cos θ",
           "unit": "W (1 hp = 746 W)"
+        }
+      ],
+      "memory_cue_en": "Unit watt=J/s.\nPower: P = W/t = Fv cos θ [W (1 hp = 746 W)]",
+      "description_blocks_en": [
+        {
+          "text": "Mean P=W/Δt; Instantaneous P=F·v. If the force or velocity changes with time, the average and instantaneous power may differ.",
+          "pdf_page": 153,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_7_recall01",
+          "question": "ধ্রুব F ও v সমান্তরালে P কী?",
+          "answer": "Fv।"
         }
       ]
     },
@@ -9220,6 +9706,22 @@
           "label_en": "Spring PE",
           "value": "F = kx; Ep = ½kx²",
           "unit": "k in N/m"
+        }
+      ],
+      "memory_cue_en": "Measurements from hook limits and zero expansion.\nSpring PE: F = kx; Ep = ½kx² [k in N/m]",
+      "description_blocks_en": [
+        {
+          "text": "হুকের সীমায় F–x গ্রাফ সোজা এবং ক্ষেত্রফল ½kx²। বল ছেড়ে দেওয়ায় শক্তি অন্য রূপে যেতে পারে।",
+          "pdf_page": 156,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_8_recall01",
+          "question": "How many times the energy if the expansion is doubled?",
+          "answer": "চার গুণ।"
         }
       ]
     },
@@ -9546,6 +10048,22 @@
           "label_en": "Gravitation",
           "value": "F = Gm₁m₂/r²",
           "unit": "G = 6.674×10⁻¹¹ N·m²/kg²"
+        }
+      ],
+      "memory_cue_en": "F∝1/r².\nGravitation: F = Gm₁m₂/r² [G = 6.674×10⁻¹¹ N·m²/kg²]",
+      "description_blocks_en": [
+        {
+          "text": "The inverse-square formula works on points or suitable spherically symmetric masses. Use center distance, not just surface spacing.",
+          "pdf_page": 161,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_5_1_recall01",
+          "question": "What happens to the force when the distance is halved?",
+          "answer": "চার গুণ।"
         }
       ]
     },
@@ -9874,6 +10392,22 @@
           "value": "g = GM/R²; gh = gR²/(R+h)²; gd = g(1-d/R)",
           "unit": "9.8 m/s²"
         }
+      ],
+      "memory_cue_en": "মহাকর্ষ ধ্রুবক G ও স্থানীয় g আলাদা।\ng-এর মান (Gravity g): g = GM/R²; gh = gR²/(R+h)²; gd = g(1-d/R) [9.8 m/s²]",
+      "description_blocks_en": [
+        {
+          "text": "Outside spherical mass g=GM/r². g varies with height and internal mass distribution; The whole M cannot be fitted directly to the depth formula.",
+          "pdf_page": 166,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_5_2_recall01",
+          "question": "উচ্চতায় গেলে g সাধারণত কী হয়?",
+          "answer": "less"
+        }
       ]
     },
     {
@@ -10200,6 +10734,22 @@
           "value": "E = GM/r²; V = -GM/r",
           "unit": "N/kg, J/kg"
         }
+      ],
+      "memory_cue_en": "ক্ষেত্র বল/ভর, বিভব শক্তি/ভর।\nপ্রাবল্য ও বিভব (E & V): E = GM/r²; V = -GM/r [N/kg, J/kg]",
+      "description_blocks_en": [
+        {
+          "text": "Potential energy of unit mass and scalar. The potential outside the attractive spherical mass, taken zero at infinity, is −GM/r.",
+          "pdf_page": 172,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_5_3_recall01",
+          "question": "দুটি উৎসের বিভব কীভাবে যোগ হয়?",
+          "answer": "In scalar addition."
+        }
       ]
     },
     {
@@ -10519,6 +11069,22 @@
           "value": "M = gR²/G ≈ 5.97×10²⁴ kg",
           "unit": "T² ∝ r³"
         }
+      ],
+      "memory_cue_en": "Without symmetry the shell results not blindly.\nEarth Mass: M = gR²/G ≈ 5.97×10²⁴ kg [T² ∝ r³]",
+      "description_blocks_en": [
+        {
+          "text": "If necessary, write mass in terms of density and volume. The inside-outside behavior of the shell differs in terms of spherical symmetry.",
+          "pdf_page": 177,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_5_4_recall01",
+          "question": "How to detect field outside concentric sphere?",
+          "answer": "All as point masses at the center of mass."
+        }
       ]
     },
     {
@@ -10813,6 +11379,22 @@
           "value": "ve = √(2gR) = √2·vo",
           "unit": "11.2 km/s (Earth)"
         }
+      ],
+      "memory_cue_en": "At the same r the release velocity is √2 times the orbital velocity.\nEscape Vel.: ve = √(2gR) = √2·vo [11.2 km/s (Earth)]",
+      "description_blocks_en": [
+        {
+          "text": "বৃত্তীয় কক্ষে v=√(GM/r); মুক্তিবেগ √(২GM/r)। বায়ুপ্রতিরোধ ও অন্য বস্তুর প্রভাব উপেক্ষিত এবং r কেন্দ্র থেকে মাপা।",
+          "pdf_page": 182,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_5_5_recall01",
+          "question": "Does the velocity of the small object depend on its own mass?",
+          "answer": "আদর্শ মডেলে না।"
+        }
       ]
     },
     {
@@ -11105,6 +11687,22 @@
           "value": "Stress = F/A; Strain = ΔL/L",
           "unit": "N/m², dimensionless"
         }
+      ],
+      "memory_cue_en": "Return and Simple Proportion—Not a Condition.\nStress & Strain: Stress = F/A; Strain = ΔL/L [N/m², dimensionless]",
+      "description_blocks_en": [
+        {
+          "text": "Relative change in force/area and deformation. Elastic limit and proportional limit are conceptually different.",
+          "pdf_page": 192,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_1_recall01",
+          "question": "What is the unit of distortion?",
+          "answer": "single"
+        }
       ]
     },
     {
@@ -11392,6 +11990,22 @@
           "value": "Y = FL/(Al); -1 < σ < 0.5",
           "unit": "Pa (N/m²)"
         }
+      ],
+      "memory_cue_en": "Correct strain and correct strain ratio.\nYoung's coefficient (Young's Mod.): Y = FL/(Al); -1 < σ < 0.5 [Pa (N/m²)]",
+      "description_blocks_en": [
+        {
+          "text": "দৈর্ঘ্যে Young, আয়তনে bulk ও আকৃতি বদলে shear modulus লাগে। প্রয়োগের ধরন অনুযায়ী গুণাঙ্ক বেছে নাও।",
+          "pdf_page": 202,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_2_recall01",
+          "question": "Any factor in increasing cable length?",
+          "answer": "Young modulus।"
+        }
       ]
     },
     {
@@ -11647,6 +12261,22 @@
           "value": "T = F / L",
           "unit": "N/m"
         }
+      ],
+      "memory_cue_en": "Unit N/m or force/area.\nSurface Tension: T = F / L [N/m]",
+      "description_blocks_en": [
+        {
+          "text": "সমানভাবে পৃষ্ঠ বাড়াতে কাজ লাগে। অমিশ্রণ ও তাপমাত্রা পৃষ্ঠটান বদলাতে পারে।",
+          "pdf_page": 211,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_3_recall01",
+          "question": "ড্রপ প্রায় গোলাকার হয় কেন?",
+          "answer": "নির্দিষ্ট আয়তনে পৃষ্ঠতল কমানোর প্রবণতায়।"
+        }
       ]
     },
     {
@@ -11895,6 +12525,22 @@
           "label_en": "Surface Energy",
           "value": "E = T · ΔA",
           "unit": "J/m² = N/m"
+        }
+      ],
+      "memory_cue_en": "One surface or two—make it count.\nSurface Energy: E = T · ΔA [J/m² = N/m]",
+      "description_blocks_en": [
+        {
+          "text": "প্রতি একক ক্ষেত্রফলে শক্তির পরিবর্তন surface tension-এর সমতুল্য একক দেয়। সাবান ফিল্মে দুই পৃষ্ঠ থাকলে দ্বিগুণ ক্ষেত্রফল ধরতে হয়।",
+          "pdf_page": 214,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_4_recall01",
+          "question": "সাবান ফিল্মের দুই পৃষ্ঠে ক্ষেত্র A হলে মোট ক্ষেত্র কত?",
+          "answer": "2A."
         }
       ]
     },
@@ -12184,6 +12830,22 @@
           "value": "h = 2T cos θ / (rρg)",
           "unit": "m"
         }
+      ],
+      "memory_cue_en": "The effect may be greater if the tube is narrower.\nCapillary Rise: h = 2T cos θ / (rρg) [m]",
+      "description_blocks_en": [
+        {
+          "text": "Surface tension, contact angle, density and tube diameter have an effect. The sign changes in wetted and non-wetted liquids.",
+          "pdf_page": 218,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_5_recall01",
+          "question": "Water does not usually rise in clear glass tubes?",
+          "answer": "ওঠে।"
+        }
       ]
     },
     {
@@ -12470,6 +13132,22 @@
           "value": "F = ηA(dv/dy)",
           "unit": "Pa·s (N·s/m²)"
         }
+      ],
+      "memory_cue_en": "স্তরের আপেক্ষিক গতি → সান্দ্র বাধা।\nসান্দ্রতা গুণাঙ্ক (Viscosity η): F = ηA(dv/dy) [Pa·s (N·s/m²)]",
+      "description_blocks_en": [
+        {
+          "text": "The viscous force is related to the difference in velocity. It is not synonymous with surface tension or density.",
+          "pdf_page": 223,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_6_recall01",
+          "question": "What is viscosity and surface tension?",
+          "answer": "no"
+        }
       ]
     },
     {
@@ -12754,6 +13432,22 @@
           "value": "F = 6πηrv; vt = 2r²(ρ-σ)g/(9η)",
           "unit": "m/s"
         }
+      ],
+      "memory_cue_en": "অন্তবেগে ত্বরণ শূন্য, বেগ অশূন্য।\nস্টোকস ও অন্তবেগ (Stokes & vt): F = 6πηrv; vt = 2r²(ρ-σ)g/(9η) [m/s]",
+      "description_blocks_en": [
+        {
+          "text": "F=6πηrv applies in the low Reynolds number limit. The sense of weight, buoyancy and resistance is zero at the moment.",
+          "pdf_page": 227,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_7_recall01",
+          "question": "অন্তবেগে গোলকের লব্ধি বল কত?",
+          "answer": "zero"
+        }
       ]
     },
     {
@@ -13031,6 +13725,22 @@
           "value": "T↑ ⇒ Surface tension↓; Liquid η↓, Gas η↑",
           "unit": "concept"
         }
+      ],
+      "memory_cue_en": "পৃষ্ঠের আচরণ বনাম স্তরের চলন।\nতাপমাত্রার প্রভাব (Temp Effect): T↑ ⇒ Surface tension↓; Liquid η↓, Gas η↑ [concept]",
+      "description_blocks_en": [
+        {
+          "text": "Soap changes surface tension; Viscosity is important in the flow of oily fluids. Do not confuse the two religions as the cause of the incident.",
+          "pdf_page": 231,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_8_recall01",
+          "question": "সরু ফাঁকে তরল ওঠার প্রধান ধর্ম কী?",
+          "answer": "পৃষ্ঠটান ও ভেজানোর ধর্ম।"
+        }
       ]
     },
     {
@@ -13307,6 +14017,22 @@
           "value": "Y = MgL / (πr²l)",
           "unit": "N/m²"
         }
+      ],
+      "memory_cue_en": "Y=FL/(AΔL), in the elastic limit.\nYoung's modulus (Practical Y): Y = MgL / (πr²l) [N/m²]",
+      "description_blocks_en": [
+        {
+          "text": "ভার, মূল দৈর্ঘ্য, ব্যাস থেকে ক্ষেত্রফল এবং প্রসারণ সংগ্রহ করো। যন্ত্রের ক্ষুদ্র পাঠ ও শূন্য সংশোধন গুরুত্বপূর্ণ।",
+          "pdf_page": 233,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_6_9_recall01",
+          "question": "Why is the effect of the error in the diameter of the wire big?",
+          "answer": "The area depends on the square of the diameter."
+        }
       ]
     },
     {
@@ -13558,6 +14284,22 @@
           "value": "F = -kx; a = -ω²x",
           "unit": "ω² = k/m"
         }
+      ],
+      "memory_cue_en": "a=−ω²x।\nপ্রত্যয়নী বল (Restoring Force): F = -kx; a = -ω²x [ω² = k/m]",
+      "description_blocks_en": [
+        {
+          "text": "In the ideal undamped model the flow is sinusoidal. Just going back and forth doesn't make SHM.",
+          "pdf_page": 241,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_1_recall01",
+          "question": "Which is the highest value at the edge—velocity or acceleration?",
+          "answer": "ত্বরণের মান।"
+        }
       ]
     },
     {
@@ -13801,6 +14543,22 @@
           "label_en": "SHM Eq.",
           "value": "x = A sin(ωt+δ); v = ω√(A²-x²)",
           "unit": "A = amplitude"
+        }
+      ],
+      "memory_cue_en": "Initial conditions will be required along with the equation.\nSolution (SHM Eq.): x = A sin(ωt+δ); v = ω√(A²-x²) [A = amplitude]",
+      "description_blocks_en": [
+        {
+          "text": "In the solution the amplitude and initial state are determined by the initial conditions. The sin or cos forms are mutually equivalent.",
+          "pdf_page": 245,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_2_recall01",
+          "question": "What is the position at x=Acosωt at t=0?",
+          "answer": "A।"
         }
       ]
     },
@@ -14085,6 +14843,22 @@
           "value": "T = 2π/ω = 1/f",
           "unit": "s, Hz"
         }
+      ],
+      "memory_cue_en": "The projection of the circle refers to oscillation.\nPeriod: T = 2π/ω = 1/f [s, Hz]",
+      "description_blocks_en": [
+        {
+          "text": "The value of the velocity is ω√(A²−x²) and the period is 2π/ω. Actual rotation in a circle and projected motion along a straight path are different.",
+          "pdf_page": 248,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_3_recall01",
+          "question": "What is the value of velocity at equilibrium?",
+          "answer": "ωA।"
+        }
       ]
     },
     {
@@ -14355,6 +15129,22 @@
           "label_en": "SHM Energy",
           "value": "Ek=½k(A²-x²); Ep=½kx²; E=½kA²",
           "unit": "J"
+        }
+      ],
+      "memory_cue_en": "শক্তির রূপ বদলায়, মোট স্থির।\nশক্তি (SHM Energy): Ek=½k(A²-x²); Ep=½kx²; E=½kA² [J]",
+      "description_blocks_en": [
+        {
+          "text": "U=½kx² in spring and total E=½kA². At the end the energy is at full potential, at equilibrium the kinetic energy is maximum.",
+          "pdf_page": 259,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_4_recall01",
+          "question": "What is U of the spring at x=0?",
+          "answer": "Zero to selected zero level."
         }
       ]
     },
@@ -14692,6 +15482,22 @@
           "value": "T = 2π√(L/g); T = 2π√(m/k)",
           "unit": "Second pendulum T=2s"
         }
+      ],
+      "memory_cue_en": "মডেলের অনুমান থেকেই সূত্রের সীমা।\nদোলনকাল (Pendulum/Spring): T = 2π√(L/g); T = 2π√(m/k) [Second pendulum T=2s]",
+      "description_blocks_en": [
+        {
+          "text": "Duration is derived from the reset effect of each system. The known period formula for simple oscillators at large angles is not perfect.",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_5_recall01",
+          "question": "সরল দোলকের সময়কাল ভরের ওপর নির্ভর করে?",
+          "answer": "আদর্শ ক্ষুদ্র-কোণ মডেলে না।"
+        }
       ]
     },
     {
@@ -14976,6 +15782,22 @@
           "label_en": "Spring k",
           "value": "k = mg/x = 4π²m/T²",
           "unit": "N/m"
+        }
+      ],
+      "memory_cue_en": "Elongation is measured from the original length.\nSpring constant (Spring k): k = mg/x = 4π²m/T² [N/m]",
+      "description_blocks_en": [
+        {
+          "text": "F–x রেখার সরল অংশে k=ΔF/Δx। ভার বাড়িয়ে ও কমিয়ে পাঠ নিলে স্থিতিস্থাপক আচরণ ও পুনরাবৃত্তি পরীক্ষা করা যায়।",
+          "pdf_page": 279,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_6_recall01",
+          "question": "k-এর SI একক কী?",
+          "answer": "N m⁻¹।"
         }
       ]
     },
@@ -15268,6 +16090,22 @@
           "value": "m₁/m₂ = T₁²/T₂²",
           "unit": "ratio"
         }
+      ],
+      "memory_cue_en": "Same k and same extra mass condition.\nMass Ratio: m₁/m₂ = T₁²/T₂² [ratio]",
+      "description_blocks_en": [
+        {
+          "text": "T²∝m in an ideal massless spring. Corrections may be necessary if there is actually an effective mass of the spring or mass of the fixed holder.",
+          "pdf_page": 282,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_7_recall01",
+          "question": "If T is doubled in the ideal same spring, how many times m?",
+          "answer": "চার গুণ।"
+        }
       ]
     },
     {
@@ -15555,6 +16393,22 @@
           "label_en": "Wave Speed",
           "value": "v = fλ",
           "unit": "m/s"
+        }
+      ],
+      "memory_cue_en": "Direction of Vibration vs. Direction of Progress.\nWave Speed: v = fλ [m/s]",
+      "description_blocks_en": [
+        {
+          "text": "Oscillation of particles in a medium and propagation of waves are different things. A typical aerial wave of sound is longitudinal.",
+          "pdf_page": 290,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_1_recall01",
+          "question": "টানা তারের আড় কম্পন কোন ধরন?",
+          "answer": "transverse"
         }
       ]
     },
@@ -15866,6 +16720,22 @@
           "value": "y=A sin(ωt-kx); y=2A cos(kx)sin(ωt)",
           "unit": "Node spacing = λ/2"
         }
+      ],
+      "memory_cue_en": "Also the node distance is λ/2.\nEquations (Wave Equations): y=A sin(ωt-kx); y=2A cos(kx)sin(ωt) [Node spacing = λ/2]",
+      "description_blocks_en": [
+        {
+          "text": "Ideal standing waves can be created by superposing equal inverse harmonic waves. Vibration propagation at the node is zero.",
+          "pdf_page": 298,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_2_recall01",
+          "question": "What is the distance from the node to the nearest antinode?",
+          "answer": "λ/4."
+        }
       ]
     },
     {
@@ -16143,6 +17013,22 @@
           "value": "β = 10 log₁₀(I/I₀)",
           "unit": "dB (I₀=10⁻¹² W/m²)"
         }
+      ],
+      "memory_cue_en": "The ratio is logarithmic in dB difference.\nIntensity Level (Decibel Level): β = 10 log₁₀(I/I₀) [dB (I₀=10⁻¹² W/m²)]",
+      "description_blocks_en": [
+        {
+          "text": "The intensity level is 10log₁₀(I/I₀) dB on a logarithmic scale. Sharpness is related to frequency, not just intensity.",
+          "pdf_page": 305,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_3_recall01",
+          "question": "তীব্রতা দশগুণে লেভেল কত বাড়ে?",
+          "answer": "১০ dB।"
+        }
       ]
     },
     {
@@ -16404,6 +17290,22 @@
           "label_en": "Beat Freq.",
           "value": "N = |f₁ - f₂|",
           "unit": "beats/s (Hz)"
+        }
+      ],
+      "memory_cue_en": "বিটে পার্থক্য, গড় নয়।\nবিট সংখ্যা (Beat Freq.): N = |f₁ - f₂| [beats/s (Hz)]",
+      "description_blocks_en": [
+        {
+          "text": "বিট কম্পাঙ্ক abs(f₁−f₂)। সুর মেলাতে পার্থক্য শূন্যের দিকে কমানো হয়।",
+          "pdf_page": 311,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_4_recall01",
+          "question": "What is the bit frequency at 256 Hz and 260 Hz?",
+          "answer": "৪ Hz।"
         }
       ]
     },
@@ -16708,6 +17610,22 @@
           "value": "f = (1/2L)√(T/μ)",
           "unit": "Hz"
         }
+      ],
+      "memory_cue_en": "টান বাড়লে f বাড়ে; দৈর্ঘ্য বাড়লে কমে।\nতারের কম্পাঙ্ক (String Freq.): f = (1/2L)√(T/μ) [Hz]",
+      "description_blocks_en": [
+        {
+          "text": "If both ends are fixed fₙ=n/(2L)√(T/μ). Not all strings or instruments have the same pitch at the same length.",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_5_recall01",
+          "question": "দৈর্ঘ্য দ্বিগুণ করলে মৌলিক কম্পাঙ্ক কী হয়?",
+          "answer": "half, if other sums remain constant."
+        }
       ]
     },
     {
@@ -17002,6 +17920,22 @@
           "value": "fn = n·f₁ = (n/2L)√(T/μ)",
           "unit": "n = 1, 2, 3..."
         }
+      ],
+      "memory_cue_en": "Harmonic number and overtone number are not the same.\nHarmonic (n-th Harmonic): fn = n·f₁ = (n/2L)√(T/μ) [n = 1, 2, 3...]",
+      "description_blocks_en": [
+        {
+          "text": "প্রথম overtone মানে মৌলিকের পরের অনুমোদিত সুর। সব ব্যবস্থায় সব হারমোনিক অনুমোদিত নয়।",
+          "pdf_page": 323,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_6_recall01",
+          "question": "দুই প্রান্ত স্থির তারের দ্বিতীয় হারমোনিক কত?",
+          "answer": "twice the fundamental frequency."
+        }
       ]
     },
     {
@@ -17265,6 +18199,22 @@
           "label_en": "Melde's Eq.",
           "value": "f = (p/2L)√(T/μ) (transverse)",
           "unit": "Hz"
+        }
+      ],
+      "memory_cue_en": "উত্তেজনার বিন্যাস না দেখে factor বসিয়ো না।\nমেলডির সূত্র (Melde's Eq.): f = (p/2L)√(T/μ) (transverse) [Hz]",
+      "description_blocks_en": [
+        {
+          "text": "Determine the correct mode by measuring length, tension and mass per length. According to the driving direction of the tuner, the frequency relationship of the driver and the wire has to be checked.",
+          "pdf_page": 329,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_8_7_recall01",
+          "question": "তারটির দৈর্ঘ্যপ্রতি ভর কেন মাপে?",
+          "answer": "তরঙ্গের গতি √(T/μ) নির্ণয়ের জন্য।"
         }
       ]
     },
@@ -17606,6 +18556,22 @@
           "value": "P₁V₁/T₁ = P₂V₂/T₂",
           "unit": "T in Kelvin"
         }
+      ],
+      "memory_cue_en": "কোনটি স্থির তা সূত্রের অংশ।\nগ্যাস সূত্র (Gas Laws): P₁V₁/T₁ = P₂V₂/T₂ [T in Kelvin]",
+      "description_blocks_en": [
+        {
+          "text": "T in Boyle, p in Charles and V in pressure law are constant at fixed mass. Kelvin must be used.",
+          "pdf_page": 336,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_1_recall01",
+          "question": "স্থির T-তে V অর্ধেক হলে p কী হয়?",
+          "answer": "double, in ideal gases."
+        }
       ]
     },
     {
@@ -17861,6 +18827,22 @@
           "label_en": "Ideal Gas",
           "value": "PV = nRT = (m/M)RT",
           "unit": "R = 8.314 J/mol·K"
+        }
+      ],
+      "memory_cue_en": "Unit consistency and standard model conditions.\nIdeal Gas: PV = nRT = (m/M)RT [R = 8.314 J/mol·K]",
+      "description_blocks_en": [
+        {
+          "text": "p পরম চাপ, T কেলভিন এবং n মোল। বাস্তব গ্যাস বিশেষ করে উচ্চ চাপ বা ঘনীভবনের কাছে বিচ্যুত হতে পারে।",
+          "pdf_page": 342,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_2_recall01",
+          "question": "1 mol or 1 kg—n which one?",
+          "answer": "number of moles."
         }
       ]
     },
@@ -18148,6 +19130,22 @@
           "label_en": "Kinetic Theory",
           "value": "P = ⅓ρc²; c_rms = √(3RT/M)",
           "unit": "Ek = (3/2)kT"
+        }
+      ],
+      "memory_cue_en": "এলোমেলো গড়ে বেগ শূন্য হতে পারে, RMS নয়।\nগতিতত্ত্ব (Kinetic Theory): P = ⅓ρc²; c_rms = √(3RT/M) [Ek = (3/2)kT]",
+      "description_blocks_en": [
+        {
+          "text": "In the ideal model p=⅓ρ⟨v²⟩ and the mean transfer kinetic energy is proportional to T . RMS speed is not the same as average speed.",
+          "pdf_page": 346,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_3_recall01",
+          "question": "Why is the gas pressure even if the average velocity is zero?",
+          "answer": "Particles have separate motions and collisions."
         }
       ]
     },
@@ -18458,6 +19456,22 @@
           "label_en": "RH",
           "value": "RH = (f / F) × 100%",
           "unit": "%"
+        }
+      ],
+      "memory_cue_en": "Comparison of saturation at the same T\nRelative humidity (RH): RH = (f / F) × 100% [%]",
+      "description_blocks_en": [
+        {
+          "text": "আপেক্ষিক আর্দ্রতা একই তাপমাত্রায় প্রকৃত বাষ্পচাপকে সম্পৃক্ত বাষ্পচাপের সঙ্গে তুলনা করে। তাপমাত্রা বদলালে একই বাষ্পের পরিমাণেও অনুপাত বদলায়।",
+          "pdf_page": 353,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_4_recall01",
+          "question": "আপেক্ষিক আর্দ্রতা ১০০% মানে কী?",
+          "answer": "ঐ তাপমাত্রায় প্রায় সম্পৃক্ত অবস্থা।"
         }
       ]
     },
@@ -18782,6 +19796,22 @@
           "value": "E = eσT⁴",
           "unit": "σ = 5.67×10⁻⁸ W/m²K⁴"
         }
+      ],
+      "memory_cue_en": "T in Kelvin; Emitted and net power are different.\nEmissivity formula (Stefan-Boltzmann): E = eσT⁴ [σ = 5.67×10⁻⁸ W/m²K⁴]",
+      "description_blocks_en": [
+        {
+          "text": "An ideal blackbody absorbs all incident radiation. The fourth power of absolute temperature is important in total emission.",
+          "pdf_page": 363,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_5_recall01",
+          "question": "What formula means the total emission of ideal black matter?",
+          "answer": "Stefan-Boltzmann formula."
+        }
       ]
     },
     {
@@ -19055,6 +20085,22 @@
           "label_en": "Boyle's Law",
           "value": "P × V = constant",
           "unit": "T = constant"
+        }
+      ],
+      "memory_cue_en": "Mole is constant and temperature is almost constant.\nBoyle's Law: P × V = constant [T = constant]",
+      "description_blocks_en": [
+        {
+          "text": "প্রতিটি অবস্থায় সাম্যপাঠ নিয়ে pV তুলনা করো। গেজ চাপের বদলে প্রয়োজনীয় পরম চাপ ব্যবহার করতে হয়।",
+          "pdf_page": 368,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_6_recall01",
+          "question": "p বনাম ১/V গ্রাফ আদর্শভাবে কেমন?",
+          "answer": "straight line"
         }
       ]
     },
@@ -19341,6 +20387,22 @@
           "label_en": "Cooling Law",
           "value": "dQ/dt ∝ (T - T₀)",
           "unit": "S in J/(kg·K)"
+        }
+      ],
+      "memory_cue_en": "Compare rates at the same temperature.\nCooling Law: dQ/dt ∝ (T - T₀) [S in J/(kg·K)]",
+      "description_blocks_en": [
+        {
+          "text": "At the same temperature, in the same vessel and environment, the rate of heat loss is calculated assuming comparability. The temperature of the container and the stability of the environment are important.",
+          "pdf_page": 371,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_9_7_recall01",
+          "question": "What difference does Newton's law of cooling best approximate?",
+          "answer": "ছোট তাপমাত্রা পার্থক্য ও নিয়ন্ত্রিত পরিবেশে।"
         }
       ]
     },
@@ -19632,6 +20694,22 @@
           "value": "C/5 = (F-32)/9 = (K-273.15)/5",
           "unit": "K = °C + 273.15"
         }
+      ],
+      "memory_cue_en": "Comparable lesson in thermal equation.\nTemperature Scales: C/5 = (F-32)/9 = (K-273.15)/5 [K = °C + 273.15]",
+      "description_blocks_en": [
+        {
+          "text": "The zeroth formula of the thermal equation is the basis of measurement. Know the standard point and range of the thermometer.",
+          "pdf_page": 378,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_1_recall01",
+          "question": "তৃতীয় বস্তুর সঙ্গে দুটোই সাম্যে থাকলে তাদের পরস্পরের তাপীয় অবস্থা কেমন?",
+          "answer": "সাম্যে।"
+        }
       ]
     },
     {
@@ -19922,6 +21000,22 @@
           "label_en": "1st Law",
           "value": "dQ = dU + PdV; PV^γ=const (adiabatic)",
           "unit": "J"
+        }
+      ],
+      "memory_cue_en": "ব্যবস্থা ও কাজের চিহ্ন আগে নির্দিষ্ট করো।\n১ম সূত্র (1st Law): dQ = dU + PdV; PV^γ=const (adiabatic) [J]",
+      "description_blocks_en": [
+        {
+          "text": "Q=ΔU+W in the positive case if the system works. Changing the sign method changes the expression of the formula, not the physics.",
+          "pdf_page": 384,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_2_recall01",
+          "question": "পূর্ণ চক্রে ΔU কত?",
+          "answer": "zero"
         }
       ]
     },
@@ -20240,6 +21334,22 @@
           "value": "Cp - Cv = R; γ = Cp/Cv",
           "unit": "J/(mol·K)"
         }
+      ],
+      "memory_cue_en": "Cp and Cv are conditional measurements.\nMayer's Eq.: Cp - Cv = R; γ = Cp/Cv [J/(mol·K)]",
+      "description_blocks_en": [
+        {
+          "text": "Constant pressure Cp and constant volume Cv are different; Cp−Cv=R in ideal gas. At the same temperature, compressive expansion may also work.",
+          "pdf_page": 389,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_3_recall01",
+          "question": "আদর্শ গ্যাসে Cp সাধারণত Cv-এর চেয়ে বড় কেন?",
+          "answer": "Expansion also occurs with increase in temperature."
+        }
       ]
     },
     {
@@ -20512,6 +21622,22 @@
           "label_en": "2nd Law",
           "value": "η < 100% always",
           "unit": "Irreversibility"
+        }
+      ],
+      "memory_cue_en": "Conservation of energy alone does not determine the direction of the process.\n2nd Law: η < 100% always [Irreversibility]",
+      "description_blocks_en": [
+        {
+          "text": "একটি মাত্র তাপাধার থেকে নেওয়া তাপ সম্পূর্ণ কাজে রূপান্তরকারী চক্রীয় ইঞ্জিন সম্ভব নয়। বিপরীতমুখী তাপ স্থানান্তরে বাইরের কাজ লাগতে পারে।",
+          "pdf_page": 393,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_4_recall01",
+          "question": "All engines are possible if the first formula is obeyed?",
+          "answer": "না; দ্বিতীয় সূত্রও মানতে হয়।"
         }
       ]
     },
@@ -20809,6 +21935,22 @@
           "value": "η = 1 - T₂/T₁ = 1 - Q₂/Q₁",
           "unit": "T in Kelvin"
         }
+      ],
+      "memory_cue_en": "বাস্তব ইঞ্জিন আদর্শ সীমার নিচে থাকে।\nকার্নো দক্ষতা (Carnot Eff.): η = 1 - T₂/T₁ = 1 - Q₂/Q₁ [T in Kelvin]",
+      "description_blocks_en": [
+        {
+          "text": "একই দুই তাপাধারে এর দক্ষতা সর্বোচ্চ সীমা দেয়। Tc ও Th কেলভিনে বসাতে হয়।",
+          "pdf_page": 397,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_5_recall01",
+          "question": "What is Karnot efficiency?",
+          "answer": "1−Tc/Th."
+        }
       ]
     },
     {
@@ -21086,6 +22228,22 @@
           "label_en": "Entropy",
           "value": "ΔS = Q/T (isothermal)",
           "unit": "J/K"
+        }
+      ],
+      "memory_cue_en": "Total ΔS=0 in return; Irreversible growth.\nEntropy: ΔS = Q/T (isothermal) [J/K]",
+      "description_blocks_en": [
+        {
+          "text": "প্রত্যাবর্তী পথে dS=δQrev/T। বিচ্ছিন্ন ব্যবস্থায় মোট এনট্রপি কমে না; একে শুধু দৃশ্যমান অগোছালোভাব বলা অসম্পূর্ণ।",
+          "pdf_page": 401,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_6_recall01",
+          "question": "What is the SI unit of entropy?",
+          "answer": "J K⁻¹।"
         }
       ]
     }

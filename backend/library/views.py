@@ -150,3 +150,27 @@ class LabView(PublicView):
                         }
                     )
         return Response(spec)
+
+
+class ProblemsView(PublicView):
+    def get(self, request, chapter_id):
+        safe_id = Path(chapter_id).name
+        prob_file = settings.MEDIA_ROOT / "problems" / f"{safe_id}.json"
+        if not prob_file.is_file():
+            return Response({"message": "Problems not available for this chapter."}, status=404)
+        doc = json.loads(prob_file.read_text(encoding="utf-8"))
+        lesson_param = request.query_params.get("lesson")
+        if lesson_param:
+            try:
+                lid = int(lesson_param)
+            except ValueError:
+                lid = None
+            if lid is not None:
+                lessons = doc.get("lessons", [])
+                match = next(
+                    (l for l in lessons if str(l.get("lesson_id", "")).endswith(f"_{lid}")),
+                    lessons[lid - 1] if 1 <= lid <= len(lessons) else None,
+                )
+                if match:
+                    return Response({"chapter_id": doc.get("chapter_id"), "chapter_title": doc.get("chapter_title"), "lesson": match})
+        return Response(doc)

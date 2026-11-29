@@ -136,6 +136,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "Remember: this is a scalar expression even though the current has both magnitude and direction, because it does not obey the rules of vector addition (normal algebraic addition does).",
+      "description_blocks_en": [
+        {
+          "text": "ভর, সময় বা তাপমাত্রার কোনো নির্দিষ্ট দিক নেই, তাই এগুলো স্কেলার রাশি। অন্যদিকে সরণ, বেগ বা বলের ক্ষেত্রে মানের পাশাপাশি কোন দিকে কাজ করছে তা জানা জরুরি, তাই এগুলো ভেক্টর রাশি। জ্যামিতিকভাবে একটি তীর চিহ্নযুক্ত সরলরেখা দিয়ে ভেক্টর প্রকাশ করা হয়, যেখানে রেখার দৈর্ঘ্য মান এবং তীরের মাথা দিক নির্দেশ করে।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_1_recall01",
+          "question": "স্কেলার ও ভেক্টর রাশি কী?",
+          "answer": "A physical expression that requires only the value to be fully expressed is called a scalar expression, while an expression that requires both value and direction to express and obeys the rules of vector addition is called a vector expression."
+        }
       ]
     },
     {
@@ -311,6 +327,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "মনে রেখো: একক ভেক্টরের কোনো মাত্রা বা একক নেই (Dimensionless), কারণ ভেক্টর ও তার মানের একক পরস্পরকে বাতিল করে দেয়।",
+      "description_blocks_en": [
+        {
+          "text": "Dividing a nonzero vector by its value gives a single vector in the direction of that vector, which only points in direction. Addition of two equal and opposite vectors gives zero or null vector. A position vector indicates the position of a point relative to the origin, and a displacement vector indicates the change in two positions.",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_2_recall01",
+          "question": "What are special types of vectors?",
+          "answer": "There are special classifications of vectors based on value, direction, and position—such as unit vectors (value 1), zero/null vectors (value 0), equal vectors, opposite vectors, position vectors, and displacement vectors."
+        }
       ]
     },
     {
@@ -472,6 +504,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "Remember: To find the angle a three-dimensional vector makes with the X, Y, or Z axes, directly cos α = Ax / |A| You have to use formula.",
+      "description_blocks_en": [
+        {
+          "text": "Any three-dimensional vector can be expressed in terms of components along the X, Y and Z axes. Its total value is found using the three-dimensional Pythagoras formula. The cosine of the angles that the vector makes with the positive X, Y and Z axes is called the direction cosine and the sum of their squares is always 1.",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_3_recall01",
+          "question": "What are three dimensional coordinates, unit vector and direction cosine?",
+          "answer": "ত্রিমাত্রিক কার্তেসীয় স্থানাঙ্ক ব্যবস্থায় পরস্পর লম্ব X, Y ও Z অক্ষ বরাবর যথাক্রমে î, ĵ ও k̂ একক ভেক্টরগুলোকে আয়ত একক ভেক্টর বলে।"
+        }
       ]
     },
     {
@@ -573,6 +621,22 @@
           "source_pdf_page": 10,
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
+        }
+      ],
+      "memory_cue_en": "Remember: If multiple vectors are arranged in the same order to form a closed polygon, their sum is always the null vector.",
+      "description_blocks_en": [
+        {
+          "text": "ত্রিভুজ সূত্র অনুযায়ী কোনো ত্রিভুজের দুটি সন্নিহিত বাহু একই ক্রমে দুটি ভেক্টর নির্দেশ করলে বিপরীত ক্রমে তৃতীয় বাহুটি তাদের লব্ধি নির্দেশ করে। তিন বা ততোধিক ভেক্টরের ক্ষেত্রে বহুভুজ সূত্র ব্যবহৃত হয়। ভেক্টর যোগ বিনিময় ও সংযোগ বিধি মেনে চলে।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_4_recall01",
+          "question": "What is the geometric formula of vector addition?",
+          "answer": "The geometric rules of vector addition determine the product by the triangle formula (for 2 vectors) or the polygon formula (for more than one vector) by placing the vertex of one vector at the foot of the next vector."
         }
       ]
     },
@@ -749,6 +813,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "Remember: by the formula for tan α, the vector below which cos θ does not exist (here P), the derivative always makes an angle α with that vector P. And P = Q bisects the intermediate angle and R = 2P cos(θ/2).",
+      "description_blocks_en": [
+        {
+          "text": "সামান্তরিকের জ্যামিতি ও ত্রিকোণমিতি ব্যবহার করে লব্ধির মান ও দিকের গাণিতিক সূত্র পাওয়া যায়। ভেক্টরদ্বয়ের মধ্যবর্তী কোণ ০° হলে লব্ধি সর্বোচ্চ (P + Q) এবং ১৮০° হলে লব্ধি সর্বনিম্ন (|P - Q|) হয়।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_5_recall01",
+          "question": "সামান্তরিক সূত্র ও লব্ধি নির্ণয় কী?",
+          "answer": "কোনো সামান্তরিকের একই বিন্দু থেকে অঙ্কিত দুটি সন্নিহিত বাহু যদি দুটি সমজাতীয় ভেক্টরের মান ও দিক নির্দেশ করে, তবে ওই বিন্দুগামী কর্ণটি তাদের লব্ধির মান ও দিক নির্দেশ করে।"
+        }
       ]
     },
     {
@@ -924,6 +1004,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "Remember: Riverboats must sail at a 90° angle to the current to cross in minimum time. And to reach the other bank exactly (minimum distance) is to sail upstream at an angle such that v cos α + u = 0 (which is only possible if v > u).",
+      "description_blocks_en": [
+        {
+          "text": "আপেক্ষিক বেগের সূত্র ব্যবহার করে নদী-নৌকার অঙ্ক (স্রোতের বিপরীতে ন্যূনতম সময়ে বা ন্যূনতম দূরত্বে নদী পারাপার) এবং বৃষ্টি-ছাতার অঙ্ক (চলন্ত ব্যক্তির সাপেক্ষে বৃষ্টির আপেক্ষিক বেগ ও ছাতা ধরার কোণ) সমাধান করা হয়।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_6_recall01",
+          "question": "What is vector subtraction and relative velocity?",
+          "answer": "Adding a vector to the negative of another vector is called vector subtraction and the velocity of one object relative to another is called relative velocity."
+        }
       ]
     },
     {
@@ -1085,6 +1181,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "Remember: the quotient along the axis with which the vector makes an angle θ is always cos θ and the quotient along the axis perpendicular to it is always sin θ.",
+      "description_blocks_en": [
+        {
+          "text": "If a vector A makes an angle θ with the horizontal axis, the horizontal component is A cos θ and the vertical component is A sin θ. The easiest way to find the gain of multiple vectors is to add all the X-components and Y-components separately.",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_7_recall01",
+          "question": "What is the longitudinal division of a vector?",
+          "answer": "একটি ভেক্টরকে পরস্পর লম্ব দুটি বা ততোধিক অংশে বিভক্ত করার প্রক্রিয়াকে লম্বাংশ বিভাজন বলে।"
+        }
       ]
     },
     {
@@ -1200,6 +1312,22 @@
           "source_pdf_page": 10,
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
+        }
+      ],
+      "memory_cue_en": "Remember: in a boat with multiple pulls, keeping the rope longer makes the angle θ with the bank smaller, so the forward force F cos θ increases and the boat moves more smoothly.",
+      "description_blocks_en": [
+        {
+          "text": "The vertical component F sin θ of the applied force when pushing the lawn roller acts downward, increasing the apparent weight of the roller (W + F sin θ), thereby increasing friction. But when pulling F sin θ acts upwards reducing the apparent weight (W - F sin θ), so pulling is easier.",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_8_recall01",
+          "question": "ভেক্টর বিভাজনের বাস্তব প্রয়োগ কী?",
+          "answer": "Dividing vector fractions explains why pulling a lawn roller is easier than pushing it, multiplying the speed of the towing boat and the force acting on the object on the inclined surface."
         }
       ]
     },
@@ -1376,6 +1504,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "Remember: directly set A · B = 0 to prove two vectors are perpendicular or to find an unknown value (such as m) under the condition of being perpendicular.",
+      "description_blocks_en": [
+        {
+          "text": "ডট গুণন দিয়ে দুটি ভেক্টরের মধ্যবর্তী কোণ এবং একটি ভেক্টরের ওপর অপরটির অভিক্ষেপ (Projection) নির্ণয় করা যায়। দুটি অশূন্য ভেক্টর পরস্পর লম্ব হলে তাদের ডট গুণফল শূন্য হয়। পদার্থবিজ্ঞানে বল ও সরণের ডট গুণফল হলো কৃতকাজ।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_9_recall01",
+          "question": "What is scalar multiplication or dot multiplication?",
+          "answer": "The scalar product or dot product of two vectors is a scalar expression whose value is equal to the product of the values ​​of the two vectors and the cosine of the angle between them."
+        }
       ]
     },
     {
@@ -1551,6 +1695,22 @@
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
         }
+      ],
+      "memory_cue_en": "Remember: To quickly check if two vectors are parallel in MCQs, instead of A × B = 0, see if the ratio of the segments is equal (Ax/Bx = Ay/By = Az/Bz) and get the answer instantly!",
+      "description_blocks_en": [
+        {
+          "text": "Cross multiplication does not obey the exchange rule (A × B = - B × A). Geometrically |A × B| is the area of ​​the parallelogram with sides A and B and half the area of ​​the triangle. If two vectors are parallel their cross product is zero. Prime examples are torque and angular momentum.",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_10_recall01",
+          "question": "ভেক্টর গুণন বা ক্রস গুণন কী?",
+          "answer": "Cross multiplication of two vectors yields a new vector expression, whose value is equal to the product of the values ​​of the two vectors and the sine of the angle between them, and the direction is perpendicular to the plane of both vectors (according to the right-hand screw rule)."
+        }
       ]
     },
     {
@@ -1680,6 +1840,22 @@
           "source_pdf_page": 10,
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
+        }
+      ],
+      "memory_cue_en": "Remember: if the value of a vector is constant (such as circular motion in equilibrium), its derivative with respect to time (dv/dt) is always perpendicular to the original vector.",
+      "description_blocks_en": [
+        {
+          "text": "In kinematics interpolating the position vector r(t) with respect to time gives the instantaneous velocity v(t) and interpolating the velocity gives the instantaneous acceleration a(t). In this case the î, ĵ and k̂ components are isolated separately.",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_11_recall01",
+          "question": "What is vector isolation?",
+          "answer": "Determining the rate of change of a vector function with respect to a scalar quantity such as time is called interpolation of a vector."
         }
       ]
     },
@@ -1827,6 +2003,22 @@
           "source_pdf_page": 10,
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
+        }
+      ],
+      "memory_cue_en": "Remember: the gradient transforms a scalar field into a vector field. y and z must be held constant when calculating ∂φ/∂x.",
+      "description_blocks_en": [
+        {
+          "text": "A scalar field is called a scalar field if each point in space has a scalar value (such as temperature or electric potential). Applying the del operator to a scalar field converts it to a vector field. For example, voltage is the negative gradient of electric field.",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_12_recall01",
+          "question": "What is vector operator del (∇) and gradient?",
+          "answer": "ডেল (∇) একটি ভেক্টর ব্যবকলন অপারেটর এবং কোনো স্কেলার ক্ষেত্রের গ্রেডিয়েন্ট (∇φ) হলো এমন একটি ভেক্টর যা ওই স্কেলার ক্ষেত্রের সর্বাধিক বৃদ্ধির হার ও দিক নির্দেশ করে।"
         }
       ]
     },
@@ -2002,6 +2194,22 @@
           "source_pdf_page": 10,
           "origin": "vector_lessons_replacement",
           "answer_is_verbatim_source": false
+        }
+      ],
+      "memory_cue_en": "Remember: Divergence = Dot (∇ · F) → result is scalar → solenoidal if zero. Curl = Cross (∇ × F) → Resultant vector → non-rotating or conservative if zero.",
+      "description_blocks_en": [
+        {
+          "text": "কোনো ভেক্টর ক্ষেত্রের ডাইভারজেন্স শূন্য হলে (∇ · F = 0) তাকে সলিনয়ডাল ক্ষেত্র বলে (যেমন চৌম্বক ক্ষেত্র)। আবার কার্ল শূন্য হলে (∇ × F = 0) ক্ষেত্রটিকে অঘূর্ণনশীল বা সংরক্ষণশীল ক্ষেত্র বলে (যেমন মহাকর্ষীয় ক্ষেত্র)।",
+          "pdf_page": 10,
+          "origin": "vector_lessons_replacement",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_1_13_recall01",
+          "question": "ডাইভারজেন্স ও কার্ল কী?",
+          "answer": "The divergence (∇ · F) of a vector field is a scalar expression that indicates the outward expansion or contraction of the flux from a point, while the curl (∇ × F) is a vector expression that indicates the rotational tendency of the field."
         }
       ]
     }

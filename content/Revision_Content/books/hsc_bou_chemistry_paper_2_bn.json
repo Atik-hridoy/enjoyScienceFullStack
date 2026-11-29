@@ -27,7 +27,8 @@
       "pdf_page_start": 11,
       "pdf_page_end": 54,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "জৈব রসায়নের সূচনা"
     },
     {
       "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch02",
@@ -36,7 +37,8 @@
       "pdf_page_start": 55,
       "pdf_page_end": 132,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Hydrocarbons and their derivatives"
     },
     {
       "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch03",
@@ -45,7 +47,8 @@
       "pdf_page_start": 133,
       "pdf_page_end": 150,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Refinement of polymers and organic compounds"
     },
     {
       "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch04",
@@ -54,7 +57,8 @@
       "pdf_page_start": 151,
       "pdf_page_end": 194,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "পরিমাণগত রসায়ন/রাসায়নিক গণনা"
     },
     {
       "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch05",
@@ -63,7 +67,8 @@
       "pdf_page_start": 195,
       "pdf_page_end": 246,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Electrochemistry"
     },
     {
       "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch06",
@@ -72,7 +77,8 @@
       "pdf_page_start": 247,
       "pdf_page_end": 304,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "পরিবেশ রসায়ন"
     },
     {
       "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch07",
@@ -81,7 +87,8 @@
       "pdf_page_start": 305,
       "pdf_page_end": 332,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "অর্থনৈতিক রসায়ন"
     },
     {
       "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch08",
@@ -90,7 +97,8 @@
       "pdf_page_start": 333,
       "pdf_page_end": 352,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "শিল্প বর্জ্য ও পরিবেশ দূষণ"
     },
     {
       "chapter_id": "hsc_bou_chemistry_paper_2_bn_ch09",
@@ -99,7 +107,8 @@
       "pdf_page_start": 353,
       "pdf_page_end": 377,
       "boundary_method": "official_BOU_module_order_and_verified_page_counts",
-      "needs_review": false
+      "needs_review": false,
+      "title_en": "Practical Chemistry"
     }
   ],
   "chapter_guides": [
@@ -633,7 +642,25 @@
       ],
       "memory_cue": "কার্বন কঙ্কাল ও functional group একসঙ্গে দেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "General discussion of organic compounds",
+      "overview_en": "Organic chemistry mainly deals with the formation and reactions of carbon-based compounds.",
+      "memory_cue_en": "Look at the carbon skeleton and functional group together.",
+      "description_blocks_en": [
+        {
+          "text": "Carbon chains and multiple bonds form many structures. Not all carbon compounds are equally classified as organic; There are common exceptions.",
+          "pdf_page": 12,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_1_recall01",
+          "question": "CO₂-কে প্রচলিতভাবে জৈব যৌগ ধরা হয়?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "1.2",
@@ -853,7 +880,25 @@
       ],
       "memory_cue": "প্রধান group ও তার অবস্থান আগে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "জৈব যৌগের নামকরণ",
+      "overview_en": "Biological nomenclature specifies parent structure, functional group and location.",
+      "memory_cue_en": "Main group and its location first.",
+      "description_blocks_en": [
+        {
+          "text": "Select the main chain and set appropriate numbering, prefix and suffix. The precedence of functional groups can limit the simple longest-chain rule.",
+          "pdf_page": 18,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_2_recall01",
+          "question": "CH₃CH₂OH-এর IUPAC নাম কী?",
+          "answer": "ইথানল।"
+        }
+      ]
     },
     {
       "number": "1.3",
@@ -1112,7 +1157,25 @@
       ],
       "memory_cue": "সংকেত একই মানে পদার্থ একই নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Equivalence of organic compounds and their types",
+      "overview_en": "Molecules have the same molecular signal but different structure or spatial arrangement.",
+      "memory_cue_en": "The same sign does not mean the same substance.",
+      "description_blocks_en": [
+        {
+          "text": "Differences in structure of chain, position and functional isomerism. A stereoisomer has the same linkage but changes the arrangement in space.",
+          "pdf_page": 26,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_3_recall01",
+          "question": "Ethanol and dimethyl ether are equivalent?",
+          "answer": "Functional isomer।"
+        }
+      ]
     },
     {
       "number": "1.4",
@@ -1373,7 +1436,25 @@
       ],
       "memory_cue": "অনুরণন স্থিতিশীলতা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যারোমেটিক হাইড্রোকার্বন",
+      "overview_en": "অ্যারোমেটিক যৌগে বিশেষ স্থিতিশীল cyclic conjugated electron system থাকে।",
+      "memory_cue_en": "অনুরণন স্থিতিশীলতা।",
+      "description_blocks_en": [
+        {
+          "text": "Benzene is a familiar example; Its bonds are not literally separated as single-double alternately. Planar conjugation and electron count play a role in terms of aromaticity.",
+          "pdf_page": 33,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_4_recall01",
+          "question": "benzene-এর সব C–C বন্ধন কাছাকাছি সমান কেন?",
+          "answer": "Delocalization-এর জন্য।"
+        }
+      ]
     },
     {
       "number": "1.5",
@@ -1648,7 +1729,25 @@
       ],
       "memory_cue": "substrate + reagent + condition → product।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যালিফেটিক যৌগের রাসায়নিক ধর্ম",
+      "overview_en": "In aliphatic reactions, the functional group and the type of bond are the main controls.",
+      "memory_cue_en": "substrate + reagent + condition → product।",
+      "description_blocks_en": [
+        {
+          "text": "Read the substitution of alkane, addition of unsaturated and group transformation separately. Changing the reagent and conditions can change the product.",
+          "pdf_page": 38,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_5_recall01",
+          "question": "C=C বন্ধনের পরিচিত বিক্রিয়ার ধরন কী?",
+          "answer": "addition"
+        }
+      ]
     },
     {
       "number": "1.6",
@@ -1892,7 +1991,25 @@
       ],
       "memory_cue": "ring reaction ও side-chain reaction আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যারোমেটিক যৌগের রাসায়নিক ধর্ম",
+      "overview_en": "Electrophilic substitution is important in benzene-like aromatic compounds.",
+      "memory_cue_en": "ring reaction ও side-chain reaction আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "ring-এর স্থিতিশীলতা বজায় রেখে H-এর জায়গায় অন্য group বসতে পারে। আগে থাকা substituent rate ও position প্রভাবিত করে।",
+          "pdf_page": 48,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_6_recall01",
+          "question": "benzene-এ সাধারণ substitution-এ aromatic ring নষ্ট হয়?",
+          "answer": "Aromaticity is generally maintained in the overall product."
+        }
+      ]
     },
     {
       "number": "2.1",
@@ -2122,7 +2239,25 @@
       ],
       "memory_cue": "একক C–C বন্ধন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যালকেন",
+      "overview_en": "Alkanes are open-chain saturated hydrocarbons.",
+      "memory_cue_en": "Single C–C bond.",
+      "description_blocks_en": [
+        {
+          "text": "CₙH₂ₙ₊₂ নির্দিষ্ট এই শ্রেণির সাধারণ সংকেত। radical substitution ও combustion গুরুত্বপূর্ণ; সব শর্তে সহজ addition করে না।",
+          "pdf_page": 56,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_2_1_recall01",
+          "question": "What is produced by complete combustion of methane?",
+          "answer": "CO₂ ও H₂O।"
+        }
+      ]
     },
     {
       "number": "2.2",
@@ -2375,7 +2510,25 @@
       ],
       "memory_cue": "নিয়মের reagent ও condition মনে রাখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "alkyne",
+      "overview_en": "Alkynes have carbon-carbon double bonds.",
+      "memory_cue_en": "নিয়মের reagent ও condition মনে রাখো।",
+      "description_blocks_en": [
+        {
+          "text": "π bond-এর কারণে addition হতে পারে। unsymmetrical addition-এ orientation ও mechanism-নির্ভর ব্যতিক্রম থাকে।",
+          "pdf_page": 60,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_2_2_recall01",
+          "question": "ইথিনে H₂ যোগে কী হয়?",
+          "answer": "ইথেন, উপযুক্ত catalyst-এ।"
+        }
+      ]
     },
     {
       "number": "2.3",
@@ -2627,7 +2780,25 @@
       ],
       "memory_cue": "terminal ও internal alkyne আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যালকাইন",
+      "overview_en": "অ্যালকাইনে carbon-carbon triple bond থাকে।",
+      "memory_cue_en": "Terminal and internal alkyne are different.",
+      "description_blocks_en": [
+        {
+          "text": "দুই π bond-এ ধাপে addition হতে পারে। terminal alkyne-এর H-এর acidity অ্যালকেনের তুলনায় বেশি, কিন্তু সাধারণ শক্তিশালী acid নয়।",
+          "pdf_page": 63,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_2_3_recall01",
+          "question": "ইথাইনের molecular formula কী?",
+          "answer": "C₂H₂।"
+        }
+      ]
     },
     {
       "number": "2.4",
@@ -2863,7 +3034,25 @@
       ],
       "memory_cue": "C–X bond-এর পরিবেশ দেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Alkyl/aryl halides",
+      "overview_en": "The position of the carbon attached to the halogen in alkyl and aryl halides is different.",
+      "memory_cue_en": "C–X bond-এর পরিবেশ দেখো।",
+      "description_blocks_en": [
+        {
+          "text": "nucleophilic substitution বা elimination substrate, solvent ও reagent-এর ওপর নির্ভর করে। aryl halide-এ সাধারণ alkyl SN নিয়ম সরাসরি চলে না।",
+          "pdf_page": 66,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_2_4_recall01",
+          "question": "Do chlorobenzene and chloroethane behave in the same class?",
+          "answer": "No; aryl and alkyl environments are different."
+        }
+      ]
     },
     {
       "number": "2.5",
@@ -3134,7 +3323,25 @@
       ],
       "memory_cue": "OH-এর সংখ্যা ও alcohol-এর class আলাদা বিষয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "alcohol",
+      "overview_en": "In alcohols the –OH is attached to the appropriate saturated carbon.",
+      "memory_cue_en": "The number of OH and the class of alcohol are different.",
+      "description_blocks_en": [
+        {
+          "text": "Primary, secondary and tertiary classes according to the bonding of OH-containing carbons. The results of oxidation depend on these classes and conditions.",
+          "pdf_page": 73,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_2_5_recall01",
+          "question": "What type of alcohol is ethanol?",
+          "answer": "Primary।"
+        }
+      ]
     },
     {
       "number": "2.6",
@@ -3359,7 +3566,25 @@
       ],
       "memory_cue": "oxygen bridge, OH নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Ether",
+      "overview_en": "ইথারে অক্সিজেনের দুই পাশে carbon group থাকে।",
+      "memory_cue_en": "oxygen bridge, not OH.",
+      "description_blocks_en": [
+        {
+          "text": "R–O–R′ গঠনে OH নেই। alcohol-এর সমাণু হতে পারে, কিন্তু hydrogen bonding ও reaction behavior ভিন্ন।",
+          "pdf_page": 81,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_2_6_recall01",
+          "question": "CH₃OCH₃-এর নাম কী?",
+          "answer": "Dimethyl ether."
+        }
+      ]
     },
     {
       "number": "2.7",
@@ -3631,7 +3856,25 @@
       ],
       "memory_cue": "carbonyl carbon-এ H থাকে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যালডিহাইড",
+      "overview_en": "Aldehyde contains –CHO group.",
+      "memory_cue_en": "The carbonyl carbon contains H.",
+      "description_blocks_en": [
+        {
+          "text": "উপযুক্ত oxidation-এ carboxylic acid হয় এবং reduction-এ primary alcohol। কিছু qualitative test-এ aldehyde-র reducing behavior ব্যবহৃত হয়।",
+          "pdf_page": 84,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_2_7_recall01",
+          "question": "ethanal oxidation-এ পরিচিত উৎপাদ কী?",
+          "answer": "ethanoic acid।"
+        }
+      ]
     },
     {
       "number": "2.8",
@@ -3878,7 +4121,25 @@
       ],
       "memory_cue": "carbonyl আছে, CHO নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Ketone",
+      "overview_en": "কিটোনে carbonyl carbon দুই carbon group-এর সঙ্গে যুক্ত।",
+      "memory_cue_en": "carbonyl আছে, CHO নয়।",
+      "description_blocks_en": [
+        {
+          "text": "Secondary alcohol can be formed in reduction. Both aldehydes and ketones give some carbonyl test, so the difference in that test alone is not certain.",
+          "pdf_page": 92,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_2_8_recall01",
+          "question": "propanone reduction-এ কী হয়?",
+          "answer": "propan-2-ol।"
+        }
+      ]
     },
     {
       "number": "2.9",
@@ -4125,7 +4386,25 @@
       "formula_ids": [
         "acid_dissociation"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "কার্বক্সিলিক অ্যাসিড",
+      "overview_en": "Carboxylic acid contains –COOH group.",
+      "memory_cue_en": "Read separately acid-base and group transformation.",
+      "description_blocks_en": [
+        {
+          "text": "Aqueous equilibrium and esterification are important as weak acids. The stability of the carboxylate ion helps explain acidity.",
+          "pdf_page": 97,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_2_9_recall01",
+          "question": "What is the conjugate base of CH₃COOH?",
+          "answer": "CH₃COO⁻।"
+        }
+      ]
     },
     {
       "number": "2.10",
@@ -4386,7 +4665,25 @@
       "formula_ids": [
         "esterification"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Ester",
+      "overview_en": "Esters contain the R–COO–R′ group.",
+      "memory_cue_en": "The structure of ester and ether is not the same.",
+      "description_blocks_en": [
+        {
+          "text": "Reversible esterification and hydrolysis from acid and alcohol are known reactions. Alkaline hydrolysis produces carboxylate salts.",
+          "pdf_page": 107,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_2_10_recall01",
+          "question": "What is the known organic product in ethyl ethanoate hydrolysis?",
+          "answer": "ethanol ও ethanoic acid, উপযুক্ত অম্লীয় শর্তে।"
+        }
+      ]
     },
     {
       "number": "2.11",
@@ -4646,7 +4943,25 @@
       ],
       "memory_cue": "amine আর amide নাম ও ধর্মে আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যামিন ও অ্যামাইড",
+      "overview_en": "Amines have nitrogen-based basic behavior, amides have nitrogen attached to carbonyl.",
+      "memory_cue_en": "amine আর amide নাম ও ধর্মে আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "Amide does not show simple basicity like amine due to lone pair delocalization. The position of the nitrogen group is important.",
+          "pdf_page": 112,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_2_11_recall01",
+          "question": "What class is CH₃CONH₂?",
+          "answer": "amide."
+        }
+      ]
     },
     {
       "number": "2.12",
@@ -4871,7 +5186,25 @@
       ],
       "memory_cue": "পথের প্রতিটি ধাপের রাসায়নিক কারণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Preparation and use of some important organic compounds",
+      "overview_en": "The preparation of important organic substances can be understood as functional-group transformation.",
+      "memory_cue_en": "পথের প্রতিটি ধাপের রাসায়নিক কারণ।",
+      "description_blocks_en": [
+        {
+          "text": "শুরুর পদার্থ, reagent, condition ও প্রধান product এক ছকে রাখো। বইয়ের প্রস্তুতিকে সব পরিবেশে নিরাপদ ঘরোয়া রেসিপি ধরে নেওয়া যাবে না।",
+          "pdf_page": 123,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_2_12_recall01",
+          "question": "একই starting compound থেকে বিভিন্ন product হতে পারে কেন?",
+          "answer": "reagent ও condition ভিন্ন হলে reaction pathway বদলায়।"
+        }
+      ]
     },
     {
       "number": "3.1",
@@ -5094,7 +5427,25 @@
       ],
       "memory_cue": "উৎস নয় শুধু—ধর্ম ও exposure গুরুত্বপূর্ণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Importance of organic compounds in environmental and social fields",
+      "overview_en": "জৈব যৌগ খাদ্য, উপকরণ, ওষুধ ও পরিবেশে বড় ভূমিকা রাখে।",
+      "memory_cue_en": "উৎস নয় শুধু—ধর্ম ও exposure গুরুত্বপূর্ণ।",
+      "description_blocks_en": [
+        {
+          "text": "গঠন ও ধর্ম ব্যবহার নির্ধারণ করে; উৎপাদন ও বর্জ্য উভয়ের প্রভাব বিবেচ্য। natural ও synthetic-কে সরল ভালো-খারাপ ভাগে ফেলা যায় না।",
+          "pdf_page": 134,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_1_recall01",
+          "question": "Are all natural organic compounds safe?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "3.2",
@@ -5362,7 +5713,25 @@
       ],
       "memory_cue": "শৃঙ্খল, শাখা ও cross-link দেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পলিমার ও প্লাস্টিক",
+      "overview_en": "Polymer long repeating structure; Not all polymers are called plastics.",
+      "memory_cue_en": "শৃঙ্খল, শাখা ও cross-link দেখো।",
+      "description_blocks_en": [
+        {
+          "text": "thermoplastic ও thermosetting-এর উত্তাপে আচরণ ভিন্ন। cross-link ও chain গঠন ধর্ম নির্ধারণ করে।",
+          "pdf_page": 136,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_2_recall01",
+          "question": "Can thermosetting plastic be remelted easily?",
+          "answer": "Generally not."
+        }
+      ]
     },
     {
       "number": "3.3",
@@ -5603,7 +5972,25 @@
       ],
       "memory_cue": "পুনরাবৃত্ত linkage-এর ধরন চিনো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Condensation polymerization reaction",
+      "overview_en": "ঘনীভবন polymerization-এ কার্যকরী group যুক্ত হয়ে প্রায়ই ক্ষুদ্র অণু বের হয়।",
+      "memory_cue_en": "পুনরাবৃত্ত linkage-এর ধরন চিনো।",
+      "description_blocks_en": [
+        {
+          "text": "polyester ও polyamide-এর পরিচিত উদাহরণ আছে। monomer-এর একাধিক reactive site chain গঠনে দরকার।",
+          "pdf_page": 140,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_3_recall01",
+          "question": "Is there any linkage in polyamide?",
+          "answer": "–CO–NH–।"
+        }
+      ]
     },
     {
       "number": "3.4",
@@ -5848,7 +6235,25 @@
       ],
       "memory_cue": "শর্করা ও protein-এর linkage আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পলিমার অনুতে গ্লাইকোসাইড ও পেপটাইড বন্ধন",
+      "overview_en": "glycosidic ও peptide bond ভিন্ন জৈব polymer-এর monomer যুক্ত করে।",
+      "memory_cue_en": "Carbohydrates and proteins have different linkages.",
+      "description_blocks_en": [
+        {
+          "text": "শর্করায় glycosidic এবং protein-এ amino acid-এর peptide linkage। hydrolysis-এ পানি ব্যবহার করে bond ভাঙা যায়।",
+          "pdf_page": 144,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_4_recall01",
+          "question": "What is the main group of peptide bond?",
+          "answer": "–CO–NH–।"
+        }
+      ]
     },
     {
       "number": "3.5",
@@ -6118,7 +6523,25 @@
       ],
       "memory_cue": "শর্তসহ physical data।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Role of melting and boiling points in purity and identification of organic compounds",
+      "overview_en": "Melting and boiling points are helpful information on identity and purity.",
+      "memory_cue_en": "শর্তসহ physical data।",
+      "description_blocks_en": [
+        {
+          "text": "অমিশ্রণে melting range বদলাতে বা প্রশস্ত হতে পারে। একটি physical constant একাই সব পদার্থে চূড়ান্ত শনাক্তকরণ নয়; pressure-ও boiling point বদলায়।",
+          "pdf_page": 147,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_3_5_recall01",
+          "question": "What external quantities must be considered with boiling point?",
+          "answer": "stress"
+        }
+      ]
     },
     {
       "number": "4.1",
@@ -6424,7 +6847,25 @@
         "particles",
         "molarity"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রাসায়নিক গণনা ও ঘনমাত্রা",
+      "overview_en": "Chemical calculations involve conversion to mass, moles, particles and concentration.",
+      "memory_cue_en": "First make the mole bridge.",
+      "description_blocks_en": [
+        {
+          "text": "Match mL to L and g to required mass units. Molarity is the volume of the entire solution.",
+          "pdf_page": 152,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_1_recall01",
+          "question": "০.৫ mol দ্রব ২ L দ্রবণে concentration কত?",
+          "answer": "0.25 mol L⁻¹."
+        }
+      ]
     },
     {
       "number": "4.2",
@@ -6698,7 +7139,25 @@
       "formula_ids": [
         "moles"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Calculations based on chemical equations",
+      "overview_en": "The coefficients of the balanced equation give the mole ratio.",
+      "memory_cue_en": "সহগ ভরের সরাসরি অনুপাত নয়।",
+      "description_blocks_en": [
+        {
+          "text": "প্রদত্ত রাশি মোলে বদলে limiting reagent নির্ধারণ করো। gas volume অনুপাতের জন্য একই p,T এবং উপযুক্ত gas model লাগে।",
+          "pdf_page": 161,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_2_recall01",
+          "question": "What is mol H₂O/mol O₂ in 2H₂+O₂→2H₂O?",
+          "answer": "২।"
+        }
+      ]
     },
     {
       "number": "4.3",
@@ -6956,7 +7415,25 @@
       ],
       "memory_cue": "mass ratio থেকে mole ratio।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Percentages of elements in the compound",
+      "overview_en": "শতকরা উপাদান থেকে empirical formula-এর অনুপাত পাওয়া যায়।",
+      "memory_cue_en": "mass ratio থেকে mole ratio।",
+      "description_blocks_en": [
+        {
+          "text": "Divide the mass of each element by the atomic molar mass, then round down to the smallest ratio. Molar mass is also needed to get molecular formula.",
+          "pdf_page": 170,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_3_recall01",
+          "question": "empirical CH₂ ও molar mass ২৮ হলে molecular formula কী?",
+          "answer": "C₂H₄।"
+        }
+      ]
     },
     {
       "number": "4.4",
@@ -7251,7 +7728,25 @@
       ],
       "memory_cue": "জারক গ্রহণ করে, বিজারক ত্যাগ করে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Oxidation",
+      "overview_en": "জারণে ইলেকট্রন ত্যাগ ও বিজারণে গ্রহণ ঘটে।",
+      "memory_cue_en": "Accepts oxidisers, releases oxidisers.",
+      "description_blocks_en": [
+        {
+          "text": "বিক্রিয়ায় একটি পদার্থের oxidation number বাড়লে অন্যটির কমে। oxidizing agent নিজে reduced হয়।",
+          "pdf_page": 176,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_4_recall01",
+          "question": "What is Fe²⁺→Fe³⁺?",
+          "answer": "জারণ।"
+        }
+      ]
     },
     {
       "number": "4.5",
@@ -7506,7 +8001,25 @@
       ],
       "memory_cue": "জারণ সংখ্যা ও বাস্তব আধান আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Different theories of oxidation",
+      "overview_en": "অক্সিজেন-হাইড্রোজেন ধারণার চেয়ে electron transfer ও oxidation number অধিক সাধারণ ব্যাখ্যা।",
+      "memory_cue_en": "Oxidation number and actual charge are different.",
+      "description_blocks_en": [
+        {
+          "text": "নিট electron balance মেলালে জারণ-বিজারণ শনাক্ত হয়। oxidation number একটি formal হিসাব, সব সময় প্রকৃত সম্পূর্ণ আধান নয়।",
+          "pdf_page": 181,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_5_recall01",
+          "question": "What is the formal oxidation number of carbon in CH₄?",
+          "answer": "−৪।"
+        }
+      ]
     },
     {
       "number": "4.6",
@@ -7753,7 +8266,25 @@
       "formula_ids": [
         "molarity"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Oxidation titration",
+      "overview_en": "redox titration-এ electron balance থেকে reagent-এর mole ratio বের হয়।",
+      "memory_cue_en": "সমতা → মোল অনুপাত → concentration।",
+      "description_blocks_en": [
+        {
+          "text": "সমীকরণ acidic বা basic পরিবেশে সঠিকভাবে সমতা করো। indicator বা self-indicating endpoint নির্দিষ্ট।",
+          "pdf_page": 187,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_4_6_recall01",
+          "question": "In all redox titrations the ratio is 1:1?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "5.1",
@@ -8053,7 +8584,25 @@
       "formula_ids": [
         "conductivity"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Conductivity: Conductor and its types",
+      "overview_en": "Electron motion is important in metallic transport and ion motion in electrolytic transport.",
+      "memory_cue_en": "See who's carrying the charge.",
+      "description_blocks_en": [
+        {
+          "text": "দ্রবণের conductivity ion concentration ও mobility-তে নির্ভর করে। dilution-এ conductivity ও molar conductivity একইভাবে বদলায় না।",
+          "pdf_page": 196,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_5_1_recall01",
+          "question": "What is the carrier in dissolved NaCl?",
+          "answer": "Na⁺ and Cl⁻ ions."
+        }
+      ]
     },
     {
       "number": "5.2",
@@ -8324,7 +8873,25 @@
       "formula_ids": [
         "faraday_mass"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Farad's first law",
+      "overview_en": "In Farad's first law, the accumulated or free mass is proportional to the excess charge.",
+      "memory_cue_en": "Infusion is the key controller.",
+      "description_blocks_en": [
+        {
+          "text": "Q=It in steady flow. If the current efficiency is low, not all the charge goes to the desired product.",
+          "pdf_page": 205,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_5_2_recall01",
+          "question": "What is the ideal deposit mass if time doubles and I is constant?",
+          "answer": "double"
+        }
+      ]
     },
     {
       "number": "5.3",
@@ -8610,7 +9177,25 @@
       "formula_ids": [
         "faraday_mass"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ফ্যারাডের দ্বিতীয়সূত্র",
+      "overview_en": "একই আধান ভিন্ন electrolyte-এ equivalent mass অনুযায়ী ভর জমায়।",
+      "memory_cue_en": "molar mass এবং electron stoichiometry দুটো।",
+      "description_blocks_en": [
+        {
+          "text": "If the number of electrons per ion z is wrong, the calculation changes. m∝M/z at the same Q and efficiency.",
+          "pdf_page": 209,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_5_3_recall01",
+          "question": "How many moles of electron to get 1 mol of Cu from Cu²⁺?",
+          "answer": "2 mol."
+        }
+      ]
     },
     {
       "number": "5.4",
@@ -8895,7 +9480,25 @@
       ],
       "memory_cue": "প্রক্রিয়াভিত্তিক নাম, শুধু sign নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Electrochemical cells and electrodes",
+      "overview_en": "Electrochemical cells involve separate half-reactions.",
+      "memory_cue_en": "প্রক্রিয়াভিত্তিক নাম, শুধু sign নয়।",
+      "description_blocks_en": [
+        {
+          "text": "Oxidation at the anode and reduction at the cathode are true in all cells. Electrode symbols may be different in galvanic and electrolytic.",
+          "pdf_page": 215,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_5_4_recall01",
+          "question": "What is the sign of the anode in the electrolytic cell?",
+          "answer": "positive"
+        }
+      ]
     },
     {
       "number": "5.5",
@@ -9140,7 +9743,25 @@
       "formula_ids": [
         "nernst"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "তড়িৎদ্বার বিভব",
+      "overview_en": "Current potential is the relative value of the half-cell compared to a reference.",
+      "memory_cue_en": "Using the same reference and convention.",
+      "description_blocks_en": [
+        {
+          "text": "Separate electrode potential cannot be directly measured as an absolute value. Concentration and potential can change at T.",
+          "pdf_page": 222,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_5_5_recall01",
+          "question": "What is the prescribed value of standard hydrogen electrode?",
+          "answer": "0 V."
+        }
+      ]
     },
     {
       "number": "5.6",
@@ -9385,7 +10006,25 @@
       "formula_ids": [
         "cell_emf"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Electroconductive force, Electro-chemical row/series",
+      "overview_en": "The emf of the cell is the difference in the reduction potential of the two electrodes.",
+      "memory_cue_en": "সমীকরণ গুণে electrode potential গুণ করা হয় না।",
+      "description_blocks_en": [
+        {
+          "text": "Ecell=Ecathode−Eanode, in the same convention. Appropriate standard spontaneity can be judged from standard positive E.",
+          "pdf_page": 227,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_5_6_recall01",
+          "question": "Doubling n doubles E°?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "5.7",
@@ -9657,7 +10296,25 @@
       ],
       "memory_cue": "শক্তি-উৎস ও পুনরায় চার্জযোগ্যতা আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রাসায়নিক শক্তির উৎস",
+      "overview_en": "Batteries and fuel cells convert chemical energy into electricity.",
+      "memory_cue_en": "শক্তি-উৎস ও পুনরায় চার্জযোগ্যতা আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "primary ও rechargeable cell-এর ব্যবহার ও reaction behavior ভিন্ন। fuel cell-এ reactant বাইরের সরবরাহ থেকে আসতে পারে।",
+          "pdf_page": 232,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_5_7_recall01",
+          "question": "fuel cell ও বন্ধ battery-এর একটি পার্থক্য কী?",
+          "answer": "Fuel can be continuously supplied to the fuel cell."
+        }
+      ]
     },
     {
       "number": "5.8",
@@ -9913,7 +10570,25 @@
       ],
       "memory_cue": "উৎসের পুনর্ভরণ ও মোট প্রভাব দুই বিষয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Renewable energy",
+      "overview_en": "Renewable sources utilize flows that are renewable on human timescales.",
+      "memory_cue_en": "Source replenishment and total effect are two things.",
+      "description_blocks_en": [
+        {
+          "text": "সৌর, বায়ু ও উপযুক্ত biomass ভিন্ন প্রযুক্তি চায়। উৎপাদন, সংরক্ষণ ও পরিবেশগত প্রভাব একসঙ্গে বিচার করো।",
+          "pdf_page": 238,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_5_8_recall01",
+          "question": "Is the battery itself the primary energy source?",
+          "answer": "No; Generally energy storage and conversion systems."
+        }
+      ]
     },
     {
       "number": "6.1",
@@ -10189,7 +10864,25 @@
       ],
       "memory_cue": "লবণমুক্ত, soft ও potable এক অর্থ নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Fresh water and water scarcity",
+      "overview_en": "মিঠা পানির দ্রবীভূত লবণ ও খরতা ভিন্ন পরিমাপ।",
+      "memory_cue_en": "Salt-free, soft and potable are not synonymous.",
+      "description_blocks_en": [
+        {
+          "text": "Ca²⁺,Mg²⁺ খরতার প্রধান কারণ। temporary ও permanent hardness-এর অপসারণপদ্ধতি আলাদা।",
+          "pdf_page": 248,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_1_recall01",
+          "question": "ফুটিয়ে সব খরতা দূর হয়?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "6.2",
@@ -10465,7 +11158,25 @@
       "formula_ids": [
         "ph"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Standards of water purity",
+      "overview_en": "পানির মান বিভিন্ন ভৌত, রাসায়নিক ও জীবাণুগত সূচক দিয়ে বিচার করা হয়।",
+      "memory_cue_en": "Not all values ​​are guaranteed with an index.",
+      "description_blocks_en": [
+        {
+          "text": "pH, dissolved oxygen and pollutant levels give different information. Specific usage criteria must be followed.",
+          "pdf_page": 256,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_2_recall01",
+          "question": "Is transparency full proof of drinkability?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "6.3",
@@ -10702,7 +11413,25 @@
       ],
       "memory_cue": "দূষকের ধরন অনুযায়ী নিয়ন্ত্রণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Water pollution",
+      "overview_en": "In water pollution, unwanted substances or organisms change the function and environment of water.",
+      "memory_cue_en": "Control by type of pollutant.",
+      "description_blocks_en": [
+        {
+          "text": "Organic waste can increase oxygen demand; Some metals or toxins have other effects. Treatment methods differ depending on the source and pollutant.",
+          "pdf_page": 265,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_3_recall01",
+          "question": "What does an increase in BOD usually indicate?",
+          "answer": "জৈব অবক্ষয়ে অক্সিজেনের চাহিদা বেশি।"
+        }
+      ]
     },
     {
       "number": "6.4",
@@ -11005,7 +11734,25 @@
       ],
       "memory_cue": "Lewis acid জোড় গ্রহণ করে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যাসিড ও ক্ষার",
+      "overview_en": "The Arrhenius, Brønsted and Lewis models express the acid-base concept in different ways.",
+      "memory_cue_en": "Lewis acid accepts pairs.",
+      "description_blocks_en": [
+        {
+          "text": "Proton donor-acceptor model and electron-pair acceptor-donor model are different. If you use the definition, say which model.",
+          "pdf_page": 272,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_4_recall01",
+          "question": "NH₃ Lewis base কেন?",
+          "answer": "lone pair দান করতে পারে।"
+        }
+      ]
     },
     {
       "number": "6.5",
@@ -11258,7 +12005,25 @@
       ],
       "memory_cue": "উৎস → পরিবহন → রূপান্তর → প্রভাব।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "air pollution",
+      "overview_en": "Both gases and particles can be important in air pollution.",
+      "memory_cue_en": "Source → Transport → Transformation → Impact.",
+      "description_blocks_en": [
+        {
+          "text": "উৎস থেকে সরাসরি primary pollutant এবং পরিবেশে বিক্রিয়ায় secondary pollutant তৈরি হয়। গন্ধ বা দৃশ্যমানতা ক্ষতির পূর্ণ মাপকাঠি নয়।",
+          "pdf_page": 279,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_5_recall01",
+          "question": "Does ozone play the same role at all levels?",
+          "answer": "No; The role is different in the stratosphere and landmass."
+        }
+      ]
     },
     {
       "number": "6.6",
@@ -11471,7 +12236,25 @@
       ],
       "memory_cue": "প্রধান precursor শনাক্ত করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যাসিড বৃষ্টি",
+      "overview_en": "Conversion of SO₂ and NOₓ can lead to acidic deposition.",
+      "memory_cue_en": "Identify the main precursor.",
+      "description_blocks_en": [
+        {
+          "text": "The slight acidity of normal rain and pollution-induced acid rain are different. Buildings, water bodies and soil can be affected.",
+          "pdf_page": 287,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_6_recall01",
+          "question": "acid rain-এ কোন দুটি acid গুরুত্বপূর্ণ?",
+          "answer": "sulfuric ও nitric acid।"
+        }
+      ]
     },
     {
       "number": "6.7",
@@ -11738,7 +12521,25 @@
       ],
       "memory_cue": "শক্তির ক্ষয় ও দূষকের ঘনীভবন আলাদা প্রবণতা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "food chain",
+      "overview_en": "খাদ্যশৃঙ্খলে শক্তি ও পদার্থ জীব থেকে জীবে যায়।",
+      "memory_cue_en": "শক্তির ক্ষয় ও দূষকের ঘনীভবন আলাদা প্রবণতা।",
+      "description_blocks_en": [
+        {
+          "text": "কিছু স্থায়ী ও bioaccumulative দূষকের concentration উচ্চ পুষ্টিস্তরে বাড়তে পারে। সব দূষক একইভাবে biomagnify করে না।",
+          "pdf_page": 291,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_7_recall01",
+          "question": "Where is biomagnification seen?",
+          "answer": "উপযুক্ত স্থায়ী দূষকে উচ্চ পুষ্টিস্তরে concentration বৃদ্ধিতে।"
+        }
+      ]
     },
     {
       "number": "6.8",
@@ -11957,7 +12758,25 @@
       ],
       "memory_cue": "পদার্থের ধরন ও সংস্পর্শ দুই গুরুত্বপূর্ণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "pollutants",
+      "overview_en": "দূষককে প্রকৃতি, স্থায়িত্ব ও উৎস অনুযায়ী শ্রেণিবদ্ধ করা যায়।",
+      "memory_cue_en": "পদার্থের ধরন ও সংস্পর্শ দুই গুরুত্বপূর্ণ।",
+      "description_blocks_en": [
+        {
+          "text": "The behavior of heavy metals, particulate matter and organic toxins is not the same. Total amount, concentration and exposure are different amounts.",
+          "pdf_page": 297,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_8_recall01",
+          "question": "dilution-এ মোট দূষকের mass কমে?",
+          "answer": "Just don't mix the water."
+        }
+      ]
     },
     {
       "number": "6.9",
@@ -12224,7 +13043,25 @@
       ],
       "memory_cue": "প্রতিরোধ আগে, শোধন পরে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "দূষণের প্রতিকার",
+      "overview_en": "Pollution control involves reduction at source, collection and appropriate treatment.",
+      "memory_cue_en": "প্রতিরোধ আগে, শোধন পরে।",
+      "description_blocks_en": [
+        {
+          "text": "সব দূষণ end-of-pipe পদ্ধতিতে সমানভাবে দূর হয় না। monitoring দিয়ে কার্যকারিতা যাচাই করতে হয়।",
+          "pdf_page": 300,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_9_recall01",
+          "question": "দূষণ কমেছে কীভাবে বুঝবে?",
+          "answer": "Compares before-after measurements and relevant values ​​of specific indicators."
+        }
+      ]
     },
     {
       "number": "7.1",
@@ -12489,7 +13326,25 @@
       ],
       "memory_cue": "গ্যাসমিশ্রণ ও বিশুদ্ধ methane এক নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Natural gas fields of Bangladesh, gas composition and utilization",
+      "overview_en": "বাংলাদেশের পাঠ্যবইয়ে প্রাকৃতিক গ্যাসকে জ্বালানি ও শিল্পকাঁচামাল হিসেবে আলোচনা করা হয়।",
+      "memory_cue_en": "গ্যাসমিশ্রণ ও বিশুদ্ধ methane এক নয়।",
+      "description_blocks_en": [
+        {
+          "text": "The major component of natural gas is methane; Other ingredients and ingredients vary from region to region. May require processing to be usable.",
+          "pdf_page": 306,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_7_1_recall01",
+          "question": "methane-এর সংকেত কী?",
+          "answer": "CH₄।"
+        }
+      ]
     },
     {
       "number": "7.2",
@@ -12736,7 +13591,25 @@
       ],
       "memory_cue": "ক্যালরিফিক মান ও অমিশ্রণ আলাদা দেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Coal fields of Bangladesh, coal quality and utilization",
+      "overview_en": "The quality of coal depends on carbon content, moisture, ash and other properties.",
+      "memory_cue_en": "ক্যালরিফিক মান ও অমিশ্রণ আলাদা দেখো।",
+      "description_blocks_en": [
+        {
+          "text": "Not all the same amount of coal gives the same amount of heat. It is important to consider the effect of pollutants and ash on combustion.",
+          "pdf_page": 310,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_7_2_recall01",
+          "question": "How can effective strength be affected if ash is high?",
+          "answer": "Combustible fraction per total mass decreases."
+        }
+      ]
     },
     {
       "number": "7.3",
@@ -12945,7 +13818,25 @@
       ],
       "memory_cue": "সম্পদ থাকা একমাত্র শর্ত নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "জ্বালানি সম্পদের প্রেক্ষিতে বাংলাদেশে শিল্পায়নের সম্ভাবনা",
+      "overview_en": "Energy supply is related to the raw material, heat and electricity requirements of the industry.",
+      "memory_cue_en": "Having wealth is not the only condition.",
+      "description_blocks_en": [
+        {
+          "text": "একটি শিল্পের সম্ভাবনায় সম্পদ ছাড়াও পরিবহন, প্রযুক্তি, বাজার ও পরিবেশগত খরচ লাগে। reserve-এর পুরোনো সংখ্যা দিয়ে বর্তমান নিশ্চয়তা দেওয়া যায় না।",
+          "pdf_page": 313,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_7_3_recall01",
+          "question": "সারের শিল্পে gas শুধু জ্বালানি?",
+          "answer": "No; Can also be a source of hydrogen-based raw materials."
+        }
+      ]
     },
     {
       "number": "7.4",
@@ -13184,7 +14075,25 @@
       ],
       "memory_cue": "কাঁচামাল → প্রক্রিয়া → পণ্য + বর্জ্য।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বাংলাদেশের উল্লেখযোগ্য রসায়ন শিল্পের পরিচিতি",
+      "overview_en": "In the chemical industry, raw materials are converted into products in a series of steps.",
+      "memory_cue_en": "Raw material → process → product + waste.",
+      "description_blocks_en": [
+        {
+          "text": "Processes are different in the fertilizer, glass, cement, paper and leather industries. Understand the purpose of each step in the flow diagram.",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_7_4_recall01",
+          "question": "What is the benefit of catalyst in an industrial process?",
+          "answer": "প্রয়োজনীয় বিক্রিয়ার হার উপযোগী করা।"
+        }
+      ]
     },
     {
       "number": "7.5",
@@ -13459,7 +14368,25 @@
       ],
       "memory_cue": "পণ্যের গঠন দিয়ে কাঁচামাল চেনো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Manufacture of Urea, Glass, Ceramics",
+      "overview_en": "Production of urea, glass and ceramics requires different raw materials and advanced processes.",
+      "memory_cue_en": "পণ্যের গঠন দিয়ে কাঁচামাল চেনো।",
+      "description_blocks_en": [
+        {
+          "text": "Ammonia and CO₂ are used in urea, silica and other oxides in ordinary glass, and appropriate minerals in ceramics.",
+          "pdf_page": 319,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_7_5_recall01",
+          "question": "What is urea signal?",
+          "answer": "CO(NH₂)₂।"
+        }
+      ]
     },
     {
       "number": "7.6",
@@ -13700,7 +14627,25 @@
       ],
       "memory_cue": "কাগজের fibre ও cement-এর clinker ভিন্ন পণ্য।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পাল্প-পেপার ও সিমেন্ট উৎপাদন",
+      "overview_en": "pulp-paper ও cement শিল্পে গঠন বদল ও উপাদান পৃথকীকরণের কাজ ভিন্ন।",
+      "memory_cue_en": "কাগজের fibre ও cement-এর clinker ভিন্ন পণ্য।",
+      "description_blocks_en": [
+        {
+          "text": "pulp-এ cellulose fibre প্রস্তুত হয়; cement-এ clinker তৈরিতে mineral reaction হয়। জ্বালানি ও effluent-এর হিসাবও জরুরি।",
+          "pdf_page": 323,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_7_6_recall01",
+          "question": "cement-এ limestone কোন প্রধান উপাদানের উৎস?",
+          "answer": "calcium"
+        }
+      ]
     },
     {
       "number": "7.7",
@@ -13970,7 +14915,25 @@
       ],
       "memory_cue": "tanning ও saponification আলাদা chemistry।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Leather industry and soap industry",
+      "overview_en": "চামড়া tanning-এ collagen স্থিতিশীল করা হয়; সাবানে fatty acid-এর লবণ তৈরি হয়।",
+      "memory_cue_en": "Tanning and saponification are different chemistry.",
+      "description_blocks_en": [
+        {
+          "text": "Tanning reagent and effluent control is important. Alkaline hydrolysis of fat can yield soap and glycerol.",
+          "pdf_page": 327,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_7_7_recall01",
+          "question": "সাবানের দীর্ঘ শৃঙ্খলের লবণে কোন group থাকে?",
+          "answer": "Carboxylate, RCOO⁻।"
+        }
+      ]
     },
     {
       "number": "8.1",
@@ -14214,7 +15177,25 @@
       ],
       "memory_cue": "দূষক শনাক্ত করে শোধন বাছো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Description of pollutants from cement, urea, leather, textile and dyeing industries",
+      "overview_en": "শিল্পভেদে বর্জ্যের প্রকৃতি আলাদা হয়।",
+      "memory_cue_en": "Pollutants are identified and treated.",
+      "description_blocks_en": [
+        {
+          "text": "Dust in cement, salt in dyeing and specific chemical load in tanning can be important. One general method does not handle all wastes.",
+          "pdf_page": 334,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_8_1_recall01",
+          "question": "If the color of colored waste goes away, all the pollution?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "8.2",
@@ -14458,7 +15439,25 @@
       ],
       "memory_cue": "কণা আটকানো ও gas শোষণ আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Air pollution control strategy",
+      "overview_en": "বায়ুদূষণ নিয়ন্ত্রণে কণা ও gas-এর আলাদা সংগ্রহপদ্ধতি দরকার।",
+      "memory_cue_en": "Particle trapping and gas absorption are different.",
+      "description_blocks_en": [
+        {
+          "text": "In filter or electrostatic precipitator particles, the scrubber can operate in suitable gas. Resource efficiency and collector maintenance are essential.",
+          "pdf_page": 337,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_8_2_recall01",
+          "question": "electrostatic precipitator কীভাবে ধূলি ধরে?",
+          "answer": "Attracts particles and pulls the collection."
+        }
+      ]
     },
     {
       "number": "8.3",
@@ -14710,7 +15709,25 @@
       ],
       "memory_cue": "ধাপের উদ্দেশ্য ও performance যাচাই।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ইটিপি'র কার্যপ্রণালীর মূলনীতি",
+      "overview_en": "ETP বর্জ্যের প্রকৃতি অনুযায়ী ভৌত, রাসায়নিক ও জৈব ধাপ মিলিয়ে কাজ করে।",
+      "memory_cue_en": "ধাপের উদ্দেশ্য ও performance যাচাই।",
+      "description_blocks_en": [
+        {
+          "text": "The functions of screening, neutralization, coagulation and biological treatment are different. Simply having a plant without operational monitoring is not enough.",
+          "pdf_page": 339,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_8_3_recall01",
+          "question": "neutralization ধাপ কী নিয়ন্ত্রণ করে?",
+          "answer": "Acidity-alkalinity or pH."
+        }
+      ]
     },
     {
       "number": "8.4",
@@ -14965,7 +15982,25 @@
       ],
       "memory_cue": "উপাদানভিত্তিক বাছাই।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "আয়রন, অ্যালুমিনিয়াম কপার, কাঁচ ও প্লাস্টিকের রিসাইকেল প্রণালী",
+      "overview_en": "recycling-এ সংগ্রহ, বাছাই ও পুনঃপ্রক্রিয়ায় উপাদান পুনর্ব্যবহার হয়।",
+      "memory_cue_en": "উপাদানভিত্তিক বাছাই।",
+      "description_blocks_en": [
+        {
+          "text": "metal, glass ও plastic-এর route আলাদা। সব মিশ্র plastic একসঙ্গে পুনর্গঠন করলে মান নষ্ট হতে পারে।",
+          "pdf_page": 341,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_8_4_recall01",
+          "question": "recycling-এ separation দরকার কেন?",
+          "answer": "ভিন্ন উপাদানের গুণ ও processing আলাদা।"
+        }
+      ]
     },
     {
       "number": "8.5",
@@ -15190,7 +16225,25 @@
       ],
       "memory_cue": "শুধু recycling নয়, ব্যবহার কমানোও গুরুত্বপূর্ণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Social and environmental importance of iron, aluminum, copper, glass, paper and plastic recycling",
+      "overview_en": "Recycling can help reduce raw material, energy and waste pressures.",
+      "memory_cue_en": "শুধু recycling নয়, ব্যবহার কমানোও গুরুত্বপূর্ণ।",
+      "description_blocks_en": [
+        {
+          "text": "সুবিধা বাস্তব সংগ্রহ-পরিবহন-প্রক্রিয়ার ওপর নির্ভর করে। reduce ও reuse-ও সম্পদ ব্যবস্থাপনার অংশ।",
+          "pdf_page": 345,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_8_5_recall01",
+          "question": "reuse ও recycling এক কি?",
+          "answer": "No; In reuse, the original material is used again, in recycling, the material is reprocessed."
+        }
+      ]
     },
     {
       "number": "8.6",
@@ -15398,7 +16451,25 @@
       ],
       "memory_cue": "পর্যবেক্ষণ ≠ অনুমিত পরিমাণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Preparation of reports on air pollution monitoring of brick kilns",
+      "overview_en": "ইটখোলার দূষণ প্রতিবেদন পর্যবেক্ষণ ও তথ্য আলাদা করে লিখতে হয়।",
+      "memory_cue_en": "Observation ≠ Estimated quantity.",
+      "description_blocks_en": [
+        {
+          "text": "স্থান, উৎস, আবহাওয়া ও পরিমাপপদ্ধতি উল্লেখ করো। ধোঁয়া দেখা আর pollutant concentration-এর সঠিক মাপ পাওয়া এক নয়।",
+          "pdf_page": 348,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_8_6_recall01",
+          "question": "Why write time and place in the report?",
+          "answer": "To make situations and outcomes comparable."
+        }
+      ]
     },
     {
       "number": "8.7",
@@ -15611,7 +16682,25 @@
       ],
       "memory_cue": "উৎপাদনক্ষমতা ও মোট প্রভাব আলাদা তুলনা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "কয়লাভিত্তিক বিদ্যুৎ কেন্দ্রের সুবিধা ও অসুবিধা",
+      "overview_en": "Coal-fired power comes with stable energy production and emissions and waste costs.",
+      "memory_cue_en": "Productivity and total impact are separate comparisons.",
+      "description_blocks_en": [
+        {
+          "text": "CO₂, particulate ও অন্যান্য pollutant নিয়ন্ত্রণের প্রয়োজন হয়। সুবিধা-অসুবিধায় জ্বালানি, পানি, ছাই ও পরিবেশ একসঙ্গে দেখো।",
+          "pdf_page": 350,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_8_7_recall01",
+          "question": "দহন-পরবর্তী ash-এর ব্যবস্থাপনা দরকার কেন?",
+          "answer": "বায়ু, পানি ও মাটির দূষণ নিয়ন্ত্রণে।"
+        }
+      ]
     },
     {
       "number": "9.1",
@@ -15850,7 +16939,25 @@
       ],
       "memory_cue": "confirmatory evidence সম্মিলিত।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "IDENTIFIER TESTS OF FUNCTIONALITY",
+      "overview_en": "functional group test পরিচয়ের সহায়ক chemical response দেয়।",
+      "memory_cue_en": "confirmatory evidence সম্মিলিত।",
+      "description_blocks_en": [
+        {
+          "text": "aldehyde, alcohol, acid ও carbonyl-এর একাধিক পরীক্ষা মিলিয়ে সিদ্ধান্ত হয়। এক reagent-এ positive হলে সবসময় একটি মাত্র যৌগ নিশ্চিত নয়।",
+          "pdf_page": 354,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_9_1_recall01",
+          "question": "2,4-DNPH usually tests with which group?",
+          "answer": "Suitable aldehyde and ketone carbonyl."
+        }
+      ]
     },
     {
       "number": "9.2",
@@ -16050,7 +17157,25 @@
       ],
       "memory_cue": "conversion, interference ও confirmation আলাদা ধাপ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Detection of halogens, sulfur and nitrogen in organic samples",
+      "overview_en": "জৈব নমুনার element test-এ covalent element-কে পরীক্ষাযোগ্য ionic form-এ রূপান্তর করা হয়।",
+      "memory_cue_en": "conversion, interference ও confirmation আলাদা ধাপ।",
+      "description_blocks_en": [
+        {
+          "text": "Different response is observed for halogen,S,N. Sample and reagent contamination can give false results.",
+          "pdf_page": 357,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_9_2_recall01",
+          "question": "Does this test tell the complete molecular structure?",
+          "answer": "No; Gives information about the presence of the specified element."
+        }
+      ]
     },
     {
       "number": "9.3",
@@ -16318,7 +17443,25 @@
       ],
       "memory_cue": "শর্তসহ ফল রিপোর্ট।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Determination of melting point and boiling point of organic compounds",
+      "overview_en": "Temperature, rate and pressure control are required for melting and boiling measurements.",
+      "memory_cue_en": "শর্তসহ ফল রিপোর্ট।",
+      "description_blocks_en": [
+        {
+          "text": "Enter the correct thermometer position and measurement range. boiling point pressure-dependent; Helpful information on melting interval purity.",
+          "pdf_page": 360,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_9_3_recall01",
+          "question": "Why can it be wrong to heat too quickly?",
+          "answer": "Equilibrium readings and onset/end temperatures are difficult to accurately capture."
+        }
+      ]
     },
     {
       "number": "9.4",
@@ -16570,7 +17713,25 @@
       "formula_ids": [
         "molarity"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "titration",
+      "overview_en": "টাইট্রেশনে জানা concentration ও সমীকরণের ratio দিয়ে অজানা concentration বের হয়।",
+      "memory_cue_en": "সমতা ছাড়া M₁V₁=M₂V₂ যান্ত্রিকভাবে নয়।",
+      "description_blocks_en": [
+        {
+          "text": "endpoint indicator-এর পর্যবেক্ষণ, equivalence রাসায়নিক শর্ত। concordant titre ও সঠিক volume reading প্রয়োজন।",
+          "pdf_page": 363,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_9_4_recall01",
+          "question": "বুরেট ব্যবহৃত volume কীভাবে পাবে?",
+          "answer": "Last Lesson - First Lesson"
+        }
+      ]
     },
     {
       "number": "9.5",
@@ -16782,7 +17943,25 @@
       "formula_ids": [
         "ph"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Natural indicator preparations",
+      "overview_en": "প্রাকৃতিক indicator-এ pH বদলালে রঙের ভারসাম্য বদলায়।",
+      "memory_cue_en": "The indicator has its own transition range.",
+      "description_blocks_en": [
+        {
+          "text": "উপযুক্ত উদ্ভিজ্জ pigment-এর acid-base form ভিন্ন রং দিতে পারে। অজানা ঘনত্ব বা আলো-ক্ষয়ে response বদলাতে পারে।",
+          "pdf_page": 367,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_9_5_recall01",
+          "question": "All indicators change color at the same pH?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "9.6",
@@ -17014,7 +18193,25 @@
         "moles",
         "molarity"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Preparation of proof solution",
+      "overview_en": "The concentration of the proof solution is reliably known.",
+      "memory_cue_en": "Mass→Mole→Final Volume.",
+      "description_blocks_en": [
+        {
+          "text": "primary standard-এর উপযুক্ত বিশুদ্ধ ভর মেপে নির্দিষ্ট আয়তন করা হয়। reagent-এর purity ও hydration state না ধরলে molarity ভুল হতে পারে।",
+          "pdf_page": 368,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_9_6_recall01",
+          "question": "volumetric flask কেন ব্যবহৃত হয়?",
+          "answer": "নির্দিষ্ট মোট আয়তন তৈরি করতে।"
+        }
+      ]
     },
     {
       "number": "9.7",
@@ -17225,7 +18422,25 @@
       ],
       "memory_cue": "carbonate থেকে CO₂ হওয়া পর্যন্ত দুই H⁺ লাগে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Proof Standardization of HCl and H2SO4 solutions by Na2CO3 solutions",
+      "overview_en": "Na₂CO₃ দিয়ে acid standardization-এ neutralization ratio গুরুত্বপূর্ণ।",
+      "memory_cue_en": "carbonate থেকে CO₂ হওয়া পর্যন্ত দুই H⁺ লাগে।",
+      "description_blocks_en": [
+        {
+          "text": "সম্পূর্ণ carbonate neutralization-এ ১ mol Na₂CO₃-তে ২ mol HCl বা ১ mol H₂SO₄ লাগে। indicator ও endpoint-এর ধাপ মিলিয়ে ratio বসাও।",
+          "pdf_page": 372,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_9_7_recall01",
+          "question": "What is the complete neutralization ratio of Na₂CO₃:HCl?",
+          "answer": "1:2."
+        }
+      ]
     },
     {
       "number": "9.8",
@@ -17436,7 +18651,25 @@
       ],
       "memory_cue": "MnO₄⁻:C₂O₄²⁻=২:৫।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Proof Standardization of potassium permanganate solution by oxalic acid solution",
+      "overview_en": "The ratio is obtained by electron balance in acidic permanganate-oxalate titration.",
+      "memory_cue_en": "MnO₄⁻:C₂O₄²⁻=2:5.",
+      "description_blocks_en": [
+        {
+          "text": "২ mol MnO₄⁻-এর জন্য ৫ mol oxalate লাগে। reaction environment ও rate-এর শর্ত মেনে endpoint নেওয়া হয়।",
+          "pdf_page": 374,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_9_8_recall01",
+          "question": "permanganate এখানে self-indicator হতে পারে কেন?",
+          "answer": "A small excess may show a persistent mild color endpoint."
+        }
+      ]
     },
     {
       "number": "9.9",
@@ -17662,7 +18895,25 @@
         "molarity",
         "moles"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "প্রমাণ KMnO4 দ্রবণ ব্যবহার করে অজানা ঘনমাত্রার দ্রবণে FeSO4 এর পরিমাণ নির্ণয়",
+      "overview_en": "Acidic permanganate oxidizes Fe²⁺ to Fe³⁺.",
+      "memory_cue_en": "ratio 1:5; Determine the molar mass for each sample.",
+      "description_blocks_en": [
+        {
+          "text": "1 mol MnO₄⁻ reacts with 5 mol Fe²⁺. moles from the titre, then calculate the mass of FeSO₄ according to the appropriate hydration state.",
+          "pdf_page": 376,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_9_9_recall01",
+          "question": "MnO₄⁻:Fe²⁺ মোল অনুপাত কত?",
+          "answer": "1:5."
+        }
+      ]
     }
   ],
   "source_math_regions": [

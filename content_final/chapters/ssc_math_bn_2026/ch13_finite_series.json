@@ -1,0 +1,1452 @@
+{
+  "chapter_id": "ssc_math_bn_2026_ch13",
+  "number": "13",
+  "title": "সসীম ধারা",
+  "pdf_page_start": 254,
+  "pdf_page_end": 270,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "title_en": "Finite Series",
+  "key_formulas": [
+    "T_n = a + (n-1)d,\\quad S_n = \\frac{n}{2}\\{2a + (n-1)d\\}",
+    "T_n = a r^{n-1},\\; S_n = \\frac{a(r^n-1)}{r-1},\\; S_\\infty = \\frac{a}{1-r}\\; (|r|<1)",
+    "\\sum n = \\frac{n(n+1)}{2},\\; \\sum n^2 = \\frac{n(n+1)(2n+1)}{6},\\; \\sum n^3 = \\left[\\frac{n(n+1)}{2}\\right]^2"
+  ],
+  "book_id": "ssc_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_math_bn_2026_ch13_concept01",
+      "chapter_id": "ssc_math_bn_2026_ch13",
+      "number": "13.1",
+      "title": "সমান্তর ধারা",
+      "pdf_page_start": 258,
+      "heading_line": 20,
+      "heading_bbox": [
+        0.10414,
+        0.61895,
+        0.32759,
+        0.64316
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 264,
+      "overview": "সমান্তর ধারায় পরপর পদের পার্থক্য ধ্রুব।",
+      "description_blocks": [
+        {
+          "text": "প্রথম পদ a ও পার্থক্য d থেকে n-তম পদ a+(n−১)d। পদসংখ্যা ধনাত্মক পূর্ণসংখ্যা হতে হবে।",
+          "pdf_page": 258,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "স্থির পার্থক্য → সমান্তর ধারা।",
+          "pdf_page": 258,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch13_concept01_recall01",
+          "question": "৩,৭,১১,… ধারায় d কত?",
+          "answer": "৪।",
+          "source_pdf_page": 258,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch13_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0258.webp",
+      "source_pdf_pages": [
+        258,
+        259,
+        261,
+        262
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0258_01",
+        "ssc_math_bn_2026_eq_p0258_02",
+        "ssc_math_bn_2026_eq_p0259_01",
+        "ssc_math_bn_2026_eq_p0259_02",
+        "ssc_math_bn_2026_eq_p0259_03",
+        "ssc_math_bn_2026_eq_p0260_01",
+        "ssc_math_bn_2026_eq_p0261_01",
+        "ssc_math_bn_2026_eq_p0261_02",
+        "ssc_math_bn_2026_eq_p0262_01",
+        "ssc_math_bn_2026_eq_p0262_02",
+        "ssc_math_bn_2026_eq_p0263_01",
+        "ssc_math_bn_2026_eq_p0263_02",
+        "ssc_math_bn_2026_eq_p0263_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "খ) তিনি 18 তম মাসে কত টাকা এবং প্রথম 18 মাসে মোট কত টাকা সঞ্চয় করেন?",
+            "pdf_page": 259,
+            "bbox_normalized": [
+              0.10207,
+              0.47158,
+              0.80069,
+              0.65789
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো সমান্তর ধারার m তম পদ ॥, এবং ॥, তম পদ m হলে, ধারাটির (rm +n) তম পদ কত?",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.15724,
+              0.09474,
+              0.90069,
+              0.13632
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন সমান্তর ধারার দুইটি নির্দিষ্ট পদ, | তম পদ 1 এবং 7: তম পদ 72।",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.15724,
+              0.79316,
+              0.74552,
+              0.81737
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মনে করি, প্রথম n সংখ্যক স্বাভাবিক সংখ্যার বর্গের সমষ্টি 9%।",
+            "pdf_page": 262,
+            "bbox_normalized": [
+              0.10207,
+              0.19211,
+              0.60621,
+              0.25
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "খ) তিনি 18 তম মাসে কত টাকা এবং প্রথম 18 মাসে মোট কত টাকা সঞ্চয় করেন?",
+            "pdf_page": 259,
+            "bbox_normalized": [
+              0.10207,
+              0.47158,
+              0.80069,
+              0.65789
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো সমান্তর ধারার m তম পদ ॥, এবং ॥, তম পদ m হলে, ধারাটির (rm +n) তম পদ কত?",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.15724,
+              0.09474,
+              0.90069,
+              0.13632
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন সমান্তর ধারার দুইটি নির্দিষ্ট পদ, | তম পদ 1 এবং 7: তম পদ 72।",
+            "pdf_page": 261,
+            "bbox_normalized": [
+              0.15724,
+              0.79316,
+              0.74552,
+              0.81737
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মনে করি, প্রথম n সংখ্যক স্বাভাবিক সংখ্যার বর্গের সমষ্টি 9%।",
+            "pdf_page": 262,
+            "bbox_normalized": [
+              0.10207,
+              0.19211,
+              0.60621,
+              0.25
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "স্থির পার্থক্য → সমান্তর ধারা।"
+      ],
+      "memory_cue": "স্থির পার্থক্য → সমান্তর ধারা।",
+      "formula_ids": [
+        "ap_n"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Parallel flow",
+      "overview_en": "The difference of consecutive terms in parallelograms is constant.",
+      "memory_cue_en": "স্থির পার্থক্য → সমান্তর ধারা।",
+      "description_blocks_en": [
+        {
+          "text": "প্রথম পদ a ও পার্থক্য d থেকে n-তম পদ a+(n−১)d। পদসংখ্যা ধনাত্মক পূর্ণসংখ্যা হতে হবে।",
+          "pdf_page": 258,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch13_concept01_recall01",
+          "question": "What is d in the line 3,7,11,…?",
+          "answer": "4."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Sum of Natural Powers",
+            "bn": "স্বাভাবিক সংখ্যার ঘাতের সমষ্টি"
+          },
+          "expression": "\\sum n = \\frac{n(n+1)}{2},\\; \\sum n^2 = \\frac{n(n+1)(2n+1)}{6},\\; \\sum n^3 = \\left[\\frac{n(n+1)}{2}\\right]^2",
+          "breakdown": [
+            {
+              "symbol": "n",
+              "meaning": {
+                "en": "Number of terms",
+                "bn": "পদসংখ্যা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Arithmetic Progression (AP)",
+            "bn": "সমান্তর ধারা"
+          },
+          "expression": "T_n = a + (n-1)d,\\quad S_n = \\frac{n}{2}\\{2a + (n-1)d\\}",
+          "breakdown": [
+            {
+              "symbol": "a, d",
+              "meaning": {
+                "en": "First term & common difference",
+                "bn": "প্রথম পদ ও সাধারণ অন্তর"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Geometric Progression (GP)",
+            "bn": "গুণোত্তর ধারা"
+          },
+          "expression": "T_n = a r^{n-1},\\; S_n = \\frac{a(r^n-1)}{r-1},\\; S_\\infty = \\frac{a}{1-r}\\; (|r|<1)",
+          "breakdown": [
+            {
+              "symbol": "r",
+              "meaning": {
+                "en": "Common ratio",
+                "bn": "সাধারণ অনুপাত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch13_concept01_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-13.1",
+          "statement": {
+            "bn": "3 + 7 + 11 + ... সমান্তর ধারাটির ২০তম পদ ও প্রথম ২০টি পদের সমষ্টি নির্ণয় করো।",
+            "en": "Find the 20th term and sum of first 20 terms of the AP: 3 + 7 + 11 + ..."
+          },
+          "hint": {
+            "bn": "a = 3, d = 4 ধরে T_n ও S_n সূত্র বসাও।",
+            "en": "Use a = 3, d = 4 in T_n and S_n."
+          },
+          "solution_steps": {
+            "bn": [
+              "T₂₀ = 3 + (20-1)×4 = 79",
+              "S₂₀ = (20/2){2(3) + 19×4} = 10 × 82 = 820"
+            ],
+            "en": [
+              "T₂₀ = 3 + (20-1)×4 = 79",
+              "S₂₀ = (20/2){2(3) + 19×4} = 10 × 82 = 820"
+            ]
+          },
+          "answer": {
+            "bn": "T₂₀ = 79, S₂₀ = 820",
+            "en": "T₂₀ = 79, S₂₀ = 820"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch13_concept02",
+      "chapter_id": "ssc_math_bn_2026_ch13",
+      "number": "13.2",
+      "title": "সমান্তর ধারার সমষ্টি",
+      "pdf_page_start": 254,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 270,
+      "overview": "সমান্তর ধারার প্রথম ও শেষ পদ জোড়া করে সমষ্টি পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "পদসংখ্যার অর্ধেককে প্রথম ও শেষ পদের যোগ দিয়ে গুণ করো। শেষ পদ জানা না থাকলে সাধারণ পদের সূত্র ব্যবহার করো।",
+          "pdf_page": 254,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "জোড়ার যোগ একই।",
+          "pdf_page": 254,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "> অনুক্রম ও ধারা বর্ণনা করতে ও এদের পার্থক্য নিরপন করতে পারবে;",
+          "pdf_page": 254
+        },
+        {
+          "text": "৯ সমান্তর ধারা ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 254
+        },
+        {
+          "text": "৯ সমান্তর ধারার নির্দষ্টতম পদ ও নির্দিষ্ট সংখ্যক পদের সমষ্টি নির্ণয়ের সূত্র গঠন করতে পারবে",
+          "pdf_page": 254
+        },
+        {
+          "text": "এবং সুত্র প্রয়োগ করে গাণিতিক সমস্যা সমাধান করতে পারবে;",
+          "pdf_page": 254
+        },
+        {
+          "text": "৯ স্বাভাবিক সংখ্যার বর্ণের ও ঘনের সমষ্টি নির্ণয় করতে পারবে;",
+          "pdf_page": 254
+        },
+        {
+          "text": "৯ গুণোত্তর ধারার নির্দিষ্টতম পদ ও নির্দিষ্ট সংখ্যক পদের সমষ্টি নির্ণয়ের সুত্র গঠন করতে পারবে",
+          "pdf_page": 254
+        },
+        {
+          "text": "এবং সুত্র প্রয়োগ করে গাণিতিক সমস্যার সমাধান করতে পারবে।",
+          "pdf_page": 254
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch13_concept02_recall01",
+          "question": "১ থেকে ১০ পর্যন্ত যোগ কত?",
+          "answer": "৫৫।",
+          "source_pdf_page": 254,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch13_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0254.webp",
+      "source_pdf_pages": [
+        254,
+        255,
+        256,
+        264
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0255_01",
+        "ssc_math_bn_2026_eq_p0256_01",
+        "ssc_math_bn_2026_eq_p0256_02",
+        "ssc_math_bn_2026_eq_p0256_03",
+        "ssc_math_bn_2026_eq_p0257_01",
+        "ssc_math_bn_2026_eq_p0257_02",
+        "ssc_math_bn_2026_eq_p0258_01",
+        "ssc_math_bn_2026_eq_p0258_02",
+        "ssc_math_bn_2026_eq_p0259_01",
+        "ssc_math_bn_2026_eq_p0259_02",
+        "ssc_math_bn_2026_eq_p0259_03",
+        "ssc_math_bn_2026_eq_p0260_01",
+        "ssc_math_bn_2026_eq_p0261_01",
+        "ssc_math_bn_2026_eq_p0261_02",
+        "ssc_math_bn_2026_eq_p0262_01",
+        "ssc_math_bn_2026_eq_p0262_02",
+        "ssc_math_bn_2026_eq_p0263_01",
+        "ssc_math_bn_2026_eq_p0263_02",
+        "ssc_math_bn_2026_eq_p0263_03",
+        "ssc_math_bn_2026_eq_p0265_01",
+        "ssc_math_bn_2026_eq_p0265_02",
+        "ssc_math_bn_2026_eq_p0265_03",
+        "ssc_math_bn_2026_eq_p0266_01",
+        "ssc_math_bn_2026_eq_p0266_02",
+        "ssc_math_bn_2026_eq_p0267_01",
+        "ssc_math_bn_2026_eq_p0267_02",
+        "ssc_math_bn_2026_eq_p0268_01",
+        "ssc_math_bn_2026_eq_p0268_02",
+        "ssc_math_bn_2026_eq_p0269_01",
+        "ssc_math_bn_2026_eq_p0269_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এভাবে সাজানো রাশিগুলোর সেটকে অনুক্রম (Sequence) বলা হয়।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.09931,
+              0.83579,
+              0.89931,
+              0.95368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো ধারার যেকোনো পাশাপাশি দুইটি পদের পার্থক্য সবসময় সমান হলে, সেই ধারাটিকে সমান্তর ধারা বলে।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.1,
+              0.85,
+              0.89793,
+              0.89632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমান্তর ধারায় সাধারণত প্রথম পদকে a দ্বারা এবং সাধারণ অন্তরকে ৫ দ্বারা প্রকাশ করা হয়।",
+            "pdf_page": 256,
+            "bbox_normalized": [
+              0.09862,
+              0.22737,
+              0.89793,
+              0.36895
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো ধারার যেকোনো পদ ও এর পূর্ববর্তী পদের অনুপাত সব সময় সমান হলে অর্থাৎ, যেকোনো পদকে এর পূর্ববর্তী পদ দ্বারা ভাগ করে ভাগফল সর্বদা সমান পাওয়া গেলে, সে ধারাটিকে গুণোত্তর ধারা বলে এবং ভাগফলকে সাধারণ অনুপাত বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09448,
+              0.29211,
+              0.8931,
+              0.40789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভৌত ও জীব বিজ্ঞানের বিভিন্ন ক্ষেত্রে, ব্যাংক ও বিমা ইত্যাদি প্রতিষ্ঠানে এবং বিভিন্ন প্রকার প্রযুক্তি গুণোত্তর ধারার পদ সংখ্যা নির্দিষ্ট না থাকলে একে অনন্ত গুণোত্তর ধারা বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09586,
+              0.64895,
+              0.89862,
+              0.76
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গুণোত্তর ধারার প্রথম পদকে সাধারণত a দ্বারা এবং সাধারণ অনুপাতকে ?. দ্বারা প্রকাশ করা হয়।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09586,
+              0.64895,
+              0.89862,
+              0.76
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এভাবে সাজানো রাশিগুলোর সেটকে অনুক্রম (Sequence) বলা হয়।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.09931,
+              0.83579,
+              0.89931,
+              0.95368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো ধারার যেকোনো পাশাপাশি দুইটি পদের পার্থক্য সবসময় সমান হলে, সেই ধারাটিকে সমান্তর ধারা বলে।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.1,
+              0.85,
+              0.89793,
+              0.89632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমান্তর ধারায় সাধারণত প্রথম পদকে a দ্বারা এবং সাধারণ অন্তরকে ৫ দ্বারা প্রকাশ করা হয়।",
+            "pdf_page": 256,
+            "bbox_normalized": [
+              0.09862,
+              0.22737,
+              0.89793,
+              0.36895
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো ধারার যেকোনো পদ ও এর পূর্ববর্তী পদের অনুপাত সব সময় সমান হলে অর্থাৎ, যেকোনো পদকে এর পূর্ববর্তী পদ দ্বারা ভাগ করে ভাগফল সর্বদা সমান পাওয়া গেলে, সে ধারাটিকে গুণোত্তর ধারা বলে এবং ভাগফলকে সাধারণ অনুপাত বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09448,
+              0.29211,
+              0.8931,
+              0.40789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোনো ধারার যেকোনো পাশাপাশি দুইটি পদের পার্থক্য সবসময় সমান হলে, সেই ধারাটিকে সমান্তর ধারা বলে।",
+            "pdf_page": 255,
+            "bbox_normalized": [
+              0.1,
+              0.85,
+              0.89793,
+              0.89632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো ধারার যেকোনো পদ ও এর পূর্ববর্তী পদের অনুপাত সব সময় সমান হলে অর্থাৎ, যেকোনো পদকে এর পূর্ববর্তী পদ দ্বারা ভাগ করে ভাগফল সর্বদা সমান পাওয়া গেলে, সে ধারাটিকে গুণোত্তর ধারা বলে এবং ভাগফলকে সাধারণ অনুপাত বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09448,
+              0.29211,
+              0.8931,
+              0.40789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভৌত ও জীব বিজ্ঞানের বিভিন্ন ক্ষেত্রে, ব্যাংক ও বিমা ইত্যাদি প্রতিষ্ঠানে এবং বিভিন্ন প্রকার প্রযুক্তি গুণোত্তর ধারার পদ সংখ্যা নির্দিষ্ট না থাকলে একে অনন্ত গুণোত্তর ধারা বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09586,
+              0.64895,
+              0.89862,
+              0.76
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "জোড়ার যোগ একই।"
+      ],
+      "memory_cue": "জোড়ার যোগ একই।",
+      "formula_ids": [
+        "ap_sum"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Sum of parallel lines",
+      "overview_en": "The sum is found by adding the first and last terms of the parallelogram.",
+      "memory_cue_en": "The sum of the pairs is the same.",
+      "description_blocks_en": [
+        {
+          "text": "পদসংখ্যার অর্ধেককে প্রথম ও শেষ পদের যোগ দিয়ে গুণ করো। শেষ পদ জানা না থাকলে সাধারণ পদের সূত্র ব্যবহার করো।",
+          "pdf_page": 254,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch13_concept02_recall01",
+          "question": "How much is the sum from 1 to 10?",
+          "answer": "৫৫।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Forms of Straight Line",
+            "bn": "সরলরেখার বিভিন্ন সমীকরণ"
+          },
+          "expression": "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+          "breakdown": [
+            {
+              "symbol": "m, a, b, p",
+              "meaning": {
+                "en": "Slope, intercepts, normal length",
+                "bn": "ঢাল, ছেদক, লম্ব দূরত্ব"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Angle Between Two Lines",
+            "bn": "দুই রেখার মধ্যবর্তী কোণ"
+          },
+          "expression": "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "m_1, m_2",
+              "meaning": {
+                "en": "Slopes of two lines",
+                "bn": "রেখাদ্বয়ের ঢাল"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Perpendicular Distance",
+            "bn": "বিন্দু থেকে রেখার লম্ব দূরত্ব"
+          },
+          "expression": "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "breakdown": [
+            {
+              "symbol": "Ax+By+C=0",
+              "meaning": {
+                "en": "General line equation",
+                "bn": "সাধারণ সরলরেখা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Distance & Midpoint",
+            "bn": "দূরত্ব ও মধ্যবিন্দু"
+          },
+          "expression": "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Two points in plane",
+                "bn": "সমতলের দুই বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Section Formula",
+            "bn": "বিভক্তিকরণ সূত্র"
+          },
+          "expression": "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "m_1 : m_2",
+              "meaning": {
+                "en": "Internal (+) or External (-) ratio",
+                "bn": "অন্তঃ বা বহির্বিভক্তি অনুপাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Area of Triangle",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+          "breakdown": [
+            {
+              "symbol": "(x_i, y_i)",
+              "meaning": {
+                "en": "Three vertices",
+                "bn": "ত্রিভুজের তিন শীর্ষবিন্দু"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch13_concept02_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-4.1",
+          "statement": {
+            "bn": "A(2, -3) এবং B(5, 3) বিন্দুদ্বয়ের সংযোগ রেখার ঢাল ও সমীকরণ নির্ণয় করো।",
+            "en": "Find the slope and equation of the line joining A(2, -3) and B(5, 3)."
+          },
+          "hint": {
+            "bn": "m = (y₂ - y₁)/(x₂ - x₁) ব্যবহার করো।",
+            "en": "Use m = (y₂ - y₁)/(x₂ - x₁)."
+          },
+          "solution_steps": {
+            "bn": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ],
+            "en": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "m = 2, সমীকরণ: 2x - y - 7 = 0",
+            "en": "m = 2, Equation: 2x - y - 7 = 0"
+          }
+        },
+        {
+          "problem_id": "ssc_math_bn_2026_ch13_concept02_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-4(c)",
+          "statement": {
+            "bn": "(1, -2) বিন্দু থেকে 3x - 4y + 9 = 0 রেখার লম্ব দূরত্ব নির্ণয় করো।",
+            "en": "Find the perpendicular distance from (1, -2) to the line 3x - 4y + 9 = 0."
+          },
+          "hint": {
+            "bn": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+            "en": "Apply d = |Ax₁ + By₁ + C| / √(A² + B²)"
+          },
+          "solution_steps": {
+            "bn": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 একক"
+            ],
+            "en": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 units"
+            ]
+          },
+          "answer": {
+            "bn": "4 একক",
+            "en": "4 units"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch13_concept03",
+      "chapter_id": "ssc_math_bn_2026_ch13",
+      "number": "13.3",
+      "title": "গুণোত্তর ধারা",
+      "pdf_page_start": 264,
+      "heading_line": 5,
+      "heading_bbox": [
+        0.09862,
+        0.24474,
+        0.51103,
+        0.26947
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 270,
+      "overview": "গুণোত্তর ধারায় পরপর পদের অনুপাত ধ্রুব।",
+      "description_blocks": [
+        {
+          "text": "সাধারণ পদ arⁿ⁻¹। r ঋণাত্মক হলে পদের চিহ্ন পাল্টাতে পারে; শূন্য পদে সরাসরি ভাগ করে অনুপাত নির্ণয়ে সতর্ক হও।",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "স্থির অনুপাত → গুণোত্তর ধারা।",
+          "pdf_page": 264,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch13_concept03_recall01",
+          "question": "২,৬,১৮,…-এ r কত?",
+          "answer": "৩।",
+          "source_pdf_page": 264,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch13_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0264.webp",
+      "source_pdf_pages": [
+        264,
+        266,
+        267
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0265_01",
+        "ssc_math_bn_2026_eq_p0265_02",
+        "ssc_math_bn_2026_eq_p0265_03",
+        "ssc_math_bn_2026_eq_p0266_01",
+        "ssc_math_bn_2026_eq_p0266_02",
+        "ssc_math_bn_2026_eq_p0267_01",
+        "ssc_math_bn_2026_eq_p0267_02",
+        "ssc_math_bn_2026_eq_p0268_01",
+        "ssc_math_bn_2026_eq_p0268_02",
+        "ssc_math_bn_2026_eq_p0269_01",
+        "ssc_math_bn_2026_eq_p0269_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো ধারার যেকোনো পদ ও এর পূর্ববর্তী পদের অনুপাত সব সময় সমান হলে অর্থাৎ, যেকোনো পদকে এর পূর্ববর্তী পদ দ্বারা ভাগ করে ভাগফল সর্বদা সমান পাওয়া গেলে, সে ধারাটিকে গুণোত্তর ধারা বলে এবং ভাগফলকে সাধারণ অনুপাত বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09448,
+              0.29211,
+              0.8931,
+              0.40789
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভৌত ও জীব বিজ্ঞানের বিভিন্ন ক্ষেত্রে, ব্যাংক ও বিমা ইত্যাদি প্রতিষ্ঠানে এবং বিভিন্ন প্রকার প্রযুক্তি গুণোত্তর ধারার পদ সংখ্যা নির্দিষ্ট না থাকলে একে অনন্ত গুণোত্তর ধারা বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09586,
+              0.64895,
+              0.89862,
+              0.76
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গুণোত্তর ধারার প্রথম পদকে সাধারণত a দ্বারা এবং সাধারণ অনুপাতকে ?. দ্বারা প্রকাশ করা হয়।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09586,
+              0.64895,
+              0.89862,
+              0.76
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই ধারায় যেকোনো পদ ও এর পূর্ববর্তী পদের অনুপাত সর্বদা সমান।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09448,
+              0.52842,
+              0.89448,
+              0.61947
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার পারিশ্রমিক ঠিক করা হলো- প্রথম দিন এক পয়সা, দ্বিতীয় দিন প্রথম দিনের দ্বিগুণ অর্থাৎ দুই পয়সা, তৃতীয় দিন দ্বিতীয় দিনের দ্বিগুণ অর্থাৎ চার পয়সা।",
+            "pdf_page": 266,
+            "bbox_normalized": [
+              0.11862,
+              0.63947,
+              0.87448,
+              0.73421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতি বছর তার বেতন থেকে 10% ভবিষ্যতহবিল হিসেবে কর্তন করা হয়।",
+            "pdf_page": 267,
+            "bbox_normalized": [
+              0.09862,
+              0.72263,
+              0.89862,
+              0.81526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো ধারার যেকোনো পদ ও এর পূর্ববর্তী পদের অনুপাত সব সময় সমান হলে অর্থাৎ, যেকোনো পদকে এর পূর্ববর্তী পদ দ্বারা ভাগ করে ভাগফল সর্বদা সমান পাওয়া গেলে, সে ধারাটিকে গুণোত্তর ধারা বলে এবং ভাগফলকে সাধারণ অনুপাত বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09448,
+              0.29211,
+              0.8931,
+              0.40789
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভৌত ও জীব বিজ্ঞানের বিভিন্ন ক্ষেত্রে, ব্যাংক ও বিমা ইত্যাদি প্রতিষ্ঠানে এবং বিভিন্ন প্রকার প্রযুক্তি গুণোত্তর ধারার পদ সংখ্যা নির্দিষ্ট না থাকলে একে অনন্ত গুণোত্তর ধারা বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09586,
+              0.64895,
+              0.89862,
+              0.76
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গুণোত্তর ধারার প্রথম পদকে সাধারণত a দ্বারা এবং সাধারণ অনুপাতকে ?. দ্বারা প্রকাশ করা হয়।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09586,
+              0.64895,
+              0.89862,
+              0.76
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই ধারায় যেকোনো পদ ও এর পূর্ববর্তী পদের অনুপাত সর্বদা সমান।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09448,
+              0.52842,
+              0.89448,
+              0.61947
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোনো ধারার যেকোনো পদ ও এর পূর্ববর্তী পদের অনুপাত সব সময় সমান হলে অর্থাৎ, যেকোনো পদকে এর পূর্ববর্তী পদ দ্বারা ভাগ করে ভাগফল সর্বদা সমান পাওয়া গেলে, সে ধারাটিকে গুণোত্তর ধারা বলে এবং ভাগফলকে সাধারণ অনুপাত বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09448,
+              0.29211,
+              0.8931,
+              0.40789
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভৌত ও জীব বিজ্ঞানের বিভিন্ন ক্ষেত্রে, ব্যাংক ও বিমা ইত্যাদি প্রতিষ্ঠানে এবং বিভিন্ন প্রকার প্রযুক্তি গুণোত্তর ধারার পদ সংখ্যা নির্দিষ্ট না থাকলে একে অনন্ত গুণোত্তর ধারা বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09586,
+              0.64895,
+              0.89862,
+              0.76
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার পারিশ্রমিক ঠিক করা হলো- প্রথম দিন এক পয়সা, দ্বিতীয় দিন প্রথম দিনের দ্বিগুণ অর্থাৎ দুই পয়সা, তৃতীয় দিন দ্বিতীয় দিনের দ্বিগুণ অর্থাৎ চার পয়সা।",
+            "pdf_page": 266,
+            "bbox_normalized": [
+              0.11862,
+              0.63947,
+              0.87448,
+              0.73421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "স্থির অনুপাত → গুণোত্তর ধারা।"
+      ],
+      "memory_cue": "স্থির অনুপাত → গুণোত্তর ধারা।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Qualitative stream",
+      "overview_en": "The ratio of successive terms in the multiplicative series is constant.",
+      "memory_cue_en": "Fixed Ratio → Multiplicative Flow.",
+      "description_blocks_en": [
+        {
+          "text": "Common term arⁿ⁻¹. If r is negative the terms may change sign; Be careful in calculating ratios by dividing directly by the zero term.",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch13_concept03_recall01",
+          "question": "২,৬,১৮,…-এ r কত?",
+          "answer": "3."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Geometric Progression (GP)",
+            "bn": "গুণোত্তর ধারা"
+          },
+          "expression": "T_n = a r^{n-1},\\; S_n = \\frac{a(r^n-1)}{r-1},\\; S_\\infty = \\frac{a}{1-r}\\; (|r|<1)",
+          "breakdown": [
+            {
+              "symbol": "r",
+              "meaning": {
+                "en": "Common ratio",
+                "bn": "সাধারণ অনুপাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Sum of Natural Powers",
+            "bn": "স্বাভাবিক সংখ্যার ঘাতের সমষ্টি"
+          },
+          "expression": "\\sum n = \\frac{n(n+1)}{2},\\; \\sum n^2 = \\frac{n(n+1)(2n+1)}{6},\\; \\sum n^3 = \\left[\\frac{n(n+1)}{2}\\right]^2",
+          "breakdown": [
+            {
+              "symbol": "n",
+              "meaning": {
+                "en": "Number of terms",
+                "bn": "পদসংখ্যা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Arithmetic Progression (AP)",
+            "bn": "সমান্তর ধারা"
+          },
+          "expression": "T_n = a + (n-1)d,\\quad S_n = \\frac{n}{2}\\{2a + (n-1)d\\}",
+          "breakdown": [
+            {
+              "symbol": "a, d",
+              "meaning": {
+                "en": "First term & common difference",
+                "bn": "প্রথম পদ ও সাধারণ অন্তর"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch13_concept03_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-13.1",
+          "statement": {
+            "bn": "3 + 7 + 11 + ... সমান্তর ধারাটির ২০তম পদ ও প্রথম ২০টি পদের সমষ্টি নির্ণয় করো।",
+            "en": "Find the 20th term and sum of first 20 terms of the AP: 3 + 7 + 11 + ..."
+          },
+          "hint": {
+            "bn": "a = 3, d = 4 ধরে T_n ও S_n সূত্র বসাও।",
+            "en": "Use a = 3, d = 4 in T_n and S_n."
+          },
+          "solution_steps": {
+            "bn": [
+              "T₂₀ = 3 + (20-1)×4 = 79",
+              "S₂₀ = (20/2){2(3) + 19×4} = 10 × 82 = 820"
+            ],
+            "en": [
+              "T₂₀ = 3 + (20-1)×4 = 79",
+              "S₂₀ = (20/2){2(3) + 19×4} = 10 × 82 = 820"
+            ]
+          },
+          "answer": {
+            "bn": "T₂₀ = 79, S₂₀ = 820",
+            "en": "T₂₀ = 79, S₂₀ = 820"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch13_concept04",
+      "chapter_id": "ssc_math_bn_2026_ch13",
+      "number": "13.4",
+      "title": "গুণোত্তর ধারার সমষ্টি",
+      "pdf_page_start": 264,
+      "heading_line": 5,
+      "heading_bbox": [
+        0.09862,
+        0.24474,
+        0.51103,
+        0.26947
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 270,
+      "overview": "গুণোত্তর ধারার সমষ্টির সূত্রে সাধারণ অনুপাত গুরুত্বপূর্ণ।",
+      "description_blocks": [
+        {
+          "text": "সসীম n পদের সূত্র r≠১ হলে প্রযোজ্য; r=১-এ প্রতিটি পদ a। অসীম সমষ্টি সসীম হতে abs(r)<১ লাগে।",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সসীম ও অসীম সূত্রের শর্ত আলাদা।",
+          "pdf_page": 264,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch13_concept04_recall01",
+          "question": "২+৪+৮+১৬ কত?",
+          "answer": "৩০।",
+          "source_pdf_page": 264,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch13_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0264.webp",
+      "source_pdf_pages": [
+        264,
+        266,
+        267,
+        269
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0265_01",
+        "ssc_math_bn_2026_eq_p0265_02",
+        "ssc_math_bn_2026_eq_p0265_03",
+        "ssc_math_bn_2026_eq_p0266_01",
+        "ssc_math_bn_2026_eq_p0266_02",
+        "ssc_math_bn_2026_eq_p0267_01",
+        "ssc_math_bn_2026_eq_p0267_02",
+        "ssc_math_bn_2026_eq_p0268_01",
+        "ssc_math_bn_2026_eq_p0268_02",
+        "ssc_math_bn_2026_eq_p0269_01",
+        "ssc_math_bn_2026_eq_p0269_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোনো ধারার যেকোনো পদ ও এর পূর্ববর্তী পদের অনুপাত সব সময় সমান হলে অর্থাৎ, যেকোনো পদকে এর পূর্ববর্তী পদ দ্বারা ভাগ করে ভাগফল সর্বদা সমান পাওয়া গেলে, সে ধারাটিকে গুণোত্তর ধারা বলে এবং ভাগফলকে সাধারণ অনুপাত বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09448,
+              0.29211,
+              0.8931,
+              0.40789
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভৌত ও জীব বিজ্ঞানের বিভিন্ন ক্ষেত্রে, ব্যাংক ও বিমা ইত্যাদি প্রতিষ্ঠানে এবং বিভিন্ন প্রকার প্রযুক্তি গুণোত্তর ধারার পদ সংখ্যা নির্দিষ্ট না থাকলে একে অনন্ত গুণোত্তর ধারা বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09586,
+              0.64895,
+              0.89862,
+              0.76
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গুণোত্তর ধারার প্রথম পদকে সাধারণত a দ্বারা এবং সাধারণ অনুপাতকে ?. দ্বারা প্রকাশ করা হয়।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09586,
+              0.64895,
+              0.89862,
+              0.76
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার পারিশ্রমিক ঠিক করা হলো- প্রথম দিন এক পয়সা, দ্বিতীয় দিন প্রথম দিনের দ্বিগুণ অর্থাৎ দুই পয়সা, তৃতীয় দিন দ্বিতীয় দিনের দ্বিগুণ অর্থাৎ চার পয়সা।",
+            "pdf_page": 266,
+            "bbox_normalized": [
+              0.11862,
+              0.63947,
+              0.87448,
+              0.73421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতি বছর তার বেতন থেকে 10% ভবিষ্যতহবিল হিসেবে কর্তন করা হয়।",
+            "pdf_page": 267,
+            "bbox_normalized": [
+              0.09862,
+              0.72263,
+              0.89862,
+              0.81526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি গুণোনর ধারার পঞ্চম পদ 2৬9 এবং দশম পদ ১৬ ই হলে, aba তৃতীয় পদ কত?",
+            "pdf_page": 269,
+            "bbox_normalized": [
+              0.16207,
+              0.32421,
+              0.89724,
+              0.36789
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোনো ধারার যেকোনো পদ ও এর পূর্ববর্তী পদের অনুপাত সব সময় সমান হলে অর্থাৎ, যেকোনো পদকে এর পূর্ববর্তী পদ দ্বারা ভাগ করে ভাগফল সর্বদা সমান পাওয়া গেলে, সে ধারাটিকে গুণোত্তর ধারা বলে এবং ভাগফলকে সাধারণ অনুপাত বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09448,
+              0.29211,
+              0.8931,
+              0.40789
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভৌত ও জীব বিজ্ঞানের বিভিন্ন ক্ষেত্রে, ব্যাংক ও বিমা ইত্যাদি প্রতিষ্ঠানে এবং বিভিন্ন প্রকার প্রযুক্তি গুণোত্তর ধারার পদ সংখ্যা নির্দিষ্ট না থাকলে একে অনন্ত গুণোত্তর ধারা বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09586,
+              0.64895,
+              0.89862,
+              0.76
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গুণোত্তর ধারার প্রথম পদকে সাধারণত a দ্বারা এবং সাধারণ অনুপাতকে ?. দ্বারা প্রকাশ করা হয়।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09586,
+              0.64895,
+              0.89862,
+              0.76
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার পারিশ্রমিক ঠিক করা হলো- প্রথম দিন এক পয়সা, দ্বিতীয় দিন প্রথম দিনের দ্বিগুণ অর্থাৎ দুই পয়সা, তৃতীয় দিন দ্বিতীয় দিনের দ্বিগুণ অর্থাৎ চার পয়সা।",
+            "pdf_page": 266,
+            "bbox_normalized": [
+              0.11862,
+              0.63947,
+              0.87448,
+              0.73421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কোনো ধারার যেকোনো পদ ও এর পূর্ববর্তী পদের অনুপাত সব সময় সমান হলে অর্থাৎ, যেকোনো পদকে এর পূর্ববর্তী পদ দ্বারা ভাগ করে ভাগফল সর্বদা সমান পাওয়া গেলে, সে ধারাটিকে গুণোত্তর ধারা বলে এবং ভাগফলকে সাধারণ অনুপাত বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09448,
+              0.29211,
+              0.8931,
+              0.40789
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভৌত ও জীব বিজ্ঞানের বিভিন্ন ক্ষেত্রে, ব্যাংক ও বিমা ইত্যাদি প্রতিষ্ঠানে এবং বিভিন্ন প্রকার প্রযুক্তি গুণোত্তর ধারার পদ সংখ্যা নির্দিষ্ট না থাকলে একে অনন্ত গুণোত্তর ধারা বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.09586,
+              0.64895,
+              0.89862,
+              0.76
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তার পারিশ্রমিক ঠিক করা হলো- প্রথম দিন এক পয়সা, দ্বিতীয় দিন প্রথম দিনের দ্বিগুণ অর্থাৎ দুই পয়সা, তৃতীয় দিন দ্বিতীয় দিনের দ্বিগুণ অর্থাৎ চার পয়সা।",
+            "pdf_page": 266,
+            "bbox_normalized": [
+              0.11862,
+              0.63947,
+              0.87448,
+              0.73421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সসীম ও অসীম সূত্রের শর্ত আলাদা।"
+      ],
+      "memory_cue": "সসীম ও অসীম সূত্রের শর্ত আলাদা।",
+      "formula_ids": [
+        "gp_sum",
+        "gp_infinite"
+      ],
+      "external_reference_ids": [],
+      "title_en": "গুণোত্তর ধারার সমষ্টি",
+      "overview_en": "গুণোত্তর ধারার সমষ্টির সূত্রে সাধারণ অনুপাত গুরুত্বপূর্ণ।",
+      "memory_cue_en": "Finite and infinite formulas have different conditions.",
+      "description_blocks_en": [
+        {
+          "text": "সসীম n পদের সূত্র r≠১ হলে প্রযোজ্য; r=১-এ প্রতিটি পদ a। অসীম সমষ্টি সসীম হতে abs(r)<১ লাগে।",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch13_concept04_recall01",
+          "question": "How much is 2+4+8+16?",
+          "answer": "30."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Sum of Natural Powers",
+            "bn": "স্বাভাবিক সংখ্যার ঘাতের সমষ্টি"
+          },
+          "expression": "\\sum n = \\frac{n(n+1)}{2},\\; \\sum n^2 = \\frac{n(n+1)(2n+1)}{6},\\; \\sum n^3 = \\left[\\frac{n(n+1)}{2}\\right]^2",
+          "breakdown": [
+            {
+              "symbol": "n",
+              "meaning": {
+                "en": "Number of terms",
+                "bn": "পদসংখ্যা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Arithmetic Progression (AP)",
+            "bn": "সমান্তর ধারা"
+          },
+          "expression": "T_n = a + (n-1)d,\\quad S_n = \\frac{n}{2}\\{2a + (n-1)d\\}",
+          "breakdown": [
+            {
+              "symbol": "a, d",
+              "meaning": {
+                "en": "First term & common difference",
+                "bn": "প্রথম পদ ও সাধারণ অন্তর"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Geometric Progression (GP)",
+            "bn": "গুণোত্তর ধারা"
+          },
+          "expression": "T_n = a r^{n-1},\\; S_n = \\frac{a(r^n-1)}{r-1},\\; S_\\infty = \\frac{a}{1-r}\\; (|r|<1)",
+          "breakdown": [
+            {
+              "symbol": "r",
+              "meaning": {
+                "en": "Common ratio",
+                "bn": "সাধারণ অনুপাত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch13_concept04_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-13.1",
+          "statement": {
+            "bn": "3 + 7 + 11 + ... সমান্তর ধারাটির ২০তম পদ ও প্রথম ২০টি পদের সমষ্টি নির্ণয় করো।",
+            "en": "Find the 20th term and sum of first 20 terms of the AP: 3 + 7 + 11 + ..."
+          },
+          "hint": {
+            "bn": "a = 3, d = 4 ধরে T_n ও S_n সূত্র বসাও।",
+            "en": "Use a = 3, d = 4 in T_n and S_n."
+          },
+          "solution_steps": {
+            "bn": [
+              "T₂₀ = 3 + (20-1)×4 = 79",
+              "S₂₀ = (20/2){2(3) + 19×4} = 10 × 82 = 820"
+            ],
+            "en": [
+              "T₂₀ = 3 + (20-1)×4 = 79",
+              "S₂₀ = (20/2){2(3) + 19×4} = 10 × 82 = 820"
+            ]
+          },
+          "answer": {
+            "bn": "T₂₀ = 79, S₂₀ = 820",
+            "en": "T₂₀ = 79, S₂₀ = 820"
+          }
+        }
+      ]
+    }
+  ]
+}

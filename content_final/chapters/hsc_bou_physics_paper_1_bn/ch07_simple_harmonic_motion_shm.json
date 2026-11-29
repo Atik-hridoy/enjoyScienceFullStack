@@ -283,6 +283,22 @@
           "value": "F = -kx; a = -ω²x",
           "unit": "ω² = k/m"
         }
+      ],
+      "memory_cue_en": "a=−ω²x।\nপ্রত্যয়নী বল (Restoring Force): F = -kx; a = -ω²x [ω² = k/m]",
+      "description_blocks_en": [
+        {
+          "text": "In the ideal undamped model the flow is sinusoidal. Just going back and forth doesn't make SHM.",
+          "pdf_page": 241,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_1_recall01",
+          "question": "Which is the highest value at the edge—velocity or acceleration?",
+          "answer": "ত্বরণের মান।"
+        }
       ]
     },
     {
@@ -526,6 +542,22 @@
           "label_en": "SHM Eq.",
           "value": "x = A sin(ωt+δ); v = ω√(A²-x²)",
           "unit": "A = amplitude"
+        }
+      ],
+      "memory_cue_en": "Initial conditions will be required along with the equation.\nSolution (SHM Eq.): x = A sin(ωt+δ); v = ω√(A²-x²) [A = amplitude]",
+      "description_blocks_en": [
+        {
+          "text": "In the solution the amplitude and initial state are determined by the initial conditions. The sin or cos forms are mutually equivalent.",
+          "pdf_page": 245,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_2_recall01",
+          "question": "What is the position at x=Acosωt at t=0?",
+          "answer": "A।"
         }
       ]
     },
@@ -810,6 +842,22 @@
           "value": "T = 2π/ω = 1/f",
           "unit": "s, Hz"
         }
+      ],
+      "memory_cue_en": "The projection of the circle refers to oscillation.\nPeriod: T = 2π/ω = 1/f [s, Hz]",
+      "description_blocks_en": [
+        {
+          "text": "The value of the velocity is ω√(A²−x²) and the period is 2π/ω. Actual rotation in a circle and projected motion along a straight path are different.",
+          "pdf_page": 248,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_3_recall01",
+          "question": "What is the value of velocity at equilibrium?",
+          "answer": "ωA।"
+        }
       ]
     },
     {
@@ -1080,6 +1128,22 @@
           "label_en": "SHM Energy",
           "value": "Ek=½k(A²-x²); Ep=½kx²; E=½kA²",
           "unit": "J"
+        }
+      ],
+      "memory_cue_en": "শক্তির রূপ বদলায়, মোট স্থির।\nশক্তি (SHM Energy): Ek=½k(A²-x²); Ep=½kx²; E=½kA² [J]",
+      "description_blocks_en": [
+        {
+          "text": "U=½kx² in spring and total E=½kA². At the end the energy is at full potential, at equilibrium the kinetic energy is maximum.",
+          "pdf_page": 259,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_4_recall01",
+          "question": "What is U of the spring at x=0?",
+          "answer": "Zero to selected zero level."
         }
       ]
     },
@@ -1417,6 +1481,22 @@
           "value": "T = 2π√(L/g); T = 2π√(m/k)",
           "unit": "Second pendulum T=2s"
         }
+      ],
+      "memory_cue_en": "মডেলের অনুমান থেকেই সূত্রের সীমা।\nদোলনকাল (Pendulum/Spring): T = 2π√(L/g); T = 2π√(m/k) [Second pendulum T=2s]",
+      "description_blocks_en": [
+        {
+          "text": "Duration is derived from the reset effect of each system. The known period formula for simple oscillators at large angles is not perfect.",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_5_recall01",
+          "question": "সরল দোলকের সময়কাল ভরের ওপর নির্ভর করে?",
+          "answer": "আদর্শ ক্ষুদ্র-কোণ মডেলে না।"
+        }
       ]
     },
     {
@@ -1701,6 +1781,22 @@
           "label_en": "Spring k",
           "value": "k = mg/x = 4π²m/T²",
           "unit": "N/m"
+        }
+      ],
+      "memory_cue_en": "Elongation is measured from the original length.\nSpring constant (Spring k): k = mg/x = 4π²m/T² [N/m]",
+      "description_blocks_en": [
+        {
+          "text": "F–x রেখার সরল অংশে k=ΔF/Δx। ভার বাড়িয়ে ও কমিয়ে পাঠ নিলে স্থিতিস্থাপক আচরণ ও পুনরাবৃত্তি পরীক্ষা করা যায়।",
+          "pdf_page": 279,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_6_recall01",
+          "question": "k-এর SI একক কী?",
+          "answer": "N m⁻¹।"
         }
       ]
     },
@@ -1992,6 +2088,22 @@
           "label_en": "Mass Ratio",
           "value": "m₁/m₂ = T₁²/T₂²",
           "unit": "ratio"
+        }
+      ],
+      "memory_cue_en": "Same k and same extra mass condition.\nMass Ratio: m₁/m₂ = T₁²/T₂² [ratio]",
+      "description_blocks_en": [
+        {
+          "text": "T²∝m in an ideal massless spring. Corrections may be necessary if there is actually an effective mass of the spring or mass of the fixed holder.",
+          "pdf_page": 282,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_7_7_recall01",
+          "question": "If T is doubled in the ideal same spring, how many times m?",
+          "answer": "চার গুণ।"
         }
       ]
     }

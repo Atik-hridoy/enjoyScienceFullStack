@@ -1,0 +1,1068 @@
+{
+  "chapter_id": "ssc_higher_math_bn_2026_ch14",
+  "number": "14",
+  "title": "সম্ভাবনা",
+  "pdf_page_start": 311,
+  "pdf_page_end": 332,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "title_en": "Probability",
+  "key_formulas": [
+    "\\text{Median} = L + \\left(\\frac{\\frac{n}{2}-F_c}{f_m}\\right)h,\\; \\text{Mode} = L + \\left(\\frac{f_1}{f_1+f_2}\\right)h",
+    "\\sigma^2 = \\frac{\\sum (x_i - \\bar{x})^2}{n} = \\frac{\\sum x_i^2}{n} - \\bar{x}^2,\\; \\text{CV} = \\frac{\\sigma}{\\bar{x}}\\times 100\\%",
+    "P(A\\cup B) = P(A)+P(B)-P(A\\cap B),\\; P(A|B) = \\frac{P(A\\cap B)}{P(B)}"
+  ],
+  "book_id": "ssc_higher_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch14_concept01",
+      "chapter_id": "ssc_higher_math_bn_2026_ch14",
+      "number": "14.1",
+      "title": "নমুনাক্ষেত্র ও ঘটনা",
+      "pdf_page_start": 316,
+      "heading_line": 11,
+      "heading_bbox": [
+        0.1,
+        0.47474,
+        0.83448,
+        0.49474
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 332,
+      "overview": "নমুনাক্ষেত্রে পরীক্ষার সব সম্ভাব্য ফল এবং ঘটনায় নির্বাচিত ফল থাকে।",
+      "description_blocks": [
+        {
+          "text": "নিশ্চিত, অসম্ভব ও যৌগিক ঘটনা আলাদা করে চিহ্নিত করো। সমসম্ভাব্য কি না না দেখে শুধু ফল গুনে সম্ভাবনা দিও না।",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আগে S, তারপর ঘটনা A।",
+          "pdf_page": 316,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch14_concept01_recall01",
+          "question": "একটি পাশার জোড় ফলের ঘটনা কী?",
+          "answer": "{২,৪,৬}।",
+          "source_pdf_page": 316,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch14_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0316.webp",
+      "source_pdf_pages": [
+        316,
+        318,
+        320
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0316_01",
+        "ssc_higher_math_bn_2026_eq_p0317_01",
+        "ssc_higher_math_bn_2026_eq_p0321_01",
+        "ssc_higher_math_bn_2026_eq_p0321_02",
+        "ssc_higher_math_bn_2026_eq_p0321_03",
+        "ssc_higher_math_bn_2026_eq_p0322_01",
+        "ssc_higher_math_bn_2026_eq_p0322_02",
+        "ssc_higher_math_bn_2026_eq_p0323_01",
+        "ssc_higher_math_bn_2026_eq_p0324_01",
+        "ssc_higher_math_bn_2026_eq_p0325_01",
+        "ssc_higher_math_bn_2026_eq_p0327_01",
+        "ssc_higher_math_bn_2026_eq_p0328_01",
+        "ssc_higher_math_bn_2026_eq_p0329_01",
+        "ssc_higher_math_bn_2026_eq_p0329_02",
+        "ssc_higher_math_bn_2026_eq_p0329_03",
+        "ssc_higher_math_bn_2026_eq_p0330_01",
+        "ssc_higher_math_bn_2026_eq_p0331_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উদাহরণ ৮. একটি নিরপেক্ষ ছক্কা ও একটি মুদ্রা একবার নিক্ষেপ করা হলো।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1,
+              0.79579,
+              0.89379,
+              0.81632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাধান: একটি ছক্কা ও একটি মুদ্রা নিক্ষেপ পরীক্ষাকে দুই ধাপ হিসেবে বিবেচনা করি।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.09724,
+              0.85632,
+              0.89724,
+              0.94895
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্বিতীয় ধাপে মুদ্রা নিক্ষেপে 2টি ফলাফল 17 অথবা T আসতে পারে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.09724,
+              0.85632,
+              0.89724,
+              0.94895
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "টিকিটগুলো ভালভাবে মিশিয়ে একটি টিকিটে দৈবভাবে নেওয়া হলো ।",
+            "pdf_page": 318,
+            "bbox_normalized": [
+              0.12276,
+              0.13105,
+              0.89793,
+              0.20158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভালভাবে মিশিয়ে একটি টিকিট দৈবভাবে প্রথম পুরস্কারের জন্য তোলা হলো।",
+            "pdf_page": 318,
+            "bbox_normalized": [
+              0.15862,
+              0.23421,
+              0.89655,
+              0.27632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ) একটি নিরপেক্ষ ছক্কা ও একটি মুদ্রা একবার নিক্ষেপ করা হলো।",
+            "pdf_page": 320,
+            "bbox_normalized": [
+              0.15931,
+              0.80105,
+              0.89793,
+              0.88737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উদাহরণ ৮. একটি নিরপেক্ষ ছক্কা ও একটি মুদ্রা একবার নিক্ষেপ করা হলো।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1,
+              0.79579,
+              0.89379,
+              0.81632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমাধান: একটি ছক্কা ও একটি মুদ্রা নিক্ষেপ পরীক্ষাকে দুই ধাপ হিসেবে বিবেচনা করি।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.09724,
+              0.85632,
+              0.89724,
+              0.94895
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্বিতীয় ধাপে মুদ্রা নিক্ষেপে 2টি ফলাফল 17 অথবা T আসতে পারে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.09724,
+              0.85632,
+              0.89724,
+              0.94895
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "টিকিটগুলো ভালভাবে মিশিয়ে একটি টিকিটে দৈবভাবে নেওয়া হলো ।",
+            "pdf_page": 318,
+            "bbox_normalized": [
+              0.12276,
+              0.13105,
+              0.89793,
+              0.20158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "উদাহরণ ৮. একটি নিরপেক্ষ ছক্কা ও একটি মুদ্রা একবার নিক্ষেপ করা হলো।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1,
+              0.79579,
+              0.89379,
+              0.81632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "টিকিটগুলো ভালভাবে মিশিয়ে একটি টিকিটে দৈবভাবে নেওয়া হলো ।",
+            "pdf_page": 318,
+            "bbox_normalized": [
+              0.12276,
+              0.13105,
+              0.89793,
+              0.20158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ভালভাবে মিশিয়ে একটি টিকিট দৈবভাবে প্রথম পুরস্কারের জন্য তোলা হলো।",
+            "pdf_page": 318,
+            "bbox_normalized": [
+              0.15862,
+              0.23421,
+              0.89655,
+              0.27632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ) একটি নিরপেক্ষ ছক্কা ও একটি মুদ্রা একবার নিক্ষেপ করা হলো।",
+            "pdf_page": 320,
+            "bbox_normalized": [
+              0.15931,
+              0.80105,
+              0.89793,
+              0.88737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আগে S, তারপর ঘটনা A।"
+      ],
+      "memory_cue": "আগে S, তারপর ঘটনা A।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "নমুনাক্ষেত্র ও ঘটনা",
+      "overview_en": "The sample field contains all the possible outcomes of the test and the outcome selected in the event.",
+      "memory_cue_en": "আগে S, তারপর ঘটনা A।",
+      "description_blocks_en": [
+        {
+          "text": "Distinguish certain, improbable and compound events. Don't give probabilities just by counting the results without seeing if they are equally likely.",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch14_concept01_recall01",
+          "question": "একটি পাশার জোড় ফলের ঘটনা কী?",
+          "answer": "{2,4,6}."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Variance & Standard Deviation",
+            "bn": "ভেদাঙ্ক ও পরিমিত ব্যবধান"
+          },
+          "expression": "\\sigma^2 = \\frac{\\sum (x_i - \\bar{x})^2}{n} = \\frac{\\sum x_i^2}{n} - \\bar{x}^2,\\; \\text{CV} = \\frac{\\sigma}{\\bar{x}}\\times 100\\%",
+          "breakdown": [
+            {
+              "symbol": "\\sigma, \\bar{x}",
+              "meaning": {
+                "en": "Std dev and mean",
+                "bn": "পরিমিত ব্যবধান ও গড়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Probability Laws",
+            "bn": "সম্ভাবনার সূত্রসমূহ"
+          },
+          "expression": "P(A\\cup B) = P(A)+P(B)-P(A\\cap B),\\; P(A|B) = \\frac{P(A\\cap B)}{P(B)}",
+          "breakdown": [
+            {
+              "symbol": "P(A') = 1-P(A)",
+              "meaning": {
+                "en": "Complement probability",
+                "bn": "পূরক ঘটনার সম্ভাবনা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Mean, Median & Mode (Grouped)",
+            "bn": "গড়, মধ্যক ও প্রচুরক"
+          },
+          "expression": "\\text{Median} = L + \\left(\\frac{\\frac{n}{2}-F_c}{f_m}\\right)h,\\; \\text{Mode} = L + \\left(\\frac{f_1}{f_1+f_2}\\right)h",
+          "breakdown": [
+            {
+              "symbol": "L, h",
+              "meaning": {
+                "en": "Lower limit & class interval",
+                "bn": "নিম্নসীমা ও শ্রেণি ব্যবধান"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch14_concept01_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-10 (2nd) / SSC Ch-17",
+          "statement": {
+            "bn": "2, 4, 6, 8, 10 উপাত্তগুলোর গাণিতিক গড় ও পরিমিত ব্যবধান নির্ণয় করো।",
+            "en": "Find the mean and standard deviation of 2, 4, 6, 8, 10."
+          },
+          "hint": {
+            "bn": "σ = √(Σ(xᵢ - x̄)² / n)",
+            "en": "Apply σ = √(Σ(xᵢ - x̄)² / n)"
+          },
+          "solution_steps": {
+            "bn": [
+              "গড় x̄ = (2+4+6+8+10)/5 = 6",
+              "Σ(xᵢ - 6)² = 16+4+0+4+16 = 40 ⇒ σ = √(40/5) = √8 ≈ 2.83"
+            ],
+            "en": [
+              "Mean x̄ = 30/5 = 6",
+              "Σ(xᵢ - 6)² = 40 ⇒ σ = √(40/5) = √8 ≈ 2.83"
+            ]
+          },
+          "answer": {
+            "bn": "x̄ = 6, σ ≈ 2.83",
+            "en": "x̄ = 6, σ ≈ 2.83"
+          }
+        },
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch14_concept01_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "NCTB Probability",
+          "statement": {
+            "bn": "একটি ছক্কা ও একটি মুদ্রা একত্রে নিক্ষেপ করলে ছক্কায় জোড় সংখ্যা এবং মুদ্রায় Head আসার সম্ভাবনা কত?",
+            "en": "A die and a coin are tossed together. Find the probability of an even number on the die and a Head on the coin."
+          },
+          "hint": {
+            "bn": "স্বাধীন ঘটনার গুণন সূত্র P(A∩B) = P(A)×P(B)।",
+            "en": "Use P(A∩B) = P(A)×P(B) for independent events."
+          },
+          "solution_steps": {
+            "bn": [
+              "P(Even) = 3/6 = 1/2, P(Head) = 1/2",
+              "P(Even ∩ Head) = (1/2) × (1/2) = 1/4"
+            ],
+            "en": [
+              "P(Even) = 3/6 = 1/2, P(Head) = 1/2",
+              "P(Even ∩ Head) = (1/2) × (1/2) = 1/4"
+            ]
+          },
+          "answer": {
+            "bn": "1/4",
+            "en": "1/4"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch14_concept02",
+      "chapter_id": "ssc_higher_math_bn_2026_ch14",
+      "number": "14.2",
+      "title": "সম্ভাবনার মৌলিক ধারণা",
+      "pdf_page_start": 316,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.10069,
+        0.11368,
+        0.25931,
+        0.13789
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 332,
+      "overview": "সমসম্ভাব্য সসীম ক্ষেত্রে সম্ভাবনা অনুকূল ফল/মোট ফল।",
+      "description_blocks": [
+        {
+          "text": "ঘটনার সম্ভাবনা ০ থেকে ১। পরিপূরকের সম্ভাবনা ১−P(A); সব শর্তাধীন সমস্যায় নমুনাক্ষেত্র একই থাকে না।",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সমসম্ভাব্যতার শর্ত পরীক্ষা করো।",
+          "pdf_page": 316,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch14_concept02_recall01",
+          "question": "সুষম পাশায় জোড়ের সম্ভাবনা কত?",
+          "answer": "১/২।",
+          "source_pdf_page": 316,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch14_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0316.webp",
+      "source_pdf_pages": [
+        316
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0316_01",
+        "ssc_higher_math_bn_2026_eq_p0317_01",
+        "ssc_higher_math_bn_2026_eq_p0321_01",
+        "ssc_higher_math_bn_2026_eq_p0321_02",
+        "ssc_higher_math_bn_2026_eq_p0321_03",
+        "ssc_higher_math_bn_2026_eq_p0322_01",
+        "ssc_higher_math_bn_2026_eq_p0322_02",
+        "ssc_higher_math_bn_2026_eq_p0323_01",
+        "ssc_higher_math_bn_2026_eq_p0324_01",
+        "ssc_higher_math_bn_2026_eq_p0325_01",
+        "ssc_higher_math_bn_2026_eq_p0327_01",
+        "ssc_higher_math_bn_2026_eq_p0328_01",
+        "ssc_higher_math_bn_2026_eq_p0329_01",
+        "ssc_higher_math_bn_2026_eq_p0329_02",
+        "ssc_higher_math_bn_2026_eq_p0329_03",
+        "ssc_higher_math_bn_2026_eq_p0330_01",
+        "ssc_higher_math_bn_2026_eq_p0331_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সমাধান: প্রথমে মুদ্রা তিনটিকে তিন ধাপ হিসেবে বিবেচনা করি এবং প্রতি ধাপে 2টি ফলাফল 11 অথবা T আসতে পারে ।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1,
+              0.15421,
+              0.89655,
+              0.20211
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সমাধান: প্রথমে মুদ্রা তিনটিকে তিন ধাপ হিসেবে বিবেচনা করি এবং প্রতি ধাপে 2টি ফলাফল 11 অথবা T আসতে পারে ।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.1,
+              0.15421,
+              0.89655,
+              0.20211
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সমসম্ভাব্যতার শর্ত পরীক্ষা করো।"
+      ],
+      "memory_cue": "সমসম্ভাব্যতার শর্ত পরীক্ষা করো।",
+      "formula_ids": [
+        "probability"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Basic concepts of probability",
+      "overview_en": "Probability Favorable Outcome/Total Outcome in Equipotential Finite Case.",
+      "memory_cue_en": "সমসম্ভাব্যতার শর্ত পরীক্ষা করো।",
+      "description_blocks_en": [
+        {
+          "text": "The probability of occurrence is 0 to 1. Complementary probability 1−P(A); Not all conditional problems have the same sample area.",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch14_concept02_recall01",
+          "question": "What is the probability of a pair of balanced dice?",
+          "answer": "1/2"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Probability Laws",
+            "bn": "সম্ভাবনার সূত্রসমূহ"
+          },
+          "expression": "P(A\\cup B) = P(A)+P(B)-P(A\\cap B),\\; P(A|B) = \\frac{P(A\\cap B)}{P(B)}",
+          "breakdown": [
+            {
+              "symbol": "P(A') = 1-P(A)",
+              "meaning": {
+                "en": "Complement probability",
+                "bn": "পূরক ঘটনার সম্ভাবনা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Mean, Median & Mode (Grouped)",
+            "bn": "গড়, মধ্যক ও প্রচুরক"
+          },
+          "expression": "\\text{Median} = L + \\left(\\frac{\\frac{n}{2}-F_c}{f_m}\\right)h,\\; \\text{Mode} = L + \\left(\\frac{f_1}{f_1+f_2}\\right)h",
+          "breakdown": [
+            {
+              "symbol": "L, h",
+              "meaning": {
+                "en": "Lower limit & class interval",
+                "bn": "নিম্নসীমা ও শ্রেণি ব্যবধান"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Variance & Standard Deviation",
+            "bn": "ভেদাঙ্ক ও পরিমিত ব্যবধান"
+          },
+          "expression": "\\sigma^2 = \\frac{\\sum (x_i - \\bar{x})^2}{n} = \\frac{\\sum x_i^2}{n} - \\bar{x}^2,\\; \\text{CV} = \\frac{\\sigma}{\\bar{x}}\\times 100\\%",
+          "breakdown": [
+            {
+              "symbol": "\\sigma, \\bar{x}",
+              "meaning": {
+                "en": "Std dev and mean",
+                "bn": "পরিমিত ব্যবধান ও গড়"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch14_concept02_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-10 (2nd) / SSC Ch-17",
+          "statement": {
+            "bn": "2, 4, 6, 8, 10 উপাত্তগুলোর গাণিতিক গড় ও পরিমিত ব্যবধান নির্ণয় করো।",
+            "en": "Find the mean and standard deviation of 2, 4, 6, 8, 10."
+          },
+          "hint": {
+            "bn": "σ = √(Σ(xᵢ - x̄)² / n)",
+            "en": "Apply σ = √(Σ(xᵢ - x̄)² / n)"
+          },
+          "solution_steps": {
+            "bn": [
+              "গড় x̄ = (2+4+6+8+10)/5 = 6",
+              "Σ(xᵢ - 6)² = 16+4+0+4+16 = 40 ⇒ σ = √(40/5) = √8 ≈ 2.83"
+            ],
+            "en": [
+              "Mean x̄ = 30/5 = 6",
+              "Σ(xᵢ - 6)² = 40 ⇒ σ = √(40/5) = √8 ≈ 2.83"
+            ]
+          },
+          "answer": {
+            "bn": "x̄ = 6, σ ≈ 2.83",
+            "en": "x̄ = 6, σ ≈ 2.83"
+          }
+        },
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch14_concept02_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "NCTB Probability",
+          "statement": {
+            "bn": "একটি ছক্কা ও একটি মুদ্রা একত্রে নিক্ষেপ করলে ছক্কায় জোড় সংখ্যা এবং মুদ্রায় Head আসার সম্ভাবনা কত?",
+            "en": "A die and a coin are tossed together. Find the probability of an even number on the die and a Head on the coin."
+          },
+          "hint": {
+            "bn": "স্বাধীন ঘটনার গুণন সূত্র P(A∩B) = P(A)×P(B)।",
+            "en": "Use P(A∩B) = P(A)×P(B) for independent events."
+          },
+          "solution_steps": {
+            "bn": [
+              "P(Even) = 3/6 = 1/2, P(Head) = 1/2",
+              "P(Even ∩ Head) = (1/2) × (1/2) = 1/4"
+            ],
+            "en": [
+              "P(Even) = 3/6 = 1/2, P(Head) = 1/2",
+              "P(Even ∩ Head) = (1/2) × (1/2) = 1/4"
+            ]
+          },
+          "answer": {
+            "bn": "1/4",
+            "en": "1/4"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch14_concept03",
+      "chapter_id": "ssc_higher_math_bn_2026_ch14",
+      "number": "14.3",
+      "title": "পরস্পর বর্জনশীল ও স্বাধীন ঘটনা",
+      "pdf_page_start": 311,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 332,
+      "overview": "বর্জনশীল ঘটনা একসঙ্গে ঘটে না; স্বাধীন ঘটনায় একটি অন্যটির সম্ভাবনা বদলায় না।",
+      "description_blocks": [
+        {
+          "text": "যোগসূত্রে সাধারণ অংশ বাদ দিতে হয়। দুটি অশূন্য সম্ভাবনার বর্জনশীল ঘটনা স্বাধীন নয়।",
+          "pdf_page": 311,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বর্জনশীলতা ও স্বাধীনতা আলাদা।",
+          "pdf_page": 311,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "সম্পর্কে জানব এবং নিশ্চিত ঘটনা, অসম্ভব ঘটনা ও সম্ভাব্য ঘটনা বর্ণনা করতে পারব।",
+          "pdf_page": 311
+        },
+        {
+          "text": "> দৈনন্দিন বিভিন্ন উদাহরণের সাহায্যে নিশ্চিত ঘটনা, অসম্ভব ও সম্ভাব্য ঘটনার বর্ণনা করতে",
+          "pdf_page": 311
+        },
+        {
+          "text": "৯ একই ঘটনার পুনরাবৃত্তি ঘটলে সম্ভাব্য ফলাফল বর্ণনা করতে পারবে;",
+          "pdf_page": 311
+        },
+        {
+          "text": "৯ একই ঘটনার পুনরাবৃত্তি ঘটলে সম্ভাবনা নির্ণয় করতে পারবে;",
+          "pdf_page": 311
+        },
+        {
+          "text": "৯ সম্ভাবনার সহজ ও বাস্তবভিত্তিক সমস্যার সমাধান করতে পারবে।",
+          "pdf_page": 311
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch14_concept03_recall01",
+          "question": "স্বাধীন A,B-তে P(A∩B) কত?",
+          "answer": "P(A)P(B)।",
+          "source_pdf_page": 311,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch14_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0311.webp",
+      "source_pdf_pages": [
+        311,
+        312,
+        313
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0312_01",
+        "ssc_higher_math_bn_2026_eq_p0313_01",
+        "ssc_higher_math_bn_2026_eq_p0314_01",
+        "ssc_higher_math_bn_2026_eq_p0316_01",
+        "ssc_higher_math_bn_2026_eq_p0317_01",
+        "ssc_higher_math_bn_2026_eq_p0321_01",
+        "ssc_higher_math_bn_2026_eq_p0321_02",
+        "ssc_higher_math_bn_2026_eq_p0321_03",
+        "ssc_higher_math_bn_2026_eq_p0322_01",
+        "ssc_higher_math_bn_2026_eq_p0322_02",
+        "ssc_higher_math_bn_2026_eq_p0323_01",
+        "ssc_higher_math_bn_2026_eq_p0324_01",
+        "ssc_higher_math_bn_2026_eq_p0325_01",
+        "ssc_higher_math_bn_2026_eq_p0327_01",
+        "ssc_higher_math_bn_2026_eq_p0328_01",
+        "ssc_higher_math_bn_2026_eq_p0329_01",
+        "ssc_higher_math_bn_2026_eq_p0329_02",
+        "ssc_higher_math_bn_2026_eq_p0329_03",
+        "ssc_higher_math_bn_2026_eq_p0330_01",
+        "ssc_higher_math_bn_2026_eq_p0331_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ঘটনা (Event): কোনো পরীক্ষার ফলাফল বা ফলাফলের সমাহারকে ঘটনা বলে।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.10069,
+              0.87526,
+              0.89448,
+              0.91947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরস্পর বিচ্ছিন্ন ঘটনাবলি (Mutually Exclusive Events): কোনো পরীক্ষায় যদি একটা ঘটনা ঘটলে অন্যটা অথবা অন্য ঘটনাগুলো না ঘটতে পারে তবে VE ঘটনাগুলোকে পরস্পর বিচ্ছিন্ন ঘটনা বলে।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.09793,
+              0.18158,
+              0.89793,
+              0.29632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমান হয় অর্থাৎ একটি অপরটির চেয়ে বেশি বা কম সম্ভাব্য না হয় তবে ঘটনাগুলোকে সমসম্তাব্য বলে।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.09793,
+              0.09474,
+              0.89655,
+              0.16579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুকূল ফলাফল (Favourable Outcomes): কোনো পরীক্ষায় একটা ঘটনার স্বপক্ষের ফলাফল হলো ঘটনার অনুকূল ফলাফল।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.09724,
+              0.31316,
+              0.89517,
+              0.37579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন কোনো ঘটনার অনুকূল ফলাফলের মান শূন্য হয় তখন সম্ভাবনার মান শূন্য হয়।",
+            "pdf_page": 313,
+            "bbox_normalized": [
+              0.09724,
+              0.18263,
+              0.89793,
+              0.27474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিশ্চিত ঘটনা: কোনো পরীক্ষায় যে ঘটনা অবশ্যই ঘটবে একে নিশ্চিত ঘটনা বলে।",
+            "pdf_page": 313,
+            "bbox_normalized": [
+              0.09724,
+              0.31474,
+              0.89724,
+              0.43158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ঘটনা (Event): কোনো পরীক্ষার ফলাফল বা ফলাফলের সমাহারকে ঘটনা বলে।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.10069,
+              0.87526,
+              0.89448,
+              0.91947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরস্পর বিচ্ছিন্ন ঘটনাবলি (Mutually Exclusive Events): কোনো পরীক্ষায় যদি একটা ঘটনা ঘটলে অন্যটা অথবা অন্য ঘটনাগুলো না ঘটতে পারে তবে VE ঘটনাগুলোকে পরস্পর বিচ্ছিন্ন ঘটনা বলে।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.09793,
+              0.18158,
+              0.89793,
+              0.29632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমান হয় অর্থাৎ একটি অপরটির চেয়ে বেশি বা কম সম্ভাব্য না হয় তবে ঘটনাগুলোকে সমসম্তাব্য বলে।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.09793,
+              0.09474,
+              0.89655,
+              0.16579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুকূল ফলাফল (Favourable Outcomes): কোনো পরীক্ষায় একটা ঘটনার স্বপক্ষের ফলাফল হলো ঘটনার অনুকূল ফলাফল।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.09724,
+              0.31316,
+              0.89517,
+              0.37579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ঘটনা (Event): কোনো পরীক্ষার ফলাফল বা ফলাফলের সমাহারকে ঘটনা বলে।",
+            "pdf_page": 311,
+            "bbox_normalized": [
+              0.10069,
+              0.87526,
+              0.89448,
+              0.91947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরস্পর বিচ্ছিন্ন ঘটনাবলি (Mutually Exclusive Events): কোনো পরীক্ষায় যদি একটা ঘটনা ঘটলে অন্যটা অথবা অন্য ঘটনাগুলো না ঘটতে পারে তবে VE ঘটনাগুলোকে পরস্পর বিচ্ছিন্ন ঘটনা বলে।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.09793,
+              0.18158,
+              0.89793,
+              0.29632
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমান হয় অর্থাৎ একটি অপরটির চেয়ে বেশি বা কম সম্ভাব্য না হয় তবে ঘটনাগুলোকে সমসম্তাব্য বলে।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.09793,
+              0.09474,
+              0.89655,
+              0.16579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুকূল ফলাফল (Favourable Outcomes): কোনো পরীক্ষায় একটা ঘটনার স্বপক্ষের ফলাফল হলো ঘটনার অনুকূল ফলাফল।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.09724,
+              0.31316,
+              0.89517,
+              0.37579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিশ্চিত ঘটনা: কোনো পরীক্ষায় যে ঘটনা অবশ্যই ঘটবে একে নিশ্চিত ঘটনা বলে।",
+            "pdf_page": 313,
+            "bbox_normalized": [
+              0.09724,
+              0.31474,
+              0.89724,
+              0.43158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বর্জনশীলতা ও স্বাধীনতা আলাদা।"
+      ],
+      "memory_cue": "বর্জনশীলতা ও স্বাধীনতা আলাদা।",
+      "formula_ids": [
+        "probability_union",
+        "conditional"
+      ],
+      "external_reference_ids": [],
+      "title_en": "mutually exclusive and independent events",
+      "overview_en": "Exclusionary events do not occur simultaneously; In independent events, the probability of one does not change the other.",
+      "memory_cue_en": "Exclusivity and freedom are different.",
+      "description_blocks_en": [
+        {
+          "text": "The common part has to be omitted in the link. Two nonzero probability exclusion events are not independent.",
+          "pdf_page": 311,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch14_concept03_recall01",
+          "question": "স্বাধীন A,B-তে P(A∩B) কত?",
+          "answer": "P(A)P(B)।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Mean, Median & Mode (Grouped)",
+            "bn": "গড়, মধ্যক ও প্রচুরক"
+          },
+          "expression": "\\text{Median} = L + \\left(\\frac{\\frac{n}{2}-F_c}{f_m}\\right)h,\\; \\text{Mode} = L + \\left(\\frac{f_1}{f_1+f_2}\\right)h",
+          "breakdown": [
+            {
+              "symbol": "L, h",
+              "meaning": {
+                "en": "Lower limit & class interval",
+                "bn": "নিম্নসীমা ও শ্রেণি ব্যবধান"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Variance & Standard Deviation",
+            "bn": "ভেদাঙ্ক ও পরিমিত ব্যবধান"
+          },
+          "expression": "\\sigma^2 = \\frac{\\sum (x_i - \\bar{x})^2}{n} = \\frac{\\sum x_i^2}{n} - \\bar{x}^2,\\; \\text{CV} = \\frac{\\sigma}{\\bar{x}}\\times 100\\%",
+          "breakdown": [
+            {
+              "symbol": "\\sigma, \\bar{x}",
+              "meaning": {
+                "en": "Std dev and mean",
+                "bn": "পরিমিত ব্যবধান ও গড়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Probability Laws",
+            "bn": "সম্ভাবনার সূত্রসমূহ"
+          },
+          "expression": "P(A\\cup B) = P(A)+P(B)-P(A\\cap B),\\; P(A|B) = \\frac{P(A\\cap B)}{P(B)}",
+          "breakdown": [
+            {
+              "symbol": "P(A') = 1-P(A)",
+              "meaning": {
+                "en": "Complement probability",
+                "bn": "পূরক ঘটনার সম্ভাবনা"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch14_concept03_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-10 (2nd) / SSC Ch-17",
+          "statement": {
+            "bn": "2, 4, 6, 8, 10 উপাত্তগুলোর গাণিতিক গড় ও পরিমিত ব্যবধান নির্ণয় করো।",
+            "en": "Find the mean and standard deviation of 2, 4, 6, 8, 10."
+          },
+          "hint": {
+            "bn": "σ = √(Σ(xᵢ - x̄)² / n)",
+            "en": "Apply σ = √(Σ(xᵢ - x̄)² / n)"
+          },
+          "solution_steps": {
+            "bn": [
+              "গড় x̄ = (2+4+6+8+10)/5 = 6",
+              "Σ(xᵢ - 6)² = 16+4+0+4+16 = 40 ⇒ σ = √(40/5) = √8 ≈ 2.83"
+            ],
+            "en": [
+              "Mean x̄ = 30/5 = 6",
+              "Σ(xᵢ - 6)² = 40 ⇒ σ = √(40/5) = √8 ≈ 2.83"
+            ]
+          },
+          "answer": {
+            "bn": "x̄ = 6, σ ≈ 2.83",
+            "en": "x̄ = 6, σ ≈ 2.83"
+          }
+        },
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch14_concept03_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "NCTB Probability",
+          "statement": {
+            "bn": "একটি ছক্কা ও একটি মুদ্রা একত্রে নিক্ষেপ করলে ছক্কায় জোড় সংখ্যা এবং মুদ্রায় Head আসার সম্ভাবনা কত?",
+            "en": "A die and a coin are tossed together. Find the probability of an even number on the die and a Head on the coin."
+          },
+          "hint": {
+            "bn": "স্বাধীন ঘটনার গুণন সূত্র P(A∩B) = P(A)×P(B)।",
+            "en": "Use P(A∩B) = P(A)×P(B) for independent events."
+          },
+          "solution_steps": {
+            "bn": [
+              "P(Even) = 3/6 = 1/2, P(Head) = 1/2",
+              "P(Even ∩ Head) = (1/2) × (1/2) = 1/4"
+            ],
+            "en": [
+              "P(Even) = 3/6 = 1/2, P(Head) = 1/2",
+              "P(Even ∩ Head) = (1/2) × (1/2) = 1/4"
+            ]
+          },
+          "answer": {
+            "bn": "1/4",
+            "en": "1/4"
+          }
+        }
+      ]
+    }
+  ]
+}

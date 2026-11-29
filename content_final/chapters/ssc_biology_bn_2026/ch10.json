@@ -6,6 +6,7 @@
   "pdf_page_end": 235,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "সমন্বয়",
   "book_id": "ssc_biology_bn_2026",
   "lessons": [
     {
@@ -252,7 +253,25 @@
       ],
       "memory_cue": "বৃদ্ধির হার ও দিক বদলে উদ্ভিদ সাড়া দেয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Adaptations in plants",
+      "overview_en": "উদ্ভিদের বৃদ্ধি ও উদ্দীপনার সাড়ায় হরমোন সমন্বয় ঘটায়।",
+      "memory_cue_en": "Plants respond by changing growth rate and direction.",
+      "description_blocks_en": [
+        {
+          "text": "অক্সিন, জিবেরেলিন ও অন্যান্য নিয়ন্ত্রক ভিন্ন প্রক্রিয়ায় কাজ করে। আলোকানুবর্তিতায় অসম বৃদ্ধি কাণ্ডকে আলোর দিকে বাঁকাতে পারে।",
+          "pdf_page": 211,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_10_1_recall01",
+          "question": "What is enlightenment?",
+          "answer": "আলোর দিক অনুযায়ী বৃদ্ধিজনিত সাড়া।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_10_2",
@@ -484,7 +503,25 @@
       ],
       "memory_cue": "ভেতরের রাসায়নিক দূত হরমোন; সদস্যের মধ্যে সংকেত ফেরোমন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Coordinating mechanisms of animals",
+      "overview_en": "প্রাণীর সমন্বয়ে উদ্দীপনা গ্রহণ, সংকেত বিশ্লেষণ ও কার্যকর সাড়া যুক্ত থাকে।",
+      "memory_cue_en": "ভেতরের রাসায়নিক দূত হরমোন; সদস্যের মধ্যে সংকেত ফেরোমন।",
+      "description_blocks_en": [
+        {
+          "text": "Nerve signals travel relatively quickly and in specific pathways. Endocrine hormones reach target cells in the blood; Pheromones usually signal to other members of the same species.",
+          "pdf_page": 215,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_10_2_recall01",
+          "question": "What is the main difference between pheromones and endocrine hormones?",
+          "answer": "ফেরোমন অন্য সদস্যে সংকেত দেয়; হরমোন নিজ দেহের লক্ষ্যকোষে কাজ করে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_10_3",
@@ -715,7 +752,25 @@
       ],
       "memory_cue": "গ্রাহক → সংবেদী পথ → কেন্দ্র → আজ্ঞাবাহী পথ → কার্যকর অঙ্গ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "স্নায়ুতন্ত্র",
+      "overview_en": "The nervous system carries and processes information through neurons.",
+      "memory_cue_en": "Receptor → sensory pathway → center → afferent pathway → effector organ.",
+      "description_blocks_en": [
+        {
+          "text": "The central nervous system consists of the brain and spinal cord. In the reflex cycle, sensory signals produce a rapid command response.",
+          "pdf_page": 218,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_10_3_recall01",
+          "question": "প্রতিবর্ত ক্রিয়ার সুবিধা কী?",
+          "answer": "Rapid defensive response to noxious stimuli."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_10_4",
@@ -923,7 +978,25 @@
       ],
       "memory_cue": "সব হরমোন সব কোষে কাজ করে না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "hormones",
+      "overview_en": "Hormones are chemical signals released in small amounts, which act on specific target cells.",
+      "memory_cue_en": "Not all hormones act on all cells.",
+      "description_blocks_en": [
+        {
+          "text": "A response is generated only when the target audience is the right customer. Hormones of various glands regulate various functions including growth, metabolism and reproduction.",
+          "pdf_page": 225,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_10_4_recall01",
+          "question": "লক্ষ্যকোষ কীভাবে হরমোন চিনতে পারে?",
+          "answer": "through appropriate receptors or consumers."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_10_5",
@@ -1181,7 +1254,25 @@
       ],
       "memory_cue": "হরমোনের পরিমাণ ও লক্ষ্যকোষের সাড়া দুটোই গুরুত্বপূর্ণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Vital or hormonal abnormalities",
+      "overview_en": "Normal regulation can be disrupted by hormone deficiency, excess or disruption of the response.",
+      "memory_cue_en": "হরমোনের পরিমাণ ও লক্ষ্যকোষের সাড়া দুটোই গুরুত্বপূর্ণ।",
+      "description_blocks_en": [
+        {
+          "text": "Insulin is important in regulating blood glucose and thyroid hormone metabolism. Not all cases of the same symptoms can be attributed to the same hormone.",
+          "pdf_page": 227,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_10_5_recall01",
+          "question": "What is a main function of insulin?",
+          "answer": "রক্তের গ্লুকোজ কমাতে ও কোষে ব্যবহার-সঞ্চয়ে সাহায্য করা।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_10_6",
@@ -1390,7 +1481,25 @@
       ],
       "memory_cue": "কোন পথ বা কাজ ব্যাহত হচ্ছে তা ধরে পার্থক্য করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "স্নায়বিক বৈকল্যজনিত শারীরিক সমস্যা",
+      "overview_en": "Neurological disorders may impair sensation, movement or coordination.",
+      "memory_cue_en": "Differentiate by which path or function is being disrupted.",
+      "description_blocks_en": [
+        {
+          "text": "Nerve damage, abnormal electrical activity and other changes cause different problems. Paralysis and epilepsy are not the same disorder.",
+          "pdf_page": 230,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_10_6_recall01",
+          "question": "What is mainly disrupted in paralysis?",
+          "answer": "কোনো অংশের স্বেচ্ছাচালিত চলনক্ষমতা।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_10_7",
@@ -1621,7 +1730,25 @@
       ],
       "memory_cue": "একটি কারণ দিয়ে আসক্তির সব ঘটনা ব্যাখ্যা নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Effects of tobacco and drugs on coordination function",
+      "overview_en": "Tobacco and addictive drugs can damage the function of multiple organs, including the nervous system.",
+      "memory_cue_en": "Not all cases of addiction can be explained by one cause.",
+      "description_blocks_en": [
+        {
+          "text": "Some substances create dependence by affecting the brain's reward and control processes. Addiction is the result of multiple biological, psychological and social factors.",
+          "pdf_page": 232,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_10_7_recall01",
+          "question": "What is an important characteristic of nicotine?",
+          "answer": "It can be addictive."
+        }
+      ]
     }
   ]
 }

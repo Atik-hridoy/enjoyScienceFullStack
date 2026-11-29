@@ -6,6 +6,7 @@
   "pdf_page_end": 86,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "পর্যায় সারণি",
   "book_id": "ssc_chemistry_bn_2026",
   "lessons": [
     {
@@ -227,7 +228,25 @@
       ],
       "memory_cue": "ঐতিহাসিক ভিত্তি ভর; আধুনিক ভিত্তি Z।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Background of the periodic table",
+      "overview_en": "Repetition in elemental religions was identified in the development of the periodic table.",
+      "memory_cue_en": "ঐতিহাসিক ভিত্তি ভর; আধুনিক ভিত্তি Z।",
+      "description_blocks_en": [
+        {
+          "text": "Mendeleev places spaces for unknown elements in mass order. The basis of the modern table is the atomic number.",
+          "pdf_page": 66,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_1_recall01",
+          "question": "Which sum is important in the modern phase formula?",
+          "answer": "পারমাণবিক সংখ্যা।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_4_2",
@@ -436,7 +455,25 @@
       ],
       "memory_cue": "সারি পর্যায়, স্তম্ভ গ্রুপ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Properties of the Periodic Table",
+      "overview_en": "পর্যায় সারণির অনুভূমিক সারি পর্যায় ও উল্লম্ব স্তম্ভ গ্রুপ।",
+      "memory_cue_en": "Row phase, column group.",
+      "description_blocks_en": [
+        {
+          "text": "In the same group, chemical religions are close due to similarity in outer layer arrangement. The position in the table indicates the identity of the element as well as the possible religion.",
+          "pdf_page": 69,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_2_recall01",
+          "question": "Which number usually stays the same at the same stage?",
+          "answer": "Number of principal electron shells used."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_4_3",
@@ -635,7 +672,25 @@
       ],
       "memory_cue": "এক নিয়ম সব ব্লকে যান্ত্রিকভাবে বসিয়ো না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Determining the position of an element in the periodic table from its electron arrangement",
+      "overview_en": "ইলেকট্রন বিন্যাস থেকে মৌলের পর্যায় ও ব্লক নির্ণয় করা যায়।",
+      "memory_cue_en": "এক নিয়ম সব ব্লকে যান্ত্রিকভাবে বসিয়ো না।",
+      "description_blocks_en": [
+        {
+          "text": "সর্বোচ্চ অধিকৃত প্রধান শক্তিস্তর পর্যায় জানায়। গ্রুপ নির্ণয়ে s/p ও d-ব্লকের জন্য প্রযোজ্য নিয়ম আলাদা।",
+          "pdf_page": 71,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_3_recall01",
+          "question": "২,৮,১ বিন্যাসের মৌল কোন পর্যায়ে?",
+          "answer": "তৃতীয় পর্যায়ে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_4_4",
@@ -825,7 +880,25 @@
       ],
       "memory_cue": "বহিঃস্তরের সাদৃশ্য → ধর্মের সাদৃশ্য।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ইলেকট্রন বিন্যাসই পর্যায় সারণির মূল ভিত্তি",
+      "overview_en": "ইলেকট্রন বিন্যাসের পুনরাবৃত্তিই পর্যাবৃত্ত ধর্মের প্রধান কারণ।",
+      "memory_cue_en": "Similarity of outer layer → similarity of religion.",
+      "description_blocks_en": [
+        {
+          "text": "Electrons in the outer layer play a role in bonding and ion formation. Therefore, the bridge to understanding the relationship between location and religion is arrangement.",
+          "pdf_page": 73,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_4_recall01",
+          "question": "Why Li and Na's religion is close?",
+          "answer": "উভয়ের বহিঃস্তরে একটি ইলেকট্রন।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_4_5",
@@ -1021,7 +1094,25 @@
       ],
       "memory_cue": "অবস্থান ও সব ধর্মের অভিন্নতা এক কথা নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পর্যায় সারণির কিছু ব্যতিক্রম",
+      "overview_en": "Some elemental religions do not fit perfectly into simple group-rules.",
+      "memory_cue_en": "Location and uniformity of all religions are not the same thing.",
+      "description_blocks_en": [
+        {
+          "text": "Note the similarity with multiple groups of hydrogen and the special arrangement of helium. Exceptions do not invalidate the original idea, but show its limits.",
+          "pdf_page": 74,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_5_recall01",
+          "question": "He-এর বহিঃস্তরে ২ ইলেকট্রন হলেও তাকে কোথায় রাখা হয়?",
+          "answer": "Inert or noble gas group."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_4_6",
@@ -1283,7 +1374,25 @@
       ],
       "memory_cue": "দিক মনে রাখার পাশাপাশি কারণ বোঝো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Periodicity of the elements",
+      "overview_en": "There are general periodic trends in atomic size, ionization energy and electronegativity.",
+      "memory_cue_en": "দিক মনে রাখার পাশাপাশি কারণ বোঝো।",
+      "description_blocks_en": [
+        {
+          "text": "At one point effective nuclear attraction and change in number of shells in a group are important. Along with the trend are familiar exceptions.",
+          "pdf_page": 75,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_6_recall01",
+          "question": "এক গ্রুপে নিচে নামলে আকার সাধারণত কী হয়?",
+          "answer": "increases"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_4_7",
@@ -1540,7 +1649,25 @@
       ],
       "memory_cue": "গ্রুপের নাম তার পরিচিত পরিবারের নাম।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Special names of elements present in different groups",
+      "overview_en": "Some groups of elements have common special names.",
+      "memory_cue_en": "The name of the group is his familiar family name.",
+      "description_blocks_en": [
+        {
+          "text": "গ্রুপ ১ ক্ষার ধাতু, ২ মৃৎক্ষার ধাতু, ১৭ হ্যালোজেন ও ১৮ noble gas নামে পরিচিত। নামের সঙ্গে অবস্থান ও সাধারণ বৈশিষ্ট্য মেলাও।",
+          "pdf_page": 78,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_7_recall01",
+          "question": "Halogen is in which group?",
+          "answer": "১৭।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_4_8",
@@ -1814,7 +1941,25 @@
       ],
       "memory_cue": "অনুমান করো, প্রয়োজন হলে পরীক্ষা দিয়ে যাচাই করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পর্যায় সারণির সুবিধা",
+      "overview_en": "The periodic table helps with unknown religion estimates and elemental comparisons.",
+      "memory_cue_en": "অনুমান করো, প্রয়োজন হলে পরীক্ষা দিয়ে যাচাই করো।",
+      "description_blocks_en": [
+        {
+          "text": "Some general trends in solubility, metallurgical character and reactivity can be found from the location. Not all behavior of a particular compound can be ascertained by position alone.",
+          "pdf_page": 80,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_4_8_recall01",
+          "question": "What is the benefit of knowing the same group in the table?",
+          "answer": "সদৃশ রাসায়নিক আচরণ তুলনা করা সহজ হয়।"
+        }
+      ]
     }
   ]
 }

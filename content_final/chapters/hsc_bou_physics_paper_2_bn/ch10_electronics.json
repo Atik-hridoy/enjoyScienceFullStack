@@ -1,0 +1,2878 @@
+{
+  "chapter_id": "hsc_bou_physics_paper_2_bn_ch10",
+  "number": "10",
+  "title": "ইলেকট্রনিক্স",
+  "pdf_page_start": 373,
+  "pdf_page_end": 427,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Electronics",
+  "book_id": "hsc_bou_physics_paper_2_bn",
+  "lessons": [
+    {
+      "number": "10.1",
+      "title": "পরিবাহী, অপরিবাহী ও অর্ধপরিবাহী",
+      "printed_page": 359,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 373,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_10_1",
+      "pdf_page_end": 374,
+      "overview": "পরিবাহী, অপরিবাহী ও অর্ধপরিবাহকের বাহক ও শক্তিস্তরের গঠন ভিন্ন।",
+      "description_blocks": [
+        {
+          "text": "অর্ধপরিবাহকের পরিবাহিতা তাপ, আলো ও impurity দিয়ে উল্লেখযোগ্য বদলানো যায়। শুধু মাঝারি resistance দিয়েই পূর্ণ পরিচয় নয়।",
+          "pdf_page": 373,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "গঠন ও বাহকের উৎস দেখো।",
+          "pdf_page": 373,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "পরিবাহী, অপরিবাহী ও অর্ধপরিবাহী ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 373
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_1_recall01",
+          "question": "সিলিকন সাধারণত কোন শ্রেণির উপাদান?",
+          "answer": "অর্ধপরিবাহী।",
+          "source_pdf_page": 373,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0373.webp",
+      "source_pdf_pages": [
+        373
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ভূমিকা (Introduction) বর্তমান যুগ হলো ইলেকট্রনিক্স এর যুগ।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেমিকন্ডাকটরকে ইলেকট্রনিক্স এর ভিত্তি হিসেবে বিবেচনা করা হয়।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানের যে শাখায় লো ভোল্টেজে, শূন্যস্থানে, গ্যাসে অথবা কঠিন মাধ্যমে ইলেকট্রনের গতি সম্পর্কে আলোচনা করা হয়, তাকে ইলেকট্রনিক্স বলে।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন- কাচ, কাঠ, রাবার, প্লাস্টিক ইত্যাদি অপরিবাহী পদার্থ।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.5657,
+              0.89587,
+              0.89479
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অপরিবাহী পদার্থের তড়িৎ পরিবাহিতা খুব কম এবং আপেক্ষিক রোধের মান অত্যন্ত বেশি।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.5657,
+              0.89587,
+              0.89479
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন- জার্মেনিয়াম, সিলিকন, গেলিয়াম ইত্যাদি অর্ধপরিবাহী পদার্থ।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.5657,
+              0.89587,
+              0.89479
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ভূমিকা (Introduction) বর্তমান যুগ হলো ইলেকট্রনিক্স এর যুগ।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেমিকন্ডাকটরকে ইলেকট্রনিক্স এর ভিত্তি হিসেবে বিবেচনা করা হয়।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানের যে শাখায় লো ভোল্টেজে, শূন্যস্থানে, গ্যাসে অথবা কঠিন মাধ্যমে ইলেকট্রনের গতি সম্পর্কে আলোচনা করা হয়, তাকে ইলেকট্রনিক্স বলে।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেমন- কাচ, কাঠ, রাবার, প্লাস্টিক ইত্যাদি অপরিবাহী পদার্থ।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.5657,
+              0.89587,
+              0.89479
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ভূমিকা (Introduction) বর্তমান যুগ হলো ইলেকট্রনিক্স এর যুগ।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানের যে শাখায় লো ভোল্টেজে, শূন্যস্থানে, গ্যাসে অথবা কঠিন মাধ্যমে ইলেকট্রনের গতি সম্পর্কে আলোচনা করা হয়, তাকে ইলেকট্রনিক্স বলে।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "গঠন ও বাহকের উৎস দেখো।"
+      ],
+      "memory_cue": "গঠন ও বাহকের উৎস দেখো।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "পরিবাহী, অপরিবাহী ও অর্ধপরিবাহী",
+      "overview_en": "পরিবাহী, অপরিবাহী ও অর্ধপরিবাহকের বাহক ও শক্তিস্তরের গঠন ভিন্ন।",
+      "memory_cue_en": "গঠন ও বাহকের উৎস দেখো।",
+      "description_blocks_en": [
+        {
+          "text": "অর্ধপরিবাহকের পরিবাহিতা তাপ, আলো ও impurity দিয়ে উল্লেখযোগ্য বদলানো যায়। শুধু মাঝারি resistance দিয়েই পূর্ণ পরিচয় নয়।",
+          "pdf_page": 373,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_1_recall01",
+          "question": "What class of material is silicon generally?",
+          "answer": "অর্ধপরিবাহী।"
+        }
+      ]
+    },
+    {
+      "number": "10.2",
+      "title": "ব্যান্ড তত্ত্ব",
+      "printed_page": 360,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 373,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_10_2",
+      "pdf_page_end": 374,
+      "overview": "ব্যান্ড তত্ত্বে অনুমোদিত শক্তির অঞ্চল ও নিষিদ্ধ ব্যবধান দিয়ে পরিবহন বোঝানো হয়।",
+      "description_blocks": [
+        {
+          "text": "valence ও conduction band-এর gap বাহক উত্তেজনে প্রভাব ফেলে। conductor-এ আংশিক পূর্ণ band বা overlap থাকতে পারে।",
+          "pdf_page": 373,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ব্যান্ড gap ও বাহকসংখ্যা সম্পর্কিত।",
+          "pdf_page": 373,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "পরিবাহী, অপরিবাহী ও অর্ধপরিবাহী ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 373
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_2_recall01",
+          "question": "বড় gap-এ কক্ষতাপে conduction সাধারণত কেমন?",
+          "answer": "কম।",
+          "source_pdf_page": 373,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0373.webp",
+      "source_pdf_pages": [
+        373
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ভূমিকা (Introduction) বর্তমান যুগ হলো ইলেকট্রনিক্স এর যুগ।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেমিকন্ডাকটরকে ইলেকট্রনিক্স এর ভিত্তি হিসেবে বিবেচনা করা হয়।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানের যে শাখায় লো ভোল্টেজে, শূন্যস্থানে, গ্যাসে অথবা কঠিন মাধ্যমে ইলেকট্রনের গতি সম্পর্কে আলোচনা করা হয়, তাকে ইলেকট্রনিক্স বলে।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রেডিও, টেলিভিশন, কম্পিউটার, রাডার, মোবাইল ফোন ইত্যাদি যন্ত্রপাতিতে ইলেক্ট্রনিক্স এর ব্যাপক ব্যবহার রয়েছে।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এছাড়া, বাসা-বাড়ি, কল-কারখানা, অফিস-আদালত, ব্যাংক ও চিকিৎসাক্ষেত্রে ইলেকট্রনিক্স এর ব্যবহার দিন দিন বেড়েই চলছে।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আধুনিক কম্পিউটার মানুষের জীবনের চলার পথকে সহকজতর করে তুলছে।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ভূমিকা (Introduction) বর্তমান যুগ হলো ইলেকট্রনিক্স এর যুগ।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সেমিকন্ডাকটরকে ইলেকট্রনিক্স এর ভিত্তি হিসেবে বিবেচনা করা হয়।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানের যে শাখায় লো ভোল্টেজে, শূন্যস্থানে, গ্যাসে অথবা কঠিন মাধ্যমে ইলেকট্রনের গতি সম্পর্কে আলোচনা করা হয়, তাকে ইলেকট্রনিক্স বলে।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রেডিও, টেলিভিশন, কম্পিউটার, রাডার, মোবাইল ফোন ইত্যাদি যন্ত্রপাতিতে ইলেক্ট্রনিক্স এর ব্যাপক ব্যবহার রয়েছে।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ভূমিকা (Introduction) বর্তমান যুগ হলো ইলেকট্রনিক্স এর যুগ।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পদার্থবিজ্ঞানের যে শাখায় লো ভোল্টেজে, শূন্যস্থানে, গ্যাসে অথবা কঠিন মাধ্যমে ইলেকট্রনের গতি সম্পর্কে আলোচনা করা হয়, তাকে ইলেকট্রনিক্স বলে।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11765,
+              0.22442,
+              0.88572,
+              0.40115
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ব্যান্ড gap ও বাহকসংখ্যা সম্পর্কিত।"
+      ],
+      "memory_cue": "ব্যান্ড gap ও বাহকসংখ্যা সম্পর্কিত।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "band theory",
+      "overview_en": "In band theory transport is defined by the allowed energy region and the forbidden gap.",
+      "memory_cue_en": "ব্যান্ড gap ও বাহকসংখ্যা সম্পর্কিত।",
+      "description_blocks_en": [
+        {
+          "text": "The valence and conduction band gaps affect the carrier excitation. A conductor may have partially full band or overlap.",
+          "pdf_page": 373,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_2_recall01",
+          "question": "বড় gap-এ কক্ষতাপে conduction সাধারণত কেমন?",
+          "answer": "কম।"
+        }
+      ]
+    },
+    {
+      "number": "10.3",
+      "title": "আধান বাহক : ইলেকট্রন ও হোলের ধারণা",
+      "printed_page": 364,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 374,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_10_3",
+      "pdf_page_end": 377,
+      "overview": "ইলেকট্রন ও হোল অর্ধপরিবাহকে আধান পরিবহনের কার্যকর বাহক।",
+      "description_blocks": [
+        {
+          "text": "হোল ইলেকট্রনের অভাবের কার্যকর ধনাত্মক চলন। electron-hole pair সৃষ্টি ও recombination হতে পারে।",
+          "pdf_page": 374,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "হোল কোনো নতুন প্রোটন নয়।",
+          "pdf_page": 374,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "কঠিন পদার্থের ব্যান্ড তত্ত্ব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 374
+        },
+        {
+          "text": "ব্যান্ড তত্ত্বের সাহায্যে পরিবাহী, অপরিবাহী ও অর্ধপরিবাহী ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 374
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_3_recall01",
+          "question": "হোলের কার্যকর আধানের চিহ্ন কী?",
+          "answer": "ধনাত্মক।",
+          "source_pdf_page": 374,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0374.webp",
+      "source_pdf_pages": [
+        374,
+        375
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_10_3_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            375,
+            376,
+            377
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ইলেকট্রনের কক্ষপথগুলোর শক্তিকে কতকগুলো সুনির্দিষ্ট শক্তি স্তর হিসেবে প্রকাশ করা হয়।",
+            "pdf_page": 374,
+            "bbox_normalized": [
+              0.11765,
+              0.79903,
+              0.88843,
+              0.90358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অন্যভাবে বলা যায় যে, প্রতিটি ইলেকট্রনের কক্ষপথ কেলাসের মধ্যে অন্যান্য আধান দ্বারা আংশিকভাবে হলেও নিয়ন্ত্রিত হয়।",
+            "pdf_page": 375,
+            "bbox_normalized": [
+              0.11765,
+              0.37898,
+              0.91704,
+              0.77206
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইলেকট্রনের কক্ষপথ যত বড় হয়, ইলেকট্রনের শক্তিও তত বেশি হয়।",
+            "pdf_page": 375,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.47081,
+              0.2823
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) (খ) চিত্র ১০.১ প্রথম কক্ষপথের একটি ইলেকট্রনকে দ্বিতীয় কক্ষপথে আনতে হলে একটি নির্দিষ্ট পরিমাণ শক্তি এতে সরবরাহ করতে হয়।",
+            "pdf_page": 375,
+            "bbox_normalized": [
+              0.11765,
+              0.24479,
+              0.88804,
+              0.34024
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু এই মুক্ত পরমাণুগুলো যখন একত্রিত হয়ে কেলাস বা ক্রিস্টাল গঠন করে তখন ঐ পরমাণুর ইলেকট্রন ও নিউক্লিয়াস পার্শ্ববর্তী পরমাণুর ইলেকট্রন ও নিউক্লিয়াসের মধ্যে মিথস্ক্রিয়ার জন্য ঐ ইলেকট্রনের কক্ষপথ প্রভাবিত হয়।",
+            "pdf_page": 375,
+            "bbox_normalized": [
+              0.11765,
+              0.37898,
+              0.91704,
+              0.77206
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফলে, একই কক্ষপথে ঘূর্ণনরত ভিন্ন ভিন্ন ইলেকট্রনের জন্য ভিন্ন ভিন্ন শক্তি স্তর সৃষ্টি হয়।",
+            "pdf_page": 375,
+            "bbox_normalized": [
+              0.11765,
+              0.37898,
+              0.91704,
+              0.77206
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ইলেকট্রনের কক্ষপথগুলোর শক্তিকে কতকগুলো সুনির্দিষ্ট শক্তি স্তর হিসেবে প্রকাশ করা হয়।",
+            "pdf_page": 374,
+            "bbox_normalized": [
+              0.11765,
+              0.79903,
+              0.88843,
+              0.90358
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অন্যভাবে বলা যায় যে, প্রতিটি ইলেকট্রনের কক্ষপথ কেলাসের মধ্যে অন্যান্য আধান দ্বারা আংশিকভাবে হলেও নিয়ন্ত্রিত হয়।",
+            "pdf_page": 375,
+            "bbox_normalized": [
+              0.11765,
+              0.37898,
+              0.91704,
+              0.77206
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ইলেকট্রনের কক্ষপথ যত বড় হয়, ইলেকট্রনের শক্তিও তত বেশি হয়।",
+            "pdf_page": 375,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.47081,
+              0.2823
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(ক) (খ) চিত্র ১০.১ প্রথম কক্ষপথের একটি ইলেকট্রনকে দ্বিতীয় কক্ষপথে আনতে হলে একটি নির্দিষ্ট পরিমাণ শক্তি এতে সরবরাহ করতে হয়।",
+            "pdf_page": 375,
+            "bbox_normalized": [
+              0.11765,
+              0.24479,
+              0.88804,
+              0.34024
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "হোল কোনো নতুন প্রোটন নয়।"
+      ],
+      "memory_cue": "হোল কোনো নতুন প্রোটন নয়।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "আধান বাহক : ইলেকট্রন ও হোলের ধারণা",
+      "overview_en": "Electron and hole semiconductors are effective carriers of charge transport.",
+      "memory_cue_en": "Holes are not new protons.",
+      "description_blocks_en": [
+        {
+          "text": "Hole Electron Deficiency Effective Positive Conduction. Electron-hole pair creation and recombination can occur.",
+          "pdf_page": 374,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_3_recall01",
+          "question": "What is the sign of effective injection of holes?",
+          "answer": "positive"
+        }
+      ]
+    },
+    {
+      "number": "10.4",
+      "title": "অর্ধপরিবাহী প্রকারভেদ",
+      "printed_page": 367,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 377,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_10_4",
+      "pdf_page_end": 380,
+      "overview": "intrinsic অর্ধপরিবাহী বিশুদ্ধ এবং extrinsic-এ নিয়ন্ত্রিত dopant থাকে।",
+      "description_blocks": [
+        {
+          "text": "n-type-এ electron ও p-type-এ hole সংখ্যাগরিষ্ঠ। দুটিই মোটামুটি নিট আধাননিরপেক্ষ bulk পদার্থ হতে পারে।",
+          "pdf_page": 377,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বাহকের নাম ≠ নমুনার নিট আধান।",
+          "pdf_page": 377,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_4_recall01",
+          "question": "donor doping সাধারণত কোন ধরন তৈরি করে?",
+          "answer": "n-type।",
+          "source_pdf_page": 377,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0377.webp",
+      "source_pdf_pages": [
+        377,
+        378
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_10_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            377,
+            379,
+            380
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0378_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0379_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "শক্তিকে কতকগুলো সুনির্দিষ্ট শক্তি স্তর হিসেবে প্রকাশ করা হয়।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87783,
+              0.26358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শক্তি ব্যান্ড : কোনো কঠিন পদার্থের কেলাসে বিভিন্ন পরমাণুতে একই কক্ষপথে আবর্তনরত ইলেকট্রনগুলোর শক্তি যে সীমা বা পাল্লার মধ্যে অবস্থান করে তাকে শক্তি ব্যান্ড বলে।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87783,
+              0.26358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যোজন ব্যান্ড : পরমাণুর সবচেয়ে বাইরের কক্ষপথে অবস্থিত ইলেকট্রনকে যোজন ইলেকট্রন বলে।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87783,
+              0.26358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কঠিন বস্তুতে পরমাণুর যোজন ইলেকট্রনগুলোর শক্তির পাল্লা বা ব্যান্ডকে যোজন ব্যান্ড বলে।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87783,
+              0.26358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরিবহন ব্যান্ড: পরমাণুতে অবস্থিত মুক্ত যোজন ইলেকট্রন তড়িৎ পরিবহনে অংশ গ্রহণ করে বলে এদেরকে পরিবহন ইলেকট্রন বলে।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87783,
+              0.26358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরিবহন ইলেকট্রনগুলোর শক্তির পাল্লা বা ব্যান্ডকে পরিবহন ব্যান্ড বলে।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87783,
+              0.26358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "শক্তিকে কতকগুলো সুনির্দিষ্ট শক্তি স্তর হিসেবে প্রকাশ করা হয়।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87783,
+              0.26358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "শক্তি ব্যান্ড : কোনো কঠিন পদার্থের কেলাসে বিভিন্ন পরমাণুতে একই কক্ষপথে আবর্তনরত ইলেকট্রনগুলোর শক্তি যে সীমা বা পাল্লার মধ্যে অবস্থান করে তাকে শক্তি ব্যান্ড বলে।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87783,
+              0.26358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যোজন ব্যান্ড : পরমাণুর সবচেয়ে বাইরের কক্ষপথে অবস্থিত ইলেকট্রনকে যোজন ইলেকট্রন বলে।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87783,
+              0.26358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কঠিন বস্তুতে পরমাণুর যোজন ইলেকট্রনগুলোর শক্তির পাল্লা বা ব্যান্ডকে যোজন ব্যান্ড বলে।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87783,
+              0.26358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "শক্তি ব্যান্ড : কোনো কঠিন পদার্থের কেলাসে বিভিন্ন পরমাণুতে একই কক্ষপথে আবর্তনরত ইলেকট্রনগুলোর শক্তি যে সীমা বা পাল্লার মধ্যে অবস্থান করে তাকে শক্তি ব্যান্ড বলে।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87783,
+              0.26358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যোজন ব্যান্ড : পরমাণুর সবচেয়ে বাইরের কক্ষপথে অবস্থিত ইলেকট্রনকে যোজন ইলেকট্রন বলে।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87783,
+              0.26358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কঠিন বস্তুতে পরমাণুর যোজন ইলেকট্রনগুলোর শক্তির পাল্লা বা ব্যান্ডকে যোজন ব্যান্ড বলে।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87783,
+              0.26358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরিবহন ব্যান্ড: পরমাণুতে অবস্থিত মুক্ত যোজন ইলেকট্রন তড়িৎ পরিবহনে অংশ গ্রহণ করে বলে এদেরকে পরিবহন ইলেকট্রন বলে।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87783,
+              0.26358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরিবহন ইলেকট্রনগুলোর শক্তির পাল্লা বা ব্যান্ডকে পরিবহন ব্যান্ড বলে।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.1251,
+              0.09236,
+              0.87783,
+              0.26358
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বাহকের নাম ≠ নমুনার নিট আধান।"
+      ],
+      "memory_cue": "বাহকের নাম ≠ নমুনার নিট আধান।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Types of Semiconductors",
+      "overview_en": "Intrinsic semiconductors are pure and extrinsic contain controlled dopant.",
+      "memory_cue_en": "Name of Carrier ≠ Net Infusion of Sample.",
+      "description_blocks_en": [
+        {
+          "text": "n-type-এ electron ও p-type-এ hole সংখ্যাগরিষ্ঠ। দুটিই মোটামুটি নিট আধাননিরপেক্ষ bulk পদার্থ হতে পারে।",
+          "pdf_page": 377,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_4_recall01",
+          "question": "What type of donor doping usually produces?",
+          "answer": "n-type।"
+        }
+      ]
+    },
+    {
+      "number": "10.5",
+      "title": "ডায়োড : p−n জাংশনের বৈশিষ্ট্য লেখ",
+      "printed_page": 370,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 380,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_10_5",
+      "pdf_page_end": 385,
+      "overview": "p–n junction-এ depletion অঞ্চল ও potential barrier গড়ে ওঠে।",
+      "description_blocks": [
+        {
+          "text": "forward bias barrier-এর প্রভাব কমিয়ে প্রবাহ বাড়ায়; reverse bias-এ সাধারণত ক্ষুদ্র leakage থাকে, breakdown-এর আগে।",
+          "pdf_page": 380,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বৈশিষ্ট্যরেখায় nonlinear আচরণ।",
+          "pdf_page": 380,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "অন্তর্জাত ও বহির্জাত অর্ধপরিবাহী ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 382
+        },
+        {
+          "text": "p- টাইপ ও n- টাইপ অর্ধপরিবাহী ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 382
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_5_recall01",
+          "question": "ডায়োড কি সব V-তে স্থির R মানে?",
+          "answer": "না।",
+          "source_pdf_page": 380,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0380.webp",
+      "source_pdf_pages": [
+        380,
+        384
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_10_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            380,
+            383,
+            385
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0385_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মুক্ত ইলেকট্রন : কোনো কোনো পদার্থে, বিশেষ করে ধাতব পদার্থে যোজন ইলেকট্রনগুলির শক্তি এত বেশি থাকে যে, এগুলো নিউক্লিয়াসের সাথে খুব হালকাভাবে আবদ্ধ থাকে।",
+            "pdf_page": 380,
+            "bbox_normalized": [
+              0.1251,
+              0.48115,
+              0.87782,
+              0.6147
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অন্তর্জাত অর্ধপরিবাহী : যে সব অর্ধপরিবাহীতে কোনো অপদ্রব্য থাকে না মেশানো হয় না তাদেরকে বিশুদ্ধ বা অন্ত র্জাত অর্ধপরিবাহী বলে।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.1251,
+              0.25873,
+              0.87822,
+              0.456
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বহির্জাত পরিবাহী : বিশুদ্ধ অর্ধপরিবাহীর সাথে খুব সামান্য পরিমাণে (এক কোটি পরমাণুতে একটি পরমাণু) যথোপযুক্ত অপদ্রব্য মেশালে যে অর্ধপরিবাহীর সৃষ্টি হয় তাকে অবিশুদ্ধ বা দূষিত বা বহির্জাত অর্ধপরিবাহী বলে।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.1251,
+              0.25873,
+              0.87822,
+              0.456
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ডোপিং : বহির্জাত অর্ধপরিবাহী তৈরির জন্য বিশুদ্ধ অর্ধপরিবাহীর সাথে সুনিয়ন্ত্রিত ও উপযুক্ত উপায়ে সামান্য পরিমাণ অপদ্রব্য মিশানোর প্রক্রিয়াকে ডোপিং বলে।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.1251,
+              0.25873,
+              0.87822,
+              0.456
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "p- টাইপ অর্ধপরিবাহী : কোনো বিশুদ্ধ অর্ধপরিবাহীর সাথে সামান্য পরিমাণ ত্রিযোজী মৌল অপদ্রব্য হিসেবে মেশানো হলে, তাকে p- টাইপ অর্ধপরিবাহী বলে।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.1251,
+              0.25873,
+              0.87822,
+              0.456
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "n-টাইপ অর্ধপরিবাহী : কোনো বিশুদ্ধ অর্ধপরিবাহীর সাথে সামান্য পরিমাণ পঞ্চযোজী মৌল অপদ্রব্য হিসেবে মেশানো হলে তাকে n-টাইপ অর্ধপরিবাহী বলে।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.1251,
+              0.25873,
+              0.87822,
+              0.456
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মুক্ত ইলেকট্রন : কোনো কোনো পদার্থে, বিশেষ করে ধাতব পদার্থে যোজন ইলেকট্রনগুলির শক্তি এত বেশি থাকে যে, এগুলো নিউক্লিয়াসের সাথে খুব হালকাভাবে আবদ্ধ থাকে।",
+            "pdf_page": 380,
+            "bbox_normalized": [
+              0.1251,
+              0.48115,
+              0.87782,
+              0.6147
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অন্তর্জাত অর্ধপরিবাহী : যে সব অর্ধপরিবাহীতে কোনো অপদ্রব্য থাকে না মেশানো হয় না তাদেরকে বিশুদ্ধ বা অন্ত র্জাত অর্ধপরিবাহী বলে।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.1251,
+              0.25873,
+              0.87822,
+              0.456
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বহির্জাত পরিবাহী : বিশুদ্ধ অর্ধপরিবাহীর সাথে খুব সামান্য পরিমাণে (এক কোটি পরমাণুতে একটি পরমাণু) যথোপযুক্ত অপদ্রব্য মেশালে যে অর্ধপরিবাহীর সৃষ্টি হয় তাকে অবিশুদ্ধ বা দূষিত বা বহির্জাত অর্ধপরিবাহী বলে।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.1251,
+              0.25873,
+              0.87822,
+              0.456
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ডোপিং : বহির্জাত অর্ধপরিবাহী তৈরির জন্য বিশুদ্ধ অর্ধপরিবাহীর সাথে সুনিয়ন্ত্রিত ও উপযুক্ত উপায়ে সামান্য পরিমাণ অপদ্রব্য মিশানোর প্রক্রিয়াকে ডোপিং বলে।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.1251,
+              0.25873,
+              0.87822,
+              0.456
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "অন্তর্জাত অর্ধপরিবাহী : যে সব অর্ধপরিবাহীতে কোনো অপদ্রব্য থাকে না মেশানো হয় না তাদেরকে বিশুদ্ধ বা অন্ত র্জাত অর্ধপরিবাহী বলে।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.1251,
+              0.25873,
+              0.87822,
+              0.456
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বহির্জাত পরিবাহী : বিশুদ্ধ অর্ধপরিবাহীর সাথে খুব সামান্য পরিমাণে (এক কোটি পরমাণুতে একটি পরমাণু) যথোপযুক্ত অপদ্রব্য মেশালে যে অর্ধপরিবাহীর সৃষ্টি হয় তাকে অবিশুদ্ধ বা দূষিত বা বহির্জাত অর্ধপরিবাহী বলে।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.1251,
+              0.25873,
+              0.87822,
+              0.456
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ডোপিং : বহির্জাত অর্ধপরিবাহী তৈরির জন্য বিশুদ্ধ অর্ধপরিবাহীর সাথে সুনিয়ন্ত্রিত ও উপযুক্ত উপায়ে সামান্য পরিমাণ অপদ্রব্য মিশানোর প্রক্রিয়াকে ডোপিং বলে।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.1251,
+              0.25873,
+              0.87822,
+              0.456
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "p- টাইপ অর্ধপরিবাহী : কোনো বিশুদ্ধ অর্ধপরিবাহীর সাথে সামান্য পরিমাণ ত্রিযোজী মৌল অপদ্রব্য হিসেবে মেশানো হলে, তাকে p- টাইপ অর্ধপরিবাহী বলে।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.1251,
+              0.25873,
+              0.87822,
+              0.456
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "n-টাইপ অর্ধপরিবাহী : কোনো বিশুদ্ধ অর্ধপরিবাহীর সাথে সামান্য পরিমাণ পঞ্চযোজী মৌল অপদ্রব্য হিসেবে মেশানো হলে তাকে n-টাইপ অর্ধপরিবাহী বলে।",
+            "pdf_page": 384,
+            "bbox_normalized": [
+              0.1251,
+              0.25873,
+              0.87822,
+              0.456
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বৈশিষ্ট্যরেখায় nonlinear আচরণ।"
+      ],
+      "memory_cue": "বৈশিষ্ট্যরেখায় nonlinear আচরণ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "ডায়োড : p−n জাংশনের বৈশিষ্ট্য লেখ",
+      "overview_en": "p–n junction-এ depletion অঞ্চল ও potential barrier গড়ে ওঠে।",
+      "memory_cue_en": "বৈশিষ্ট্যরেখায় nonlinear আচরণ।",
+      "description_blocks_en": [
+        {
+          "text": "Increases flow by reducing the effect of forward bias barrier; Reverse bias usually has small leakage before breakdown.",
+          "pdf_page": 380,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_5_recall01",
+          "question": "Does the diode mean constant R at all V?",
+          "answer": "no"
+        }
+      ]
+    },
+    {
+      "number": "10.6",
+      "title": "একমুখীকরণ : পূর্ণ তরঙ্গ ব্রিজ রেকটিফায়ার",
+      "printed_page": 375,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 385,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_10_6",
+      "pdf_page_end": 389,
+      "overview": "পূর্ণ তরঙ্গ bridge rectifier AC-এর দুই অর্ধচক্রকে একইমুখী output-এ ব্যবহার করে।",
+      "description_blocks": [
+        {
+          "text": "আউটপুট প্রথমে pulsating DC; smoothing-এ capacitor কাজে লাগতে পারে। আদর্শ full-wave-এ ripple frequency input-এর দ্বিগুণ।",
+          "pdf_page": 385,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দিক এক হলেও মান স্থির নয়।",
+          "pdf_page": 385,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "অর্ধপরিবাহী ডায়োড ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 385
+        },
+        {
+          "text": "p-n জাংশনের বৈশিষ্ট্য লেখচিত্র অংকন ও ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 385
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_6_recall01",
+          "question": "৫০ Hz input-এ মূল ripple কত?",
+          "answer": "১০০ Hz।",
+          "source_pdf_page": 385,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0385.webp",
+      "source_pdf_pages": [
+        385,
+        386,
+        387
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_10_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            385,
+            386,
+            387,
+            388
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0385_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0389_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "জাংশান ডায়োড : একটি p-টাইপ অর্ধপরিবাহী ও একটি n-টাইপ অর্ধপরিবাহীকে বিশেষ প্রক্রিয়ায় পরস্পরের সাথে সংযুক্ত করা হলে সংযোগ পৃষ্ঠকে তথা সৃষ্ট ব্যবস্থাকে p-n জাংশন বা জাংশন ডায়োড বলে।",
+            "pdf_page": 385,
+            "bbox_normalized": [
+              0.20118,
+              0.30145,
+              0.88843,
+              0.3563
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুটি অর্ধপরিবাহী সমন্বয়ে গঠিত বলে একে অর্ধপরিবাহী ডায়োডও বলে [চিত্র ১০.১০ (ক) ]।",
+            "pdf_page": 385,
+            "bbox_normalized": [
+              0.20118,
+              0.30145,
+              0.88843,
+              0.3563
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাস্তবে একটি বিশুদ্ধ অর্ধপরিবাহী কেলাসের এক অর্ধাংশে ত্রিযোজী অপদ্রব্য এবং অপর অর্ধাংশে পঞ্চযোজী অপদ্রব্য বিশেষ প্রক্রিয়ায় মিশিয়ে p-n জাংশন তৈরি করা হয়।",
+            "pdf_page": 385,
+            "bbox_normalized": [
+              0.11765,
+              0.36691,
+              0.88803,
+              0.42206
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন p-অঞ্চল হতে কিছুসংখ্যক হোল n-অঞ্চলে প্রবেশ করে মুক্ত ইলেকট্রনের সাথে মিলিত হয়ে তড়িৎ নিরপেক্ষ হয়, তখন n-অঞ্চলে সমসংখ্যক ধনাত্বক দাতা আয়ন উন্মুক্ত হয়।",
+            "pdf_page": 386,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.26267
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার n-অঞ্চল হতে একই প্রক্রিয়ায় মুক্ত ইলেকট্রনগুলো যখন p-অঞ্চলে প্রবেশ করে হোলের সাথে মিলিত হয়ে তড়িৎ নিরপেক্ষ হয় তখন p-অঞ্চলে সমসংখ্যক ঋণাত্মক গ্রাহক আয়ন উন্মুক্ত হয়।",
+            "pdf_page": 386,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.26267
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এজন্য p-n জাংশনকে তড়িৎ একমুখীকরণের জন্য বা রেকটিফায়ার হিসেবে ব্যবহার করা হয়।",
+            "pdf_page": 387,
+            "bbox_normalized": [
+              0.11765,
+              0.33206,
+              0.89392,
+              0.68816
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "জাংশান ডায়োড : একটি p-টাইপ অর্ধপরিবাহী ও একটি n-টাইপ অর্ধপরিবাহীকে বিশেষ প্রক্রিয়ায় পরস্পরের সাথে সংযুক্ত করা হলে সংযোগ পৃষ্ঠকে তথা সৃষ্ট ব্যবস্থাকে p-n জাংশন বা জাংশন ডায়োড বলে।",
+            "pdf_page": 385,
+            "bbox_normalized": [
+              0.20118,
+              0.30145,
+              0.88843,
+              0.3563
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুটি অর্ধপরিবাহী সমন্বয়ে গঠিত বলে একে অর্ধপরিবাহী ডায়োডও বলে [চিত্র ১০.১০ (ক) ]।",
+            "pdf_page": 385,
+            "bbox_normalized": [
+              0.20118,
+              0.30145,
+              0.88843,
+              0.3563
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাস্তবে একটি বিশুদ্ধ অর্ধপরিবাহী কেলাসের এক অর্ধাংশে ত্রিযোজী অপদ্রব্য এবং অপর অর্ধাংশে পঞ্চযোজী অপদ্রব্য বিশেষ প্রক্রিয়ায় মিশিয়ে p-n জাংশন তৈরি করা হয়।",
+            "pdf_page": 385,
+            "bbox_normalized": [
+              0.11765,
+              0.36691,
+              0.88803,
+              0.42206
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যখন p-অঞ্চল হতে কিছুসংখ্যক হোল n-অঞ্চলে প্রবেশ করে মুক্ত ইলেকট্রনের সাথে মিলিত হয়ে তড়িৎ নিরপেক্ষ হয়, তখন n-অঞ্চলে সমসংখ্যক ধনাত্বক দাতা আয়ন উন্মুক্ত হয়।",
+            "pdf_page": 386,
+            "bbox_normalized": [
+              0.11765,
+              0.09176,
+              0.88804,
+              0.26267
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "জাংশান ডায়োড : একটি p-টাইপ অর্ধপরিবাহী ও একটি n-টাইপ অর্ধপরিবাহীকে বিশেষ প্রক্রিয়ায় পরস্পরের সাথে সংযুক্ত করা হলে সংযোগ পৃষ্ঠকে তথা সৃষ্ট ব্যবস্থাকে p-n জাংশন বা জাংশন ডায়োড বলে।",
+            "pdf_page": 385,
+            "bbox_normalized": [
+              0.20118,
+              0.30145,
+              0.88843,
+              0.3563
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুটি অর্ধপরিবাহী সমন্বয়ে গঠিত বলে একে অর্ধপরিবাহী ডায়োডও বলে [চিত্র ১০.১০ (ক) ]।",
+            "pdf_page": 385,
+            "bbox_normalized": [
+              0.20118,
+              0.30145,
+              0.88843,
+              0.3563
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "দিক এক হলেও মান স্থির নয়।"
+      ],
+      "memory_cue": "দিক এক হলেও মান স্থির নয়।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "একমুখীকরণ : পূর্ণ তরঙ্গ ব্রিজ রেকটিফায়ার",
+      "overview_en": "পূর্ণ তরঙ্গ bridge rectifier AC-এর দুই অর্ধচক্রকে একইমুখী output-এ ব্যবহার করে।",
+      "memory_cue_en": "দিক এক হলেও মান স্থির নয়।",
+      "description_blocks_en": [
+        {
+          "text": "আউটপুট প্রথমে pulsating DC; smoothing-এ capacitor কাজে লাগতে পারে। আদর্শ full-wave-এ ripple frequency input-এর দ্বিগুণ।",
+          "pdf_page": 385,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_6_recall01",
+          "question": "৫০ Hz input-এ মূল ripple কত?",
+          "answer": "100 Hz."
+        }
+      ]
+    },
+    {
+      "number": "10.7",
+      "title": "ট্রানজিস্টর",
+      "printed_page": 379,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 389,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_10_7",
+      "pdf_page_end": 396,
+      "overview": "ট্রানজিস্টরে ছোট নিয়ন্ত্রণ সংকেত দিয়ে বড় প্রবাহ নিয়ন্ত্রণ করা যায়।",
+      "description_blocks": [
+        {
+          "text": "BJT-তে emitter, base ও collector থাকে। amplification ও switching-এর bias শর্ত আলাদা; শুধু terminal নাম জানা যথেষ্ট নয়।",
+          "pdf_page": 389,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সঠিক bias-এ কাঙ্ক্ষিত কাজ।",
+          "pdf_page": 389,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_7_recall01",
+          "question": "common-emitter current gain-এর সাধারণ অনুপাত কী?",
+          "answer": "Ic/Ib, সক্রিয় অঞ্চলে।",
+          "source_pdf_page": 389,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0389.webp",
+      "source_pdf_pages": [
+        389,
+        393
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_10_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            391,
+            392,
+            393,
+            394,
+            395,
+            396
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0389_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0396_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "জাংশান ডায়োড : একটি p-টাইপ অর্ধপরিবাহী ও একটি n-টাইপ অর্ধপরিবাহীকে বিশেষ প্রক্রিয়ায় পরস্পরের সাথে সংযুক্ত করা হলে সংযোগ পৃষ্ঠকে তথা সৃষ্ট ব্যবস্থাকে p-n জাংশান বা জাংশান ডায়োড বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.12627,
+              0.46964,
+              0.86805,
+              0.69876
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দুটি অর্ধপরিবাহী সমন্বয়ে গঠিত বলে একে অর্ধপরিবাহী ডায়োডও বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.12627,
+              0.46964,
+              0.86805,
+              0.69876
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সম্মুখী ঝোঁক : যখন p-n জাংশনে বহিঃস্থ ভোল্টেজ এমনভাবে প্রয়োগ করা হয় যার ফলে এটি বিভব প্রাচীরকে হ্রাস করে বা নিষ্ক্রিয় করে তড়িৎপ্রবাহ চালু করে তখন একে সম্মুখী ঝোঁক বলা হয়।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.12627,
+              0.46964,
+              0.86805,
+              0.69876
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিমুখী ঝোঁক : যখন p-n জাংশনে বহিঃস্থ ভোল্টেজ এমনভাবে প্রয়োগ করা হয়, যার ফলে বিভব প্রাচীর-এর উচ্চতা বৃদ্ধি পায়, তখন একে বিমুখী ঝোঁক বলা হয়।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.12627,
+              0.46964,
+              0.86805,
+              0.69876
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ডায়োডের এই নিদিষ্ট ভোল্টেজকে প্রারম্ভিক বা সূচন ভোল্টেজ (Threshold Voltage) বা নী ভোল্টেজ বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.12627,
+              0.46964,
+              0.86805,
+              0.69876
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "রেকটিফিকেশন বা একমুখীকরণ: যে প্রক্রিয়ায় পরিবর্তী প্রবাহ (Alternating current) বা ভোল্টেজকে একমুখী প্রবাহ (Direct current- ডিসি) বা ভোল্টেজে রূপান্তর করা হয় তাকে রেকটিফিকেশন বা একমুখীকরণ বলে।",
+            "pdf_page": 393,
+            "bbox_normalized": [
+              0.12627,
+              0.33448,
+              0.87825,
+              0.47448
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "জাংশান ডায়োড : একটি p-টাইপ অর্ধপরিবাহী ও একটি n-টাইপ অর্ধপরিবাহীকে বিশেষ প্রক্রিয়ায় পরস্পরের সাথে সংযুক্ত করা হলে সংযোগ পৃষ্ঠকে তথা সৃষ্ট ব্যবস্থাকে p-n জাংশান বা জাংশান ডায়োড বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.12627,
+              0.46964,
+              0.86805,
+              0.69876
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দুটি অর্ধপরিবাহী সমন্বয়ে গঠিত বলে একে অর্ধপরিবাহী ডায়োডও বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.12627,
+              0.46964,
+              0.86805,
+              0.69876
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সম্মুখী ঝোঁক : যখন p-n জাংশনে বহিঃস্থ ভোল্টেজ এমনভাবে প্রয়োগ করা হয় যার ফলে এটি বিভব প্রাচীরকে হ্রাস করে বা নিষ্ক্রিয় করে তড়িৎপ্রবাহ চালু করে তখন একে সম্মুখী ঝোঁক বলা হয়।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.12627,
+              0.46964,
+              0.86805,
+              0.69876
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিমুখী ঝোঁক : যখন p-n জাংশনে বহিঃস্থ ভোল্টেজ এমনভাবে প্রয়োগ করা হয়, যার ফলে বিভব প্রাচীর-এর উচ্চতা বৃদ্ধি পায়, তখন একে বিমুখী ঝোঁক বলা হয়।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.12627,
+              0.46964,
+              0.86805,
+              0.69876
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "জাংশান ডায়োড : একটি p-টাইপ অর্ধপরিবাহী ও একটি n-টাইপ অর্ধপরিবাহীকে বিশেষ প্রক্রিয়ায় পরস্পরের সাথে সংযুক্ত করা হলে সংযোগ পৃষ্ঠকে তথা সৃষ্ট ব্যবস্থাকে p-n জাংশান বা জাংশান ডায়োড বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.12627,
+              0.46964,
+              0.86805,
+              0.69876
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দুটি অর্ধপরিবাহী সমন্বয়ে গঠিত বলে একে অর্ধপরিবাহী ডায়োডও বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.12627,
+              0.46964,
+              0.86805,
+              0.69876
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ডায়োডের এই নিদিষ্ট ভোল্টেজকে প্রারম্ভিক বা সূচন ভোল্টেজ (Threshold Voltage) বা নী ভোল্টেজ বলে।",
+            "pdf_page": 389,
+            "bbox_normalized": [
+              0.12627,
+              0.46964,
+              0.86805,
+              0.69876
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "রেকটিফিকেশন বা একমুখীকরণ: যে প্রক্রিয়ায় পরিবর্তী প্রবাহ (Alternating current) বা ভোল্টেজকে একমুখী প্রবাহ (Direct current- ডিসি) বা ভোল্টেজে রূপান্তর করা হয় তাকে রেকটিফিকেশন বা একমুখীকরণ বলে।",
+            "pdf_page": 393,
+            "bbox_normalized": [
+              0.12627,
+              0.33448,
+              0.87825,
+              0.47448
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সঠিক bias-এ কাঙ্ক্ষিত কাজ।"
+      ],
+      "memory_cue": "সঠিক bias-এ কাঙ্ক্ষিত কাজ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "ট্রানজিস্টর",
+      "overview_en": "ট্রানজিস্টরে ছোট নিয়ন্ত্রণ সংকেত দিয়ে বড় প্রবাহ নিয়ন্ত্রণ করা যায়।",
+      "memory_cue_en": "সঠিক bias-এ কাঙ্ক্ষিত কাজ।",
+      "description_blocks_en": [
+        {
+          "text": "BJT consists of emitter, base and collector. Bias conditions for amplification and switching are different; Just knowing the terminal name is not enough.",
+          "pdf_page": 389,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_7_recall01",
+          "question": "common-emitter current gain-এর সাধারণ অনুপাত কী?",
+          "answer": "Ic/Ib, in the active region."
+        }
+      ]
+    },
+    {
+      "number": "10.8",
+      "title": "বিভিন্ন ধরনের নম্বর পদ্ধতি",
+      "printed_page": 386,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 396,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_10_8",
+      "pdf_page_end": 405,
+      "overview": "সংখ্যাপদ্ধতিতে ভিত্তি স্থানীয় মানের নিয়ম নির্ধারণ করে।",
+      "description_blocks": [
+        {
+          "text": "binary-তে ০,১ এবং hexadecimal-এ ১৬টি অঙ্কচিহ্ন ব্যবহৃত হয়। ভিত্তি বদলালে মান একই রেখে প্রকাশ বদলায়।",
+          "pdf_page": 396,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ডান থেকে ভিত্তির শূন্য ঘাত।",
+          "pdf_page": 396,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_8_recall01",
+          "question": "বাইনারি ১০১ দশমিকে কত?",
+          "answer": "৫।",
+          "source_pdf_page": 396,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0396.webp",
+      "source_pdf_pages": [
+        396,
+        400,
+        402
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_10_8_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            396,
+            397
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0396_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0398_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0399_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0400_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0402_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0402_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0403_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0403_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0405_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0405_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0405_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ট্রানজিস্টর : দুটি একই ধরনের অর্ধপরিবাহীর (n-টাইপ অথবা p-টাইপ) মাঝখানে এদের বিপরীত ধরনের (p-টাইপ অথবা n-টাইপ) অর্ধপরিবাহী বিশেষ প্রক্রিয়ায় পরস্পরের সাথে যুক্ত করে যে যন্ত্র বা কৌশল (Device) তৈরি করা হয় তাকে ট্রানজিস্টর বলে।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.1251,
+              0.50297,
+              0.87825,
+              0.71784
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এমিটার বা নিঃসরক : ট্রানজিস্টরের এক পাশের অংশ যা আধান বাহক (হোল বা ইলেকট্রন) সরবরাহ করে তাকে এমিটার বা নিঃসারক বলে।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.1251,
+              0.50297,
+              0.87825,
+              0.71784
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কালেক্টর বা সংগ্রাহক : ট্রানজিস্টরের অন্য পাশের অংশ যা আধান সংগ্রহ করে তাকে কালেক্টর বা সংগ্রাহক বলে।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.1251,
+              0.50297,
+              0.87825,
+              0.71784
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বেস বা ভূমি : ট্রানজিস্টরের এমিটার ও কালেক্টরের মাঝের অংশটিকে বেস বা ভূমি বলে।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.1251,
+              0.50297,
+              0.87825,
+              0.71784
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অ্যামপ্লিফায়ার : যে যন্ত্র তার ইনপুটে (Input) প্রদত্ত সংকেতকে আউটপুটে (Output) বিবর্ধিত করে তাকে অ্যামপ্লিফায়ার বা বিবর্ধক বলে।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.1251,
+              0.50297,
+              0.87825,
+              0.71784
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বাইনারি পদ্ধতিতে কেবল মাত্র দুই এর বিভিন্ন শক্তি বিশিষ্ঠ পদের সমষ্ঠি দিয়েই নম্বর বা সংখ্যা গঠন করা হয়।",
+            "pdf_page": 402,
+            "bbox_normalized": [
+              0.11765,
+              0.34721,
+              0.88804,
+              0.61024
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ট্রানজিস্টর : দুটি একই ধরনের অর্ধপরিবাহীর (n-টাইপ অথবা p-টাইপ) মাঝখানে এদের বিপরীত ধরনের (p-টাইপ অথবা n-টাইপ) অর্ধপরিবাহী বিশেষ প্রক্রিয়ায় পরস্পরের সাথে যুক্ত করে যে যন্ত্র বা কৌশল (Device) তৈরি করা হয় তাকে ট্রানজিস্টর বলে।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.1251,
+              0.50297,
+              0.87825,
+              0.71784
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এমিটার বা নিঃসরক : ট্রানজিস্টরের এক পাশের অংশ যা আধান বাহক (হোল বা ইলেকট্রন) সরবরাহ করে তাকে এমিটার বা নিঃসারক বলে।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.1251,
+              0.50297,
+              0.87825,
+              0.71784
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কালেক্টর বা সংগ্রাহক : ট্রানজিস্টরের অন্য পাশের অংশ যা আধান সংগ্রহ করে তাকে কালেক্টর বা সংগ্রাহক বলে।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.1251,
+              0.50297,
+              0.87825,
+              0.71784
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বেস বা ভূমি : ট্রানজিস্টরের এমিটার ও কালেক্টরের মাঝের অংশটিকে বেস বা ভূমি বলে।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.1251,
+              0.50297,
+              0.87825,
+              0.71784
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ট্রানজিস্টর : দুটি একই ধরনের অর্ধপরিবাহীর (n-টাইপ অথবা p-টাইপ) মাঝখানে এদের বিপরীত ধরনের (p-টাইপ অথবা n-টাইপ) অর্ধপরিবাহী বিশেষ প্রক্রিয়ায় পরস্পরের সাথে যুক্ত করে যে যন্ত্র বা কৌশল (Device) তৈরি করা হয় তাকে ট্রানজিস্টর বলে।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.1251,
+              0.50297,
+              0.87825,
+              0.71784
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এমিটার বা নিঃসরক : ট্রানজিস্টরের এক পাশের অংশ যা আধান বাহক (হোল বা ইলেকট্রন) সরবরাহ করে তাকে এমিটার বা নিঃসারক বলে।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.1251,
+              0.50297,
+              0.87825,
+              0.71784
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কালেক্টর বা সংগ্রাহক : ট্রানজিস্টরের অন্য পাশের অংশ যা আধান সংগ্রহ করে তাকে কালেক্টর বা সংগ্রাহক বলে।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.1251,
+              0.50297,
+              0.87825,
+              0.71784
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বেস বা ভূমি : ট্রানজিস্টরের এমিটার ও কালেক্টরের মাঝের অংশটিকে বেস বা ভূমি বলে।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.1251,
+              0.50297,
+              0.87825,
+              0.71784
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অ্যামপ্লিফায়ার : যে যন্ত্র তার ইনপুটে (Input) প্রদত্ত সংকেতকে আউটপুটে (Output) বিবর্ধিত করে তাকে অ্যামপ্লিফায়ার বা বিবর্ধক বলে।",
+            "pdf_page": 400,
+            "bbox_normalized": [
+              0.1251,
+              0.50297,
+              0.87825,
+              0.71784
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ডান থেকে ভিত্তির শূন্য ঘাত।"
+      ],
+      "memory_cue": "ডান থেকে ভিত্তির শূন্য ঘাত।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Different numbering systems",
+      "overview_en": "In numerology, the base determines the local value rules.",
+      "memory_cue_en": "ডান থেকে ভিত্তির শূন্য ঘাত।",
+      "description_blocks_en": [
+        {
+          "text": "binary-তে ০,১ এবং hexadecimal-এ ১৬টি অঙ্কচিহ্ন ব্যবহৃত হয়। ভিত্তি বদলালে মান একই রেখে প্রকাশ বদলায়।",
+          "pdf_page": 396,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_8_recall01",
+          "question": "How much is 101 decimal in binary?",
+          "answer": "5."
+        }
+      ]
+    },
+    {
+      "number": "10.9",
+      "title": "বাইনারি ও বুলিয়ান অপারেশন",
+      "printed_page": 395,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 405,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_10_9",
+      "pdf_page_end": 408,
+      "overview": "বাইনারি arithmetic ও Boolean logic আলাদা নিয়ম অনুসরণ করে।",
+      "description_blocks": [
+        {
+          "text": "arithmetic-এ carry থাকে; Boolean-এ OR, AND, NOT logical মান নিয়ে কাজ করে। একই + চিহ্নের প্রসঙ্গ না বুঝলে ভুল হয়।",
+          "pdf_page": 405,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "Boolean ১+১=১; binary arithmetic-এ ১০।",
+          "pdf_page": 405,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_9_recall01",
+          "question": "Boolean AND-এ ১·০ কত?",
+          "answer": "০।",
+          "source_pdf_page": 405,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0405.webp",
+      "source_pdf_pages": [
+        405,
+        406,
+        407
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0405_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0405_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0405_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0406_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0406_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0406_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0406_04",
+        "hsc_bou_physics_paper_2_bn_eq_p0407_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0407_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0408_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0408_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0408_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0408_04"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "(ক) ডেসিমেল পূর্ণ সংখ্যার ক্ষেত্রে (১) আমরা জানি, বাইনারি সংখ্যার ভিত্তি 2।",
+            "pdf_page": 405,
+            "bbox_normalized": [
+              0.11765,
+              0.20903,
+              0.88805,
+              0.30267
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(২) ভাগশেষ বা অবশিষ্ট অংকগুলোকে নিচ থেকে উপরের দিকে সাজালেই বাইনারি সংখ্যা পাওয়া যাবে।",
+            "pdf_page": 405,
+            "bbox_normalized": [
+              0.11765,
+              0.20903,
+              0.88805,
+              0.30267
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতপর প্রতি ক্ষেত্রে প্রাপ্ত গুণফলের পূর্ণ অংশকে উপর থেকে নিচের দিকে পাশাপাশি সাজালেই সমতুল্য বাইনারি সংখ্যা পাওয়া যাবে।",
+            "pdf_page": 405,
+            "bbox_normalized": [
+              0.11765,
+              0.64024,
+              0.88803,
+              0.676
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু অকটাল সংখ্যার ভিত্তি 8, তাই ডেসিমেল পূর্ণ সংখ্যাটিকে পর্যায়ক্রমে 8 দ্বারা ভাগ করতে হবে, যতক্ষণ না ভাগফল শূন্য হয়।",
+            "pdf_page": 406,
+            "bbox_normalized": [
+              0.11765,
+              0.28056,
+              0.88801,
+              0.51088
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাইনারি নম্বর থেকে ডেসিমেল নম্বরে রূপান্তর (১) বাইনারি থেকে ডেসিমেলে রূপান্তরের জন্য প্রত্যেকটি ডিজিটের স্থানীয় মানকে 2 এর সূচক হিসেবে লিখতে হবে।",
+            "pdf_page": 406,
+            "bbox_normalized": [
+              0.11765,
+              0.14297,
+              0.88803,
+              0.27603
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাইনারি সংখ্যাকে অকটালে রূপান্তর বাইনারি সংখ্যাকে অকটাল সংখ্যায় রূপান্তর করতে হলে 0 থেকে 7 পর্যন্ত অকটাল নম্বরগুলোর বাইনারি মান মনে রাখলে সুবিধা হবে।",
+            "pdf_page": 407,
+            "bbox_normalized": [
+              0.11765,
+              0.66691,
+              0.88802,
+              0.72206
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "(ক) ডেসিমেল পূর্ণ সংখ্যার ক্ষেত্রে (১) আমরা জানি, বাইনারি সংখ্যার ভিত্তি 2।",
+            "pdf_page": 405,
+            "bbox_normalized": [
+              0.11765,
+              0.20903,
+              0.88805,
+              0.30267
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(২) ভাগশেষ বা অবশিষ্ট অংকগুলোকে নিচ থেকে উপরের দিকে সাজালেই বাইনারি সংখ্যা পাওয়া যাবে।",
+            "pdf_page": 405,
+            "bbox_normalized": [
+              0.11765,
+              0.20903,
+              0.88805,
+              0.30267
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অতপর প্রতি ক্ষেত্রে প্রাপ্ত গুণফলের পূর্ণ অংশকে উপর থেকে নিচের দিকে পাশাপাশি সাজালেই সমতুল্য বাইনারি সংখ্যা পাওয়া যাবে।",
+            "pdf_page": 405,
+            "bbox_normalized": [
+              0.11765,
+              0.64024,
+              0.88803,
+              0.676
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যেহেতু অকটাল সংখ্যার ভিত্তি 8, তাই ডেসিমেল পূর্ণ সংখ্যাটিকে পর্যায়ক্রমে 8 দ্বারা ভাগ করতে হবে, যতক্ষণ না ভাগফল শূন্য হয়।",
+            "pdf_page": 406,
+            "bbox_normalized": [
+              0.11765,
+              0.28056,
+              0.88801,
+              0.51088
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "Boolean ১+১=১; binary arithmetic-এ ১০।"
+      ],
+      "memory_cue": "Boolean ১+১=১; binary arithmetic-এ ১০।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Binary and Boolean operations",
+      "overview_en": "Binary arithmetic and Boolean logic follow different rules.",
+      "memory_cue_en": "Boolean ১+১=১; binary arithmetic-এ ১০।",
+      "description_blocks_en": [
+        {
+          "text": "Arithmetic contains carry; OR, AND, NOT operate on logical values ​​in Boolean. Misunderstanding the context of the same + sign is wrong.",
+          "pdf_page": 405,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_9_recall01",
+          "question": "Boolean AND-এ ১·০ কত?",
+          "answer": "০।"
+        }
+      ]
+    },
+    {
+      "number": "10.10",
+      "title": "লজিক গেইট",
+      "printed_page": 398,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 408,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_10_10",
+      "pdf_page_end": 411,
+      "overview": "লজিক গেইট input-এর truth table অনুযায়ী output দেয়।",
+      "description_blocks": [
+        {
+          "text": "AND-এ সব input ১, OR-এ অন্তত একটি ১ হলে output ১; NOT মান উল্টায়। NAND ও NOR universal gate।",
+          "pdf_page": 408,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "নাম, symbol ও truth table মেলাও।",
+          "pdf_page": 408,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_10_recall01",
+          "question": "NOT(১) কত?",
+          "answer": "০।",
+          "source_pdf_page": 408,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0408.webp",
+      "source_pdf_pages": [
+        408,
+        409,
+        410
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0408_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0408_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0408_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0408_04",
+        "hsc_bou_physics_paper_2_bn_eq_p0409_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0409_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0409_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0409_04",
+        "hsc_bou_physics_paper_2_bn_eq_p0410_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0411_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0411_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0411_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যে পদ্ধতির মাধ্যমে নম্বর বা সংখ্যা লেখা বা প্রকাশ এবং গণনা করা হয় তাকে সংখ্যা বা নম্বর পদ্ধতি বলে।",
+            "pdf_page": 409,
+            "bbox_normalized": [
+              0.12627,
+              0.80873,
+              0.87822,
+              0.89813
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ডেসিমেল বা দশমিক সংখ্যা পদ্ধতি: আমাদের দৈনন্দিন হিসাব-নিকাশের জন্য বহুল ব্যবহৃত নম্বর পদ্ধতি হলো ডেসিমেল নম্বর বা দশমিক সংখ্যা পদ্ধতি।",
+            "pdf_page": 409,
+            "bbox_normalized": [
+              0.12627,
+              0.80873,
+              0.87822,
+              0.89813
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বাইনারি সংখ্যা পদ্ধতিতে 0 এবং 1 এ দুটি অংক ব্যবহার করা হয়।",
+            "pdf_page": 409,
+            "bbox_normalized": [
+              0.12627,
+              0.80873,
+              0.87822,
+              0.89813
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অকটাল সংখ্যা পদ্ধতি : অকটাল সংখ্যা পদ্ধতির ভিত্তি হলো 8, কেননা এই পদ্ধতিতে ব্যবহৃত মৌলিক প্রতীকের সংখ্যা আটটি।",
+            "pdf_page": 410,
+            "bbox_normalized": [
+              0.12627,
+              0.09267,
+              0.88411,
+              0.16206
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "হেক্সাডেসিমেল সংখ্যা পদ্ধতি : হেক্সাডেসিমেল সংখ্যা পদ্ধতির ভিত্তি বা বেস হলো 16।",
+            "pdf_page": 410,
+            "bbox_normalized": [
+              0.12627,
+              0.09267,
+              0.88411,
+              0.16206
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বাইনারি পদ্ধতির গাণিতিক অপারেশনসমূহ অন্যান্য পদ্ধতির তুলনায় অধিকতর সহজ, কারণ এ ক্ষেত্রে মাত্র দুটি মৌলিক প্রতীক 0 এবং 1 ব্যবহৃত হয়।",
+            "pdf_page": 410,
+            "bbox_normalized": [
+              0.11765,
+              0.55842,
+              0.88841,
+              0.65236
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যে পদ্ধতির মাধ্যমে নম্বর বা সংখ্যা লেখা বা প্রকাশ এবং গণনা করা হয় তাকে সংখ্যা বা নম্বর পদ্ধতি বলে।",
+            "pdf_page": 409,
+            "bbox_normalized": [
+              0.12627,
+              0.80873,
+              0.87822,
+              0.89813
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ডেসিমেল বা দশমিক সংখ্যা পদ্ধতি: আমাদের দৈনন্দিন হিসাব-নিকাশের জন্য বহুল ব্যবহৃত নম্বর পদ্ধতি হলো ডেসিমেল নম্বর বা দশমিক সংখ্যা পদ্ধতি।",
+            "pdf_page": 409,
+            "bbox_normalized": [
+              0.12627,
+              0.80873,
+              0.87822,
+              0.89813
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বাইনারি সংখ্যা পদ্ধতিতে 0 এবং 1 এ দুটি অংক ব্যবহার করা হয়।",
+            "pdf_page": 409,
+            "bbox_normalized": [
+              0.12627,
+              0.80873,
+              0.87822,
+              0.89813
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অকটাল সংখ্যা পদ্ধতি : অকটাল সংখ্যা পদ্ধতির ভিত্তি হলো 8, কেননা এই পদ্ধতিতে ব্যবহৃত মৌলিক প্রতীকের সংখ্যা আটটি।",
+            "pdf_page": 410,
+            "bbox_normalized": [
+              0.12627,
+              0.09267,
+              0.88411,
+              0.16206
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যে পদ্ধতির মাধ্যমে নম্বর বা সংখ্যা লেখা বা প্রকাশ এবং গণনা করা হয় তাকে সংখ্যা বা নম্বর পদ্ধতি বলে।",
+            "pdf_page": 409,
+            "bbox_normalized": [
+              0.12627,
+              0.80873,
+              0.87822,
+              0.89813
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ডেসিমেল বা দশমিক সংখ্যা পদ্ধতি: আমাদের দৈনন্দিন হিসাব-নিকাশের জন্য বহুল ব্যবহৃত নম্বর পদ্ধতি হলো ডেসিমেল নম্বর বা দশমিক সংখ্যা পদ্ধতি।",
+            "pdf_page": 409,
+            "bbox_normalized": [
+              0.12627,
+              0.80873,
+              0.87822,
+              0.89813
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অকটাল সংখ্যা পদ্ধতি : অকটাল সংখ্যা পদ্ধতির ভিত্তি হলো 8, কেননা এই পদ্ধতিতে ব্যবহৃত মৌলিক প্রতীকের সংখ্যা আটটি।",
+            "pdf_page": 410,
+            "bbox_normalized": [
+              0.12627,
+              0.09267,
+              0.88411,
+              0.16206
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "হেক্সাডেসিমেল সংখ্যা পদ্ধতি : হেক্সাডেসিমেল সংখ্যা পদ্ধতির ভিত্তি বা বেস হলো 16।",
+            "pdf_page": 410,
+            "bbox_normalized": [
+              0.12627,
+              0.09267,
+              0.88411,
+              0.16206
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "নাম, symbol ও truth table মেলাও।"
+      ],
+      "memory_cue": "নাম, symbol ও truth table মেলাও।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Logic gate",
+      "overview_en": "Logic gate gives output according to truth table of input.",
+      "memory_cue_en": "Match the name, symbol and truth table.",
+      "description_blocks_en": [
+        {
+          "text": "AND all inputs are 1, OR output is 1 if at least one is 1; NOT reverses the value. NAND and NOR universal gates.",
+          "pdf_page": 408,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_10_recall01",
+          "question": "How much is NOT(1)?",
+          "answer": "০।"
+        }
+      ]
+    },
+    {
+      "number": "10.11",
+      "title": "গেটের সমবায়",
+      "printed_page": 401,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 411,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_physics_paper_2_bn_ch10",
+      "lesson_id": "hsc_bou_physics_paper_2_bn_lesson_10_11",
+      "pdf_page_end": 427,
+      "overview": "একাধিক gate যুক্ত করে প্রয়োজনীয় Boolean function বাস্তবায়ন করা যায়।",
+      "description_blocks": [
+        {
+          "text": "প্রথমে expression ও truth table লিখে ধাপে output বের করো। De Morgan-এর নিয়মে equivalent circuit পাওয়া যায়।",
+          "pdf_page": 411,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "প্রতিটি intermediate signal স্পষ্ট করো।",
+          "pdf_page": 411,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_11_recall01",
+          "question": "NOT(A AND B) কোন গেইটের কাজ?",
+          "answer": "NAND।",
+          "source_pdf_page": 411,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_physics_paper_2_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0411.webp",
+      "source_pdf_pages": [
+        411,
+        413,
+        415
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_physics_paper_2_bn_lesson_10_11_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421,
+            423,
+            425
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_physics_paper_2_bn_eq_p0411_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0411_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0411_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0412_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0412_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0412_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0414_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0414_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0414_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0416_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0416_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0417_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0417_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0417_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0418_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0419_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0420_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0420_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0420_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0421_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0421_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0422_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0422_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0423_01",
+        "hsc_bou_physics_paper_2_bn_eq_p0423_02",
+        "hsc_bou_physics_paper_2_bn_eq_p0423_03",
+        "hsc_bou_physics_paper_2_bn_eq_p0426_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "(৩) NOT গেট এই তিনটি মৌলিক গেটের বিভিন্ন সমবায় বা সংযুক্তির মাধ্যমে আরো কিছু গেট তৈরি করা হয়।",
+            "pdf_page": 413,
+            "bbox_normalized": [
+              0.14706,
+              0.60964,
+              0.85353,
+              0.65024
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লজিক গেইট : লজিক গেট হলো এক ধরনের ইলেকট্রনিক বর্তনী যার সাহায্যে যৌক্তিক সিদ্ধান্ত গঠন করা যায়।",
+            "pdf_page": 415,
+            "bbox_normalized": [
+              0.1251,
+              0.3857,
+              0.87315,
+              0.57604
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ট্রুথ টেবিল বা সত্যক সারণি: লজিক গেটে ইনপুট এবং আউটপুট ভোল্টেজের বিভিন্ন সম্ভাব্য মানের মধ্যে সম্পর্ক একটি টেবিল বা সারণির সাহায্য প্রকাশ করা হয়।",
+            "pdf_page": 415,
+            "bbox_normalized": [
+              0.1251,
+              0.3857,
+              0.87315,
+              0.57604
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "OR গেট : OR গেটে দুই বা ততোধিক ইনপুট ও একটিমাত্র আউটপুট থাকে।",
+            "pdf_page": 415,
+            "bbox_normalized": [
+              0.1251,
+              0.3857,
+              0.87315,
+              0.57604
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "যে কোনো একটি বা সকল ইনপুট এর মান 1 হলে আউটপুট পাওয়া যাবে 1।",
+            "pdf_page": 415,
+            "bbox_normalized": [
+              0.1251,
+              0.3857,
+              0.87315,
+              0.57604
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "AND গেট : AND গেটে দুই বা দুইয়ের অধিক ইনপুট এবং একটি আউটপুট থাকে।",
+            "pdf_page": 415,
+            "bbox_normalized": [
+              0.1251,
+              0.3857,
+              0.87315,
+              0.57604
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "(৩) NOT গেট এই তিনটি মৌলিক গেটের বিভিন্ন সমবায় বা সংযুক্তির মাধ্যমে আরো কিছু গেট তৈরি করা হয়।",
+            "pdf_page": 413,
+            "bbox_normalized": [
+              0.14706,
+              0.60964,
+              0.85353,
+              0.65024
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "লজিক গেইট : লজিক গেট হলো এক ধরনের ইলেকট্রনিক বর্তনী যার সাহায্যে যৌক্তিক সিদ্ধান্ত গঠন করা যায়।",
+            "pdf_page": 415,
+            "bbox_normalized": [
+              0.1251,
+              0.3857,
+              0.87315,
+              0.57604
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ট্রুথ টেবিল বা সত্যক সারণি: লজিক গেটে ইনপুট এবং আউটপুট ভোল্টেজের বিভিন্ন সম্ভাব্য মানের মধ্যে সম্পর্ক একটি টেবিল বা সারণির সাহায্য প্রকাশ করা হয়।",
+            "pdf_page": 415,
+            "bbox_normalized": [
+              0.1251,
+              0.3857,
+              0.87315,
+              0.57604
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "OR গেট : OR গেটে দুই বা ততোধিক ইনপুট ও একটিমাত্র আউটপুট থাকে।",
+            "pdf_page": 415,
+            "bbox_normalized": [
+              0.1251,
+              0.3857,
+              0.87315,
+              0.57604
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "লজিক গেইট : লজিক গেট হলো এক ধরনের ইলেকট্রনিক বর্তনী যার সাহায্যে যৌক্তিক সিদ্ধান্ত গঠন করা যায়।",
+            "pdf_page": 415,
+            "bbox_normalized": [
+              0.1251,
+              0.3857,
+              0.87315,
+              0.57604
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "প্রতিটি intermediate signal স্পষ্ট করো।"
+      ],
+      "memory_cue": "প্রতিটি intermediate signal স্পষ্ট করো।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Gate Cooperative",
+      "overview_en": "The required Boolean function can be implemented by adding multiple gates.",
+      "memory_cue_en": "Explain each intermediate signal.",
+      "description_blocks_en": [
+        {
+          "text": "First write the expression and truth table and get the output step by step. De Morgan's rule gives the equivalent circuit.",
+          "pdf_page": 411,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_10_11_recall01",
+          "question": "NOT(A AND B) function of which gate?",
+          "answer": "NAND।"
+        }
+      ]
+    }
+  ]
+}

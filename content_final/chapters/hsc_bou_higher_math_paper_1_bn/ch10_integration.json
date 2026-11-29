@@ -1,0 +1,2654 @@
+{
+  "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch10",
+  "number": "10",
+  "title": "যোগজীকরণ",
+  "pdf_page_start": 335,
+  "pdf_page_end": 400,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Integration",
+  "key_formulas": [
+    "\\int x^n dx = \\frac{x^{n+1}}{n+1}+C,\\; \\int \\frac{1}{x}dx = \\ln|x|+C,\\; \\int e^x dx = e^x+C",
+    "\\int \\sin x\\,dx = -\\cos x + C,\\; \\int \\cos x\\,dx = \\sin x + C,\\; \\int \\sec^2 x\\,dx = \\tan x + C",
+    "\\int \\frac{dx}{a^2+x^2} = \\frac{1}{a}\\tan^{-1}\\frac{x}{a}+C,\\; \\int \\frac{dx}{\\sqrt{a^2-x^2}} = \\sin^{-1}\\frac{x}{a}+C",
+    "\\int \\frac{dx}{x^2-a^2} = \\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C,\\; \\int \\frac{f'(x)}{f(x)}dx = \\ln|f(x)|+C",
+    "\\int uv\\,dx = u\\int v\\,dx - \\int\\left(\\frac{du}{dx}\\int v\\,dx\\right)dx",
+    "\\int_a^b f(x)\\,dx = F(b) - F(a),\\; A = \\int_a^b |y|\\,dx"
+  ],
+  "book_id": "hsc_bou_higher_math_paper_1_bn",
+  "lessons": [
+    {
+      "number": "10.1",
+      "title": "অনির্দিষ্ট যোগজ",
+      "printed_page": 331,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 341,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch10",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_1",
+      "pdf_page_end": 348,
+      "overview": "অনির্দিষ্ট যোগজ একই অন্তরকবিশিষ্ট ফাংশনগুলোর পরিবার।",
+      "description_blocks": [
+        {
+          "text": "তাই উত্তরতে যোগজ ধ্রুবক C লাগে। পাওয়া ফল অন্তরক করে মূল integrand ফেরে কি না যাচাই করো।",
+          "pdf_page": 341,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অনির্দিষ্টে +C।",
+          "pdf_page": 341,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_1_recall01",
+          "question": "∫২x dx কত?",
+          "answer": "x²+C।",
+          "source_pdf_page": 341,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0341.webp",
+      "source_pdf_pages": [
+        341,
+        342
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0341_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0341_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0342_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0342_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0343_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0344_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0345_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0346_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0347_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0348_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0348_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রতিঅন্তরজকে অনির্দিষ্ট যোগজ (Indefinite Integral) রূপে প্রকাশ: ইতোপূর্বে প্রতিঅন্তরজ আলোচিত হয়েছে।",
+            "pdf_page": 341,
+            "bbox_normalized": [
+              0.11765,
+              0.73461,
+              0.88817,
+              0.75298
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একারণেই অনির্দিষ্ট যোগজীকরণের সর্বক্ষেত্রে একটি ধ্রুবক C অন্তর্ভূক্ত থাকবে।",
+            "pdf_page": 342,
+            "bbox_normalized": [
+              0.11765,
+              0.25144,
+              0.88814,
+              0.32101
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এভাবে, x চলকের সাপেক্ষে ( ) f x যোজ্যের জন্য অসংখ্য যোগজ পাওয়া যাবে।",
+            "pdf_page": 342,
+            "bbox_normalized": [
+              0.11765,
+              0.4884,
+              0.88823,
+              0.7293
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপরের আলোচনা হতে স্পষ্ট বোঝা যায় যে, C ধ্রুবকটির বিভিন্ন মানের জন্য x চলকের সাপেক্ষে ( ) f x এর বিভিন্ন যোগজ পাওয়া যাচ্ছে।",
+            "pdf_page": 342,
+            "bbox_normalized": [
+              0.11765,
+              0.4884,
+              0.88823,
+              0.7293
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নোট: অতএব, দেখা যাচ্ছে যে, কোন চলক x এর সাপেক্ষে কোন ( ) f x ফাংশন বা যোজ্যের একাধিক যোগজ পাওয়া যায়।",
+            "pdf_page": 342,
+            "bbox_normalized": [
+              0.11765,
+              0.4884,
+              0.88823,
+              0.7293
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ কোন ফাংশনকেই নির্দিষ্ট করে বলা যায় না যে, এটিই একমাত্র x চলকের সাপেক্ষে ( ) f x এর যোগজ।",
+            "pdf_page": 342,
+            "bbox_normalized": [
+              0.11765,
+              0.4884,
+              0.88823,
+              0.7293
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রতিঅন্তরজকে অনির্দিষ্ট যোগজ (Indefinite Integral) রূপে প্রকাশ: ইতোপূর্বে প্রতিঅন্তরজ আলোচিত হয়েছে।",
+            "pdf_page": 341,
+            "bbox_normalized": [
+              0.11765,
+              0.73461,
+              0.88817,
+              0.75298
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একারণেই অনির্দিষ্ট যোগজীকরণের সর্বক্ষেত্রে একটি ধ্রুবক C অন্তর্ভূক্ত থাকবে।",
+            "pdf_page": 342,
+            "bbox_normalized": [
+              0.11765,
+              0.25144,
+              0.88814,
+              0.32101
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এভাবে, x চলকের সাপেক্ষে ( ) f x যোজ্যের জন্য অসংখ্য যোগজ পাওয়া যাবে।",
+            "pdf_page": 342,
+            "bbox_normalized": [
+              0.11765,
+              0.4884,
+              0.88823,
+              0.7293
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপরের আলোচনা হতে স্পষ্ট বোঝা যায় যে, C ধ্রুবকটির বিভিন্ন মানের জন্য x চলকের সাপেক্ষে ( ) f x এর বিভিন্ন যোগজ পাওয়া যাচ্ছে।",
+            "pdf_page": 342,
+            "bbox_normalized": [
+              0.11765,
+              0.4884,
+              0.88823,
+              0.7293
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অনির্দিষ্টে +C।"
+      ],
+      "memory_cue": "অনির্দিষ্টে +C।",
+      "formula_ids": [
+        "integral_power",
+        "integral_reciprocal"
+      ],
+      "external_reference_ids": [],
+      "title_en": "অনির্দিষ্ট যোগজ",
+      "overview_en": "Indefinite sums are families of functions with the same integral.",
+      "memory_cue_en": "Indefinitely +C.",
+      "description_blocks_en": [
+        {
+          "text": "তাই উত্তরতে যোগজ ধ্রুবক C লাগে। পাওয়া ফল অন্তরক করে মূল integrand ফেরে কি না যাচাই করো।",
+          "pdf_page": 341,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_1_recall01",
+          "question": "What is ∫2x dx?",
+          "answer": "x²+C।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Definite Integral & Area",
+            "bn": "নির্দিষ্ট যোগজ ও ক্ষেত্রফল"
+          },
+          "expression": "\\int_a^b f(x)\\,dx = F(b) - F(a),\\; A = \\int_a^b |y|\\,dx",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Lower and upper limits",
+                "bn": "নিম্ন ও ঊর্ধ্ব সীমা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Basic Indefinite Integrals",
+            "bn": "মৌলিক অনির্দিষ্ট যোগজ"
+          },
+          "expression": "\\int x^n dx = \\frac{x^{n+1}}{n+1}+C,\\; \\int \\frac{1}{x}dx = \\ln|x|+C,\\; \\int e^x dx = e^x+C",
+          "breakdown": [
+            {
+              "symbol": "C",
+              "meaning": {
+                "en": "Integration constant",
+                "bn": "যোগজীকরণ ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Trigonometric Integrals",
+            "bn": "ত্রিকোণমিতিক যোগজ"
+          },
+          "expression": "\\int \\sin x\\,dx = -\\cos x + C,\\; \\int \\cos x\\,dx = \\sin x + C,\\; \\int \\sec^2 x\\,dx = \\tan x + C",
+          "breakdown": [
+            {
+              "symbol": "C",
+              "meaning": {
+                "en": "Constant",
+                "bn": "ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Special Standard Integrals",
+            "bn": "বিশেষ আদর্শ যোগজ"
+          },
+          "expression": "\\int \\frac{dx}{a^2+x^2} = \\frac{1}{a}\\tan^{-1}\\frac{x}{a}+C,\\; \\int \\frac{dx}{\\sqrt{a^2-x^2}} = \\sin^{-1}\\frac{x}{a}+C",
+          "breakdown": [
+            {
+              "symbol": "a",
+              "meaning": {
+                "en": "Non-zero constant",
+                "bn": "অশূন্য ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Logarithmic Standard Integrals",
+            "bn": "লগারিদমিক আদর্শ যোগজ"
+          },
+          "expression": "\\int \\frac{dx}{x^2-a^2} = \\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C,\\; \\int \\frac{f'(x)}{f(x)}dx = \\ln|f(x)|+C",
+          "breakdown": [
+            {
+              "symbol": "f'(x)",
+              "meaning": {
+                "en": "Derivative of denominator",
+                "bn": "হরের অন্তরজ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Integration by Parts (LIATE)",
+            "bn": "আংশিক যোগজীকরণ (UV)"
+          },
+          "expression": "\\int uv\\,dx = u\\int v\\,dx - \\int\\left(\\frac{du}{dx}\\int v\\,dx\\right)dx",
+          "breakdown": [
+            {
+              "symbol": "u, v",
+              "meaning": {
+                "en": "Chosen by LIATE order",
+                "bn": "LIATE ক্রমে নির্বাচিত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_1_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-10.1",
+          "statement": {
+            "bn": "যোগজ নির্ণয় করো: ∫ (3x² + e^(2x) + 1/x) dx।",
+            "en": "Evaluate ∫ (3x² + e^(2x) + 1/x) dx."
+          },
+          "hint": {
+            "bn": "প্রতিটি পদে মৌলিক যোগজ সূত্র প্রয়োগ করো।",
+            "en": "Apply basic integration rules term by term."
+          },
+          "solution_steps": {
+            "bn": [
+              "∫ 3x² dx = x³",
+              "∫ e^(2x) dx = ½ e^(2x)",
+              "∫ (1/x) dx = ln|x|"
+            ],
+            "en": [
+              "∫ 3x² dx = x³",
+              "∫ e^(2x) dx = ½ e^(2x)",
+              "∫ (1/x) dx = ln|x|"
+            ]
+          },
+          "answer": {
+            "bn": "x³ + ½ e^(2x) + ln|x| + C",
+            "en": "x³ + ½ e^(2x) + ln|x| + C"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_1_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-10(b)",
+          "statement": {
+            "bn": "মান নির্ণয় করো: ∫₀¹ x e^x dx এবং y = x² ও y = x দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল।",
+            "en": "Evaluate ∫₀¹ x e^x dx and the area bounded by y = x² and y = x."
+          },
+          "hint": {
+            "bn": "আংশিক যোগজীকরণ (UV) ও ∫₀¹ (x - x²) dx ব্যবহার করো।",
+            "en": "Use integration by parts (UV) and ∫₀¹ (x - x²) dx."
+          },
+          "solution_steps": {
+            "bn": [
+              "[x e^x - e^x]₀¹ = (e - e) - (0 - 1) = 1",
+              "Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/6 বর্গ একক"
+            ],
+            "en": [
+              "[x e^x - e^x]₀¹ = (e - e) - (0 - 1) = 1",
+              "Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/6 sq units"
+            ]
+          },
+          "answer": {
+            "bn": "1 এবং 1/6 বর্গ একক",
+            "en": "1 and 1/6 sq units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "10.2",
+      "title": "প্রতিস্থাপন পদ্ধতিতে যোগজীকরণ",
+      "printed_page": 338,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 348,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch10",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_2",
+      "pdf_page_end": 363,
+      "overview": "প্রতিস্থাপন যোগজীকরণে ভেতরের ফাংশনকে নতুন চলক ধরে সহজ করা হয়।",
+      "description_blocks": [
+        {
+          "text": "u=g(x) হলে du=g′(x)dx। প্রয়োজনীয় গুণক মিলিয়ে নাও; নির্দিষ্ট যোগজে সীমা বদলাও বা শেষে মূল চলকে ফিরো।",
+          "pdf_page": 348,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "নতুন চলক ও differential একসঙ্গে বদলাও।",
+          "pdf_page": 348,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_2_recall01",
+          "question": "∫২x cos(x²)dx কত?",
+          "answer": "sin(x²)+C।",
+          "source_pdf_page": 348,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0348.webp",
+      "source_pdf_pages": [
+        348,
+        358,
+        361
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0348_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0348_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0349_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0349_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0350_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0351_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0352_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0353_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0353_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0354_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0354_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0355_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0356_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0356_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0356_03",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0357_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0358_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0358_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0359_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0360_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0360_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0360_03",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0361_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0361_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0361_03",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0362_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0363_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এ পদ্ধতিতে প্রদত্ত ফাংশনের চলককে পরিবর্তন করে একটি নতুন চলক সাপেক্ষে যোগজীকরণ করা হয়।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.11764,
+              0.56866,
+              0.88823,
+              0.76446
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যোগজীকরণ প্রক্রিয়ার মূল লক্ষ্য হলো যোজ্য ফাংশনকে আদর্শ আকারে পরিণত করার চেষ্টা করা।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.11764,
+              0.56866,
+              0.88823,
+              0.76446
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রদত্ত যোজ্য রাশি(Integrand) এর অন্তর্ভুক্ত কোনো ফাংশনের পরিবর্তে একটি চলরাশি স্থাপন করে যোজিত ফল নির্ণয়ের প্রক্রিয়াকে প্রতিস্থাপন পদ্ধতি বলা হয়।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.11764,
+              0.56866,
+              0.88823,
+              0.76446
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিস্থাপন পদ্ধতি (Method of substitution) - চলক পরিবর্তন: যোগজীকরণ প্রক্রিয়ার সবচেয়ে প্রয়োজনীয় পদ্ধতির নাম প্রতিস্থাপন পদ্ধতি।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.11764,
+              0.56866,
+              0.88823,
+              0.76446
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখন যোজ্য ফাংশনটির হরে অবস্থিত দ্বিঘাত রাশিটির আকৃতি ভেদে নিচে কয়েকটি বিশেষ প্রতিস্থাপনের মাধ্যমে যোগজ নির্ণয় পদ্ধতি দেয়া হলো।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.11765,
+              0.36953,
+              0.88444,
+              0.49827
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "[যোজ্য বৈজিক ফাংশনটির হরে যদি দ্বিঘাত আকারের একটি রাশি থাকে এবং অপর দ্বিঘাত রাশিটি বর্গমূলের ভিতরে অবস্থিত হয় তবে, বর্গমূলের ভিতরে অবস্থিত রাশিটিকে z2x2 প্রতিস্থাপন করে যোগজীকরণ করা যাবে।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.11765,
+              0.59028,
+              0.84503,
+              0.63161
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এ পদ্ধতিতে প্রদত্ত ফাংশনের চলককে পরিবর্তন করে একটি নতুন চলক সাপেক্ষে যোগজীকরণ করা হয়।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.11764,
+              0.56866,
+              0.88823,
+              0.76446
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যোগজীকরণ প্রক্রিয়ার মূল লক্ষ্য হলো যোজ্য ফাংশনকে আদর্শ আকারে পরিণত করার চেষ্টা করা।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.11764,
+              0.56866,
+              0.88823,
+              0.76446
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রদত্ত যোজ্য রাশি(Integrand) এর অন্তর্ভুক্ত কোনো ফাংশনের পরিবর্তে একটি চলরাশি স্থাপন করে যোজিত ফল নির্ণয়ের প্রক্রিয়াকে প্রতিস্থাপন পদ্ধতি বলা হয়।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.11764,
+              0.56866,
+              0.88823,
+              0.76446
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিস্থাপন পদ্ধতি (Method of substitution) - চলক পরিবর্তন: যোগজীকরণ প্রক্রিয়ার সবচেয়ে প্রয়োজনীয় পদ্ধতির নাম প্রতিস্থাপন পদ্ধতি।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.11764,
+              0.56866,
+              0.88823,
+              0.76446
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যোগজীকরণ প্রক্রিয়ার মূল লক্ষ্য হলো যোজ্য ফাংশনকে আদর্শ আকারে পরিণত করার চেষ্টা করা।",
+            "pdf_page": 348,
+            "bbox_normalized": [
+              0.11764,
+              0.56866,
+              0.88823,
+              0.76446
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখন যোজ্য ফাংশনটির হরে অবস্থিত দ্বিঘাত রাশিটির আকৃতি ভেদে নিচে কয়েকটি বিশেষ প্রতিস্থাপনের মাধ্যমে যোগজ নির্ণয় পদ্ধতি দেয়া হলো।",
+            "pdf_page": 358,
+            "bbox_normalized": [
+              0.11765,
+              0.36953,
+              0.88444,
+              0.49827
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "নতুন চলক ও differential একসঙ্গে বদলাও।"
+      ],
+      "memory_cue": "নতুন চলক ও differential একসঙ্গে বদলাও।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "প্রতিস্থাপন পদ্ধতিতে যোগজীকরণ",
+      "overview_en": "Substitution summation simplifies the inner function to the new variable.",
+      "memory_cue_en": "Substitute the new variable and the differential together.",
+      "description_blocks_en": [
+        {
+          "text": "u=g(x) হলে du=g′(x)dx। প্রয়োজনীয় গুণক মিলিয়ে নাও; নির্দিষ্ট যোগজে সীমা বদলাও বা শেষে মূল চলকে ফিরো।",
+          "pdf_page": 348,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_2_recall01",
+          "question": "What is ∫2x cos(x²)dx?",
+          "answer": "sin(x²)+C।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Basic Indefinite Integrals",
+            "bn": "মৌলিক অনির্দিষ্ট যোগজ"
+          },
+          "expression": "\\int x^n dx = \\frac{x^{n+1}}{n+1}+C,\\; \\int \\frac{1}{x}dx = \\ln|x|+C,\\; \\int e^x dx = e^x+C",
+          "breakdown": [
+            {
+              "symbol": "C",
+              "meaning": {
+                "en": "Integration constant",
+                "bn": "যোগজীকরণ ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Trigonometric Integrals",
+            "bn": "ত্রিকোণমিতিক যোগজ"
+          },
+          "expression": "\\int \\sin x\\,dx = -\\cos x + C,\\; \\int \\cos x\\,dx = \\sin x + C,\\; \\int \\sec^2 x\\,dx = \\tan x + C",
+          "breakdown": [
+            {
+              "symbol": "C",
+              "meaning": {
+                "en": "Constant",
+                "bn": "ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Special Standard Integrals",
+            "bn": "বিশেষ আদর্শ যোগজ"
+          },
+          "expression": "\\int \\frac{dx}{a^2+x^2} = \\frac{1}{a}\\tan^{-1}\\frac{x}{a}+C,\\; \\int \\frac{dx}{\\sqrt{a^2-x^2}} = \\sin^{-1}\\frac{x}{a}+C",
+          "breakdown": [
+            {
+              "symbol": "a",
+              "meaning": {
+                "en": "Non-zero constant",
+                "bn": "অশূন্য ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Logarithmic Standard Integrals",
+            "bn": "লগারিদমিক আদর্শ যোগজ"
+          },
+          "expression": "\\int \\frac{dx}{x^2-a^2} = \\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C,\\; \\int \\frac{f'(x)}{f(x)}dx = \\ln|f(x)|+C",
+          "breakdown": [
+            {
+              "symbol": "f'(x)",
+              "meaning": {
+                "en": "Derivative of denominator",
+                "bn": "হরের অন্তরজ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Integration by Parts (LIATE)",
+            "bn": "আংশিক যোগজীকরণ (UV)"
+          },
+          "expression": "\\int uv\\,dx = u\\int v\\,dx - \\int\\left(\\frac{du}{dx}\\int v\\,dx\\right)dx",
+          "breakdown": [
+            {
+              "symbol": "u, v",
+              "meaning": {
+                "en": "Chosen by LIATE order",
+                "bn": "LIATE ক্রমে নির্বাচিত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Definite Integral & Area",
+            "bn": "নির্দিষ্ট যোগজ ও ক্ষেত্রফল"
+          },
+          "expression": "\\int_a^b f(x)\\,dx = F(b) - F(a),\\; A = \\int_a^b |y|\\,dx",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Lower and upper limits",
+                "bn": "নিম্ন ও ঊর্ধ্ব সীমা"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_2_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-10.1",
+          "statement": {
+            "bn": "যোগজ নির্ণয় করো: ∫ (3x² + e^(2x) + 1/x) dx।",
+            "en": "Evaluate ∫ (3x² + e^(2x) + 1/x) dx."
+          },
+          "hint": {
+            "bn": "প্রতিটি পদে মৌলিক যোগজ সূত্র প্রয়োগ করো।",
+            "en": "Apply basic integration rules term by term."
+          },
+          "solution_steps": {
+            "bn": [
+              "∫ 3x² dx = x³",
+              "∫ e^(2x) dx = ½ e^(2x)",
+              "∫ (1/x) dx = ln|x|"
+            ],
+            "en": [
+              "∫ 3x² dx = x³",
+              "∫ e^(2x) dx = ½ e^(2x)",
+              "∫ (1/x) dx = ln|x|"
+            ]
+          },
+          "answer": {
+            "bn": "x³ + ½ e^(2x) + ln|x| + C",
+            "en": "x³ + ½ e^(2x) + ln|x| + C"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_2_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-10(b)",
+          "statement": {
+            "bn": "মান নির্ণয় করো: ∫₀¹ x e^x dx এবং y = x² ও y = x দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল।",
+            "en": "Evaluate ∫₀¹ x e^x dx and the area bounded by y = x² and y = x."
+          },
+          "hint": {
+            "bn": "আংশিক যোগজীকরণ (UV) ও ∫₀¹ (x - x²) dx ব্যবহার করো।",
+            "en": "Use integration by parts (UV) and ∫₀¹ (x - x²) dx."
+          },
+          "solution_steps": {
+            "bn": [
+              "[x e^x - e^x]₀¹ = (e - e) - (0 - 1) = 1",
+              "Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/6 বর্গ একক"
+            ],
+            "en": [
+              "[x e^x - e^x]₀¹ = (e - e) - (0 - 1) = 1",
+              "Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/6 sq units"
+            ]
+          },
+          "answer": {
+            "bn": "1 এবং 1/6 বর্গ একক",
+            "en": "1 and 1/6 sq units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "10.3",
+      "title": "আংশিক ভগ্নাংশ ব্যবহার করে অনির্দিষ্ট যোগজ",
+      "printed_page": 353,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 363,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch10",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_3",
+      "pdf_page_end": 371,
+      "overview": "মূলদ রাশির আংশিক ভগ্নাংশ আলাদা যোগজকে সহজ করে।",
+      "description_blocks": [
+        {
+          "text": "আগে লবের ঘাত কমাও এবং হর উৎপাদকে ভাঙো। প্রতিটি সরল ভগ্নাংশ যোগজ করে শেষে ধ্রুবক যোগ করো।",
+          "pdf_page": 363,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বীজগাণিতিক বিভাজন আগে, যোগজ পরে।",
+          "pdf_page": 363,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_3_recall01",
+          "question": "∫১/[x(x+১)]dx কী?",
+          "answer": "ln abs(x)−ln abs(x+১)+C, অনুমোদিত ব্যবধানে।",
+          "source_pdf_page": 363,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0363.webp",
+      "source_pdf_pages": [
+        363,
+        364
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0363_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0364_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0365_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0366_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0367_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0368_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0369_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0370_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0370_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0370_03",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0371_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এখানে উদাহরণ হিসাবে বিভিন্ন প্রকারের মূলদ ভগ্নাংশের রূপান্তরের মাধ্যমে কয়েকটি যোগজীকরণ পদ্ধতি দেখানো হলো।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.7557,
+              0.88813,
+              0.8669
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যোজ্য ফাংশনটি যদি একটি বীজগাণিক মূলদ ভগ্নাংশ আকারে থাকে তবে এর যোগজ নির্ণয়ের ক্ষেত্রে প্রথমে মূলদ ভগ্নাংশটিকে আংশিক ভগ্নাংশে রূপান্তরিত করে কয়েকটি সরল ভগ্নাংশে পরিবর্তন করতে হবে এবং পরে পৃথকভাবে এদের যোগজীকরণ করতে হবে।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.7557,
+              0.88813,
+              0.8669
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আংশিক ভগ্নাংশ নির্ণয়ের শর্ত: বীজগাণিক মূলদ ভগ্নাংশটির হরে অবস্থিত রাশিটিকে এর চলকের কয়েকটি একঘাত, দ্বিঘাত এবং একঘাত পুনরাবৃত্ত উৎপাদকে বিশ্লেষণ করে, এদেরকে আংশিক ভগ্নাংশে রূপান্তর করা যাবে।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.7557,
+              0.88813,
+              0.8669
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মূলদীয় ফাংশনকে আংশিক ভগ্নাংশে রূপান্তর করার জন্য নিম্নলিখিত নিয়মগুলি অনুসরণ করা যেতে পারে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.13737,
+              0.88801,
+              0.17108
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এখানে উদাহরণ হিসাবে বিভিন্ন প্রকারের মূলদ ভগ্নাংশের রূপান্তরের মাধ্যমে কয়েকটি যোগজীকরণ পদ্ধতি দেখানো হলো।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.7557,
+              0.88813,
+              0.8669
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যোজ্য ফাংশনটি যদি একটি বীজগাণিক মূলদ ভগ্নাংশ আকারে থাকে তবে এর যোগজ নির্ণয়ের ক্ষেত্রে প্রথমে মূলদ ভগ্নাংশটিকে আংশিক ভগ্নাংশে রূপান্তরিত করে কয়েকটি সরল ভগ্নাংশে পরিবর্তন করতে হবে এবং পরে পৃথকভাবে এদের যোগজীকরণ করতে হবে।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.7557,
+              0.88813,
+              0.8669
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আংশিক ভগ্নাংশ নির্ণয়ের শর্ত: বীজগাণিক মূলদ ভগ্নাংশটির হরে অবস্থিত রাশিটিকে এর চলকের কয়েকটি একঘাত, দ্বিঘাত এবং একঘাত পুনরাবৃত্ত উৎপাদকে বিশ্লেষণ করে, এদেরকে আংশিক ভগ্নাংশে রূপান্তর করা যাবে।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.7557,
+              0.88813,
+              0.8669
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মূলদীয় ফাংশনকে আংশিক ভগ্নাংশে রূপান্তর করার জন্য নিম্নলিখিত নিয়মগুলি অনুসরণ করা যেতে পারে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.13737,
+              0.88801,
+              0.17108
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এখানে উদাহরণ হিসাবে বিভিন্ন প্রকারের মূলদ ভগ্নাংশের রূপান্তরের মাধ্যমে কয়েকটি যোগজীকরণ পদ্ধতি দেখানো হলো।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.7557,
+              0.88813,
+              0.8669
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "মূলদীয় ফাংশনকে আংশিক ভগ্নাংশে রূপান্তর করার জন্য নিম্নলিখিত নিয়মগুলি অনুসরণ করা যেতে পারে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.13737,
+              0.88801,
+              0.17108
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "বীজগাণিতিক বিভাজন আগে, যোগজ পরে।"
+      ],
+      "memory_cue": "বীজগাণিতিক বিভাজন আগে, যোগজ পরে।",
+      "formula_ids": [
+        "integral_reciprocal"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Indefinite addition using partial fractions",
+      "overview_en": "মূলদ রাশির আংশিক ভগ্নাংশ আলাদা যোগজকে সহজ করে।",
+      "memory_cue_en": "বীজগাণিতিক বিভাজন আগে, যোগজ পরে।",
+      "description_blocks_en": [
+        {
+          "text": "আগে লবের ঘাত কমাও এবং হর উৎপাদকে ভাঙো। প্রতিটি সরল ভগ্নাংশ যোগজ করে শেষে ধ্রুবক যোগ করো।",
+          "pdf_page": 363,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_3_recall01",
+          "question": "What is ∫1/[x(x+1)]dx?",
+          "answer": "ln abs(x)−ln abs(x+১)+C, অনুমোদিত ব্যবধানে।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Trigonometric Integrals",
+            "bn": "ত্রিকোণমিতিক যোগজ"
+          },
+          "expression": "\\int \\sin x\\,dx = -\\cos x + C,\\; \\int \\cos x\\,dx = \\sin x + C,\\; \\int \\sec^2 x\\,dx = \\tan x + C",
+          "breakdown": [
+            {
+              "symbol": "C",
+              "meaning": {
+                "en": "Constant",
+                "bn": "ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Special Standard Integrals",
+            "bn": "বিশেষ আদর্শ যোগজ"
+          },
+          "expression": "\\int \\frac{dx}{a^2+x^2} = \\frac{1}{a}\\tan^{-1}\\frac{x}{a}+C,\\; \\int \\frac{dx}{\\sqrt{a^2-x^2}} = \\sin^{-1}\\frac{x}{a}+C",
+          "breakdown": [
+            {
+              "symbol": "a",
+              "meaning": {
+                "en": "Non-zero constant",
+                "bn": "অশূন্য ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Logarithmic Standard Integrals",
+            "bn": "লগারিদমিক আদর্শ যোগজ"
+          },
+          "expression": "\\int \\frac{dx}{x^2-a^2} = \\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C,\\; \\int \\frac{f'(x)}{f(x)}dx = \\ln|f(x)|+C",
+          "breakdown": [
+            {
+              "symbol": "f'(x)",
+              "meaning": {
+                "en": "Derivative of denominator",
+                "bn": "হরের অন্তরজ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Integration by Parts (LIATE)",
+            "bn": "আংশিক যোগজীকরণ (UV)"
+          },
+          "expression": "\\int uv\\,dx = u\\int v\\,dx - \\int\\left(\\frac{du}{dx}\\int v\\,dx\\right)dx",
+          "breakdown": [
+            {
+              "symbol": "u, v",
+              "meaning": {
+                "en": "Chosen by LIATE order",
+                "bn": "LIATE ক্রমে নির্বাচিত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Definite Integral & Area",
+            "bn": "নির্দিষ্ট যোগজ ও ক্ষেত্রফল"
+          },
+          "expression": "\\int_a^b f(x)\\,dx = F(b) - F(a),\\; A = \\int_a^b |y|\\,dx",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Lower and upper limits",
+                "bn": "নিম্ন ও ঊর্ধ্ব সীমা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Basic Indefinite Integrals",
+            "bn": "মৌলিক অনির্দিষ্ট যোগজ"
+          },
+          "expression": "\\int x^n dx = \\frac{x^{n+1}}{n+1}+C,\\; \\int \\frac{1}{x}dx = \\ln|x|+C,\\; \\int e^x dx = e^x+C",
+          "breakdown": [
+            {
+              "symbol": "C",
+              "meaning": {
+                "en": "Integration constant",
+                "bn": "যোগজীকরণ ধ্রুবক"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_3_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-10.1",
+          "statement": {
+            "bn": "যোগজ নির্ণয় করো: ∫ (3x² + e^(2x) + 1/x) dx।",
+            "en": "Evaluate ∫ (3x² + e^(2x) + 1/x) dx."
+          },
+          "hint": {
+            "bn": "প্রতিটি পদে মৌলিক যোগজ সূত্র প্রয়োগ করো।",
+            "en": "Apply basic integration rules term by term."
+          },
+          "solution_steps": {
+            "bn": [
+              "∫ 3x² dx = x³",
+              "∫ e^(2x) dx = ½ e^(2x)",
+              "∫ (1/x) dx = ln|x|"
+            ],
+            "en": [
+              "∫ 3x² dx = x³",
+              "∫ e^(2x) dx = ½ e^(2x)",
+              "∫ (1/x) dx = ln|x|"
+            ]
+          },
+          "answer": {
+            "bn": "x³ + ½ e^(2x) + ln|x| + C",
+            "en": "x³ + ½ e^(2x) + ln|x| + C"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_3_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-10(b)",
+          "statement": {
+            "bn": "মান নির্ণয় করো: ∫₀¹ x e^x dx এবং y = x² ও y = x দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল।",
+            "en": "Evaluate ∫₀¹ x e^x dx and the area bounded by y = x² and y = x."
+          },
+          "hint": {
+            "bn": "আংশিক যোগজীকরণ (UV) ও ∫₀¹ (x - x²) dx ব্যবহার করো।",
+            "en": "Use integration by parts (UV) and ∫₀¹ (x - x²) dx."
+          },
+          "solution_steps": {
+            "bn": [
+              "[x e^x - e^x]₀¹ = (e - e) - (0 - 1) = 1",
+              "Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/6 বর্গ একক"
+            ],
+            "en": [
+              "[x e^x - e^x]₀¹ = (e - e) - (0 - 1) = 1",
+              "Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/6 sq units"
+            ]
+          },
+          "answer": {
+            "bn": "1 এবং 1/6 বর্গ একক",
+            "en": "1 and 1/6 sq units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "10.4",
+      "title": "অংশায়ন সূত্রের সাহায্যে যোগজীকরণ",
+      "printed_page": 361,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 371,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch10",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_4",
+      "pdf_page_end": 378,
+      "overview": "অংশায়ন সূত্র গুণফলের অন্তরক থেকে আসে।",
+      "description_blocks": [
+        {
+          "text": "∫u dv=uv−∫v du। কোন অংশের অন্তরক সহজ এবং কোনটির যোগজ পাওয়া যায় তা দেখে u,dv বেছে নাও।",
+          "pdf_page": 371,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "এলোমেলোভাবে u বাছলে কাজ জটিল হতে পারে।",
+          "pdf_page": 371,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_4_recall01",
+          "question": "∫x eˣ dx কত?",
+          "answer": "(x−১)eˣ+C।",
+          "source_pdf_page": 371,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0371.webp",
+      "source_pdf_pages": [
+        371,
+        372,
+        373,
+        376
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0371_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0372_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0373_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0374_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0374_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0375_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0376_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0376_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0377_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0378_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দ্রষ্টব্য: উপরের প্রতিজ্ঞাটিতে u এবং v উভয়েই x-এর ফাংশন।",
+            "pdf_page": 372,
+            "bbox_normalized": [
+              0.11765,
+              0.36143,
+              0.87918,
+              0.38641
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রথম ফাংশন নির্বাচন পদ্ধতি: সখন্ড যোগজ প্রক্রিয়ায় প্রথম ফাংশন নির্বাচন একটি গুরূত্বপূর্ণ বিষয়।",
+            "pdf_page": 372,
+            "bbox_normalized": [
+              0.11764,
+              0.65597,
+              0.88816,
+              0.90252
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই প্রক্রিয়ায় প্রথম ফাংশন নির্বাচনের কোন ধরাবাঁধা নিয়ম নাই।",
+            "pdf_page": 372,
+            "bbox_normalized": [
+              0.11764,
+              0.65597,
+              0.88816,
+              0.90252
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে সাধারণত যে ফাংশনের যোগজ নির্ণয় অপেক্ষাকৃত জটিলতর তাকেই প্রথম ফাংশন নির্বাচন করা সুবিধাজনক।",
+            "pdf_page": 372,
+            "bbox_normalized": [
+              0.11764,
+              0.65597,
+              0.88816,
+              0.90252
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু সম্ভব না হলে,উপরের তালিকা হতে প্রথম ফাংশন নির্বাচন করে সখ- যোগজ প্রক্রিয়ায় যোগজীকরণ করতে হবে।",
+            "pdf_page": 373,
+            "bbox_normalized": [
+              0.11764,
+              0.09013,
+              0.89394,
+              0.38202
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্বিঘাত রাশি ax2+bx+c কে সাধারণতঃ দ্বিপদী অথবা ত্রিপদী হিসাবে পাওয়া যায়।",
+            "pdf_page": 376,
+            "bbox_normalized": [
+              0.11765,
+              0.39733,
+              0.88818,
+              0.48017
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দ্রষ্টব্য: উপরের প্রতিজ্ঞাটিতে u এবং v উভয়েই x-এর ফাংশন।",
+            "pdf_page": 372,
+            "bbox_normalized": [
+              0.11765,
+              0.36143,
+              0.87918,
+              0.38641
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রথম ফাংশন নির্বাচন পদ্ধতি: সখন্ড যোগজ প্রক্রিয়ায় প্রথম ফাংশন নির্বাচন একটি গুরূত্বপূর্ণ বিষয়।",
+            "pdf_page": 372,
+            "bbox_normalized": [
+              0.11764,
+              0.65597,
+              0.88816,
+              0.90252
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই প্রক্রিয়ায় প্রথম ফাংশন নির্বাচনের কোন ধরাবাঁধা নিয়ম নাই।",
+            "pdf_page": 372,
+            "bbox_normalized": [
+              0.11764,
+              0.65597,
+              0.88816,
+              0.90252
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে সাধারণত যে ফাংশনের যোগজ নির্ণয় অপেক্ষাকৃত জটিলতর তাকেই প্রথম ফাংশন নির্বাচন করা সুবিধাজনক।",
+            "pdf_page": 372,
+            "bbox_normalized": [
+              0.11764,
+              0.65597,
+              0.88816,
+              0.90252
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": [
+          {
+            "text": "এই প্রক্রিয়ায় প্রথম ফাংশন নির্বাচনের কোন ধরাবাঁধা নিয়ম নাই।",
+            "pdf_page": 372,
+            "bbox_normalized": [
+              0.11764,
+              0.65597,
+              0.88816,
+              0.90252
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "এলোমেলোভাবে u বাছলে কাজ জটিল হতে পারে।"
+      ],
+      "memory_cue": "এলোমেলোভাবে u বাছলে কাজ জটিল হতে পারে।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Addition using division formula",
+      "overview_en": "The division formula comes from the derivative of the product.",
+      "memory_cue_en": "এলোমেলোভাবে u বাছলে কাজ জটিল হতে পারে।",
+      "description_blocks_en": [
+        {
+          "text": "∫u dv=uv−∫v du. Choose u,dv by looking at which part of the insulation is simple and which is additive.",
+          "pdf_page": 371,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_4_recall01",
+          "question": "What is ∫x eˣ dx?",
+          "answer": "(x−১)eˣ+C।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Special Standard Integrals",
+            "bn": "বিশেষ আদর্শ যোগজ"
+          },
+          "expression": "\\int \\frac{dx}{a^2+x^2} = \\frac{1}{a}\\tan^{-1}\\frac{x}{a}+C,\\; \\int \\frac{dx}{\\sqrt{a^2-x^2}} = \\sin^{-1}\\frac{x}{a}+C",
+          "breakdown": [
+            {
+              "symbol": "a",
+              "meaning": {
+                "en": "Non-zero constant",
+                "bn": "অশূন্য ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Logarithmic Standard Integrals",
+            "bn": "লগারিদমিক আদর্শ যোগজ"
+          },
+          "expression": "\\int \\frac{dx}{x^2-a^2} = \\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C,\\; \\int \\frac{f'(x)}{f(x)}dx = \\ln|f(x)|+C",
+          "breakdown": [
+            {
+              "symbol": "f'(x)",
+              "meaning": {
+                "en": "Derivative of denominator",
+                "bn": "হরের অন্তরজ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Integration by Parts (LIATE)",
+            "bn": "আংশিক যোগজীকরণ (UV)"
+          },
+          "expression": "\\int uv\\,dx = u\\int v\\,dx - \\int\\left(\\frac{du}{dx}\\int v\\,dx\\right)dx",
+          "breakdown": [
+            {
+              "symbol": "u, v",
+              "meaning": {
+                "en": "Chosen by LIATE order",
+                "bn": "LIATE ক্রমে নির্বাচিত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Definite Integral & Area",
+            "bn": "নির্দিষ্ট যোগজ ও ক্ষেত্রফল"
+          },
+          "expression": "\\int_a^b f(x)\\,dx = F(b) - F(a),\\; A = \\int_a^b |y|\\,dx",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Lower and upper limits",
+                "bn": "নিম্ন ও ঊর্ধ্ব সীমা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Basic Indefinite Integrals",
+            "bn": "মৌলিক অনির্দিষ্ট যোগজ"
+          },
+          "expression": "\\int x^n dx = \\frac{x^{n+1}}{n+1}+C,\\; \\int \\frac{1}{x}dx = \\ln|x|+C,\\; \\int e^x dx = e^x+C",
+          "breakdown": [
+            {
+              "symbol": "C",
+              "meaning": {
+                "en": "Integration constant",
+                "bn": "যোগজীকরণ ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Trigonometric Integrals",
+            "bn": "ত্রিকোণমিতিক যোগজ"
+          },
+          "expression": "\\int \\sin x\\,dx = -\\cos x + C,\\; \\int \\cos x\\,dx = \\sin x + C,\\; \\int \\sec^2 x\\,dx = \\tan x + C",
+          "breakdown": [
+            {
+              "symbol": "C",
+              "meaning": {
+                "en": "Constant",
+                "bn": "ধ্রুবক"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_4_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-10.1",
+          "statement": {
+            "bn": "যোগজ নির্ণয় করো: ∫ (3x² + e^(2x) + 1/x) dx।",
+            "en": "Evaluate ∫ (3x² + e^(2x) + 1/x) dx."
+          },
+          "hint": {
+            "bn": "প্রতিটি পদে মৌলিক যোগজ সূত্র প্রয়োগ করো।",
+            "en": "Apply basic integration rules term by term."
+          },
+          "solution_steps": {
+            "bn": [
+              "∫ 3x² dx = x³",
+              "∫ e^(2x) dx = ½ e^(2x)",
+              "∫ (1/x) dx = ln|x|"
+            ],
+            "en": [
+              "∫ 3x² dx = x³",
+              "∫ e^(2x) dx = ½ e^(2x)",
+              "∫ (1/x) dx = ln|x|"
+            ]
+          },
+          "answer": {
+            "bn": "x³ + ½ e^(2x) + ln|x| + C",
+            "en": "x³ + ½ e^(2x) + ln|x| + C"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_4_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-10(b)",
+          "statement": {
+            "bn": "মান নির্ণয় করো: ∫₀¹ x e^x dx এবং y = x² ও y = x দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল।",
+            "en": "Evaluate ∫₀¹ x e^x dx and the area bounded by y = x² and y = x."
+          },
+          "hint": {
+            "bn": "আংশিক যোগজীকরণ (UV) ও ∫₀¹ (x - x²) dx ব্যবহার করো।",
+            "en": "Use integration by parts (UV) and ∫₀¹ (x - x²) dx."
+          },
+          "solution_steps": {
+            "bn": [
+              "[x e^x - e^x]₀¹ = (e - e) - (0 - 1) = 1",
+              "Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/6 বর্গ একক"
+            ],
+            "en": [
+              "[x e^x - e^x]₀¹ = (e - e) - (0 - 1) = 1",
+              "Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/6 sq units"
+            ]
+          },
+          "answer": {
+            "bn": "1 এবং 1/6 বর্গ একক",
+            "en": "1 and 1/6 sq units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "10.5",
+      "title": "নির্দিষ্ট যোগজ সম্পর্কিত সমস্যা সমাধান",
+      "printed_page": 368,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 378,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch10",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_5",
+      "pdf_page_end": 387,
+      "overview": "নির্দিষ্ট যোগজ দুই সীমার মধ্যে সঞ্চিত নির্দেশিত পরিবর্তন দেয়।",
+      "description_blocks": [
+        {
+          "text": "F′=f হলে ∫ₐᵇf(x)dx=F(b)−F(a)। সীমা উল্টালে চিহ্ন বদলায়; একই সীমায় ফল শূন্য।",
+          "pdf_page": 378,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "ঊর্ধ্বসীমার মান থেকে নিম্নসীমার মান বিয়োগ।",
+          "pdf_page": 378,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_5_recall01",
+          "question": "∫₀¹২x dx কত?",
+          "answer": "১।",
+          "source_pdf_page": 378,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0378.webp",
+      "source_pdf_pages": [
+        378,
+        380
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0378_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0379_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0380_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0381_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0382_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0383_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0384_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0385_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0386_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0387_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মৌলিক উপপাদ্যের সাহায্যে সহজেই নির্দিষ্ট যোগজের মান নির্ণয় সম্ভব।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.11765,
+              0.79639,
+              0.88815,
+              0.86661
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রষ্টব্য : নির্দিষ্ট যোগজ নির্ণয়ের ক্ষেত্রে ফাংশনটির চলকের পরিবর্তন করা দরকার হলেই এই পদ্ধতির প্রয়োজন।",
+            "pdf_page": 380,
+            "bbox_normalized": [
+              0.11765,
+              0.14578,
+              0.81441,
+              0.16222
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মৌলিক উপপাদ্যের সাহায্যে সহজেই নির্দিষ্ট যোগজের মান নির্ণয় সম্ভব।",
+            "pdf_page": 378,
+            "bbox_normalized": [
+              0.11765,
+              0.79639,
+              0.88815,
+              0.86661
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রষ্টব্য : নির্দিষ্ট যোগজ নির্ণয়ের ক্ষেত্রে ফাংশনটির চলকের পরিবর্তন করা দরকার হলেই এই পদ্ধতির প্রয়োজন।",
+            "pdf_page": 380,
+            "bbox_normalized": [
+              0.11765,
+              0.14578,
+              0.81441,
+              0.16222
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "ঊর্ধ্বসীমার মান থেকে নিম্নসীমার মান বিয়োগ।"
+      ],
+      "memory_cue": "ঊর্ধ্বসীমার মান থেকে নিম্নসীমার মান বিয়োগ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "নির্দিষ্ট যোগজ সম্পর্কিত সমস্যা সমাধান",
+      "overview_en": "The definite sum gives the cumulative directional change between the two limits.",
+      "memory_cue_en": "ঊর্ধ্বসীমার মান থেকে নিম্নসীমার মান বিয়োগ।",
+      "description_blocks_en": [
+        {
+          "text": "F′=f হলে ∫ₐᵇf(x)dx=F(b)−F(a)। সীমা উল্টালে চিহ্ন বদলায়; একই সীমায় ফল শূন্য।",
+          "pdf_page": 378,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_5_recall01",
+          "question": "What is ∫₀¹2x dx?",
+          "answer": "1."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Logarithmic Standard Integrals",
+            "bn": "লগারিদমিক আদর্শ যোগজ"
+          },
+          "expression": "\\int \\frac{dx}{x^2-a^2} = \\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C,\\; \\int \\frac{f'(x)}{f(x)}dx = \\ln|f(x)|+C",
+          "breakdown": [
+            {
+              "symbol": "f'(x)",
+              "meaning": {
+                "en": "Derivative of denominator",
+                "bn": "হরের অন্তরজ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Integration by Parts (LIATE)",
+            "bn": "আংশিক যোগজীকরণ (UV)"
+          },
+          "expression": "\\int uv\\,dx = u\\int v\\,dx - \\int\\left(\\frac{du}{dx}\\int v\\,dx\\right)dx",
+          "breakdown": [
+            {
+              "symbol": "u, v",
+              "meaning": {
+                "en": "Chosen by LIATE order",
+                "bn": "LIATE ক্রমে নির্বাচিত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Definite Integral & Area",
+            "bn": "নির্দিষ্ট যোগজ ও ক্ষেত্রফল"
+          },
+          "expression": "\\int_a^b f(x)\\,dx = F(b) - F(a),\\; A = \\int_a^b |y|\\,dx",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Lower and upper limits",
+                "bn": "নিম্ন ও ঊর্ধ্ব সীমা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Basic Indefinite Integrals",
+            "bn": "মৌলিক অনির্দিষ্ট যোগজ"
+          },
+          "expression": "\\int x^n dx = \\frac{x^{n+1}}{n+1}+C,\\; \\int \\frac{1}{x}dx = \\ln|x|+C,\\; \\int e^x dx = e^x+C",
+          "breakdown": [
+            {
+              "symbol": "C",
+              "meaning": {
+                "en": "Integration constant",
+                "bn": "যোগজীকরণ ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Trigonometric Integrals",
+            "bn": "ত্রিকোণমিতিক যোগজ"
+          },
+          "expression": "\\int \\sin x\\,dx = -\\cos x + C,\\; \\int \\cos x\\,dx = \\sin x + C,\\; \\int \\sec^2 x\\,dx = \\tan x + C",
+          "breakdown": [
+            {
+              "symbol": "C",
+              "meaning": {
+                "en": "Constant",
+                "bn": "ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Special Standard Integrals",
+            "bn": "বিশেষ আদর্শ যোগজ"
+          },
+          "expression": "\\int \\frac{dx}{a^2+x^2} = \\frac{1}{a}\\tan^{-1}\\frac{x}{a}+C,\\; \\int \\frac{dx}{\\sqrt{a^2-x^2}} = \\sin^{-1}\\frac{x}{a}+C",
+          "breakdown": [
+            {
+              "symbol": "a",
+              "meaning": {
+                "en": "Non-zero constant",
+                "bn": "অশূন্য ধ্রুবক"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_5_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-10.1",
+          "statement": {
+            "bn": "যোগজ নির্ণয় করো: ∫ (3x² + e^(2x) + 1/x) dx।",
+            "en": "Evaluate ∫ (3x² + e^(2x) + 1/x) dx."
+          },
+          "hint": {
+            "bn": "প্রতিটি পদে মৌলিক যোগজ সূত্র প্রয়োগ করো।",
+            "en": "Apply basic integration rules term by term."
+          },
+          "solution_steps": {
+            "bn": [
+              "∫ 3x² dx = x³",
+              "∫ e^(2x) dx = ½ e^(2x)",
+              "∫ (1/x) dx = ln|x|"
+            ],
+            "en": [
+              "∫ 3x² dx = x³",
+              "∫ e^(2x) dx = ½ e^(2x)",
+              "∫ (1/x) dx = ln|x|"
+            ]
+          },
+          "answer": {
+            "bn": "x³ + ½ e^(2x) + ln|x| + C",
+            "en": "x³ + ½ e^(2x) + ln|x| + C"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_5_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-10(b)",
+          "statement": {
+            "bn": "মান নির্ণয় করো: ∫₀¹ x e^x dx এবং y = x² ও y = x দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল।",
+            "en": "Evaluate ∫₀¹ x e^x dx and the area bounded by y = x² and y = x."
+          },
+          "hint": {
+            "bn": "আংশিক যোগজীকরণ (UV) ও ∫₀¹ (x - x²) dx ব্যবহার করো।",
+            "en": "Use integration by parts (UV) and ∫₀¹ (x - x²) dx."
+          },
+          "solution_steps": {
+            "bn": [
+              "[x e^x - e^x]₀¹ = (e - e) - (0 - 1) = 1",
+              "Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/6 বর্গ একক"
+            ],
+            "en": [
+              "[x e^x - e^x]₀¹ = (e - e) - (0 - 1) = 1",
+              "Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/6 sq units"
+            ]
+          },
+          "answer": {
+            "bn": "1 এবং 1/6 বর্গ একক",
+            "en": "1 and 1/6 sq units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "10.6",
+      "title": "নির্দিষ্ট যোগজের সাহায্যে ক্ষেত্রফল সম্পর্কিত সমস্যা সমাধান",
+      "printed_page": 377,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 387,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch10",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_6",
+      "pdf_page_end": 391,
+      "overview": "নির্দিষ্ট যোগজে মোট ক্ষেত্রফল পেতে গ্রাফের অবস্থান বিবেচনা করতে হয়।",
+      "description_blocks": [
+        {
+          "text": "x-অক্ষের নিচের অংশ নির্দেশিত যোগজে ঋণাত্মক। মোট জ্যামিতিক ক্ষেত্রফলে প্রয়োজনমতো ব্যবধান ভাগ করে পরমমান নিতে হয়।",
+          "pdf_page": 387,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "যোগজের শূন্য ফল মানে ক্ষেত্রফল শূন্য নয়।",
+          "pdf_page": 387,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_6_recall01",
+          "question": "দুই গ্রাফের ক্ষেত্রফলে integrand কী?",
+          "answer": "উপরের ফাংশন−নিচের ফাংশন, উপযুক্ত ব্যবধানে।",
+          "source_pdf_page": 387,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0387.webp",
+      "source_pdf_pages": [
+        387,
+        388
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0387_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0388_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0389_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0390_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0390_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0391_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0391_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রকৃতপক্ষে, বক্ররেখা দ্বারা সীমাবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয়ের প্রচেষ্টা হতে ধারার উদ্ভব এবং এর যোগফলের মান নির্ণয়ের প্রচেষ্টা হতে যোগজের উৎপত্তি।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.11765,
+              0.1701,
+              0.88805,
+              0.34694
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মূখ্য শব্দ বক্ররেখা দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল, বৃত্তের ক্ষেত্রফল, উপবৃত্তের ক্ষেত্রফল।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.12118,
+              0.09302,
+              0.67981,
+              0.11274
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তমান ইউনিটের পাঠ-১ এ যোগজীকরণ ক্ষেত্রফল প্রকাশক, তা আলোচনা করা হয়েছে।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.11765,
+              0.1701,
+              0.88805,
+              0.34694
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যোগফলের সীমারূপে যোগজের সংজ্ঞায়ন সমাকলন বিদ্যাকে একটি প্রায়োগিক ভিত্তির উপর প্রতিষ্টিত করেছে।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.11765,
+              0.1701,
+              0.88805,
+              0.34694
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রকৃতপক্ষে, বক্ররেখা দ্বারা সীমাবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয়ের প্রচেষ্টা হতে ধারার উদ্ভব এবং এর যোগফলের মান নির্ণয়ের প্রচেষ্টা হতে যোগজের উৎপত্তি।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.11765,
+              0.1701,
+              0.88805,
+              0.34694
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মূখ্য শব্দ বক্ররেখা দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল, বৃত্তের ক্ষেত্রফল, উপবৃত্তের ক্ষেত্রফল।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.12118,
+              0.09302,
+              0.67981,
+              0.11274
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তমান ইউনিটের পাঠ-১ এ যোগজীকরণ ক্ষেত্রফল প্রকাশক, তা আলোচনা করা হয়েছে।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.11765,
+              0.1701,
+              0.88805,
+              0.34694
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যোগফলের সীমারূপে যোগজের সংজ্ঞায়ন সমাকলন বিদ্যাকে একটি প্রায়োগিক ভিত্তির উপর প্রতিষ্টিত করেছে।",
+            "pdf_page": 388,
+            "bbox_normalized": [
+              0.11765,
+              0.1701,
+              0.88805,
+              0.34694
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "যোগজের শূন্য ফল মানে ক্ষেত্রফল শূন্য নয়।"
+      ],
+      "memory_cue": "যোগজের শূন্য ফল মানে ক্ষেত্রফল শূন্য নয়।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "নির্দিষ্ট যোগজের সাহায্যে ক্ষেত্রফল সম্পর্কিত সমস্যা সমাধান",
+      "overview_en": "In order to find the total area in the specified sum the position of the graph has to be considered.",
+      "memory_cue_en": "A zero summation means that the area is not zero.",
+      "description_blocks_en": [
+        {
+          "text": "The lower part of the x-axis is negative in the indicated sum. The absolute value is taken by dividing the required interval by the total geometrical area.",
+          "pdf_page": 387,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_6_recall01",
+          "question": "দুই গ্রাফের ক্ষেত্রফলে integrand কী?",
+          "answer": "Upper function−lower function, at appropriate intervals."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Integration by Parts (LIATE)",
+            "bn": "আংশিক যোগজীকরণ (UV)"
+          },
+          "expression": "\\int uv\\,dx = u\\int v\\,dx - \\int\\left(\\frac{du}{dx}\\int v\\,dx\\right)dx",
+          "breakdown": [
+            {
+              "symbol": "u, v",
+              "meaning": {
+                "en": "Chosen by LIATE order",
+                "bn": "LIATE ক্রমে নির্বাচিত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Definite Integral & Area",
+            "bn": "নির্দিষ্ট যোগজ ও ক্ষেত্রফল"
+          },
+          "expression": "\\int_a^b f(x)\\,dx = F(b) - F(a),\\; A = \\int_a^b |y|\\,dx",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Lower and upper limits",
+                "bn": "নিম্ন ও ঊর্ধ্ব সীমা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Basic Indefinite Integrals",
+            "bn": "মৌলিক অনির্দিষ্ট যোগজ"
+          },
+          "expression": "\\int x^n dx = \\frac{x^{n+1}}{n+1}+C,\\; \\int \\frac{1}{x}dx = \\ln|x|+C,\\; \\int e^x dx = e^x+C",
+          "breakdown": [
+            {
+              "symbol": "C",
+              "meaning": {
+                "en": "Integration constant",
+                "bn": "যোগজীকরণ ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Trigonometric Integrals",
+            "bn": "ত্রিকোণমিতিক যোগজ"
+          },
+          "expression": "\\int \\sin x\\,dx = -\\cos x + C,\\; \\int \\cos x\\,dx = \\sin x + C,\\; \\int \\sec^2 x\\,dx = \\tan x + C",
+          "breakdown": [
+            {
+              "symbol": "C",
+              "meaning": {
+                "en": "Constant",
+                "bn": "ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Special Standard Integrals",
+            "bn": "বিশেষ আদর্শ যোগজ"
+          },
+          "expression": "\\int \\frac{dx}{a^2+x^2} = \\frac{1}{a}\\tan^{-1}\\frac{x}{a}+C,\\; \\int \\frac{dx}{\\sqrt{a^2-x^2}} = \\sin^{-1}\\frac{x}{a}+C",
+          "breakdown": [
+            {
+              "symbol": "a",
+              "meaning": {
+                "en": "Non-zero constant",
+                "bn": "অশূন্য ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Logarithmic Standard Integrals",
+            "bn": "লগারিদমিক আদর্শ যোগজ"
+          },
+          "expression": "\\int \\frac{dx}{x^2-a^2} = \\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C,\\; \\int \\frac{f'(x)}{f(x)}dx = \\ln|f(x)|+C",
+          "breakdown": [
+            {
+              "symbol": "f'(x)",
+              "meaning": {
+                "en": "Derivative of denominator",
+                "bn": "হরের অন্তরজ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_6_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-10.1",
+          "statement": {
+            "bn": "যোগজ নির্ণয় করো: ∫ (3x² + e^(2x) + 1/x) dx।",
+            "en": "Evaluate ∫ (3x² + e^(2x) + 1/x) dx."
+          },
+          "hint": {
+            "bn": "প্রতিটি পদে মৌলিক যোগজ সূত্র প্রয়োগ করো।",
+            "en": "Apply basic integration rules term by term."
+          },
+          "solution_steps": {
+            "bn": [
+              "∫ 3x² dx = x³",
+              "∫ e^(2x) dx = ½ e^(2x)",
+              "∫ (1/x) dx = ln|x|"
+            ],
+            "en": [
+              "∫ 3x² dx = x³",
+              "∫ e^(2x) dx = ½ e^(2x)",
+              "∫ (1/x) dx = ln|x|"
+            ]
+          },
+          "answer": {
+            "bn": "x³ + ½ e^(2x) + ln|x| + C",
+            "en": "x³ + ½ e^(2x) + ln|x| + C"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_6_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-10(b)",
+          "statement": {
+            "bn": "মান নির্ণয় করো: ∫₀¹ x e^x dx এবং y = x² ও y = x দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল।",
+            "en": "Evaluate ∫₀¹ x e^x dx and the area bounded by y = x² and y = x."
+          },
+          "hint": {
+            "bn": "আংশিক যোগজীকরণ (UV) ও ∫₀¹ (x - x²) dx ব্যবহার করো।",
+            "en": "Use integration by parts (UV) and ∫₀¹ (x - x²) dx."
+          },
+          "solution_steps": {
+            "bn": [
+              "[x e^x - e^x]₀¹ = (e - e) - (0 - 1) = 1",
+              "Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/6 বর্গ একক"
+            ],
+            "en": [
+              "[x e^x - e^x]₀¹ = (e - e) - (0 - 1) = 1",
+              "Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/6 sq units"
+            ]
+          },
+          "answer": {
+            "bn": "1 এবং 1/6 বর্গ একক",
+            "en": "1 and 1/6 sq units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "10.7",
+      "title": "ব্যবহারিক",
+      "printed_page": 381,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 391,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_1_bn_ch10",
+      "lesson_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_7",
+      "pdf_page_end": 400,
+      "overview": "ট্রাপিজিয়াম সূত্রে ছোট সরলখণ্ড দিয়ে ক্ষেত্রফলের আসন্ন মান বের করা হয়।",
+      "description_blocks": [
+        {
+          "text": "সমান ব্যবধানে ordinate নিয়ে প্রান্তের ও ভেতরের মানের আলাদা ওজন থাকে। ধাপ ছোট করলে মসৃণ ফাংশনে সাধারণত আসন্নতা উন্নত হয়।",
+          "pdf_page": 391,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "এটি আসন্ন মান, সব ক্ষেত্রে নিখুঁত যোগজ নয়।",
+          "pdf_page": 391,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_7_recall01",
+          "question": "সরলরেখার নিচে ট্রাপিজিয়াম সূত্র কেমন ফল দেয়?",
+          "answer": "সঠিক বিন্দু ও গণনায় নির্ভুল ফল।",
+          "source_pdf_page": 391,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_1_bn_ch10_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0391.webp",
+      "source_pdf_pages": [
+        391,
+        392,
+        393,
+        394
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_1_bn_eq_p0391_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0391_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0392_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0393_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0393_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0394_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0394_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0395_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0395_02",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0396_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0397_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0398_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0399_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0400_01",
+        "hsc_bou_higher_math_paper_1_bn_eq_p0400_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ক্ষেত্রফলের আসন্ন মান নির্ণয়ের জন্য ট্রাপিজিয়াম সূত্র (Trapezoidal Rule) গুরুত্বপূর্ণ, যা নিচে আলোচনা করা হলো।",
+            "pdf_page": 391,
+            "bbox_normalized": [
+              0.11765,
+              0.85407,
+              0.87203,
+              0.89858
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ p এবং q এর মধ্যে ফাংশনটির লেখচিত্রে কোথাও কোনো ছেদ নেই।",
+            "pdf_page": 392,
+            "bbox_normalized": [
+              0.11765,
+              0.08682,
+              0.53738,
+              0.24077
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নোট-১: n এর মান যত বেশি হবে h এর মান তত ছোট হবে ফলে ক্ষেত্রফলের আসন্ন মান তত শুদ্ধ হবে।",
+            "pdf_page": 392,
+            "bbox_normalized": [
+              0.11765,
+              0.68615,
+              0.7831,
+              0.72222
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নোট-২: যত সংখ্যক প্রয়োজন তত সংখ্যক কোটির সাহায্যে ক্ষেত্রফল নির্ণয় সম্ভব।",
+            "pdf_page": 392,
+            "bbox_normalized": [
+              0.11765,
+              0.68615,
+              0.7831,
+              0.72222
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রয়োজনীয় উপকরণ: (i) সাদা গ্রাফপেপার, (ii) পেন্সিল, (iii) ইরেজার, (iv) শার্পনার, (v) স্কেল, (vi) সায়েন্টিফিক ক্যালকুলেটর, (vii) গ্রাফিং ক্যালকুলেটর ইত্যাদি।",
+            "pdf_page": 393,
+            "bbox_normalized": [
+              0.11765,
+              0.17729,
+              0.88815,
+              0.23266
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নোট-১: ছয়টি কোটি ব্যবহারের ফলে পাঁচটি ট্রাপিজিয়াম ক্ষেত্র তৈরি হয়।",
+            "pdf_page": 394,
+            "bbox_normalized": [
+              0.11765,
+              0.15805,
+              0.80104,
+              0.19222
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ক্ষেত্রফলের আসন্ন মান নির্ণয়ের জন্য ট্রাপিজিয়াম সূত্র (Trapezoidal Rule) গুরুত্বপূর্ণ, যা নিচে আলোচনা করা হলো।",
+            "pdf_page": 391,
+            "bbox_normalized": [
+              0.11765,
+              0.85407,
+              0.87203,
+              0.89858
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ p এবং q এর মধ্যে ফাংশনটির লেখচিত্রে কোথাও কোনো ছেদ নেই।",
+            "pdf_page": 392,
+            "bbox_normalized": [
+              0.11765,
+              0.08682,
+              0.53738,
+              0.24077
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নোট-১: n এর মান যত বেশি হবে h এর মান তত ছোট হবে ফলে ক্ষেত্রফলের আসন্ন মান তত শুদ্ধ হবে।",
+            "pdf_page": 392,
+            "bbox_normalized": [
+              0.11765,
+              0.68615,
+              0.7831,
+              0.72222
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নোট-২: যত সংখ্যক প্রয়োজন তত সংখ্যক কোটির সাহায্যে ক্ষেত্রফল নির্ণয় সম্ভব।",
+            "pdf_page": 392,
+            "bbox_normalized": [
+              0.11765,
+              0.68615,
+              0.7831,
+              0.72222
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ক্ষেত্রফলের আসন্ন মান নির্ণয়ের জন্য ট্রাপিজিয়াম সূত্র (Trapezoidal Rule) গুরুত্বপূর্ণ, যা নিচে আলোচনা করা হলো।",
+            "pdf_page": 391,
+            "bbox_normalized": [
+              0.11765,
+              0.85407,
+              0.87203,
+              0.89858
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "ক্ষেত্রফলের আসন্ন মান নির্ণয়ের জন্য ট্রাপিজিয়াম সূত্র (Trapezoidal Rule) গুরুত্বপূর্ণ, যা নিচে আলোচনা করা হলো।",
+            "pdf_page": 391,
+            "bbox_normalized": [
+              0.11765,
+              0.85407,
+              0.87203,
+              0.89858
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "এটি আসন্ন মান, সব ক্ষেত্রে নিখুঁত যোগজ নয়।"
+      ],
+      "memory_cue": "এটি আসন্ন মান, সব ক্ষেত্রে নিখুঁত যোগজ নয়।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "practical",
+      "overview_en": "ট্রাপিজিয়াম সূত্রে ছোট সরলখণ্ড দিয়ে ক্ষেত্রফলের আসন্ন মান বের করা হয়।",
+      "memory_cue_en": "This is the approximate value, not perfect summation in all cases.",
+      "description_blocks_en": [
+        {
+          "text": "সমান ব্যবধানে ordinate নিয়ে প্রান্তের ও ভেতরের মানের আলাদা ওজন থাকে। ধাপ ছোট করলে মসৃণ ফাংশনে সাধারণত আসন্নতা উন্নত হয়।",
+          "pdf_page": 391,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_7_recall01",
+          "question": "How does the trapezium formula yield results under a straight line?",
+          "answer": "সঠিক বিন্দু ও গণনায় নির্ভুল ফল।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Definite Integral & Area",
+            "bn": "নির্দিষ্ট যোগজ ও ক্ষেত্রফল"
+          },
+          "expression": "\\int_a^b f(x)\\,dx = F(b) - F(a),\\; A = \\int_a^b |y|\\,dx",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Lower and upper limits",
+                "bn": "নিম্ন ও ঊর্ধ্ব সীমা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Basic Indefinite Integrals",
+            "bn": "মৌলিক অনির্দিষ্ট যোগজ"
+          },
+          "expression": "\\int x^n dx = \\frac{x^{n+1}}{n+1}+C,\\; \\int \\frac{1}{x}dx = \\ln|x|+C,\\; \\int e^x dx = e^x+C",
+          "breakdown": [
+            {
+              "symbol": "C",
+              "meaning": {
+                "en": "Integration constant",
+                "bn": "যোগজীকরণ ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Trigonometric Integrals",
+            "bn": "ত্রিকোণমিতিক যোগজ"
+          },
+          "expression": "\\int \\sin x\\,dx = -\\cos x + C,\\; \\int \\cos x\\,dx = \\sin x + C,\\; \\int \\sec^2 x\\,dx = \\tan x + C",
+          "breakdown": [
+            {
+              "symbol": "C",
+              "meaning": {
+                "en": "Constant",
+                "bn": "ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Special Standard Integrals",
+            "bn": "বিশেষ আদর্শ যোগজ"
+          },
+          "expression": "\\int \\frac{dx}{a^2+x^2} = \\frac{1}{a}\\tan^{-1}\\frac{x}{a}+C,\\; \\int \\frac{dx}{\\sqrt{a^2-x^2}} = \\sin^{-1}\\frac{x}{a}+C",
+          "breakdown": [
+            {
+              "symbol": "a",
+              "meaning": {
+                "en": "Non-zero constant",
+                "bn": "অশূন্য ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Logarithmic Standard Integrals",
+            "bn": "লগারিদমিক আদর্শ যোগজ"
+          },
+          "expression": "\\int \\frac{dx}{x^2-a^2} = \\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C,\\; \\int \\frac{f'(x)}{f(x)}dx = \\ln|f(x)|+C",
+          "breakdown": [
+            {
+              "symbol": "f'(x)",
+              "meaning": {
+                "en": "Derivative of denominator",
+                "bn": "হরের অন্তরজ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Integration by Parts (LIATE)",
+            "bn": "আংশিক যোগজীকরণ (UV)"
+          },
+          "expression": "\\int uv\\,dx = u\\int v\\,dx - \\int\\left(\\frac{du}{dx}\\int v\\,dx\\right)dx",
+          "breakdown": [
+            {
+              "symbol": "u, v",
+              "meaning": {
+                "en": "Chosen by LIATE order",
+                "bn": "LIATE ক্রমে নির্বাচিত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_7_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-10.1",
+          "statement": {
+            "bn": "যোগজ নির্ণয় করো: ∫ (3x² + e^(2x) + 1/x) dx।",
+            "en": "Evaluate ∫ (3x² + e^(2x) + 1/x) dx."
+          },
+          "hint": {
+            "bn": "প্রতিটি পদে মৌলিক যোগজ সূত্র প্রয়োগ করো।",
+            "en": "Apply basic integration rules term by term."
+          },
+          "solution_steps": {
+            "bn": [
+              "∫ 3x² dx = x³",
+              "∫ e^(2x) dx = ½ e^(2x)",
+              "∫ (1/x) dx = ln|x|"
+            ],
+            "en": [
+              "∫ 3x² dx = x³",
+              "∫ e^(2x) dx = ½ e^(2x)",
+              "∫ (1/x) dx = ln|x|"
+            ]
+          },
+          "answer": {
+            "bn": "x³ + ½ e^(2x) + ln|x| + C",
+            "en": "x³ + ½ e^(2x) + ln|x| + C"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_1_bn_lesson_10_7_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-10(b)",
+          "statement": {
+            "bn": "মান নির্ণয় করো: ∫₀¹ x e^x dx এবং y = x² ও y = x দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল।",
+            "en": "Evaluate ∫₀¹ x e^x dx and the area bounded by y = x² and y = x."
+          },
+          "hint": {
+            "bn": "আংশিক যোগজীকরণ (UV) ও ∫₀¹ (x - x²) dx ব্যবহার করো।",
+            "en": "Use integration by parts (UV) and ∫₀¹ (x - x²) dx."
+          },
+          "solution_steps": {
+            "bn": [
+              "[x e^x - e^x]₀¹ = (e - e) - (0 - 1) = 1",
+              "Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/6 বর্গ একক"
+            ],
+            "en": [
+              "[x e^x - e^x]₀¹ = (e - e) - (0 - 1) = 1",
+              "Area = ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/6 sq units"
+            ]
+          },
+          "answer": {
+            "bn": "1 এবং 1/6 বর্গ একক",
+            "en": "1 and 1/6 sq units"
+          }
+        }
+      ]
+    }
+  ]
+}

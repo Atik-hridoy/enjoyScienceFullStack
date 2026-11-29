@@ -1,0 +1,1228 @@
+{
+  "chapter_id": "ssc_higher_math_bn_2026_ch03",
+  "number": "3",
+  "title": "জ্যামিতি",
+  "pdf_page_start": 68,
+  "pdf_page_end": 86,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "title_en": "Geometry",
+  "key_formulas": [
+    "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+    "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+    "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2"
+  ],
+  "book_id": "ssc_higher_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch03_concept01",
+      "chapter_id": "ssc_higher_math_bn_2026_ch03",
+      "number": "3.1",
+      "title": "পিথাগোরাস, লম্ব অভিক্ষেপ ও অ্যাপোলোনিয়াসের উপপাদ্য",
+      "pdf_page_start": 68,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 86,
+      "overview": "পিথাগোরাস ও তার বিস্তৃতি বাহু, কোণ এবং লম্ব অভিক্ষেপের সম্পর্ক দেয়।",
+      "description_blocks": [
+        {
+          "text": "সমকোণে c²=a²+b²। অন্য কোণে লম্ব অভিক্ষেপ এবং অ্যাপোলোনিয়াসের উপপাদ্যে মধ্যমার দৈর্ঘ্যসহ বাহুর সম্পর্ক পাওয়া যায়।",
+          "pdf_page": 68,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সমকোণ, অভিক্ষেপ ও মধ্যমার শর্ত আলাদা।",
+          "pdf_page": 68,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "৯ FY অভিক্ষেপের ধারণা ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 68
+        },
+        {
+          "text": "৯ পিথাগোরাসের উপপাদ্যের উপর ভিত্তি করে প্রদত্ত উপপাদ্যগুলো প্রমাণ ও প্রয়োগ করতে পারবে;",
+          "pdf_page": 68
+        },
+        {
+          "text": "> ত্রিভুজের পরিকেন্দ্র, ভরকেন্দ্র ও লম্ববিন্দু সম্পর্কিত উপপাদ্যগুলো প্রমাণ ও প্রয়োগ করতে পারবে;",
+          "pdf_page": 68
+        },
+        {
+          "text": "» ত্রন্মগুপ্তের উপপাদ্য প্রমাণ ও প্রয়োগ করতে পারবে;",
+          "pdf_page": 68
+        },
+        {
+          "text": "৯» টলেমির উপপাদ্য প্রমাণ ও প্রয়োগ করতে পারবে।",
+          "pdf_page": 68
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch03_concept01_recall01",
+          "question": "সমকোণী ত্রিভুজে লম্ব বাহু ৩ ও ৪ হলে অতিভুজ কত?",
+          "answer": "৫।",
+          "source_pdf_page": 68,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0068.webp",
+      "source_pdf_pages": [
+        68,
+        70,
+        76
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0069_01",
+        "ssc_higher_math_bn_2026_eq_p0069_02",
+        "ssc_higher_math_bn_2026_eq_p0070_01",
+        "ssc_higher_math_bn_2026_eq_p0071_01",
+        "ssc_higher_math_bn_2026_eq_p0071_02",
+        "ssc_higher_math_bn_2026_eq_p0072_01",
+        "ssc_higher_math_bn_2026_eq_p0072_02",
+        "ssc_higher_math_bn_2026_eq_p0073_01",
+        "ssc_higher_math_bn_2026_eq_p0073_02",
+        "ssc_higher_math_bn_2026_eq_p0073_03",
+        "ssc_higher_math_bn_2026_eq_p0074_01",
+        "ssc_higher_math_bn_2026_eq_p0074_02",
+        "ssc_higher_math_bn_2026_eq_p0075_01",
+        "ssc_higher_math_bn_2026_eq_p0075_02",
+        "ssc_higher_math_bn_2026_eq_p0077_01",
+        "ssc_higher_math_bn_2026_eq_p0077_02",
+        "ssc_higher_math_bn_2026_eq_p0078_01",
+        "ssc_higher_math_bn_2026_eq_p0078_02",
+        "ssc_higher_math_bn_2026_eq_p0079_01",
+        "ssc_higher_math_bn_2026_eq_p0081_01",
+        "ssc_higher_math_bn_2026_eq_p0082_01",
+        "ssc_higher_math_bn_2026_eq_p0083_01",
+        "ssc_higher_math_bn_2026_eq_p0083_02",
+        "ssc_higher_math_bn_2026_eq_p0084_01",
+        "ssc_higher_math_bn_2026_eq_p0084_02",
+        "ssc_higher_math_bn_2026_eq_p0084_03",
+        "ssc_higher_math_bn_2026_eq_p0085_01",
+        "ssc_higher_math_bn_2026_eq_p0085_02",
+        "ssc_higher_math_bn_2026_eq_p0086_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এই উপপাদ্যটি তার নামানুসারে পিথাগোরাসের উপপাদ্য বলে পরিচিত।",
+            "pdf_page": 68,
+            "bbox_normalized": [
+              0.1,
+              0.76053,
+              0.9,
+              0.89947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই .4/13/ রেখাংশই হচ্ছে XY রেখার উপর AB রেখাংশের লম্ব অভিক্ষেপ।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.1,
+              0.54579,
+              0.9,
+              0.73158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই 41 রেখাংশকে XY রেখার উপর AB রেখাংশের লম্ব অভিক্ষেপ বলা হয়।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.1,
+              0.54579,
+              0.9,
+              0.73158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিন্দুর লম্ব অভিক্ষেপ (Orthogonal Projection of a Point): কোনো নির্দিষ্ট সরলরেখার উপর কোনো বিন্দুর ay অভিক্ষেপ বলতে সেই বিন্দু থেকে Ue নির্দিষ্ট রেখার উপর অঙ্কিত লম্বের পাদবিন্দুকে বুঝায়।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.10276,
+              0.24895,
+              0.89931,
+              0.36421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা এ ধারণা থেকে বলতে পারি কোনো সরলরেখার উপর Ty যেকোনো সরলরেখার Ty অভিক্ষেপ একটি বিন্দু।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.1,
+              0.54579,
+              0.9,
+              0.73158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক) অনুরুপ কোণগুলো সমান হয় এবং খ) অনুরুপ দুইটি বাহুর অনুপাত সমান হয় তবে বহুভুজ দুটিকে সদৃশ (similar) বহুভুজ বলা হয়।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.10069,
+              0.37789,
+              0.61793,
+              0.50158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এই উপপাদ্যটি তার নামানুসারে পিথাগোরাসের উপপাদ্য বলে পরিচিত।",
+            "pdf_page": 68,
+            "bbox_normalized": [
+              0.1,
+              0.76053,
+              0.9,
+              0.89947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই .4/13/ রেখাংশই হচ্ছে XY রেখার উপর AB রেখাংশের লম্ব অভিক্ষেপ।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.1,
+              0.54579,
+              0.9,
+              0.73158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাই 41 রেখাংশকে XY রেখার উপর AB রেখাংশের লম্ব অভিক্ষেপ বলা হয়।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.1,
+              0.54579,
+              0.9,
+              0.73158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিন্দুর লম্ব অভিক্ষেপ (Orthogonal Projection of a Point): কোনো নির্দিষ্ট সরলরেখার উপর কোনো বিন্দুর ay অভিক্ষেপ বলতে সেই বিন্দু থেকে Ue নির্দিষ্ট রেখার উপর অঙ্কিত লম্বের পাদবিন্দুকে বুঝায়।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.10276,
+              0.24895,
+              0.89931,
+              0.36421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এই উপপাদ্যটি তার নামানুসারে পিথাগোরাসের উপপাদ্য বলে পরিচিত।",
+            "pdf_page": 68,
+            "bbox_normalized": [
+              0.1,
+              0.76053,
+              0.9,
+              0.89947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই .4/13/ রেখাংশই হচ্ছে XY রেখার উপর AB রেখাংশের লম্ব অভিক্ষেপ।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.1,
+              0.54579,
+              0.9,
+              0.73158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিন্দুর লম্ব অভিক্ষেপ (Orthogonal Projection of a Point): কোনো নির্দিষ্ট সরলরেখার উপর কোনো বিন্দুর ay অভিক্ষেপ বলতে সেই বিন্দু থেকে Ue নির্দিষ্ট রেখার উপর অঙ্কিত লম্বের পাদবিন্দুকে বুঝায়।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.10276,
+              0.24895,
+              0.89931,
+              0.36421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা এ ধারণা থেকে বলতে পারি কোনো সরলরেখার উপর Ty যেকোনো সরলরেখার Ty অভিক্ষেপ একটি বিন্দু।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.1,
+              0.54579,
+              0.9,
+              0.73158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "original_index_title": "রেখাংশের অনুপাত",
+      "editorial_key_points": [
+        "সমকোণ, অভিক্ষেপ ও মধ্যমার শর্ত আলাদা।"
+      ],
+      "memory_cue": "সমকোণ, অভিক্ষেপ ও মধ্যমার শর্ত আলাদা।",
+      "formula_ids": [
+        "pythagoras"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Pythagoras, Perpendicular Projection and Apollonius' Theorem",
+      "overview_en": "পিথাগোরাস ও তার বিস্তৃতি বাহু, কোণ এবং লম্ব অভিক্ষেপের সম্পর্ক দেয়।",
+      "memory_cue_en": "সমকোণ, অভিক্ষেপ ও মধ্যমার শর্ত আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "সমকোণে c²=a²+b²। অন্য কোণে লম্ব অভিক্ষেপ এবং অ্যাপোলোনিয়াসের উপপাদ্যে মধ্যমার দৈর্ঘ্যসহ বাহুর সম্পর্ক পাওয়া যায়।",
+          "pdf_page": 68,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch03_concept01_recall01",
+          "question": "If the perpendicular sides of a right triangle are 3 and 4, what is the hypotenuse?",
+          "answer": "5."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Quadrilateral & Circle Area",
+            "bn": "চতুর্ভুজ ও বৃত্তের ক্ষেত্রফল"
+          },
+          "expression": "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+          "breakdown": [
+            {
+              "symbol": "d_1, d_2, r",
+              "meaning": {
+                "en": "Diagonals and radius",
+                "bn": "কর্ণ ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "3D Solid Volumes & Areas",
+            "bn": "ঘনবস্তুর আয়তন ও পৃষ্ঠতল"
+          },
+          "expression": "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2",
+          "breakdown": [
+            {
+              "symbol": "r, h",
+              "meaning": {
+                "en": "Radius and height",
+                "bn": "ব্যাসার্ধ ও উচ্চতা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Triangle Area Formulas",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch03_concept01_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-16.1",
+          "statement": {
+            "bn": "একটি ত্রিভুজের বাহুগুলো 5 cm, 12 cm ও 13 cm হলে ক্ষেত্রফল কত? এবং r=7 cm, h=10 cm সিলিন্ডারের আয়তন কত?",
+            "en": "Find the area of a triangle with sides 5 cm, 12 cm, 13 cm, and the volume of a cylinder with r=7 cm, h=10 cm."
+          },
+          "hint": {
+            "bn": "5²+12²=13² (সমকোণী) এবং V = πr²h।",
+            "en": "Note 5²+12²=13² (right triangle) and V = πr²h."
+          },
+          "solution_steps": {
+            "bn": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ],
+            "en": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ]
+          },
+          "answer": {
+            "bn": "30 cm² এবং 1539.38 cm³",
+            "en": "30 cm² and 1539.38 cm³"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch03_concept02",
+      "chapter_id": "ssc_higher_math_bn_2026_ch03",
+      "number": "3.2",
+      "title": "বৃত্তসংক্রান্ত উপপাদ্য",
+      "pdf_page_start": 68,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 86,
+      "overview": "ত্রিভুজ ও বৃত্তের কিছু সম্পর্ক সদৃশতা দিয়ে প্রমাণ করা যায়।",
+      "description_blocks": [
+        {
+          "text": "অনুরূপ কোণ ও বাহু চিহ্নিত করে অনুপাত লেখো। ছেদক জ্যা বা স্পর্শক-ছেদকের গুণফল সম্পর্কে রেখাংশের অবস্থান গুরুত্বপূর্ণ।",
+          "pdf_page": 68,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সদৃশ ত্রিভুজ খুঁজে গুণফল সম্পর্ক বের করো।",
+          "pdf_page": 68,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "৯ FY অভিক্ষেপের ধারণা ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 68
+        },
+        {
+          "text": "৯ পিথাগোরাসের উপপাদ্যের উপর ভিত্তি করে প্রদত্ত উপপাদ্যগুলো প্রমাণ ও প্রয়োগ করতে পারবে;",
+          "pdf_page": 68
+        },
+        {
+          "text": "> ত্রিভুজের পরিকেন্দ্র, ভরকেন্দ্র ও লম্ববিন্দু সম্পর্কিত উপপাদ্যগুলো প্রমাণ ও প্রয়োগ করতে পারবে;",
+          "pdf_page": 68
+        },
+        {
+          "text": "» ত্রন্মগুপ্তের উপপাদ্য প্রমাণ ও প্রয়োগ করতে পারবে;",
+          "pdf_page": 68
+        },
+        {
+          "text": "৯» টলেমির উপপাদ্য প্রমাণ ও প্রয়োগ করতে পারবে।",
+          "pdf_page": 68
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch03_concept02_recall01",
+          "question": "বৃত্তের ভেতরে দুই জ্যা ছেদ করলে কী সম্পর্ক?",
+          "answer": "প্রতিটি জ্যার দুই অংশের গুণফল সমান।",
+          "source_pdf_page": 68,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0068.webp",
+      "source_pdf_pages": [
+        68,
+        70,
+        73,
+        77
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0069_01",
+        "ssc_higher_math_bn_2026_eq_p0069_02",
+        "ssc_higher_math_bn_2026_eq_p0070_01",
+        "ssc_higher_math_bn_2026_eq_p0071_01",
+        "ssc_higher_math_bn_2026_eq_p0071_02",
+        "ssc_higher_math_bn_2026_eq_p0072_01",
+        "ssc_higher_math_bn_2026_eq_p0072_02",
+        "ssc_higher_math_bn_2026_eq_p0073_01",
+        "ssc_higher_math_bn_2026_eq_p0073_02",
+        "ssc_higher_math_bn_2026_eq_p0073_03",
+        "ssc_higher_math_bn_2026_eq_p0074_01",
+        "ssc_higher_math_bn_2026_eq_p0074_02",
+        "ssc_higher_math_bn_2026_eq_p0075_01",
+        "ssc_higher_math_bn_2026_eq_p0075_02",
+        "ssc_higher_math_bn_2026_eq_p0077_01",
+        "ssc_higher_math_bn_2026_eq_p0077_02",
+        "ssc_higher_math_bn_2026_eq_p0078_01",
+        "ssc_higher_math_bn_2026_eq_p0078_02",
+        "ssc_higher_math_bn_2026_eq_p0079_01",
+        "ssc_higher_math_bn_2026_eq_p0081_01",
+        "ssc_higher_math_bn_2026_eq_p0082_01",
+        "ssc_higher_math_bn_2026_eq_p0083_01",
+        "ssc_higher_math_bn_2026_eq_p0083_02",
+        "ssc_higher_math_bn_2026_eq_p0084_01",
+        "ssc_higher_math_bn_2026_eq_p0084_02",
+        "ssc_higher_math_bn_2026_eq_p0084_03",
+        "ssc_higher_math_bn_2026_eq_p0085_01",
+        "ssc_higher_math_bn_2026_eq_p0085_02",
+        "ssc_higher_math_bn_2026_eq_p0086_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এই উপপাদ্যটি তার নামানুসারে পিথাগোরাসের উপপাদ্য বলে পরিচিত।",
+            "pdf_page": 68,
+            "bbox_normalized": [
+              0.1,
+              0.76053,
+              0.9,
+              0.89947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিন্দুর লম্ব অভিক্ষেপ (Orthogonal Projection of a Point): কোনো নির্দিষ্ট সরলরেখার উপর কোনো বিন্দুর ay অভিক্ষেপ বলতে সেই বিন্দু থেকে Ue নির্দিষ্ট রেখার উপর অঙ্কিত লম্বের পাদবিন্দুকে বুঝায়।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.10276,
+              0.24895,
+              0.89931,
+              0.36421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই .4/13/ রেখাংশই হচ্ছে XY রেখার উপর AB রেখাংশের লম্ব অভিক্ষেপ।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.1,
+              0.54579,
+              0.9,
+              0.73158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচের উপপাদ্যটি এ্যাপোলোনিয়াস (জন্ম RBI ২৪০-ৃত্যু RRIF ১৯০) কর্তৃক বর্ণিত বলে এটি আ্যাপোলোনিয়াসের উপপাদ্য নামে পরিচিত।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.10138,
+              0.27579,
+              0.89655,
+              0.34632
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুটি ত্রিভুজের সদৃশতা সম্পর্কিত কয়েকটি উপপাদ্যের সংক্ষিপ্ত বর্ণনা দেওয়া হলো।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.10069,
+              0.17263,
+              0.78621,
+              0.23
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপপাদ্য ৭. দুটি ত্রিভুজের বাহুগুলো পরস্পরের সমানুপাতিক হলে অনুরুপ বাহুগুলোর বিপরীত কোণগুলো পরস্পর সমান হয়।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.10276,
+              0.62632,
+              0.89724,
+              0.67474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এই উপপাদ্যটি তার নামানুসারে পিথাগোরাসের উপপাদ্য বলে পরিচিত।",
+            "pdf_page": 68,
+            "bbox_normalized": [
+              0.1,
+              0.76053,
+              0.9,
+              0.89947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিন্দুর লম্ব অভিক্ষেপ (Orthogonal Projection of a Point): কোনো নির্দিষ্ট সরলরেখার উপর কোনো বিন্দুর ay অভিক্ষেপ বলতে সেই বিন্দু থেকে Ue নির্দিষ্ট রেখার উপর অঙ্কিত লম্বের পাদবিন্দুকে বুঝায়।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.10276,
+              0.24895,
+              0.89931,
+              0.36421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই .4/13/ রেখাংশই হচ্ছে XY রেখার উপর AB রেখাংশের লম্ব অভিক্ষেপ।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.1,
+              0.54579,
+              0.9,
+              0.73158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচের উপপাদ্যটি এ্যাপোলোনিয়াস (জন্ম RBI ২৪০-ৃত্যু RRIF ১৯০) কর্তৃক বর্ণিত বলে এটি আ্যাপোলোনিয়াসের উপপাদ্য নামে পরিচিত।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.10138,
+              0.27579,
+              0.89655,
+              0.34632
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এই উপপাদ্যটি তার নামানুসারে পিথাগোরাসের উপপাদ্য বলে পরিচিত।",
+            "pdf_page": 68,
+            "bbox_normalized": [
+              0.1,
+              0.76053,
+              0.9,
+              0.89947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিন্দুর লম্ব অভিক্ষেপ (Orthogonal Projection of a Point): কোনো নির্দিষ্ট সরলরেখার উপর কোনো বিন্দুর ay অভিক্ষেপ বলতে সেই বিন্দু থেকে Ue নির্দিষ্ট রেখার উপর অঙ্কিত লম্বের পাদবিন্দুকে বুঝায়।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.10276,
+              0.24895,
+              0.89931,
+              0.36421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এই .4/13/ রেখাংশই হচ্ছে XY রেখার উপর AB রেখাংশের লম্ব অভিক্ষেপ।",
+            "pdf_page": 70,
+            "bbox_normalized": [
+              0.1,
+              0.54579,
+              0.9,
+              0.73158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচের উপপাদ্যটি এ্যাপোলোনিয়াস (জন্ম RBI ২৪০-ৃত্যু RRIF ১৯০) কর্তৃক বর্ণিত বলে এটি আ্যাপোলোনিয়াসের উপপাদ্য নামে পরিচিত।",
+            "pdf_page": 73,
+            "bbox_normalized": [
+              0.10138,
+              0.27579,
+              0.89655,
+              0.34632
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুটি ত্রিভুজের সদৃশতা সম্পর্কিত কয়েকটি উপপাদ্যের সংক্ষিপ্ত বর্ণনা দেওয়া হলো।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.10069,
+              0.17263,
+              0.78621,
+              0.23
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "উপপাদ্য ৭. দুটি ত্রিভুজের বাহুগুলো পরস্পরের সমানুপাতিক হলে অনুরুপ বাহুগুলোর বিপরীত কোণগুলো পরস্পর সমান হয়।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.10276,
+              0.62632,
+              0.89724,
+              0.67474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "সদৃশ ত্রিভুজ খুঁজে গুণফল সম্পর্ক বের করো।"
+      ],
+      "memory_cue": "সদৃশ ত্রিভুজ খুঁজে গুণফল সম্পর্ক বের করো।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "বৃত্তসংক্রান্ত উপপাদ্য",
+      "overview_en": "ত্রিভুজ ও বৃত্তের কিছু সম্পর্ক সদৃশতা দিয়ে প্রমাণ করা যায়।",
+      "memory_cue_en": "Find similar triangles and find the product relationship.",
+      "description_blocks_en": [
+        {
+          "text": "অনুরূপ কোণ ও বাহু চিহ্নিত করে অনুপাত লেখো। ছেদক জ্যা বা স্পর্শক-ছেদকের গুণফল সম্পর্কে রেখাংশের অবস্থান গুরুত্বপূর্ণ।",
+          "pdf_page": 68,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch03_concept02_recall01",
+          "question": "বৃত্তের ভেতরে দুই জ্যা ছেদ করলে কী সম্পর্ক?",
+          "answer": "প্রতিটি জ্যার দুই অংশের গুণফল সমান।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Standard Circle Equation",
+            "bn": "বৃত্তের প্রমিত সমীকরণ"
+          },
+          "expression": "(x - h)^2 + (y - k)^2 = r^2",
+          "breakdown": [
+            {
+              "symbol": "(h, k), r",
+              "meaning": {
+                "en": "Center and radius",
+                "bn": "কেন্দ্র ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "General Circle Equation",
+            "bn": "বৃত্তের সাধারণ সমীকরণ"
+          },
+          "expression": "x^2 + y^2 + 2gx + 2fy + c = 0,\\; C(-g,-f),\\; r = \\sqrt{g^2+f^2-c}",
+          "breakdown": [
+            {
+              "symbol": "g, f, c",
+              "meaning": {
+                "en": "Circle constants",
+                "bn": "বৃত্তের ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Diameter Form of Circle",
+            "bn": "ব্যাসের প্রান্তবিন্দু দ্বারা বৃত্ত"
+          },
+          "expression": "(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Endpoints of diameter",
+                "bn": "ব্যাসের প্রান্তবিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Tangent & Length of Tangent",
+            "bn": "স্পর্শক ও স্পর্শকের দৈর্ঘ্য"
+          },
+          "expression": "t = \\sqrt{x_1^2 + y_1^2 + 2gx_1 + 2fy_1 + c},\\; xx_1 + yy_1 = r^2",
+          "breakdown": [
+            {
+              "symbol": "(x_1, y_1)",
+              "meaning": {
+                "en": "External or contact point",
+                "bn": "বহিঃস্থ বা স্পর্শ বিন্দু"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch03_concept02_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-5.1",
+          "statement": {
+            "bn": "x² + y² - 6x + 8y - 11 = 0 বৃত্তের কেন্দ্র ও ব্যাসার্ধ নির্ণয় করো।",
+            "en": "Find the center and radius of the circle x² + y² - 6x + 8y - 11 = 0."
+          },
+          "hint": {
+            "bn": "2g = -6, 2f = 8, c = -11 তুলনা করো।",
+            "en": "Compare with 2g = -6, 2f = 8, c = -11."
+          },
+          "solution_steps": {
+            "bn": [
+              "g = -3, f = 4 ⇒ কেন্দ্র (-g, -f) = (3, -4)",
+              "r = √(g² + f² - c) = √(9 + 16 + 11) = √36 = 6"
+            ],
+            "en": [
+              "g = -3, f = 4 ⇒ Center (-g, -f) = (3, -4)",
+              "r = √(g² + f² - c) = √(9 + 16 + 11) = √36 = 6"
+            ]
+          },
+          "answer": {
+            "bn": "কেন্দ্র (3, -4), ব্যাসার্ধ 6",
+            "en": "Center (3, -4), Radius 6"
+          }
+        },
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch03_concept02_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-5(b)",
+          "statement": {
+            "bn": "(2, 3) ও (-4, 5) বিন্দুদ্বয়ের সংযোগ রেখাকে ব্যাস ধরে অঙ্কিত বৃত্তের সমীকরণ নির্ণয় করো।",
+            "en": "Find the equation of the circle with diameter endpoints (2, 3) and (-4, 5)."
+          },
+          "hint": {
+            "bn": "(x - x₁)(x - x₂) + (y - y₁)(y - y₂) = 0",
+            "en": "Use (x - x₁)(x - x₂) + (y - y₁)(y - y₂) = 0"
+          },
+          "solution_steps": {
+            "bn": [
+              "(x - 2)(x + 4) + (y - 3)(y - 5) = 0",
+              "x² + 2x - 8 + y² - 8y + 15 = 0 ⇒ x² + y² + 2x - 8y + 7 = 0"
+            ],
+            "en": [
+              "(x - 2)(x + 4) + (y - 3)(y - 5) = 0",
+              "x² + 2x - 8 + y² - 8y + 15 = 0 ⇒ x² + y² + 2x - 8y + 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "x² + y² + 2x - 8y + 7 = 0",
+            "en": "x² + y² + 2x - 8y + 7 = 0"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch03_concept03",
+      "chapter_id": "ssc_higher_math_bn_2026_ch03",
+      "number": "3.3",
+      "title": "সদৃশ ত্রিভুজ",
+      "pdf_page_start": 68,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 86,
+      "overview": "সদৃশ ত্রিভুজে অনুরূপ কোণ সমান ও বাহুর অনুপাত ধ্রুব।",
+      "description_blocks": [
+        {
+          "text": "AA, SAS-এর অনুপাত বা SSS-এর অনুপাত দিয়ে সদৃশতা পরীক্ষা করা যায়। অনুরূপ শীর্ষের ক্রম বদলালে অনুপাত ভুল হয়।",
+          "pdf_page": 68,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "একই অনুরূপ ক্রম ধরে সমীকরণ।",
+          "pdf_page": 68,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "৯ FY অভিক্ষেপের ধারণা ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 68
+        },
+        {
+          "text": "৯ পিথাগোরাসের উপপাদ্যের উপর ভিত্তি করে প্রদত্ত উপপাদ্যগুলো প্রমাণ ও প্রয়োগ করতে পারবে;",
+          "pdf_page": 68
+        },
+        {
+          "text": "> ত্রিভুজের পরিকেন্দ্র, ভরকেন্দ্র ও লম্ববিন্দু সম্পর্কিত উপপাদ্যগুলো প্রমাণ ও প্রয়োগ করতে পারবে;",
+          "pdf_page": 68
+        },
+        {
+          "text": "» ত্রন্মগুপ্তের উপপাদ্য প্রমাণ ও প্রয়োগ করতে পারবে;",
+          "pdf_page": 68
+        },
+        {
+          "text": "৯» টলেমির উপপাদ্য প্রমাণ ও প্রয়োগ করতে পারবে।",
+          "pdf_page": 68
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch03_concept03_recall01",
+          "question": "দুটি ত্রিভুজে দুই জোড়া কোণ সমান হলে কী বলা যায়?",
+          "answer": "তারা সদৃশ।",
+          "source_pdf_page": 68,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch03_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0068.webp",
+      "source_pdf_pages": [
+        68,
+        76,
+        77
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0069_01",
+        "ssc_higher_math_bn_2026_eq_p0069_02",
+        "ssc_higher_math_bn_2026_eq_p0070_01",
+        "ssc_higher_math_bn_2026_eq_p0071_01",
+        "ssc_higher_math_bn_2026_eq_p0071_02",
+        "ssc_higher_math_bn_2026_eq_p0072_01",
+        "ssc_higher_math_bn_2026_eq_p0072_02",
+        "ssc_higher_math_bn_2026_eq_p0073_01",
+        "ssc_higher_math_bn_2026_eq_p0073_02",
+        "ssc_higher_math_bn_2026_eq_p0073_03",
+        "ssc_higher_math_bn_2026_eq_p0074_01",
+        "ssc_higher_math_bn_2026_eq_p0074_02",
+        "ssc_higher_math_bn_2026_eq_p0075_01",
+        "ssc_higher_math_bn_2026_eq_p0075_02",
+        "ssc_higher_math_bn_2026_eq_p0077_01",
+        "ssc_higher_math_bn_2026_eq_p0077_02",
+        "ssc_higher_math_bn_2026_eq_p0078_01",
+        "ssc_higher_math_bn_2026_eq_p0078_02",
+        "ssc_higher_math_bn_2026_eq_p0079_01",
+        "ssc_higher_math_bn_2026_eq_p0081_01",
+        "ssc_higher_math_bn_2026_eq_p0082_01",
+        "ssc_higher_math_bn_2026_eq_p0083_01",
+        "ssc_higher_math_bn_2026_eq_p0083_02",
+        "ssc_higher_math_bn_2026_eq_p0084_01",
+        "ssc_higher_math_bn_2026_eq_p0084_02",
+        "ssc_higher_math_bn_2026_eq_p0084_03",
+        "ssc_higher_math_bn_2026_eq_p0085_01",
+        "ssc_higher_math_bn_2026_eq_p0085_02",
+        "ssc_higher_math_bn_2026_eq_p0086_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "শিক্ষার্থীদের সুবিধার্থে ত্রিভুজের সদৃশতা সম্পর্কে সংক্ষেপে আলোচনা করা হলো।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.1,
+              0.15895,
+              0.9,
+              0.25421
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক) দুটি ত্রিভুজ সদৃশকোণী হলে সমান কোণ দুটিকে অনুরুপ কোণ এবং অনুরূপ কোণের বিপরীত বাহু দুটিকে অনুরুপ বাহু ধরা হয়।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.11655,
+              0.84947,
+              0.9,
+              0.89895
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোণের ক্ষেত্রে সদৃশতা: সমান সংখ্যক বাহুবিশিষ্ট দুটি বহুভূজের একটির কোণগুলো যদি যথাক্রমে অপরটির কোণগুলোর সমান হয়, তবে বহুভুজ দুইটিকে সদৃশকোণী বহুভুজ বলা হয়।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.10138,
+              0.26211,
+              0.89862,
+              0.31105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুটি ত্রিভুজের সদৃশতা সম্পর্কিত কয়েকটি উপপাদ্যের সংক্ষিপ্ত বর্ণনা দেওয়া হলো।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.10069,
+              0.17263,
+              0.78621,
+              0.23
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুসিদ্ধান্ত ১. দুটি ত্রিভুজ সদৃশকোণী হলে, তারা সদৃশ হয়।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.10069,
+              0.48,
+              0.89793,
+              0.62053
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মন্তব্য: দুইটি ত্রিভুজের একটির দুই কোণ অপরটির দুই কোণের সমান হলে ত্রিভুজ দুটি সদৃশকোণী এবং এর ফলে এগুলো সদৃশ হয়।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.10069,
+              0.48,
+              0.89793,
+              0.62053
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "শিক্ষার্থীদের সুবিধার্থে ত্রিভুজের সদৃশতা সম্পর্কে সংক্ষেপে আলোচনা করা হলো।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.1,
+              0.15895,
+              0.9,
+              0.25421
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক) দুটি ত্রিভুজ সদৃশকোণী হলে সমান কোণ দুটিকে অনুরুপ কোণ এবং অনুরূপ কোণের বিপরীত বাহু দুটিকে অনুরুপ বাহু ধরা হয়।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.11655,
+              0.84947,
+              0.9,
+              0.89895
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোণের ক্ষেত্রে সদৃশতা: সমান সংখ্যক বাহুবিশিষ্ট দুটি বহুভূজের একটির কোণগুলো যদি যথাক্রমে অপরটির কোণগুলোর সমান হয়, তবে বহুভুজ দুইটিকে সদৃশকোণী বহুভুজ বলা হয়।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.10138,
+              0.26211,
+              0.89862,
+              0.31105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুটি ত্রিভুজের সদৃশতা সম্পর্কিত কয়েকটি উপপাদ্যের সংক্ষিপ্ত বর্ণনা দেওয়া হলো।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.10069,
+              0.17263,
+              0.78621,
+              0.23
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "শিক্ষার্থীদের সুবিধার্থে ত্রিভুজের সদৃশতা সম্পর্কে সংক্ষেপে আলোচনা করা হলো।",
+            "pdf_page": 76,
+            "bbox_normalized": [
+              0.1,
+              0.15895,
+              0.9,
+              0.25421
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুটি ত্রিভুজের সদৃশতা সম্পর্কিত কয়েকটি উপপাদ্যের সংক্ষিপ্ত বর্ণনা দেওয়া হলো।",
+            "pdf_page": 77,
+            "bbox_normalized": [
+              0.10069,
+              0.17263,
+              0.78621,
+              0.23
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একই অনুরূপ ক্রম ধরে সমীকরণ।"
+      ],
+      "memory_cue": "একই অনুরূপ ক্রম ধরে সমীকরণ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "similar triangle",
+      "overview_en": "সদৃশ ত্রিভুজে অনুরূপ কোণ সমান ও বাহুর অনুপাত ধ্রুব।",
+      "memory_cue_en": "Equations of the same corresponding order.",
+      "description_blocks_en": [
+        {
+          "text": "Similarity can be checked with ratio of AA, SAS or ratio of SSS. Changing the order of similar vertices causes the ratio to be incorrect.",
+          "pdf_page": 68,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch03_concept03_recall01",
+          "question": "What if two pairs of angles are equal in two triangles?",
+          "answer": "তারা সদৃশ।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Triangle Area Formulas",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadrilateral & Circle Area",
+            "bn": "চতুর্ভুজ ও বৃত্তের ক্ষেত্রফল"
+          },
+          "expression": "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+          "breakdown": [
+            {
+              "symbol": "d_1, d_2, r",
+              "meaning": {
+                "en": "Diagonals and radius",
+                "bn": "কর্ণ ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "3D Solid Volumes & Areas",
+            "bn": "ঘনবস্তুর আয়তন ও পৃষ্ঠতল"
+          },
+          "expression": "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2",
+          "breakdown": [
+            {
+              "symbol": "r, h",
+              "meaning": {
+                "en": "Radius and height",
+                "bn": "ব্যাসার্ধ ও উচ্চতা"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch03_concept03_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-16.1",
+          "statement": {
+            "bn": "একটি ত্রিভুজের বাহুগুলো 5 cm, 12 cm ও 13 cm হলে ক্ষেত্রফল কত? এবং r=7 cm, h=10 cm সিলিন্ডারের আয়তন কত?",
+            "en": "Find the area of a triangle with sides 5 cm, 12 cm, 13 cm, and the volume of a cylinder with r=7 cm, h=10 cm."
+          },
+          "hint": {
+            "bn": "5²+12²=13² (সমকোণী) এবং V = πr²h।",
+            "en": "Note 5²+12²=13² (right triangle) and V = πr²h."
+          },
+          "solution_steps": {
+            "bn": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ],
+            "en": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ]
+          },
+          "answer": {
+            "bn": "30 cm² এবং 1539.38 cm³",
+            "en": "30 cm² and 1539.38 cm³"
+          }
+        }
+      ]
+    }
+  ]
+}

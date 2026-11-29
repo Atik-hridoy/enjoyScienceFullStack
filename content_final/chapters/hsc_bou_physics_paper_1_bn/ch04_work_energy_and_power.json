@@ -359,6 +359,22 @@
           "value": "W = Fs cos θ",
           "unit": "J (N·m)"
         }
+      ],
+      "memory_cue_en": "Look at the angle of deflection and ball.\nWork: W = Fs cos θ [J (N·m)]",
+      "description_blocks_en": [
+        {
+          "text": "The constant force function Fs cosθ; In general the function is linear integration. The presence of the ball alone is not evidence of action.",
+          "pdf_page": 128,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_1_recall01",
+          "question": "বল ও সরণ লম্ব হলে কাজ কত?",
+          "answer": "zero"
+        }
       ]
     },
     {
@@ -677,6 +693,22 @@
           "value": "W = ∫F dx = ½kx²",
           "unit": "J"
         }
+      ],
+      "memory_cue_en": "Force-displacement graph, not force-time.\nSpring Work: W = ∫F dx = ½kx² [J]",
+      "description_blocks_en": [
+        {
+          "text": "এক অক্ষে W=∫F(x)dx। F–x গ্রাফের নির্দেশিত ক্ষেত্রফল কাজ দেয়; ঋণাত্মক অংশ বাদ দিও না।",
+          "pdf_page": 133,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_2_recall01",
+          "question": "If F=kx what is the work done from 0 to x?",
+          "answer": "½kx²।"
+        }
       ]
     },
     {
@@ -951,6 +983,22 @@
           "label_en": "Kinetic Energy",
           "value": "Ek = ½mv² = p²/(2m)",
           "unit": "J"
+        }
+      ],
+      "memory_cue_en": "Wnet = ΔK.\nKinetic Energy: Ek = ½mv² = p²/(2m) [J]",
+      "description_blocks_en": [
+        {
+          "text": "In non-relativistic motion K=½mv². The work done by the applied force is equal to the change in kinetic energy—the work-energy theorem.",
+          "pdf_page": 139,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_3_recall01",
+          "question": "দ্রুতি তিনগুণ হলে K কত গুণ?",
+          "answer": "নয় গুণ।"
         }
       ]
     },
@@ -1246,6 +1294,22 @@
           "label_en": "Potential Energy",
           "value": "Ep = mgh; Espring = ½kx²",
           "unit": "J"
+        }
+      ],
+      "memory_cue_en": "U-এর শূন্যস্তর স্পষ্ট করো।\nবিভবশক্তি (Potential Energy): Ep = mgh; Espring = ½kx² [J]",
+      "description_blocks_en": [
+        {
+          "text": "ΔU=mgΔh in gravity near the surface. The vacuum level is optional, but the energy difference is important as a process.",
+          "pdf_page": 143,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_4_recall01",
+          "question": "What happens to the gravitational force when the height increases?",
+          "answer": "পৃথিবীপৃষ্ঠের কাছে বাড়ে।"
         }
       ]
     },
@@ -1600,6 +1664,22 @@
           "value": "∮ F·dr = 0 (conservative)",
           "unit": "e.g. Gravity, Spring"
         }
+      ],
+      "memory_cue_en": "বদ্ধ পথে W=০—সংরক্ষণশীল বলের বৈশিষ্ট্য।\nশর্ত (Closed Loop): ∮ F·dr = 0 (conservative) [e.g. Gravity, Spring]",
+      "description_blocks_en": [
+        {
+          "text": "বদ্ধ পথে তার মোট কাজ শূন্য এবং বিভবশক্তি সংজ্ঞায়িত করা যায়। ঘর্ষণের মতো অসংরক্ষণশীল বলের কাজ পথনির্ভর হতে পারে।",
+          "pdf_page": 146,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_5_recall01",
+          "question": "What kind of force is gravity?",
+          "answer": "conservative"
+        }
       ]
     },
     {
@@ -1916,6 +1996,22 @@
           "value": "Ek + Ep = ½mv² + mgh = const",
           "unit": "J"
         }
+      ],
+      "memory_cue_en": "যান্ত্রিক ও মোট শক্তি আলাদা।\nযান্ত্রিক শক্তি (Total Energy): Ek + Ep = ½mv² + mgh = const [J]",
+      "description_blocks_en": [
+        {
+          "text": "শুধু সংরক্ষণশীল বল কাজ করলে যান্ত্রিক K+U স্থির থাকে। ঘর্ষণে যান্ত্রিক অংশ কমলেও অভ্যন্তরীণ শক্তিসহ মোট হিসাব মেলে।",
+          "pdf_page": 149,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_6_recall01",
+          "question": "How is K+U in frictionless fall?",
+          "answer": "steady"
+        }
       ]
     },
     {
@@ -2211,6 +2307,22 @@
           "label_en": "Power",
           "value": "P = W/t = Fv cos θ",
           "unit": "W (1 hp = 746 W)"
+        }
+      ],
+      "memory_cue_en": "Unit watt=J/s.\nPower: P = W/t = Fv cos θ [W (1 hp = 746 W)]",
+      "description_blocks_en": [
+        {
+          "text": "Mean P=W/Δt; Instantaneous P=F·v. If the force or velocity changes with time, the average and instantaneous power may differ.",
+          "pdf_page": 153,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_7_recall01",
+          "question": "ধ্রুব F ও v সমান্তরালে P কী?",
+          "answer": "Fv।"
         }
       ]
     },
@@ -2512,6 +2624,22 @@
           "label_en": "Spring PE",
           "value": "F = kx; Ep = ½kx²",
           "unit": "k in N/m"
+        }
+      ],
+      "memory_cue_en": "Measurements from hook limits and zero expansion.\nSpring PE: F = kx; Ep = ½kx² [k in N/m]",
+      "description_blocks_en": [
+        {
+          "text": "হুকের সীমায় F–x গ্রাফ সোজা এবং ক্ষেত্রফল ½kx²। বল ছেড়ে দেওয়ায় শক্তি অন্য রূপে যেতে পারে।",
+          "pdf_page": 156,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_4_8_recall01",
+          "question": "How many times the energy if the expansion is doubled?",
+          "answer": "চার গুণ।"
         }
       ]
     }

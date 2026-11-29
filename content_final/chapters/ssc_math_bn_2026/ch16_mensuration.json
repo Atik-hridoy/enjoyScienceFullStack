@@ -1,0 +1,1576 @@
+{
+  "chapter_id": "ssc_math_bn_2026_ch16",
+  "number": "16",
+  "title": "পরিমিতি",
+  "pdf_page_start": 299,
+  "pdf_page_end": 330,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "title_en": "Mensuration",
+  "key_formulas": [
+    "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+    "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+    "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2"
+  ],
+  "book_id": "ssc_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_math_bn_2026_ch16_concept01",
+      "chapter_id": "ssc_math_bn_2026_ch16",
+      "number": "16.1",
+      "title": "ত্রিভুজ ও চতুর্ভুজের ক্ষেত্রফল",
+      "pdf_page_start": 303,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.10414,
+        0.13263,
+        0.86897,
+        0.15368
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 318,
+      "overview": "ত্রিভুজ ও চতুর্ভুজের ক্ষেত্রফলে নির্বাচিত ভূমির লম্ব উচ্চতা লাগে।",
+      "description_blocks": [
+        {
+          "text": "চতুর্ভুজকে পরিচিত অংশে ভাগ করে যোগ-বিয়োগ করা যায়। হেরনের সূত্রে ত্রিভুজের অর্ধপরিসীমা ব্যবহার হয়।",
+          "pdf_page": 303,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "তির্যক বাহুকে উচ্চতা ধরো না।",
+          "pdf_page": 303,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch16_concept01_recall01",
+          "question": "সামান্তরিকের ক্ষেত্রফল কী?",
+          "answer": "ভূমি × লম্ব উচ্চতা।",
+          "source_pdf_page": 303,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch16_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0303.webp",
+      "source_pdf_pages": [
+        303,
+        304,
+        306,
+        312,
+        315,
+        318
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0303_01",
+        "ssc_math_bn_2026_eq_p0303_02",
+        "ssc_math_bn_2026_eq_p0303_03",
+        "ssc_math_bn_2026_eq_p0304_01",
+        "ssc_math_bn_2026_eq_p0304_02",
+        "ssc_math_bn_2026_eq_p0305_01",
+        "ssc_math_bn_2026_eq_p0305_02",
+        "ssc_math_bn_2026_eq_p0306_01",
+        "ssc_math_bn_2026_eq_p0307_01",
+        "ssc_math_bn_2026_eq_p0307_02",
+        "ssc_math_bn_2026_eq_p0307_03",
+        "ssc_math_bn_2026_eq_p0308_01",
+        "ssc_math_bn_2026_eq_p0308_02",
+        "ssc_math_bn_2026_eq_p0308_03",
+        "ssc_math_bn_2026_eq_p0309_01",
+        "ssc_math_bn_2026_eq_p0309_02",
+        "ssc_math_bn_2026_eq_p0309_03",
+        "ssc_math_bn_2026_eq_p0310_01",
+        "ssc_math_bn_2026_eq_p0310_02",
+        "ssc_math_bn_2026_eq_p0310_03",
+        "ssc_math_bn_2026_eq_p0311_01",
+        "ssc_math_bn_2026_eq_p0311_02",
+        "ssc_math_bn_2026_eq_p0312_01",
+        "ssc_math_bn_2026_eq_p0312_02",
+        "ssc_math_bn_2026_eq_p0312_03",
+        "ssc_math_bn_2026_eq_p0313_01",
+        "ssc_math_bn_2026_eq_p0313_02",
+        "ssc_math_bn_2026_eq_p0313_03",
+        "ssc_math_bn_2026_eq_p0313_04",
+        "ssc_math_bn_2026_eq_p0314_01",
+        "ssc_math_bn_2026_eq_p0315_01",
+        "ssc_math_bn_2026_eq_p0317_01",
+        "ssc_math_bn_2026_eq_p0317_02",
+        "ssc_math_bn_2026_eq_p0317_03",
+        "ssc_math_bn_2026_eq_p0318_01",
+        "ssc_math_bn_2026_eq_p0318_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উদীহরণ ৪. একটি সমবাহু ত্রিভুজের প্রত্যেক বাহুর দৈর্ঘ্য 1 মিটার বাড়ালে ক্ষেত্রফল 3/3 বর্গমিটার বেড়ে যায়।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.10138,
+              0.25211,
+              0.89862,
+              0.29895
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 10 কিলোমিটার ও ৪ ঘণ্টায় কিলোমিটার বেগে বিপরীত দিকে রওনা হলো।",
+            "pdf_page": 304,
+            "bbox_normalized": [
+              0.09862,
+              0.19158,
+              0.89586,
+              0.26368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 7 কিলোমিটার ও ঘণ্টায় 5 কিলোমিটার বেগে বিপরীত মুখে রওনা হলো।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.10759,
+              0.09263,
+              0.90138,
+              0.67053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "on সংখ্যক বাহুবিশিষ্ট সুষম বহুভূজের কেন্দ্র ও শীর্ষবিন্দুগুলো যোগ করলে ॥ সংখ্যক সমদ্বিবাহু ত্রিভুজ উৎপন্ন হয়।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.09862,
+              0.18053,
+              0.89862,
+              0.22789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি এর দৈর্ঘ্য 6 মিটার কম হয়, তবে ক্ষেত্রটি বর্গাকার হয়।",
+            "pdf_page": 315,
+            "bbox_normalized": [
+              0.15793,
+              0.90684,
+              0.89448,
+              0.95211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বৃত্তকলা: একটি চাপ ও চাপের প্রান্তবিন্দু সংশ্লিষ্ট ব্যাসার্ধ দ্বারা বেষ্টিত ক্ষেত্রকে বৃত্তকলা বলা হয়।",
+            "pdf_page": 318,
+            "bbox_normalized": [
+              0.15793,
+              0.18,
+              0.89862,
+              0.22263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উদীহরণ ৪. একটি সমবাহু ত্রিভুজের প্রত্যেক বাহুর দৈর্ঘ্য 1 মিটার বাড়ালে ক্ষেত্রফল 3/3 বর্গমিটার বেড়ে যায়।",
+            "pdf_page": 303,
+            "bbox_normalized": [
+              0.10138,
+              0.25211,
+              0.89862,
+              0.29895
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 10 কিলোমিটার ও ৪ ঘণ্টায় কিলোমিটার বেগে বিপরীত দিকে রওনা হলো।",
+            "pdf_page": 304,
+            "bbox_normalized": [
+              0.09862,
+              0.19158,
+              0.89586,
+              0.26368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 7 কিলোমিটার ও ঘণ্টায় 5 কিলোমিটার বেগে বিপরীত মুখে রওনা হলো।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.10759,
+              0.09263,
+              0.90138,
+              0.67053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "on সংখ্যক বাহুবিশিষ্ট সুষম বহুভূজের কেন্দ্র ও শীর্ষবিন্দুগুলো যোগ করলে ॥ সংখ্যক সমদ্বিবাহু ত্রিভুজ উৎপন্ন হয়।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.09862,
+              0.18053,
+              0.89862,
+              0.22789
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 10 কিলোমিটার ও ৪ ঘণ্টায় কিলোমিটার বেগে বিপরীত দিকে রওনা হলো।",
+            "pdf_page": 304,
+            "bbox_normalized": [
+              0.09862,
+              0.19158,
+              0.89586,
+              0.26368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 7 কিলোমিটার ও ঘণ্টায় 5 কিলোমিটার বেগে বিপরীত মুখে রওনা হলো।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.10759,
+              0.09263,
+              0.90138,
+              0.67053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "তির্যক বাহুকে উচ্চতা ধরো না।"
+      ],
+      "memory_cue": "তির্যক বাহুকে উচ্চতা ধরো না।",
+      "formula_ids": [
+        "triangle_area"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Area of ​​triangle and quadrilateral",
+      "overview_en": "ত্রিভুজ ও চতুর্ভুজের ক্ষেত্রফলে নির্বাচিত ভূমির লম্ব উচ্চতা লাগে।",
+      "memory_cue_en": "তির্যক বাহুকে উচ্চতা ধরো না।",
+      "description_blocks_en": [
+        {
+          "text": "Addition and subtraction can be done by dividing the quadrilateral into known parts. Heron's formula uses the semiperimeter of the triangle.",
+          "pdf_page": 303,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch16_concept01_recall01",
+          "question": "সামান্তরিকের ক্ষেত্রফল কী?",
+          "answer": "Ground × Perpendicular Height."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "3D Solid Volumes & Areas",
+            "bn": "ঘনবস্তুর আয়তন ও পৃষ্ঠতল"
+          },
+          "expression": "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2",
+          "breakdown": [
+            {
+              "symbol": "r, h",
+              "meaning": {
+                "en": "Radius and height",
+                "bn": "ব্যাসার্ধ ও উচ্চতা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Triangle Area Formulas",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadrilateral & Circle Area",
+            "bn": "চতুর্ভুজ ও বৃত্তের ক্ষেত্রফল"
+          },
+          "expression": "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+          "breakdown": [
+            {
+              "symbol": "d_1, d_2, r",
+              "meaning": {
+                "en": "Diagonals and radius",
+                "bn": "কর্ণ ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch16_concept01_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-16.1",
+          "statement": {
+            "bn": "একটি ত্রিভুজের বাহুগুলো 5 cm, 12 cm ও 13 cm হলে ক্ষেত্রফল কত? এবং r=7 cm, h=10 cm সিলিন্ডারের আয়তন কত?",
+            "en": "Find the area of a triangle with sides 5 cm, 12 cm, 13 cm, and the volume of a cylinder with r=7 cm, h=10 cm."
+          },
+          "hint": {
+            "bn": "5²+12²=13² (সমকোণী) এবং V = πr²h।",
+            "en": "Note 5²+12²=13² (right triangle) and V = πr²h."
+          },
+          "solution_steps": {
+            "bn": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ],
+            "en": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ]
+          },
+          "answer": {
+            "bn": "30 cm² এবং 1539.38 cm³",
+            "en": "30 cm² and 1539.38 cm³"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch16_concept02",
+      "chapter_id": "ssc_math_bn_2026_ch16",
+      "number": "16.2",
+      "title": "বৃত্তের পরিধি ও ক্ষেত্রফল",
+      "pdf_page_start": 318,
+      "heading_line": 32,
+      "heading_bbox": [
+        0.24966,
+        0.67316,
+        0.41103,
+        0.70105
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 330,
+      "overview": "বৃত্তের পরিধি ব্যাসার্ধের এবং ক্ষেত্রফল তার বর্গের সমানুপাতিক।",
+      "description_blocks": [
+        {
+          "text": "ব্যাস d=২r। একই এককে r বসাও; ক্ষেত্রফলের উত্তরে বর্গ একক দিতে হবে।",
+          "pdf_page": 318,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পরিধি ২πr, ক্ষেত্রফল πr²।",
+          "pdf_page": 318,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch16_concept02_recall01",
+          "question": "ব্যাস দ্বিগুণ হলে ক্ষেত্রফল কত গুণ?",
+          "answer": "চার গুণ।",
+          "source_pdf_page": 318,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch16_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0318.webp",
+      "source_pdf_pages": [
+        318,
+        319,
+        322,
+        325,
+        326,
+        329
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0318_01",
+        "ssc_math_bn_2026_eq_p0318_02",
+        "ssc_math_bn_2026_eq_p0319_01",
+        "ssc_math_bn_2026_eq_p0319_02",
+        "ssc_math_bn_2026_eq_p0319_03",
+        "ssc_math_bn_2026_eq_p0320_01",
+        "ssc_math_bn_2026_eq_p0320_02",
+        "ssc_math_bn_2026_eq_p0320_03",
+        "ssc_math_bn_2026_eq_p0321_01",
+        "ssc_math_bn_2026_eq_p0321_02",
+        "ssc_math_bn_2026_eq_p0321_03",
+        "ssc_math_bn_2026_eq_p0323_01",
+        "ssc_math_bn_2026_eq_p0324_01",
+        "ssc_math_bn_2026_eq_p0324_02",
+        "ssc_math_bn_2026_eq_p0324_03",
+        "ssc_math_bn_2026_eq_p0325_01",
+        "ssc_math_bn_2026_eq_p0325_02",
+        "ssc_math_bn_2026_eq_p0325_03",
+        "ssc_math_bn_2026_eq_p0326_01",
+        "ssc_math_bn_2026_eq_p0326_02",
+        "ssc_math_bn_2026_eq_p0327_01",
+        "ssc_math_bn_2026_eq_p0327_02",
+        "ssc_math_bn_2026_eq_p0327_03",
+        "ssc_math_bn_2026_eq_p0328_01",
+        "ssc_math_bn_2026_eq_p0329_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উদাহরণ ২২. একটি বৃত্তের ব্যাসার্ধ 19 সে.মি. এবং বৃত্তচাপের দৈর্ঘ্য 14 সে.মি.।",
+            "pdf_page": 319,
+            "bbox_normalized": [
+              0.09931,
+              0.80211,
+              0.89379,
+              0.85105
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাস্তাটির ভিতরের পরিধি অপেক্ষা বাইরের পরিধি 44 মিটার বড়।",
+            "pdf_page": 322,
+            "bbox_normalized": [
+              0.11586,
+              0.65421,
+              0.8931,
+              0.70316
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমবৃত্তভূমিক বেলনের | SHI দুই প্রান্তকে বৃত্তাকার তল, বক্রতলকে বক্রপৃষ্ঠ এবং সমগ্রতলকে | অক্ষ বাহুটিকে বেলনের সৃজক বা উৎপাদক রেখা বলে।",
+            "pdf_page": 325,
+            "bbox_normalized": [
+              0.10138,
+              0.41579,
+              0.75172,
+              0.55053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ২৯. একটি ঘনকের সম্পূর্ণ পৃষ্ঠের ক্ষেত্রফল 96 বর্গমিটার।",
+            "pdf_page": 325,
+            "bbox_normalized": [
+              0.09655,
+              0.09211,
+              0.8869,
+              0.14421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাঝ্সটির ভিতরের সমগ্র পৃষ্ঠের ক্ষেত্রফল 262 বর্গ সে. মি. এবং বাক্সের APH সমান।",
+            "pdf_page": 326,
+            "bbox_normalized": [
+              0.09931,
+              0.39579,
+              0.89448,
+              0.44158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি বেলনের বক্রতলের ক্ষেত্রফল 100 বর্গ সেমি. এবং আয়তন 150 ঘন সেমি.।",
+            "pdf_page": 329,
+            "bbox_normalized": [
+              0.15793,
+              0.23158,
+              0.89655,
+              0.27526
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উদাহরণ ২২. একটি বৃত্তের ব্যাসার্ধ 19 সে.মি. এবং বৃত্তচাপের দৈর্ঘ্য 14 সে.মি.।",
+            "pdf_page": 319,
+            "bbox_normalized": [
+              0.09931,
+              0.80211,
+              0.89379,
+              0.85105
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রাস্তাটির ভিতরের পরিধি অপেক্ষা বাইরের পরিধি 44 মিটার বড়।",
+            "pdf_page": 322,
+            "bbox_normalized": [
+              0.11586,
+              0.65421,
+              0.8931,
+              0.70316
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমবৃত্তভূমিক বেলনের | SHI দুই প্রান্তকে বৃত্তাকার তল, বক্রতলকে বক্রপৃষ্ঠ এবং সমগ্রতলকে | অক্ষ বাহুটিকে বেলনের সৃজক বা উৎপাদক রেখা বলে।",
+            "pdf_page": 325,
+            "bbox_normalized": [
+              0.10138,
+              0.41579,
+              0.75172,
+              0.55053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদাহরণ ২৯. একটি ঘনকের সম্পূর্ণ পৃষ্ঠের ক্ষেত্রফল 96 বর্গমিটার।",
+            "pdf_page": 325,
+            "bbox_normalized": [
+              0.09655,
+              0.09211,
+              0.8869,
+              0.14421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সমবৃত্তভূমিক বেলনের | SHI দুই প্রান্তকে বৃত্তাকার তল, বক্রতলকে বক্রপৃষ্ঠ এবং সমগ্রতলকে | অক্ষ বাহুটিকে বেলনের সৃজক বা উৎপাদক রেখা বলে।",
+            "pdf_page": 325,
+            "bbox_normalized": [
+              0.10138,
+              0.41579,
+              0.75172,
+              0.55053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পরিধি ২πr, ক্ষেত্রফল πr²।"
+      ],
+      "memory_cue": "পরিধি ২πr, ক্ষেত্রফল πr²।",
+      "formula_ids": [
+        "circle_area"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Circumference and area of ​​a circle",
+      "overview_en": "The circumference of a circle is proportional to the radius and the area is proportional to its square.",
+      "memory_cue_en": "Circumference is 2πr, area is πr².",
+      "description_blocks_en": [
+        {
+          "text": "ব্যাস d=২r। একই এককে r বসাও; ক্ষেত্রফলের উত্তরে বর্গ একক দিতে হবে।",
+          "pdf_page": 318,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch16_concept02_recall01",
+          "question": "What is the area if the diameter is doubled?",
+          "answer": "চার গুণ।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Diameter Form of Circle",
+            "bn": "ব্যাসের প্রান্তবিন্দু দ্বারা বৃত্ত"
+          },
+          "expression": "(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Endpoints of diameter",
+                "bn": "ব্যাসের প্রান্তবিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Tangent & Length of Tangent",
+            "bn": "স্পর্শক ও স্পর্শকের দৈর্ঘ্য"
+          },
+          "expression": "t = \\sqrt{x_1^2 + y_1^2 + 2gx_1 + 2fy_1 + c},\\; xx_1 + yy_1 = r^2",
+          "breakdown": [
+            {
+              "symbol": "(x_1, y_1)",
+              "meaning": {
+                "en": "External or contact point",
+                "bn": "বহিঃস্থ বা স্পর্শ বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Standard Circle Equation",
+            "bn": "বৃত্তের প্রমিত সমীকরণ"
+          },
+          "expression": "(x - h)^2 + (y - k)^2 = r^2",
+          "breakdown": [
+            {
+              "symbol": "(h, k), r",
+              "meaning": {
+                "en": "Center and radius",
+                "bn": "কেন্দ্র ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "General Circle Equation",
+            "bn": "বৃত্তের সাধারণ সমীকরণ"
+          },
+          "expression": "x^2 + y^2 + 2gx + 2fy + c = 0,\\; C(-g,-f),\\; r = \\sqrt{g^2+f^2-c}",
+          "breakdown": [
+            {
+              "symbol": "g, f, c",
+              "meaning": {
+                "en": "Circle constants",
+                "bn": "বৃত্তের ধ্রুবক"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch16_concept02_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-5.1",
+          "statement": {
+            "bn": "x² + y² - 6x + 8y - 11 = 0 বৃত্তের কেন্দ্র ও ব্যাসার্ধ নির্ণয় করো।",
+            "en": "Find the center and radius of the circle x² + y² - 6x + 8y - 11 = 0."
+          },
+          "hint": {
+            "bn": "2g = -6, 2f = 8, c = -11 তুলনা করো।",
+            "en": "Compare with 2g = -6, 2f = 8, c = -11."
+          },
+          "solution_steps": {
+            "bn": [
+              "g = -3, f = 4 ⇒ কেন্দ্র (-g, -f) = (3, -4)",
+              "r = √(g² + f² - c) = √(9 + 16 + 11) = √36 = 6"
+            ],
+            "en": [
+              "g = -3, f = 4 ⇒ Center (-g, -f) = (3, -4)",
+              "r = √(g² + f² - c) = √(9 + 16 + 11) = √36 = 6"
+            ]
+          },
+          "answer": {
+            "bn": "কেন্দ্র (3, -4), ব্যাসার্ধ 6",
+            "en": "Center (3, -4), Radius 6"
+          }
+        },
+        {
+          "problem_id": "ssc_math_bn_2026_ch16_concept02_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-5(b)",
+          "statement": {
+            "bn": "(2, 3) ও (-4, 5) বিন্দুদ্বয়ের সংযোগ রেখাকে ব্যাস ধরে অঙ্কিত বৃত্তের সমীকরণ নির্ণয় করো।",
+            "en": "Find the equation of the circle with diameter endpoints (2, 3) and (-4, 5)."
+          },
+          "hint": {
+            "bn": "(x - x₁)(x - x₂) + (y - y₁)(y - y₂) = 0",
+            "en": "Use (x - x₁)(x - x₂) + (y - y₁)(y - y₂) = 0"
+          },
+          "solution_steps": {
+            "bn": [
+              "(x - 2)(x + 4) + (y - 3)(y - 5) = 0",
+              "x² + 2x - 8 + y² - 8y + 15 = 0 ⇒ x² + y² + 2x - 8y + 7 = 0"
+            ],
+            "en": [
+              "(x - 2)(x + 4) + (y - 3)(y - 5) = 0",
+              "x² + 2x - 8 + y² - 8y + 15 = 0 ⇒ x² + y² + 2x - 8y + 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "x² + y² + 2x - 8y + 7 = 0",
+            "en": "x² + y² + 2x - 8y + 7 = 0"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch16_concept03",
+      "chapter_id": "ssc_math_bn_2026_ch16",
+      "number": "16.3",
+      "title": "ঘনবস্তু ও আয়তন",
+      "pdf_page_start": 299,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 330,
+      "overview": "আয়তন ঘনবস্তুর দখল করা ত্রিমাত্রিক পরিমাণ।",
+      "description_blocks": [
+        {
+          "text": "প্রিজমজাতীয় বস্তুর আয়তন ভূমির ক্ষেত্রফল×লম্ব উচ্চতা। একক বদলালে ঘনের ঘাত অনুযায়ী রূপান্তর করতে হয়।",
+          "pdf_page": 299,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "১ m³=১০⁶ cm³।",
+          "pdf_page": 299,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "এতদসম্পর্কিত সমস্যা সমাধান করতে পারবে;",
+          "pdf_page": 299
+        },
+        {
+          "text": "> বৃত্তের পরিধি ও বৃত্তাংশের দৈর্ঘ্য নির্ণয় করতে পারবে;",
+          "pdf_page": 299
+        },
+        {
+          "text": "> বৃত্তের ক্ষেত্রফল নির্ণয় করতে পারবে;",
+          "pdf_page": 299
+        },
+        {
+          "text": "৯ আয়তাকার TS, ঘনক ও বেলনের ক্ষেত্রফল পরিমাপ করতে পারবে এবং এ সম্পর্কিত সমস্যা",
+          "pdf_page": 299
+        },
+        {
+          "text": "৯ সুষম ও যৌগিক ঘনবস্তর পৃষ্ঠতলের ক্ষেত্রফল পরিমাপ করতে পারবে।",
+          "pdf_page": 299
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch16_concept03_recall01",
+          "question": "২×৩×৪ cm আয়তঘনের আয়তন কত?",
+          "answer": "২৪ cm³।",
+          "source_pdf_page": 299,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch16_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0299.webp",
+      "source_pdf_pages": [
+        299,
+        304,
+        306,
+        312,
+        315
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0300_01",
+        "ssc_math_bn_2026_eq_p0301_01",
+        "ssc_math_bn_2026_eq_p0301_02",
+        "ssc_math_bn_2026_eq_p0301_03",
+        "ssc_math_bn_2026_eq_p0302_01",
+        "ssc_math_bn_2026_eq_p0302_02",
+        "ssc_math_bn_2026_eq_p0302_03",
+        "ssc_math_bn_2026_eq_p0303_01",
+        "ssc_math_bn_2026_eq_p0303_02",
+        "ssc_math_bn_2026_eq_p0303_03",
+        "ssc_math_bn_2026_eq_p0304_01",
+        "ssc_math_bn_2026_eq_p0304_02",
+        "ssc_math_bn_2026_eq_p0305_01",
+        "ssc_math_bn_2026_eq_p0305_02",
+        "ssc_math_bn_2026_eq_p0306_01",
+        "ssc_math_bn_2026_eq_p0307_01",
+        "ssc_math_bn_2026_eq_p0307_02",
+        "ssc_math_bn_2026_eq_p0307_03",
+        "ssc_math_bn_2026_eq_p0308_01",
+        "ssc_math_bn_2026_eq_p0308_02",
+        "ssc_math_bn_2026_eq_p0308_03",
+        "ssc_math_bn_2026_eq_p0309_01",
+        "ssc_math_bn_2026_eq_p0309_02",
+        "ssc_math_bn_2026_eq_p0309_03",
+        "ssc_math_bn_2026_eq_p0310_01",
+        "ssc_math_bn_2026_eq_p0310_02",
+        "ssc_math_bn_2026_eq_p0310_03",
+        "ssc_math_bn_2026_eq_p0311_01",
+        "ssc_math_bn_2026_eq_p0311_02",
+        "ssc_math_bn_2026_eq_p0312_01",
+        "ssc_math_bn_2026_eq_p0312_02",
+        "ssc_math_bn_2026_eq_p0312_03",
+        "ssc_math_bn_2026_eq_p0313_01",
+        "ssc_math_bn_2026_eq_p0313_02",
+        "ssc_math_bn_2026_eq_p0313_03",
+        "ssc_math_bn_2026_eq_p0313_04",
+        "ssc_math_bn_2026_eq_p0314_01",
+        "ssc_math_bn_2026_eq_p0315_01",
+        "ssc_math_bn_2026_eq_p0317_01",
+        "ssc_math_bn_2026_eq_p0317_02",
+        "ssc_math_bn_2026_eq_p0317_03",
+        "ssc_math_bn_2026_eq_p0318_01",
+        "ssc_math_bn_2026_eq_p0318_02",
+        "ssc_math_bn_2026_eq_p0319_01",
+        "ssc_math_bn_2026_eq_p0319_02",
+        "ssc_math_bn_2026_eq_p0319_03",
+        "ssc_math_bn_2026_eq_p0320_01",
+        "ssc_math_bn_2026_eq_p0320_02",
+        "ssc_math_bn_2026_eq_p0320_03",
+        "ssc_math_bn_2026_eq_p0321_01",
+        "ssc_math_bn_2026_eq_p0321_02",
+        "ssc_math_bn_2026_eq_p0321_03",
+        "ssc_math_bn_2026_eq_p0323_01",
+        "ssc_math_bn_2026_eq_p0324_01",
+        "ssc_math_bn_2026_eq_p0324_02",
+        "ssc_math_bn_2026_eq_p0324_03",
+        "ssc_math_bn_2026_eq_p0325_01",
+        "ssc_math_bn_2026_eq_p0325_02",
+        "ssc_math_bn_2026_eq_p0325_03",
+        "ssc_math_bn_2026_eq_p0326_01",
+        "ssc_math_bn_2026_eq_p0326_02",
+        "ssc_math_bn_2026_eq_p0327_01",
+        "ssc_math_bn_2026_eq_p0327_02",
+        "ssc_math_bn_2026_eq_p0327_03",
+        "ssc_math_bn_2026_eq_p0328_01",
+        "ssc_math_bn_2026_eq_p0329_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ব্যাবহারিক প্রয়োজনে রেখার দৈর্ঘ্য, তলের ক্ষেত্রফল, ঘনবস্তর আয়তন ইত্যাদি পরিমাপ করা হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.09862,
+              0.29211,
+              0.89793,
+              0.42
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ রকম যেকোনো রাশি পরিমাপের ক্ষেত্রে একই জাতীয় নির্দিষ্ট পরিমাণের একটি রাশিকে একক হিসেবে গ্রহণ করা হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.09862,
+              0.29211,
+              0.89793,
+              0.42
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 10 কিলোমিটার ও ৪ ঘণ্টায় কিলোমিটার বেগে বিপরীত দিকে রওনা হলো।",
+            "pdf_page": 304,
+            "bbox_normalized": [
+              0.09862,
+              0.19158,
+              0.89586,
+              0.26368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 7 কিলোমিটার ও ঘণ্টায় 5 কিলোমিটার বেগে বিপরীত মুখে রওনা হলো।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.10759,
+              0.09263,
+              0.90138,
+              0.67053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "on সংখ্যক বাহুবিশিষ্ট সুষম বহুভূজের কেন্দ্র ও শীর্ষবিন্দুগুলো যোগ করলে ॥ সংখ্যক সমদ্বিবাহু ত্রিভুজ উৎপন্ন হয়।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.09862,
+              0.18053,
+              0.89862,
+              0.22789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি এর দৈর্ঘ্য 6 মিটার কম হয়, তবে ক্ষেত্রটি বর্গাকার হয়।",
+            "pdf_page": 315,
+            "bbox_normalized": [
+              0.15793,
+              0.90684,
+              0.89448,
+              0.95211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ব্যাবহারিক প্রয়োজনে রেখার দৈর্ঘ্য, তলের ক্ষেত্রফল, ঘনবস্তর আয়তন ইত্যাদি পরিমাপ করা হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.09862,
+              0.29211,
+              0.89793,
+              0.42
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ রকম যেকোনো রাশি পরিমাপের ক্ষেত্রে একই জাতীয় নির্দিষ্ট পরিমাণের একটি রাশিকে একক হিসেবে গ্রহণ করা হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.09862,
+              0.29211,
+              0.89793,
+              0.42
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 10 কিলোমিটার ও ৪ ঘণ্টায় কিলোমিটার বেগে বিপরীত দিকে রওনা হলো।",
+            "pdf_page": 304,
+            "bbox_normalized": [
+              0.09862,
+              0.19158,
+              0.89586,
+              0.26368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 7 কিলোমিটার ও ঘণ্টায় 5 কিলোমিটার বেগে বিপরীত মুখে রওনা হলো।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.10759,
+              0.09263,
+              0.90138,
+              0.67053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 10 কিলোমিটার ও ৪ ঘণ্টায় কিলোমিটার বেগে বিপরীত দিকে রওনা হলো।",
+            "pdf_page": 304,
+            "bbox_normalized": [
+              0.09862,
+              0.19158,
+              0.89586,
+              0.26368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 7 কিলোমিটার ও ঘণ্টায় 5 কিলোমিটার বেগে বিপরীত মুখে রওনা হলো।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.10759,
+              0.09263,
+              0.90138,
+              0.67053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "১ m³=১০⁶ cm³।"
+      ],
+      "memory_cue": "১ m³=১০⁶ cm³।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "ঘনবস্তু ও আয়তন",
+      "overview_en": "Volume is the three-dimensional amount occupied by solids.",
+      "memory_cue_en": "১ m³=১০⁶ cm³।",
+      "description_blocks_en": [
+        {
+          "text": "The volume of a prism is surface area × vertical height. If you change the unit, you have to convert according to the power of the cube.",
+          "pdf_page": 299,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch16_concept03_recall01",
+          "question": "What is the volume of a rectangle 2×3×4 cm?",
+          "answer": "24 cm³."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Quadrilateral & Circle Area",
+            "bn": "চতুর্ভুজ ও বৃত্তের ক্ষেত্রফল"
+          },
+          "expression": "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+          "breakdown": [
+            {
+              "symbol": "d_1, d_2, r",
+              "meaning": {
+                "en": "Diagonals and radius",
+                "bn": "কর্ণ ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "3D Solid Volumes & Areas",
+            "bn": "ঘনবস্তুর আয়তন ও পৃষ্ঠতল"
+          },
+          "expression": "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2",
+          "breakdown": [
+            {
+              "symbol": "r, h",
+              "meaning": {
+                "en": "Radius and height",
+                "bn": "ব্যাসার্ধ ও উচ্চতা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Triangle Area Formulas",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch16_concept03_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-16.1",
+          "statement": {
+            "bn": "একটি ত্রিভুজের বাহুগুলো 5 cm, 12 cm ও 13 cm হলে ক্ষেত্রফল কত? এবং r=7 cm, h=10 cm সিলিন্ডারের আয়তন কত?",
+            "en": "Find the area of a triangle with sides 5 cm, 12 cm, 13 cm, and the volume of a cylinder with r=7 cm, h=10 cm."
+          },
+          "hint": {
+            "bn": "5²+12²=13² (সমকোণী) এবং V = πr²h।",
+            "en": "Note 5²+12²=13² (right triangle) and V = πr²h."
+          },
+          "solution_steps": {
+            "bn": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ],
+            "en": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ]
+          },
+          "answer": {
+            "bn": "30 cm² এবং 1539.38 cm³",
+            "en": "30 cm² and 1539.38 cm³"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch16_concept04",
+      "chapter_id": "ssc_math_bn_2026_ch16",
+      "number": "16.4",
+      "title": "বেলন ও গোলক",
+      "pdf_page_start": 299,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 330,
+      "overview": "বেলন ও গোলকের পৃষ্ঠতল ও আয়তনে ভিন্ন সূত্র লাগে।",
+      "description_blocks": [
+        {
+          "text": "বেলনে r ও h এবং গোলকে শুধু r লাগে। খোলা/বন্ধ পাত্রে মোট পৃষ্ঠতলে কোন তলগুলো আছে তা আগে গোনো।",
+          "pdf_page": 299,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আয়তন ও পৃষ্ঠতল আলাদা প্রশ্ন।",
+          "pdf_page": 299,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "এতদসম্পর্কিত সমস্যা সমাধান করতে পারবে;",
+          "pdf_page": 299
+        },
+        {
+          "text": "> বৃত্তের পরিধি ও বৃত্তাংশের দৈর্ঘ্য নির্ণয় করতে পারবে;",
+          "pdf_page": 299
+        },
+        {
+          "text": "> বৃত্তের ক্ষেত্রফল নির্ণয় করতে পারবে;",
+          "pdf_page": 299
+        },
+        {
+          "text": "৯ আয়তাকার TS, ঘনক ও বেলনের ক্ষেত্রফল পরিমাপ করতে পারবে এবং এ সম্পর্কিত সমস্যা",
+          "pdf_page": 299
+        },
+        {
+          "text": "৯ সুষম ও যৌগিক ঘনবস্তর পৃষ্ঠতলের ক্ষেত্রফল পরিমাপ করতে পারবে।",
+          "pdf_page": 299
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch16_concept04_recall01",
+          "question": "বেলনের আয়তন কী?",
+          "answer": "πr²h।",
+          "source_pdf_page": 299,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch16_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0299.webp",
+      "source_pdf_pages": [
+        299,
+        304,
+        306,
+        312,
+        325
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0300_01",
+        "ssc_math_bn_2026_eq_p0301_01",
+        "ssc_math_bn_2026_eq_p0301_02",
+        "ssc_math_bn_2026_eq_p0301_03",
+        "ssc_math_bn_2026_eq_p0302_01",
+        "ssc_math_bn_2026_eq_p0302_02",
+        "ssc_math_bn_2026_eq_p0302_03",
+        "ssc_math_bn_2026_eq_p0303_01",
+        "ssc_math_bn_2026_eq_p0303_02",
+        "ssc_math_bn_2026_eq_p0303_03",
+        "ssc_math_bn_2026_eq_p0304_01",
+        "ssc_math_bn_2026_eq_p0304_02",
+        "ssc_math_bn_2026_eq_p0305_01",
+        "ssc_math_bn_2026_eq_p0305_02",
+        "ssc_math_bn_2026_eq_p0306_01",
+        "ssc_math_bn_2026_eq_p0307_01",
+        "ssc_math_bn_2026_eq_p0307_02",
+        "ssc_math_bn_2026_eq_p0307_03",
+        "ssc_math_bn_2026_eq_p0308_01",
+        "ssc_math_bn_2026_eq_p0308_02",
+        "ssc_math_bn_2026_eq_p0308_03",
+        "ssc_math_bn_2026_eq_p0309_01",
+        "ssc_math_bn_2026_eq_p0309_02",
+        "ssc_math_bn_2026_eq_p0309_03",
+        "ssc_math_bn_2026_eq_p0310_01",
+        "ssc_math_bn_2026_eq_p0310_02",
+        "ssc_math_bn_2026_eq_p0310_03",
+        "ssc_math_bn_2026_eq_p0311_01",
+        "ssc_math_bn_2026_eq_p0311_02",
+        "ssc_math_bn_2026_eq_p0312_01",
+        "ssc_math_bn_2026_eq_p0312_02",
+        "ssc_math_bn_2026_eq_p0312_03",
+        "ssc_math_bn_2026_eq_p0313_01",
+        "ssc_math_bn_2026_eq_p0313_02",
+        "ssc_math_bn_2026_eq_p0313_03",
+        "ssc_math_bn_2026_eq_p0313_04",
+        "ssc_math_bn_2026_eq_p0314_01",
+        "ssc_math_bn_2026_eq_p0315_01",
+        "ssc_math_bn_2026_eq_p0317_01",
+        "ssc_math_bn_2026_eq_p0317_02",
+        "ssc_math_bn_2026_eq_p0317_03",
+        "ssc_math_bn_2026_eq_p0318_01",
+        "ssc_math_bn_2026_eq_p0318_02",
+        "ssc_math_bn_2026_eq_p0319_01",
+        "ssc_math_bn_2026_eq_p0319_02",
+        "ssc_math_bn_2026_eq_p0319_03",
+        "ssc_math_bn_2026_eq_p0320_01",
+        "ssc_math_bn_2026_eq_p0320_02",
+        "ssc_math_bn_2026_eq_p0320_03",
+        "ssc_math_bn_2026_eq_p0321_01",
+        "ssc_math_bn_2026_eq_p0321_02",
+        "ssc_math_bn_2026_eq_p0321_03",
+        "ssc_math_bn_2026_eq_p0323_01",
+        "ssc_math_bn_2026_eq_p0324_01",
+        "ssc_math_bn_2026_eq_p0324_02",
+        "ssc_math_bn_2026_eq_p0324_03",
+        "ssc_math_bn_2026_eq_p0325_01",
+        "ssc_math_bn_2026_eq_p0325_02",
+        "ssc_math_bn_2026_eq_p0325_03",
+        "ssc_math_bn_2026_eq_p0326_01",
+        "ssc_math_bn_2026_eq_p0326_02",
+        "ssc_math_bn_2026_eq_p0327_01",
+        "ssc_math_bn_2026_eq_p0327_02",
+        "ssc_math_bn_2026_eq_p0327_03",
+        "ssc_math_bn_2026_eq_p0328_01",
+        "ssc_math_bn_2026_eq_p0329_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ব্যাবহারিক প্রয়োজনে রেখার দৈর্ঘ্য, তলের ক্ষেত্রফল, ঘনবস্তর আয়তন ইত্যাদি পরিমাপ করা হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.09862,
+              0.29211,
+              0.89793,
+              0.42
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ রকম যেকোনো রাশি পরিমাপের ক্ষেত্রে একই জাতীয় নির্দিষ্ট পরিমাণের একটি রাশিকে একক হিসেবে গ্রহণ করা হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.09862,
+              0.29211,
+              0.89793,
+              0.42
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 10 কিলোমিটার ও ৪ ঘণ্টায় কিলোমিটার বেগে বিপরীত দিকে রওনা হলো।",
+            "pdf_page": 304,
+            "bbox_normalized": [
+              0.09862,
+              0.19158,
+              0.89586,
+              0.26368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 7 কিলোমিটার ও ঘণ্টায় 5 কিলোমিটার বেগে বিপরীত মুখে রওনা হলো।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.10759,
+              0.09263,
+              0.90138,
+              0.67053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "on সংখ্যক বাহুবিশিষ্ট সুষম বহুভূজের কেন্দ্র ও শীর্ষবিন্দুগুলো যোগ করলে ॥ সংখ্যক সমদ্বিবাহু ত্রিভুজ উৎপন্ন হয়।",
+            "pdf_page": 312,
+            "bbox_normalized": [
+              0.09862,
+              0.18053,
+              0.89862,
+              0.22789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমবৃত্তভূমিক বেলনের | SHI দুই প্রান্তকে বৃত্তাকার তল, বক্রতলকে বক্রপৃষ্ঠ এবং সমগ্রতলকে | অক্ষ বাহুটিকে বেলনের সৃজক বা উৎপাদক রেখা বলে।",
+            "pdf_page": 325,
+            "bbox_normalized": [
+              0.10138,
+              0.41579,
+              0.75172,
+              0.55053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ব্যাবহারিক প্রয়োজনে রেখার দৈর্ঘ্য, তলের ক্ষেত্রফল, ঘনবস্তর আয়তন ইত্যাদি পরিমাপ করা হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.09862,
+              0.29211,
+              0.89793,
+              0.42
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ রকম যেকোনো রাশি পরিমাপের ক্ষেত্রে একই জাতীয় নির্দিষ্ট পরিমাণের একটি রাশিকে একক হিসেবে গ্রহণ করা হয়।",
+            "pdf_page": 299,
+            "bbox_normalized": [
+              0.09862,
+              0.29211,
+              0.89793,
+              0.42
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 10 কিলোমিটার ও ৪ ঘণ্টায় কিলোমিটার বেগে বিপরীত দিকে রওনা হলো।",
+            "pdf_page": 304,
+            "bbox_normalized": [
+              0.09862,
+              0.19158,
+              0.89586,
+              0.26368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 7 কিলোমিটার ও ঘণ্টায় 5 কিলোমিটার বেগে বিপরীত মুখে রওনা হলো।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.10759,
+              0.09263,
+              0.90138,
+              0.67053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 10 কিলোমিটার ও ৪ ঘণ্টায় কিলোমিটার বেগে বিপরীত দিকে রওনা হলো।",
+            "pdf_page": 304,
+            "bbox_normalized": [
+              0.09862,
+              0.19158,
+              0.89586,
+              0.26368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুই জন লোক এ নির্দিষ্ট স্থান থেকে যথাক্রমে ঘণ্টায় 7 কিলোমিটার ও ঘণ্টায় 5 কিলোমিটার বেগে বিপরীত মুখে রওনা হলো।",
+            "pdf_page": 306,
+            "bbox_normalized": [
+              0.10759,
+              0.09263,
+              0.90138,
+              0.67053
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সমবৃত্তভূমিক বেলনের | SHI দুই প্রান্তকে বৃত্তাকার তল, বক্রতলকে বক্রপৃষ্ঠ এবং সমগ্রতলকে | অক্ষ বাহুটিকে বেলনের সৃজক বা উৎপাদক রেখা বলে।",
+            "pdf_page": 325,
+            "bbox_normalized": [
+              0.10138,
+              0.41579,
+              0.75172,
+              0.55053
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আয়তন ও পৃষ্ঠতল আলাদা প্রশ্ন।"
+      ],
+      "memory_cue": "আয়তন ও পৃষ্ঠতল আলাদা প্রশ্ন।",
+      "formula_ids": [
+        "cylinder",
+        "sphere"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Cylinder and sphere",
+      "overview_en": "Surface and volume of cylinders and spheres require different formulas.",
+      "memory_cue_en": "Volume and surface are separate questions.",
+      "description_blocks_en": [
+        {
+          "text": "A cylinder takes r and h and a sphere takes only r. First count the total surface area of ​​the open/closed container.",
+          "pdf_page": 299,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch16_concept04_recall01",
+          "question": "What is the volume of the cylinder?",
+          "answer": "πr²h।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "3D Solid Volumes & Areas",
+            "bn": "ঘনবস্তুর আয়তন ও পৃষ্ঠতল"
+          },
+          "expression": "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2",
+          "breakdown": [
+            {
+              "symbol": "r, h",
+              "meaning": {
+                "en": "Radius and height",
+                "bn": "ব্যাসার্ধ ও উচ্চতা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Triangle Area Formulas",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadrilateral & Circle Area",
+            "bn": "চতুর্ভুজ ও বৃত্তের ক্ষেত্রফল"
+          },
+          "expression": "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+          "breakdown": [
+            {
+              "symbol": "d_1, d_2, r",
+              "meaning": {
+                "en": "Diagonals and radius",
+                "bn": "কর্ণ ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch16_concept04_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-16.1",
+          "statement": {
+            "bn": "একটি ত্রিভুজের বাহুগুলো 5 cm, 12 cm ও 13 cm হলে ক্ষেত্রফল কত? এবং r=7 cm, h=10 cm সিলিন্ডারের আয়তন কত?",
+            "en": "Find the area of a triangle with sides 5 cm, 12 cm, 13 cm, and the volume of a cylinder with r=7 cm, h=10 cm."
+          },
+          "hint": {
+            "bn": "5²+12²=13² (সমকোণী) এবং V = πr²h।",
+            "en": "Note 5²+12²=13² (right triangle) and V = πr²h."
+          },
+          "solution_steps": {
+            "bn": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ],
+            "en": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ]
+          },
+          "answer": {
+            "bn": "30 cm² এবং 1539.38 cm³",
+            "en": "30 cm² and 1539.38 cm³"
+          }
+        }
+      ]
+    }
+  ]
+}

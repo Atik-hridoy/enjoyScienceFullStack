@@ -323,6 +323,22 @@
           "value": "C/5 = (F-32)/9 = (K-273.15)/5",
           "unit": "K = °C + 273.15"
         }
+      ],
+      "memory_cue_en": "Comparable lesson in thermal equation.\nTemperature Scales: C/5 = (F-32)/9 = (K-273.15)/5 [K = °C + 273.15]",
+      "description_blocks_en": [
+        {
+          "text": "The zeroth formula of the thermal equation is the basis of measurement. Know the standard point and range of the thermometer.",
+          "pdf_page": 378,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_1_recall01",
+          "question": "তৃতীয় বস্তুর সঙ্গে দুটোই সাম্যে থাকলে তাদের পরস্পরের তাপীয় অবস্থা কেমন?",
+          "answer": "সাম্যে।"
+        }
       ]
     },
     {
@@ -613,6 +629,22 @@
           "label_en": "1st Law",
           "value": "dQ = dU + PdV; PV^γ=const (adiabatic)",
           "unit": "J"
+        }
+      ],
+      "memory_cue_en": "ব্যবস্থা ও কাজের চিহ্ন আগে নির্দিষ্ট করো।\n১ম সূত্র (1st Law): dQ = dU + PdV; PV^γ=const (adiabatic) [J]",
+      "description_blocks_en": [
+        {
+          "text": "Q=ΔU+W in the positive case if the system works. Changing the sign method changes the expression of the formula, not the physics.",
+          "pdf_page": 384,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_2_recall01",
+          "question": "পূর্ণ চক্রে ΔU কত?",
+          "answer": "zero"
         }
       ]
     },
@@ -931,6 +963,22 @@
           "value": "Cp - Cv = R; γ = Cp/Cv",
           "unit": "J/(mol·K)"
         }
+      ],
+      "memory_cue_en": "Cp and Cv are conditional measurements.\nMayer's Eq.: Cp - Cv = R; γ = Cp/Cv [J/(mol·K)]",
+      "description_blocks_en": [
+        {
+          "text": "Constant pressure Cp and constant volume Cv are different; Cp−Cv=R in ideal gas. At the same temperature, compressive expansion may also work.",
+          "pdf_page": 389,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_3_recall01",
+          "question": "আদর্শ গ্যাসে Cp সাধারণত Cv-এর চেয়ে বড় কেন?",
+          "answer": "Expansion also occurs with increase in temperature."
+        }
       ]
     },
     {
@@ -1203,6 +1251,22 @@
           "label_en": "2nd Law",
           "value": "η < 100% always",
           "unit": "Irreversibility"
+        }
+      ],
+      "memory_cue_en": "Conservation of energy alone does not determine the direction of the process.\n2nd Law: η < 100% always [Irreversibility]",
+      "description_blocks_en": [
+        {
+          "text": "একটি মাত্র তাপাধার থেকে নেওয়া তাপ সম্পূর্ণ কাজে রূপান্তরকারী চক্রীয় ইঞ্জিন সম্ভব নয়। বিপরীতমুখী তাপ স্থানান্তরে বাইরের কাজ লাগতে পারে।",
+          "pdf_page": 393,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_4_recall01",
+          "question": "All engines are possible if the first formula is obeyed?",
+          "answer": "না; দ্বিতীয় সূত্রও মানতে হয়।"
         }
       ]
     },
@@ -1500,6 +1564,22 @@
           "value": "η = 1 - T₂/T₁ = 1 - Q₂/Q₁",
           "unit": "T in Kelvin"
         }
+      ],
+      "memory_cue_en": "বাস্তব ইঞ্জিন আদর্শ সীমার নিচে থাকে।\nকার্নো দক্ষতা (Carnot Eff.): η = 1 - T₂/T₁ = 1 - Q₂/Q₁ [T in Kelvin]",
+      "description_blocks_en": [
+        {
+          "text": "একই দুই তাপাধারে এর দক্ষতা সর্বোচ্চ সীমা দেয়। Tc ও Th কেলভিনে বসাতে হয়।",
+          "pdf_page": 397,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_5_recall01",
+          "question": "What is Karnot efficiency?",
+          "answer": "1−Tc/Th."
+        }
       ]
     },
     {
@@ -1777,6 +1857,22 @@
           "label_en": "Entropy",
           "value": "ΔS = Q/T (isothermal)",
           "unit": "J/K"
+        }
+      ],
+      "memory_cue_en": "Total ΔS=0 in return; Irreversible growth.\nEntropy: ΔS = Q/T (isothermal) [J/K]",
+      "description_blocks_en": [
+        {
+          "text": "প্রত্যাবর্তী পথে dS=δQrev/T। বিচ্ছিন্ন ব্যবস্থায় মোট এনট্রপি কমে না; একে শুধু দৃশ্যমান অগোছালোভাব বলা অসম্পূর্ণ।",
+          "pdf_page": 401,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_10_6_recall01",
+          "question": "What is the SI unit of entropy?",
+          "answer": "J K⁻¹।"
         }
       ]
     }

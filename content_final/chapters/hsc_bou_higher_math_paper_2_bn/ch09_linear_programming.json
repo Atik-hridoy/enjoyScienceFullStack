@@ -1,0 +1,1499 @@
+{
+  "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch09",
+  "number": "9",
+  "title": "যোগাশ্রয়ী প্রোগ্রাম",
+  "pdf_page_start": 316,
+  "pdf_page_end": 338,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Linear Programming",
+  "key_formulas": [
+    "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+    "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+    "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+    "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+    "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+    "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}"
+  ],
+  "book_id": "hsc_bou_higher_math_paper_2_bn",
+  "lessons": [
+    {
+      "number": "9.1",
+      "title": "যোগাশ্রয়ী প্রোগ্রামের মৌলিক ধারণা",
+      "printed_page": 302,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 316,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch09",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_1",
+      "pdf_page_end": 328,
+      "overview": "যোগাশ্রয়ী প্রোগ্রামে রৈখিক সীমাবদ্ধতার মধ্যে উদ্দেশ্য ফাংশন অনুকূল করা হয়।",
+      "description_blocks": [
+        {
+          "text": "চলক, একক, অসমতা ও অঋণাত্মক শর্ত নির্ধারণ করো। সম্ভাব্য অঞ্চল ফাঁকা হলে কোনো গ্রহণযোগ্য সমাধান নেই।",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মডেল আগে, অপ্টিমাইজেশন পরে।",
+          "pdf_page": 316,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• যোগাশ্রয়ী প্রোগ্রাম ব্যখ্যা করতে পারবেন,",
+          "pdf_page": 316
+        },
+        {
+          "text": "• বাস্তবভিত্তিক সমস্যার ভিত্তিতে যোগাশ্রয়ী প্রোগ্রাম গঠন করতে পারবেন,",
+          "pdf_page": 316
+        },
+        {
+          "text": "• লেখচিত্রের সাহায্যে দ্বিমাত্রিক যোগাশ্রয়ী প্রোগ্রাম বিষয়ক সমস্যা সমাধান করতে পারবেন।",
+          "pdf_page": 316
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_1_recall01",
+          "question": "লাভ সর্বোচ্চ করার রাশি কী নামে লেখা হয়?",
+          "answer": "উদ্দেশ্য ফাংশন।",
+          "source_pdf_page": 316,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0316.webp",
+      "source_pdf_pages": [
+        316
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0318_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0319_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0321_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0321_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0322_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0323_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0323_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0323_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0324_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0325_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0325_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0326_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0326_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0327_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0327_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_04"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যোগাশ্রয়ী প্রোগ্রাম এমন একটি বৈজ্ঞানিক মডেল যা দ্বারা কর্মসম্পাদনের বিভিন্ন উপায়ের মধ্য হতে একটি উৎকৃষ্ট উপায় নির্ধারণ করা হয়।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.22564,
+              0.88805,
+              0.53327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তমানে যেকোনো দেশের উন্নয়নে যেমন ব্যবসা বাণিজ্যে, শিল্প প্রতিষ্ঠানে, সামরিক, বেসামরিক প্রশাসনে, বৈজ্ঞানিক গবেষণায় বিভিন্ন অর্থনীতিবিদ এবং গণিতবিদদের নিকট এ গাণিতিক মডেল বা যোগাশ্রয়ী প্রোগ্রাম একটি প্রধান হাতিয়ার হিসেবে ব্যবহৃত হচ্ছে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.22564,
+              0.88805,
+              0.53327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো প্রতিষ্ঠানে বা উৎপাদন কারখানায় পুঁজি, শ্রম, কাঁচামাল, যন্ত্রপাতি ইত্যাদির কী পরিমাণে সমাবেশ ঘটালে স্বল্প ব্যয়ে সর্বোচ্চ পরিমান উৎপাদন বা ফল পাওয়া সম্ভব হতে পারে তা নির্বাচন করাই যোগাশ্রয়ী প্রোগ্রামের মূল উদ্দেশ্য।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.22564,
+              0.88805,
+              0.53327
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যোগাশ্রয়ী প্রোগ্রাম এমন একটি বৈজ্ঞানিক মডেল যা দ্বারা কর্মসম্পাদনের বিভিন্ন উপায়ের মধ্য হতে একটি উৎকৃষ্ট উপায় নির্ধারণ করা হয়।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.22564,
+              0.88805,
+              0.53327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বর্তমানে যেকোনো দেশের উন্নয়নে যেমন ব্যবসা বাণিজ্যে, শিল্প প্রতিষ্ঠানে, সামরিক, বেসামরিক প্রশাসনে, বৈজ্ঞানিক গবেষণায় বিভিন্ন অর্থনীতিবিদ এবং গণিতবিদদের নিকট এ গাণিতিক মডেল বা যোগাশ্রয়ী প্রোগ্রাম একটি প্রধান হাতিয়ার হিসেবে ব্যবহৃত হচ্ছে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.22564,
+              0.88805,
+              0.53327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো প্রতিষ্ঠানে বা উৎপাদন কারখানায় পুঁজি, শ্রম, কাঁচামাল, যন্ত্রপাতি ইত্যাদির কী পরিমাণে সমাবেশ ঘটালে স্বল্প ব্যয়ে সর্বোচ্চ পরিমান উৎপাদন বা ফল পাওয়া সম্ভব হতে পারে তা নির্বাচন করাই যোগাশ্রয়ী প্রোগ্রামের মূল উদ্দেশ্য।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.22564,
+              0.88805,
+              0.53327
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বর্তমানে যেকোনো দেশের উন্নয়নে যেমন ব্যবসা বাণিজ্যে, শিল্প প্রতিষ্ঠানে, সামরিক, বেসামরিক প্রশাসনে, বৈজ্ঞানিক গবেষণায় বিভিন্ন অর্থনীতিবিদ এবং গণিতবিদদের নিকট এ গাণিতিক মডেল বা যোগাশ্রয়ী প্রোগ্রাম একটি প্রধান হাতিয়ার হিসেবে ব্যবহৃত হচ্ছে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.22564,
+              0.88805,
+              0.53327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "বর্তমানে যেকোনো দেশের উন্নয়নে যেমন ব্যবসা বাণিজ্যে, শিল্প প্রতিষ্ঠানে, সামরিক, বেসামরিক প্রশাসনে, বৈজ্ঞানিক গবেষণায় বিভিন্ন অর্থনীতিবিদ এবং গণিতবিদদের নিকট এ গাণিতিক মডেল বা যোগাশ্রয়ী প্রোগ্রাম একটি প্রধান হাতিয়ার হিসেবে ব্যবহৃত হচ্ছে।",
+            "pdf_page": 316,
+            "bbox_normalized": [
+              0.11765,
+              0.22564,
+              0.88805,
+              0.53327
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "মডেল আগে, অপ্টিমাইজেশন পরে।"
+      ],
+      "memory_cue": "মডেল আগে, অপ্টিমাইজেশন পরে।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Basic concepts of affordable programs",
+      "overview_en": "যোগাশ্রয়ী প্রোগ্রামে রৈখিক সীমাবদ্ধতার মধ্যে উদ্দেশ্য ফাংশন অনুকূল করা হয়।",
+      "memory_cue_en": "Model first, optimization later.",
+      "description_blocks_en": [
+        {
+          "text": "Define variable, unit, inequality and non-negative terms. There is no acceptable solution if the potential region is empty.",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_1_recall01",
+          "question": "লাভ সর্বোচ্চ করার রাশি কী নামে লেখা হয়?",
+          "answer": "objective function."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Perpendicular Distance",
+            "bn": "বিন্দু থেকে রেখার লম্ব দূরত্ব"
+          },
+          "expression": "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "breakdown": [
+            {
+              "symbol": "Ax+By+C=0",
+              "meaning": {
+                "en": "General line equation",
+                "bn": "সাধারণ সরলরেখা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Distance & Midpoint",
+            "bn": "দূরত্ব ও মধ্যবিন্দু"
+          },
+          "expression": "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Two points in plane",
+                "bn": "সমতলের দুই বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Section Formula",
+            "bn": "বিভক্তিকরণ সূত্র"
+          },
+          "expression": "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "m_1 : m_2",
+              "meaning": {
+                "en": "Internal (+) or External (-) ratio",
+                "bn": "অন্তঃ বা বহির্বিভক্তি অনুপাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Area of Triangle",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+          "breakdown": [
+            {
+              "symbol": "(x_i, y_i)",
+              "meaning": {
+                "en": "Three vertices",
+                "bn": "ত্রিভুজের তিন শীর্ষবিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Forms of Straight Line",
+            "bn": "সরলরেখার বিভিন্ন সমীকরণ"
+          },
+          "expression": "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+          "breakdown": [
+            {
+              "symbol": "m, a, b, p",
+              "meaning": {
+                "en": "Slope, intercepts, normal length",
+                "bn": "ঢাল, ছেদক, লম্ব দূরত্ব"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Angle Between Two Lines",
+            "bn": "দুই রেখার মধ্যবর্তী কোণ"
+          },
+          "expression": "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "m_1, m_2",
+              "meaning": {
+                "en": "Slopes of two lines",
+                "bn": "রেখাদ্বয়ের ঢাল"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_1_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-4.1",
+          "statement": {
+            "bn": "A(2, -3) এবং B(5, 3) বিন্দুদ্বয়ের সংযোগ রেখার ঢাল ও সমীকরণ নির্ণয় করো।",
+            "en": "Find the slope and equation of the line joining A(2, -3) and B(5, 3)."
+          },
+          "hint": {
+            "bn": "m = (y₂ - y₁)/(x₂ - x₁) ব্যবহার করো।",
+            "en": "Use m = (y₂ - y₁)/(x₂ - x₁)."
+          },
+          "solution_steps": {
+            "bn": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ],
+            "en": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "m = 2, সমীকরণ: 2x - y - 7 = 0",
+            "en": "m = 2, Equation: 2x - y - 7 = 0"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_1_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-4(c)",
+          "statement": {
+            "bn": "(1, -2) বিন্দু থেকে 3x - 4y + 9 = 0 রেখার লম্ব দূরত্ব নির্ণয় করো।",
+            "en": "Find the perpendicular distance from (1, -2) to the line 3x - 4y + 9 = 0."
+          },
+          "hint": {
+            "bn": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+            "en": "Apply d = |Ax₁ + By₁ + C| / √(A² + B²)"
+          },
+          "solution_steps": {
+            "bn": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 একক"
+            ],
+            "en": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 units"
+            ]
+          },
+          "answer": {
+            "bn": "4 একক",
+            "en": "4 units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "9.2",
+      "title": "বিভিন্ন সমস্যার যোগাশ্রয়ী প্রোগ্রাম গঠন",
+      "printed_page": 304,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 316,
+      "heading_line": 29,
+      "heading_bbox": [
+        0.32941,
+        0.78297,
+        0.64843,
+        0.79933
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch09",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_2",
+      "pdf_page_end": 328,
+      "overview": "বাস্তব সীমাবদ্ধতাকে রৈখিক অসমতায় রূপান্তর করাই মডেল গঠনের মূল কাজ।",
+      "description_blocks": [
+        {
+          "text": "প্রথমে x,y কী পরিমাণ বোঝায় ও তাদের একক নির্ধারণ করো। প্রতিটি সম্পদের সীমা আলাদা অসমতায় লেখো; লাভ বা খরচকে উদ্দেশ্য ফাংশন করো এবং অঋণাত্মকতার শর্ত যোগ করো।",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কথার অন্তত, সর্বোচ্চ ও ঠিক সমান-এর অর্থ আলাদা।",
+          "pdf_page": 316,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_2_recall01",
+          "question": "সর্বোচ্চ ১০ কেজি সম্পদ বলতে কেমন শর্ত?",
+          "answer": "ব্যবহৃত পরিমাণ ≤ ১০ কেজি।",
+          "source_pdf_page": 316,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0316.webp",
+      "source_pdf_pages": [
+        316
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "কথার অন্তত, সর্বোচ্চ ও ঠিক সমান-এর অর্থ আলাদা।"
+      ],
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0318_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0319_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0321_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0321_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0322_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0323_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0323_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0323_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0324_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0325_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0325_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0326_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0326_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0327_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0327_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_04"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রথমে x,y কী পরিমাণ বোঝায় ও তাদের একক নির্ধারণ করো। প্রতিটি সম্পদের সীমা আলাদা অসমতায় লেখো; লাভ বা খরচকে উদ্দেশ্য ফাংশন করো এবং অঋণাত্মকতার শর্ত যোগ করো।",
+            "pdf_page": 316,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "কথার অন্তত, সর্বোচ্চ ও ঠিক সমান-এর অর্থ আলাদা।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "বিভিন্ন সমস্যার যোগাশ্রয়ী প্রোগ্রাম গঠন",
+      "overview_en": "বাস্তব সীমাবদ্ধতাকে রৈখিক অসমতায় রূপান্তর করাই মডেল গঠনের মূল কাজ।",
+      "memory_cue_en": "The words least, maximum and exactly equal have different meanings.",
+      "description_blocks_en": [
+        {
+          "text": "First determine what quantities x,y represent and their units. Write the limit of each asset in a separate inequality; Make profit or cost the objective function and add the non-negativity condition.",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_2_recall01",
+          "question": "সর্বোচ্চ ১০ কেজি সম্পদ বলতে কেমন শর্ত?",
+          "answer": "ব্যবহৃত পরিমাণ ≤ ১০ কেজি।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Distance & Midpoint",
+            "bn": "দূরত্ব ও মধ্যবিন্দু"
+          },
+          "expression": "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Two points in plane",
+                "bn": "সমতলের দুই বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Section Formula",
+            "bn": "বিভক্তিকরণ সূত্র"
+          },
+          "expression": "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "m_1 : m_2",
+              "meaning": {
+                "en": "Internal (+) or External (-) ratio",
+                "bn": "অন্তঃ বা বহির্বিভক্তি অনুপাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Area of Triangle",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+          "breakdown": [
+            {
+              "symbol": "(x_i, y_i)",
+              "meaning": {
+                "en": "Three vertices",
+                "bn": "ত্রিভুজের তিন শীর্ষবিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Forms of Straight Line",
+            "bn": "সরলরেখার বিভিন্ন সমীকরণ"
+          },
+          "expression": "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+          "breakdown": [
+            {
+              "symbol": "m, a, b, p",
+              "meaning": {
+                "en": "Slope, intercepts, normal length",
+                "bn": "ঢাল, ছেদক, লম্ব দূরত্ব"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Angle Between Two Lines",
+            "bn": "দুই রেখার মধ্যবর্তী কোণ"
+          },
+          "expression": "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "m_1, m_2",
+              "meaning": {
+                "en": "Slopes of two lines",
+                "bn": "রেখাদ্বয়ের ঢাল"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Perpendicular Distance",
+            "bn": "বিন্দু থেকে রেখার লম্ব দূরত্ব"
+          },
+          "expression": "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "breakdown": [
+            {
+              "symbol": "Ax+By+C=0",
+              "meaning": {
+                "en": "General line equation",
+                "bn": "সাধারণ সরলরেখা"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_2_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-4.1",
+          "statement": {
+            "bn": "A(2, -3) এবং B(5, 3) বিন্দুদ্বয়ের সংযোগ রেখার ঢাল ও সমীকরণ নির্ণয় করো।",
+            "en": "Find the slope and equation of the line joining A(2, -3) and B(5, 3)."
+          },
+          "hint": {
+            "bn": "m = (y₂ - y₁)/(x₂ - x₁) ব্যবহার করো।",
+            "en": "Use m = (y₂ - y₁)/(x₂ - x₁)."
+          },
+          "solution_steps": {
+            "bn": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ],
+            "en": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "m = 2, সমীকরণ: 2x - y - 7 = 0",
+            "en": "m = 2, Equation: 2x - y - 7 = 0"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_2_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-4(c)",
+          "statement": {
+            "bn": "(1, -2) বিন্দু থেকে 3x - 4y + 9 = 0 রেখার লম্ব দূরত্ব নির্ণয় করো।",
+            "en": "Find the perpendicular distance from (1, -2) to the line 3x - 4y + 9 = 0."
+          },
+          "hint": {
+            "bn": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+            "en": "Apply d = |Ax₁ + By₁ + C| / √(A² + B²)"
+          },
+          "solution_steps": {
+            "bn": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 একক"
+            ],
+            "en": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 units"
+            ]
+          },
+          "answer": {
+            "bn": "4 একক",
+            "en": "4 units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "9.3",
+      "title": "লেখচিত্রের সাহায্যে দ্বিমাত্রিক সমস্যার সমাধান",
+      "printed_page": 307,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 316,
+      "heading_line": 30,
+      "heading_bbox": [
+        0.32941,
+        0.80236,
+        0.68765,
+        0.81873
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch09",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_3",
+      "pdf_page_end": 328,
+      "overview": "দ্বিমাত্রিক রৈখিক সমস্যায় রেখা এঁকে অনুমোদিত অঞ্চল বের করা যায়।",
+      "description_blocks": [
+        {
+          "text": "সাধারণ সীমাবদ্ধ অঞ্চলের শীর্ষবিন্দুতে উদ্দেশ্য ফাংশন যাচাই করো। একাধিক সর্বোত্তম বিন্দু বা অসীম অনুকূল মানের ক্ষেত্রও হতে পারে।",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সব সীমা ও শীর্ষ যাচাই।",
+          "pdf_page": 316,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• যোগাশ্রয়ী প্রোগ্রামের সংজ্ঞা বলতে পারবেন,",
+          "pdf_page": 317
+        },
+        {
+          "text": "• যোগাশ্রয়ী প্রোগ্রামের উপাদানসমূহ বর্ণনা করতে পারবেন,",
+          "pdf_page": 317
+        },
+        {
+          "text": "• যোগাশ্রয়ী প্রোগ্রামের পর্যায়সমূহ বর্ণনা করতে পারবেন।",
+          "pdf_page": 317
+        },
+        {
+          "text": "চারা রোপন করতে পারবেন।",
+          "pdf_page": 317
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_3_recall01",
+          "question": "উদ্দেশ্য রেখা কোনো সীমানার সমান্তরাল হলে কী হতে পারে?",
+          "answer": "একাধিক সর্বোত্তম সমাধান।",
+          "source_pdf_page": 316,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0316.webp",
+      "source_pdf_pages": [
+        316,
+        317,
+        318,
+        319,
+        324
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0318_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0319_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0321_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0321_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0322_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0323_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0323_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0323_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0324_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0325_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0325_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0326_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0326_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0327_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0327_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_04"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উদাহরণ: নিম্নে একটি উদাহরণের সাহায্যে, উদ্দেশ্য ফাংশন, সিদ্ধান্ত চলক এবং সীমাবদ্ধতা বুঝানো হলো- একজন ফুল চাষকারী কৃষক 250 বর্গ মিটার জমিতে বেলী ও গোলাপ ফুলের চাষ করবেন।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.11765,
+              0.7757,
+              0.88804,
+              0.88876
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা: অঋণাত্মক শর্ত সহ দুই বা ততোধিক যোগাশ্রয়ী সীমা শর্ত (অসমতা নির্দেশক) সাপেক্ষে কোন যোগাশ্রয়ী উদ্দেশ্যমূলক অপেক্ষকের সর্বোচ্চ বা সর্বনিম্ন মাননির্ণয়ের গাণিতিক পদ্ধতিকে যোগাশ্রয়ী প্রোগ্রাম বলা হয়।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.11765,
+              0.36752,
+              0.88804,
+              0.48418
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যোগাশ্রয়ীপ্রোগ্রামের গাণিতিক মডেলকে রূপদান করতে প্রয়োজন (i) উদ্দেশ্য ফাংশন (Objective function) (ii)সিদ্ধান্ত চলক (Decision variable) (iii)শর্ত বা সীমাবদ্ধতা(Constraints) (i) উদ্দেশ্য বা অভীষ্ট ফাংশন: যোগাশ্রয়ী প্রোগ্রামের মূল উদ্দেশ্য হলো কোনো সমস্যাকে সর্বোচ্চ সুবিধাজনক অবস্থায় (Optimization) রূপদান করা।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.11765,
+              0.4963,
+              0.88805,
+              0.76388
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্দেশ্যমূলক অপেক্ষকের সর্বোচ্চ বা সর্বনিম্ন মান নির্ণয়ের গাণিতিক পদ্ধতিকে যোগাশ্রয়ী প্রোগ্রাম বলা হয়।",
+            "pdf_page": 318,
+            "bbox_normalized": [
+              0.15922,
+              0.62509,
+              0.83588,
+              0.64145
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সমস্যার যোগাশ্রয়ী প্রোগ্রাম গঠনের ধাপ: নিম্নে বর্ণিত ধাপসমূহ দ্বারা যোগাশ্রয়ী প্রোগ্রামের গাণিতিক মডেল গঠন করা হয়- ধাপ ১: কোনো সমস্যার যে মানকে সর্বোচ্চ বা সর্বনিম্ন করতে হয় ঐ মানকে উদ্দেশ্য ফাংশন বা গাণিতিক ফাংশন এ প্রকাশ করতে হয়।",
+            "pdf_page": 319,
+            "bbox_normalized": [
+              0.11765,
+              0.38842,
+              0.88804,
+              0.74842
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "A এবং B দুইটি মেশিনের সাহায্যে পণ্য দুইটিকে প্রক্রিয়াজাত করা হয়।",
+            "pdf_page": 324,
+            "bbox_normalized": [
+              0.28627,
+              0.12297,
+              0.87,
+              0.27479
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উদাহরণ: নিম্নে একটি উদাহরণের সাহায্যে, উদ্দেশ্য ফাংশন, সিদ্ধান্ত চলক এবং সীমাবদ্ধতা বুঝানো হলো- একজন ফুল চাষকারী কৃষক 250 বর্গ মিটার জমিতে বেলী ও গোলাপ ফুলের চাষ করবেন।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.11765,
+              0.7757,
+              0.88804,
+              0.88876
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সংজ্ঞা: অঋণাত্মক শর্ত সহ দুই বা ততোধিক যোগাশ্রয়ী সীমা শর্ত (অসমতা নির্দেশক) সাপেক্ষে কোন যোগাশ্রয়ী উদ্দেশ্যমূলক অপেক্ষকের সর্বোচ্চ বা সর্বনিম্ন মাননির্ণয়ের গাণিতিক পদ্ধতিকে যোগাশ্রয়ী প্রোগ্রাম বলা হয়।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.11765,
+              0.36752,
+              0.88804,
+              0.48418
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যোগাশ্রয়ীপ্রোগ্রামের গাণিতিক মডেলকে রূপদান করতে প্রয়োজন (i) উদ্দেশ্য ফাংশন (Objective function) (ii)সিদ্ধান্ত চলক (Decision variable) (iii)শর্ত বা সীমাবদ্ধতা(Constraints) (i) উদ্দেশ্য বা অভীষ্ট ফাংশন: যোগাশ্রয়ী প্রোগ্রামের মূল উদ্দেশ্য হলো কোনো সমস্যাকে সর্বোচ্চ সুবিধাজনক অবস্থায় (Optimization) রূপদান করা।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.11765,
+              0.4963,
+              0.88805,
+              0.76388
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উদ্দেশ্যমূলক অপেক্ষকের সর্বোচ্চ বা সর্বনিম্ন মান নির্ণয়ের গাণিতিক পদ্ধতিকে যোগাশ্রয়ী প্রোগ্রাম বলা হয়।",
+            "pdf_page": 318,
+            "bbox_normalized": [
+              0.15922,
+              0.62509,
+              0.83588,
+              0.64145
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "উদাহরণ: নিম্নে একটি উদাহরণের সাহায্যে, উদ্দেশ্য ফাংশন, সিদ্ধান্ত চলক এবং সীমাবদ্ধতা বুঝানো হলো- একজন ফুল চাষকারী কৃষক 250 বর্গ মিটার জমিতে বেলী ও গোলাপ ফুলের চাষ করবেন।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.11765,
+              0.7757,
+              0.88804,
+              0.88876
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যোগাশ্রয়ীপ্রোগ্রামের গাণিতিক মডেলকে রূপদান করতে প্রয়োজন (i) উদ্দেশ্য ফাংশন (Objective function) (ii)সিদ্ধান্ত চলক (Decision variable) (iii)শর্ত বা সীমাবদ্ধতা(Constraints) (i) উদ্দেশ্য বা অভীষ্ট ফাংশন: যোগাশ্রয়ী প্রোগ্রামের মূল উদ্দেশ্য হলো কোনো সমস্যাকে সর্বোচ্চ সুবিধাজনক অবস্থায় (Optimization) রূপদান করা।",
+            "pdf_page": 317,
+            "bbox_normalized": [
+              0.11765,
+              0.4963,
+              0.88805,
+              0.76388
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সব সীমা ও শীর্ষ যাচাই।"
+      ],
+      "memory_cue": "সব সীমা ও শীর্ষ যাচাই।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "লেখচিত্রের সাহায্যে দ্বিমাত্রিক সমস্যার সমাধান",
+      "overview_en": "In two-dimensional linear problems, the allowed region can be found by drawing the line.",
+      "memory_cue_en": "সব সীমা ও শীর্ষ যাচাই।",
+      "description_blocks_en": [
+        {
+          "text": "Verify the objective function at the vertices of the general bounded region. There may also be multiple optimum points or infinite optimal value areas.",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_3_recall01",
+          "question": "What happens if the objective line is parallel to a boundary?",
+          "answer": "একাধিক সর্বোত্তম সমাধান।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Section Formula",
+            "bn": "বিভক্তিকরণ সূত্র"
+          },
+          "expression": "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "m_1 : m_2",
+              "meaning": {
+                "en": "Internal (+) or External (-) ratio",
+                "bn": "অন্তঃ বা বহির্বিভক্তি অনুপাত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Area of Triangle",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+          "breakdown": [
+            {
+              "symbol": "(x_i, y_i)",
+              "meaning": {
+                "en": "Three vertices",
+                "bn": "ত্রিভুজের তিন শীর্ষবিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Forms of Straight Line",
+            "bn": "সরলরেখার বিভিন্ন সমীকরণ"
+          },
+          "expression": "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+          "breakdown": [
+            {
+              "symbol": "m, a, b, p",
+              "meaning": {
+                "en": "Slope, intercepts, normal length",
+                "bn": "ঢাল, ছেদক, লম্ব দূরত্ব"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Angle Between Two Lines",
+            "bn": "দুই রেখার মধ্যবর্তী কোণ"
+          },
+          "expression": "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "m_1, m_2",
+              "meaning": {
+                "en": "Slopes of two lines",
+                "bn": "রেখাদ্বয়ের ঢাল"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Perpendicular Distance",
+            "bn": "বিন্দু থেকে রেখার লম্ব দূরত্ব"
+          },
+          "expression": "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "breakdown": [
+            {
+              "symbol": "Ax+By+C=0",
+              "meaning": {
+                "en": "General line equation",
+                "bn": "সাধারণ সরলরেখা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Distance & Midpoint",
+            "bn": "দূরত্ব ও মধ্যবিন্দু"
+          },
+          "expression": "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Two points in plane",
+                "bn": "সমতলের দুই বিন্দু"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_3_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-4.1",
+          "statement": {
+            "bn": "A(2, -3) এবং B(5, 3) বিন্দুদ্বয়ের সংযোগ রেখার ঢাল ও সমীকরণ নির্ণয় করো।",
+            "en": "Find the slope and equation of the line joining A(2, -3) and B(5, 3)."
+          },
+          "hint": {
+            "bn": "m = (y₂ - y₁)/(x₂ - x₁) ব্যবহার করো।",
+            "en": "Use m = (y₂ - y₁)/(x₂ - x₁)."
+          },
+          "solution_steps": {
+            "bn": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ],
+            "en": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "m = 2, সমীকরণ: 2x - y - 7 = 0",
+            "en": "m = 2, Equation: 2x - y - 7 = 0"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_3_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-4(c)",
+          "statement": {
+            "bn": "(1, -2) বিন্দু থেকে 3x - 4y + 9 = 0 রেখার লম্ব দূরত্ব নির্ণয় করো।",
+            "en": "Find the perpendicular distance from (1, -2) to the line 3x - 4y + 9 = 0."
+          },
+          "hint": {
+            "bn": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+            "en": "Apply d = |Ax₁ + By₁ + C| / √(A² + B²)"
+          },
+          "solution_steps": {
+            "bn": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 একক"
+            ],
+            "en": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 units"
+            ]
+          },
+          "answer": {
+            "bn": "4 একক",
+            "en": "4 units"
+          }
+        }
+      ]
+    },
+    {
+      "number": "9.4",
+      "title": "ব্যবহারিক",
+      "printed_page": 318,
+      "toc_pdf_page": 9,
+      "pdf_page_start": 328,
+      "heading_line": 0,
+      "boundary_status": "printed_contents_page_mapping",
+      "chapter_id": "hsc_bou_higher_math_paper_2_bn_ch09",
+      "lesson_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_4",
+      "pdf_page_end": 338,
+      "overview": "ব্যবহারিকে শব্দের সীমাবদ্ধতাকে আঁকা অঞ্চল ও শীর্ষের মানে রূপান্তর করা হয়।",
+      "description_blocks": [
+        {
+          "text": "প্রতিটি অসমতার সঠিক অর্ধতল বেছে নাও। পাওয়া বিন্দু মূল সম্পদ ও অঋণাত্মক শর্তে বসিয়ে যাচাই করো।",
+          "pdf_page": 328,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কেবল ছেদ নয়—সব শর্তে গ্রহণযোগ্য ছেদ।",
+          "pdf_page": 328,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_4_recall01",
+          "question": "পরীক্ষণ বিন্দু দিয়ে কী বোঝা যায়?",
+          "answer": "রেখার কোন পাশ অসমতা পূরণ করে।",
+          "source_pdf_page": 328,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_higher_math_paper_2_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0328.webp",
+      "source_pdf_pages": [
+        328,
+        330,
+        331,
+        333,
+        337
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_03",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0328_04",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0329_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0330_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0330_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0332_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0333_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0333_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0334_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0334_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0335_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0336_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0336_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0337_01",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0337_02",
+        "hsc_bou_higher_math_paper_2_bn_eq_p0338_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বিন্দুগুলোকে ছক কাগজে স্থাপন করে রেখাগুলো অঙ্কন করে লেখচিত্র সম্পন্ন করুন।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.11765,
+              0.73176,
+              0.64569,
+              0.84725
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখন প্রাপ্ত বিন্দুসমূহ ছক কাগজে স্থাপন করে অভীষ্ট অঞ্চল নির্ধারণ করুন।",
+            "pdf_page": 330,
+            "bbox_normalized": [
+              0.1102,
+              0.37418,
+              0.51436,
+              0.6227
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিক্ষেত্রে যোগাশ্রয়ী প্রোগাম গঠন করুন এবং লেখচিত্রের সাহায্যে সমাধান করুন (1-12): 1. একটি লোক সর্বাধিক 100 টাকা ব্যয় করে কিছু সংখ্যক থালা ওগ্লাস কিনতে চান।",
+            "pdf_page": 330,
+            "bbox_normalized": [
+              0.11765,
+              0.78267,
+              0.88802,
+              0.81846
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতি হেক্টর জমিতে ধান ও গম চাষের জন্য যথাক্রমে 4 জন ও 6 জন শ্রমিকের প্রয়োজন হয়।",
+            "pdf_page": 331,
+            "bbox_normalized": [
+              0.11765,
+              0.2657,
+              0.88803,
+              0.34028
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একইভাবে অপর অসমতাগুলোর সম্ভাব্য এলাকা লেখচিত্রে দেখানো হলো।",
+            "pdf_page": 333,
+            "bbox_normalized": [
+              0.11765,
+              0.5918,
+              0.52765,
+              0.73604
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতি টেবিল এবং চেয়ারের যথাক্রমে 8 টাকা 6 টাকা মুনাফা হয়।",
+            "pdf_page": 337,
+            "bbox_normalized": [
+              0.11765,
+              0.42388,
+              0.88804,
+              0.65301
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "বিন্দুগুলোকে ছক কাগজে স্থাপন করে রেখাগুলো অঙ্কন করে লেখচিত্র সম্পন্ন করুন।",
+            "pdf_page": 328,
+            "bbox_normalized": [
+              0.11765,
+              0.73176,
+              0.64569,
+              0.84725
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখন প্রাপ্ত বিন্দুসমূহ ছক কাগজে স্থাপন করে অভীষ্ট অঞ্চল নির্ধারণ করুন।",
+            "pdf_page": 330,
+            "bbox_normalized": [
+              0.1102,
+              0.37418,
+              0.51436,
+              0.6227
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতিক্ষেত্রে যোগাশ্রয়ী প্রোগাম গঠন করুন এবং লেখচিত্রের সাহায্যে সমাধান করুন (1-12): 1. একটি লোক সর্বাধিক 100 টাকা ব্যয় করে কিছু সংখ্যক থালা ওগ্লাস কিনতে চান।",
+            "pdf_page": 330,
+            "bbox_normalized": [
+              0.11765,
+              0.78267,
+              0.88802,
+              0.81846
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রতি হেক্টর জমিতে ধান ও গম চাষের জন্য যথাক্রমে 4 জন ও 6 জন শ্রমিকের প্রয়োজন হয়।",
+            "pdf_page": 331,
+            "bbox_normalized": [
+              0.11765,
+              0.2657,
+              0.88803,
+              0.34028
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "একইভাবে অপর অসমতাগুলোর সম্ভাব্য এলাকা লেখচিত্রে দেখানো হলো।",
+            "pdf_page": 333,
+            "bbox_normalized": [
+              0.11765,
+              0.5918,
+              0.52765,
+              0.73604
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কেবল ছেদ নয়—সব শর্তে গ্রহণযোগ্য ছেদ।"
+      ],
+      "memory_cue": "কেবল ছেদ নয়—সব শর্তে গ্রহণযোগ্য ছেদ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "practical",
+      "overview_en": "In practical terms the boundary of the word is converted into the mean of the drawn regions and vertices.",
+      "memory_cue_en": "Not just intersections—acceptable intersections under all conditions.",
+      "description_blocks_en": [
+        {
+          "text": "প্রতিটি অসমতার সঠিক অর্ধতল বেছে নাও। পাওয়া বিন্দু মূল সম্পদ ও অঋণাত্মক শর্তে বসিয়ে যাচাই করো।",
+          "pdf_page": 328,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_4_recall01",
+          "question": "পরীক্ষণ বিন্দু দিয়ে কী বোঝা যায়?",
+          "answer": "রেখার কোন পাশ অসমতা পূরণ করে।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Area of Triangle",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)|",
+          "breakdown": [
+            {
+              "symbol": "(x_i, y_i)",
+              "meaning": {
+                "en": "Three vertices",
+                "bn": "ত্রিভুজের তিন শীর্ষবিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Forms of Straight Line",
+            "bn": "সরলরেখার বিভিন্ন সমীকরণ"
+          },
+          "expression": "y = mx + c,\\quad \\frac{x}{a} + \\frac{y}{b} = 1,\\quad x\\cos\\alpha + y\\sin\\alpha = p",
+          "breakdown": [
+            {
+              "symbol": "m, a, b, p",
+              "meaning": {
+                "en": "Slope, intercepts, normal length",
+                "bn": "ঢাল, ছেদক, লম্ব দূরত্ব"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Angle Between Two Lines",
+            "bn": "দুই রেখার মধ্যবর্তী কোণ"
+          },
+          "expression": "\\tan\\theta = \\pm \\frac{m_1 - m_2}{1 + m_1 m_2},\\; m_1 m_2 = -1 \\text{ (}\\perp\\text{)}",
+          "breakdown": [
+            {
+              "symbol": "m_1, m_2",
+              "meaning": {
+                "en": "Slopes of two lines",
+                "bn": "রেখাদ্বয়ের ঢাল"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Perpendicular Distance",
+            "bn": "বিন্দু থেকে রেখার লম্ব দূরত্ব"
+          },
+          "expression": "d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}",
+          "breakdown": [
+            {
+              "symbol": "Ax+By+C=0",
+              "meaning": {
+                "en": "General line equation",
+                "bn": "সাধারণ সরলরেখা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Distance & Midpoint",
+            "bn": "দূরত্ব ও মধ্যবিন্দু"
+          },
+          "expression": "d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\\; M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Two points in plane",
+                "bn": "সমতলের দুই বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Section Formula",
+            "bn": "বিভক্তিকরণ সূত্র"
+          },
+          "expression": "(x, y) = \\left(\\frac{m_1x_2 \\pm m_2x_1}{m_1 \\pm m_2}, \\frac{m_1y_2 \\pm m_2y_1}{m_1 \\pm m_2}\\right)",
+          "breakdown": [
+            {
+              "symbol": "m_1 : m_2",
+              "meaning": {
+                "en": "Internal (+) or External (-) ratio",
+                "bn": "অন্তঃ বা বহির্বিভক্তি অনুপাত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_4_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-4.1",
+          "statement": {
+            "bn": "A(2, -3) এবং B(5, 3) বিন্দুদ্বয়ের সংযোগ রেখার ঢাল ও সমীকরণ নির্ণয় করো।",
+            "en": "Find the slope and equation of the line joining A(2, -3) and B(5, 3)."
+          },
+          "hint": {
+            "bn": "m = (y₂ - y₁)/(x₂ - x₁) ব্যবহার করো।",
+            "en": "Use m = (y₂ - y₁)/(x₂ - x₁)."
+          },
+          "solution_steps": {
+            "bn": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ],
+            "en": [
+              "m = (3 - (-3)) / (5 - 2) = 6 / 3 = 2",
+              "y - (-3) = 2(x - 2) ⇒ 2x - y - 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "m = 2, সমীকরণ: 2x - y - 7 = 0",
+            "en": "m = 2, Equation: 2x - y - 7 = 0"
+          }
+        },
+        {
+          "problem_id": "hsc_bou_higher_math_paper_2_bn_lesson_9_4_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-4(c)",
+          "statement": {
+            "bn": "(1, -2) বিন্দু থেকে 3x - 4y + 9 = 0 রেখার লম্ব দূরত্ব নির্ণয় করো।",
+            "en": "Find the perpendicular distance from (1, -2) to the line 3x - 4y + 9 = 0."
+          },
+          "hint": {
+            "bn": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+            "en": "Apply d = |Ax₁ + By₁ + C| / √(A² + B²)"
+          },
+          "solution_steps": {
+            "bn": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 একক"
+            ],
+            "en": [
+              "d = |3(1) - 4(-2) + 9| / √(3² + (-4)²)",
+              "= |3 + 8 + 9| / 5 = 20 / 5 = 4 units"
+            ]
+          },
+          "answer": {
+            "bn": "4 একক",
+            "en": "4 units"
+          }
+        }
+      ]
+    }
+  ]
+}

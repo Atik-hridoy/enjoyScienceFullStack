@@ -6,6 +6,7 @@
   "pdf_page_end": 228,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "রাসায়নিক পরিবর্তন",
   "book_id": "hsc_bou_chemistry_paper_1_bn",
   "lessons": [
     {
@@ -243,7 +244,25 @@
       ],
       "memory_cue": "সাম্য করা সমীকরণ ভর-হিসাবের ভিত্তি।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রাসায়নিক বিক্রিয়া",
+      "overview_en": "রাসায়নিক বিক্রিয়ায় পরমাণুর নতুন সংযোগ ও বিন্যাস তৈরি হয়।",
+      "memory_cue_en": "Balanced equations are the basis of mass-calculation.",
+      "description_blocks_en": [
+        {
+          "text": "সমতা করা সমীকরণে মৌল ও আধানের হিসাব মেলে। বিপজ্জনক বর্জ্য কমানো ও উপযোগী উৎপাদ বাড়ানো green chemistry-এর উদ্দেশ্যের অংশ।",
+          "pdf_page": 196,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_1_recall01",
+          "question": "সমীকরণ সমতায় উপসূচক বদলানো যায়?",
+          "answer": "No; The coefficient must be changed."
+        }
+      ]
     },
     {
       "number": "5.2",
@@ -483,7 +502,25 @@
       "formula_ids": [
         "reaction_rate"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Speed ​​of chemical reaction",
+      "overview_en": "বিক্রিয়ার হার সময়প্রতি concentration পরিবর্তনের পরিমাপ।",
+      "memory_cue_en": "Not all rate law assumptions are made by looking at coefficients.",
+      "description_blocks_en": [
+        {
+          "text": "ভিন্ন সহগের পদে normalized rate সংজ্ঞা ব্যবহার করলে একই বিক্রিয়ার rate মেলে। order সাধারণত পরীক্ষা থেকে পাওয়া যায়।",
+          "pdf_page": 201,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_2_recall01",
+          "question": "The exponent of the rate law is always the coefficient of the equation?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "5.3",
@@ -751,7 +788,25 @@
       ],
       "memory_cue": "সংঘর্ষ হলেই বিক্রিয়া নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Regulators affecting the rate of reaction",
+      "overview_en": "Rate may depend on temperature, density, surface and nature.",
+      "memory_cue_en": "সংঘর্ষ হলেই বিক্রিয়া নয়।",
+      "description_blocks_en": [
+        {
+          "text": "কার্যকর সংঘর্ষে উপযুক্ত শক্তি ও অভিমুখ লাগে। শর্ত বদলে কত সংঘর্ষ কার্যকর হয় তা বদলায়।",
+          "pdf_page": 204,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_3_recall01",
+          "question": "তাপমাত্রা বাড়লে অনেক বিক্রিয়া দ্রুত হয় কেন?",
+          "answer": "সক্রিয়ণশক্তি অতিক্রমকারী কণার ভগ্নাংশ বাড়ে।"
+        }
+      ]
     },
     {
       "number": "5.4",
@@ -1022,7 +1077,25 @@
       ],
       "memory_cue": "সাম্যে পৌঁছানোর হার বদলায়, K নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বিক্রিয়ার গতি ও প্রভাবক",
+      "overview_en": "Catalysis alters the rate of a reaction through an alternative pathway.",
+      "memory_cue_en": "The rate at which equilibrium is reached changes, not K.",
+      "description_blocks_en": [
+        {
+          "text": "সামগ্রিকভাবে পুনরুদ্ধার হলেও ধাপে অংশ নিতে পারে। নির্দিষ্ট T-তে equilibrium constant বদলায় না।",
+          "pdf_page": 208,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_4_recall01",
+          "question": "Does the catalyst simply increase the forward rate?",
+          "answer": "No; The corresponding reverse pathway is also affected."
+        }
+      ]
     },
     {
       "number": "5.5",
@@ -1246,7 +1319,25 @@
       "formula_ids": [
         "equilibrium_constant"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "রাসায়নিক বিক্রিয়ার সাম্যাবস্থা",
+      "overview_en": "At equilibrium the forward and reverse rates are equal.",
+      "memory_cue_en": "চলমান সাম্য, বন্ধ বিক্রিয়া নয়।",
+      "description_blocks_en": [
+        {
+          "text": "The reaction continues even if the concentration is constant. K is constant at certain T; Equilibrium positions can change as conditions change.",
+          "pdf_page": 212,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_5_recall01",
+          "question": "সাম্যে বিক্রিয়ক ও উৎপাদের concentration কি সমান?",
+          "answer": "প্রয়োজন নেই।"
+        }
+      ]
     },
     {
       "number": "5.6",
@@ -1464,7 +1555,25 @@
       ],
       "memory_cue": "ব্যবস্থায় তাপ ঢোকা ধনাত্মক।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Heat changes in chemical reactions",
+      "overview_en": "রাসায়নিক প্রক্রিয়ায় enthalpy পরিবর্তন তাপ বিনিময়ের তথ্য দেয়।",
+      "memory_cue_en": "ব্যবস্থায় তাপ ঢোকা ধনাত্মক।",
+      "description_blocks_en": [
+        {
+          "text": "স্থির চাপে উপযুক্ত শর্তে Qp=ΔH। তাপোৎপাদীতে ΔH<০, তাপহারীতে ΔH>০।",
+          "pdf_page": 217,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_6_recall01",
+          "question": "বরফ গলা সাধারণত তাপহারী না তাপোৎপাদী?",
+          "answer": "hot"
+        }
+      ]
     },
     {
       "number": "5.7",
@@ -1680,7 +1789,25 @@
       "formula_ids": [
         "bond_enthalpy"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Bond energy and heat of reaction",
+      "overview_en": "বিক্রিয়ার আনুমানিক তাপ বন্ধন ভাঙা ও গড়ার শক্তির পার্থক্য থেকে পাওয়া যায়।",
+      "memory_cue_en": "ভাঙতে লাগে, গড়তে ছাড়ে।",
+      "description_blocks_en": [
+        {
+          "text": "ΔH≈ΣEbroken−ΣEformed. The average bond energy is usually the gaseous affinity, not perfect in all cases.",
+          "pdf_page": 220,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_7_recall01",
+          "question": "What is the sign of ΔH when more energy is produced in the structure?",
+          "answer": "negative"
+        }
+      ]
     },
     {
       "number": "5.8",
@@ -1917,7 +2044,25 @@
       ],
       "memory_cue": "প্রতি মোল কী উৎপাদে সংজ্ঞা তা বলো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "quenching heat",
+      "overview_en": "প্রশমন তাপ নির্দিষ্ট পরিমাণ এসিড-ক্ষারের বিক্রিয়ার enthalpy পরিবর্তন।",
+      "memory_cue_en": "What is the definition of product per mole?",
+      "description_blocks_en": [
+        {
+          "text": "The simple net reaction of a strong dilute acid-base is H⁺+OH⁻→H₂O. Also comes as ionization energy of weak acid/base.",
+          "pdf_page": 222,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_8_recall01",
+          "question": "Why can the heat of reduction be different in weak acids?",
+          "answer": "আয়নীকরণে অতিরিক্ত শক্তিপরিবর্তন যুক্ত হয়।"
+        }
+      ]
     },
     {
       "number": "5.9",
@@ -2182,7 +2327,25 @@
       ],
       "memory_cue": "সমীকরণ বদলালে ΔH-ও সমানভাবে বদলাও।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Thermochemical formulas",
+      "overview_en": "Hess-এর সূত্রে মোট enthalpy পরিবর্তন পথনিরপেক্ষ।",
+      "memory_cue_en": "If the equation changes, change ΔH accordingly.",
+      "description_blocks_en": [
+        {
+          "text": "সমীকরণ উল্টালে ΔH-এর চিহ্ন উল্টায়; গুণ করলে একই গুণকে ΔH গুণ হয়। ধাপ যোগে প্রয়োজনীয় সমীকরণ তৈরি করো।",
+          "pdf_page": 225,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_5_9_recall01",
+          "question": "What is ΔH when a reaction is doubled?",
+          "answer": "double"
+        }
+      ]
     }
   ]
 }

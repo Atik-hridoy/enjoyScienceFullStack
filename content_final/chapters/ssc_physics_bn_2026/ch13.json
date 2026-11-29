@@ -6,6 +6,7 @@
   "pdf_page_end": 366,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "তেজস্ক্রিয়তা ও ইলেকট্রনিকস",
   "book_id": "ssc_physics_bn_2026",
   "lessons": [
     {
@@ -256,7 +257,25 @@
       "formula_ids": [
         "decay"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "radioactivity",
+      "overview_en": "Radioactivity is the spontaneous decay of unstable nuclei.",
+      "memory_cue_en": "এক অর্ধায়ুতে প্রত্যাশিত অবশিষ্ট অর্ধেক।",
+      "description_blocks_en": [
+        {
+          "text": "আলফা, বিটা ও গামার প্রকৃতি ও ভেদনক্ষমতা ভিন্ন। বড় নমুনার ক্ষয় পরিসংখ্যানগত নিয়ম মানে; অর্ধায়ু প্রতিটি নিউক্লিয়াসের নির্দিষ্ট আয়ু নয়।",
+          "pdf_page": 353,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_13_1_recall01",
+          "question": "দুই অর্ধায়ু পরে কত অংশ থাকে?",
+          "answer": "প্রত্যাশিতভাবে এক-চতুর্থাংশ।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_13_2",
@@ -490,7 +509,25 @@
       ],
       "memory_cue": "উপাদান বদল → ছোট আকারে বেশি কাজ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ইলেকট্রনিকসের ক্রমবিকাশ",
+      "overview_en": "ইলেকট্রনিকসের বিকাশে ভ্যাকুয়াম টিউব থেকে অর্ধপরিবাহক ও সমন্বিত বর্তনী এসেছে।",
+      "memory_cue_en": "Material change → more work in smaller size.",
+      "description_blocks_en": [
+        {
+          "text": "Smaller components make multitasking easier on a single chip. Compare device history with changes in signal handling, size and power consumption.",
+          "pdf_page": 359,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_13_2_recall01",
+          "question": "What is the full meaning of IC?",
+          "answer": "Integrated Circuit বা সমন্বিত বর্তনী।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_13_3",
@@ -748,7 +785,25 @@
       ],
       "memory_cue": "অ্যানালগ ধারাবাহিক, ডিজিটাল স্তরভিত্তিক উপস্থাপন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যানালগ ও ডিজিটাল ইলেকট্রনিকস",
+      "overview_en": "অ্যানালগ সংকেত ধারাবাহিক মান নেয়; ডিজিটাল সংকেত বিচ্ছিন্ন স্তরে তথ্য প্রকাশ করে।",
+      "memory_cue_en": "Analog sequential, digital layered representation.",
+      "description_blocks_en": [
+        {
+          "text": "In the binary system, data is organized by 0's and 1's. Digital means that time or voltage are completely discrete in every sense—not such a simple concept; The level of information is key here.",
+          "pdf_page": 361,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_13_3_recall01",
+          "question": "How many binary values ​​are in a bit?",
+          "answer": "দুটি—০ বা ১।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_13_4",
@@ -1016,7 +1071,25 @@
       ],
       "memory_cue": "n/p দিয়ে বাহক বোঝায়, সম্পূর্ণ পদার্থের নিট আধান নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "semiconductor",
+      "overview_en": "The conductivity of a semiconductor can be controlled.",
+      "memory_cue_en": "n/p refers to the carrier, not the net infusion of the entire substance.",
+      "description_blocks_en": [
+        {
+          "text": "In doping, n-type electrons and p-type holes are the majority carriers. A p–n junction diode allows relatively simple current in one direction.",
+          "pdf_page": 362,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_13_4_recall01",
+          "question": "What is the majority carrier in p-type?",
+          "answer": "hole"
+        }
+      ]
     }
   ]
 }

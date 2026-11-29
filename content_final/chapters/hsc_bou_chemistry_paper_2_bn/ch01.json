@@ -6,6 +6,7 @@
   "pdf_page_end": 54,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "জৈব রসায়নের সূচনা",
   "book_id": "hsc_bou_chemistry_paper_2_bn",
   "lessons": [
     {
@@ -273,7 +274,25 @@
       ],
       "memory_cue": "কার্বন কঙ্কাল ও functional group একসঙ্গে দেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "General discussion of organic compounds",
+      "overview_en": "Organic chemistry mainly deals with the formation and reactions of carbon-based compounds.",
+      "memory_cue_en": "Look at the carbon skeleton and functional group together.",
+      "description_blocks_en": [
+        {
+          "text": "Carbon chains and multiple bonds form many structures. Not all carbon compounds are equally classified as organic; There are common exceptions.",
+          "pdf_page": 12,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_1_recall01",
+          "question": "CO₂-কে প্রচলিতভাবে জৈব যৌগ ধরা হয়?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "1.2",
@@ -493,7 +512,25 @@
       ],
       "memory_cue": "প্রধান group ও তার অবস্থান আগে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "জৈব যৌগের নামকরণ",
+      "overview_en": "Biological nomenclature specifies parent structure, functional group and location.",
+      "memory_cue_en": "Main group and its location first.",
+      "description_blocks_en": [
+        {
+          "text": "Select the main chain and set appropriate numbering, prefix and suffix. The precedence of functional groups can limit the simple longest-chain rule.",
+          "pdf_page": 18,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_2_recall01",
+          "question": "CH₃CH₂OH-এর IUPAC নাম কী?",
+          "answer": "ইথানল।"
+        }
+      ]
     },
     {
       "number": "1.3",
@@ -752,7 +789,25 @@
       ],
       "memory_cue": "সংকেত একই মানে পদার্থ একই নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Equivalence of organic compounds and their types",
+      "overview_en": "Molecules have the same molecular signal but different structure or spatial arrangement.",
+      "memory_cue_en": "The same sign does not mean the same substance.",
+      "description_blocks_en": [
+        {
+          "text": "Differences in structure of chain, position and functional isomerism. A stereoisomer has the same linkage but changes the arrangement in space.",
+          "pdf_page": 26,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_3_recall01",
+          "question": "Ethanol and dimethyl ether are equivalent?",
+          "answer": "Functional isomer।"
+        }
+      ]
     },
     {
       "number": "1.4",
@@ -1013,7 +1068,25 @@
       ],
       "memory_cue": "অনুরণন স্থিতিশীলতা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যারোমেটিক হাইড্রোকার্বন",
+      "overview_en": "অ্যারোমেটিক যৌগে বিশেষ স্থিতিশীল cyclic conjugated electron system থাকে।",
+      "memory_cue_en": "অনুরণন স্থিতিশীলতা।",
+      "description_blocks_en": [
+        {
+          "text": "Benzene is a familiar example; Its bonds are not literally separated as single-double alternately. Planar conjugation and electron count play a role in terms of aromaticity.",
+          "pdf_page": 33,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_4_recall01",
+          "question": "benzene-এর সব C–C বন্ধন কাছাকাছি সমান কেন?",
+          "answer": "Delocalization-এর জন্য।"
+        }
+      ]
     },
     {
       "number": "1.5",
@@ -1288,7 +1361,25 @@
       ],
       "memory_cue": "substrate + reagent + condition → product।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যালিফেটিক যৌগের রাসায়নিক ধর্ম",
+      "overview_en": "In aliphatic reactions, the functional group and the type of bond are the main controls.",
+      "memory_cue_en": "substrate + reagent + condition → product।",
+      "description_blocks_en": [
+        {
+          "text": "Read the substitution of alkane, addition of unsaturated and group transformation separately. Changing the reagent and conditions can change the product.",
+          "pdf_page": 38,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_5_recall01",
+          "question": "C=C বন্ধনের পরিচিত বিক্রিয়ার ধরন কী?",
+          "answer": "addition"
+        }
+      ]
     },
     {
       "number": "1.6",
@@ -1532,7 +1623,25 @@
       ],
       "memory_cue": "ring reaction ও side-chain reaction আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যারোমেটিক যৌগের রাসায়নিক ধর্ম",
+      "overview_en": "Electrophilic substitution is important in benzene-like aromatic compounds.",
+      "memory_cue_en": "ring reaction ও side-chain reaction আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "ring-এর স্থিতিশীলতা বজায় রেখে H-এর জায়গায় অন্য group বসতে পারে। আগে থাকা substituent rate ও position প্রভাবিত করে।",
+          "pdf_page": 48,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_1_6_recall01",
+          "question": "benzene-এ সাধারণ substitution-এ aromatic ring নষ্ট হয়?",
+          "answer": "Aromaticity is generally maintained in the overall product."
+        }
+      ]
     }
   ]
 }

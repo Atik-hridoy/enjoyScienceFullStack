@@ -6,6 +6,7 @@
   "pdf_page_end": 256,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "জ্যামিতিক আলোক বিজ্ঞান",
   "book_id": "hsc_bou_physics_paper_2_bn",
   "lessons": [
     {
@@ -298,7 +299,25 @@
       "formula_ids": [
         "snell"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "আলোর প্রতিফলন ও প্রতিসরণের সূত্রাবলি",
+      "overview_en": "The law of reflection and refraction measures angles from the perpendicular.",
+      "memory_cue_en": "All angles from the same normal.",
+      "description_blocks_en": [
+        {
+          "text": "In reflection i=r; Refraction requires the refractive index of the medium. The frequency remains the same when the medium changes.",
+          "pdf_page": 193,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_1_recall01",
+          "question": "Which is generally unchanged in refraction—speed or frequency?",
+          "answer": "the frequency"
+        }
+      ]
     },
     {
       "number": "6.2",
@@ -580,7 +599,25 @@
         "snell",
         "refractive_index"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Refractive index and general form of Snell's law",
+      "overview_en": "স্নেলের সাধারণ রূপ n₁sin i=n₂sin r।",
+      "memory_cue_en": "Determine the pairs of indices and angles.",
+      "description_blocks_en": [
+        {
+          "text": "n=c/v is taken at the specified frequency. The relative refractive index of two media is the ratio of their absolute indices.",
+          "pdf_page": 198,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_2_recall01",
+          "question": "If n₂>n₁, in which direction does the oblique light bend?",
+          "answer": "Looking forward."
+        }
+      ]
     },
     {
       "number": "6.3",
@@ -889,7 +926,25 @@
       ],
       "memory_cue": "সব পরিস্থিতিতে সর্বনিম্ন বলার চেয়ে stationary বলা যথাযথ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Fermat's principle and reflection and refraction of light",
+      "overview_en": "According to Fermat's principle, the path of light satisfies the constant condition of travel time.",
+      "memory_cue_en": "সব পরিস্থিতিতে সর্বনিম্ন বলার চেয়ে stationary বলা যথাযথ।",
+      "description_blocks_en": [
+        {
+          "text": "The first-order change is zero compared to the nearest allowed path; Time is minimal in most cases. From this principle the relationship of reflection and refraction is obtained.",
+          "pdf_page": 203,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_3_recall01",
+          "question": "What is the geometrically shortest distance through all the paths of light?",
+          "answer": "না; সময় ও মাধ্যমের গতি গুরুত্বপূর্ণ।"
+        }
+      ]
     },
     {
       "number": "6.4",
@@ -1128,7 +1183,25 @@
       "formula_ids": [
         "prism_minimum"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "প্রিজমে আলোর প্রতিসরণ",
+      "overview_en": "Light is deflected by refraction at two surfaces in a prism.",
+      "memory_cue_en": "Standard deviation and minimum deviation are different.",
+      "description_blocks_en": [
+        {
+          "text": "Prism angle A and minimum deviation Dm can determine n in certain environment. The minimum state is symmetric path.",
+          "pdf_page": 208,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_4_recall01",
+          "question": "What is the angle of incidence and emission at minimum deviation?",
+          "answer": "equal to"
+        }
+      ]
     },
     {
       "number": "6.5",
@@ -1398,7 +1471,25 @@
       ],
       "memory_cue": "n তরঙ্গদৈর্ঘ্যনির্ভর।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "প্রিজমে আলোর বিচ্ছুরণ",
+      "overview_en": "Diffraction causes different wavelengths of light to refract differently.",
+      "memory_cue_en": "n is wavelength dependent.",
+      "description_blocks_en": [
+        {
+          "text": "Visible violet light bends more than red in ordinary glass. The color separation of white light and the production of light are separate phenomena.",
+          "pdf_page": 213,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_5_recall01",
+          "question": "সাধারণ কাচের প্রিজমে কোনটি বেশি বেঁকে যায়—লাল না বেগুনি?",
+          "answer": "বেগুনি।"
+        }
+      ]
     },
     {
       "number": "6.6",
@@ -1656,7 +1747,25 @@
       "formula_ids": [
         "spherical_refraction"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "গোলীয় পৃষ্ঠে আলোর প্রতিসরণ",
+      "overview_en": "গোলীয় সীমানায় প্রতিসরণে প্রতিবিম্বের অবস্থান ও বক্রতার সম্পর্ক থাকে।",
+      "memory_cue_en": "চিহ্নরীতি না মিশিয়ে ব্যবহার।",
+      "description_blocks_en": [
+        {
+          "text": "প্যারাক্সিয়াল রশ্মি ও সামঞ্জস্যপূর্ণ Cartesian sign convention দরকার। দুই পাশে মাধ্যমের সূচক আলাদা রাখা হয়।",
+          "pdf_page": 217,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_6_recall01",
+          "question": "পৃষ্ঠ সমতল হলে বক্রতার ব্যাসার্ধের বিপরীত মান কী?",
+          "answer": "শূন্য, সীমা হিসেবে।"
+        }
+      ]
     },
     {
       "number": "6.7",
@@ -1956,7 +2065,25 @@
       "formula_ids": [
         "lens_power"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "লেন্স",
+      "overview_en": "লেন্সের দুই প্রতিসরক পৃষ্ঠ আলোকে সমবেত বা অপসারিত করে।",
+      "memory_cue_en": "লেন্সের আকৃতি ও আপেক্ষিক সূচক দুটো দেখো।",
+      "description_blocks_en": [
+        {
+          "text": "Thickness, curvature and surrounding medium determine the result. Use normal thin-lens models to the extent appropriate.",
+          "pdf_page": 220,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_7_recall01",
+          "question": "বাতাসে সাধারণ কাচের অবতল লেন্স কেমন?",
+          "answer": "indispensible"
+        }
+      ]
     },
     {
       "number": "6.8",
@@ -2201,7 +2328,25 @@
       "formula_ids": [
         "lensmaker"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "লেন্স তৈরির সমীকরণ",
+      "overview_en": "The lensmaker equation relates the radius of curvature and the relative index to the focus.",
+      "memory_cue_en": "দুই R-কে একই অচিহ্নিত দৈর্ঘ্য ধরে বসিয়ো না।",
+      "description_blocks_en": [
+        {
+          "text": "পাতলা লেন্স ও প্যারাক্সিয়াল সীমার সূত্র ব্যবহার করো। প্রথম ও দ্বিতীয় পৃষ্ঠের R-এর চিহ্ন নির্বাচিত নিয়মে নির্ধারিত।",
+          "pdf_page": 225,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_8_recall01",
+          "question": "মাধ্যমের সূচক বদলালে একই লেন্সের f বদলায়?",
+          "answer": "yes"
+        }
+      ]
     },
     {
       "number": "6.9",
@@ -2464,7 +2609,25 @@
       "formula_ids": [
         "thin_lens"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "General equation of lens : Magnification",
+      "overview_en": "The lens equation connects the object, the reflection and the focus.",
+      "memory_cue_en": "First write the symbols.",
+      "description_blocks_en": [
+        {
+          "text": "In Cartesian terms 1/f=1/v−1/u and m=v/u. Do not mix with other unsigned distance formulas.",
+          "pdf_page": 228,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_9_recall01",
+          "question": "Can unreal reflections be caught directly on the screen?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "6.10",
@@ -2719,7 +2882,25 @@
       "formula_ids": [
         "lens_power"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "লেন্সের ক্ষমতা : লেন্সের সন্নিবেশ",
+      "overview_en": "The power of the lens is 1/f and the power is added to the adjacent thinner lens.",
+      "memory_cue_en": "ক্ষমতার যোগে contact/নিকট সংযোগের শর্ত।",
+      "description_blocks_en": [
+        {
+          "text": "Taking f in meters gives D units. Simple addition is not sufficient if the distance between the lenses is significant.",
+          "pdf_page": 233,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_10_recall01",
+          "question": "+২ D ও −১ D সংলগ্ন লেন্সের তুল্য ক্ষমতা কত?",
+          "answer": "+১ D।"
+        }
+      ]
     },
     {
       "number": "6.11",
@@ -2949,7 +3130,25 @@
       ],
       "memory_cue": "objective ও eyepiece-এর কাজ আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Microscopes: Simple and compound microscopes",
+      "overview_en": "Microscopes provide large-angle views of small objects.",
+      "memory_cue_en": "objective ও eyepiece-এর কাজ আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "In compound instruments the objective produces the first real large image, the eyepiece magnifies it. The magnification formula changes depending on where the final image is placed.",
+          "pdf_page": 236,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_11_recall01",
+          "question": "What is the objective of the compound microscope?",
+          "answer": "ছোট focal length-এর।"
+        }
+      ]
     },
     {
       "number": "6.12",
@@ -3194,7 +3393,25 @@
       ],
       "memory_cue": "আলোকসংগ্রহ ও কৌণিক বিবর্ধন ভিন্ন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "দূরবীক্ষণ যন্ত্র : প্রতিসারক ও প্রতিফলক দূরবীক্ষণ যন্ত্র",
+      "overview_en": "Binoculars magnify the angular view of distant objects.",
+      "memory_cue_en": "আলোকসংগ্রহ ও কৌণিক বিবর্ধন ভিন্ন।",
+      "description_blocks_en": [
+        {
+          "text": "Distant nearly parallel light is collected by the objective and the eyepiece magnifies the view. The main collector mirror in reflecting telescopes.",
+          "pdf_page": 241,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_12_recall01",
+          "question": "reflecting telescope-এর প্রধান সুবিধার একটি কী?",
+          "answer": "The main mirror does not have refractive chromatic aberration."
+        }
+      ]
     },
     {
       "number": "6.13",
@@ -3410,7 +3627,25 @@
       ],
       "memory_cue": "সুস্পষ্ট no-parallax অবস্থান খুঁজো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ব্যবহারিক-৫ : দর্পণ ও উত্তল লেন্স ব্যবহার করে তরলের প্রতিসরণাঙ্ক নির্ণয়",
+      "overview_en": "Optical effect of liquid can be measured by auto-collimation of convex lens and flat mirror.",
+      "memory_cue_en": "Look for clear no-parallax positions.",
+      "description_blocks_en": [
+        {
+          "text": "Equivalent focus readings of systems with blanks and liquids are compared. Use the lens equation in the correct format; Addition of liquid changes the composition.",
+          "pdf_page": 246,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_13_recall01",
+          "question": "parallax না থাকা মানে কী?",
+          "answer": "Relative displacement of comparable images and indicators is not seen when moving the eyes."
+        }
+      ]
     },
     {
       "number": "6.14",
@@ -3644,7 +3879,25 @@
         "lens_power",
         "thin_lens"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ব্যবহারিক-২ : লেন্সের ফোকাস দূরত্ব ও ক্ষমতা নির্ণয়",
+      "overview_en": "ফোকাস দূরত্ব মাপলে লেন্সের ক্ষমতা নির্ণয় করা যায়।",
+      "memory_cue_en": "Convert units of measure.",
+      "description_blocks_en": [
+        {
+          "text": "বাস্তব প্রতিবিম্বে u,v পাঠ নিয়ে উপযুক্ত সূত্রে f বের করো এবং কয়েকটি পাঠ মেলাও। f-কে মিটারে রূপান্তর ছাড়া D পাওয়া যাবে না।",
+          "pdf_page": 248,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_6_14_recall01",
+          "question": "২০ cm f-এর অভিসারী লেন্সের ক্ষমতা কত?",
+          "answer": "+5 D."
+        }
+      ]
     }
   ]
 }

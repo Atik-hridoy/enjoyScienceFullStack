@@ -6,6 +6,7 @@
   "pdf_page_end": 302,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "স্থির বিদ্যুৎ",
   "book_id": "ssc_physics_bn_2026",
   "lessons": [
     {
@@ -275,7 +276,25 @@
       ],
       "memory_cue": "সমআধান বিকর্ষণ, বিপরীত আধান আকর্ষণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "charge or charge",
+      "overview_en": "Charge Positive or negative properties, which cause electrical action.",
+      "memory_cue_en": "Like charges repel, opposite charges attract.",
+      "description_blocks_en": [
+        {
+          "text": "The total positive and negative charges of a neutral object are equal. Electrons are transferred by simple friction or transport; The total infusion is saved.",
+          "pdf_page": 277,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_1_recall01",
+          "question": "Does neutral mean no conductive particles?",
+          "answer": "No; The net charge is zero."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_10_2",
@@ -484,7 +503,25 @@
       ],
       "memory_cue": "ইলেকট্রন গেল কোথায়, তা দিয়ে চিহ্ন বোঝো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Friction produces static electricity",
+      "overview_en": "Electron transfer by friction can lead to net static charge accumulation in the material.",
+      "memory_cue_en": "Understand the sign with where the electron went.",
+      "description_blocks_en": [
+        {
+          "text": "One object becomes positive when it loses electrons and negative when the other gains it. Friction does not create new total charge.",
+          "pdf_page": 279,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_2_recall01",
+          "question": "ইলেকট্রন গ্রহণ করলে বস্তু কী আধান পায়?",
+          "answer": "negative"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_10_3",
@@ -708,7 +745,25 @@
       ],
       "memory_cue": "পুনর্বিন্যাস আর নিট আধান পাওয়া এক নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "current induction",
+      "overview_en": "বাইরের আধানের প্রভাবে পরিবাহকের ভেতরের আধান পুনর্বিন্যস্ত হওয়াই তড়িৎ আবেশ।",
+      "memory_cue_en": "Restructuring is not the same as receiving net infusion.",
+      "description_blocks_en": [
+        {
+          "text": "স্পর্শ ছাড়াই কাছের ও দূরের অংশে আধানের ভারসাম্য বদলায়। আর্থিংসহ উপযুক্ত ধাপে স্থায়ী নিট আধানও দেওয়া যায়।",
+          "pdf_page": 281,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_3_recall01",
+          "question": "আবেশ ঘটাতে অবশ্যই স্পর্শ লাগে?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_10_4",
@@ -1006,7 +1061,25 @@
       "formula_ids": [
         "coulomb"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "কুলম্বের সূত্র",
+      "overview_en": "Coulomb's law gives the value of the force between fixed point charges.",
+      "memory_cue_en": "দূরত্ব দ্বিগুণ → বল এক-চতুর্থাংশ।",
+      "description_blocks_en": [
+        {
+          "text": "The force is proportional to the product of the charges and inversely proportional to the square of the distance. Consider the sign of infusion separately in determining the direction.",
+          "pdf_page": 285,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_4_recall01",
+          "question": "If both charges are doubled, how many times the force at the same distance?",
+          "answer": "চার গুণ।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_10_5",
@@ -1263,7 +1336,25 @@
       "formula_ids": [
         "electric_field"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "electric field",
+      "overview_en": "Electric field is a measure of the force on a single positive test charge.",
+      "memory_cue_en": "ক্ষেত্রের দিক ও আধানের চিহ্ন আলাদা রাখো।",
+      "description_blocks_en": [
+        {
+          "text": "The direction of the field is the direction of the positive test charge. A negative charge is in the opposite direction to the force field.",
+          "pdf_page": 288,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_5_recall01",
+          "question": "ঋণাত্মক q-এ E ডানে হলে বল কোন দিকে?",
+          "answer": "বামে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_10_6",
@@ -1489,7 +1580,25 @@
       ],
       "memory_cue": "ক্ষেত্র বলে বল/আধান; বিভব বলে শক্তি/আধান।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Current status",
+      "overview_en": "Electric potential is related to the electric potential of a single charge.",
+      "memory_cue_en": "force/influence in the field; Vibhava means energy/infusion.",
+      "description_blocks_en": [
+        {
+          "text": "The potential difference between two points tells the difference in the force of charge movement. Bihav scalar; Kshetra and Vibhava are not the same.",
+          "pdf_page": 292,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_6_recall01",
+          "question": "ভোল্টের সমতুল্য একক কী?",
+          "answer": "জুল প্রতি কুলম্ব।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_10_7",
@@ -1701,7 +1810,25 @@
       "formula_ids": [
         "capacitance"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "container",
+      "overview_en": "ধারক বিপরীত আধান আলাদা রেখে বৈদ্যুতিক শক্তি সঞ্চয় করে।",
+      "memory_cue_en": "ধারকত্বের একক ফ্যারাড।",
+      "description_blocks_en": [
+        {
+          "text": "ধারকত্ব Q/V দিয়ে প্রকাশ করা হয়। গঠন ও মধ্যবর্তী মাধ্যম বদলালে ধারকত্ব বদলাতে পারে।",
+          "pdf_page": 294,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_7_recall01",
+          "question": "একই ধারকত্বে V দ্বিগুণ করলে Q কী হয়?",
+          "answer": "double"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_10_8",
@@ -1913,7 +2040,25 @@
       ],
       "memory_cue": "কণা আহিত করো, ক্ষেত্র দিয়ে সরাও।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "স্থির বিদ্যুতের ব্যবহার",
+      "overview_en": "Particles and objects can be manipulated by exploiting the attraction-repulsion of static charges.",
+      "memory_cue_en": "Add particles, move them through the field.",
+      "description_blocks_en": [
+        {
+          "text": "ফটোকপি ও বৈদ্যুতিক ধূলি অপসারণে আধানের বিন্যাস গুরুত্বপূর্ণ। শুষ্ক পরিবেশে অনাকাঙ্ক্ষিত আধান জমে স্ফুলিঙ্গও হতে পারে।",
+          "pdf_page": 296,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_10_8_recall01",
+          "question": "Why are particles attracted to electrostatic dust collection?",
+          "answer": "To attract collectors with the help of fields."
+        }
+      ]
     }
   ]
 }

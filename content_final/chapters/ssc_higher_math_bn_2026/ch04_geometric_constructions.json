@@ -1,0 +1,906 @@
+{
+  "chapter_id": "ssc_higher_math_bn_2026_ch04",
+  "number": "4",
+  "title": "জ্যামিতিক অঙ্কন",
+  "pdf_page_start": 87,
+  "pdf_page_end": 100,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "title_en": "Geometric Constructions",
+  "key_formulas": [
+    "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+    "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+    "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2"
+  ],
+  "book_id": "ssc_higher_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch04_concept01",
+      "chapter_id": "ssc_higher_math_bn_2026_ch04",
+      "number": "4.1",
+      "title": "ত্রিভুজের পরিবৃত্ত ও অন্তর্বৃত্ত",
+      "pdf_page_start": 87,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 100,
+      "overview": "পরিবৃত্ত ত্রিভুজের শীর্ষ দিয়ে যায়; অন্তর্বৃত্ত বাহুগুলো স্পর্শ করে।",
+      "description_blocks": [
+        {
+          "text": "পরিকেন্দ্র বাহুর লম্বদ্বিখণ্ডকের ছেদে এবং অন্তঃকেন্দ্র কোণদ্বিখণ্ডকের ছেদে পাওয়া যায়। দুটি কেন্দ্র সাধারণত এক নয়।",
+          "pdf_page": 87,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "লম্বদ্বিখণ্ডক → পরিকেন্দ্র; কোণদ্বিখণ্ডক → অন্তঃকেন্দ্র।",
+          "pdf_page": 87,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "> প্রদত্ত তথ্য ও উপাত্তের ভিত্তিতে ত্রিভুজ অঙ্কন এবং অঙ্কনের যথার্থতা যাচাই করতে পারবে;",
+          "pdf_page": 87
+        },
+        {
+          "text": "> প্রদত্ত তথ্য ও উপান্তের ভিত্তিতে বৃত্ত অঙ্কন এবং অঙ্কনের যথার্থতা যাচাই করতে পারবে।",
+          "pdf_page": 87
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch04_concept01_recall01",
+          "question": "অন্তর্বৃত্তের কেন্দ্র তিন বাহু থেকে কেমন দূরত্বে?",
+          "answer": "সমান লম্ব দূরত্বে।",
+          "source_pdf_page": 87,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0087.webp",
+      "source_pdf_pages": [
+        87,
+        88,
+        89,
+        94
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0087_01",
+        "ssc_higher_math_bn_2026_eq_p0088_01",
+        "ssc_higher_math_bn_2026_eq_p0089_01",
+        "ssc_higher_math_bn_2026_eq_p0090_01",
+        "ssc_higher_math_bn_2026_eq_p0090_02",
+        "ssc_higher_math_bn_2026_eq_p0091_01",
+        "ssc_higher_math_bn_2026_eq_p0091_02",
+        "ssc_higher_math_bn_2026_eq_p0092_01",
+        "ssc_higher_math_bn_2026_eq_p0093_01",
+        "ssc_higher_math_bn_2026_eq_p0093_02",
+        "ssc_higher_math_bn_2026_eq_p0095_01",
+        "ssc_higher_math_bn_2026_eq_p0098_01",
+        "ssc_higher_math_bn_2026_eq_p0099_01",
+        "ssc_higher_math_bn_2026_eq_p0100_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মনে করি, কোনো ত্রিভুজের ভূমি ৫, উচ্চতা h এবং ভূমিসংলগ্ন একটি কোণ £ দেওয়া আছে।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.09862,
+              0.64632,
+              0.48966,
+              0.71632
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্পাদ্য ২. ত্রিভুজের ভূমি, শিরঃকোণ ও অপর বাহুদ্ধয়ের সমষ্টি দেওয়া আছে।",
+            "pdf_page": 88,
+            "bbox_normalized": [
+              0.10207,
+              0.50421,
+              0.89448,
+              0.52842
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "x মনে করি, একটি ত্রিভুজের ভূমি a, অপর বাহুদ্ধয়ের g সমষ্টি এ এবং শিরঃকোণ £ দেওয়া আছে।",
+            "pdf_page": 88,
+            "bbox_normalized": [
+              0.09931,
+              0.61526,
+              0.85724,
+              0.74526
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্পাদ্য ৩. ত্রিভুজের ভূমি, শিরঃকোণ ও অপর দুই বাহুর অন্তর দেওয়া আছে।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.10207,
+              0.59737,
+              0.89586,
+              0.71211
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মনে করি, একটি ত্রিভুজের ভূমি a, অপর দুই বাহুর অন্তর ৫ এবং শিরঃকোণ % দেওয়া আছে।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.09931,
+              0.77579,
+              0.89793,
+              0.82316
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এমন একটি বৃত্ত অঙ্কন করতে হবে যা As B বিন্দু দিয়ে যায় এবং যার ব্যাসার্ধ ॥ এর সমান হয়।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.10069,
+              0.90632,
+              0.89655,
+              0.95368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মনে করি, কোনো ত্রিভুজের ভূমি ৫, উচ্চতা h এবং ভূমিসংলগ্ন একটি কোণ £ দেওয়া আছে।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.09862,
+              0.64632,
+              0.48966,
+              0.71632
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্পাদ্য ২. ত্রিভুজের ভূমি, শিরঃকোণ ও অপর বাহুদ্ধয়ের সমষ্টি দেওয়া আছে।",
+            "pdf_page": 88,
+            "bbox_normalized": [
+              0.10207,
+              0.50421,
+              0.89448,
+              0.52842
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "x মনে করি, একটি ত্রিভুজের ভূমি a, অপর বাহুদ্ধয়ের g সমষ্টি এ এবং শিরঃকোণ £ দেওয়া আছে।",
+            "pdf_page": 88,
+            "bbox_normalized": [
+              0.09931,
+              0.61526,
+              0.85724,
+              0.74526
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্পাদ্য ৩. ত্রিভুজের ভূমি, শিরঃকোণ ও অপর দুই বাহুর অন্তর দেওয়া আছে।",
+            "pdf_page": 89,
+            "bbox_normalized": [
+              0.10207,
+              0.59737,
+              0.89586,
+              0.71211
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "লম্বদ্বিখণ্ডক → পরিকেন্দ্র; কোণদ্বিখণ্ডক → অন্তঃকেন্দ্র।"
+      ],
+      "memory_cue": "লম্বদ্বিখণ্ডক → পরিকেন্দ্র; কোণদ্বিখণ্ডক → অন্তঃকেন্দ্র।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Circumference and incircle of triangle",
+      "overview_en": "পরিবৃত্ত ত্রিভুজের শীর্ষ দিয়ে যায়; অন্তর্বৃত্ত বাহুগুলো স্পর্শ করে।",
+      "memory_cue_en": "Perpendicular bisector → pericenter; Angle bisector → incenter.",
+      "description_blocks_en": [
+        {
+          "text": "The circumcenter is found at the intersection of the perpendicular bisectors of the sides and the incenter at the intersection of the angle bisectors. The two centers are usually not the same.",
+          "pdf_page": 87,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch04_concept01_recall01",
+          "question": "অন্তর্বৃত্তের কেন্দ্র তিন বাহু থেকে কেমন দূরত্বে?",
+          "answer": "at equal perpendicular distances."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Diameter Form of Circle",
+            "bn": "ব্যাসের প্রান্তবিন্দু দ্বারা বৃত্ত"
+          },
+          "expression": "(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Endpoints of diameter",
+                "bn": "ব্যাসের প্রান্তবিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Tangent & Length of Tangent",
+            "bn": "স্পর্শক ও স্পর্শকের দৈর্ঘ্য"
+          },
+          "expression": "t = \\sqrt{x_1^2 + y_1^2 + 2gx_1 + 2fy_1 + c},\\; xx_1 + yy_1 = r^2",
+          "breakdown": [
+            {
+              "symbol": "(x_1, y_1)",
+              "meaning": {
+                "en": "External or contact point",
+                "bn": "বহিঃস্থ বা স্পর্শ বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Standard Circle Equation",
+            "bn": "বৃত্তের প্রমিত সমীকরণ"
+          },
+          "expression": "(x - h)^2 + (y - k)^2 = r^2",
+          "breakdown": [
+            {
+              "symbol": "(h, k), r",
+              "meaning": {
+                "en": "Center and radius",
+                "bn": "কেন্দ্র ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "General Circle Equation",
+            "bn": "বৃত্তের সাধারণ সমীকরণ"
+          },
+          "expression": "x^2 + y^2 + 2gx + 2fy + c = 0,\\; C(-g,-f),\\; r = \\sqrt{g^2+f^2-c}",
+          "breakdown": [
+            {
+              "symbol": "g, f, c",
+              "meaning": {
+                "en": "Circle constants",
+                "bn": "বৃত্তের ধ্রুবক"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch04_concept01_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-5.1",
+          "statement": {
+            "bn": "x² + y² - 6x + 8y - 11 = 0 বৃত্তের কেন্দ্র ও ব্যাসার্ধ নির্ণয় করো।",
+            "en": "Find the center and radius of the circle x² + y² - 6x + 8y - 11 = 0."
+          },
+          "hint": {
+            "bn": "2g = -6, 2f = 8, c = -11 তুলনা করো।",
+            "en": "Compare with 2g = -6, 2f = 8, c = -11."
+          },
+          "solution_steps": {
+            "bn": [
+              "g = -3, f = 4 ⇒ কেন্দ্র (-g, -f) = (3, -4)",
+              "r = √(g² + f² - c) = √(9 + 16 + 11) = √36 = 6"
+            ],
+            "en": [
+              "g = -3, f = 4 ⇒ Center (-g, -f) = (3, -4)",
+              "r = √(g² + f² - c) = √(9 + 16 + 11) = √36 = 6"
+            ]
+          },
+          "answer": {
+            "bn": "কেন্দ্র (3, -4), ব্যাসার্ধ 6",
+            "en": "Center (3, -4), Radius 6"
+          }
+        },
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch04_concept01_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-5(b)",
+          "statement": {
+            "bn": "(2, 3) ও (-4, 5) বিন্দুদ্বয়ের সংযোগ রেখাকে ব্যাস ধরে অঙ্কিত বৃত্তের সমীকরণ নির্ণয় করো।",
+            "en": "Find the equation of the circle with diameter endpoints (2, 3) and (-4, 5)."
+          },
+          "hint": {
+            "bn": "(x - x₁)(x - x₂) + (y - y₁)(y - y₂) = 0",
+            "en": "Use (x - x₁)(x - x₂) + (y - y₁)(y - y₂) = 0"
+          },
+          "solution_steps": {
+            "bn": [
+              "(x - 2)(x + 4) + (y - 3)(y - 5) = 0",
+              "x² + 2x - 8 + y² - 8y + 15 = 0 ⇒ x² + y² + 2x - 8y + 7 = 0"
+            ],
+            "en": [
+              "(x - 2)(x + 4) + (y - 3)(y - 5) = 0",
+              "x² + 2x - 8 + y² - 8y + 15 = 0 ⇒ x² + y² + 2x - 8y + 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "x² + y² + 2x - 8y + 7 = 0",
+            "en": "x² + y² + 2x - 8y + 7 = 0"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch04_concept02",
+      "chapter_id": "ssc_higher_math_bn_2026_ch04",
+      "number": "4.2",
+      "title": "বৃত্তের স্পর্শক অঙ্কন",
+      "pdf_page_start": 100,
+      "heading_line": 24,
+      "heading_bbox": [
+        0.21034,
+        0.93053,
+        0.38345,
+        0.94789
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 100,
+      "overview": "স্পর্শবিন্দুতে ব্যাসার্ধের লম্ব রেখা বৃত্তের স্পর্শক।",
+      "description_blocks": [
+        {
+          "text": "বাইরের বিন্দু থেকে স্পর্শক অঙ্কনে কেন্দ্রের সঙ্গে সংযোগরেখাকে ব্যাস ধরে সহায়ক বৃত্ত ব্যবহার করা যায়। সমকোণের ভিত্তিতে গঠনটি প্রমাণিত হয়।",
+          "pdf_page": 100,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "নির্মাণের যুক্তি: ব্যাসে সমকোণ।",
+          "pdf_page": 100,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch04_concept02_recall01",
+          "question": "একই বাইরের বিন্দু থেকে দুই স্পর্শকের দৈর্ঘ্য কেমন?",
+          "answer": "সমান।",
+          "source_pdf_page": 100,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0100.webp",
+      "source_pdf_pages": [
+        100
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "নির্মাণের যুক্তি: ব্যাসে সমকোণ।"
+      ],
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0100_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "বৃত্তের ওপর দেওয়া বিন্দুতে কেন্দ্র থেকে ব্যাসার্ধ এঁকে লম্ব আঁকো। বাইরের বিন্দু P থেকে অঙ্কনে OP-কে ব্যাস ধরে সহায়ক বৃত্ত আঁকলে ছেদবিন্দুতে সমকোণ পাওয়া যায়।",
+            "pdf_page": 100,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "নির্মাণের যুক্তি: ব্যাসে সমকোণ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Drawing a tangent to a circle",
+      "overview_en": "The line perpendicular to the radius at the point of tangency is tangent to the circle.",
+      "memory_cue_en": "নির্মাণের যুক্তি: ব্যাসে সমকোণ।",
+      "description_blocks_en": [
+        {
+          "text": "বাইরের বিন্দু থেকে স্পর্শক অঙ্কনে কেন্দ্রের সঙ্গে সংযোগরেখাকে ব্যাস ধরে সহায়ক বৃত্ত ব্যবহার করা যায়। সমকোণের ভিত্তিতে গঠনটি প্রমাণিত হয়।",
+          "pdf_page": 100,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch04_concept02_recall01",
+          "question": "একই বাইরের বিন্দু থেকে দুই স্পর্শকের দৈর্ঘ্য কেমন?",
+          "answer": "equal to"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Tangent & Length of Tangent",
+            "bn": "স্পর্শক ও স্পর্শকের দৈর্ঘ্য"
+          },
+          "expression": "t = \\sqrt{x_1^2 + y_1^2 + 2gx_1 + 2fy_1 + c},\\; xx_1 + yy_1 = r^2",
+          "breakdown": [
+            {
+              "symbol": "(x_1, y_1)",
+              "meaning": {
+                "en": "External or contact point",
+                "bn": "বহিঃস্থ বা স্পর্শ বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Standard Circle Equation",
+            "bn": "বৃত্তের প্রমিত সমীকরণ"
+          },
+          "expression": "(x - h)^2 + (y - k)^2 = r^2",
+          "breakdown": [
+            {
+              "symbol": "(h, k), r",
+              "meaning": {
+                "en": "Center and radius",
+                "bn": "কেন্দ্র ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "General Circle Equation",
+            "bn": "বৃত্তের সাধারণ সমীকরণ"
+          },
+          "expression": "x^2 + y^2 + 2gx + 2fy + c = 0,\\; C(-g,-f),\\; r = \\sqrt{g^2+f^2-c}",
+          "breakdown": [
+            {
+              "symbol": "g, f, c",
+              "meaning": {
+                "en": "Circle constants",
+                "bn": "বৃত্তের ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Diameter Form of Circle",
+            "bn": "ব্যাসের প্রান্তবিন্দু দ্বারা বৃত্ত"
+          },
+          "expression": "(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Endpoints of diameter",
+                "bn": "ব্যাসের প্রান্তবিন্দু"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch04_concept02_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-5.1",
+          "statement": {
+            "bn": "x² + y² - 6x + 8y - 11 = 0 বৃত্তের কেন্দ্র ও ব্যাসার্ধ নির্ণয় করো।",
+            "en": "Find the center and radius of the circle x² + y² - 6x + 8y - 11 = 0."
+          },
+          "hint": {
+            "bn": "2g = -6, 2f = 8, c = -11 তুলনা করো।",
+            "en": "Compare with 2g = -6, 2f = 8, c = -11."
+          },
+          "solution_steps": {
+            "bn": [
+              "g = -3, f = 4 ⇒ কেন্দ্র (-g, -f) = (3, -4)",
+              "r = √(g² + f² - c) = √(9 + 16 + 11) = √36 = 6"
+            ],
+            "en": [
+              "g = -3, f = 4 ⇒ Center (-g, -f) = (3, -4)",
+              "r = √(g² + f² - c) = √(9 + 16 + 11) = √36 = 6"
+            ]
+          },
+          "answer": {
+            "bn": "কেন্দ্র (3, -4), ব্যাসার্ধ 6",
+            "en": "Center (3, -4), Radius 6"
+          }
+        },
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch04_concept02_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-5(b)",
+          "statement": {
+            "bn": "(2, 3) ও (-4, 5) বিন্দুদ্বয়ের সংযোগ রেখাকে ব্যাস ধরে অঙ্কিত বৃত্তের সমীকরণ নির্ণয় করো।",
+            "en": "Find the equation of the circle with diameter endpoints (2, 3) and (-4, 5)."
+          },
+          "hint": {
+            "bn": "(x - x₁)(x - x₂) + (y - y₁)(y - y₂) = 0",
+            "en": "Use (x - x₁)(x - x₂) + (y - y₁)(y - y₂) = 0"
+          },
+          "solution_steps": {
+            "bn": [
+              "(x - 2)(x + 4) + (y - 3)(y - 5) = 0",
+              "x² + 2x - 8 + y² - 8y + 15 = 0 ⇒ x² + y² + 2x - 8y + 7 = 0"
+            ],
+            "en": [
+              "(x - 2)(x + 4) + (y - 3)(y - 5) = 0",
+              "x² + 2x - 8 + y² - 8y + 15 = 0 ⇒ x² + y² + 2x - 8y + 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "x² + y² + 2x - 8y + 7 = 0",
+            "en": "x² + y² + 2x - 8y + 7 = 0"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch04_concept03",
+      "chapter_id": "ssc_higher_math_bn_2026_ch04",
+      "number": "4.3",
+      "title": "বিশেষ শর্তে ত্রিভুজ অঙ্কন",
+      "pdf_page_start": 87,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 100,
+      "overview": "বিশেষ শর্তের অঙ্কনে অজানা মাপকে পরিচিত নির্মাণে রূপান্তর করতে হয়।",
+      "description_blocks": [
+        {
+          "text": "প্রদত্ত যোগ, পার্থক্য বা কোণের সম্পর্ক দিয়ে সহায়ক রেখা আঁকো। নির্মাণ শেষে মূল শর্তগুলো পূরণ হয়েছে কি না যাচাই করো।",
+          "pdf_page": 87,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সহায়ক গঠন সমস্যাকে সহজ করে।",
+          "pdf_page": 87,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "> প্রদত্ত তথ্য ও উপাত্তের ভিত্তিতে ত্রিভুজ অঙ্কন এবং অঙ্কনের যথার্থতা যাচাই করতে পারবে;",
+          "pdf_page": 87
+        },
+        {
+          "text": "> প্রদত্ত তথ্য ও উপান্তের ভিত্তিতে বৃত্ত অঙ্কন এবং অঙ্কনের যথার্থতা যাচাই করতে পারবে।",
+          "pdf_page": 87
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch04_concept03_recall01",
+          "question": "খসড়া চিত্র অঙ্কনের আগে কেন উপকারী?",
+          "answer": "প্রদত্ত তথ্য ও প্রয়োজনীয় সম্পর্ক বোঝাতে।",
+          "source_pdf_page": 87,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0087.webp",
+      "source_pdf_pages": [
+        87,
+        88,
+        94
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0087_01",
+        "ssc_higher_math_bn_2026_eq_p0088_01",
+        "ssc_higher_math_bn_2026_eq_p0089_01",
+        "ssc_higher_math_bn_2026_eq_p0090_01",
+        "ssc_higher_math_bn_2026_eq_p0090_02",
+        "ssc_higher_math_bn_2026_eq_p0091_01",
+        "ssc_higher_math_bn_2026_eq_p0091_02",
+        "ssc_higher_math_bn_2026_eq_p0092_01",
+        "ssc_higher_math_bn_2026_eq_p0093_01",
+        "ssc_higher_math_bn_2026_eq_p0093_02",
+        "ssc_higher_math_bn_2026_eq_p0095_01",
+        "ssc_higher_math_bn_2026_eq_p0098_01",
+        "ssc_higher_math_bn_2026_eq_p0099_01",
+        "ssc_higher_math_bn_2026_eq_p0100_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কম্পাস ও রুলার ব্যবহার করে দেওয়া নির্দিষ্ট শর্ত অনুযায়ী যে চিত্র অঙ্কন করা হয়, তাহাই জ্যামিতিক অঙ্কন।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.09862,
+              0.28421,
+              0.89862,
+              0.35474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপপাদ্য প্রমাণের জন্য যে চিত্র অঙ্কন করা হয় তা যথাযথ (accurate) হওয়া খুব জরুরি নয়।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.09862,
+              0.28421,
+              0.89862,
+              0.35474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্পাদ্যের ক্ষেত্রে জ্যামিতিক চিত্র অঙ্কন যথাযথ হওয়া খুবই প্রয়োজন।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.09862,
+              0.28421,
+              0.89862,
+              0.35474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মনে করি, কোনো ত্রিভুজের ভূমি ৫, উচ্চতা h এবং ভূমিসংলগ্ন একটি কোণ £ দেওয়া আছে।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.09862,
+              0.64632,
+              0.48966,
+              0.71632
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্পাদ্য ২. ত্রিভুজের ভূমি, শিরঃকোণ ও অপর বাহুদ্ধয়ের সমষ্টি দেওয়া আছে।",
+            "pdf_page": 88,
+            "bbox_normalized": [
+              0.10207,
+              0.50421,
+              0.89448,
+              0.52842
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এমন একটি বৃত্ত অঙ্কন করতে হবে যা As B বিন্দু দিয়ে যায় এবং যার ব্যাসার্ধ ॥ এর সমান হয়।",
+            "pdf_page": 94,
+            "bbox_normalized": [
+              0.10069,
+              0.90632,
+              0.89655,
+              0.95368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কম্পাস ও রুলার ব্যবহার করে দেওয়া নির্দিষ্ট শর্ত অনুযায়ী যে চিত্র অঙ্কন করা হয়, তাহাই জ্যামিতিক অঙ্কন।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.09862,
+              0.28421,
+              0.89862,
+              0.35474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপপাদ্য প্রমাণের জন্য যে চিত্র অঙ্কন করা হয় তা যথাযথ (accurate) হওয়া খুব জরুরি নয়।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.09862,
+              0.28421,
+              0.89862,
+              0.35474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সম্পাদ্যের ক্ষেত্রে জ্যামিতিক চিত্র অঙ্কন যথাযথ হওয়া খুবই প্রয়োজন।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.09862,
+              0.28421,
+              0.89862,
+              0.35474
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মনে করি, কোনো ত্রিভুজের ভূমি ৫, উচ্চতা h এবং ভূমিসংলগ্ন একটি কোণ £ দেওয়া আছে।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.09862,
+              0.64632,
+              0.48966,
+              0.71632
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সহায়ক গঠন সমস্যাকে সহজ করে।"
+      ],
+      "memory_cue": "সহায়ক গঠন সমস্যাকে সহজ করে।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Drawing triangles under special conditions",
+      "overview_en": "বিশেষ শর্তের অঙ্কনে অজানা মাপকে পরিচিত নির্মাণে রূপান্তর করতে হয়।",
+      "memory_cue_en": "Auxiliary structures simplify the problem.",
+      "description_blocks_en": [
+        {
+          "text": "Draw auxiliary lines with the given sum, difference or angle relationship. At the end of the construction check whether the basic conditions are met or not.",
+          "pdf_page": 87,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch04_concept03_recall01",
+          "question": "Why is it useful to draft before drawing?",
+          "answer": "To convey the given information and necessary relationships."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Triangle Area Formulas",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadrilateral & Circle Area",
+            "bn": "চতুর্ভুজ ও বৃত্তের ক্ষেত্রফল"
+          },
+          "expression": "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+          "breakdown": [
+            {
+              "symbol": "d_1, d_2, r",
+              "meaning": {
+                "en": "Diagonals and radius",
+                "bn": "কর্ণ ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "3D Solid Volumes & Areas",
+            "bn": "ঘনবস্তুর আয়তন ও পৃষ্ঠতল"
+          },
+          "expression": "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2",
+          "breakdown": [
+            {
+              "symbol": "r, h",
+              "meaning": {
+                "en": "Radius and height",
+                "bn": "ব্যাসার্ধ ও উচ্চতা"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch04_concept03_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-16.1",
+          "statement": {
+            "bn": "একটি ত্রিভুজের বাহুগুলো 5 cm, 12 cm ও 13 cm হলে ক্ষেত্রফল কত? এবং r=7 cm, h=10 cm সিলিন্ডারের আয়তন কত?",
+            "en": "Find the area of a triangle with sides 5 cm, 12 cm, 13 cm, and the volume of a cylinder with r=7 cm, h=10 cm."
+          },
+          "hint": {
+            "bn": "5²+12²=13² (সমকোণী) এবং V = πr²h।",
+            "en": "Note 5²+12²=13² (right triangle) and V = πr²h."
+          },
+          "solution_steps": {
+            "bn": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ],
+            "en": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ]
+          },
+          "answer": {
+            "bn": "30 cm² এবং 1539.38 cm³",
+            "en": "30 cm² and 1539.38 cm³"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -143,8 +143,14 @@
       "memory_cue_en": "Remember: There is no absolute rest or absolute motion; all motion is relative to the observer's reference frame.",
       "recall_questions_en": [
         {
-          "question": "Are rest and motion absolute or relative?",
-          "answer": "All rest and motion are relative to the chosen reference frame."
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_2_1_recall01",
+          "question": "পরম স্থিতি বা পরম গতি কি সম্ভব?",
+          "answer": "না, মহাবিশ্বের সবকিছুই কোনো না কোনোভাবে গতিশীল হওয়ায় পরম স্থিতি বা পরম গতি সম্ভব নয়; সবই আপেক্ষিক।"
+        },
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_2_1_recall02",
+          "question": "প্রসঙ্গ কাঠামো কী?",
+          "answer": "The position and motion of an object relative to a fixed point or coordinate system is called a frame of reference."
         }
       ]
     },

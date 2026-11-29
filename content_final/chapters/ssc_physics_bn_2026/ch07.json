@@ -6,6 +6,7 @@
   "pdf_page_end": 214,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "তরঙ্গ ও শব্দ",
   "book_id": "ssc_physics_bn_2026",
   "lessons": [
     {
@@ -286,7 +287,25 @@
         "period",
         "pendulum"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "simple pulse motion",
+      "overview_en": "In simple rhythmic motion acceleration is inversely proportional to displacement.",
+      "memory_cue_en": "sometimes faster; The repositioning effect is greater at the edges.",
+      "description_blocks_en": [
+        {
+          "text": "সাম্যাবস্থায় দ্রুতি সর্বোচ্চ এবং প্রান্তে শূন্য। ছোট কোণে সরল দোলকের গতি প্রায় SHM; তার সূত্রে ক্ষুদ্র-কোণ শর্ত আছে।",
+          "pdf_page": 193,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_7_1_recall01",
+          "question": "What is the equilibrium acceleration of SHM?",
+          "answer": "zero"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_7_2",
@@ -580,7 +599,25 @@
         "wave_speed",
         "period"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "তরঙ্গ",
+      "overview_en": "Waves can carry energy through periodic disturbances.",
+      "memory_cue_en": "One wavelength is advanced in one vibration.",
+      "description_blocks_en": [
+        {
+          "text": "মাধ্যমের কণার কম্পন ও তরঙ্গের অগ্রসর হওয়া আলাদা। অনুপ্রস্থ ও অনুদৈর্ঘ্য তরঙ্গে কম্পনের দিক তরঙ্গগতির তুলনায় আলাদা।",
+          "pdf_page": 195,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_7_2_recall01",
+          "question": "What is λ if the frequency is doubled and the speed is unchanged?",
+          "answer": "অর্ধেক।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_7_3",
@@ -826,7 +863,25 @@
         "echo",
         "wave_speed"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "শব্দ তরঙ্গ",
+      "overview_en": "শব্দ সাধারণত মাধ্যমে সংকোচন-প্রসারণের অনুদৈর্ঘ্য তরঙ্গ।",
+      "memory_cue_en": "Words take medium; Don't run in a vacuum.",
+      "description_blocks_en": [
+        {
+          "text": "Frequency is related to sharpness and intensity of energy flow. In echo, sound has to travel both ways.",
+          "pdf_page": 203,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_7_3_recall01",
+          "question": "Why divide the echo distance by 2?",
+          "answer": "The time is the total travel time."
+        }
+      ]
     }
   ]
 }

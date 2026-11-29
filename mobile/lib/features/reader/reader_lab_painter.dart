@@ -4,6 +4,8 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import 'reader_lab_dynamics_painter.dart';
+import 'reader_lab_math_painter.dart';
+import 'reader_lab_physics_painter.dart';
 import 'reader_lab_vector_painter.dart';
 
 class RiveSpecPainter extends CustomPainter {
@@ -13,6 +15,7 @@ class RiveSpecPainter extends CustomPainter {
     required this.values,
     required this.ink,
     required this.grid,
+    this.formula = '',
   });
 
   final String artboard;
@@ -20,6 +23,7 @@ class RiveSpecPainter extends CustomPainter {
   final Map<String, dynamic> values;
   final Color ink;
   final Color grid;
+  final String formula;
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -38,6 +42,14 @@ class RiveSpecPainter extends CustomPainter {
     }
     if (artboard.startsWith('L3_')) {
       paintDynamicsArtboard(canvas, size, artboard, t, values, ink);
+      return;
+    }
+    if (artboard.startsWith('PHY_')) {
+      paintPhysicsArtboard(canvas, size, artboard, t, values, ink, formula: formula);
+      return;
+    }
+    if (artboard.startsWith('MATH_')) {
+      paintMathArtboard(canvas, size, artboard, t, values, ink, formula: formula);
       return;
     }
 

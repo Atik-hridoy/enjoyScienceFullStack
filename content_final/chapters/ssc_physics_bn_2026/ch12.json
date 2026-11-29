@@ -6,6 +6,7 @@
   "pdf_page_end": 350,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "বিদ্যুতের চৌম্বক ক্রিয়া",
   "book_id": "ssc_physics_bn_2026",
   "lessons": [
     {
@@ -226,7 +227,25 @@
       ],
       "memory_cue": "একটি সাধারণ চুম্বকের দুই মেরু আলাদা টুকরো করে বিচ্ছিন্ন করা যায় না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "magnet",
+      "overview_en": "চুম্বকের উত্তর ও দক্ষিণ মেরু থাকে এবং তার চারপাশে চৌম্বক ক্ষেত্র তৈরি হয়।",
+      "memory_cue_en": "একটি সাধারণ চুম্বকের দুই মেরু আলাদা টুকরো করে বিচ্ছিন্ন করা যায় না।",
+      "description_blocks_en": [
+        {
+          "text": "সমমেরু বিকর্ষণ ও বিপরীত মেরু আকর্ষণ করে। দণ্ডচুম্বক ভাঙলে সাধারণত প্রতিটি টুকরোয় আবার দুই মেরু পাওয়া যায়।",
+          "pdf_page": 336,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_12_1_recall01",
+          "question": "What is the direction of the field lines outside the magnet?",
+          "answer": "উত্তর থেকে দক্ষিণ মেরুর দিকে।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_physics_bn_2026_lesson_12_2",
@@ -507,7 +526,25 @@
         "flux",
         "faraday"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বিদ্যুতের চৌম্বক ক্রিয়া",
+      "overview_en": "Current creates a magnetic field and the field can induce force in the current carrying wire.",
+      "memory_cue_en": "flow → field; Changed flux → emf.",
+      "description_blocks_en": [
+        {
+          "text": "সোজা তার ও কুণ্ডলীর ক্ষেত্রের গঠন আলাদা। মোটরে চৌম্বক বল কাজে লাগে; জেনারেটরে পরিবর্তনশীল ফ্লাক্স থেকে আবেশ ঘটে।",
+          "pdf_page": 336,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_physics_bn_2026_lesson_12_2_recall01",
+          "question": "প্রবাহের দিক পাল্টালে তারের চারপাশের ক্ষেত্রের দিক কী হয়?",
+          "answer": "turns upside down"
+        }
+      ]
     }
   ]
 }

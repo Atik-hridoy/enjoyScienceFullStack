@@ -1,0 +1,2452 @@
+{
+  "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch06",
+  "number": "6",
+  "title": "দ্রবণ ও দ্রাব্যতা",
+  "pdf_page_start": 229,
+  "pdf_page_end": 272,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Solubility and Solubility",
+  "book_id": "hsc_bou_chemistry_paper_1_bn",
+  "lessons": [
+    {
+      "number": "6.1",
+      "title": "দ্রবণ ও দ্রবণের প্রকারভেদ",
+      "printed_page": 218,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 230,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.13255,
+        0.09939,
+        0.25352,
+        0.12212
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_1",
+      "pdf_page_end": 234,
+      "overview": "দ্রবণে দ্রব ও দ্রাবক আণবিক বা আয়নিক স্তরে সমসত্ত্বভাবে মেশে।",
+      "description_blocks": [
+        {
+          "text": "কঠিন, তরল বা গ্যাসীয় দ্রবণ হতে পারে। colloid ও suspension-এর কণার আচরণ প্রকৃত দ্রবণ থেকে ভিন্ন।",
+          "pdf_page": 230,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "সমসত্ত্বতা ও কণার স্তর দেখো।",
+          "pdf_page": 230,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• দ্রবণ সম্পর্কে ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 230
+        },
+        {
+          "text": "• বিভিন্ন প্রকারের দ্রবণ সম্পর্কে বর্ণনা করতে পারবেন।",
+          "pdf_page": 230
+        },
+        {
+          "text": "• দ্রবণের বৈশিষ্ট্য বর্ণনা করতে পারবেন।",
+          "pdf_page": 230
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_1_recall01",
+          "question": "পিতল কি কঠিন দ্রবণের উদাহরণ হতে পারে?",
+          "answer": "হ্যাঁ।",
+          "source_pdf_page": 230,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0230.webp",
+      "source_pdf_pages": [
+        230,
+        232
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0232_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0234_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দ্রবণের প্রকারভেদ (Types of Solution) দ্রব ও দ্রাবকের ভৌত অবস্থার উপর ভিত্তি করে বিভিন্ন প্রকারের দ্রবণ হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.11765,
+              0.45394,
+              0.55036,
+              0.48818
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রবণের প্রতিটি অংশের গঠন, ভৌত ও রাসায়নিক ধর্ম অভিন্ন হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.11765,
+              0.35333,
+              0.88759,
+              0.44121
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রবণের মধ্যে যে উপাদান কম পরিমাণে থাকে অর্থাৎ যা দ্রবীভূত হয়, তাকে দ্রব বলা হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.11765,
+              0.35333,
+              0.88759,
+              0.44121
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রব : দ্রবণের মধ্যে যে উপাদান কম পরিমাণে থাকে অর্থাৎ যা দ্রবীভূত হয়, তাকে দ্রব বলা হয়।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.12471,
+              0.68,
+              0.87835,
+              0.73572
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "দ্রাবক : দ্রবণের মধ্যে যে উপাদানের পরিমাণ বেশি এবং যার মধ্যে দ্রব যোগ করা হয় তাকে দ্রাবক বলা হয়।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.12471,
+              0.68,
+              0.87835,
+              0.73572
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আপেক্ষিক পরিমাণ একটি নির্দিষ্ট সীমা পর্যন্ত পরিবর্তিত করা যায়, তাকে দ্রবণ বলা হয়।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.12471,
+              0.73758,
+              0.87835,
+              0.7736
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দ্রবণের প্রকারভেদ (Types of Solution) দ্রব ও দ্রাবকের ভৌত অবস্থার উপর ভিত্তি করে বিভিন্ন প্রকারের দ্রবণ হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.11765,
+              0.45394,
+              0.55036,
+              0.48818
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রবণের প্রতিটি অংশের গঠন, ভৌত ও রাসায়নিক ধর্ম অভিন্ন হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.11765,
+              0.35333,
+              0.88759,
+              0.44121
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রবণের মধ্যে যে উপাদান কম পরিমাণে থাকে অর্থাৎ যা দ্রবীভূত হয়, তাকে দ্রব বলা হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.11765,
+              0.35333,
+              0.88759,
+              0.44121
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রব : দ্রবণের মধ্যে যে উপাদান কম পরিমাণে থাকে অর্থাৎ যা দ্রবীভূত হয়, তাকে দ্রব বলা হয়।",
+            "pdf_page": 232,
+            "bbox_normalized": [
+              0.12471,
+              0.68,
+              0.87835,
+              0.73572
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "সমসত্ত্বতা ও কণার স্তর দেখো।"
+      ],
+      "memory_cue": "সমসত্ত্বতা ও কণার স্তর দেখো।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "দ্রবণ ও দ্রবণের প্রকারভেদ",
+      "overview_en": "In a solution, the solute and solvent mix homogeneously at the molecular or ionic level.",
+      "memory_cue_en": "সমসত্ত্বতা ও কণার স্তর দেখো।",
+      "description_blocks_en": [
+        {
+          "text": "কঠিন, তরল বা গ্যাসীয় দ্রবণ হতে পারে। colloid ও suspension-এর কণার আচরণ প্রকৃত দ্রবণ থেকে ভিন্ন।",
+          "pdf_page": 230,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_1_recall01",
+          "question": "পিতল কি কঠিন দ্রবণের উদাহরণ হতে পারে?",
+          "answer": "yes"
+        }
+      ]
+    },
+    {
+      "number": "6.2",
+      "title": "দ্রবণের ঘনমাত্রা ও দ্রাব্যতা",
+      "printed_page": 224,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 234,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.13176,
+        0.09939,
+        0.2547,
+        0.12212
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_2",
+      "pdf_page_end": 238,
+      "overview": "ঘনমাত্রা বর্তমান দ্রবণের পরিমাণ এবং দ্রাব্যতা নির্দিষ্ট শর্তের সীমা।",
+      "description_blocks": [
+        {
+          "text": "molarity দ্রবণের আয়তনভিত্তিক, molality দ্রাবকের ভরভিত্তিক। তাপমাত্রা ও পদার্থ অনুযায়ী দ্রাব্যতা বদলায়।",
+          "pdf_page": 234,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দ্রবণ ও দ্রাবক গুলিয়ো না।",
+          "pdf_page": 234,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• দ্রবণের ঘনমাত্রা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 234
+        },
+        {
+          "text": "• দ্রবণের ঘনমাত্রা প্রকাশের বিভিন্ন পদ্ধতি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 234
+        },
+        {
+          "text": "• দ্রাব্যতা সম্পর্কে ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 234
+        },
+        {
+          "text": "• বিভিন্ন তাপমাত্রায় দ্রবের দ্রাব্যতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 234
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_2_recall01",
+          "question": "molarity-তে আয়তন কার?",
+          "answer": "সম্পূর্ণ দ্রবণের।",
+          "source_pdf_page": 234,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0234.webp",
+      "source_pdf_pages": [
+        234,
+        237
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            235,
+            236
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0234_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0235_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0236_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0236_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0237_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0238_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0238_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দ্রাব্যতা (Solubility) সাধারণত লবণসমূহ আয়নিক প্রকৃতির হওয়ায় পানিতে বিভিন্ন মাত্রায় দ্রবীভূত হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.75745,
+              0.88767,
+              0.9003
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রাব্যতাকে নিম্নোক্তভাবে সংজ্ঞায়িত করা হয় : \"রির্নদিষ্ট তাপমাত্রায় 100 গ্রাম দ্রাবকে সর্বোচ্চ যত গ্রাম দ্রব দ্রবীভূত হয়ে সম্পৃক্ত দ্রবণ তৈরি করে দ্রবের ঐ পরিমাণকে ঐ তাপমাত্রায় ঐ দ্রবের দ্রাব্যতা বলে।\" দ্রাব্যতাকে মোল/লিটার এককে প্রকাশ করা হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.75745,
+              0.88767,
+              0.9003
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাপমাত্রার পরিবর্তনে লবণসমূহের দ্রবীভূত হওয়ার হারও পরিবর্তিত হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.75745,
+              0.88767,
+              0.9003
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্দিষ্ট তাপমাত্রায় দ্রবণের প্রতি লিটার আয়তনের মধ্যে কোন পদার্থের এক মোল বা গ্রাম আণবিক ভর পরিমাণ দ্রব দ্রবীভূত থাকলে ঐ দ্রবণকে ঐ দ্রবের মোলার দ্রবণ বলা হয়ে থাকে।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.40455,
+              0.88756,
+              0.51634
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রবের ঐ পরিমাণকে ঐ তাপমাত্রায় ঐ দ্রবের দ্রাব্যতা বলা হয়।",
+            "pdf_page": 237,
+            "bbox_normalized": [
+              0.15412,
+              0.47242,
+              0.52174,
+              0.48758
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "পরিমাণ দ্রব দ্রবীভূত থাকলে ঐ দ্রবণকে ঐ দ্রবের মোলার দ্রবণ বলা হয়।",
+            "pdf_page": 237,
+            "bbox_normalized": [
+              0.12471,
+              0.39455,
+              0.87848,
+              0.47057
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দ্রাব্যতা (Solubility) সাধারণত লবণসমূহ আয়নিক প্রকৃতির হওয়ায় পানিতে বিভিন্ন মাত্রায় দ্রবীভূত হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.75745,
+              0.88767,
+              0.9003
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রাব্যতাকে নিম্নোক্তভাবে সংজ্ঞায়িত করা হয় : \"রির্নদিষ্ট তাপমাত্রায় 100 গ্রাম দ্রাবকে সর্বোচ্চ যত গ্রাম দ্রব দ্রবীভূত হয়ে সম্পৃক্ত দ্রবণ তৈরি করে দ্রবের ঐ পরিমাণকে ঐ তাপমাত্রায় ঐ দ্রবের দ্রাব্যতা বলে।\" দ্রাব্যতাকে মোল/লিটার এককে প্রকাশ করা হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.75745,
+              0.88767,
+              0.9003
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাপমাত্রার পরিবর্তনে লবণসমূহের দ্রবীভূত হওয়ার হারও পরিবর্তিত হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.75745,
+              0.88767,
+              0.9003
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নির্দিষ্ট তাপমাত্রায় দ্রবণের প্রতি লিটার আয়তনের মধ্যে কোন পদার্থের এক মোল বা গ্রাম আণবিক ভর পরিমাণ দ্রব দ্রবীভূত থাকলে ঐ দ্রবণকে ঐ দ্রবের মোলার দ্রবণ বলা হয়ে থাকে।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.40455,
+              0.88756,
+              0.51634
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দ্রাব্যতাকে নিম্নোক্তভাবে সংজ্ঞায়িত করা হয় : \"রির্নদিষ্ট তাপমাত্রায় 100 গ্রাম দ্রাবকে সর্বোচ্চ যত গ্রাম দ্রব দ্রবীভূত হয়ে সম্পৃক্ত দ্রবণ তৈরি করে দ্রবের ঐ পরিমাণকে ঐ তাপমাত্রায় ঐ দ্রবের দ্রাব্যতা বলে।\" দ্রাব্যতাকে মোল/লিটার এককে প্রকাশ করা হয়।",
+            "pdf_page": 234,
+            "bbox_normalized": [
+              0.11765,
+              0.75745,
+              0.88767,
+              0.9003
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "দ্রবণ ও দ্রাবক গুলিয়ো না।"
+      ],
+      "memory_cue": "দ্রবণ ও দ্রাবক গুলিয়ো না।",
+      "formula_ids": [
+        "molarity"
+      ],
+      "external_reference_ids": [],
+      "title_en": "দ্রবণের ঘনমাত্রা ও দ্রাব্যতা",
+      "overview_en": "Density is the amount of present solution and solubility is the limit of certain conditions.",
+      "memory_cue_en": "দ্রবণ ও দ্রাবক গুলিয়ো না।",
+      "description_blocks_en": [
+        {
+          "text": "molarity is based on the volume of the solution, molality is based on the mass of the solvent. Solubility varies with temperature and substance.",
+          "pdf_page": 234,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_2_recall01",
+          "question": "What is volume in molarity?",
+          "answer": "সম্পূর্ণ দ্রবণের।"
+        }
+      ]
+    },
+    {
+      "number": "6.3",
+      "title": "দ্রাব্যতার গুণফল ও অধঃক্ষেপন বিক্রিয়া",
+      "printed_page": 228,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 238,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.13098,
+        0.09939,
+        0.25509,
+        0.12212
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_3",
+      "pdf_page_end": 242,
+      "overview": "স্বল্পদ্রবণীয় লবণে Ksp আয়নগুলোর সাম্য ঘনমাত্রার সম্পর্ক দেয়।",
+      "description_blocks": [
+        {
+          "text": "ionic product Ksp ছাড়ালে অধঃক্ষেপণের প্রবণতা থাকে। common ion, pH ও complex formation দ্রাব্যতা বদলাতে পারে।",
+          "pdf_page": 238,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "Qsp ও Ksp তুলনা।",
+          "pdf_page": 238,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• দ্রাব্যতা গুণফল ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 238
+        },
+        {
+          "text": "• দ্রাব্যতার উপর সমআয়ন প্রভাব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 238
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_3_recall01",
+          "question": "AgCl-এর সরল Ksp কী?",
+          "answer": "[Ag⁺][Cl⁻]।",
+          "source_pdf_page": 238,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0238.webp",
+      "source_pdf_pages": [
+        238,
+        239,
+        241
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0238_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0238_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0239_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0239_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0240_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0240_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0241_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "নির্দিষ্ট তাপমাত্রায় স্বল্প দ্রবণীয় লবণের সম্পৃক্ত দ্রবণে লবণটির আয়নগুলোর যে ঘনমাত্রায় থাকে (গ্রাম-আয়ন/লিটার এককে), তার যথাযথ ঘাতে উন্নীত সেই ঘনমাত্রাগুলোর গুণফলকে ঐ তাপমাত্রায় ঐ স্বল্প দ্রবণীয় লবণের দ্রাব্যতা গুণফল বলা হয়।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.11765,
+              0.34364,
+              0.88762,
+              0.39936
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি দ্রবণে উপস্থিত কোনো লবণের মধ্যস্থিত আয়নগুলোর যথোপযুক্ত ঘাতসহ মোলার ঘনমাত্রার গুণফল ঐ তাপমাত্রায় লবণটির দ্রাব্যতা গুণফলকে অতিক্রম করে যায়, তবে লবণটি দ্রবণ থেকে অধঃক্ষিপ্ত হয়।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.11765,
+              0.53938,
+              0.88754,
+              0.8521
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং যখন কোনো লবণের আয়নিক গুণফল তার দ্রাব্যতা গুণফলকে অতিক্রম করে তখন তা অধঃক্ষিপ্ত হয়।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.11765,
+              0.19091,
+              0.88762,
+              0.34333
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচে দ্রাব্যতা গুণফল নীতির কতকগুলো প্রয়োগ আলোচনা করা হলো।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.11765,
+              0.19091,
+              0.88762,
+              0.34333
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(খ) সাবানের লবণক্ষেপণ : তেল বা চর্বির ক্ষারীয় আর্দ্রবিশ্লেষণে সাবান তৈরি হয়।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.11765,
+              0.47909,
+              0.88743,
+              0.49424
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আয়ন/লিটার এককে), তার যথাযথ ঘাতে উন্নীত সেই ঘনমাত্রাগুলোর গুণফলকে ঐ তাপমাত্রায় ঐ স্বল্প দ্রবণীয় লবণের দ্রাব্যতা গুণফল বলা হয়।",
+            "pdf_page": 241,
+            "bbox_normalized": [
+              0.12471,
+              0.1497,
+              0.87821,
+              0.2036
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "নির্দিষ্ট তাপমাত্রায় স্বল্প দ্রবণীয় লবণের সম্পৃক্ত দ্রবণে লবণটির আয়নগুলোর যে ঘনমাত্রায় থাকে (গ্রাম-আয়ন/লিটার এককে), তার যথাযথ ঘাতে উন্নীত সেই ঘনমাত্রাগুলোর গুণফলকে ঐ তাপমাত্রায় ঐ স্বল্প দ্রবণীয় লবণের দ্রাব্যতা গুণফল বলা হয়।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.11765,
+              0.34364,
+              0.88762,
+              0.39936
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি দ্রবণে উপস্থিত কোনো লবণের মধ্যস্থিত আয়নগুলোর যথোপযুক্ত ঘাতসহ মোলার ঘনমাত্রার গুণফল ঐ তাপমাত্রায় লবণটির দ্রাব্যতা গুণফলকে অতিক্রম করে যায়, তবে লবণটি দ্রবণ থেকে অধঃক্ষিপ্ত হয়।",
+            "pdf_page": 238,
+            "bbox_normalized": [
+              0.11765,
+              0.53938,
+              0.88754,
+              0.8521
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং যখন কোনো লবণের আয়নিক গুণফল তার দ্রাব্যতা গুণফলকে অতিক্রম করে তখন তা অধঃক্ষিপ্ত হয়।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.11765,
+              0.19091,
+              0.88762,
+              0.34333
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচে দ্রাব্যতা গুণফল নীতির কতকগুলো প্রয়োগ আলোচনা করা হলো।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.11765,
+              0.19091,
+              0.88762,
+              0.34333
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "নিচে দ্রাব্যতা গুণফল নীতির কতকগুলো প্রয়োগ আলোচনা করা হলো।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.11765,
+              0.19091,
+              0.88762,
+              0.34333
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "নিচে দ্রাব্যতা গুণফল নীতির কতকগুলো প্রয়োগ আলোচনা করা হলো।",
+            "pdf_page": 239,
+            "bbox_normalized": [
+              0.11765,
+              0.19091,
+              0.88762,
+              0.34333
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "Qsp ও Ksp তুলনা।"
+      ],
+      "memory_cue": "Qsp ও Ksp তুলনা।",
+      "formula_ids": [
+        "solubility_product"
+      ],
+      "external_reference_ids": [],
+      "title_en": "দ্রাব্যতার গুণফল ও অধঃক্ষেপন বিক্রিয়া",
+      "overview_en": "স্বল্পদ্রবণীয় লবণে Ksp আয়নগুলোর সাম্য ঘনমাত্রার সম্পর্ক দেয়।",
+      "memory_cue_en": "Qsp ও Ksp তুলনা।",
+      "description_blocks_en": [
+        {
+          "text": "ionic product Ksp ছাড়ালে অধঃক্ষেপণের প্রবণতা থাকে। common ion, pH ও complex formation দ্রাব্যতা বদলাতে পারে।",
+          "pdf_page": 238,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_3_recall01",
+          "question": "What is simple Ksp of AgCl?",
+          "answer": "[Ag⁺][Cl⁻]।"
+        }
+      ]
+    },
+    {
+      "number": "6.4",
+      "title": "কেলাসন, পাতন ও দ্রাবক নিষ্কাশন",
+      "printed_page": 232,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 242,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.13137,
+        0.09788,
+        0.25509,
+        0.12061
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_4",
+      "pdf_page_end": 249,
+      "overview": "কেলাসন, পাতন ও নিষ্কাশনে ভিন্ন physical property ব্যবহার হয়।",
+      "description_blocks": [
+        {
+          "text": "কেলাসনে দ্রাব্যতার, পাতনে উদ্বায়িতার ও solvent extraction-এ দুই মাধ্যমে বণ্টনের পার্থক্য লাগে। পদ্ধতি বেছে অমিশ্রণের প্রকৃতি বিবেচনা করো।",
+          "pdf_page": 242,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কোন ধর্মে পার্থক্য আছে? সেটাই বাছাইয়ের ভিত্তি।",
+          "pdf_page": 242,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• কেলাসন, পাতন, আংশিক পাতন, বাষ্পপাতন ও ঊর্ধ্বপাতন বর্ণনা করতে পারবেন।",
+          "pdf_page": 242
+        },
+        {
+          "text": "• দ্রাবক নিষ্কাশন পদ্ধতির ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 242
+        },
+        {
+          "text": "• সাধারণ পরীক্ষাগার প্রণালীর গুরুত্ব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 242
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_4_recall01",
+          "question": "অনুদ্বায়ী লবণ থেকে পানি পেতে কোন পদ্ধতি?",
+          "answer": "পাতন।",
+          "source_pdf_page": 242,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0242.webp",
+      "source_pdf_pages": [
+        242,
+        248
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            243,
+            244,
+            245,
+            246,
+            247,
+            249
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0244_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কেলাসের সংজ্ঞা : কোনো কঠিন অবিশুদ্ধ বস্তুকে উপযুক্ত দ্রাবকে দ্রবীভূত করে উক্ত বস্তুর সম্পৃক্ত দ্রবণকে তাপ প্রয়োগে উত্তপ্ত করার পর ধীরে ধীরে শীতল করে অবিশুদ্ধ বস্তুকে বিশুদ্ধ কেলাসরূপে পৃথক করার পদ্ধতিকে কেলাসন বা স্ফটিকীকরণ বলে।",
+            "pdf_page": 242,
+            "bbox_normalized": [
+              0.11765,
+              0.38879,
+              0.89272,
+              0.78939
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পর ধীরে ধীরে শীতল করে অবিশুদ্ধ বস্তুকে বিশুদ্ধ কেলাসরূপে পৃথক করার পদ্ধতিকে কেলাসন বা স্ফটিকীকরণ বলে।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.12471,
+              0.15091,
+              0.87858,
+              0.22269
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ প্রক্রিয়ায় সাধারণত যেসব দ্রাবক ব্যবহৃত হয় সেগুলো হলো পাতিত পানি, ইথানল, ইথার, এসিটোন, হেক্সেন, ডাইক্লোরোমিথেন, ক্লোরোফরম ইত্যাদি।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.12471,
+              0.15091,
+              0.87858,
+              0.22269
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সেই বাষ্পকে শীতল করে তরল আকারে পৃথক কারার প্রক্রিয়াকে পাতন বলে।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.12471,
+              0.22455,
+              0.87829,
+              0.26057
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "হলেও বাষ্পায়িত হয়, তাদেরকে অনুদ্বায়ী ভেজাল হতে জলীয় বাষ্পের সাহায্যে পাতন করে পৃথক করার প্রক্রিয়াকে বাষ্প পাতন বা স্টিম পাতন বলে।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.12471,
+              0.3003,
+              0.87829,
+              0.3542
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আবার তরল অবস্থা প্রাপ্ত না হয়ে সরাসরি কঠিন অবস্থায় ফিরে আসে তাকে ঊর্ধ্বপাতন বলে।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.12471,
+              0.35606,
+              0.87855,
+              0.39208
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কেলাসের সংজ্ঞা : কোনো কঠিন অবিশুদ্ধ বস্তুকে উপযুক্ত দ্রাবকে দ্রবীভূত করে উক্ত বস্তুর সম্পৃক্ত দ্রবণকে তাপ প্রয়োগে উত্তপ্ত করার পর ধীরে ধীরে শীতল করে অবিশুদ্ধ বস্তুকে বিশুদ্ধ কেলাসরূপে পৃথক করার পদ্ধতিকে কেলাসন বা স্ফটিকীকরণ বলে।",
+            "pdf_page": 242,
+            "bbox_normalized": [
+              0.11765,
+              0.38879,
+              0.89272,
+              0.78939
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পর ধীরে ধীরে শীতল করে অবিশুদ্ধ বস্তুকে বিশুদ্ধ কেলাসরূপে পৃথক করার পদ্ধতিকে কেলাসন বা স্ফটিকীকরণ বলে।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.12471,
+              0.15091,
+              0.87858,
+              0.22269
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ প্রক্রিয়ায় সাধারণত যেসব দ্রাবক ব্যবহৃত হয় সেগুলো হলো পাতিত পানি, ইথানল, ইথার, এসিটোন, হেক্সেন, ডাইক্লোরোমিথেন, ক্লোরোফরম ইত্যাদি।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.12471,
+              0.15091,
+              0.87858,
+              0.22269
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সেই বাষ্পকে শীতল করে তরল আকারে পৃথক কারার প্রক্রিয়াকে পাতন বলে।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.12471,
+              0.22455,
+              0.87829,
+              0.26057
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "কেলাসের সংজ্ঞা : কোনো কঠিন অবিশুদ্ধ বস্তুকে উপযুক্ত দ্রাবকে দ্রবীভূত করে উক্ত বস্তুর সম্পৃক্ত দ্রবণকে তাপ প্রয়োগে উত্তপ্ত করার পর ধীরে ধীরে শীতল করে অবিশুদ্ধ বস্তুকে বিশুদ্ধ কেলাসরূপে পৃথক করার পদ্ধতিকে কেলাসন বা স্ফটিকীকরণ বলে।",
+            "pdf_page": 242,
+            "bbox_normalized": [
+              0.11765,
+              0.38879,
+              0.89272,
+              0.78939
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পর ধীরে ধীরে শীতল করে অবিশুদ্ধ বস্তুকে বিশুদ্ধ কেলাসরূপে পৃথক করার পদ্ধতিকে কেলাসন বা স্ফটিকীকরণ বলে।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.12471,
+              0.15091,
+              0.87858,
+              0.22269
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এ প্রক্রিয়ায় সাধারণত যেসব দ্রাবক ব্যবহৃত হয় সেগুলো হলো পাতিত পানি, ইথানল, ইথার, এসিটোন, হেক্সেন, ডাইক্লোরোমিথেন, ক্লোরোফরম ইত্যাদি।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.12471,
+              0.15091,
+              0.87858,
+              0.22269
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "সেই বাষ্পকে শীতল করে তরল আকারে পৃথক কারার প্রক্রিয়াকে পাতন বলে।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.12471,
+              0.22455,
+              0.87829,
+              0.26057
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "হলেও বাষ্পায়িত হয়, তাদেরকে অনুদ্বায়ী ভেজাল হতে জলীয় বাষ্পের সাহায্যে পাতন করে পৃথক করার প্রক্রিয়াকে বাষ্প পাতন বা স্টিম পাতন বলে।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.12471,
+              0.3003,
+              0.87829,
+              0.3542
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আবার তরল অবস্থা প্রাপ্ত না হয়ে সরাসরি কঠিন অবস্থায় ফিরে আসে তাকে ঊর্ধ্বপাতন বলে।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.12471,
+              0.35606,
+              0.87855,
+              0.39208
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কোন ধর্মে পার্থক্য আছে? সেটাই বাছাইয়ের ভিত্তি।"
+      ],
+      "memory_cue": "কোন ধর্মে পার্থক্য আছে? সেটাই বাছাইয়ের ভিত্তি।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "chelation, distillation and solvent extraction",
+      "overview_en": "Different physical properties are used in chelation, distillation and extraction.",
+      "memory_cue_en": "Is there a difference in religion? That is the basis of selection.",
+      "description_blocks_en": [
+        {
+          "text": "কেলাসনে দ্রাব্যতার, পাতনে উদ্বায়িতার ও solvent extraction-এ দুই মাধ্যমে বণ্টনের পার্থক্য লাগে। পদ্ধতি বেছে অমিশ্রণের প্রকৃতি বিবেচনা করো।",
+          "pdf_page": 242,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_4_recall01",
+          "question": "অনুদ্বায়ী লবণ থেকে পানি পেতে কোন পদ্ধতি?",
+          "answer": "Petni."
+        }
+      ]
+    },
+    {
+      "number": "6.5",
+      "title": "ক্রোমাটোগ্রাফি",
+      "printed_page": 239,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 249,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.13098,
+        0.09939,
+        0.25509,
+        0.12212
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_5",
+      "pdf_page_end": 253,
+      "overview": "ক্রোমাটোগ্রাফিতে স্থির ও চল দশার সঙ্গে ভিন্ন মিথস্ক্রিয়ায় উপাদান পৃথক হয়।",
+      "description_blocks": [
+        {
+          "text": "planar পদ্ধতিতে Rf=পদার্থের অগ্রসর দূরত্ব/solvent front-এর দূরত্ব। একই পরীক্ষার শর্ত ছাড়া Rf সরাসরি তুলনা ঠিক নয়।",
+          "pdf_page": 249,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দুই দশায় affinity-এর পার্থক্য।",
+          "pdf_page": 249,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• ক্রোমাটোগ্রাফির ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 249
+        },
+        {
+          "text": "• কলাম ক্রোমাটোগ্রাফি, পেপার ক্রোমাটোগ্রাফি ও পাতলাস্তর ক্রোমাটোগ্রাফির বর্ণনা করতে পারবেন।",
+          "pdf_page": 249
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_5_recall01",
+          "question": "solvent front চিহ্নিত করা দরকার কেন?",
+          "answer": "Rf-এর হর নির্ণয়ের জন্য।",
+          "source_pdf_page": 249,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0249.webp",
+      "source_pdf_pages": [
+        249,
+        251
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            249,
+            250,
+            251
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0253_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "ক্রোমাটোগ্রাফিক কৌশল যে নীতির উপর প্রতিষ্ঠিত তা হলো মিশ্রণের উপাদানসমূহ দুটি দশার মধ্যে বণ্টিত হয়ে পৃথক হয় যার একটি হলো স্থির দশা (Stationary phase) এবং অন্যটি হলো চলমান দশা (Mobile phase)।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.46879,
+              0.88762,
+              0.57303
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কলাম ক্রোমাটোগ্রাফিতে একটি পরিষ্কার শুষ্ক কলাম নিয়ে এর নিম্নাংশে 0.25 ইঞ্চি পুরুর গ্লাসউল দেওয়া হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.74576,
+              0.54877,
+              0.90364
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অবিশুদ্ধ যৌগের মিশ্রণের পরিমাণ অনেক বেশি হলে সাধারণত আংশিক পাতন, আংশিক কেলাসন, বাষ্প পাতন ইত্যাদি পৃথকীকরণ কৌশল ব্যবহার করে যৌগের বিশোধন করা হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.37333,
+              0.88762,
+              0.4597
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্থির দশা হলো কলাম অথবা প্লেটট অথবা পেপার এবং চলমান দশা হলো তরল বা গ্যাস যা স্থির দশার উপর দিয়ে প্রবাহিত হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.46879,
+              0.88762,
+              0.57303
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি স্থির মাধ্যম কঠিন হয় তবে তাকে অধিশোষণ ক্রোমোটোগ্রাফি এবং স্থির মাধ্যম তরল হলে তাকে পার্টিশন (Partition) ক্রোমাটোগ্রাফি বলে।",
+            "pdf_page": 251,
+            "bbox_normalized": [
+              0.15451,
+              0.79758,
+              0.87858,
+              0.84879
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "এবং দ্রাব্যতা ভিন্ন ভিন্ন হওয়ায় যে উপাদানের অধিশোষণ ক্ষমতা সবচেয়ে কম সে উপাদান প্রথমে এবং যে উপাদানের অধিশোষণ ক্ষমতা সবচেয়ে বেশি সে উপাদান সবশেষে সচল মাধ্যম দ্বারা পৃথক হয়।",
+            "pdf_page": 251,
+            "bbox_normalized": [
+              0.15451,
+              0.79758,
+              0.87858,
+              0.84879
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "ক্রোমাটোগ্রাফিক কৌশল যে নীতির উপর প্রতিষ্ঠিত তা হলো মিশ্রণের উপাদানসমূহ দুটি দশার মধ্যে বণ্টিত হয়ে পৃথক হয় যার একটি হলো স্থির দশা (Stationary phase) এবং অন্যটি হলো চলমান দশা (Mobile phase)।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.46879,
+              0.88762,
+              0.57303
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কলাম ক্রোমাটোগ্রাফিতে একটি পরিষ্কার শুষ্ক কলাম নিয়ে এর নিম্নাংশে 0.25 ইঞ্চি পুরুর গ্লাসউল দেওয়া হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.74576,
+              0.54877,
+              0.90364
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অবিশুদ্ধ যৌগের মিশ্রণের পরিমাণ অনেক বেশি হলে সাধারণত আংশিক পাতন, আংশিক কেলাসন, বাষ্প পাতন ইত্যাদি পৃথকীকরণ কৌশল ব্যবহার করে যৌগের বিশোধন করা হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.37333,
+              0.88762,
+              0.4597
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্থির দশা হলো কলাম অথবা প্লেটট অথবা পেপার এবং চলমান দশা হলো তরল বা গ্যাস যা স্থির দশার উপর দিয়ে প্রবাহিত হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.46879,
+              0.88762,
+              0.57303
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ক্রোমাটোগ্রাফিক কৌশল যে নীতির উপর প্রতিষ্ঠিত তা হলো মিশ্রণের উপাদানসমূহ দুটি দশার মধ্যে বণ্টিত হয়ে পৃথক হয় যার একটি হলো স্থির দশা (Stationary phase) এবং অন্যটি হলো চলমান দশা (Mobile phase)।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.46879,
+              0.88762,
+              0.57303
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্থির দশা হলো কলাম অথবা প্লেটট অথবা পেপার এবং চলমান দশা হলো তরল বা গ্যাস যা স্থির দশার উপর দিয়ে প্রবাহিত হয়।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.46879,
+              0.88762,
+              0.57303
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি স্থির মাধ্যম কঠিন হয় তবে তাকে অধিশোষণ ক্রোমোটোগ্রাফি এবং স্থির মাধ্যম তরল হলে তাকে পার্টিশন (Partition) ক্রোমাটোগ্রাফি বলে।",
+            "pdf_page": 251,
+            "bbox_normalized": [
+              0.15451,
+              0.79758,
+              0.87858,
+              0.84879
+            ],
+            "score": 13,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": [
+          {
+            "text": "ক্রোমাটোগ্রাফিক কৌশল যে নীতির উপর প্রতিষ্ঠিত তা হলো মিশ্রণের উপাদানসমূহ দুটি দশার মধ্যে বণ্টিত হয়ে পৃথক হয় যার একটি হলো স্থির দশা (Stationary phase) এবং অন্যটি হলো চলমান দশা (Mobile phase)।",
+            "pdf_page": 249,
+            "bbox_normalized": [
+              0.11765,
+              0.46879,
+              0.88762,
+              0.57303
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "দুই দশায় affinity-এর পার্থক্য।"
+      ],
+      "memory_cue": "দুই দশায় affinity-এর পার্থক্য।",
+      "formula_ids": [
+        "chromatography_rf"
+      ],
+      "external_reference_ids": [],
+      "title_en": "ক্রোমাটোগ্রাফি",
+      "overview_en": "In chromatography, substances are separated by different interactions with stationary and mobile phases.",
+      "memory_cue_en": "The difference in affinity between the two states.",
+      "description_blocks_en": [
+        {
+          "text": "In planar system Rf = material advance distance/solvent front distance. Direct comparison of Rf without the same test conditions is not correct.",
+          "pdf_page": 249,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_5_recall01",
+          "question": "Why is it necessary to identify the solvent front?",
+          "answer": "To determine the denominator of Rf."
+        }
+      ]
+    },
+    {
+      "number": "6.6",
+      "title": "পানির আয়নিক গুণফল ও এসিড ক্ষারের বিয়োজন ধ্রুবক",
+      "printed_page": 243,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 253,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.13176,
+        0.0997,
+        0.2547,
+        0.12242
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_6",
+      "pdf_page_end": 259,
+      "overview": "Kw,Ka ও Kb জলীয় acid-base সাম্য বর্ণনা করে।",
+      "description_blocks": [
+        {
+          "text": "একই T-তে conjugate acid-base জোড়ায় KaKb=Kw। দুর্বল acid-এর আনুমানিক হিসাবের আগে dissociation ছোট কি না দেখো।",
+          "pdf_page": 253,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "একই conjugate জোড়া ও একই T।",
+          "pdf_page": 253,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• পানির আয়নিক গুণফল ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 253
+        },
+        {
+          "text": "• এসিড ও ক্ষারের বিয়োজন ধ্রুবক বর্ণনা করতে পারবেন।",
+          "pdf_page": 253
+        },
+        {
+          "text": "• বিয়োজন ধ্রুবক ও এসিড-ক্ষারের তীব্রতা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 253
+        },
+        {
+          "text": "pH ও pH স্কেলের গুরুত্ব বর্ণনা করতে পারবেন।",
+          "pdf_page": 253
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_6_recall01",
+          "question": "Ka বেশি হলে সাধারণভাবে acid strength কেমন?",
+          "answer": "বেশি।",
+          "source_pdf_page": 253,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0253.webp",
+      "source_pdf_pages": [
+        253,
+        254,
+        258
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            256
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0253_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0254_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0254_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0255_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0255_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0256_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0257_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0257_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0258_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0258_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যেহেতু পানির বিয়োজন মাত্রা অতি সামান্য, সেহেতু পানির ঘনমাত্রাকে ধ্রুবক ধরা হয়।",
+            "pdf_page": 253,
+            "bbox_normalized": [
+              0.11765,
+              0.55667,
+              0.88762,
+              0.5897
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মুখ্য শব্দ আয়নিক গুণফল, বিয়োজন ধ্রুবক, প্রোটন, pH, pH স্কেল, মৃদু, তীব্র, মধ্যম।",
+            "pdf_page": 253,
+            "bbox_normalized": [
+              0.17804,
+              0.31139,
+              0.74526,
+              0.34103
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিয়োজন ধ্রুবক ও এসিড-ক্ষারের তীব্রতা (Dissociation Constant and Strenth of Acids and Bases) এসিড ও ক্ষার এর আরহেনিয়াস মতবাদ অনুযায়ী জলীয় দ্রবণে যেসব যৌগ হাইড্রোজেন আয়ন দান করে তাদের এসিড বলে এবং যেসব যৌগ হাইড্রোক্সিল আয়ন দান করে তাদেরকে ক্ষারক বলে।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11765,
+              0.53315,
+              0.88762,
+              0.9003
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এসিডের বিয়োজন ধ্রুবক : এসিড জলীয় দ্রবণে বিয়োজিত হয়ে প্রোটন বা H+ আয়ন উৎপন্ন করে।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.12471,
+              0.1497,
+              0.87859,
+              0.18572
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "ক্ষারকের বিয়োজন ধ্রুবক : এসিডের মতো ক্ষারক জলীয় দ্রবণে বিয়োজিত হয়ে OH– আয়ন উৎপন্ন করে।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.12471,
+              0.25725,
+              0.8786,
+              0.2739
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "pH : কোনো দ্রবণের হাইড্রোজেন আয়নের [H+] মোলার ঘনমাত্রার ঋণাত্মক লগারিদমকে pH বলে।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.12471,
+              0.34512,
+              0.74919,
+              0.36178
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যেহেতু পানির বিয়োজন মাত্রা অতি সামান্য, সেহেতু পানির ঘনমাত্রাকে ধ্রুবক ধরা হয়।",
+            "pdf_page": 253,
+            "bbox_normalized": [
+              0.11765,
+              0.55667,
+              0.88762,
+              0.5897
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মুখ্য শব্দ আয়নিক গুণফল, বিয়োজন ধ্রুবক, প্রোটন, pH, pH স্কেল, মৃদু, তীব্র, মধ্যম।",
+            "pdf_page": 253,
+            "bbox_normalized": [
+              0.17804,
+              0.31139,
+              0.74526,
+              0.34103
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিয়োজন ধ্রুবক ও এসিড-ক্ষারের তীব্রতা (Dissociation Constant and Strenth of Acids and Bases) এসিড ও ক্ষার এর আরহেনিয়াস মতবাদ অনুযায়ী জলীয় দ্রবণে যেসব যৌগ হাইড্রোজেন আয়ন দান করে তাদের এসিড বলে এবং যেসব যৌগ হাইড্রোক্সিল আয়ন দান করে তাদেরকে ক্ষারক বলে।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11765,
+              0.53315,
+              0.88762,
+              0.9003
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এসিডের বিয়োজন ধ্রুবক : এসিড জলীয় দ্রবণে বিয়োজিত হয়ে প্রোটন বা H+ আয়ন উৎপন্ন করে।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.12471,
+              0.1497,
+              0.87859,
+              0.18572
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বিয়োজন ধ্রুবক ও এসিড-ক্ষারের তীব্রতা (Dissociation Constant and Strenth of Acids and Bases) এসিড ও ক্ষার এর আরহেনিয়াস মতবাদ অনুযায়ী জলীয় দ্রবণে যেসব যৌগ হাইড্রোজেন আয়ন দান করে তাদের এসিড বলে এবং যেসব যৌগ হাইড্রোক্সিল আয়ন দান করে তাদেরকে ক্ষারক বলে।",
+            "pdf_page": 254,
+            "bbox_normalized": [
+              0.11765,
+              0.53315,
+              0.88762,
+              0.9003
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "pH : কোনো দ্রবণের হাইড্রোজেন আয়নের [H+] মোলার ঘনমাত্রার ঋণাত্মক লগারিদমকে pH বলে।",
+            "pdf_page": 258,
+            "bbox_normalized": [
+              0.12471,
+              0.34512,
+              0.74919,
+              0.36178
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একই conjugate জোড়া ও একই T।"
+      ],
+      "memory_cue": "একই conjugate জোড়া ও একই T।",
+      "formula_ids": [
+        "kw",
+        "acid_dissociation"
+      ],
+      "external_reference_ids": [],
+      "title_en": "পানির আয়নিক গুণফল ও এসিড ক্ষারের বিয়োজন ধ্রুবক",
+      "overview_en": "Kw, Ka and Kb describe the aqueous acid-base equilibrium.",
+      "memory_cue_en": "Same conjugate pair and same T.",
+      "description_blocks_en": [
+        {
+          "text": "KaKb=Kw in conjugate acid-base pairs at the same T. Check whether the dissociation is small before estimating the weak acid.",
+          "pdf_page": 253,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_6_recall01",
+          "question": "If Ka is more, how is the acid strength in general?",
+          "answer": "বেশি।"
+        }
+      ]
+    },
+    {
+      "number": "6.7",
+      "title": "এসিড ক্ষারের সাম্যাবস্থা ও লবণের আর্দ্র বিশ্লেষণ",
+      "printed_page": 249,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 259,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.13098,
+        0.09939,
+        0.25509,
+        0.12212
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_7",
+      "pdf_page_end": 265,
+      "overview": "লবণের আয়ন পানির সঙ্গে বিক্রিয়া করে দ্রবণ অম্লীয় বা ক্ষারীয় করতে পারে।",
+      "description_blocks": [
+        {
+          "text": "শক্তিশালী acid-দুর্বল base-এর লবণ সাধারণত অম্লীয়; দুর্বল acid-শক্তিশালী base-এরটি ক্ষারীয়। উভয় দুর্বল হলে Ka,Kb তুলনা লাগে।",
+          "pdf_page": 259,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "লবণ মানেই neutral নয়।",
+          "pdf_page": 259,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• অম্ল-ক্ষার সাম্যাবস্থা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 259
+        },
+        {
+          "text": "• লবণের আর্দ্র বিশ্লেষণ ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 259
+        },
+        {
+          "text": "• এসিড ক্ষারের বিক্রিয়ায় উৎপন্ন লবণ ও দ্রবণের প্রকৃতি ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 259
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_7_recall01",
+          "question": "CH₃COONa দ্রবণ সাধারণত কেমন?",
+          "answer": "ক্ষারীয়।",
+          "source_pdf_page": 259,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0259.webp",
+      "source_pdf_pages": [
+        259,
+        260,
+        264
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0260_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0261_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0261_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0262_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0262_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0262_03",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0262_04",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0263_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0263_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0264_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0265_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0265_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "লবণের আর্দ্র বিশ্লেষণ (Hydrolysis of Salts) এসিড ও ক্ষারের বিক্রিয়ায় লবণ উৎপন্ন হয়।",
+            "pdf_page": 259,
+            "bbox_normalized": [
+              0.11765,
+              0.53606,
+              0.88762,
+              0.7239
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এভাবে তীব্র এসিড এ তীব্র ক্ষারের বিক্রিয়ায় উৎপন্ন লবণের আর্দ্র বিশ্লেষিত দ্রবণের প্রকৃতি প্রশম হয়।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.11765,
+              0.87061,
+              0.71664,
+              0.88576
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরিমাণে বৃদ্ধি ঘটিয়ে দ্রবণটির প্রকৃতি অম্লীয় বা ক্ষারীয় করে, সে বিক্রিয়াকে লবণের আর্দ্র বিশ্লেষণ বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12471,
+              0.1497,
+              0.87832,
+              0.20572
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অনুবন্ধি এসিড : কোন ক্ষারক প্রোটন গ্রহণ করে যে ক্যাটায়ন উৎপন্ন করে, সেই ক্যাটায়নটি ঐ ক্ষারকের অনুবন্ধী এসিড।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12471,
+              0.1497,
+              0.87832,
+              0.20572
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "বিয়োজন মাত্রা : মৃদু এসিড বা মৃদু ক্ষার দ্রবণে আংশিকভাবে বিয়োজিত হয়ে আয়ন উৎপন্ন করে থাকে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12471,
+              0.20758,
+              0.87834,
+              0.2436
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "আয়নগুলোর সাথে অবিয়োজিত অণুর একটি গতিশীল সাম্যাবস্থা বর্তমান থাকে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.15412,
+              0.24545,
+              0.62526,
+              0.26061
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "লবণের আর্দ্র বিশ্লেষণ (Hydrolysis of Salts) এসিড ও ক্ষারের বিক্রিয়ায় লবণ উৎপন্ন হয়।",
+            "pdf_page": 259,
+            "bbox_normalized": [
+              0.11765,
+              0.53606,
+              0.88762,
+              0.7239
+            ],
+            "score": 11,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এভাবে তীব্র এসিড এ তীব্র ক্ষারের বিক্রিয়ায় উৎপন্ন লবণের আর্দ্র বিশ্লেষিত দ্রবণের প্রকৃতি প্রশম হয়।",
+            "pdf_page": 260,
+            "bbox_normalized": [
+              0.11765,
+              0.87061,
+              0.71664,
+              0.88576
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরিমাণে বৃদ্ধি ঘটিয়ে দ্রবণটির প্রকৃতি অম্লীয় বা ক্ষারীয় করে, সে বিক্রিয়াকে লবণের আর্দ্র বিশ্লেষণ বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12471,
+              0.1497,
+              0.87832,
+              0.20572
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "অনুবন্ধি এসিড : কোন ক্ষারক প্রোটন গ্রহণ করে যে ক্যাটায়ন উৎপন্ন করে, সেই ক্যাটায়নটি ঐ ক্ষারকের অনুবন্ধী এসিড।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12471,
+              0.1497,
+              0.87832,
+              0.20572
+            ],
+            "score": 10,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "পরিমাণে বৃদ্ধি ঘটিয়ে দ্রবণটির প্রকৃতি অম্লীয় বা ক্ষারীয় করে, সে বিক্রিয়াকে লবণের আর্দ্র বিশ্লেষণ বলে।",
+            "pdf_page": 264,
+            "bbox_normalized": [
+              0.12471,
+              0.1497,
+              0.87832,
+              0.20572
+            ],
+            "score": 15,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "লবণ মানেই neutral নয়।"
+      ],
+      "memory_cue": "লবণ মানেই neutral নয়।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "এসিড ক্ষারের সাম্যাবস্থা ও লবণের আর্দ্র বিশ্লেষণ",
+      "overview_en": "লবণের আয়ন পানির সঙ্গে বিক্রিয়া করে দ্রবণ অম্লীয় বা ক্ষারীয় করতে পারে।",
+      "memory_cue_en": "লবণ মানেই neutral নয়।",
+      "description_blocks_en": [
+        {
+          "text": "শক্তিশালী acid-দুর্বল base-এর লবণ সাধারণত অম্লীয়; দুর্বল acid-শক্তিশালী base-এরটি ক্ষারীয়। উভয় দুর্বল হলে Ka,Kb তুলনা লাগে।",
+          "pdf_page": 259,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_7_recall01",
+          "question": "How is the CH₃COONa solution usually?",
+          "answer": "alkaline"
+        }
+      ]
+    },
+    {
+      "number": "6.8",
+      "title": "অম্ল ও বাফার দ্রবণের pH গণনা",
+      "printed_page": 255,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 265,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.13098,
+        0.09939,
+        0.25548,
+        0.12212
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_8",
+      "pdf_page_end": 269,
+      "overview": "বাফার অল্প acid/base যোগে pH পরিবর্তন প্রতিরোধ করে।",
+      "description_blocks": [
+        {
+          "text": "দুর্বল acid ও conjugate base-এর মিশ্রণে উপযুক্ত approximation-এ Henderson সম্পর্ক চলে। buffering capacity সীমিত; বড় সংযোজনে ভেঙে যেতে পারে।",
+          "pdf_page": 265,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "pH স্থির রাখতে সক্ষমতা অসীম নয়।",
+          "pdf_page": 265,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• বাফার দ্রবণ সম্পর্কে ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 265
+        },
+        {
+          "text": "• বাফার দ্রবণ প্রস্তুত করতে পারবেন।",
+          "pdf_page": 265
+        },
+        {
+          "text": "• বাফার ক্রিয়ার কৌশল ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 265
+        },
+        {
+          "text": "• বাফার দ্রবণের pH গণনা করতে পারবেন।",
+          "pdf_page": 265
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_8_recall01",
+          "question": "[base]=[acid] হলে pH প্রায় কত?",
+          "answer": "pKa।",
+          "source_pdf_page": 265,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0265.webp",
+      "source_pdf_pages": [
+        265,
+        266,
+        267
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0265_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0265_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0266_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0266_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0267_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0268_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0269_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যে দ্রবণের pH মান সহজে পরিবর্তন হয় না তাকে বাফার দ্রবণ বলে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.55727,
+              0.8876,
+              0.64392
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং যে দ্রবণে সামান্য পরিমাণ এসিড বা ক্ষার যোগ করলেও দ্রবণের pH-এর মান অপরিবর্তিত থাকে তাকে বাফার দ্রবণ বলে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.67939,
+              0.88762,
+              0.7127
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাফার দ্রবণের pH অপরিবর্তিত রাখার ক্ষমতাকে বাফার ক্ষমতা বলে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.67939,
+              0.88762,
+              0.7127
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাফার দ্রবণের pH পরিবর্তনে বাধা দেওয়ার ক্ষমতাকে বাফার ক্রিয়া (Buffer action) বলে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.72273,
+              0.88762,
+              0.77397
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(১) অম্লীয় প্রকৃতির বাফার দ্রবণের pH গণনার সমীকরণ : অম্লীয় বাফার দ্রবণ প্রস্তুতিতে দুর্বল এসিড ব্যবহৃত হয়।",
+            "pdf_page": 266,
+            "bbox_normalized": [
+              0.11765,
+              0.45939,
+              0.88759,
+              0.55392
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাফার ক্ষমতা : বাফার দ্রবণের pH অপরিবর্তিত রাখার ক্ষমতাকে বাফার ক্ষমতা বলে।",
+            "pdf_page": 267,
+            "bbox_normalized": [
+              0.12471,
+              0.72788,
+              0.66134,
+              0.7639
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যে দ্রবণের pH মান সহজে পরিবর্তন হয় না তাকে বাফার দ্রবণ বলে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.55727,
+              0.8876,
+              0.64392
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং যে দ্রবণে সামান্য পরিমাণ এসিড বা ক্ষার যোগ করলেও দ্রবণের pH-এর মান অপরিবর্তিত থাকে তাকে বাফার দ্রবণ বলে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.67939,
+              0.88762,
+              0.7127
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাফার দ্রবণের pH অপরিবর্তিত রাখার ক্ষমতাকে বাফার ক্ষমতা বলে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.67939,
+              0.88762,
+              0.7127
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাফার দ্রবণের pH পরিবর্তনে বাধা দেওয়ার ক্ষমতাকে বাফার ক্রিয়া (Buffer action) বলে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.72273,
+              0.88762,
+              0.77397
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "যে দ্রবণের pH মান সহজে পরিবর্তন হয় না তাকে বাফার দ্রবণ বলে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.55727,
+              0.8876,
+              0.64392
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং যে দ্রবণে সামান্য পরিমাণ এসিড বা ক্ষার যোগ করলেও দ্রবণের pH-এর মান অপরিবর্তিত থাকে তাকে বাফার দ্রবণ বলে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.67939,
+              0.88762,
+              0.7127
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাফার দ্রবণের pH অপরিবর্তিত রাখার ক্ষমতাকে বাফার ক্ষমতা বলে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.67939,
+              0.88762,
+              0.7127
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাফার দ্রবণের pH পরিবর্তনে বাধা দেওয়ার ক্ষমতাকে বাফার ক্রিয়া (Buffer action) বলে।",
+            "pdf_page": 265,
+            "bbox_normalized": [
+              0.11765,
+              0.72273,
+              0.88762,
+              0.77397
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাফার ক্ষমতা : বাফার দ্রবণের pH অপরিবর্তিত রাখার ক্ষমতাকে বাফার ক্ষমতা বলে।",
+            "pdf_page": 267,
+            "bbox_normalized": [
+              0.12471,
+              0.72788,
+              0.66134,
+              0.7639
+            ],
+            "score": 14,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "pH স্থির রাখতে সক্ষমতা অসীম নয়।"
+      ],
+      "memory_cue": "pH স্থির রাখতে সক্ষমতা অসীম নয়।",
+      "formula_ids": [
+        "buffer_ph"
+      ],
+      "external_reference_ids": [],
+      "title_en": "অম্ল ও বাফার দ্রবণের pH গণনা",
+      "overview_en": "Buffers prevent pH changes with small acid/base additions.",
+      "memory_cue_en": "pH স্থির রাখতে সক্ষমতা অসীম নয়।",
+      "description_blocks_en": [
+        {
+          "text": "Mixtures of weak acids and conjugate bases obey the Henderson relationship to a suitable approximation. limited buffering capacity; May break in large additions.",
+          "pdf_page": 265,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_8_recall01",
+          "question": "[base]=[acid] হলে pH প্রায় কত?",
+          "answer": "pKa।"
+        }
+      ]
+    },
+    {
+      "number": "6.9",
+      "title": "pH এর গুরুত্ব",
+      "printed_page": 259,
+      "toc_pdf_page": 7,
+      "pdf_page_start": 269,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.13176,
+        0.09939,
+        0.2547,
+        0.12212
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch06",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_9",
+      "pdf_page_end": 272,
+      "overview": "pH জৈব, কৃষি ও শিল্পপ্রক্রিয়ার পরিবেশ নির্দেশ করে।",
+      "description_blocks": [
+        {
+          "text": "enzyme activity, মাটির পুষ্টি-উপলভ্যতা ও পদার্থের দ্রাব্যতা pH-এ বদলাতে পারে। কোনো কাজের উপযুক্ত pH প্রসঙ্গনির্ভর।",
+          "pdf_page": 269,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "একই pH সব কাজে ভালো নয়।",
+          "pdf_page": 269,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "• রক্ত কীভাবে pH মান স্থির রাখে তা ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 269
+        },
+        {
+          "text": "• কৃষি, শিল্প, টয়লেট্রিজ, ঔষধ সেবনে pH এর গুরুত্ব ব্যাখ্যা করতে পারবেন।",
+          "pdf_page": 269
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_9_recall01",
+          "question": "pH এক কমলে dilute দ্রবণে H⁺ প্রায় কত গুণ?",
+          "answer": "দশ গুণ।",
+          "source_pdf_page": 269,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch06_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0269.webp",
+      "source_pdf_pages": [
+        269,
+        270
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0269_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0270_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0271_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0271_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0271_03",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0271_04"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "আবার রক্তে কোনো ক্ষারীয় দ্রবণ শোষিত হলে তা H2CO3 এর সাথে বিক্রিয়া করে প্রশমিত হয়।",
+            "pdf_page": 269,
+            "bbox_normalized": [
+              0.11765,
+              0.60909,
+              0.88757,
+              0.64212
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কম হলে মাটির রসে অনেক ধাতব আয়নের দ্রবণীয়তা বৃদ্ধি পায় এবং মাটিতে তাদের ঘনমাত্রা খুব বেশি হলে বিষক্রিয়া সৃষ্টি হয়।",
+            "pdf_page": 269,
+            "bbox_normalized": [
+              0.14706,
+              0.82273,
+              0.88762,
+              0.87442
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এন্টাসিড জাতীয় ট্যাবলেটে ক্ষার জাতীয় Al(OH)3, Ca(OH)2 ইত্যাদি থাকে।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.12471,
+              0.59091,
+              0.62487,
+              0.68663
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্বাভাবিক অবস্থায় মানবদেহের রক্তের pH এর মান 7.4।. • মাটিতে Mn ও Fe বেশী হলে উদ্ভিদের বৃদ্ধি হ্রাস পায়।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.12471,
+              0.59091,
+              0.62487,
+              0.68663
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "কৃষিকাজের জন্য উর্বর মাটির অত্যানুকূল pH মান 6-8 এর মধ্যে হয়।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.14706,
+              0.09152,
+              0.88757,
+              0.16118
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তীব্র অম্লীয় মাটির pH বৃদ্ধির জন্য চুন এবং ক্যালসিয়াম ও ম্যাগনিয়ামের সার (ডলোমাইট) ব্যবহার করা হয়।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.14706,
+              0.09152,
+              0.88757,
+              0.16118
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "আবার রক্তে কোনো ক্ষারীয় দ্রবণ শোষিত হলে তা H2CO3 এর সাথে বিক্রিয়া করে প্রশমিত হয়।",
+            "pdf_page": 269,
+            "bbox_normalized": [
+              0.11765,
+              0.60909,
+              0.88757,
+              0.64212
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কম হলে মাটির রসে অনেক ধাতব আয়নের দ্রবণীয়তা বৃদ্ধি পায় এবং মাটিতে তাদের ঘনমাত্রা খুব বেশি হলে বিষক্রিয়া সৃষ্টি হয়।",
+            "pdf_page": 269,
+            "bbox_normalized": [
+              0.14706,
+              0.82273,
+              0.88762,
+              0.87442
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এন্টাসিড জাতীয় ট্যাবলেটে ক্ষার জাতীয় Al(OH)3, Ca(OH)2 ইত্যাদি থাকে।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.12471,
+              0.59091,
+              0.62487,
+              0.68663
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          },
+          {
+            "text": "স্বাভাবিক অবস্থায় মানবদেহের রক্তের pH এর মান 7.4।. • মাটিতে Mn ও Fe বেশী হলে উদ্ভিদের বৃদ্ধি হ্রাস পায়।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.12471,
+              0.59091,
+              0.62487,
+              0.68663
+            ],
+            "score": 9,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "এন্টাসিড জাতীয় ট্যাবলেটে ক্ষার জাতীয় Al(OH)3, Ca(OH)2 ইত্যাদি থাকে।",
+            "pdf_page": 270,
+            "bbox_normalized": [
+              0.12471,
+              0.59091,
+              0.62487,
+              0.68663
+            ],
+            "score": 12,
+            "origin": "verbatim_source_summary"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একই pH সব কাজে ভালো নয়।"
+      ],
+      "memory_cue": "একই pH সব কাজে ভালো নয়।",
+      "formula_ids": [
+        "ph"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Importance of pH",
+      "overview_en": "pH refers to biological, agricultural and industrial environments.",
+      "memory_cue_en": "The same pH does not work for everyone.",
+      "description_blocks_en": [
+        {
+          "text": "enzyme activity, মাটির পুষ্টি-উপলভ্যতা ও পদার্থের দ্রাব্যতা pH-এ বদলাতে পারে। কোনো কাজের উপযুক্ত pH প্রসঙ্গনির্ভর।",
+          "pdf_page": 269,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_6_9_recall01",
+          "question": "How many times H⁺ in the dilute solution when the pH drops to one?",
+          "answer": "ten times"
+        }
+      ]
+    }
+  ]
+}

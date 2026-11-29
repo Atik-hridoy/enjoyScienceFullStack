@@ -6,6 +6,7 @@
   "pdf_page_end": 192,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "চুম্বকত্ব",
   "book_id": "hsc_bou_physics_paper_2_bn",
   "lessons": [
     {
@@ -278,7 +279,25 @@
       ],
       "memory_cue": "চৌম্বক ক্ষেত্ররেখা বন্ধ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Magnets and magnetism",
+      "overview_en": "Magnetism is related to moving charge and the tiny magnetic flux of matter.",
+      "memory_cue_en": "চৌম্বক ক্ষেত্ররেখা বন্ধ।",
+      "description_blocks_en": [
+        {
+          "text": "Outside the bar magnet the lines run from north to south and the full field line is closed. An ordinary magnet cannot be broken and isolated from one pole.",
+          "pdf_page": 169,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_1_recall01",
+          "question": "What is the ball of equinox?",
+          "answer": "repulsion"
+        }
+      ]
     },
     {
       "number": "5.2",
@@ -522,7 +541,25 @@
       ],
       "memory_cue": "এক ডোমেন সজ্জিত, সব ডোমেন সব সময় নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "চৌম্বক ডোমেন",
+      "overview_en": "ফেরোম্যাগনেটিক পদার্থে বহু ক্ষুদ্র ভ্রামক ডোমেনে একদিকে সজ্জিত থাকে।",
+      "memory_cue_en": "এক ডোমেন সজ্জিত, সব ডোমেন সব সময় নয়।",
+      "description_blocks_en": [
+        {
+          "text": "অচুম্বকিত অবস্থায় বিভিন্ন ডোমেনের নিট প্রভাব বাতিল হতে পারে। বাহ্যিক ক্ষেত্রে ডোমেনের বিন্যাস বদলে চুম্বকায়ন বাড়ে।",
+          "pdf_page": 173,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_2_recall01",
+          "question": "গরমে চুম্বকত্ব কমতে পারে কেন?",
+          "answer": "তাপীয় গতিতে সজ্জা বিঘ্নিত হয়।"
+        }
+      ]
     },
     {
       "number": "5.3",
@@ -740,7 +777,25 @@
       ],
       "memory_cue": "সাড়ার দিক ও মাত্রা দিয়ে তুলনা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Classification of Magnetic Materials",
+      "overview_en": "Dia, para and ferromagnetic materials have different field-response.",
+      "memory_cue_en": "সাড়ার দিক ও মাত্রা দিয়ে তুলনা।",
+      "description_blocks_en": [
+        {
+          "text": "Dia is weakly antagonistic, para is weakly favorable and ferro can respond to strong reinforcement. Temperature and composition change behavior.",
+          "pdf_page": 176,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_3_recall01",
+          "question": "ডায়াম্যাগনেটিক পদার্থ ক্ষেত্রের শক্ত অঞ্চলের দিকে কেমন সাড়া দেয়?",
+          "answer": "Weakly wants to move."
+        }
+      ]
     },
     {
       "number": "5.4",
@@ -990,7 +1045,25 @@
       ],
       "memory_cue": "স্মৃতি-প্রভাব ও শক্তিক্ষয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "হিস্টেরেসিস লেখচিত্র",
+      "overview_en": "হিস্টেরেসিসে চুম্বকায়নের বর্তমান মান অতীত ক্ষেত্রের ওপরও নির্ভর করে।",
+      "memory_cue_en": "Memory-effects and energy loss.",
+      "description_blocks_en": [
+        {
+          "text": "Remanence remains even when the field is moved; It can be reduced by reverse coercive field. The area of ​​the loop is related to the power loss per cycle.",
+          "pdf_page": 179,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_4_recall01",
+          "question": "সংকীর্ণ loop কোথায় সুবিধাজনক?",
+          "answer": "বারবার চুম্বকায়িত core-এ কম ক্ষয়ের জন্য।"
+        }
+      ]
     },
     {
       "number": "5.5",
@@ -1267,7 +1340,25 @@
       ],
       "memory_cue": "কাজ অনুযায়ী পদার্থ বাছো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Temporary and permanent magnets",
+      "overview_en": "Permanent and temporary magnets require different magnetism.",
+      "memory_cue_en": "Substance according to work.",
+      "description_blocks_en": [
+        {
+          "text": "Remanence and coercivity are more desirable in permanent magnets. Simple magnetization-demagnetization is useful in electromagnet core.",
+          "pdf_page": 182,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_5_recall01",
+          "question": "soft iron কোন কাজে বেশি উপযোগী?",
+          "answer": "Temporary electromagnet core."
+        }
+      ]
     },
     {
       "number": "5.6",
@@ -1544,7 +1635,25 @@
       ],
       "memory_cue": "পৃথিবীকে নিখুঁত স্থির দণ্ডচুম্বক ভেবো না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Earth's magnetism",
+      "overview_en": "Earth's magnetic field varies in magnitude and direction from place to place.",
+      "memory_cue_en": "পৃথিবীকে নিখুঁত স্থির দণ্ডচুম্বক ভেবো না।",
+      "description_blocks_en": [
+        {
+          "text": "কম্পাস ক্ষেত্রের অনুভূমিক উপাংশে সাড়া দেয়। চৌম্বক মেরু ও ভৌগোলিক মেরু একই বিন্দু নয়।",
+          "pdf_page": 184,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_6_recall01",
+          "question": "Which direction does the compass follow directly?",
+          "answer": "Horizontal direction of the local field."
+        }
+      ]
     },
     {
       "number": "5.7",
@@ -1842,7 +1951,25 @@
       ],
       "memory_cue": "dip উল্লম্ব ঢাল, declination অনুভূমিক দিকভেদ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পৃথিবীর চৌম্বক উপাদান",
+      "overview_en": "The local field of the earth is described by declination, dip and horizontal component.",
+      "memory_cue_en": "dip উল্লম্ব ঢাল, declination অনুভূমিক দিকভেদ।",
+      "description_blocks_en": [
+        {
+          "text": "dip is the total field angle from the horizontal; BH=B cosδ and BV=B sinδ. declination Angle of geographic and magnetic meridian.",
+          "pdf_page": 186,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_2_bn_lesson_5_7_recall01",
+          "question": "dip শূন্য হলে উল্লম্ব উপাংশ কত?",
+          "answer": "zero"
+        }
+      ]
     }
   ]
 }

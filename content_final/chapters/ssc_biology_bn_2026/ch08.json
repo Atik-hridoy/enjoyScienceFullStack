@@ -6,6 +6,7 @@
   "pdf_page_end": 194,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "রেচন প্রক্রিয়া",
   "book_id": "ssc_biology_bn_2026",
   "lessons": [
     {
@@ -251,7 +252,25 @@
       ],
       "memory_cue": "বিপাকীয় বর্জ্য বনাম অপাচ্য খাদ্য আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Excretion",
+      "overview_en": "বিপাকীয় বর্জ্য অপসারণকে রেচন বলে।",
+      "memory_cue_en": "বিপাকীয় বর্জ্য বনাম অপাচ্য খাদ্য আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "Kidneys are important in excreting nitrogenous wastes, excess water and ions from protein metabolism. Lungs excrete CO₂; Excretion of undigested food is not synonymous with excretion.",
+          "pdf_page": 184,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_8_1_recall01",
+          "question": "কার্বন ডাই-অক্সাইড কোন অঙ্গ দিয়ে বের হয়?",
+          "answer": "through the lungs."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_8_2",
@@ -524,7 +543,25 @@
       ],
       "memory_cue": "পরিস্রবণ → পুনঃশোষণ → ক্ষরণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "kidney",
+      "overview_en": "নেফ্রন বৃক্কের গঠন ও কাজের মৌলিক একক।",
+      "memory_cue_en": "পরিস্রবণ → পুনঃশোষণ → ক্ষরণ।",
+      "description_blocks_en": [
+        {
+          "text": "গ্লোমেরুলাসে পরিস্রবণ এবং নালিকায় নির্বাচিত পুনঃশোষণ ও ক্ষরণের মাধ্যমে মূত্র গঠিত হয়। প্রয়োজনীয় বহু পদার্থ ও অধিকাংশ পানি আবার রক্তে ফেরে।",
+          "pdf_page": 185,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_8_2_recall01",
+          "question": "What happens to filtered glucose under normal conditions?",
+          "answer": "Reabsorbed back into the blood."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_8_3",
@@ -734,7 +771,25 @@
       ],
       "memory_cue": "ডায়ালাইসিস কিডনির সব কাজ সম্পূর্ণ প্রতিস্থাপন করে না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বৃক্ক বিকল, ডায়ালাইসিস ও প্রতিস্থাপন",
+      "overview_en": "বৃক্কের কার্যক্ষমতা মারাত্মকভাবে কমলে বর্জ্য ও পানি-লবণ জমতে পারে।",
+      "memory_cue_en": "Dialysis does not completely replace all kidney function.",
+      "description_blocks_en": [
+        {
+          "text": "ডায়ালাইসিসে আধাভেদ্য ঝিল্লির সাহায্যে রক্তের কিছু বর্জ্য ও অতিরিক্ত তরল অপসারণ করা হয়। প্রতিস্থাপন একটি কার্যকর বৃক্ক স্থাপনের প্রক্রিয়া; দুটি পদ্ধতির কাজ এক নয়।",
+          "pdf_page": 190,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_8_3_recall01",
+          "question": "ডায়ালাইসিসে ঝিল্লির ভূমিকা কী?",
+          "answer": "নির্বাচিত পদার্থ ও তরলের আদানপ্রদানের সুযোগ দেওয়া।"
+        }
+      ]
     }
   ]
 }

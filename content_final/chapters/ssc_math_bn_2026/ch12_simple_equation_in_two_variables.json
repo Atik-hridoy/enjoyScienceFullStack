@@ -1,0 +1,882 @@
+{
+  "chapter_id": "ssc_math_bn_2026_ch12",
+  "number": "12",
+  "title": "দুই চলকবিশিষ্ট সরল সহসমীকরণ",
+  "pdf_page_start": 229,
+  "pdf_page_end": 253,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "title_en": "Simple equation in two variables",
+  "key_formulas": [
+    "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+    "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+    "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)"
+  ],
+  "book_id": "ssc_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_math_bn_2026_ch12_concept01",
+      "chapter_id": "ssc_math_bn_2026_ch12",
+      "number": "12.1",
+      "title": "সরল সহসমীকরণ",
+      "pdf_page_start": 229,
+      "heading_line": 15,
+      "heading_bbox": [
+        0.09931,
+        0.66053,
+        0.30897,
+        0.69421
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 235,
+      "overview": "দুই সরল সমীকরণের যৌথ সমাধান উভয় শর্তকে একসঙ্গে সত্য করে।",
+      "description_blocks": [
+        {
+          "text": "সমাধান একটিমাত্র, অনুপস্থিত বা অসংখ্য হতে পারে। সহগের সম্পর্কের সঙ্গে রেখার ছেদ, সমান্তরালতা বা অভিন্নতা মেলে।",
+          "pdf_page": 229,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দুই শর্তের সাধারণ মান খুঁজো।",
+          "pdf_page": 229,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch12_concept01_recall01",
+          "question": "x+y=৫ ও x−y=১-এর সমাধান কী?",
+          "answer": "x=৩, y=২।",
+          "source_pdf_page": 229,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch12_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0229.webp",
+      "source_pdf_pages": [
+        229,
+        230,
+        231
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0230_01",
+        "ssc_math_bn_2026_eq_p0230_02",
+        "ssc_math_bn_2026_eq_p0231_01",
+        "ssc_math_bn_2026_eq_p0231_02",
+        "ssc_math_bn_2026_eq_p0231_03",
+        "ssc_math_bn_2026_eq_p0232_01",
+        "ssc_math_bn_2026_eq_p0232_02",
+        "ssc_math_bn_2026_eq_p0233_01",
+        "ssc_math_bn_2026_eq_p0233_02",
+        "ssc_math_bn_2026_eq_p0234_01",
+        "ssc_math_bn_2026_eq_p0234_02",
+        "ssc_math_bn_2026_eq_p0235_01",
+        "ssc_math_bn_2026_eq_p0235_02",
+        "ssc_math_bn_2026_eq_p0235_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সরল সহসমীকরণ বলতে দুই চলকবিশিষ্ট দুইটি সরল সমীকরণকে বুঝায় যখন এদের একত্রে উপস্থাপন করা হয় এবং চলক দুইটি একই বৈশিষ্ট্যের হয়।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.1,
+              0.72158,
+              0.9,
+              0.81474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি আলোচ্য সমীকরণ দুইটিকে একত্রে জোট হিসেবে ধরা হয়, তবে একমাত্র (5,2) দ্বারা উভয় সমীকরণ যুগপৎ সিদ্ধ হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09793,
+              0.56421,
+              0.89586,
+              0.61263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ জন্য এরূপ সমীকরণকে পরস্পর অনির্ভরশীল (independent) সমীকরণজোট বলা হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.15379,
+              0.89684,
+              0.89517,
+              0.94895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এরূপ সমীকরণজোটকে সামঞ্জস্য ও পরস্পর নির্ভরশীল (dependent) সমীকরণজোট বলে।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.15586,
+              0.31789,
+              0.89655,
+              0.38789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অর্থাৎ, সামঞ্জস্য ও পরস্পর নির্ভরশীল সমীকরণজোটের ক্ষেত্রে অনুপাতগুলো সমান হয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.15862,
+              0.49105,
+              0.83724,
+              0.51632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই বলতে পারি, এ ধরনের সমীকরণজোট সমাধান করা সম্ভব নয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.15586,
+              0.69211,
+              0.89931,
+              0.75842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সরল সহসমীকরণ বলতে দুই চলকবিশিষ্ট দুইটি সরল সমীকরণকে বুঝায় যখন এদের একত্রে উপস্থাপন করা হয় এবং চলক দুইটি একই বৈশিষ্ট্যের হয়।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.1,
+              0.72158,
+              0.9,
+              0.81474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যদি আলোচ্য সমীকরণ দুইটিকে একত্রে জোট হিসেবে ধরা হয়, তবে একমাত্র (5,2) দ্বারা উভয় সমীকরণ যুগপৎ সিদ্ধ হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.09793,
+              0.56421,
+              0.89586,
+              0.61263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ জন্য এরূপ সমীকরণকে পরস্পর অনির্ভরশীল (independent) সমীকরণজোট বলা হয়।",
+            "pdf_page": 230,
+            "bbox_normalized": [
+              0.15379,
+              0.89684,
+              0.89517,
+              0.94895
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এরূপ সমীকরণজোটকে সামঞ্জস্য ও পরস্পর নির্ভরশীল (dependent) সমীকরণজোট বলে।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.15586,
+              0.31789,
+              0.89655,
+              0.38789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সরল সহসমীকরণ বলতে দুই চলকবিশিষ্ট দুইটি সরল সমীকরণকে বুঝায় যখন এদের একত্রে উপস্থাপন করা হয় এবং চলক দুইটি একই বৈশিষ্ট্যের হয়।",
+            "pdf_page": 229,
+            "bbox_normalized": [
+              0.1,
+              0.72158,
+              0.9,
+              0.81474
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এরূপ সমীকরণজোটকে সামঞ্জস্য ও পরস্পর নির্ভরশীল (dependent) সমীকরণজোট বলে।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.15586,
+              0.31789,
+              0.89655,
+              0.38789
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজেই বলতে পারি, এ ধরনের সমীকরণজোট সমাধান করা সম্ভব নয়।",
+            "pdf_page": 231,
+            "bbox_normalized": [
+              0.15586,
+              0.69211,
+              0.89931,
+              0.75842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "দুই শর্তের সাধারণ মান খুঁজো।"
+      ],
+      "memory_cue": "দুই শর্তের সাধারণ মান খুঁজো।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Simple equation",
+      "overview_en": "দুই সরল সমীকরণের যৌথ সমাধান উভয় শর্তকে একসঙ্গে সত্য করে।",
+      "memory_cue_en": "দুই শর্তের সাধারণ মান খুঁজো।",
+      "description_blocks_en": [
+        {
+          "text": "Solutions can be single, absent or numerous. Intersection, parallelism or congruence of lines with coefficient relationships.",
+          "pdf_page": 229,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch12_concept01_recall01",
+          "question": "What is the solution of x+y=5 and x−y=1?",
+          "answer": "x=3, y=2."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch12_concept01_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch12_concept02",
+      "chapter_id": "ssc_math_bn_2026_ch12",
+      "number": "12.2",
+      "title": "প্রতিস্থাপন ও অপনয়ন পদ্ধতি",
+      "pdf_page_start": 235,
+      "heading_line": 5,
+      "heading_bbox": [
+        0.09931,
+        0.25,
+        0.8931,
+        0.27053
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 253,
+      "overview": "প্রতিস্থাপন ও অপনয়নে সহসমীকরণের চলক কমানো হয়।",
+      "description_blocks": [
+        {
+          "text": "প্রতিস্থাপনে এক চলকের প্রকাশ অন্য সমীকরণে বসাও। অপনয়নে সহগ মিলিয়ে যোগ-বিয়োগ করো; শেষে উভয় মূল সমীকরণে যাচাই করো।",
+          "pdf_page": 235,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "এক চলক বাদ → অন্যটি নির্ণয় → ফিরে বসাও।",
+          "pdf_page": 235,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch12_concept02_recall01",
+          "question": "x+y=৭, x−y=৩ যোগ করলে কী হয়?",
+          "answer": "২x=১০, তাই x=৫।",
+          "source_pdf_page": 235,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch12_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0235.webp",
+      "source_pdf_pages": [
+        235,
+        236,
+        248
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0235_01",
+        "ssc_math_bn_2026_eq_p0235_02",
+        "ssc_math_bn_2026_eq_p0235_03",
+        "ssc_math_bn_2026_eq_p0236_01",
+        "ssc_math_bn_2026_eq_p0237_01",
+        "ssc_math_bn_2026_eq_p0237_02",
+        "ssc_math_bn_2026_eq_p0238_01",
+        "ssc_math_bn_2026_eq_p0238_02",
+        "ssc_math_bn_2026_eq_p0239_01",
+        "ssc_math_bn_2026_eq_p0240_01",
+        "ssc_math_bn_2026_eq_p0240_02",
+        "ssc_math_bn_2026_eq_p0241_01",
+        "ssc_math_bn_2026_eq_p0241_02",
+        "ssc_math_bn_2026_eq_p0242_01",
+        "ssc_math_bn_2026_eq_p0243_01",
+        "ssc_math_bn_2026_eq_p0243_02",
+        "ssc_math_bn_2026_eq_p0244_01",
+        "ssc_math_bn_2026_eq_p0244_02",
+        "ssc_math_bn_2026_eq_p0245_01",
+        "ssc_math_bn_2026_eq_p0246_01",
+        "ssc_math_bn_2026_eq_p0247_01",
+        "ssc_math_bn_2026_eq_p0247_02",
+        "ssc_math_bn_2026_eq_p0248_01",
+        "ssc_math_bn_2026_eq_p0248_02",
+        "ssc_math_bn_2026_eq_p0249_01",
+        "ssc_math_bn_2026_eq_p0249_02",
+        "ssc_math_bn_2026_eq_p0250_01",
+        "ssc_math_bn_2026_eq_p0250_02",
+        "ssc_math_bn_2026_eq_p0251_01",
+        "ssc_math_bn_2026_eq_p0251_02",
+        "ssc_math_bn_2026_eq_p0251_03",
+        "ssc_math_bn_2026_eq_p0252_01",
+        "ssc_math_bn_2026_eq_p0253_01",
+        "ssc_math_bn_2026_eq_p0253_02",
+        "ssc_math_bn_2026_eq_p0253_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তবে যেখানে একটি চলককে অপর চলকের মাধ্যমে প্রকাশ করা হয়েছে সেখানে বসালে সমাধান সহজ হয়।",
+            "pdf_page": 235,
+            "bbox_normalized": [
+              0.09517,
+              0.25,
+              0.89586,
+              0.36421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "£ ও y এর এরূপ সম্পর্ক থেকে এদের মান নির্ণয়ের কৌশলকে আড়গুণন পদ্ধতি বলে।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.09655,
+              0.89632,
+              0.77862,
+              0.95158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এরপর প্রয়োজনমত সমীকরণ দুইটিকে যোগ বা বিয়োগ করলে সহগ সমানকৃত চলকটি অপনীত বা অপসারিত হয়।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.09448,
+              0.09158,
+              0.89517,
+              0.18632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দৈনন্দিন জীবনে এমন কিছু গাণিতিক সমস্যা আছে যা সমীকরণ গঠনের মাধ্যমে সমাধান করা সহজতর হয়।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.09793,
+              0.16211,
+              0.89862,
+              0.26211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এ জন্য সমস্যার শর্ত বা শর্তাবলি থেকে দুইটি অজ্ঞাত রাশির জন্য দুইটি গাণিতিক প্রতীক, প্রধানত চলক x, y ধরা হয়।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.09793,
+              0.16211,
+              0.89862,
+              0.26211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অজ্ঞাত রাশি দুইটির মান নির্ণয়ের জন্য দুইটি সমীকরণ গঠন করতে হয়।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.09793,
+              0.16211,
+              0.89862,
+              0.26211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তবে যেখানে একটি চলককে অপর চলকের মাধ্যমে প্রকাশ করা হয়েছে সেখানে বসালে সমাধান সহজ হয়।",
+            "pdf_page": 235,
+            "bbox_normalized": [
+              0.09517,
+              0.25,
+              0.89586,
+              0.36421
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "£ ও y এর এরূপ সম্পর্ক থেকে এদের মান নির্ণয়ের কৌশলকে আড়গুণন পদ্ধতি বলে।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.09655,
+              0.89632,
+              0.77862,
+              0.95158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এরপর প্রয়োজনমত সমীকরণ দুইটিকে যোগ বা বিয়োগ করলে সহগ সমানকৃত চলকটি অপনীত বা অপসারিত হয়।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.09448,
+              0.09158,
+              0.89517,
+              0.18632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দৈনন্দিন জীবনে এমন কিছু গাণিতিক সমস্যা আছে যা সমীকরণ গঠনের মাধ্যমে সমাধান করা সহজতর হয়।",
+            "pdf_page": 248,
+            "bbox_normalized": [
+              0.09793,
+              0.16211,
+              0.89862,
+              0.26211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "£ ও y এর এরূপ সম্পর্ক থেকে এদের মান নির্ণয়ের কৌশলকে আড়গুণন পদ্ধতি বলে।",
+            "pdf_page": 236,
+            "bbox_normalized": [
+              0.09655,
+              0.89632,
+              0.77862,
+              0.95158
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "এক চলক বাদ → অন্যটি নির্ণয় → ফিরে বসাও।"
+      ],
+      "memory_cue": "এক চলক বাদ → অন্যটি নির্ণয় → ফিরে বসাও।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "প্রতিস্থাপন ও অপনয়ন পদ্ধতি",
+      "overview_en": "প্রতিস্থাপন ও অপনয়নে সহসমীকরণের চলক কমানো হয়।",
+      "memory_cue_en": "এক চলক বাদ → অন্যটি নির্ণয় → ফিরে বসাও।",
+      "description_blocks_en": [
+        {
+          "text": "প্রতিস্থাপনে এক চলকের প্রকাশ অন্য সমীকরণে বসাও। অপনয়নে সহগ মিলিয়ে যোগ-বিয়োগ করো; শেষে উভয় মূল সমীকরণে যাচাই করো।",
+          "pdf_page": 235,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch12_concept02_recall01",
+          "question": "What happens if we add x+y=7, x−y=3?",
+          "answer": "২x=১০, তাই x=৫।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch12_concept02_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch12_concept03",
+      "chapter_id": "ssc_math_bn_2026_ch12",
+      "number": "12.3",
+      "title": "লেখচিত্রে সহসমীকরণের সমাধান",
+      "pdf_page_start": 253,
+      "heading_line": 16,
+      "heading_bbox": [
+        0.15793,
+        0.64263,
+        0.59724,
+        0.66684
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 253,
+      "overview": "লেখচিত্রে সমাধান হলো দুই রেখার সাধারণ বিন্দু।",
+      "description_blocks": [
+        {
+          "text": "একই স্কেলে রেখা আঁকো। পাঠ আনুমানিক হতে পারে, তাই পাওয়া স্থানাঙ্ক সমীকরণে বসিয়ে মেলাও।",
+          "pdf_page": 253,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পৃথক সমান্তরালে শূন্য, অভিন্ন রেখায় অসংখ্য সমাধান।",
+          "pdf_page": 253,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch12_concept03_recall01",
+          "question": "ছেদকারী দুই রেখায় সমাধান কয়টি?",
+          "answer": "একটি।",
+          "source_pdf_page": 253,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch12_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0253.webp",
+      "source_pdf_pages": [
+        253
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "editorial_key_points": [
+        "পৃথক সমান্তরালে শূন্য, অভিন্ন রেখায় অসংখ্য সমাধান।"
+      ],
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0253_01",
+        "ssc_math_bn_2026_eq_p0253_02",
+        "ssc_math_bn_2026_eq_p0253_03"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রতিটি সমীকরণের অন্তত দুটি বিন্দু বের করে একই অক্ষে রেখা আঁকো। ছেদবিন্দুর স্থানাঙ্ক দুটো সমীকরণে বসিয়ে যাচাই করো; চিত্রের স্কেল অনুযায়ী পাঠ আনুমানিক হতে পারে।",
+            "pdf_page": 253,
+            "origin": "editorial_lesson_revision",
+            "source_scope": "listed_lesson_source_range"
+          }
+        ],
+        "source_key_points": [],
+        "definitions": [],
+        "principles": []
+      },
+      "memory_cue": "পৃথক সমান্তরালে শূন্য, অভিন্ন রেখায় অসংখ্য সমাধান।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Solving equations in graphs",
+      "overview_en": "The solution in the diagram is the common point of the two lines.",
+      "memory_cue_en": "zero in separate parallels, numerous solutions in parallel lines.",
+      "description_blocks_en": [
+        {
+          "text": "Draw lines on the same scale. The reading may be approximate, so substitute the coordinates found into the equation.",
+          "pdf_page": 253,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch12_concept03_recall01",
+          "question": "ছেদকারী দুই রেখায় সমাধান কয়টি?",
+          "answer": "একটি।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Vieta's Formulas (Quadratic & Cubic)",
+            "bn": "মূল ও সহগের সম্পর্ক"
+          },
+          "expression": "\\alpha + \\beta = -\\frac{b}{a},\\; \\alpha\\beta = \\frac{c}{a},\\; \\alpha\\beta\\gamma = -\\frac{d}{a}",
+          "breakdown": [
+            {
+              "symbol": "\\alpha, \\beta, \\gamma",
+              "meaning": {
+                "en": "Roots of polynomial",
+                "bn": "বহুপদীর মূলসমূহ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Remainder & Factor Theorems",
+            "bn": "ভাগশেষ ও উৎপাদক উপপাদ্য"
+          },
+          "expression": "f(x) \\div (x-a) \\implies \\text{Remainder } = f(a);\\; f(a)=0 \\iff (x-a) \\mid f(x)",
+          "breakdown": [
+            {
+              "symbol": "f(x)",
+              "meaning": {
+                "en": "Polynomial",
+                "bn": "বহুপদী রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Quadratic Formula & Discriminant",
+            "bn": "দ্বিঘাত সূত্র ও নিশ্চায়ক"
+          },
+          "expression": "x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a},\\; D = b^2 - 4ac",
+          "breakdown": [
+            {
+              "symbol": "D \\ge 0",
+              "meaning": {
+                "en": "Condition for real roots",
+                "bn": "বাস্তব মূলের শর্ত"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch12_concept03_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3 (2nd)",
+          "statement": {
+            "bn": "2x² - 5x + 3 = 0 সমীকরণের মূলদ্বয় α, β হলে α + β এবং α² + β² নির্ণয় করো।",
+            "en": "If α, β are roots of 2x² - 5x + 3 = 0, find α + β and α² + β²."
+          },
+          "hint": {
+            "bn": "α+β = -b/a, αβ = c/a এবং α²+β² = (α+β)² - 2αβ।",
+            "en": "Use α+β = -b/a, αβ = c/a and α²+β² = (α+β)² - 2αβ."
+          },
+          "solution_steps": {
+            "bn": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ],
+            "en": [
+              "α + β = 5/2, αβ = 3/2",
+              "α² + β² = (5/2)² - 2(3/2) = 25/4 - 3 = 13/4"
+            ]
+          },
+          "answer": {
+            "bn": "α+β = 5/2, α²+β² = 13/4",
+            "en": "α+β = 5/2, α²+β² = 13/4"
+          }
+        }
+      ]
+    }
+  ]
+}

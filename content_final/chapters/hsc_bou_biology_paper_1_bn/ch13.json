@@ -6,6 +6,7 @@
   "pdf_page_end": 275,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "জীবপ্রযুক্তি",
   "book_id": "hsc_bou_biology_paper_1_bn",
   "lessons": [
     {
@@ -208,7 +209,25 @@
       ],
       "memory_cue": "sterile culture থেকে স্বাভাবিক পরিবেশে ধীরে অভিযোজন।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Steps in tissue culture technique",
+      "overview_en": "tissue culture-এ ছোট explant থেকে নিয়ন্ত্রিত মাধ্যমে উদ্ভিদ তৈরি করা হয়।",
+      "memory_cue_en": "Slow adaptation from sterile culture to normal environment.",
+      "description_blocks_en": [
+        {
+          "text": "Sterilization, culture, shoot-root development and acclimatization are separate steps. Moving abroad requires adaptation to the environment.",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_13_1_recall01",
+          "question": "acclimatization কেন প্রয়োজন?",
+          "answer": "To adapt to outside environment from controlled culture."
+        }
+      ]
     },
     {
       "number": "13.2",
@@ -446,7 +465,25 @@
       ],
       "memory_cue": "transfer,expression ও কার্যকারিতা আলাদা যাচাই।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "জেনেটিক ইঞ্জিনিয়ারিং এর ধাপসমূহ",
+      "overview_en": "জিনপ্রকৌশলে DNA পরিবর্তন ও তার ফল যাচাই করা হয়।",
+      "memory_cue_en": "transfer,expression ও কার্যকারিতা আলাদা যাচাই।",
+      "description_blocks_en": [
+        {
+          "text": "Gene collection, transfer to suitable vector/method, selection and expression analysis are conceptual steps. The presence of a marker is not always absolute proof of the desired function.",
+          "pdf_page": 264,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_13_2_recall01",
+          "question": "What is the role of vector?",
+          "answer": "DNA বহন বা স্থানান্তরে সাহায্য।"
+        }
+      ]
     },
     {
       "number": "13.3",
@@ -673,7 +710,25 @@
       ],
       "memory_cue": "gene-এর উৎস ও সম্পূর্ণ জীব স্থানান্তর এক নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Recombinant DNA technology in insulin and Bt-eggplant preparation",
+      "overview_en": "recombinant DNA দিয়ে নির্দিষ্ট protein বা বৈশিষ্ট্য প্রকাশ করানো যায়।",
+      "memory_cue_en": "Gene source and whole organism transfer are not the same.",
+      "description_blocks_en": [
+        {
+          "text": "Insulin production requires gene expression and purification in a suitable host. In Bt-eggplant, proteins from specific genes of bacterial origin are expressed against target pests.",
+          "pdf_page": 268,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_1_bn_lesson_13_3_recall01",
+          "question": "What is the full source-name of Bt?",
+          "answer": "Bacillus thuringiensis।"
+        }
+      ]
     }
   ]
 }

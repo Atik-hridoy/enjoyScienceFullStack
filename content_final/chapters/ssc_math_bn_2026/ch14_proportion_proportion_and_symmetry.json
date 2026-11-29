@@ -1,0 +1,1036 @@
+{
+  "chapter_id": "ssc_math_bn_2026_ch14",
+  "number": "14",
+  "title": "অনুপাত, সদৃশতা ও প্রতিসমতা",
+  "pdf_page_start": 271,
+  "pdf_page_end": 289,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "title_en": "Proportion, Proportion and Symmetry",
+  "key_formulas": [
+    "(a\\pm b)^2 = a^2 \\pm 2ab + b^2,\\; a^2-b^2 = (a+b)(a-b),\\; 4ab = (a+b)^2 - (a-b)^2",
+    "(a\\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3,\\; a^3\\pm b^3 = (a\\pm b)(a^2 \\mp ab + b^2)",
+    "(a+b+c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)"
+  ],
+  "book_id": "ssc_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_math_bn_2026_ch14_concept01",
+      "chapter_id": "ssc_math_bn_2026_ch14",
+      "number": "14.1",
+      "title": "সমানুপাতিক রেখাংশ",
+      "pdf_page_start": 273,
+      "heading_line": 17,
+      "heading_bbox": [
+        0.15724,
+        0.51789,
+        0.26,
+        0.53526
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 277,
+      "overview": "সমান্তরাল ছেদক ত্রিভুজের বাহুতে সমানুপাতিক অংশ তৈরি করে।",
+      "description_blocks": [
+        {
+          "text": "অনুরূপ অবস্থানের রেখাংশ সঠিক ক্রমে বসাও। সব ছবিতে উপর-নিচ ধরে অনুপাত না লিখে একই বাহু ও অনুরূপ অংশ চেনো।",
+          "pdf_page": 273,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অনুরূপ অংশের অনুপাত সমান।",
+          "pdf_page": 273,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch14_concept01_recall01",
+          "question": "ত্রিভুজের এক বাহুর সমান্তরাল রেখা অন্য দুই বাহু কাটলে কী সম্পর্ক হয়?",
+          "answer": "কাটা অংশগুলো সমানুপাতিক হয়।",
+          "source_pdf_page": 273,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch14_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0273.webp",
+      "source_pdf_pages": [
+        273,
+        275,
+        276,
+        277
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_math_bn_2026_ch14_concept01_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            273
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0273_01",
+        "ssc_math_bn_2026_eq_p0273_02",
+        "ssc_math_bn_2026_eq_p0274_01",
+        "ssc_math_bn_2026_eq_p0274_02",
+        "ssc_math_bn_2026_eq_p0275_01",
+        "ssc_math_bn_2026_eq_p0275_02",
+        "ssc_math_bn_2026_eq_p0275_03",
+        "ssc_math_bn_2026_eq_p0276_01",
+        "ssc_math_bn_2026_eq_p0276_02",
+        "ssc_math_bn_2026_eq_p0277_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উপপাদ্য ৩১. ত্রিভুজের যেকোনো বাহু অপর দুই বাহুর অনুপাতে অন্তর্িভক্ত হলে, বিভাগ বিন্দু থেকে বিপরীত শীর্ষ বিন্দু পর্যন্ত অফিত রেখাংশ Be শীর্ষকোণের সমদিখণুক হবে।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.10207,
+              0.42789,
+              0.89793,
+              0.47526
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রেখাংশ অঙ্কন করি, যেন তা বর্ধিত 134 বাহুকে 4 বিন্দুতে CE D ছেদ করে।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.10138,
+              0.62842,
+              0.72621,
+              0.67105
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সদৃশকোণী বহুভুজঃ সমান সংখ্যক বাহুবিশিষ্ট দুইটি বহুভুজের একটির কোণগুলো যদি ধারাবাহিকভাবে অপরটির কোণগুলোর সমান হয়, তবে বহুভুজ দুইটিকে সদৃশকোণী (equiangular) বলা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.09724,
+              0.89842,
+              0.89448,
+              0.94526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "G বিন্দুর মধ্য দিয়ে অঙ্কিত DE এর সমান্তরাল রেখাংশ AC কে F বিন্দুতে ছেদ করে ।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.11793,
+              0.48474,
+              0.89655,
+              0.55421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সদৃশ বহুভুজ: সমান সংখ্যক বাহুবিশিষ্ট দুইটি বহুভুজের একটির শীর্ষবিন্দুগুলোকে যদি ধারাবাহিকভাবে অপরটির শীর্ষবিন্দুগুলোর সঙ্গে এমনভাবে মিল করা যায় যে, বহুভুজ দুইটির (১) অনুরূপ কোণগুলো সমান হয় এবং (২) অনুরূপ বাহুগুলোর অনুপাতগুলো সমান হয়, তবে বহুভুজ দুইটিকে সদৃশ (similar) বহুভুজ বলা হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09793,
+              0.22263,
+              0.89517,
+              0.31737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুইটি ত্রিভুজের শীর্ষ বিন্দুগুলোর কোণ মিলকরণের ফলে সদৃশতার সংজ্ঞায় উল্লিখিত শর্ত দুইটির একটি সত্য হলে অপরটিও সত্য হয় এবং ত্রিভুজ দুইটি সদৃশও হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09793,
+              0.33316,
+              0.89793,
+              0.47526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উপপাদ্য ৩১. ত্রিভুজের যেকোনো বাহু অপর দুই বাহুর অনুপাতে অন্তর্িভক্ত হলে, বিভাগ বিন্দু থেকে বিপরীত শীর্ষ বিন্দু পর্যন্ত অফিত রেখাংশ Be শীর্ষকোণের সমদিখণুক হবে।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.10207,
+              0.42789,
+              0.89793,
+              0.47526
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রেখাংশ অঙ্কন করি, যেন তা বর্ধিত 134 বাহুকে 4 বিন্দুতে CE D ছেদ করে।",
+            "pdf_page": 275,
+            "bbox_normalized": [
+              0.10138,
+              0.62842,
+              0.72621,
+              0.67105
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সদৃশকোণী বহুভুজঃ সমান সংখ্যক বাহুবিশিষ্ট দুইটি বহুভুজের একটির কোণগুলো যদি ধারাবাহিকভাবে অপরটির কোণগুলোর সমান হয়, তবে বহুভুজ দুইটিকে সদৃশকোণী (equiangular) বলা হয়।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.09724,
+              0.89842,
+              0.89448,
+              0.94526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "G বিন্দুর মধ্য দিয়ে অঙ্কিত DE এর সমান্তরাল রেখাংশ AC কে F বিন্দুতে ছেদ করে ।",
+            "pdf_page": 276,
+            "bbox_normalized": [
+              0.11793,
+              0.48474,
+              0.89655,
+              0.55421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অনুরূপ অংশের অনুপাত সমান।"
+      ],
+      "memory_cue": "অনুরূপ অংশের অনুপাত সমান।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Proportional length",
+      "overview_en": "সমান্তরাল ছেদক ত্রিভুজের বাহুতে সমানুপাতিক অংশ তৈরি করে।",
+      "memory_cue_en": "অনুরূপ অংশের অনুপাত সমান।",
+      "description_blocks_en": [
+        {
+          "text": "Place the segments of similar positions in correct order. Identify the same sides and similar parts without writing the proportions from top to bottom in all pictures.",
+          "pdf_page": 273,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch14_concept01_recall01",
+          "question": "What is the relationship between a line parallel to one side of a triangle and intersecting the other two sides?",
+          "answer": "The cut parts are proportional."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Square Identities",
+            "bn": "বর্গের সূত্রাবলি"
+          },
+          "expression": "(a\\pm b)^2 = a^2 \\pm 2ab + b^2,\\; a^2-b^2 = (a+b)(a-b),\\; 4ab = (a+b)^2 - (a-b)^2",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Algebraic terms",
+                "bn": "বীজগাণিতিক রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Cube Identities",
+            "bn": "ঘনের সূত্রাবলি"
+          },
+          "expression": "(a\\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3,\\; a^3\\pm b^3 = (a\\pm b)(a^2 \\mp ab + b^2)",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Algebraic terms",
+                "bn": "বীজগাণিতিক রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Three-Term Identity",
+            "bn": "তিন পদের বর্গ সূত্র"
+          },
+          "expression": "(a+b+c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Real expressions",
+                "bn": "বাস্তব রাশি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch14_concept01_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-3.1",
+          "statement": {
+            "bn": "x + 1/x = 4 হলে x² + 1/x² এবং x³ + 1/x³ এর মান নির্ণয় করো।",
+            "en": "If x + 1/x = 4, find x² + 1/x² and x³ + 1/x³."
+          },
+          "hint": {
+            "bn": "(a+b)² - 2ab এবং (a+b)³ - 3ab(a+b) ব্যবহার করো।",
+            "en": "Use (a+b)² - 2ab and (a+b)³ - 3ab(a+b)."
+          },
+          "solution_steps": {
+            "bn": [
+              "x² + 1/x² = 4² - 2 = 14",
+              "x³ + 1/x³ = 4³ - 3(4) = 64 - 12 = 52"
+            ],
+            "en": [
+              "x² + 1/x² = 4² - 2 = 14",
+              "x³ + 1/x³ = 4³ - 3(4) = 64 - 12 = 52"
+            ]
+          },
+          "answer": {
+            "bn": "14 এবং 52",
+            "en": "14 and 52"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch14_concept02",
+      "chapter_id": "ssc_math_bn_2026_ch14",
+      "number": "14.2",
+      "title": "ত্রিভুজের সদৃশতা",
+      "pdf_page_start": 277,
+      "heading_line": 21,
+      "heading_bbox": [
+        0.09793,
+        0.47263,
+        0.25241,
+        0.49842
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 283,
+      "overview": "সদৃশ ত্রিভুজে অনুরূপ কোণ সমান ও বাহু সমানুপাতিক।",
+      "description_blocks": [
+        {
+          "text": "দৈর্ঘ্যের অনুপাত k হলে ক্ষেত্রফলের অনুপাত k²। সদৃশতা মানে আকার একই, মাপ একই হওয়া বাধ্যতামূলক নয়।",
+          "pdf_page": 277,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দৈর্ঘ্য k → ক্ষেত্রফল k²।",
+          "pdf_page": 277,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch14_concept02_recall01",
+          "question": "বাহুর অনুপাত ২:৩ হলে ক্ষেত্রফলের অনুপাত কত?",
+          "answer": "৪:৯।",
+          "source_pdf_page": 277,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch14_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0277.webp",
+      "source_pdf_pages": [
+        277,
+        278,
+        281
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0277_01",
+        "ssc_math_bn_2026_eq_p0278_01",
+        "ssc_math_bn_2026_eq_p0278_02",
+        "ssc_math_bn_2026_eq_p0278_03",
+        "ssc_math_bn_2026_eq_p0279_01",
+        "ssc_math_bn_2026_eq_p0279_02",
+        "ssc_math_bn_2026_eq_p0279_03",
+        "ssc_math_bn_2026_eq_p0280_01",
+        "ssc_math_bn_2026_eq_p0280_02",
+        "ssc_math_bn_2026_eq_p0280_03",
+        "ssc_math_bn_2026_eq_p0281_01",
+        "ssc_math_bn_2026_eq_p0281_02",
+        "ssc_math_bn_2026_eq_p0282_01",
+        "ssc_math_bn_2026_eq_p0282_02",
+        "ssc_math_bn_2026_eq_p0283_01",
+        "ssc_math_bn_2026_eq_p0283_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দুইটি সদৃশকোণী ত্রিভুজের অনুরূপ বাহুগুলোর অনুপাত Sas নিচে এ সংক্রান্ত উপপাদ্যের প্রমাণ দেওয়া হলো।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09793,
+              0.51368,
+              0.89448,
+              0.58368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুইটি ত্রিভুজ সদৃশকোণী হলে এবং এদের কোনো এক জোড়া অনুরূপ বাহু সমান হলে ত্রিভূজদ্বয় সর্বসম হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09793,
+              0.51368,
+              0.89448,
+              0.58368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপপাদ্য ৩২. দুইটি ত্রিভুজ সদৃশকোণী হলে এদের অনুরূপ বাহুগুলো সমানুপাতিক।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.1,
+              0.59158,
+              0.76621,
+              0.61684
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপপাদ্য ৩৩. দুইটি ত্রিভুজের বাহুগুলো সমানুপাতিক হলে অনুরূপ বাহুর বিপরীত কোণগুলো পরস্পর সমান।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.10207,
+              0.51737,
+              0.89655,
+              0.55895
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাহলে AB রেখাংশ 1) বিন্দুতে m:n অনুপাতে 4 D B অন্তর্বিভক্ত হলো।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.09931,
+              0.37368,
+              0.84828,
+              0.51368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাহলে AB রেখাংশ D বিন্দুতে 3 : 2 অনুপাতে অন্তর্বিভক্ত হলো।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.10138,
+              0.67105,
+              0.58345,
+              0.85316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দুইটি সদৃশকোণী ত্রিভুজের অনুরূপ বাহুগুলোর অনুপাত Sas নিচে এ সংক্রান্ত উপপাদ্যের প্রমাণ দেওয়া হলো।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09793,
+              0.51368,
+              0.89448,
+              0.58368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দুইটি ত্রিভুজ সদৃশকোণী হলে এবং এদের কোনো এক জোড়া অনুরূপ বাহু সমান হলে ত্রিভূজদ্বয় সর্বসম হয়।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09793,
+              0.51368,
+              0.89448,
+              0.58368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপপাদ্য ৩২. দুইটি ত্রিভুজ সদৃশকোণী হলে এদের অনুরূপ বাহুগুলো সমানুপাতিক।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.1,
+              0.59158,
+              0.76621,
+              0.61684
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপপাদ্য ৩৩. দুইটি ত্রিভুজের বাহুগুলো সমানুপাতিক হলে অনুরূপ বাহুর বিপরীত কোণগুলো পরস্পর সমান।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.10207,
+              0.51737,
+              0.89655,
+              0.55895
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "দুইটি সদৃশকোণী ত্রিভুজের অনুরূপ বাহুগুলোর অনুপাত Sas নিচে এ সংক্রান্ত উপপাদ্যের প্রমাণ দেওয়া হলো।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.09793,
+              0.51368,
+              0.89448,
+              0.58368
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাহলে AB রেখাংশ 1) বিন্দুতে m:n অনুপাতে 4 D B অন্তর্বিভক্ত হলো।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.09931,
+              0.37368,
+              0.84828,
+              0.51368
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাহলে AB রেখাংশ D বিন্দুতে 3 : 2 অনুপাতে অন্তর্বিভক্ত হলো।",
+            "pdf_page": 281,
+            "bbox_normalized": [
+              0.10138,
+              0.67105,
+              0.58345,
+              0.85316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "উপপাদ্য ৩২. দুইটি ত্রিভুজ সদৃশকোণী হলে এদের অনুরূপ বাহুগুলো সমানুপাতিক।",
+            "pdf_page": 277,
+            "bbox_normalized": [
+              0.1,
+              0.59158,
+              0.76621,
+              0.61684
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "উপপাদ্য ৩৩. দুইটি ত্রিভুজের বাহুগুলো সমানুপাতিক হলে অনুরূপ বাহুর বিপরীত কোণগুলো পরস্পর সমান।",
+            "pdf_page": 278,
+            "bbox_normalized": [
+              0.10207,
+              0.51737,
+              0.89655,
+              0.55895
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "দৈর্ঘ্য k → ক্ষেত্রফল k²।"
+      ],
+      "memory_cue": "দৈর্ঘ্য k → ক্ষেত্রফল k²।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "ত্রিভুজের সদৃশতা",
+      "overview_en": "সদৃশ ত্রিভুজে অনুরূপ কোণ সমান ও বাহু সমানুপাতিক।",
+      "memory_cue_en": "Length k → area k².",
+      "description_blocks_en": [
+        {
+          "text": "দৈর্ঘ্যের অনুপাত k হলে ক্ষেত্রফলের অনুপাত k²। সদৃশতা মানে আকার একই, মাপ একই হওয়া বাধ্যতামূলক নয়।",
+          "pdf_page": 277,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch14_concept02_recall01",
+          "question": "বাহুর অনুপাত ২:৩ হলে ক্ষেত্রফলের অনুপাত কত?",
+          "answer": "৪:৯।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Quadrilateral & Circle Area",
+            "bn": "চতুর্ভুজ ও বৃত্তের ক্ষেত্রফল"
+          },
+          "expression": "A_{\\text{rhombus}} = \\frac{1}{2}d_1d_2,\\; A_{\\text{trap}} = \\frac{a+b}{2}h,\\; A_{\\text{circle}} = \\pi r^2,\\; s = r\\theta",
+          "breakdown": [
+            {
+              "symbol": "d_1, d_2, r",
+              "meaning": {
+                "en": "Diagonals and radius",
+                "bn": "কর্ণ ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "3D Solid Volumes & Areas",
+            "bn": "ঘনবস্তুর আয়তন ও পৃষ্ঠতল"
+          },
+          "expression": "V_{\\text{cyl}} = \\pi r^2 h,\\; V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3,\\; A_{\\text{sphere}} = 4\\pi r^2",
+          "breakdown": [
+            {
+              "symbol": "r, h",
+              "meaning": {
+                "en": "Radius and height",
+                "bn": "ব্যাসার্ধ ও উচ্চতা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Triangle Area Formulas",
+            "bn": "ত্রিভুজের ক্ষেত্রফল"
+          },
+          "expression": "\\Delta = \\frac{1}{2}bh = \\frac{\\sqrt{3}}{4}a^2 = \\sqrt{s(s-a)(s-b)(s-c)},\\; s = \\frac{a+b+c}{2}",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch14_concept02_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-16.1",
+          "statement": {
+            "bn": "একটি ত্রিভুজের বাহুগুলো 5 cm, 12 cm ও 13 cm হলে ক্ষেত্রফল কত? এবং r=7 cm, h=10 cm সিলিন্ডারের আয়তন কত?",
+            "en": "Find the area of a triangle with sides 5 cm, 12 cm, 13 cm, and the volume of a cylinder with r=7 cm, h=10 cm."
+          },
+          "hint": {
+            "bn": "5²+12²=13² (সমকোণী) এবং V = πr²h।",
+            "en": "Note 5²+12²=13² (right triangle) and V = πr²h."
+          },
+          "solution_steps": {
+            "bn": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ],
+            "en": [
+              "Δ = ½ × 5 × 12 = 30 cm²",
+              "V = 3.1416 × 7² × 10 ≈ 1539.38 cm³"
+            ]
+          },
+          "answer": {
+            "bn": "30 cm² এবং 1539.38 cm³",
+            "en": "30 cm² and 1539.38 cm³"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch14_concept03",
+      "chapter_id": "ssc_math_bn_2026_ch14",
+      "number": "14.3",
+      "title": "প্রতিসমতা",
+      "pdf_page_start": 283,
+      "heading_line": 23,
+      "heading_bbox": [
+        0.10414,
+        0.73632,
+        0.38897,
+        0.76526
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 289,
+      "overview": "প্রতিসমতায় নির্দিষ্ট রূপান্তরের পর চিত্র নিজ অবস্থানের সঙ্গে মিলে যায়।",
+      "description_blocks": [
+        {
+          "text": "রেখীয় প্রতিসমতায় প্রতিফলন এবং ঘূর্ণন প্রতিসমতায় ঘোরা বিবেচ্য। প্রতিসাম্য অক্ষ ও ঘূর্ণনের কেন্দ্র আলাদা।",
+          "pdf_page": 283,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কোন রূপান্তরে চিত্র মেলে তা বলো।",
+          "pdf_page": 283,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch14_concept03_recall01",
+          "question": "একটি বর্গের রেখীয় প্রতিসাম্য অক্ষ কয়টি?",
+          "answer": "চারটি।",
+          "source_pdf_page": 283,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch14_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0283.webp",
+      "source_pdf_pages": [
+        283,
+        284,
+        285
+      ],
+      "visuals": [
+        {
+          "visual_id": "ssc_math_bn_2026_ch14_concept03_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            287
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0283_01",
+        "ssc_math_bn_2026_eq_p0283_02",
+        "ssc_math_bn_2026_eq_p0289_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রতিসমতা একটি প্রয়োজনীয় জ্যামিতিক ধারণা যা প্রকৃতিতে বিদ্যমান এবং যা আমাদের কর্মকাণ্ডে প্রতিনিয়ত ব্যবহার করে থাকি।",
+            "pdf_page": 283,
+            "bbox_normalized": [
+              0.09793,
+              0.79368,
+              0.89793,
+              0.88947
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বহুভুজের রেখাংশগুলোর দৈর্ঘ্য সমান ও কোণগুলো সমান হলে একে সুষম বহুভূজ বলা হয়।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.09793,
+              0.44895,
+              0.89862,
+              0.56737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ত্রিভুজ হলো সবচেয়ে কম সংখ্যক রেখাংশ দিয়ে গঠিত বহুভুজ।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.09793,
+              0.44895,
+              0.89862,
+              0.56737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এজন্য প্রতিসাম্য রেখা নির্ণয়ে কাল্পনিক আয়নার অবস্থান রেখার সাহায্য নেওয়া হয়।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09862,
+              0.12105,
+              0.66069,
+              0.21
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঘড়ির কাঁটার বিপরীত দিকে ঘূর্ণনকে ধনাত্মক দিক হিসেবে ধরা হয়।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.10069,
+              0.63895,
+              0.89448,
+              0.68632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে বিন্দুর সাপেক্ষে বস্তুটি ঘোরে তা হলো ঘূর্ণন কেন্দ্র।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09862,
+              0.69105,
+              0.89793,
+              0.81842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রতিসমতা একটি প্রয়োজনীয় জ্যামিতিক ধারণা যা প্রকৃতিতে বিদ্যমান এবং যা আমাদের কর্মকাণ্ডে প্রতিনিয়ত ব্যবহার করে থাকি।",
+            "pdf_page": 283,
+            "bbox_normalized": [
+              0.09793,
+              0.79368,
+              0.89793,
+              0.88947
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বহুভুজের রেখাংশগুলোর দৈর্ঘ্য সমান ও কোণগুলো সমান হলে একে সুষম বহুভূজ বলা হয়।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.09793,
+              0.44895,
+              0.89862,
+              0.56737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ত্রিভুজ হলো সবচেয়ে কম সংখ্যক রেখাংশ দিয়ে গঠিত বহুভুজ।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.09793,
+              0.44895,
+              0.89862,
+              0.56737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এজন্য প্রতিসাম্য রেখা নির্ণয়ে কাল্পনিক আয়নার অবস্থান রেখার সাহায্য নেওয়া হয়।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09862,
+              0.12105,
+              0.66069,
+              0.21
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ত্রিভুজ হলো সবচেয়ে কম সংখ্যক রেখাংশ দিয়ে গঠিত বহুভুজ।",
+            "pdf_page": 284,
+            "bbox_normalized": [
+              0.09793,
+              0.44895,
+              0.89862,
+              0.56737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে বিন্দুর সাপেক্ষে বস্তুটি ঘোরে তা হলো ঘূর্ণন কেন্দ্র।",
+            "pdf_page": 285,
+            "bbox_normalized": [
+              0.09862,
+              0.69105,
+              0.89793,
+              0.81842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কোন রূপান্তরে চিত্র মেলে তা বলো।"
+      ],
+      "memory_cue": "কোন রূপান্তরে চিত্র মেলে তা বলো।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "symmetry",
+      "overview_en": "After certain transformations to symmetry, the image corresponds to its position.",
+      "memory_cue_en": "Say which transformation matches the image.",
+      "description_blocks_en": [
+        {
+          "text": "Consider reflection in linear symmetry and rotation in rotational symmetry. Axis of symmetry and center of rotation are different.",
+          "pdf_page": 283,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch14_concept03_recall01",
+          "question": "How many linear axes of symmetry of a square?",
+          "answer": "চারটি।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Three-Term Identity",
+            "bn": "তিন পদের বর্গ সূত্র"
+          },
+          "expression": "(a+b+c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Real expressions",
+                "bn": "বাস্তব রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Square Identities",
+            "bn": "বর্গের সূত্রাবলি"
+          },
+          "expression": "(a\\pm b)^2 = a^2 \\pm 2ab + b^2,\\; a^2-b^2 = (a+b)(a-b),\\; 4ab = (a+b)^2 - (a-b)^2",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Algebraic terms",
+                "bn": "বীজগাণিতিক রাশি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Cube Identities",
+            "bn": "ঘনের সূত্রাবলি"
+          },
+          "expression": "(a\\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3,\\; a^3\\pm b^3 = (a\\pm b)(a^2 \\mp ab + b^2)",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Algebraic terms",
+                "bn": "বীজগাণিতিক রাশি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch14_concept03_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-3.1",
+          "statement": {
+            "bn": "x + 1/x = 4 হলে x² + 1/x² এবং x³ + 1/x³ এর মান নির্ণয় করো।",
+            "en": "If x + 1/x = 4, find x² + 1/x² and x³ + 1/x³."
+          },
+          "hint": {
+            "bn": "(a+b)² - 2ab এবং (a+b)³ - 3ab(a+b) ব্যবহার করো।",
+            "en": "Use (a+b)² - 2ab and (a+b)³ - 3ab(a+b)."
+          },
+          "solution_steps": {
+            "bn": [
+              "x² + 1/x² = 4² - 2 = 14",
+              "x³ + 1/x³ = 4³ - 3(4) = 64 - 12 = 52"
+            ],
+            "en": [
+              "x² + 1/x² = 4² - 2 = 14",
+              "x³ + 1/x³ = 4³ - 3(4) = 64 - 12 = 52"
+            ]
+          },
+          "answer": {
+            "bn": "14 এবং 52",
+            "en": "14 and 52"
+          }
+        }
+      ]
+    }
+  ]
+}

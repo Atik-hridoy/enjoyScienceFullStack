@@ -6,6 +6,7 @@
   "pdf_page_end": 265,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "মানব দেহের প্রতিরক্ষা",
   "book_id": "hsc_bou_biology_paper_2_bn",
   "lessons": [
     {
@@ -97,7 +98,25 @@
       },
       "memory_cue": "জন্মগত ও অভিযোজিত প্রতিরক্ষার কাজ আলাদা করে মনে রাখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "defense mechanism",
+      "overview_en": "দেহের প্রতিরক্ষা ব্যবস্থা জীবাণু ও ক্ষতিকর উপাদান থেকে সুরক্ষা দেয়।",
+      "memory_cue_en": "জন্মগত ও অভিযোজিত প্রতিরক্ষার কাজ আলাদা করে মনে রাখো।",
+      "description_blocks_en": [
+        {
+          "text": "Skin and mucous membranes are the first line of defense. Innate defenses include rapid responses including phagocytes; Adaptive immunity can recognize specific antigens and create memory cells.",
+          "pdf_page": 244,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_10_1_recall01",
+          "question": "Are antigens and antibodies the same?",
+          "answer": "No; The target of antigen recognition is the protein to which the antibody can bind specifically."
+        }
+      ]
     },
     {
       "number": "10.2",
@@ -323,7 +342,25 @@
       ],
       "memory_cue": "প্রতিরক্ষার স্তরগুলো আলাদা বাক্স নয়; পরস্পর সহযোগী ব্যবস্থা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Layers of Defense",
+      "overview_en": "Defenses can be classified as inhibition, rapid innate responses and specific adaptive responses.",
+      "memory_cue_en": "Defense layers are not separate boxes; Mutual aid system.",
+      "description_blocks_en": [
+        {
+          "text": "ত্বক-শ্লেষ্মা প্রবেশ ঠেকায়; ফ্যাগোসাইট, প্রদাহ ও কমপ্লিমেন্ট অনুপ্রবেশে দ্রুত কাজ করে। T ও B লিম্ফোসাইট নির্দিষ্ট অ্যান্টিজেন চিনে সাড়া দেয়; দুই ব্যবস্থার মধ্যে তথ্য বিনিময় হয়।",
+          "pdf_page": 244,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_10_2_recall01",
+          "question": "How does skin protect if intact?",
+          "answer": "জীবাণুর প্রবেশে শারীরিক ও রাসায়নিক বাধা তৈরি করে।"
+        }
+      ]
     },
     {
       "number": "10.3",
@@ -537,7 +574,25 @@
       ],
       "memory_cue": "সক্রিয় প্রতিরক্ষায় দেহ নিজে সাড়া গড়ে; নিষ্ক্রিয় প্রতিরক্ষায় তৈরি অ্যান্টিবডি পাওয়া যায়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "সহজাত ও অর্জিত প্রতিরক্ষা ব্যবস্থা",
+      "overview_en": "Innate immunity is rapid, and adaptive immunity can form antigen-specific memory.",
+      "memory_cue_en": "সক্রিয় প্রতিরক্ষায় দেহ নিজে সাড়া গড়ে; নিষ্ক্রিয় প্রতিরক্ষায় তৈরি অ্যান্টিবডি পাওয়া যায়।",
+      "description_blocks_en": [
+        {
+          "text": "ম্যাক্রোফেজ ও অন্যান্য কোষ প্রাথমিক সাড়ায় অংশ নেয়। B কোষ থেকে অ্যান্টিবডি-নিঃসারী কোষ এবং T কোষ থেকে সহায়ক বা লক্ষ্যকোষনাশী কার্যক্রম তৈরি হয়। স্মৃতিকোষে পরবর্তী সাড়া দ্রুত ও শক্তিশালী হতে পারে।",
+          "pdf_page": 252,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_10_3_recall01",
+          "question": "নিষ্ক্রিয় প্রতিরক্ষা সাধারণত দীর্ঘমেয়াদি স্মৃতি গড়ে কি?",
+          "answer": "No; The protection provided by the antibody is usually temporary."
+        }
+      ]
     },
     {
       "number": "10.4",
@@ -791,7 +846,25 @@
       ],
       "memory_cue": "অ্যান্টিবডি সব সময় জীবাণুকে সরাসরি নিজে হত্যা করে না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "প্রতিরক্ষায় অ্যান্টিবডি",
+      "overview_en": "Antibodies are immunoglobulins capable of binding to specific parts of an antigen.",
+      "memory_cue_en": "Antibodies do not always kill germs directly by themselves.",
+      "description_blocks_en": [
+        {
+          "text": "The variable part identifies the target; The other part works with other components of the defense. Examples of its functions include neutralization, helping phagocytes to capture microbes and activation of complement.",
+          "pdf_page": 255,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_10_4_recall01",
+          "question": "অ্যান্টিবডির নির্দিষ্টতা কোন অংশের সঙ্গে বিশেষভাবে সম্পর্কিত?",
+          "answer": "with variable antigen-binding moieties."
+        }
+      ]
     },
     {
       "number": "10.5",
@@ -1035,7 +1108,25 @@
       ],
       "memory_cue": "টিকা সাধারণত সক্রিয় প্রতিরক্ষা শেখায়; তৈরি অ্যান্টিবডি দেওয়া নিষ্ক্রিয় সুরক্ষা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "প্রতিরক্ষা ব্যবস্থা তৈরির ক্ষেত্রে টিকার (Vaccine) ভূমিকা",
+      "overview_en": "টিকা নিয়ন্ত্রিত অ্যান্টিজেনীয় উদ্দীপনায় সুরক্ষামূলক প্রতিরক্ষাসাড়া ও স্মৃতি তৈরি করতে সাহায্য করে।",
+      "memory_cue_en": "Vaccinations usually teach active defense; Passive protection given by produced antibodies.",
+      "description_blocks_en": [
+        {
+          "text": "Memory cells can respond quickly to subsequent infections. Vaccine type, dosage schedule and booster required may vary; No vaccine prevents 100% of all infections in all people.",
+          "pdf_page": 260,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_10_5_recall01",
+          "question": "বুস্টার কেন ব্যবহার করা হতে পারে?",
+          "answer": "To enhance defense response or improve stability."
+        }
+      ]
     }
   ]
 }

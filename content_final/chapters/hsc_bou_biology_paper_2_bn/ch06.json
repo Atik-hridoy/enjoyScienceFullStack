@@ -6,6 +6,7 @@
   "pdf_page_end": 165,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "মানব শারীরতত্ত্ব: রেচন",
   "book_id": "hsc_bou_biology_paper_2_bn",
   "lessons": [
     {
@@ -251,7 +252,25 @@
       ],
       "memory_cue": "বৃক্ক শুধু ছাঁকনি নয়; বাছাই করে পুনঃশোষণ ও ক্ষরণও করে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Structure and function of kidney",
+      "overview_en": "বৃক্ক রক্ত ছেঁকে বর্জ্য বের করে এবং পানি-লবণ ও অম্লক্ষার ভারসাম্যে অংশ নেয়।",
+      "memory_cue_en": "বৃক্ক শুধু ছাঁকনি নয়; বাছাই করে পুনঃশোষণ ও ক্ষরণও করে।",
+      "description_blocks_en": [
+        {
+          "text": "Cortex, medulla and pelvis major parts; Nephron is the functional unit. Filtration begins in the glomerulus, returning essential substances to various parts of the tubule and excreting excess substances.",
+          "pdf_page": 153,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_6_1_recall01",
+          "question": "What are the two major parts of the nephron?",
+          "answer": "Renal corpuscle and renal tubules."
+        }
+      ]
     },
     {
       "number": "6.2",
@@ -540,7 +559,25 @@
       ],
       "memory_cue": "নিঃসৃত পরিমাণ = পরিস্রুত − পুনঃশোষিত + ক্ষরিত।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Anatomy of Excretion",
+      "overview_en": "Urine formation involves ultrafiltration, reabsorption and tubulation.",
+      "memory_cue_en": "Amount excreted = filtrate − reabsorbed + secreted.",
+      "description_blocks_en": [
+        {
+          "text": "Glomerular pressure sends fluid with small solutes into Bowman's capsule; Larger proteins and blood cells are normally present in blood. Essential products including glucose and most water are returned; Some ions and wastes accumulate in the tubules.",
+          "pdf_page": 157,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_6_2_recall01",
+          "question": "সব পরিস্রুত গ্লুকোজ কি মূত্রে বের হয়?",
+          "answer": "সুস্থ অবস্থায় স্বাভাবিক মাত্রায় তা প্রায় সম্পূর্ণ পুনঃশোষিত হয়।"
+        }
+      ]
     },
     {
       "number": "6.3",
@@ -789,7 +826,25 @@
       ],
       "memory_cue": "অসমোরেগুলেশন = দেহতরলের পানি ও দ্রবের সাম্য রক্ষা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Urine and urinary components, osmoregulation",
+      "overview_en": "মূত্রে প্রধানত পানি, ইউরিয়া ও পরিবর্তনশীল পরিমাণের লবণ থাকে।",
+      "memory_cue_en": "Osmoregulation = maintenance of water and solute balance in body fluids.",
+      "description_blocks_en": [
+        {
+          "text": "ADH changes the water permeability of the collecting duct; Aldosterone plays a role in sodium retention. Kidneys can store more water in dehydration. Urine color or quantity alone is not sufficient evidence of diagnosis.",
+          "pdf_page": 160,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_6_3_recall01",
+          "question": "What changes in urine usually occur when ADH increases?",
+          "answer": "বেশি পানি পুনঃশোষিত হওয়ায় মূত্রের পরিমাণ কমে ও ঘনত্ব বাড়তে পারে।"
+        }
+      ]
     },
     {
       "number": "6.4",
@@ -1043,6 +1098,24 @@
       "formula_ids": [],
       "external_reference_ids": [
         "nhs_aki"
+      ],
+      "title_en": "Acute kidney failure, symptoms and what to do",
+      "overview_en": "Acute kidney injury can result in a short-term decrease in filtration capacity.",
+      "memory_cue_en": "সব বৃক্কসমস্যার একই চিকিৎসা নয়; কারণ নির্ণয় গুরুত্বপূর্ণ।",
+      "description_blocks_en": [
+        {
+          "text": "Decreased blood supply, damage to the kidney itself or obstruction of the urinary tract are different causes. Decreased urination, bloating or sickness may occur; Sometimes the symptoms are mild. Examination and prompt treatment is necessary based on the cause.",
+          "pdf_page": 163,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_6_4_recall01",
+          "question": "বৃক্ক বিকল মানেই কি শুধু পানি কম খাওয়া?",
+          "answer": "না; বহু কারণ আছে, তাই চিকিৎসাগত মূল্যায়ন প্রয়োজন।"
+        }
       ]
     },
     {
@@ -1236,7 +1309,25 @@
       ],
       "memory_cue": "কর্পাসল দেখা গেলে কর্টেক্স শনাক্তের শক্ত সূত্র পাওয়া যায়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ব্যবহারিক: বৃক্কের অনুচ্ছেদ পর্যবেক্ষণ, শনাক্তকরণ ও চিহ্নিত চিত্র অঙ্কন",
+      "overview_en": "The cortex and medulla structures are seen separately in kidney slides.",
+      "memory_cue_en": "Visibility of the corpuscle provides a strong clue to the identification of the cortex.",
+      "description_blocks_en": [
+        {
+          "text": "কর্টেক্সে গ্লোমেরুলাসসহ রেনাল কর্পাসল ও প্যাঁচানো নালিকা বেশি দেখা যায়। মেডুলায় হেনলির লুপ ও সংগ্রাহী নালির তুলনায় সোজা অংশ থাকে। স্লাইডের বৃত্তাকার কাটাকে সম্পূর্ণ নেফ্রনের ছবি ভেবো না।",
+          "pdf_page": 165,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_6_5_recall01",
+          "question": "বোম্যান্স ক্যাপসুল কী ঘিরে থাকে?",
+          "answer": "গ্লোমেরুলাসের কৈশিকগুচ্ছ।"
+        }
+      ]
     }
   ]
 }

@@ -13,15 +13,29 @@ import 'reader_controller.dart';
 import 'reader_lab.dart';
 import 'reader_recall.dart';
 
-class ReaderPage extends GetView<ReaderController> {
+class ReaderPage extends StatefulWidget {
   const ReaderPage({super.key});
+
   @override
-  Widget build(BuildContext context) => DefaultTabController(
-    length: 2,
-    child: Scaffold(
+  State<ReaderPage> createState() => _ReaderPageState();
+}
+
+class _ReaderPageState extends State<ReaderPage> with SingleTickerProviderStateMixin {
+  late final TabController _tab = TabController(length: 2, vsync: this);
+  ReaderController get controller => Get.find<ReaderController>();
+
+  @override
+  void dispose() {
+    _tab.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
       appBar: AppBar(
         title: const LText('একটি ছোট টপিক'),
         bottom: TabBar(
+          controller: _tab,
           tabs: [
             Tab(text: tr('পাঠ')),
             Tab(text: tr('ল্যাব')),
@@ -50,6 +64,7 @@ class ReaderPage extends GetView<ReaderController> {
         ],
       ),
       body: TabBarView(
+        controller: _tab,
         children: [
           PageFrame(
             children: [
@@ -172,6 +187,5 @@ class ReaderPage extends GetView<ReaderController> {
           ReaderLabView(controller.topic),
         ],
       ),
-    ),
-  );
+    );
 }

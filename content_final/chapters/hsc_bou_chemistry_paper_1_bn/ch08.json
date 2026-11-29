@@ -6,6 +6,7 @@
   "pdf_page_end": 348,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "ল্যাবরেটরির নিরাপদ ব্যবহার",
   "book_id": "hsc_bou_chemistry_paper_1_bn",
   "lessons": [
     {
@@ -226,7 +227,25 @@
       ],
       "memory_cue": "ঝুঁকির ধরন অনুযায়ী সুরক্ষা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Laboratory Use Rules: Gowns, Safe Gases, Masks, and Hand Gloves",
+      "overview_en": "Personal protective clothing should be selected according to the hazards of the job.",
+      "memory_cue_en": "Protection by risk type.",
+      "description_blocks_en": [
+        {
+          "text": "lab coat, goggles ও উপযুক্ত gloves-এর কাজ ভিন্ন। কাপড়ের সাধারণ mask সব রাসায়নিক বাষ্প ঠেকায় না।",
+          "pdf_page": 324,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_8_1_recall01",
+          "question": "চোখে ছিটা ঠেকাতে কোনটি?",
+          "answer": "Appropriate safety goggles."
+        }
+      ]
     },
     {
       "number": "8.2",
@@ -456,7 +475,25 @@
       ],
       "memory_cue": "পরিষ্কার মানে শুধু দৃশ্যমান ময়লা নেই নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ল্যাবরেটরি, যন্ত্রপাতি ও গ্লাসসামগ্রী পরিষ্কারক এবং ব্যবহারের নিরাপদ কৌশল",
+      "overview_en": "পরিষ্কার ও অক্ষত glassware ফলের নির্ভুলতা ও নিরাপত্তায় দরকার।",
+      "memory_cue_en": "Clean means not only the absence of visible dirt.",
+      "description_blocks_en": [
+        {
+          "text": "Broken parts, contamination and improper washing can ruin the test. Cleaning methods are used according to the chemical residue.",
+          "pdf_page": 327,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_8_2_recall01",
+          "question": "What can happen if there is an unknown residue in the pipette?",
+          "answer": "Sample contamination and false results."
+        }
+      ]
     },
     {
       "number": "8.3",
@@ -679,7 +716,25 @@
       ],
       "memory_cue": "পাত্রসহ নয়, নিট ভর প্রয়োজনমতো নাও।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ব্যালান্স",
+      "overview_en": "Calibration, zero and steady state are important in measuring mass in balance.",
+      "memory_cue_en": "Take net weight as required, not including container.",
+      "description_blocks_en": [
+        {
+          "text": "The mass of the sample is obtained by subtracting the tare of the container. Hot pots or airflow can affect fine readings.",
+          "pdf_page": 330,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_8_3_recall01",
+          "question": "What is the purpose of tare?",
+          "answer": "Subtracting the mass of the container."
+        }
+      ]
     },
     {
       "number": "8.4",
@@ -911,7 +966,25 @@
       ],
       "memory_cue": "সঠিক যন্ত্র + সঠিক পাঠ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Areas of use of some glassware, rules and techniques of use",
+      "overview_en": "বুরেট, পিপেট ও volumetric flask ভিন্ন নির্ভুল আয়তনকাজে ব্যবহৃত হয়।",
+      "memory_cue_en": "Right Instrument + Right Text.",
+      "description_blocks_en": [
+        {
+          "text": "বুরেটে ব্যবহৃত আয়তন দুই পাঠের পার্থক্য। meniscus সঠিক উচ্চতা থেকে পড়তে হয়; যন্ত্রে deliver/contain calibration আলাদা।",
+          "pdf_page": 334,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_8_4_recall01",
+          "question": "What is the function of burette in titration?",
+          "answer": "নিয়ন্ত্রিতভাবে আয়তন জানা দ্রবণ যোগ করা।"
+        }
+      ]
     },
     {
       "number": "8.5",
@@ -1127,7 +1200,25 @@
       ],
       "memory_cue": "উত্তাপের উৎস ও আশপাশের পদার্থ মিলিয়ে কাজ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Techniques for using spirit lamps",
+      "overview_en": "স্পিরিট ল্যাম্প নিয়ন্ত্রিত শিখায় উত্তাপ দেয়।",
+      "memory_cue_en": "Work by combining the heat source and the surrounding matter.",
+      "description_blocks_en": [
+        {
+          "text": "Understand the mutual hazards of flammable solvents and open flames. The flame is extinguished in the prescribed manner with a lid.",
+          "pdf_page": 336,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_8_5_recall01",
+          "question": "জ্বলন্ত ল্যাম্পে fuel যোগ করা উচিত?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "8.6",
@@ -1422,7 +1513,25 @@
       ],
       "memory_cue": "নাম, concentration ও hazard স্পষ্ট।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Precautions for storage and use of chemicals",
+      "overview_en": "Chemical storage requires separate and proper labeling of incompatible substances.",
+      "memory_cue_en": "Name, concentration and hazard are clear.",
+      "description_blocks_en": [
+        {
+          "text": "Acid, oxidizer and combustible materials have different storage requirements. Keeping chemicals in food containers causes confusion.",
+          "pdf_page": 339,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_8_6_recall01",
+          "question": "Is it okay to keep the unknown chemical in a nameless container?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "8.7",
@@ -1666,7 +1775,25 @@
       ],
       "memory_cue": "উৎসে কমাও, আলাদা করো, উপযুক্ত নিষ্পত্তি।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পরিবেশের উপর ল্যাবরেটরিতে ব্যবহৃত রাসায়নিক দ্রব্যের প্রভাব ও পরিমিত ব্যবহারের গুরুত্ব",
+      "overview_en": "Fewer planned tests can reduce waste and costs.",
+      "memory_cue_en": "Reduce at source, segregate, appropriate disposal.",
+      "description_blocks_en": [
+        {
+          "text": "Indiscriminate dumping can cause environmental pollution. Collection and disposal are determined according to the nature of the waste.",
+          "pdf_page": 343,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_8_7_recall01",
+          "question": "Can all chemicals be mixed with water and thrown down the drain?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "8.8",
@@ -1909,7 +2036,25 @@
       ],
       "memory_cue": "সরঞ্জামের অবস্থান ও ব্যবহার আগে জানো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ল্যাবরেটরি নিরাপত্তা সামগ্রী ও ব্যবহার বিধি",
+      "overview_en": "Safety equipment performs specific functions in accidents.",
+      "memory_cue_en": "Know the location and use of equipment in advance.",
+      "description_blocks_en": [
+        {
+          "text": "eyewash, shower, fire extinguisher ও fume hood পরস্পরের বিকল্প নয়। জরুরি অবস্থায় প্রশিক্ষিত সহায়তা ও প্রতিষ্ঠানের নির্দেশনা প্রয়োজন।",
+          "pdf_page": 346,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_8_8_recall01",
+          "question": "What is the main purpose of fume hood?",
+          "answer": "Help control exposure to hazardous vapors."
+        }
+      ]
     }
   ]
 }

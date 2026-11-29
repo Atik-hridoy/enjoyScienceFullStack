@@ -1,0 +1,1916 @@
+{
+  "chapter_id": "ssc_higher_math_bn_2026_ch08",
+  "number": "8",
+  "title": "ত্রিকোণমিতি",
+  "pdf_page_start": 151,
+  "pdf_page_end": 197,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "title_en": "Trigonometry",
+  "key_formulas": [
+    "\\sin^2\\theta + \\cos^2\\theta = 1,\\; 1 + \\tan^2\\theta = \\sec^2\\theta,\\; 1 + \\cot^2\\theta = \\csc^2\\theta",
+    "\\sin(A \\pm B) = \\sin A\\cos B \\pm \\cos A\\sin B,\\; \\cos(A \\pm B) = \\cos A\\cos B \\mp \\sin A\\sin B",
+    "\\tan(A \\pm B) = \\frac{\\tan A \\pm \\tan B}{1 \\mp \\tan A\\tan B}",
+    "2\\sin A\\cos B = \\sin(A+B)+\\sin(A-B),\\; 2\\cos A\\cos B = \\cos(A+B)+\\cos(A-B)",
+    "\\sin C + \\sin D = 2\\sin\\frac{C+D}{2}\\cos\\frac{C-D}{2},\\; \\cos C + \\cos D = 2\\cos\\frac{C+D}{2}\\cos\\frac{C-D}{2}",
+    "\\sin 2A = 2\\sin A\\cos A = \\frac{2\\tan A}{1+\\tan^2 A},\\; \\cos 2A = \\cos^2 A - \\sin^2 A = 2\\cos^2 A - 1",
+    "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R,\\; c^2 = a^2 + b^2 - 2ab\\cos C"
+  ],
+  "book_id": "ssc_higher_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch08_concept01",
+      "chapter_id": "ssc_higher_math_bn_2026_ch08",
+      "number": "8.1",
+      "title": "কোণের পরিমাপ",
+      "pdf_page_start": 158,
+      "heading_line": 4,
+      "heading_bbox": [
+        0.10483,
+        0.19579,
+        0.28276,
+        0.21737
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 172,
+      "overview": "ডিগ্রি ও রেডিয়ান কোণের দুটি একক।",
+      "description_blocks": [
+        {
+          "text": "π rad=১৮০°। রেডিয়ান হলো চাপের দৈর্ঘ্য ও ব্যাসার্ধের অনুপাত; একই সূত্রে একক মিশিয়ে ফেলো না।",
+          "pdf_page": 158,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "π দিয়ে রেডিয়ান-ডিগ্রি রূপান্তর।",
+          "pdf_page": 158,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch08_concept01_recall01",
+          "question": "৯০° কত রেডিয়ান?",
+          "answer": "π/২।",
+          "source_pdf_page": 158,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0158.webp",
+      "source_pdf_pages": [
+        158,
+        165,
+        167
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0158_01",
+        "ssc_higher_math_bn_2026_eq_p0158_02",
+        "ssc_higher_math_bn_2026_eq_p0159_01",
+        "ssc_higher_math_bn_2026_eq_p0159_02",
+        "ssc_higher_math_bn_2026_eq_p0160_01",
+        "ssc_higher_math_bn_2026_eq_p0160_02",
+        "ssc_higher_math_bn_2026_eq_p0161_01",
+        "ssc_higher_math_bn_2026_eq_p0161_02",
+        "ssc_higher_math_bn_2026_eq_p0162_01",
+        "ssc_higher_math_bn_2026_eq_p0162_02",
+        "ssc_higher_math_bn_2026_eq_p0162_03",
+        "ssc_higher_math_bn_2026_eq_p0163_01",
+        "ssc_higher_math_bn_2026_eq_p0163_02",
+        "ssc_higher_math_bn_2026_eq_p0163_03",
+        "ssc_higher_math_bn_2026_eq_p0164_01",
+        "ssc_higher_math_bn_2026_eq_p0164_02",
+        "ssc_higher_math_bn_2026_eq_p0164_03",
+        "ssc_higher_math_bn_2026_eq_p0166_01",
+        "ssc_higher_math_bn_2026_eq_p0167_01",
+        "ssc_higher_math_bn_2026_eq_p0167_02",
+        "ssc_higher_math_bn_2026_eq_p0168_01",
+        "ssc_higher_math_bn_2026_eq_p0169_01",
+        "ssc_higher_math_bn_2026_eq_p0169_02",
+        "ssc_higher_math_bn_2026_eq_p0169_03",
+        "ssc_higher_math_bn_2026_eq_p0170_01",
+        "ssc_higher_math_bn_2026_eq_p0171_01",
+        "ssc_higher_math_bn_2026_eq_p0171_02",
+        "ssc_higher_math_bn_2026_eq_p0172_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "প্রতিজ্ঞা ৪. 7 ব্যাসার্ধের কোনো বৃত্তে ও দৈর্ঘ্যের কোনো চাপ কেন্দ্রে 9 পরিমাণ কোণ উৎপন্ন করলে ৪-76 হবে।",
+            "pdf_page": 158,
+            "bbox_normalized": [
+              0.10552,
+              0.90632,
+              0.9,
+              0.95368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কেনো ত্রিভুজের কোণ তিনটির অনুপাত 2: 5: 3 হলে ক্ষুদ্রতম ও বৃহত্তম কোণের বৃত্তীয় মান কত?",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.15793,
+              0.15105,
+              0.9,
+              0.19263
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি ত্রিভুজের কোণগুলো সমান্তর শ্রেণিভুন্ত এবং বৃহত্তম কোণটি ক্ষুদ্রতম কোণের দ্বিগুণ।",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.15793,
+              0.20737,
+              0.89586,
+              0.25526
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুন্মকোণের অনুপাতসমূহের মাধ্যমে যেকোনো কোণের ত্রিকোণমিতিক অনুপাতসমূহ নির্ণয়ের কৌশল আলোচনা করা হবে।",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.1,
+              0.83684,
+              0.9,
+              0.95421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রষ্টব্য: ত্রিকোণমিতিক অনুপাতসমূহকে সংক্ষেপে লেখা হয়।",
+            "pdf_page": 167,
+            "bbox_normalized": [
+              0.1,
+              0.35632,
+              0.65448,
+              0.44
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখানে 9 কে আমরা ত্রিকোণমিতিক কোণ হিসেবে বিবেচনা করব অর্থাৎ 9 কোণের পরিমাণ নির্দিষ্ট সীমার মধ্যে থাকবে না।",
+            "pdf_page": 167,
+            "bbox_normalized": [
+              0.09724,
+              0.44842,
+              0.89862,
+              0.58211
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "প্রতিজ্ঞা ৪. 7 ব্যাসার্ধের কোনো বৃত্তে ও দৈর্ঘ্যের কোনো চাপ কেন্দ্রে 9 পরিমাণ কোণ উৎপন্ন করলে ৪-76 হবে।",
+            "pdf_page": 158,
+            "bbox_normalized": [
+              0.10552,
+              0.90632,
+              0.9,
+              0.95368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কেনো ত্রিভুজের কোণ তিনটির অনুপাত 2: 5: 3 হলে ক্ষুদ্রতম ও বৃহত্তম কোণের বৃত্তীয় মান কত?",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.15793,
+              0.15105,
+              0.9,
+              0.19263
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "একটি ত্রিভুজের কোণগুলো সমান্তর শ্রেণিভুন্ত এবং বৃহত্তম কোণটি ক্ষুদ্রতম কোণের দ্বিগুণ।",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.15793,
+              0.20737,
+              0.89586,
+              0.25526
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুন্মকোণের অনুপাতসমূহের মাধ্যমে যেকোনো কোণের ত্রিকোণমিতিক অনুপাতসমূহ নির্ণয়ের কৌশল আলোচনা করা হবে।",
+            "pdf_page": 165,
+            "bbox_normalized": [
+              0.1,
+              0.83684,
+              0.9,
+              0.95421
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "π দিয়ে রেডিয়ান-ডিগ্রি রূপান্তর।"
+      ],
+      "memory_cue": "π দিয়ে রেডিয়ান-ডিগ্রি রূপান্তর।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Angle measure",
+      "overview_en": "ডিগ্রি ও রেডিয়ান কোণের দুটি একক।",
+      "memory_cue_en": "Radian-degree conversion with π.",
+      "description_blocks_en": [
+        {
+          "text": "π rad=১৮০°। রেডিয়ান হলো চাপের দৈর্ঘ্য ও ব্যাসার্ধের অনুপাত; একই সূত্রে একক মিশিয়ে ফেলো না।",
+          "pdf_page": 158,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch08_concept01_recall01",
+          "question": "৯০° কত রেডিয়ান?",
+          "answer": "π/২।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Compound Angle Formulas",
+            "bn": "যৌগিক কোণের সূত্র"
+          },
+          "expression": "\\sin(A \\pm B) = \\sin A\\cos B \\pm \\cos A\\sin B,\\; \\cos(A \\pm B) = \\cos A\\cos B \\mp \\sin A\\sin B",
+          "breakdown": [
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Compound angles",
+                "bn": "যৌগিক কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Tangent Compound Formula",
+            "bn": "ট্যান যৌগিক কোণ সূত্র"
+          },
+          "expression": "\\tan(A \\pm B) = \\frac{\\tan A \\pm \\tan B}{1 \\mp \\tan A\\tan B}",
+          "breakdown": [
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Angles",
+                "bn": "কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Product-to-Sum Formulas",
+            "bn": "গুণফল থেকে যোগফল সূত্র"
+          },
+          "expression": "2\\sin A\\cos B = \\sin(A+B)+\\sin(A-B),\\; 2\\cos A\\cos B = \\cos(A+B)+\\cos(A-B)",
+          "breakdown": [
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Angles",
+                "bn": "কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Sum-to-Product Formulas",
+            "bn": "যোগফল থেকে গুণফল সূত্র"
+          },
+          "expression": "\\sin C + \\sin D = 2\\sin\\frac{C+D}{2}\\cos\\frac{C-D}{2},\\; \\cos C + \\cos D = 2\\cos\\frac{C+D}{2}\\cos\\frac{C-D}{2}",
+          "breakdown": [
+            {
+              "symbol": "C, D",
+              "meaning": {
+                "en": "Angles",
+                "bn": "কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Multiple Angle Formulas",
+            "bn": "গুণিতক কোণের সূত্র"
+          },
+          "expression": "\\sin 2A = 2\\sin A\\cos A = \\frac{2\\tan A}{1+\\tan^2 A},\\; \\cos 2A = \\cos^2 A - \\sin^2 A = 2\\cos^2 A - 1",
+          "breakdown": [
+            {
+              "symbol": "2A",
+              "meaning": {
+                "en": "Double angle",
+                "bn": "দ্বিগুণ কোণ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Sine & Cosine Rules",
+            "bn": "ত্রিভুজের সাইন ও কোসাইন সূত্র"
+          },
+          "expression": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R,\\; c^2 = a^2 + b^2 - 2ab\\cos C",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Pythagorean Identities",
+            "bn": "মৌলিক ত্রিকোণমিতিক অভেদ"
+          },
+          "expression": "\\sin^2\\theta + \\cos^2\\theta = 1,\\; 1 + \\tan^2\\theta = \\sec^2\\theta,\\; 1 + \\cot^2\\theta = \\csc^2\\theta",
+          "breakdown": [
+            {
+              "symbol": "\\theta",
+              "meaning": {
+                "en": "Angle",
+                "bn": "কোণ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch08_concept01_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-7.1",
+          "statement": {
+            "bn": "sin 75° এবং cos 15°-এর মান নির্ণয় করো।",
+            "en": "Find the exact values of sin 75° and cos 15°."
+          },
+          "hint": {
+            "bn": "75° = 45° + 30° ধরে sin(A+B) সূত্র বসাও।",
+            "en": "Write 75° = 45° + 30° and apply sin(A+B)."
+          },
+          "solution_steps": {
+            "bn": [
+              "sin(45°+30°) = sin45°cos30° + cos45°sin30° = (√3 + 1)/(2√2)",
+              "cos 15° = sin(90° - 15°) = sin 75° = (√3 + 1)/(2√2)"
+            ],
+            "en": [
+              "sin(45°+30°) = sin45°cos30° + cos45°sin30° = (√3 + 1)/(2√2)",
+              "cos 15° = sin(90° - 15°) = sin 75° = (√3 + 1)/(2√2)"
+            ]
+          },
+          "answer": {
+            "bn": "(√3 + 1)/(2√2)",
+            "en": "(√3 + 1)/(2√2)"
+          }
+        },
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch08_concept01_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-7(b)",
+          "statement": {
+            "bn": "প্রমাণ করো: (sin 7A - sin 5A) / (cos 7A + cos 5A) = tan A।",
+            "en": "Prove that (sin 7A - sin 5A) / (cos 7A + cos 5A) = tan A."
+          },
+          "hint": {
+            "bn": "sin C - sin D ও cos C + cos D সূত্র ব্যবহার করো।",
+            "en": "Apply sin C - sin D and cos C + cos D identities."
+          },
+          "solution_steps": {
+            "bn": [
+              "লব = 2 cos 6A sin A, হর = 2 cos 6A cos A",
+              "ভাগ করে পাই sin A / cos A = tan A"
+            ],
+            "en": [
+              "Numerator = 2 cos 6A sin A, Denominator = 2 cos 6A cos A",
+              "Ratio simplifies to sin A / cos A = tan A"
+            ]
+          },
+          "answer": {
+            "bn": "প্রমাণিত: tan A",
+            "en": "Proved: tan A"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch08_concept02",
+      "chapter_id": "ssc_higher_math_bn_2026_ch08",
+      "number": "8.2",
+      "title": "ত্রিকোণমিতিক অনুপাত ও চিহ্ন",
+      "pdf_page_start": 172,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.10207,
+        0.09632,
+        0.32138,
+        0.11684
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 197,
+      "overview": "ত্রিকোণমিতিক অনুপাতের চিহ্ন কোণের চতুর্ভাগে নির্ভর করে।",
+      "description_blocks": [
+        {
+          "text": "একক বৃত্তে x=cosθ ও y=sinθ। tanθ=sinθ/cosθ হওয়ায় cosθ=০-এ tan সংজ্ঞায়িত নয়।",
+          "pdf_page": 172,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "চতুর্ভাগ দেখে চিহ্ন বসাও।",
+          "pdf_page": 172,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch08_concept02_recall01",
+          "question": "দ্বিতীয় চতুর্ভাগে sin ও cos-এর চিহ্ন কী?",
+          "answer": "sin ধনাত্মক, cos ঋণাত্মক।",
+          "source_pdf_page": 172,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0172.webp",
+      "source_pdf_pages": [
+        172,
+        181,
+        188,
+        189
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0172_01",
+        "ssc_higher_math_bn_2026_eq_p0173_01",
+        "ssc_higher_math_bn_2026_eq_p0174_01",
+        "ssc_higher_math_bn_2026_eq_p0174_02",
+        "ssc_higher_math_bn_2026_eq_p0175_01",
+        "ssc_higher_math_bn_2026_eq_p0176_01",
+        "ssc_higher_math_bn_2026_eq_p0176_02",
+        "ssc_higher_math_bn_2026_eq_p0177_01",
+        "ssc_higher_math_bn_2026_eq_p0177_02",
+        "ssc_higher_math_bn_2026_eq_p0177_03",
+        "ssc_higher_math_bn_2026_eq_p0178_01",
+        "ssc_higher_math_bn_2026_eq_p0179_01",
+        "ssc_higher_math_bn_2026_eq_p0179_02",
+        "ssc_higher_math_bn_2026_eq_p0180_01",
+        "ssc_higher_math_bn_2026_eq_p0181_01",
+        "ssc_higher_math_bn_2026_eq_p0182_01",
+        "ssc_higher_math_bn_2026_eq_p0183_01",
+        "ssc_higher_math_bn_2026_eq_p0184_01",
+        "ssc_higher_math_bn_2026_eq_p0185_01",
+        "ssc_higher_math_bn_2026_eq_p0185_02",
+        "ssc_higher_math_bn_2026_eq_p0185_03",
+        "ssc_higher_math_bn_2026_eq_p0186_01",
+        "ssc_higher_math_bn_2026_eq_p0187_01",
+        "ssc_higher_math_bn_2026_eq_p0187_02",
+        "ssc_higher_math_bn_2026_eq_p0187_03",
+        "ssc_higher_math_bn_2026_eq_p0188_01",
+        "ssc_higher_math_bn_2026_eq_p0189_01",
+        "ssc_higher_math_bn_2026_eq_p0190_01",
+        "ssc_higher_math_bn_2026_eq_p0190_02",
+        "ssc_higher_math_bn_2026_eq_p0190_03",
+        "ssc_higher_math_bn_2026_eq_p0191_01",
+        "ssc_higher_math_bn_2026_eq_p0191_02",
+        "ssc_higher_math_bn_2026_eq_p0191_03",
+        "ssc_higher_math_bn_2026_eq_p0192_01",
+        "ssc_higher_math_bn_2026_eq_p0193_01",
+        "ssc_higher_math_bn_2026_eq_p0194_01",
+        "ssc_higher_math_bn_2026_eq_p0194_02",
+        "ssc_higher_math_bn_2026_eq_p0194_03",
+        "ssc_higher_math_bn_2026_eq_p0195_01",
+        "ssc_higher_math_bn_2026_eq_p0195_02",
+        "ssc_higher_math_bn_2026_eq_p0196_01",
+        "ssc_higher_math_bn_2026_eq_p0196_02",
+        "ssc_higher_math_bn_2026_eq_p0197_01",
+        "ssc_higher_math_bn_2026_eq_p0197_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "কোণের প্রমিত অবস্থান (Standard Position); কার্তেসীয় তলে মূল বিন্দু 0 তে ধনাত্মক &-অক্ষকে আদি রশ্মি ধরে কোণ অঙ্কন করলে কোণটির প্রমিত অবস্থান পাওয়া যায়।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.09931,
+              0.18105,
+              0.89655,
+              0.22632
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিভিন্ন চতুর্ভাগে অনুপাতসমূহের চিহ্ন নির্ধারণ, আদর্শ কোণসমূহের ত্রিকোণমিতিক অনুপাত এবং অনুপাতসমূহের সর্বনিম্ন ও সর্বোচ্চ মানের ধারণাও দেওয়া হয়েছে।",
+            "pdf_page": 181,
+            "bbox_normalized": [
+              0.09862,
+              0.56368,
+              0.89655,
+              0.67158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুপাতসমূহের পারস্পরিক সম্পর্ক এবং এতদসংক্রান্ত কয়েকটি সহজ অভেদ প্রমাণ করা হয়েছে।",
+            "pdf_page": 181,
+            "bbox_normalized": [
+              0.09862,
+              0.56368,
+              0.89655,
+              0.67158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিশেষ দ্রষ্টব্য: এখানে বর্ণিত পদ্ধতির সাহায্যে যেকোনো ত্রিকোণমিতিক অনুপাত নির্ণয় সম্ভব বলে শিক্ষার্থীদের এই পদ্ধতিতে ব্রিকোণমিতিক অনুপাত নির্ণয়ের জন্য উপদেশ দেওয়া হলো।",
+            "pdf_page": 188,
+            "bbox_normalized": [
+              0.09586,
+              0.90474,
+              0.89586,
+              0.95316
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ধাপ ৩. (nx 5 £0) কোণের অবস্থান কোন চতুর্ভাগে সেটা জানার পর এ চতুর্ভাগে প্রদত্ত অনুপাতের যে চিহ্ন সেই চিহ্ন ধাপ ২ থেকে নিরূপিত অনুপাতের পূর্বে বসাতে হবে।",
+            "pdf_page": 188,
+            "bbox_normalized": [
+              0.10138,
+              0.83684,
+              0.89517,
+              0.89684
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবার, (F +0) দশম বা দ্বিতীয় চতুর্ভাগে থাকে ফলে sin এর চিহ্ন ধনাত্মক।",
+            "pdf_page": 189,
+            "bbox_normalized": [
+              0.10207,
+              0.11947,
+              0.87586,
+              0.18105
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "কোণের প্রমিত অবস্থান (Standard Position); কার্তেসীয় তলে মূল বিন্দু 0 তে ধনাত্মক &-অক্ষকে আদি রশ্মি ধরে কোণ অঙ্কন করলে কোণটির প্রমিত অবস্থান পাওয়া যায়।",
+            "pdf_page": 172,
+            "bbox_normalized": [
+              0.09931,
+              0.18105,
+              0.89655,
+              0.22632
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিভিন্ন চতুর্ভাগে অনুপাতসমূহের চিহ্ন নির্ধারণ, আদর্শ কোণসমূহের ত্রিকোণমিতিক অনুপাত এবং অনুপাতসমূহের সর্বনিম্ন ও সর্বোচ্চ মানের ধারণাও দেওয়া হয়েছে।",
+            "pdf_page": 181,
+            "bbox_normalized": [
+              0.09862,
+              0.56368,
+              0.89655,
+              0.67158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অনুপাতসমূহের পারস্পরিক সম্পর্ক এবং এতদসংক্রান্ত কয়েকটি সহজ অভেদ প্রমাণ করা হয়েছে।",
+            "pdf_page": 181,
+            "bbox_normalized": [
+              0.09862,
+              0.56368,
+              0.89655,
+              0.67158
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিশেষ দ্রষ্টব্য: এখানে বর্ণিত পদ্ধতির সাহায্যে যেকোনো ত্রিকোণমিতিক অনুপাত নির্ণয় সম্ভব বলে শিক্ষার্থীদের এই পদ্ধতিতে ব্রিকোণমিতিক অনুপাত নির্ণয়ের জন্য উপদেশ দেওয়া হলো।",
+            "pdf_page": 188,
+            "bbox_normalized": [
+              0.09586,
+              0.90474,
+              0.89586,
+              0.95316
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "বিশেষ দ্রষ্টব্য: এখানে বর্ণিত পদ্ধতির সাহায্যে যেকোনো ত্রিকোণমিতিক অনুপাত নির্ণয় সম্ভব বলে শিক্ষার্থীদের এই পদ্ধতিতে ব্রিকোণমিতিক অনুপাত নির্ণয়ের জন্য উপদেশ দেওয়া হলো।",
+            "pdf_page": 188,
+            "bbox_normalized": [
+              0.09586,
+              0.90474,
+              0.89586,
+              0.95316
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "চতুর্ভাগ দেখে চিহ্ন বসাও।"
+      ],
+      "memory_cue": "চতুর্ভাগ দেখে চিহ্ন বসাও।",
+      "formula_ids": [
+        "trig_identity",
+        "tan_identity"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Trigonometric Proportions and Symbols",
+      "overview_en": "The sign of a trigonometric ratio depends on the square of the angle.",
+      "memory_cue_en": "Mark the quadrants.",
+      "description_blocks_en": [
+        {
+          "text": "একক বৃত্তে x=cosθ ও y=sinθ। tanθ=sinθ/cosθ হওয়ায় cosθ=০-এ tan সংজ্ঞায়িত নয়।",
+          "pdf_page": 172,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch08_concept02_recall01",
+          "question": "দ্বিতীয় চতুর্ভাগে sin ও cos-এর চিহ্ন কী?",
+          "answer": "sin is positive, cos is negative."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Tangent Compound Formula",
+            "bn": "ট্যান যৌগিক কোণ সূত্র"
+          },
+          "expression": "\\tan(A \\pm B) = \\frac{\\tan A \\pm \\tan B}{1 \\mp \\tan A\\tan B}",
+          "breakdown": [
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Angles",
+                "bn": "কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Product-to-Sum Formulas",
+            "bn": "গুণফল থেকে যোগফল সূত্র"
+          },
+          "expression": "2\\sin A\\cos B = \\sin(A+B)+\\sin(A-B),\\; 2\\cos A\\cos B = \\cos(A+B)+\\cos(A-B)",
+          "breakdown": [
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Angles",
+                "bn": "কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Sum-to-Product Formulas",
+            "bn": "যোগফল থেকে গুণফল সূত্র"
+          },
+          "expression": "\\sin C + \\sin D = 2\\sin\\frac{C+D}{2}\\cos\\frac{C-D}{2},\\; \\cos C + \\cos D = 2\\cos\\frac{C+D}{2}\\cos\\frac{C-D}{2}",
+          "breakdown": [
+            {
+              "symbol": "C, D",
+              "meaning": {
+                "en": "Angles",
+                "bn": "কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Multiple Angle Formulas",
+            "bn": "গুণিতক কোণের সূত্র"
+          },
+          "expression": "\\sin 2A = 2\\sin A\\cos A = \\frac{2\\tan A}{1+\\tan^2 A},\\; \\cos 2A = \\cos^2 A - \\sin^2 A = 2\\cos^2 A - 1",
+          "breakdown": [
+            {
+              "symbol": "2A",
+              "meaning": {
+                "en": "Double angle",
+                "bn": "দ্বিগুণ কোণ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Sine & Cosine Rules",
+            "bn": "ত্রিভুজের সাইন ও কোসাইন সূত্র"
+          },
+          "expression": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R,\\; c^2 = a^2 + b^2 - 2ab\\cos C",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Pythagorean Identities",
+            "bn": "মৌলিক ত্রিকোণমিতিক অভেদ"
+          },
+          "expression": "\\sin^2\\theta + \\cos^2\\theta = 1,\\; 1 + \\tan^2\\theta = \\sec^2\\theta,\\; 1 + \\cot^2\\theta = \\csc^2\\theta",
+          "breakdown": [
+            {
+              "symbol": "\\theta",
+              "meaning": {
+                "en": "Angle",
+                "bn": "কোণ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Compound Angle Formulas",
+            "bn": "যৌগিক কোণের সূত্র"
+          },
+          "expression": "\\sin(A \\pm B) = \\sin A\\cos B \\pm \\cos A\\sin B,\\; \\cos(A \\pm B) = \\cos A\\cos B \\mp \\sin A\\sin B",
+          "breakdown": [
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Compound angles",
+                "bn": "যৌগিক কোণদ্বয়"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch08_concept02_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-7.1",
+          "statement": {
+            "bn": "sin 75° এবং cos 15°-এর মান নির্ণয় করো।",
+            "en": "Find the exact values of sin 75° and cos 15°."
+          },
+          "hint": {
+            "bn": "75° = 45° + 30° ধরে sin(A+B) সূত্র বসাও।",
+            "en": "Write 75° = 45° + 30° and apply sin(A+B)."
+          },
+          "solution_steps": {
+            "bn": [
+              "sin(45°+30°) = sin45°cos30° + cos45°sin30° = (√3 + 1)/(2√2)",
+              "cos 15° = sin(90° - 15°) = sin 75° = (√3 + 1)/(2√2)"
+            ],
+            "en": [
+              "sin(45°+30°) = sin45°cos30° + cos45°sin30° = (√3 + 1)/(2√2)",
+              "cos 15° = sin(90° - 15°) = sin 75° = (√3 + 1)/(2√2)"
+            ]
+          },
+          "answer": {
+            "bn": "(√3 + 1)/(2√2)",
+            "en": "(√3 + 1)/(2√2)"
+          }
+        },
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch08_concept02_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-7(b)",
+          "statement": {
+            "bn": "প্রমাণ করো: (sin 7A - sin 5A) / (cos 7A + cos 5A) = tan A।",
+            "en": "Prove that (sin 7A - sin 5A) / (cos 7A + cos 5A) = tan A."
+          },
+          "hint": {
+            "bn": "sin C - sin D ও cos C + cos D সূত্র ব্যবহার করো।",
+            "en": "Apply sin C - sin D and cos C + cos D identities."
+          },
+          "solution_steps": {
+            "bn": [
+              "লব = 2 cos 6A sin A, হর = 2 cos 6A cos A",
+              "ভাগ করে পাই sin A / cos A = tan A"
+            ],
+            "en": [
+              "Numerator = 2 cos 6A sin A, Denominator = 2 cos 6A cos A",
+              "Ratio simplifies to sin A / cos A = tan A"
+            ]
+          },
+          "answer": {
+            "bn": "প্রমাণিত: tan A",
+            "en": "Proved: tan A"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch08_concept03",
+      "chapter_id": "ssc_higher_math_bn_2026_ch08",
+      "number": "8.3",
+      "title": "যৌগিক কোণের অনুপাত",
+      "pdf_page_start": 151,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 197,
+      "overview": "যৌগিক কোণের সূত্রে দুই কোণের যোগ বা পার্থক্যের অনুপাত পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "sin(A+B) সাধারণভাবে sinA+sinB নয়। সূত্রে সঠিক মধ্যপদ ও চিহ্ন ধরে বিশেষ কোণের মান বের করা যায়।",
+          "pdf_page": 151,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "কোণের যোগ ফাংশনের যোগ নয়।",
+          "pdf_page": 151,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "৯ রেডিয়ান পরিমাপের ধারণা ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 151
+        },
+        {
+          "text": "> রেডিয়ান পরিমাপ ও ডিগ্রি পরিমাপের পারস্পরিক সম্পর্ক নির্ণয় করতে পারবে;",
+          "pdf_page": 151
+        },
+        {
+          "text": "৯ চারটি চতুর্ভাগে ত্রিকোণমিতিক অনুপাতসমূহের চিহ্ন নির্দেশ করতে পারবে;",
+          "pdf_page": 151
+        },
+        {
+          "text": "৯ অনূর্ধ্ব In কোণের ত্রিকোণমিতিক অনুপাত নির্ণয় করতে পারবে;",
+          "pdf_page": 151
+        },
+        {
+          "text": "> 9 কোণের ত্রিকোণমিতিক অনুপাত নির্ণয় করতে পারবে;",
+          "pdf_page": 151
+        },
+        {
+          "text": "৯» সহজ ত্রিকোণমিতিক সমীকরণের সমাধান করতে পারবে।",
+          "pdf_page": 151
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch08_concept03_recall01",
+          "question": "sin(A+B)-এর সূত্র কী?",
+          "answer": "sinA cosB+cosA sinB।",
+          "source_pdf_page": 151,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0151.webp",
+      "source_pdf_pages": [
+        151,
+        152,
+        167,
+        188
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0153_01",
+        "ssc_higher_math_bn_2026_eq_p0153_02",
+        "ssc_higher_math_bn_2026_eq_p0154_01",
+        "ssc_higher_math_bn_2026_eq_p0155_01",
+        "ssc_higher_math_bn_2026_eq_p0156_01",
+        "ssc_higher_math_bn_2026_eq_p0157_01",
+        "ssc_higher_math_bn_2026_eq_p0157_02",
+        "ssc_higher_math_bn_2026_eq_p0158_01",
+        "ssc_higher_math_bn_2026_eq_p0158_02",
+        "ssc_higher_math_bn_2026_eq_p0159_01",
+        "ssc_higher_math_bn_2026_eq_p0159_02",
+        "ssc_higher_math_bn_2026_eq_p0160_01",
+        "ssc_higher_math_bn_2026_eq_p0160_02",
+        "ssc_higher_math_bn_2026_eq_p0161_01",
+        "ssc_higher_math_bn_2026_eq_p0161_02",
+        "ssc_higher_math_bn_2026_eq_p0162_01",
+        "ssc_higher_math_bn_2026_eq_p0162_02",
+        "ssc_higher_math_bn_2026_eq_p0162_03",
+        "ssc_higher_math_bn_2026_eq_p0163_01",
+        "ssc_higher_math_bn_2026_eq_p0163_02",
+        "ssc_higher_math_bn_2026_eq_p0163_03",
+        "ssc_higher_math_bn_2026_eq_p0164_01",
+        "ssc_higher_math_bn_2026_eq_p0164_02",
+        "ssc_higher_math_bn_2026_eq_p0164_03",
+        "ssc_higher_math_bn_2026_eq_p0166_01",
+        "ssc_higher_math_bn_2026_eq_p0167_01",
+        "ssc_higher_math_bn_2026_eq_p0167_02",
+        "ssc_higher_math_bn_2026_eq_p0168_01",
+        "ssc_higher_math_bn_2026_eq_p0169_01",
+        "ssc_higher_math_bn_2026_eq_p0169_02",
+        "ssc_higher_math_bn_2026_eq_p0169_03",
+        "ssc_higher_math_bn_2026_eq_p0170_01",
+        "ssc_higher_math_bn_2026_eq_p0171_01",
+        "ssc_higher_math_bn_2026_eq_p0171_02",
+        "ssc_higher_math_bn_2026_eq_p0172_01",
+        "ssc_higher_math_bn_2026_eq_p0173_01",
+        "ssc_higher_math_bn_2026_eq_p0174_01",
+        "ssc_higher_math_bn_2026_eq_p0174_02",
+        "ssc_higher_math_bn_2026_eq_p0175_01",
+        "ssc_higher_math_bn_2026_eq_p0176_01",
+        "ssc_higher_math_bn_2026_eq_p0176_02",
+        "ssc_higher_math_bn_2026_eq_p0177_01",
+        "ssc_higher_math_bn_2026_eq_p0177_02",
+        "ssc_higher_math_bn_2026_eq_p0177_03",
+        "ssc_higher_math_bn_2026_eq_p0178_01",
+        "ssc_higher_math_bn_2026_eq_p0179_01",
+        "ssc_higher_math_bn_2026_eq_p0179_02",
+        "ssc_higher_math_bn_2026_eq_p0180_01",
+        "ssc_higher_math_bn_2026_eq_p0181_01",
+        "ssc_higher_math_bn_2026_eq_p0182_01",
+        "ssc_higher_math_bn_2026_eq_p0183_01",
+        "ssc_higher_math_bn_2026_eq_p0184_01",
+        "ssc_higher_math_bn_2026_eq_p0185_01",
+        "ssc_higher_math_bn_2026_eq_p0185_02",
+        "ssc_higher_math_bn_2026_eq_p0185_03",
+        "ssc_higher_math_bn_2026_eq_p0186_01",
+        "ssc_higher_math_bn_2026_eq_p0187_01",
+        "ssc_higher_math_bn_2026_eq_p0187_02",
+        "ssc_higher_math_bn_2026_eq_p0187_03",
+        "ssc_higher_math_bn_2026_eq_p0188_01",
+        "ssc_higher_math_bn_2026_eq_p0189_01",
+        "ssc_higher_math_bn_2026_eq_p0190_01",
+        "ssc_higher_math_bn_2026_eq_p0190_02",
+        "ssc_higher_math_bn_2026_eq_p0190_03",
+        "ssc_higher_math_bn_2026_eq_p0191_01",
+        "ssc_higher_math_bn_2026_eq_p0191_02",
+        "ssc_higher_math_bn_2026_eq_p0191_03",
+        "ssc_higher_math_bn_2026_eq_p0192_01",
+        "ssc_higher_math_bn_2026_eq_p0193_01",
+        "ssc_higher_math_bn_2026_eq_p0194_01",
+        "ssc_higher_math_bn_2026_eq_p0194_02",
+        "ssc_higher_math_bn_2026_eq_p0194_03",
+        "ssc_higher_math_bn_2026_eq_p0195_01",
+        "ssc_higher_math_bn_2026_eq_p0195_02",
+        "ssc_higher_math_bn_2026_eq_p0196_01",
+        "ssc_higher_math_bn_2026_eq_p0196_02",
+        "ssc_higher_math_bn_2026_eq_p0197_01",
+        "ssc_higher_math_bn_2026_eq_p0197_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সাধারণভাবে ব্রিকোণমিতি বলতে ত্রিভুজের তিনটি কোণের পরিমাপ বুঝায় ।",
+            "pdf_page": 151,
+            "bbox_normalized": [
+              0.09862,
+              0.28684,
+              0.89862,
+              0.56316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রেখাদ্বয় O বিন্দুতে ছেদ করায় যে চারটি সমকোণ উৎপন্ন হয়েছে তাদের প্রত্যেকটির অভ্যন্তরকে একটি চতুর্ভাগ (Quadrant) বলা হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.09931,
+              0.09684,
+              0.89655,
+              0.21211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জ্যামিতিক ধারণা অনুসারে দুটি ভিন্ন রশ্মি একটি বিন্দুতে মিলিত হলে এ বিন্দুতে একটি কোণ উৎপন্ন হয়েছে বলে ধরা হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.09931,
+              0.45842,
+              0.89931,
+              0.71632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু ব্রিকোণমিতিতে একটি স্থির ahr সাপেক্ষে অপর একটি ঘূর্ণায়মান রশ্মির বিভিন্ন অবস্থানে বিভিন্ন কোণ বিবেচনা করা হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.09931,
+              0.45842,
+              0.89931,
+              0.71632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রষ্টব্য: ত্রিকোণমিতিক অনুপাতসমূহকে সংক্ষেপে লেখা হয়।",
+            "pdf_page": 167,
+            "bbox_normalized": [
+              0.1,
+              0.35632,
+              0.65448,
+              0.44
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিশেষ দ্রষ্টব্য: এখানে বর্ণিত পদ্ধতির সাহায্যে যেকোনো ত্রিকোণমিতিক অনুপাত নির্ণয় সম্ভব বলে শিক্ষার্থীদের এই পদ্ধতিতে ব্রিকোণমিতিক অনুপাত নির্ণয়ের জন্য উপদেশ দেওয়া হলো।",
+            "pdf_page": 188,
+            "bbox_normalized": [
+              0.09586,
+              0.90474,
+              0.89586,
+              0.95316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সাধারণভাবে ব্রিকোণমিতি বলতে ত্রিভুজের তিনটি কোণের পরিমাপ বুঝায় ।",
+            "pdf_page": 151,
+            "bbox_normalized": [
+              0.09862,
+              0.28684,
+              0.89862,
+              0.56316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রেখাদ্বয় O বিন্দুতে ছেদ করায় যে চারটি সমকোণ উৎপন্ন হয়েছে তাদের প্রত্যেকটির অভ্যন্তরকে একটি চতুর্ভাগ (Quadrant) বলা হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.09931,
+              0.09684,
+              0.89655,
+              0.21211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জ্যামিতিক ধারণা অনুসারে দুটি ভিন্ন রশ্মি একটি বিন্দুতে মিলিত হলে এ বিন্দুতে একটি কোণ উৎপন্ন হয়েছে বলে ধরা হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.09931,
+              0.45842,
+              0.89931,
+              0.71632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু ব্রিকোণমিতিতে একটি স্থির ahr সাপেক্ষে অপর একটি ঘূর্ণায়মান রশ্মির বিভিন্ন অবস্থানে বিভিন্ন কোণ বিবেচনা করা হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.09931,
+              0.45842,
+              0.89931,
+              0.71632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সাধারণভাবে ব্রিকোণমিতি বলতে ত্রিভুজের তিনটি কোণের পরিমাপ বুঝায় ।",
+            "pdf_page": 151,
+            "bbox_normalized": [
+              0.09862,
+              0.28684,
+              0.89862,
+              0.56316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জ্যামিতিক ধারণা অনুসারে দুটি ভিন্ন রশ্মি একটি বিন্দুতে মিলিত হলে এ বিন্দুতে একটি কোণ উৎপন্ন হয়েছে বলে ধরা হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.09931,
+              0.45842,
+              0.89931,
+              0.71632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিশেষ দ্রষ্টব্য: এখানে বর্ণিত পদ্ধতির সাহায্যে যেকোনো ত্রিকোণমিতিক অনুপাত নির্ণয় সম্ভব বলে শিক্ষার্থীদের এই পদ্ধতিতে ব্রিকোণমিতিক অনুপাত নির্ণয়ের জন্য উপদেশ দেওয়া হলো।",
+            "pdf_page": 188,
+            "bbox_normalized": [
+              0.09586,
+              0.90474,
+              0.89586,
+              0.95316
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "কোণের যোগ ফাংশনের যোগ নয়।"
+      ],
+      "memory_cue": "কোণের যোগ ফাংশনের যোগ নয়।",
+      "formula_ids": [
+        "sin_add",
+        "cos_add"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Ratio of compound angles",
+      "overview_en": "যৌগিক কোণের সূত্রে দুই কোণের যোগ বা পার্থক্যের অনুপাত পাওয়া যায়।",
+      "memory_cue_en": "কোণের যোগ ফাংশনের যোগ নয়।",
+      "description_blocks_en": [
+        {
+          "text": "sin(A+B) is not sinA+sinB in general. The value of a particular angle can be found by taking the correct median and sign in the formula.",
+          "pdf_page": 151,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch08_concept03_recall01",
+          "question": "What is the formula for sin(A+B)?",
+          "answer": "sinA cosB+cosA sinB।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Product-to-Sum Formulas",
+            "bn": "গুণফল থেকে যোগফল সূত্র"
+          },
+          "expression": "2\\sin A\\cos B = \\sin(A+B)+\\sin(A-B),\\; 2\\cos A\\cos B = \\cos(A+B)+\\cos(A-B)",
+          "breakdown": [
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Angles",
+                "bn": "কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Sum-to-Product Formulas",
+            "bn": "যোগফল থেকে গুণফল সূত্র"
+          },
+          "expression": "\\sin C + \\sin D = 2\\sin\\frac{C+D}{2}\\cos\\frac{C-D}{2},\\; \\cos C + \\cos D = 2\\cos\\frac{C+D}{2}\\cos\\frac{C-D}{2}",
+          "breakdown": [
+            {
+              "symbol": "C, D",
+              "meaning": {
+                "en": "Angles",
+                "bn": "কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Multiple Angle Formulas",
+            "bn": "গুণিতক কোণের সূত্র"
+          },
+          "expression": "\\sin 2A = 2\\sin A\\cos A = \\frac{2\\tan A}{1+\\tan^2 A},\\; \\cos 2A = \\cos^2 A - \\sin^2 A = 2\\cos^2 A - 1",
+          "breakdown": [
+            {
+              "symbol": "2A",
+              "meaning": {
+                "en": "Double angle",
+                "bn": "দ্বিগুণ কোণ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Sine & Cosine Rules",
+            "bn": "ত্রিভুজের সাইন ও কোসাইন সূত্র"
+          },
+          "expression": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R,\\; c^2 = a^2 + b^2 - 2ab\\cos C",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Pythagorean Identities",
+            "bn": "মৌলিক ত্রিকোণমিতিক অভেদ"
+          },
+          "expression": "\\sin^2\\theta + \\cos^2\\theta = 1,\\; 1 + \\tan^2\\theta = \\sec^2\\theta,\\; 1 + \\cot^2\\theta = \\csc^2\\theta",
+          "breakdown": [
+            {
+              "symbol": "\\theta",
+              "meaning": {
+                "en": "Angle",
+                "bn": "কোণ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Compound Angle Formulas",
+            "bn": "যৌগিক কোণের সূত্র"
+          },
+          "expression": "\\sin(A \\pm B) = \\sin A\\cos B \\pm \\cos A\\sin B,\\; \\cos(A \\pm B) = \\cos A\\cos B \\mp \\sin A\\sin B",
+          "breakdown": [
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Compound angles",
+                "bn": "যৌগিক কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Tangent Compound Formula",
+            "bn": "ট্যান যৌগিক কোণ সূত্র"
+          },
+          "expression": "\\tan(A \\pm B) = \\frac{\\tan A \\pm \\tan B}{1 \\mp \\tan A\\tan B}",
+          "breakdown": [
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Angles",
+                "bn": "কোণদ্বয়"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch08_concept03_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-7.1",
+          "statement": {
+            "bn": "sin 75° এবং cos 15°-এর মান নির্ণয় করো।",
+            "en": "Find the exact values of sin 75° and cos 15°."
+          },
+          "hint": {
+            "bn": "75° = 45° + 30° ধরে sin(A+B) সূত্র বসাও।",
+            "en": "Write 75° = 45° + 30° and apply sin(A+B)."
+          },
+          "solution_steps": {
+            "bn": [
+              "sin(45°+30°) = sin45°cos30° + cos45°sin30° = (√3 + 1)/(2√2)",
+              "cos 15° = sin(90° - 15°) = sin 75° = (√3 + 1)/(2√2)"
+            ],
+            "en": [
+              "sin(45°+30°) = sin45°cos30° + cos45°sin30° = (√3 + 1)/(2√2)",
+              "cos 15° = sin(90° - 15°) = sin 75° = (√3 + 1)/(2√2)"
+            ]
+          },
+          "answer": {
+            "bn": "(√3 + 1)/(2√2)",
+            "en": "(√3 + 1)/(2√2)"
+          }
+        },
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch08_concept03_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-7(b)",
+          "statement": {
+            "bn": "প্রমাণ করো: (sin 7A - sin 5A) / (cos 7A + cos 5A) = tan A।",
+            "en": "Prove that (sin 7A - sin 5A) / (cos 7A + cos 5A) = tan A."
+          },
+          "hint": {
+            "bn": "sin C - sin D ও cos C + cos D সূত্র ব্যবহার করো।",
+            "en": "Apply sin C - sin D and cos C + cos D identities."
+          },
+          "solution_steps": {
+            "bn": [
+              "লব = 2 cos 6A sin A, হর = 2 cos 6A cos A",
+              "ভাগ করে পাই sin A / cos A = tan A"
+            ],
+            "en": [
+              "Numerator = 2 cos 6A sin A, Denominator = 2 cos 6A cos A",
+              "Ratio simplifies to sin A / cos A = tan A"
+            ]
+          },
+          "answer": {
+            "bn": "প্রমাণিত: tan A",
+            "en": "Proved: tan A"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_higher_math_bn_2026_ch08_concept04",
+      "chapter_id": "ssc_higher_math_bn_2026_ch08",
+      "number": "8.4",
+      "title": "দ্বিগুণ ও অর্ধকোণের সূত্র",
+      "pdf_page_start": 151,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 197,
+      "overview": "দ্বিগুণ ও অর্ধকোণের সূত্র যৌগিক কোণের সম্পর্ক থেকে আসে।",
+      "description_blocks": [
+        {
+          "text": "sin২A=২sinA cosA; cos২A-এর একাধিক সমতুল্য রূপ আছে। অর্ধকোণে বর্গমূল নিলে চতুর্ভাগ অনুযায়ী চিহ্ন বেছে নিতে হয়।",
+          "pdf_page": 151,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "বর্গমূলের চিহ্ন কোণ নির্ধারণ করে।",
+          "pdf_page": 151,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "৯ রেডিয়ান পরিমাপের ধারণা ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 151
+        },
+        {
+          "text": "> রেডিয়ান পরিমাপ ও ডিগ্রি পরিমাপের পারস্পরিক সম্পর্ক নির্ণয় করতে পারবে;",
+          "pdf_page": 151
+        },
+        {
+          "text": "৯ চারটি চতুর্ভাগে ত্রিকোণমিতিক অনুপাতসমূহের চিহ্ন নির্দেশ করতে পারবে;",
+          "pdf_page": 151
+        },
+        {
+          "text": "৯ অনূর্ধ্ব In কোণের ত্রিকোণমিতিক অনুপাত নির্ণয় করতে পারবে;",
+          "pdf_page": 151
+        },
+        {
+          "text": "> 9 কোণের ত্রিকোণমিতিক অনুপাত নির্ণয় করতে পারবে;",
+          "pdf_page": 151
+        },
+        {
+          "text": "৯» সহজ ত্রিকোণমিতিক সমীকরণের সমাধান করতে পারবে।",
+          "pdf_page": 151
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch08_concept04_recall01",
+          "question": "cos২A-কে শুধু sinA দিয়ে কীভাবে লেখা যায়?",
+          "answer": "১−২sin²A।",
+          "source_pdf_page": 151,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_higher_math_bn_2026_ch08_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0151.webp",
+      "source_pdf_pages": [
+        151,
+        152,
+        153,
+        154
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_higher_math_bn_2026_eq_p0153_01",
+        "ssc_higher_math_bn_2026_eq_p0153_02",
+        "ssc_higher_math_bn_2026_eq_p0154_01",
+        "ssc_higher_math_bn_2026_eq_p0155_01",
+        "ssc_higher_math_bn_2026_eq_p0156_01",
+        "ssc_higher_math_bn_2026_eq_p0157_01",
+        "ssc_higher_math_bn_2026_eq_p0157_02",
+        "ssc_higher_math_bn_2026_eq_p0158_01",
+        "ssc_higher_math_bn_2026_eq_p0158_02",
+        "ssc_higher_math_bn_2026_eq_p0159_01",
+        "ssc_higher_math_bn_2026_eq_p0159_02",
+        "ssc_higher_math_bn_2026_eq_p0160_01",
+        "ssc_higher_math_bn_2026_eq_p0160_02",
+        "ssc_higher_math_bn_2026_eq_p0161_01",
+        "ssc_higher_math_bn_2026_eq_p0161_02",
+        "ssc_higher_math_bn_2026_eq_p0162_01",
+        "ssc_higher_math_bn_2026_eq_p0162_02",
+        "ssc_higher_math_bn_2026_eq_p0162_03",
+        "ssc_higher_math_bn_2026_eq_p0163_01",
+        "ssc_higher_math_bn_2026_eq_p0163_02",
+        "ssc_higher_math_bn_2026_eq_p0163_03",
+        "ssc_higher_math_bn_2026_eq_p0164_01",
+        "ssc_higher_math_bn_2026_eq_p0164_02",
+        "ssc_higher_math_bn_2026_eq_p0164_03",
+        "ssc_higher_math_bn_2026_eq_p0166_01",
+        "ssc_higher_math_bn_2026_eq_p0167_01",
+        "ssc_higher_math_bn_2026_eq_p0167_02",
+        "ssc_higher_math_bn_2026_eq_p0168_01",
+        "ssc_higher_math_bn_2026_eq_p0169_01",
+        "ssc_higher_math_bn_2026_eq_p0169_02",
+        "ssc_higher_math_bn_2026_eq_p0169_03",
+        "ssc_higher_math_bn_2026_eq_p0170_01",
+        "ssc_higher_math_bn_2026_eq_p0171_01",
+        "ssc_higher_math_bn_2026_eq_p0171_02",
+        "ssc_higher_math_bn_2026_eq_p0172_01",
+        "ssc_higher_math_bn_2026_eq_p0173_01",
+        "ssc_higher_math_bn_2026_eq_p0174_01",
+        "ssc_higher_math_bn_2026_eq_p0174_02",
+        "ssc_higher_math_bn_2026_eq_p0175_01",
+        "ssc_higher_math_bn_2026_eq_p0176_01",
+        "ssc_higher_math_bn_2026_eq_p0176_02",
+        "ssc_higher_math_bn_2026_eq_p0177_01",
+        "ssc_higher_math_bn_2026_eq_p0177_02",
+        "ssc_higher_math_bn_2026_eq_p0177_03",
+        "ssc_higher_math_bn_2026_eq_p0178_01",
+        "ssc_higher_math_bn_2026_eq_p0179_01",
+        "ssc_higher_math_bn_2026_eq_p0179_02",
+        "ssc_higher_math_bn_2026_eq_p0180_01",
+        "ssc_higher_math_bn_2026_eq_p0181_01",
+        "ssc_higher_math_bn_2026_eq_p0182_01",
+        "ssc_higher_math_bn_2026_eq_p0183_01",
+        "ssc_higher_math_bn_2026_eq_p0184_01",
+        "ssc_higher_math_bn_2026_eq_p0185_01",
+        "ssc_higher_math_bn_2026_eq_p0185_02",
+        "ssc_higher_math_bn_2026_eq_p0185_03",
+        "ssc_higher_math_bn_2026_eq_p0186_01",
+        "ssc_higher_math_bn_2026_eq_p0187_01",
+        "ssc_higher_math_bn_2026_eq_p0187_02",
+        "ssc_higher_math_bn_2026_eq_p0187_03",
+        "ssc_higher_math_bn_2026_eq_p0188_01",
+        "ssc_higher_math_bn_2026_eq_p0189_01",
+        "ssc_higher_math_bn_2026_eq_p0190_01",
+        "ssc_higher_math_bn_2026_eq_p0190_02",
+        "ssc_higher_math_bn_2026_eq_p0190_03",
+        "ssc_higher_math_bn_2026_eq_p0191_01",
+        "ssc_higher_math_bn_2026_eq_p0191_02",
+        "ssc_higher_math_bn_2026_eq_p0191_03",
+        "ssc_higher_math_bn_2026_eq_p0192_01",
+        "ssc_higher_math_bn_2026_eq_p0193_01",
+        "ssc_higher_math_bn_2026_eq_p0194_01",
+        "ssc_higher_math_bn_2026_eq_p0194_02",
+        "ssc_higher_math_bn_2026_eq_p0194_03",
+        "ssc_higher_math_bn_2026_eq_p0195_01",
+        "ssc_higher_math_bn_2026_eq_p0195_02",
+        "ssc_higher_math_bn_2026_eq_p0196_01",
+        "ssc_higher_math_bn_2026_eq_p0196_02",
+        "ssc_higher_math_bn_2026_eq_p0197_01",
+        "ssc_higher_math_bn_2026_eq_p0197_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সাধারণভাবে ব্রিকোণমিতি বলতে ত্রিভুজের তিনটি কোণের পরিমাপ বুঝায় ।",
+            "pdf_page": 151,
+            "bbox_normalized": [
+              0.09862,
+              0.28684,
+              0.89862,
+              0.56316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রেখাদ্বয় O বিন্দুতে ছেদ করায় যে চারটি সমকোণ উৎপন্ন হয়েছে তাদের প্রত্যেকটির অভ্যন্তরকে একটি চতুর্ভাগ (Quadrant) বলা হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.09931,
+              0.09684,
+              0.89655,
+              0.21211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জ্যামিতিক ধারণা অনুসারে দুটি ভিন্ন রশ্মি একটি বিন্দুতে মিলিত হলে এ বিন্দুতে একটি কোণ উৎপন্ন হয়েছে বলে ধরা হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.09931,
+              0.45842,
+              0.89931,
+              0.71632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু ব্রিকোণমিতিতে একটি স্থির ahr সাপেক্ষে অপর একটি ঘূর্ণায়মান রশ্মির বিভিন্ন অবস্থানে বিভিন্ন কোণ বিবেচনা করা হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.09931,
+              0.45842,
+              0.89931,
+              0.71632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোনো রশ্মিকে ঘড়ির কাটার বিপরীত দিকে (anticlockwise) ঘুরালে উৎপন্ন কোণকে ধনাত্মক (positive) কোণ বলা হয় এবং কোনো রশ্মিকে ঘড়ির কাটার দিকে (clockwise) ঘুরালে উৎপন্ন কোণকে ঝণাত্মক (negative) কোণ বলা হয়।",
+            "pdf_page": 153,
+            "bbox_normalized": [
+              0.10276,
+              0.12526,
+              0.90069,
+              0.24158
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ষাটমূলক পদ্ধতি: যাটমূলক পদ্ধতিতে সমকোণকে কোণ পরিমাপের একক ধরা হয়।",
+            "pdf_page": 154,
+            "bbox_normalized": [
+              0.09931,
+              0.82579,
+              0.89931,
+              0.89526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সাধারণভাবে ব্রিকোণমিতি বলতে ত্রিভুজের তিনটি কোণের পরিমাপ বুঝায় ।",
+            "pdf_page": 151,
+            "bbox_normalized": [
+              0.09862,
+              0.28684,
+              0.89862,
+              0.56316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "রেখাদ্বয় O বিন্দুতে ছেদ করায় যে চারটি সমকোণ উৎপন্ন হয়েছে তাদের প্রত্যেকটির অভ্যন্তরকে একটি চতুর্ভাগ (Quadrant) বলা হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.09931,
+              0.09684,
+              0.89655,
+              0.21211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জ্যামিতিক ধারণা অনুসারে দুটি ভিন্ন রশ্মি একটি বিন্দুতে মিলিত হলে এ বিন্দুতে একটি কোণ উৎপন্ন হয়েছে বলে ধরা হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.09931,
+              0.45842,
+              0.89931,
+              0.71632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কিন্তু ব্রিকোণমিতিতে একটি স্থির ahr সাপেক্ষে অপর একটি ঘূর্ণায়মান রশ্মির বিভিন্ন অবস্থানে বিভিন্ন কোণ বিবেচনা করা হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.09931,
+              0.45842,
+              0.89931,
+              0.71632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "সাধারণভাবে ব্রিকোণমিতি বলতে ত্রিভুজের তিনটি কোণের পরিমাপ বুঝায় ।",
+            "pdf_page": 151,
+            "bbox_normalized": [
+              0.09862,
+              0.28684,
+              0.89862,
+              0.56316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "জ্যামিতিক ধারণা অনুসারে দুটি ভিন্ন রশ্মি একটি বিন্দুতে মিলিত হলে এ বিন্দুতে একটি কোণ উৎপন্ন হয়েছে বলে ধরা হয়।",
+            "pdf_page": 152,
+            "bbox_normalized": [
+              0.09931,
+              0.45842,
+              0.89931,
+              0.71632
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "বর্গমূলের চিহ্ন কোণ নির্ধারণ করে।"
+      ],
+      "memory_cue": "বর্গমূলের চিহ্ন কোণ নির্ধারণ করে।",
+      "formula_ids": [
+        "double_angle"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Double and Half Angle Formulas",
+      "overview_en": "দ্বিগুণ ও অর্ধকোণের সূত্র যৌগিক কোণের সম্পর্ক থেকে আসে।",
+      "memory_cue_en": "The sign of the square root determines the angle.",
+      "description_blocks_en": [
+        {
+          "text": "sin2A=2sinA cosA; cos2A has several equivalent forms. If you take the square root of the half angle, you have to choose the sign according to the quadrant.",
+          "pdf_page": 151,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_higher_math_bn_2026_ch08_concept04_recall01",
+          "question": "How can cos2A be written using only sinA?",
+          "answer": "১−২sin²A।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Sum-to-Product Formulas",
+            "bn": "যোগফল থেকে গুণফল সূত্র"
+          },
+          "expression": "\\sin C + \\sin D = 2\\sin\\frac{C+D}{2}\\cos\\frac{C-D}{2},\\; \\cos C + \\cos D = 2\\cos\\frac{C+D}{2}\\cos\\frac{C-D}{2}",
+          "breakdown": [
+            {
+              "symbol": "C, D",
+              "meaning": {
+                "en": "Angles",
+                "bn": "কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Multiple Angle Formulas",
+            "bn": "গুণিতক কোণের সূত্র"
+          },
+          "expression": "\\sin 2A = 2\\sin A\\cos A = \\frac{2\\tan A}{1+\\tan^2 A},\\; \\cos 2A = \\cos^2 A - \\sin^2 A = 2\\cos^2 A - 1",
+          "breakdown": [
+            {
+              "symbol": "2A",
+              "meaning": {
+                "en": "Double angle",
+                "bn": "দ্বিগুণ কোণ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Sine & Cosine Rules",
+            "bn": "ত্রিভুজের সাইন ও কোসাইন সূত্র"
+          },
+          "expression": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R,\\; c^2 = a^2 + b^2 - 2ab\\cos C",
+          "breakdown": [
+            {
+              "symbol": "a, b, c",
+              "meaning": {
+                "en": "Triangle sides",
+                "bn": "ত্রিভুজের বাহু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Pythagorean Identities",
+            "bn": "মৌলিক ত্রিকোণমিতিক অভেদ"
+          },
+          "expression": "\\sin^2\\theta + \\cos^2\\theta = 1,\\; 1 + \\tan^2\\theta = \\sec^2\\theta,\\; 1 + \\cot^2\\theta = \\csc^2\\theta",
+          "breakdown": [
+            {
+              "symbol": "\\theta",
+              "meaning": {
+                "en": "Angle",
+                "bn": "কোণ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Compound Angle Formulas",
+            "bn": "যৌগিক কোণের সূত্র"
+          },
+          "expression": "\\sin(A \\pm B) = \\sin A\\cos B \\pm \\cos A\\sin B,\\; \\cos(A \\pm B) = \\cos A\\cos B \\mp \\sin A\\sin B",
+          "breakdown": [
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Compound angles",
+                "bn": "যৌগিক কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Tangent Compound Formula",
+            "bn": "ট্যান যৌগিক কোণ সূত্র"
+          },
+          "expression": "\\tan(A \\pm B) = \\frac{\\tan A \\pm \\tan B}{1 \\mp \\tan A\\tan B}",
+          "breakdown": [
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Angles",
+                "bn": "কোণদ্বয়"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Product-to-Sum Formulas",
+            "bn": "গুণফল থেকে যোগফল সূত্র"
+          },
+          "expression": "2\\sin A\\cos B = \\sin(A+B)+\\sin(A-B),\\; 2\\cos A\\cos B = \\cos(A+B)+\\cos(A-B)",
+          "breakdown": [
+            {
+              "symbol": "A, B",
+              "meaning": {
+                "en": "Angles",
+                "bn": "কোণদ্বয়"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch08_concept04_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-7.1",
+          "statement": {
+            "bn": "sin 75° এবং cos 15°-এর মান নির্ণয় করো।",
+            "en": "Find the exact values of sin 75° and cos 15°."
+          },
+          "hint": {
+            "bn": "75° = 45° + 30° ধরে sin(A+B) সূত্র বসাও।",
+            "en": "Write 75° = 45° + 30° and apply sin(A+B)."
+          },
+          "solution_steps": {
+            "bn": [
+              "sin(45°+30°) = sin45°cos30° + cos45°sin30° = (√3 + 1)/(2√2)",
+              "cos 15° = sin(90° - 15°) = sin 75° = (√3 + 1)/(2√2)"
+            ],
+            "en": [
+              "sin(45°+30°) = sin45°cos30° + cos45°sin30° = (√3 + 1)/(2√2)",
+              "cos 15° = sin(90° - 15°) = sin 75° = (√3 + 1)/(2√2)"
+            ]
+          },
+          "answer": {
+            "bn": "(√3 + 1)/(2√2)",
+            "en": "(√3 + 1)/(2√2)"
+          }
+        },
+        {
+          "problem_id": "ssc_higher_math_bn_2026_ch08_concept04_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-7(b)",
+          "statement": {
+            "bn": "প্রমাণ করো: (sin 7A - sin 5A) / (cos 7A + cos 5A) = tan A।",
+            "en": "Prove that (sin 7A - sin 5A) / (cos 7A + cos 5A) = tan A."
+          },
+          "hint": {
+            "bn": "sin C - sin D ও cos C + cos D সূত্র ব্যবহার করো।",
+            "en": "Apply sin C - sin D and cos C + cos D identities."
+          },
+          "solution_steps": {
+            "bn": [
+              "লব = 2 cos 6A sin A, হর = 2 cos 6A cos A",
+              "ভাগ করে পাই sin A / cos A = tan A"
+            ],
+            "en": [
+              "Numerator = 2 cos 6A sin A, Denominator = 2 cos 6A cos A",
+              "Ratio simplifies to sin A / cos A = tan A"
+            ]
+          },
+          "answer": {
+            "bn": "প্রমাণিত: tan A",
+            "en": "Proved: tan A"
+          }
+        }
+      ]
+    }
+  ]
+}

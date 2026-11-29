@@ -6,6 +6,7 @@
   "pdf_page_end": 301,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "জিনতত্ত্ব ও বিবর্তন",
   "book_id": "hsc_bou_biology_paper_2_bn",
   "lessons": [
     {
@@ -293,7 +294,25 @@
       "formula_ids": [
         "probability"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Mendelian principles of heredity",
+      "overview_en": "মেন্ডেলের সূত্র অ্যালিলের পৃথকীকরণ ও উপযুক্ত ক্ষেত্রে স্বাধীন বিন্যাস ব্যাখ্যা করে।",
+      "memory_cue_en": "ফিনোটাইপের অনুপাত ও জিনোটাইপের অনুপাত আলাদা করে লেখো।",
+      "description_blocks_en": [
+        {
+          "text": "Two alleles of a gene in diploid organisms separate to form gametes. Independent arrangement is seen in unlinked genes. A hybrid F₂ at full expression may have a phenotype of 3:1, a genotype of 1:2:1.",
+          "pdf_page": 267,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_11_1_recall01",
+          "question": "Aa × Aa সংকরায়ণে aa-এর সম্ভাবনা কত?",
+          "answer": "One-fourth, assuming normal segregation and equal survival."
+        }
+      ]
     },
     {
       "number": "11.2",
@@ -542,7 +561,25 @@
       "formula_ids": [
         "probability"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "মেন্ডেলের প্রথম সূত্রের ব্যতিক্রমসমূহ (প্রথম সূত্র ১:২:১ ও ২:১)",
+      "overview_en": "Incomplete penetrance, codominance and lethal alleles change the known proportions.",
+      "memory_cue_en": "A 1:2:1 expression may result; See survival of absent genotypes at 2:1.",
+      "description_blocks_en": [
+        {
+          "text": "হেটেরোজাইগোট আলাদা ফিনোটাইপ দেখালে F₂-তে ১:২:১ হতে পারে। একটি হোমোজাইগোট মারণ হলে জীবিত সন্তানে ২:১ দেখা যেতে পারে। এগুলো অ্যালিল পৃথকীকরণের নিয়ম অবশ্যই ভেঙেছে—এমন নয়।",
+          "pdf_page": 274,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_11_2_recall01",
+          "question": "Why does the lethal allele have a 2:1 ratio of live offspring?",
+          "answer": "স্বাভাবিক জিনোটাইপসমষ্টির একটি শ্রেণি মারা গেলে অবশিষ্ট অনুপাত বদলায়।"
+        }
+      ]
     },
     {
       "number": "11.3",
@@ -802,7 +839,25 @@
       "formula_ids": [
         "probability"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "মেন্ডেলের দ্বিতীয় সূত্রের ব্যতিক্রমসমূহ (দ্বিতীয় সূত্র ৯:৭ ও ১৩:৩)",
+      "overview_en": "দুই জিনের পারস্পরিক ক্রিয়ায় স্বাভাবিক ৯:৩:৩:১ ফিনোটাইপ অনুপাত বদলাতে পারে।",
+      "memory_cue_en": "এপিস্ট্যাসিস প্রকাশকে বদলায়; লিংকেজ উত্তরাধিকারের একত্র চলাকে প্রভাবিত করে।",
+      "description_blocks_en": [
+        {
+          "text": "Complement action is 9:7 if two dominant alleles are required together. 13:3 may be involved in certain overt repressor actions. Phenotype classes may cluster even when genes are independently sequenced.",
+          "pdf_page": 278,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_11_3_recall01",
+          "question": "9:7 ratio can be said to be a failure of the independent format?",
+          "answer": "No; May also result from complementary activity of independent genes."
+        }
+      ]
     },
     {
       "number": "11.4",
@@ -1047,7 +1102,25 @@
       ],
       "memory_cue": "মানুষের সন্তানের সাধারণ ক্রোমোজোমীয় লিঙ্গে X বা Y বহনকারী শুক্রাণুর ভূমিকা থাকে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "লিঙ্গ নির্ধারণ কৌশল",
+      "overview_en": "লিঙ্গ নির্ধারণের পদ্ধতি প্রাণীভেদে আলাদা।",
+      "memory_cue_en": "The normal chromosomal sex of human offspring consists of sperm carrying X or Y.",
+      "description_blocks_en": [
+        {
+          "text": "মানুষের সাধারণ XX/XY ব্যবস্থায় ডিম্বাণু X দেয়; শুক্রাণু X বা Y দিতে পারে। Y-এর SRY সাধারণত বৃষণ বিকাশের সূচনায় গুরুত্বপূর্ণ। অন্যান্য জিন ও বিকাশগত উপাদানও জড়িত; পাখির ZW ব্যবস্থা ভিন্ন।",
+          "pdf_page": 282,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_11_4_recall01",
+          "question": "মানুষ ও পাখির লিঙ্গক্রোমোজোম ব্যবস্থা কি এক?",
+          "answer": "না; মানুষের সাধারণ XX/XY, পাখির সাধারণ ZZ/ZW।"
+        }
+      ]
     },
     {
       "number": "11.5",
@@ -1318,7 +1391,25 @@
       ],
       "memory_cue": "বংশলতিকা পড়ার সময় কোন অভিভাবক কোন ক্রোমোজোম দিয়েছেন তা অনুসরণ করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "মানুষের লিঙ্গ সংযুক্তি বৈশিষ্ট্য",
+      "overview_en": "Genes for sex-linked traits are located on sex chromosomes.",
+      "memory_cue_en": "বংশলতিকা পড়ার সময় কোন অভিভাবক কোন ক্রোমোজোম দিয়েছেন তা অনুসরণ করো।",
+      "description_blocks_en": [
+        {
+          "text": "An X-linked recessive allele may be expressed in one copy in an XY individual. XX individuals may also be affected with the appropriate genotype. Father does not give X to son; Hence there is no direct father-to-son transmission of X-linked traits.",
+          "pdf_page": 285,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_11_5_recall01",
+          "question": "X-সংযুক্ত প্রচ্ছন্ন রোগে নারী কখনো আক্রান্ত হয় না—সত্য কি?",
+          "answer": "না; উপযুক্ত জিনগত অবস্থায় আক্রান্ত হতে পারে।"
+        }
+      ]
     },
     {
       "number": "11.6",
@@ -1567,7 +1658,25 @@
       ],
       "memory_cue": "জিনগত ও বংশগত শব্দ সব ক্ষেত্রে সমার্থক নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Hereditary diseases of humans",
+      "overview_en": "বংশগত রোগ জিনের পরিবর্তন, ক্রোমোজোমের সংখ্যা বা গঠনের পরিবর্তনসহ বিভিন্ন কারণে হতে পারে।",
+      "memory_cue_en": "জিনগত ও বংশগত শব্দ সব ক্ষেত্রে সমার্থক নয়।",
+      "description_blocks_en": [
+        {
+          "text": "থ্যালাসেমিয়ায় হিমোগ্লোবিন শৃঙ্খল উৎপাদন ব্যাহত হয়; হিমোফিলিয়ায় নির্দিষ্ট জমাট-প্রোটিনের সমস্যা থাকে। ডাউন সিন্ড্রোম সাধারণত অতিরিক্ত ২১ নম্বর ক্রোমোজোমসম্পর্কিত। সব জিনগত পরিবর্তন অভিভাবকের কাছ থেকে উত্তরাধিকারসূত্রে আসে না।",
+          "pdf_page": 287,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_11_6_recall01",
+          "question": "What is an example of a chromosomal condition?",
+          "answer": "Down syndrome; Usually trisomy 21."
+        }
+      ]
     },
     {
       "number": "11.7",
@@ -1853,7 +1962,25 @@
       ],
       "memory_cue": "ব্যক্তি প্রয়োজনমতো উদ্দেশ্য করে বিবর্তিত হয় না; জনসমষ্টি প্রজন্মে বদলায়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Theories of Evolution with Criticism",
+      "overview_en": "বিবর্তন প্রজন্মের পর প্রজন্মে জনসমষ্টির বংশগত বৈশিষ্ট্যের পরিবর্তন।",
+      "memory_cue_en": "ব্যক্তি প্রয়োজনমতো উদ্দেশ্য করে বিবর্তিত হয় না; জনসমষ্টি প্রজন্মে বদলায়।",
+      "description_blocks_en": [
+        {
+          "text": "Lamarck's general interpretation of the inheritance of acquired characteristics is not acceptable. Natural selection can spread relatively successful traits in the environment within genetic variation; Mutation, gene flow and genetic drift also play a role.",
+          "pdf_page": 293,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_11_7_recall01",
+          "question": "Why is genetic diversity necessary for natural selection?",
+          "answer": "বিভিন্ন বৈশিষ্ট্যধারীর প্রজননসাফল্যের পার্থক্য পরবর্তী প্রজন্মে প্রভাব ফেলতে।"
+        }
+      ]
     }
   ]
 }

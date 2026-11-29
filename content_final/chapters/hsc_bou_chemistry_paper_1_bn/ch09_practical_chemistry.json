@@ -1,0 +1,1925 @@
+{
+  "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch09",
+  "number": "9",
+  "title": "ব্যবহারিক রসায়ন",
+  "pdf_page_start": 349,
+  "pdf_page_end": 365,
+  "boundary_method": "official_BOU_module_order_and_verified_page_counts",
+  "needs_review": false,
+  "title_en": "Practical Chemistry",
+  "book_id": "hsc_bou_chemistry_paper_1_bn",
+  "lessons": [
+    {
+      "number": "9.1",
+      "title": "রাসায়নিক বিশ্লেষণ",
+      "printed_page": 340,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 349,
+      "heading_line": 18,
+      "heading_bbox": [
+        0.12337,
+        0.91048,
+        0.24133,
+        0.93321
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch09",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_1",
+      "pdf_page_end": 352,
+      "overview": "রাসায়নিক বিশ্লেষণে উপাদানের পরিচয় বা পরিমাণ নির্ণয় হয়।",
+      "description_blocks": [
+        {
+          "text": "গুণগত পরীক্ষায় কী আছে, পরিমাণগত পরীক্ষায় কত আছে জানা হয়। positive ও negative observation নথিবদ্ধ করা দরকার।",
+          "pdf_page": 349,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পরিচয় বনাম পরিমাণ।",
+          "pdf_page": 349,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_1_recall01",
+          "question": "টাইট্রেশন সাধারণত কোন বিশ্লেষণ?",
+          "answer": "পরিমাণগত।",
+          "source_pdf_page": 349,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0349.webp",
+      "source_pdf_pages": [
+        349,
+        350,
+        351
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_1_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            352
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যে প্রক্রিয়ার মাধ্যমে একটি অজানা লবণের (যৌগের) গুণগত ও পরিমাণগত দিক সম্পর্কে সম্যক জানা যায় তাকেই রাসায়নিক বিশ্লেষণ বলা হয়।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.19853,
+              0.14508,
+              0.88736,
+              0.1779
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন অজৈব এসিডের হাইড্রোজেন কোন ধাতু বা ধাতুর ন্যায় ক্রিয়াশীল মূলকের সাহায্যে সম্পূর্ণ বা আংশিক প্রতিস্থাপিত হলে লবণ উৎপন্ন হয়।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.11765,
+              0.29912,
+              0.88762,
+              0.33194
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(i) গুণগত বা আঙ্গিক বিশ্লেষণ (Qualitative analysis) যে বিশ্লেষণের সাহায্যে একটি যৌগে বা লবণে উপস্থিত মূলক সম্পর্কে জানা যায় তাকে গুণগত বা আঙ্গিক বিশ্লেষণ বলে।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.14003,
+              0.88762,
+              0.21136
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অজৈব লবণ সনাক্ত করণের জন্য আঙ্গিক বিশ্লেষণ প্রণালী ব্যবহৃত হয়।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.14003,
+              0.88762,
+              0.21136
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আঙ্গিক বিশ্লেষণের জন্য সিক্ত পরীক্ষার শুরুতে অজনা নমুনা লবনের দ্রাব্যতা পরীক্ষা করা হয়।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.39381,
+              0.8876,
+              0.44552
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে বিশ্লেষণে কোন মৌলিক পদার্থ বা উহার কোন নির্দিষ্ট যৌগ পৃথক করিয়া ওজন করা হয় উহাকে ভর বা ওজন মাত্রিক বিশ্লেষণ বলে।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.73813,
+              0.88806,
+              0.77348
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যে প্রক্রিয়ার মাধ্যমে একটি অজানা লবণের (যৌগের) গুণগত ও পরিমাণগত দিক সম্পর্কে সম্যক জানা যায় তাকেই রাসায়নিক বিশ্লেষণ বলা হয়।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.19853,
+              0.14508,
+              0.88736,
+              0.1779
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কোন অজৈব এসিডের হাইড্রোজেন কোন ধাতু বা ধাতুর ন্যায় ক্রিয়াশীল মূলকের সাহায্যে সম্পূর্ণ বা আংশিক প্রতিস্থাপিত হলে লবণ উৎপন্ন হয়।",
+            "pdf_page": 350,
+            "bbox_normalized": [
+              0.11765,
+              0.29912,
+              0.88762,
+              0.33194
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "(i) গুণগত বা আঙ্গিক বিশ্লেষণ (Qualitative analysis) যে বিশ্লেষণের সাহায্যে একটি যৌগে বা লবণে উপস্থিত মূলক সম্পর্কে জানা যায় তাকে গুণগত বা আঙ্গিক বিশ্লেষণ বলে।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.14003,
+              0.88762,
+              0.21136
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অজৈব লবণ সনাক্ত করণের জন্য আঙ্গিক বিশ্লেষণ প্রণালী ব্যবহৃত হয়।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.14003,
+              0.88762,
+              0.21136
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "(i) গুণগত বা আঙ্গিক বিশ্লেষণ (Qualitative analysis) যে বিশ্লেষণের সাহায্যে একটি যৌগে বা লবণে উপস্থিত মূলক সম্পর্কে জানা যায় তাকে গুণগত বা আঙ্গিক বিশ্লেষণ বলে।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.14003,
+              0.88762,
+              0.21136
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "যে বিশ্লেষণে কোন মৌলিক পদার্থ বা উহার কোন নির্দিষ্ট যৌগ পৃথক করিয়া ওজন করা হয় উহাকে ভর বা ওজন মাত্রিক বিশ্লেষণ বলে।",
+            "pdf_page": 351,
+            "bbox_normalized": [
+              0.11765,
+              0.73813,
+              0.88806,
+              0.77348
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পরিচয় বনাম পরিমাণ।"
+      ],
+      "memory_cue": "পরিচয় বনাম পরিমাণ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "রাসায়নিক বিশ্লেষণ",
+      "overview_en": "Chemical analysis determines the identity or quantity of substances.",
+      "memory_cue_en": "Identity vs Quantity.",
+      "description_blocks_en": [
+        {
+          "text": "What is there in the qualitative test, how much is there in the quantitative test. Positive and negative observations need to be documented.",
+          "pdf_page": 349,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_1_recall01",
+          "question": "What analysis is usually done by titration?",
+          "answer": "Quantitative."
+        }
+      ]
+    },
+    {
+      "number": "9.2",
+      "title": "মৌলের দ্রবণীয় অক্সাইডের অম্ল ও ক্ষার ধর্ম নিরুপন",
+      "printed_page": 342,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 352,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12582,
+        0.09987,
+        0.24486,
+        0.1226
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch09",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_2",
+      "pdf_page_end": 354,
+      "overview": "অক্সাইড পানিতে দ্রবীভূত হলে pH ও বিক্রিয়া দিয়ে অম্ল-ক্ষার আচরণ দেখা যায়।",
+      "description_blocks": [
+        {
+          "text": "অদ্রবণীয় অক্সাইডে শুধু পানির pH দেখে পূর্ণ সিদ্ধান্ত নাও আসতে পারে। reagent ও নমুনার শর্ত নির্দিষ্ট করো।",
+          "pdf_page": 352,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "দ্রাব্যতা ও acid-base আচরণ আলাদা।",
+          "pdf_page": 352,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_2_recall01",
+          "question": "CO₂ পানিতে সাধারণত কী প্রভাব দেয়?",
+          "answer": "অম্লতা বাড়াতে পারে।",
+          "source_pdf_page": 352,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0352.webp",
+      "source_pdf_pages": [
+        352,
+        353
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_2_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            352
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0353_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সাধারণত ধাতব মৌলের অক্সাইডসমূহ ক্ষারধর্মী এবং অধাতব মৌলের অক্সাইডসমূহ অম্লধর্মী হয়।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.11765,
+              0.14318,
+              0.88762,
+              0.26944
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মূলনীতিঃ অক্সিজেনের সাথে কোনো মৌলের বিক্রিয়ায় উৎপন্ন যৌগকে অক্সাইড বলে।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.11765,
+              0.14318,
+              0.88762,
+              0.26944
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অক্সাইডসমূহ মৌলের প্রকৃতির উপর ভিক্তি করে অম্ল, ক্ষার, নিরপেক্ষ ও উভধর্মিতা প্রদর্শন করে।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.11765,
+              0.14318,
+              0.88762,
+              0.26944
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "b) ক্যালসিয়াম অক্সাইডের (CaO) ক্ষারধর্মিতা: একটি পরিষ্কার বিকারে 5-10 g পরিমাণ CaO (চুন) নিন।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.24924,
+              0.88762,
+              0.38056
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "গ্লাস রড দিয়ে উপরোক্ত মিশ্রণকে ভালোভাবে নাড়ুন যেন সম্পূর্ণ CaO মিশ্রিত হয়।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.24924,
+              0.88762,
+              0.38056
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অধাতুর অক্সাইড অম্লধর্মী কিন্তু ধাতুর অক্সাইড ক্ষারধর্মী।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.51313,
+              0.8876,
+              0.59033
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সাধারণত ধাতব মৌলের অক্সাইডসমূহ ক্ষারধর্মী এবং অধাতব মৌলের অক্সাইডসমূহ অম্লধর্মী হয়।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.11765,
+              0.14318,
+              0.88762,
+              0.26944
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মূলনীতিঃ অক্সিজেনের সাথে কোনো মৌলের বিক্রিয়ায় উৎপন্ন যৌগকে অক্সাইড বলে।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.11765,
+              0.14318,
+              0.88762,
+              0.26944
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অক্সাইডসমূহ মৌলের প্রকৃতির উপর ভিক্তি করে অম্ল, ক্ষার, নিরপেক্ষ ও উভধর্মিতা প্রদর্শন করে।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.11765,
+              0.14318,
+              0.88762,
+              0.26944
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "b) ক্যালসিয়াম অক্সাইডের (CaO) ক্ষারধর্মিতা: একটি পরিষ্কার বিকারে 5-10 g পরিমাণ CaO (চুন) নিন।",
+            "pdf_page": 353,
+            "bbox_normalized": [
+              0.11765,
+              0.24924,
+              0.88762,
+              0.38056
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "মূলনীতিঃ অক্সিজেনের সাথে কোনো মৌলের বিক্রিয়ায় উৎপন্ন যৌগকে অক্সাইড বলে।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.11765,
+              0.14318,
+              0.88762,
+              0.26944
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "মূলনীতিঃ অক্সিজেনের সাথে কোনো মৌলের বিক্রিয়ায় উৎপন্ন যৌগকে অক্সাইড বলে।",
+            "pdf_page": 352,
+            "bbox_normalized": [
+              0.11765,
+              0.14318,
+              0.88762,
+              0.26944
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "দ্রাব্যতা ও acid-base আচরণ আলাদা।"
+      ],
+      "memory_cue": "দ্রাব্যতা ও acid-base আচরণ আলাদা।",
+      "formula_ids": [
+        "ph"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Determination of acid and base behavior of soluble oxides of elements",
+      "overview_en": "When the oxide dissolves in water, it exhibits acid-base behavior with pH and reaction.",
+      "memory_cue_en": "দ্রাব্যতা ও acid-base আচরণ আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "অদ্রবণীয় অক্সাইডে শুধু পানির pH দেখে পূর্ণ সিদ্ধান্ত নাও আসতে পারে। reagent ও নমুনার শর্ত নির্দিষ্ট করো।",
+          "pdf_page": 352,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_2_recall01",
+          "question": "CO₂ পানিতে সাধারণত কী প্রভাব দেয়?",
+          "answer": "অম্লতা বাড়াতে পারে।"
+        }
+      ]
+    },
+    {
+      "number": "9.3",
+      "title": "ক্ষারকীয় মূলকের সিক্ত পরীক্ষা",
+      "printed_page": 344,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 354,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12582,
+        0.09987,
+        0.24618,
+        0.1226
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch09",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_3",
+      "pdf_page_end": 359,
+      "overview": "ক্ষারকীয় মূলক বিশ্লেষণে সাধারণত cation চিহ্নিত করা হয়।",
+      "description_blocks": [
+        {
+          "text": "রং, অধঃক্ষেপ ও দ্রবণীয়তার সম্মিলিত প্রমাণ লাগে। একটিমাত্র অস্বতন্ত্র লক্ষণে পরিচয় নিশ্চিত নয়।",
+          "pdf_page": 354,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "separation ও confirmatory test আলাদা ধাপ।",
+          "pdf_page": 354,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_3_recall01",
+          "question": "নীল দ্রবণ দেখেই Cu²⁺ নিশ্চিত বলা যায়?",
+          "answer": "অন্য প্রমাণ ছাড়া চূড়ান্ত নয়।",
+          "source_pdf_page": 354,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0354.webp",
+      "source_pdf_pages": [
+        354,
+        355
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0356_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0356_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0357_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0357_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0357_03",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0358_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0358_02",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0359_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মজুদ দ্রবণ প্রস্তুতি সিক্ত পরীক্ষার সাহায্যে ক্ষারকীয় ও অম্লীয় মূলকের বিশ্লেষণের জন্য প্রথমেই নমুনা লবণের মজুদ দ্রবণ প্রস্তুত করতে হয়।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.58914,
+              0.88762,
+              0.65833
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আঙ্গিক বিশ্লেষণের জন্য নমুনা লবণের সিক্ত পরীক্ষার শুরুতে লবণের দ্রাব্যতা পরীক্ষা করা হয়।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.20098,
+              0.13876,
+              0.88748,
+              0.17222
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিভিন্ন দ্রাবকে লবণের দ্রাব্যতা পরীক্ষা : ১) পানি: একটি পরিষ্কার টেস্টটিউব অল্প পরিমাণ (0.01-0.02 g) নমুনা লবণ নিয়ে এতে 4-5mL পাতিত পানি যোগ করে ভালভাবে ঝাঁকাতে হয়।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.18232,
+              0.8876,
+              0.27008
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাধারণত: নিন্মলিখিত ক্ষারকীয় মুলকের শ্রেণী বিভাগ করা হয়।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.67412,
+              0.88762,
+              0.88056
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিভিন্ন ক্ষারকীয় মূলকের ধারাবাহিক বিশ্লেষণ বিভিন্ন ক্ষারকীয় মূলকের ধারাবাহিক বিশ্লেষণের জন্য ৯.২ সারণি অনুসারে কাজ করতে হয়।",
+            "pdf_page": 355,
+            "bbox_normalized": [
+              0.11765,
+              0.67599,
+              0.88762,
+              0.825
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ক্ষারকীয় মুলকের শ্রেণীর বা গ্রুপ বিভক্তিকরণ মুলত দ্রাব্যতা গুণফল (Solubility product) মূলনীতির ভিত্তিতে করা হয়।",
+            "pdf_page": 355,
+            "bbox_normalized": [
+              0.11765,
+              0.5024,
+              0.88762,
+              0.53523
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মজুদ দ্রবণ প্রস্তুতি সিক্ত পরীক্ষার সাহায্যে ক্ষারকীয় ও অম্লীয় মূলকের বিশ্লেষণের জন্য প্রথমেই নমুনা লবণের মজুদ দ্রবণ প্রস্তুত করতে হয়।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.58914,
+              0.88762,
+              0.65833
+            ],
+            "score": 10,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আঙ্গিক বিশ্লেষণের জন্য নমুনা লবণের সিক্ত পরীক্ষার শুরুতে লবণের দ্রাব্যতা পরীক্ষা করা হয়।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.20098,
+              0.13876,
+              0.88748,
+              0.17222
+            ],
+            "score": 8,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিভিন্ন দ্রাবকে লবণের দ্রাব্যতা পরীক্ষা : ১) পানি: একটি পরিষ্কার টেস্টটিউব অল্প পরিমাণ (0.01-0.02 g) নমুনা লবণ নিয়ে এতে 4-5mL পাতিত পানি যোগ করে ভালভাবে ঝাঁকাতে হয়।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.18232,
+              0.8876,
+              0.27008
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সাধারণত: নিন্মলিখিত ক্ষারকীয় মুলকের শ্রেণী বিভাগ করা হয়।",
+            "pdf_page": 354,
+            "bbox_normalized": [
+              0.11765,
+              0.67412,
+              0.88762,
+              0.88056
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": [
+          {
+            "text": "ক্ষারকীয় মুলকের শ্রেণীর বা গ্রুপ বিভক্তিকরণ মুলত দ্রাব্যতা গুণফল (Solubility product) মূলনীতির ভিত্তিতে করা হয়।",
+            "pdf_page": 355,
+            "bbox_normalized": [
+              0.11765,
+              0.5024,
+              0.88762,
+              0.53523
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "separation ও confirmatory test আলাদা ধাপ।"
+      ],
+      "memory_cue": "separation ও confirmatory test আলাদা ধাপ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Wet test of alkaline material",
+      "overview_en": "ক্ষারকীয় মূলক বিশ্লেষণে সাধারণত cation চিহ্নিত করা হয়।",
+      "memory_cue_en": "separation ও confirmatory test আলাদা ধাপ।",
+      "description_blocks_en": [
+        {
+          "text": "রং, অধঃক্ষেপ ও দ্রবণীয়তার সম্মিলিত প্রমাণ লাগে। একটিমাত্র অস্বতন্ত্র লক্ষণে পরিচয় নিশ্চিত নয়।",
+          "pdf_page": 354,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_3_recall01",
+          "question": "Can Cu²⁺ be confirmed by looking at the blue solution?",
+          "answer": "Not conclusive without other evidence."
+        }
+      ]
+    },
+    {
+      "number": "9.4",
+      "title": "অম্লীয় মূলকের সিক্ত পরীক্ষা",
+      "printed_page": 349,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 359,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12827,
+        0.09924,
+        0.24813,
+        0.12197
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch09",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_4",
+      "pdf_page_end": 361,
+      "overview": "অম্লীয় মূলক বিশ্লেষণে anion-এর নির্দিষ্ট সাড়া পরীক্ষা করা হয়।",
+      "description_blocks": [
+        {
+          "text": "প্রয়োজনমতো দ্রবণ, gas evolution ও precipitate-এর বৈশিষ্ট্য মিলিয়ে দেখো। interfering ion ফল বদলাতে পারে।",
+          "pdf_page": 359,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "একাধিক সামঞ্জস্যপূর্ণ প্রমাণ।",
+          "pdf_page": 359,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_4_recall01",
+          "question": "chloride-এর পরিচিত precipitate পরীক্ষায় কোন reagent ব্যবহৃত হয়?",
+          "answer": "উপযুক্ত acidified অবস্থায় AgNO₃।",
+          "source_pdf_page": 359,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0359.webp",
+      "source_pdf_pages": [
+        359,
+        360
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_4_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            361
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0359_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0360_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0361_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "মূল দ্রবণ প্রস্তুতি : অম্লীয় মূলকের সিক্ত পরীক্ষার জন্য নিম্নরূপভাবে মূল দ্রবণ প্রস্তুত করুন।",
+            "pdf_page": 359,
+            "bbox_normalized": [
+              0.20098,
+              0.17222,
+              0.73239,
+              0.18737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এরপর তাপ প্রয়োগ করে অতিরিক্ত NH4OH কে NH3 গ্যাস হিসেবে বাইর করে দিন।",
+            "pdf_page": 359,
+            "bbox_normalized": [
+              0.11765,
+              0.22273,
+              0.88762,
+              0.33573
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অধঃক্ষেপটি লঘু HNO3 এ অদ্রবণীয় কিন্তু NH4OH এ সহজেই দ্রবণীয়।",
+            "pdf_page": 359,
+            "bbox_normalized": [
+              0.30065,
+              0.37361,
+              0.66703,
+              0.41209
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সিলভার নাইট্রেট (AgNO3) দ্রবণ সহ : অল্প পরিমাণ লবণের জলীয় দ্রবণে (বা প্রস্তুত নিরপেক্ষ দ্রবণে) কয়েক ফোঁটা সিলভার নাইট্রেট দ্রবণ যোগ করুন।",
+            "pdf_page": 359,
+            "bbox_normalized": [
+              0.12418,
+              0.35278,
+              0.79983,
+              0.50107
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ফলাফল : প্রদত্ত লবণটির ক্ষারকীয় এবং অম্লীয় মূলককে উল্লেখিত পরীক্ষার মাধ্যমে নিশ্চিত করার পরে লবণটির নামকরণ নিম্নলিখিত উপায়ে করুন।",
+            "pdf_page": 360,
+            "bbox_normalized": [
+              0.11765,
+              0.66149,
+              0.88762,
+              0.77576
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বলয় পরীক্ষা : মূল দ্রবণের ২-৩ ml একটি টেস্টটিউবে নিয়ে উহার সমপরিমাণ সদ্য প্রস্তুত ফেরাস সালফেট দ্রবণ যোগ করুন।",
+            "pdf_page": 360,
+            "bbox_normalized": [
+              0.12418,
+              0.09394,
+              0.29285,
+              0.27191
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "মূল দ্রবণ প্রস্তুতি : অম্লীয় মূলকের সিক্ত পরীক্ষার জন্য নিম্নরূপভাবে মূল দ্রবণ প্রস্তুত করুন।",
+            "pdf_page": 359,
+            "bbox_normalized": [
+              0.20098,
+              0.17222,
+              0.73239,
+              0.18737
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এরপর তাপ প্রয়োগ করে অতিরিক্ত NH4OH কে NH3 গ্যাস হিসেবে বাইর করে দিন।",
+            "pdf_page": 359,
+            "bbox_normalized": [
+              0.11765,
+              0.22273,
+              0.88762,
+              0.33573
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "অধঃক্ষেপটি লঘু HNO3 এ অদ্রবণীয় কিন্তু NH4OH এ সহজেই দ্রবণীয়।",
+            "pdf_page": 359,
+            "bbox_normalized": [
+              0.30065,
+              0.37361,
+              0.66703,
+              0.41209
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সিলভার নাইট্রেট (AgNO3) দ্রবণ সহ : অল্প পরিমাণ লবণের জলীয় দ্রবণে (বা প্রস্তুত নিরপেক্ষ দ্রবণে) কয়েক ফোঁটা সিলভার নাইট্রেট দ্রবণ যোগ করুন।",
+            "pdf_page": 359,
+            "bbox_normalized": [
+              0.12418,
+              0.35278,
+              0.79983,
+              0.50107
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একাধিক সামঞ্জস্যপূর্ণ প্রমাণ।"
+      ],
+      "memory_cue": "একাধিক সামঞ্জস্যপূর্ণ প্রমাণ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "অম্লীয় মূলকের সিক্ত পরীক্ষা",
+      "overview_en": "অম্লীয় মূলক বিশ্লেষণে anion-এর নির্দিষ্ট সাড়া পরীক্ষা করা হয়।",
+      "memory_cue_en": "একাধিক সামঞ্জস্যপূর্ণ প্রমাণ।",
+      "description_blocks_en": [
+        {
+          "text": "Compare the properties of solution, gas evolution and precipitate as required. Interfering ions can alter results.",
+          "pdf_page": 359,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_4_recall01",
+          "question": "Which reagent is used in known precipitate test of chloride?",
+          "answer": "AgNO₃ under suitable acidified conditions."
+        }
+      ]
+    },
+    {
+      "number": "9.5",
+      "title": "পেপার ক্রোমাটোগ্রাফির সাহায্যে মিশ্রণ থেকে যৌগ পৃথকীকরণ",
+      "printed_page": 351,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 361,
+      "heading_line": 2,
+      "heading_bbox": [
+        0.13317,
+        0.10114,
+        0.25321,
+        0.12386
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch09",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_5",
+      "pdf_page_end": 362,
+      "overview": "পেপার ক্রোমাটোগ্রাফিতে মিশ্রণের উপাদান ভিন্ন দূরত্বে অগ্রসর হয়।",
+      "description_blocks": [
+        {
+          "text": "starting spot solvent-এর ওপর রেখে front উঠতে দাও। spot ও front একই শুরুর রেখা থেকে মাপা হয়।",
+          "pdf_page": 361,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "Rf-এর numerator ও denominator একই origin থেকে।",
+          "pdf_page": 361,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_5_recall01",
+          "question": "একটি spot মানেই নিশ্চিত বিশুদ্ধতা?",
+          "answer": "একটি পদ্ধতিতে একা নিশ্চিত প্রমাণ নয়।",
+          "source_pdf_page": 361,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0361.webp",
+      "source_pdf_pages": [
+        361
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_5_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            361
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0361_01"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "চক ক্রোমাটোগ্রাফির মূলনীতিঃ চক ক্রোমাটোগ্রাফি হলো মূলত একটি কলাম ক্রোমাটোগ্রাফি।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.11765,
+              0.15833,
+              0.88759,
+              0.24482
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চক স্টিকের ওপর যৌগের মিশ্রণকে (যেমন কালি, খাদ্য-রঞ্জক) প্রয়োগ করলে উপাদানসমূহ প্রকৃতি অনুসারে চক দ্বারা বিভিন্ন মাত্রায় শোষিত হয়।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.11765,
+              0.15833,
+              0.88759,
+              0.24482
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রত্যেক উপাদানের Rf মান নির্দিষ্ট; তাই Rf মান থেকে উপাদান শনাক্ত করা সহজ হয়।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.11765,
+              0.81301,
+              0.65968,
+              0.88939
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিকারটি কাগজ দিয়ে ঢেকে দিতে হবে, যাতে দ্রবণের বাষ্পীভবন না হয়।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.11765,
+              0.81301,
+              0.65968,
+              0.88939
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পরে চলনশীল সমাবস্থা রূপে পানি, অ্যালকোহল ইত্যাদি পোলার দ্রাবক যখন চকের ওপর দিয়ে প্রবাহিত হয়, তখন মিশ্রণের উপাদানসমূহ ঐ দ্রাবকে এদের দ্রাব্যতা অনুসারে চকের ওপর বিভিন্ন অংশে পৃথক হয়ে পড়ে এবং চক স্টিকটি বর্ণিল হয়ে পড়ে।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.11765,
+              0.15833,
+              0.88759,
+              0.24482
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চক স্টিকের মোটা অংশের প্রান্ত থেকে 1.5 cm উপরে পেন্সিল দিয়ে চারদিক ঘুরিয়ে 'গোল ভিত্তি রেখা' টানুন।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.11765,
+              0.52134,
+              0.88763,
+              0.57184
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "চক ক্রোমাটোগ্রাফির মূলনীতিঃ চক ক্রোমাটোগ্রাফি হলো মূলত একটি কলাম ক্রোমাটোগ্রাফি।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.11765,
+              0.15833,
+              0.88759,
+              0.24482
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "চক স্টিকের ওপর যৌগের মিশ্রণকে (যেমন কালি, খাদ্য-রঞ্জক) প্রয়োগ করলে উপাদানসমূহ প্রকৃতি অনুসারে চক দ্বারা বিভিন্ন মাত্রায় শোষিত হয়।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.11765,
+              0.15833,
+              0.88759,
+              0.24482
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রত্যেক উপাদানের Rf মান নির্দিষ্ট; তাই Rf মান থেকে উপাদান শনাক্ত করা সহজ হয়।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.11765,
+              0.81301,
+              0.65968,
+              0.88939
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বিকারটি কাগজ দিয়ে ঢেকে দিতে হবে, যাতে দ্রবণের বাষ্পীভবন না হয়।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.11765,
+              0.81301,
+              0.65968,
+              0.88939
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "চক ক্রোমাটোগ্রাফির মূলনীতিঃ চক ক্রোমাটোগ্রাফি হলো মূলত একটি কলাম ক্রোমাটোগ্রাফি।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.11765,
+              0.15833,
+              0.88759,
+              0.24482
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": [
+          {
+            "text": "চক ক্রোমাটোগ্রাফির মূলনীতিঃ চক ক্রোমাটোগ্রাফি হলো মূলত একটি কলাম ক্রোমাটোগ্রাফি।",
+            "pdf_page": 361,
+            "bbox_normalized": [
+              0.11765,
+              0.15833,
+              0.88759,
+              0.24482
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ]
+      },
+      "editorial_key_points": [
+        "Rf-এর numerator ও denominator একই origin থেকে।"
+      ],
+      "memory_cue": "Rf-এর numerator ও denominator একই origin থেকে।",
+      "formula_ids": [
+        "chromatography_rf"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Separation of compounds from mixtures using paper chromatography",
+      "overview_en": "In paper chromatography, the components of a mixture move at different distances.",
+      "memory_cue_en": "Rf-এর numerator ও denominator একই origin থেকে।",
+      "description_blocks_en": [
+        {
+          "text": "Place the starting spot on the solvent and let the front rise. Spot and front are measured from the same starting line.",
+          "pdf_page": 361,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_5_recall01",
+          "question": "একটি spot মানেই নিশ্চিত বিশুদ্ধতা?",
+          "answer": "A method alone is not conclusive evidence."
+        }
+      ]
+    },
+    {
+      "number": "9.6",
+      "title": "বাজারের খাদ্য লবণ থেকে বিশুদ্ধ NaCl প্রস্তুতি",
+      "printed_page": 352,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 362,
+      "heading_line": 4,
+      "heading_bbox": [
+        0.12745,
+        0.12576,
+        0.24667,
+        0.14848
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch09",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_6",
+      "pdf_page_end": 363,
+      "overview": "অবশুদ্ধ NaCl বিশোধনে দ্রবণ, ছাঁকন ও crystallization কাজে লাগে।",
+      "description_blocks": [
+        {
+          "text": "অদ্রবণীয় ময়লা ছেঁকে এবং উপযুক্ত শর্তে লবণ পুনরুদ্ধার করা হয়। সব দ্রবণীয় অমিশ্রণ একই ধাপে দূর হয় না।",
+          "pdf_page": 362,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "পৃথকীকরণের সীমা জানো।",
+          "pdf_page": 362,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_6_recall01",
+          "question": "filtration কোন অমিশ্রণ আলাদা করে?",
+          "answer": "অদ্রবণীয় কঠিন কণা।",
+          "source_pdf_page": 362,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0362.webp",
+      "source_pdf_pages": [
+        362
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_6_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            363
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তত্ত্বঃ সমুদ্রের পানি থেকে সোডিয়াম ক্লোরাইড সংগ্রহ করা হয়।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.16338,
+              0.88762,
+              0.52702
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নমুনা লবণকে প্রথমে দ্রবীভূত করার পর অদ্রবণীয় ভেজাল গুলোকে পরিস্রাবণের সাহায্যে পৃথক করা হয়।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.16338,
+              0.88762,
+              0.52702
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঠান্ডা দ্রবণে কেলাস দেখা গেলেই দ্রবণটি সম্পৃক্ত হয়েছে বলে ধরে নেয়া যায়।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.16338,
+              0.88762,
+              0.52702
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এভাবে প্রাপ্ত প্রায় শুষ্ক কেলাসগুলোকে বায়ুতে রেখে শুষ্ক করা হয়।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.73157,
+              0.88762,
+              0.80417
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রুত শুষ্ক করার জন্য কেলাসগুলোকে অনার্দ্র CaCl2 পূর্ণ একটি শোষকাধারে রাখা হয়।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.73157,
+              0.88762,
+              0.80417
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রয়োজনীয় উপকরণ ও রাসায়নিক দ্রব্যঃ কঠিন খাদ্য লবণের নমুনা, ২টি বিকার, ১টি ফানেল, চিনামাটি বা পোর্সেলিনের বেসিন, ত্রি- পদী স্ট্যান্ড, কাঁচদন্ড, তারজালি এবং ফিল্‌টার কাগজ।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.16338,
+              0.88762,
+              0.52702
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তত্ত্বঃ সমুদ্রের পানি থেকে সোডিয়াম ক্লোরাইড সংগ্রহ করা হয়।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.16338,
+              0.88762,
+              0.52702
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নমুনা লবণকে প্রথমে দ্রবীভূত করার পর অদ্রবণীয় ভেজাল গুলোকে পরিস্রাবণের সাহায্যে পৃথক করা হয়।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.16338,
+              0.88762,
+              0.52702
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "ঠান্ডা দ্রবণে কেলাস দেখা গেলেই দ্রবণটি সম্পৃক্ত হয়েছে বলে ধরে নেয়া যায়।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.16338,
+              0.88762,
+              0.52702
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এভাবে প্রাপ্ত প্রায় শুষ্ক কেলাসগুলোকে বায়ুতে রেখে শুষ্ক করা হয়।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.73157,
+              0.88762,
+              0.80417
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "ঠান্ডা দ্রবণে কেলাস দেখা গেলেই দ্রবণটি সম্পৃক্ত হয়েছে বলে ধরে নেয়া যায়।",
+            "pdf_page": 362,
+            "bbox_normalized": [
+              0.11765,
+              0.16338,
+              0.88762,
+              0.52702
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "পৃথকীকরণের সীমা জানো।"
+      ],
+      "memory_cue": "পৃথকীকরণের সীমা জানো।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Preparation of pure NaCl from market food salt",
+      "overview_en": "অবশুদ্ধ NaCl বিশোধনে দ্রবণ, ছাঁকন ও crystallization কাজে লাগে।",
+      "memory_cue_en": "Know the limits of segregation.",
+      "description_blocks_en": [
+        {
+          "text": "The insoluble impurities are filtered off and the salt is recovered under suitable conditions. Not all soluble impurities are removed in the same step.",
+          "pdf_page": 362,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_6_recall01",
+          "question": "What mixture does filtration separate?",
+          "answer": "Insoluble solid particles."
+        }
+      ]
+    },
+    {
+      "number": "9.7",
+      "title": "পরীক্ষার মাধ্যমে পানির ডাইপোলের উপস্থিতি প্রমাণ",
+      "printed_page": 353,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 363,
+      "heading_line": 5,
+      "heading_bbox": [
+        0.1299,
+        0.13712,
+        0.25008,
+        0.15985
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch09",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_7",
+      "pdf_page_end": 364,
+      "overview": "পানির polar অণু অসম বৈদ্যুতিক ক্ষেত্রে নিট বল পেতে পারে।",
+      "description_blocks": [
+        {
+          "text": "আহিত দণ্ডের কাছে সরু জলধারা বাঁকার প্রদর্শন polarity-এর সঙ্গে সামঞ্জস্যপূর্ণ। দণ্ড থেকে পানিতে আধান স্থানান্তর ঘটতেই হবে—এমন নয়।",
+          "pdf_page": 363,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "আকর্ষণে polarization ভূমিকা রাখে।",
+          "pdf_page": 363,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_7_recall01",
+          "question": "পানির অণুতে নিট dipole আছে কেন?",
+          "answer": "বাঁকানো গঠন ও O–H বন্ধনের মেরুতা মিলিয়ে।",
+          "source_pdf_page": 363,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0363.webp",
+      "source_pdf_pages": [
+        363
+      ],
+      "visuals": [
+        {
+          "visual_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_7_source_visuals",
+          "title": "বইয়ের চিত্রসহ মূল পৃষ্ঠা",
+          "display_mode": "local_pdf_pages",
+          "pdf_pages": [
+            363
+          ],
+          "origin": "original_source_page",
+          "caption_only": false
+        }
+      ],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0364_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0364_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "এ কারণে পানির অণুর এক প্রান্তে আংশিক ধনাত্নক এবং অপর প্রান্ত আংশিক ঋণাত্নক হয়।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.14379,
+              0.62424,
+              0.88759,
+              0.69306
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচে পরীক্ষার সাহায্যে পানিতে যে ডাইপোল বিদ্যমান তা পর্যবেক্ষণ করা যাবে।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.17689,
+              0.88752,
+              0.24609
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তত্ত্ব : পোলার দ্রব পোলার দ্রাবকে এবং অপোলার দ্রব অপোলার দ্রাবকে দ্রবীভূত হয়ে থাকে।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.17689,
+              0.88752,
+              0.24609
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রয়োজনীয় রাসায়নিক উপকরণ: কেরোসিন, পাতিত পানি ও খাদ্য লবণ (NaCl)।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.44116,
+              0.8876,
+              0.56427
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পাত্র B যার মধ্যে কেরোসিন তেল আছে সেক্ষেত্রে খাদ্য লবণ দ্রবীভূত না হয়ে পাত্রের নিচে জমা হয়ে আছে।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.44116,
+              0.8876,
+              0.56427
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কেরোসিনের মধ্যে অণুগুলোর কোনো প্রান্ত সৃষ্টি হয় না যার কারণে ধনাত্নক ও ঋণাত্নক প্রান্ত বিশিষ্ট আয়নিক যৌগ খাদ্য লবণ (NaCl) দ্রবীভূত হয় না।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.56742,
+              0.88761,
+              0.62172
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "এ কারণে পানির অণুর এক প্রান্তে আংশিক ধনাত্নক এবং অপর প্রান্ত আংশিক ঋণাত্নক হয়।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.14379,
+              0.62424,
+              0.88759,
+              0.69306
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচে পরীক্ষার সাহায্যে পানিতে যে ডাইপোল বিদ্যমান তা পর্যবেক্ষণ করা যাবে।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.17689,
+              0.88752,
+              0.24609
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তত্ত্ব : পোলার দ্রব পোলার দ্রাবকে এবং অপোলার দ্রব অপোলার দ্রাবকে দ্রবীভূত হয়ে থাকে।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.17689,
+              0.88752,
+              0.24609
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রয়োজনীয় রাসায়নিক উপকরণ: কেরোসিন, পাতিত পানি ও খাদ্য লবণ (NaCl)।",
+            "pdf_page": 363,
+            "bbox_normalized": [
+              0.11765,
+              0.44116,
+              0.8876,
+              0.56427
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "আকর্ষণে polarization ভূমিকা রাখে।"
+      ],
+      "memory_cue": "আকর্ষণে polarization ভূমিকা রাখে।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Existence of dipole of water is proved by experiment",
+      "overview_en": "Polar molecules of water can experience a net force in an unequal electric field.",
+      "memory_cue_en": "Polarization plays a role in attraction.",
+      "description_blocks_en": [
+        {
+          "text": "Narrow stream curves near the affected bar are consistent with display polarity. Transfer of charge from bar to water must occur—it does not.",
+          "pdf_page": 363,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_7_recall01",
+          "question": "Why is there a net dipole in water molecules?",
+          "answer": "By matching the bent conformation and the polarity of the O–H bond."
+        }
+      ]
+    },
+    {
+      "number": "9.8",
+      "title": "ক্যালরিমিতিক পদ্ধতিতে অক্সালিক এসিডের দ্রবণ তাপ নির্ণয়",
+      "printed_page": 354,
+      "toc_pdf_page": 8,
+      "pdf_page_start": 364,
+      "heading_line": 3,
+      "heading_bbox": [
+        0.12745,
+        0.13838,
+        0.24822,
+        0.16111
+      ],
+      "boundary_status": "heading_located_in_pdf_text",
+      "chapter_id": "hsc_bou_chemistry_paper_1_bn_ch09",
+      "lesson_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_8",
+      "pdf_page_end": 365,
+      "overview": "দ্রবণ তৈরির তাপপরিবর্তন calorimeter-এ তাপমাত্রা বদল থেকে পাওয়া যায়।",
+      "description_blocks": [
+        {
+          "text": "দ্রবণ ও পাত্রের heat capacity ধরো। পরিবেশে তাপক্ষয় ও দ্রবীভূত মোল দিয়ে প্রতি মোল enthalpy হিসাব করা হয়।",
+          "pdf_page": 364,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "নমুনার তাপ ও পরিবেশের তাপের চিহ্ন বিপরীত।",
+          "pdf_page": 364,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_8_recall01",
+          "question": "দ্রবণ ঠান্ডা হলে প্রক্রিয়াটি সাধারণত কেমন?",
+          "answer": "তাপহারী, উপযুক্ত পরীক্ষাশর্তে।",
+          "source_pdf_page": 364,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "hsc_bou_chemistry_paper_1_bn_ch09_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0364.webp",
+      "source_pdf_pages": [
+        364
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "hsc_bou_chemistry_paper_1_bn_eq_p0364_01",
+        "hsc_bou_chemistry_paper_1_bn_eq_p0364_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তত্ত্ব : এক মোল পরিমাণ দ্রবকে পর্যাপ্ত পরিমাণ দ্রাবকে দ্রবীভূত করলে যে তাপ শোষিত বা উদগিরিত হয়, তাকে ঐ দ্রব্যের দ্রবণ তাপ বলে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.1779,
+              0.88762,
+              0.28207
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখন ওজন করা 12.6 g অক্সালিক এসিড বিকারের পানিতে যোগ করে গ্লাস রড দিয়ে নেড়ে দ্রবীভূত করা হয়।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.45783,
+              0.88643,
+              0.53288
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখন একটি থার্মোমিটার স্ট্যান্ড থেকে সুতা দিয়ে ঝুলিয়ে ঐ বিকারের পানিতে ডুবানো হয়।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.42285,
+              0.85906,
+              0.4767
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক মোল অক্সালিক এসিডকে পর্যাপ্ত পরিমাণ পানিতে দ্রবীভূত করে এক কিলোগ্রাম দ্রবণ তৈরির বেলায় প্রতি ডিগ্রী সেলসিয়াস তাপমাত্রার পরিবর্তনের জন্য এক কিলো ক্যালরি অর্থাৎ 4.2 কিলোজুল (4.2 kJ) তাপের পরিবর্তন ঘটে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.1779,
+              0.88762,
+              0.28207
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রয়োজনীয় রাসায়নিক উপকরণ: অক্সালিক এসিড (C2H2O4. 2H2O) ও পানি।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.32689,
+              0.57716,
+              0.36351
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "প্রয়োজনীয় যন্ত্রপাতি: একটি বিকার (250 mL), থার্মোমিটার, স্ট্যান্ড ইত্যাদি।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.32689,
+              0.57716,
+              0.36351
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তত্ত্ব : এক মোল পরিমাণ দ্রবকে পর্যাপ্ত পরিমাণ দ্রাবকে দ্রবীভূত করলে যে তাপ শোষিত বা উদগিরিত হয়, তাকে ঐ দ্রব্যের দ্রবণ তাপ বলে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.1779,
+              0.88762,
+              0.28207
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখন ওজন করা 12.6 g অক্সালিক এসিড বিকারের পানিতে যোগ করে গ্লাস রড দিয়ে নেড়ে দ্রবীভূত করা হয়।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.45783,
+              0.88643,
+              0.53288
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এখন একটি থার্মোমিটার স্ট্যান্ড থেকে সুতা দিয়ে ঝুলিয়ে ঐ বিকারের পানিতে ডুবানো হয়।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.42285,
+              0.85906,
+              0.4767
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "এক মোল অক্সালিক এসিডকে পর্যাপ্ত পরিমাণ পানিতে দ্রবীভূত করে এক কিলোগ্রাম দ্রবণ তৈরির বেলায় প্রতি ডিগ্রী সেলসিয়াস তাপমাত্রার পরিবর্তনের জন্য এক কিলো ক্যালরি অর্থাৎ 4.2 কিলোজুল (4.2 kJ) তাপের পরিবর্তন ঘটে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.1779,
+              0.88762,
+              0.28207
+            ],
+            "score": 5,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তত্ত্ব : এক মোল পরিমাণ দ্রবকে পর্যাপ্ত পরিমাণ দ্রাবকে দ্রবীভূত করলে যে তাপ শোষিত বা উদগিরিত হয়, তাকে ঐ দ্রব্যের দ্রবণ তাপ বলে।",
+            "pdf_page": 364,
+            "bbox_normalized": [
+              0.11765,
+              0.1779,
+              0.88762,
+              0.28207
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "নমুনার তাপ ও পরিবেশের তাপের চিহ্ন বিপরীত।"
+      ],
+      "memory_cue": "নমুনার তাপ ও পরিবেশের তাপের চিহ্ন বিপরীত।",
+      "formula_ids": [
+        "specific_heat"
+      ],
+      "external_reference_ids": [],
+      "title_en": "Determination of heat of solution of oxalic acid by calorimetric method",
+      "overview_en": "দ্রবণ তৈরির তাপপরিবর্তন calorimeter-এ তাপমাত্রা বদল থেকে পাওয়া যায়।",
+      "memory_cue_en": "The temperature of the sample and the temperature of the environment are opposite in sign.",
+      "description_blocks_en": [
+        {
+          "text": "Find the heat capacity of the solution and the container. Enthalpy per mole is calculated by giving the temperature and moles dissolved in the environment.",
+          "pdf_page": 364,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_1_bn_lesson_9_8_recall01",
+          "question": "How does the process usually work when the solution is cooled?",
+          "answer": "Thermal, under suitable test conditions."
+        }
+      ]
+    }
+  ]
+}

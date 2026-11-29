@@ -6,6 +6,7 @@
   "pdf_page_end": 286,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "জীবের বংশগতি ও জৈব অভিব্যক্তি",
   "book_id": "ssc_biology_bn_2026",
   "lessons": [
     {
@@ -285,7 +286,25 @@
       "formula_ids": [
         "punnett"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Heredity of organisms",
+      "overview_en": "Heredity is the transmission of genetic information from parent to offspring.",
+      "memory_cue_en": "DNA → জিন → অ্যালিলের সমন্বয় → বৈশিষ্ট্য।",
+      "description_blocks_en": [
+        {
+          "text": "DNA-র কার্যকরী অংশ জিন; জিনের বিকল্প রূপ অ্যালিল। জিনোটাইপ তথ্যের সমন্বয় এবং ফিনোটাইপ বৈশিষ্ট্যের প্রকাশ, যাতে পরিবেশও প্রভাব ফেলতে পারে।",
+          "pdf_page": 261,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_12_1_recall01",
+          "question": "What is the relationship between genes and alleles?",
+          "answer": "Alleles are alternative forms of the same gene."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_12_2",
@@ -494,7 +513,25 @@
       ],
       "memory_cue": "শুক্রাণুর X বা Y সাধারণ ক্রোমোসোমীয় সমন্বয় নির্ধারণ করে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Human gender determination",
+      "overview_en": "The normal XX/XY system in humans results in the combination of sex chromosomes at fertilization.",
+      "memory_cue_en": "The X or Y of the sperm determines the normal chromosomal combination.",
+      "description_blocks_en": [
+        {
+          "text": "ডিম্বাণু সাধারণত X এবং শুক্রাণু X অথবা Y বহন করে। ফলে সাধারণ প্রত্যাশায় XX ও XY-এর সম্ভাবনা সমান; এটি ব্যক্তিভিত্তিক নিশ্চয়তা নয়।",
+          "pdf_page": 270,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_12_2_recall01",
+          "question": "In general system Y chromosome comes from which gamete?",
+          "answer": "from sperm."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_12_3",
@@ -743,7 +780,25 @@
       ],
       "memory_cue": "প্রচ্ছন্ন অ্যালিলের প্রকাশ ক্রোমোসোমীয় সমন্বয়নির্ভর।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Genetic disorders or hereditary abnormalities",
+      "overview_en": "জিন বা ক্রোমোসোমের পরিবর্তনে কিছু বংশগত অবস্থা তৈরি হয়।",
+      "memory_cue_en": "Expression of recessive alleles depends on chromosomal coordination.",
+      "description_blocks_en": [
+        {
+          "text": "X-সংযুক্ত প্রচ্ছন্ন বৈশিষ্ট্যে এক X-যুক্ত ব্যক্তির ক্ষেত্রে একটি পরিবর্তিত অ্যালিলেই প্রকাশ হতে পারে। দুই X-যুক্ত ব্যক্তিও আক্রান্ত হতে পারেন; শুধু বাহকই হন—এ ধারণা ভুল।",
+          "pdf_page": 272,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_12_3_recall01",
+          "question": "X-সংযুক্ত প্রচ্ছন্ন বৈশিষ্ট্য কি নারীতে অসম্ভব?",
+          "answer": "No; May be expressed in combination with appropriate alleles."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_biology_bn_2026_lesson_12_4",
@@ -978,7 +1033,25 @@
       ],
       "memory_cue": "নির্বাচন জনসংখ্যায় কাজের ফল জমায়; প্রয়োজনমতো হঠাৎ বৈশিষ্ট্য বানায় না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Biological expression theory",
+      "overview_en": "বিবর্তন প্রজন্ম ধরে জনসংখ্যার বংশগত বৈশিষ্ট্যের পরিবর্তন।",
+      "memory_cue_en": "Selection accumulates the results of work in the population; Does not create sudden features as needed.",
+      "description_blocks_en": [
+        {
+          "text": "Variation, heredity and differences in reproductive success are the basis of natural selection. Fossils and other evidence reveal long-term changes and common progenitors.",
+          "pdf_page": 275,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_biology_bn_2026_lesson_12_4_recall01",
+          "question": "প্রাকৃতিক নির্বাচনে কোন বৈশিষ্ট্য ছড়াতে পারে?",
+          "answer": "পরিবেশে বেঁচে থাকা ও প্রজননে সুবিধাদায়ক বংশগত বৈশিষ্ট্য।"
+        }
+      ]
     }
   ]
 }

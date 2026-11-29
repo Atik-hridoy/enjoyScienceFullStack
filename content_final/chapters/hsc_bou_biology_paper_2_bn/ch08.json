@@ -6,6 +6,7 @@
   "pdf_page_end": 217,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "মানব শারীরতত্ত্ব: সমন্বয় ও নিঃসরণ",
   "book_id": "hsc_bou_biology_paper_2_bn",
   "lessons": [
     {
@@ -274,7 +275,25 @@
       ],
       "memory_cue": "সংবেদী = কেন্দ্রমুখী; চেষ্টীয় = কেন্দ্র থেকে কার্যকর অঙ্গে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Types of nervous system",
+      "overview_en": "The nervous system receives, coordinates and reacts quickly to signals.",
+      "memory_cue_en": "Sensory = centripetal; Chestiya = from the center to the effective organ.",
+      "description_blocks_en": [
+        {
+          "text": "কেন্দ্রীয় অংশ মস্তিষ্ক ও সুষুম্নাকাণ্ড; প্রান্তীয় অংশ স্নায়ু ও গ্যাংলিয়া। সংবেদী পথে তথ্য কেন্দ্রে আসে, চেষ্টীয় পথে নির্দেশ যায়। স্বায়ত্তশাসিত অংশে সিমপ্যাথেটিক ও প্যারাসিমপ্যাথেটিক কার্যক্রমের সমন্বয় থাকে।",
+          "pdf_page": 193,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_8_1_recall01",
+          "question": "Are all reflex decisions made in the conscious brain?",
+          "answer": "No; Spinal cord or brainstem circuits can also rapidly adapt."
+        }
+      ]
     },
     {
       "number": "8.2",
@@ -524,7 +543,25 @@
       ],
       "memory_cue": "প্রতিটি স্নায়ুর নামের সঙ্গে নম্বর, প্রধান কাজ ও বিস্তার জুড়ে পড়ো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বিভিন্ন প্রকার করোটিক স্নায়ু, নাম, উৎপত্তি, বিস্তার ও কাজ",
+      "overview_en": "মানুষের বারো জোড়া করোটিক স্নায়ু সংবেদী, চেষ্টীয় অথবা মিশ্র কাজ করে।",
+      "memory_cue_en": "প্রতিটি স্নায়ুর নামের সঙ্গে নম্বর, প্রধান কাজ ও বিস্তার জুড়ে পড়ো।",
+      "description_blocks_en": [
+        {
+          "text": "Associated with olfactory smell, optic vision, vestibulocochlear hearing-balance. Trigeminal mouth sensation and mastication, facial expression, vagus participates in many internal organ functions. Most connections are in the brainstem.",
+          "pdf_page": 199,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_8_2_recall01",
+          "question": "What is the main function of the optic and vestibulocochlear nerves?",
+          "answer": "যথাক্রমে দৃষ্টি এবং শ্রবণ-ভারসাম্য।"
+        }
+      ]
     },
     {
       "number": "8.3",
@@ -775,7 +812,25 @@
       ],
       "memory_cue": "রেটিনায় প্রতিবিম্ব, মস্তিষ্কে তার ব্যাখ্যা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "চোখের গঠন ও কাজ",
+      "overview_en": "The eye focuses light on the retina to generate nerve signals.",
+      "memory_cue_en": "রেটিনায় প্রতিবিম্ব, মস্তিষ্কে তার ব্যাখ্যা।",
+      "description_blocks_en": [
+        {
+          "text": "কর্নিয়া ও লেন্স আলোকপ্রতিসরণে, আইরিস আলোর প্রবেশ নিয়ন্ত্রণে এবং রড-কোন আলোকসংবেদনে কাজ করে। সিলিয়ারি পেশির প্রভাবে লেন্সের আকৃতি বদলে উপযোজন হয়; অপটিক স্নায়ু সংকেত মস্তিষ্কে নেয়।",
+          "pdf_page": 203,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_8_3_recall01",
+          "question": "What is the main difference between rod and cone?",
+          "answer": "রড কম আলোয় সংবেদনশীল; কোন উজ্জ্বল আলোয় রং ও সূক্ষ্মতা শনাক্তে গুরুত্বপূর্ণ।"
+        }
+      ]
     },
     {
       "number": "8.4",
@@ -1024,7 +1079,25 @@
       ],
       "memory_cue": "ককলিয়া শ্রবণ; অর্ধবৃত্তাকার নালি ও অটোলিথ অঙ্গ ভারসাম্য।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Structure and function of Karna",
+      "overview_en": "কর্ণ শ্রবণ ও ভারসাম্যের পৃথক সংবেদনযন্ত্র বহন করে।",
+      "memory_cue_en": "Cochlear hearing; Semicircular canals and otolith organ balance.",
+      "description_blocks_en": [
+        {
+          "text": "Collects external words; The middle ear bone transmits vibrations to the inner ear. Cochlear hair cells convert vibrations into nerve signals; The vestibular organ senses the acceleration and position of the head.",
+          "pdf_page": 208,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_8_4_recall01",
+          "question": "কানের পর্দার কম্পন থেকে স্নায়ুসংকেত কোথায় তৈরি হয়?",
+          "answer": "through cochlear hair cells."
+        }
+      ]
     },
     {
       "number": "8.5",
@@ -1253,7 +1326,25 @@
       ],
       "memory_cue": "হরমোন রক্তে ছড়ালেও সব কোষে একই কাজ করে না।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Chemical coordination – Name, location, secretion and function of endocrine glands",
+      "overview_en": "অন্তঃক্ষরা গ্রন্থির হরমোন রক্তের মাধ্যমে লক্ষ্যকোষের কাজ নিয়ন্ত্রণ করে।",
+      "memory_cue_en": "হরমোন রক্তে ছড়ালেও সব কোষে একই কাজ করে না।",
+      "description_blocks_en": [
+        {
+          "text": "পিটুইটারি বিভিন্ন গ্রন্থিকে প্রভাবিত করে, থাইরয়েড বিপাকে, ইনসুলিন-গ্লুকাগন রক্তশর্করায় এবং অ্যাড্রিনাল হরমোন চাপের সাড়ায় ভূমিকা রাখে। লক্ষ্যকোষে উপযুক্ত রিসেপ্টর ও ফিডব্যাক নিয়ন্ত্রণ গুরুত্বপূর্ণ।",
+          "pdf_page": 211,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_biology_paper_2_bn_lesson_8_5_recall01",
+          "question": "What is the main relationship between insulin and glucagon?",
+          "answer": "have opposite but synergistic effects on blood glucose control."
+        }
+      ]
     }
   ]
 }

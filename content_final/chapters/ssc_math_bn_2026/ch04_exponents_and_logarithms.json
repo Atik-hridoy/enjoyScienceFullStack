@@ -1,0 +1,1104 @@
+{
+  "chapter_id": "ssc_math_bn_2026_ch04",
+  "number": "4",
+  "title": "সূচক ও লগারিদম",
+  "pdf_page_start": 80,
+  "pdf_page_end": 97,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "title_en": "Exponents and Logarithms",
+  "key_formulas": [
+    "a^m \\cdot a^n = a^{m+n},\\; \\frac{a^m}{a^n} = a^{m-n},\\; (a^m)^n = a^{mn},\\; a^0 = 1",
+    "\\log_a(MN) = \\log_a M + \\log_a N,\\; \\log_a\\left(\\frac{M}{N}\\right) = \\log_a M - \\log_a N,\\; \\log_a(M^r) = r\\log_a M"
+  ],
+  "book_id": "ssc_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_math_bn_2026_ch04_concept01",
+      "chapter_id": "ssc_math_bn_2026_ch04",
+      "number": "4.1",
+      "title": "সূচকের নিয়মাবলি",
+      "pdf_page_start": 81,
+      "heading_line": 18,
+      "heading_bbox": [
+        0.10207,
+        0.63053,
+        0.42069,
+        0.65263
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 87,
+      "overview": "একই ভিত্তির ঘাতের গুণ, ভাগ ও ঘাতের আলাদা নিয়ম আছে।",
+      "description_blocks": [
+        {
+          "text": "গুণে সূচক যোগ, ভাগে বিয়োগ এবং ঘাতের ঘাতে গুণ হয়। শূন্য বা ঋণাত্মক সূচকে অশূন্য ভিত্তির শর্ত ভুলবে না।",
+          "pdf_page": 81,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "aᵐaⁿ=aᵐ⁺ⁿ।",
+          "pdf_page": 81,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch04_concept01_recall01",
+          "question": "a⁻² কী?",
+          "answer": "১/a², a≠০।",
+          "source_pdf_page": 81,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0081.webp",
+      "source_pdf_pages": [
+        81,
+        82
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0081_01",
+        "ssc_math_bn_2026_eq_p0081_02",
+        "ssc_math_bn_2026_eq_p0082_01",
+        "ssc_math_bn_2026_eq_p0082_02",
+        "ssc_math_bn_2026_eq_p0082_03",
+        "ssc_math_bn_2026_eq_p0083_01",
+        "ssc_math_bn_2026_eq_p0083_02",
+        "ssc_math_bn_2026_eq_p0083_03",
+        "ssc_math_bn_2026_eq_p0084_01",
+        "ssc_math_bn_2026_eq_p0084_02",
+        "ssc_math_bn_2026_eq_p0084_03",
+        "ssc_math_bn_2026_eq_p0084_04",
+        "ssc_math_bn_2026_eq_p0085_01",
+        "ssc_math_bn_2026_eq_p0085_02",
+        "ssc_math_bn_2026_eq_p0086_01",
+        "ssc_math_bn_2026_eq_p0086_02",
+        "ssc_math_bn_2026_eq_p0087_01",
+        "ssc_math_bn_2026_eq_p0087_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সূচকে সুত্রাবলির প্রয়োগ ক্ষেত্র সকল পূর্ণসংখ্যা সম্প্রসারণের লক্ষ্যে ৫০ এবং a” (যেখানে ॥ স্বাভাবিক সংখ্যা) এর সংজ্ঞা দেয়া প্রয়োজন।",
+            "pdf_page": 82,
+            "bbox_normalized": [
+              0.10276,
+              0.75474,
+              0.89862,
+              0.79684
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সূচকে সুত্রাবলির প্রয়োগ ক্ষেত্র সকল পূর্ণসংখ্যা সম্প্রসারণের লক্ষ্যে ৫০ এবং a” (যেখানে ॥ স্বাভাবিক সংখ্যা) এর সংজ্ঞা দেয়া প্রয়োজন।",
+            "pdf_page": 82,
+            "bbox_normalized": [
+              0.10276,
+              0.75474,
+              0.89862,
+              0.79684
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "aᵐaⁿ=aᵐ⁺ⁿ।"
+      ],
+      "memory_cue": "aᵐaⁿ=aᵐ⁺ⁿ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Index rules",
+      "overview_en": "Multiplication, division and exponentiation of the same base have different rules.",
+      "memory_cue_en": "aᵐaⁿ=aᵐ⁺ⁿ।",
+      "description_blocks_en": [
+        {
+          "text": "গুণে সূচক যোগ, ভাগে বিয়োগ এবং ঘাতের ঘাতে গুণ হয়। শূন্য বা ঋণাত্মক সূচকে অশূন্য ভিত্তির শর্ত ভুলবে না।",
+          "pdf_page": 81,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch04_concept01_recall01",
+          "question": "What is a⁻²?",
+          "answer": "1/a², a≠0."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Laws of Indices",
+            "bn": "সূচকের নিয়মাবলি"
+          },
+          "expression": "a^m \\cdot a^n = a^{m+n},\\; \\frac{a^m}{a^n} = a^{m-n},\\; (a^m)^n = a^{mn},\\; a^0 = 1",
+          "breakdown": [
+            {
+              "symbol": "a \\neq 0",
+              "meaning": {
+                "en": "Base",
+                "bn": "ভিত্তি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Laws of Logarithms",
+            "bn": "লগারিদমের নিয়মাবলি"
+          },
+          "expression": "\\log_a(MN) = \\log_a M + \\log_a N,\\; \\log_a\\left(\\frac{M}{N}\\right) = \\log_a M - \\log_a N,\\; \\log_a(M^r) = r\\log_a M",
+          "breakdown": [
+            {
+              "symbol": "a > 0, a \\neq 1",
+              "meaning": {
+                "en": "Logarithm base",
+                "bn": "লগারিদমের ভিত্তি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch04_concept01_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-4.2",
+          "statement": {
+            "bn": "মান নির্ণয় করো: log₂(32) + log₃(81) - log₁₀(100)।",
+            "en": "Evaluate log₂(32) + log₃(81) - log₁₀(100)."
+          },
+          "hint": {
+            "bn": "log_a(aⁿ) = n সূত্র প্রয়োগ করো।",
+            "en": "Apply log_a(aⁿ) = n."
+          },
+          "solution_steps": {
+            "bn": [
+              "log₂(2⁵) + log₃(3⁴) - log₁₀(10²) = 5 + 4 - 2 = 7"
+            ],
+            "en": [
+              "log₂(2⁵) + log₃(3⁴) - log₁₀(10²) = 5 + 4 - 2 = 7"
+            ]
+          },
+          "answer": {
+            "bn": "7",
+            "en": "7"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch04_concept02",
+      "chapter_id": "ssc_math_bn_2026_ch04",
+      "number": "4.2",
+      "title": "মূলদ সূচক",
+      "pdf_page_start": 80,
+      "heading_line": 0,
+      "heading_bbox": null,
+      "boundary_status": "chapter_level_concept_anchor",
+      "pdf_page_end": 97,
+      "overview": "মূলদ সূচক মূল ও ঘাতকে এক প্রকাশে যুক্ত করে।",
+      "description_blocks": [
+        {
+          "text": "a¹/ⁿ n-তম মূল নির্দেশ করে। বাস্তব সংখ্যায় জোড় মূলের নিচে ঋণাত্মক মান গ্রহণযোগ্য নয়; সাধারণ ঘাতের নিয়মের ডোমেন দেখো।",
+          "pdf_page": 80,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "মূল নেওয়ার বাস্তব ডোমেন আগে।",
+          "pdf_page": 80,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [
+        {
+          "text": "৯ মূলদ সূচক ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 80
+        },
+        {
+          "text": "৯ সূচকের নিয়মাবলি বর্ণনা ও তা প্রয়োগ করে সমস্যার সমাধান করতে পারবে;",
+          "pdf_page": 80
+        },
+        {
+          "text": "1 তম মূল ও মূলদ ভগ্নাংশ সুচক ব্যাখ্যা করতে পারবে এবং? তম মূলকে সূচক আকারে প্রকাশ",
+          "pdf_page": 80
+        },
+        {
+          "text": "লগারিদম ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 80
+        },
+        {
+          "text": "লগারিদমের সূত্রাবলি প্রমাণ ও প্রয়োগ করতে পারবে;",
+          "pdf_page": 80
+        },
+        {
+          "text": "সাধারণ লগারিদম ও স্বাভাবিক লগারিদম ব্যাখ্যা করতে পারবে ;",
+          "pdf_page": 80
+        },
+        {
+          "text": "সংখ্যার বৈজ্ঞানিক রূপ ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 80
+        },
+        {
+          "text": "সাধারণ লগারিদমের পূর্ণক ও অংশক ব্যাখ্যা করতে পারবে;",
+          "pdf_page": 80
+        }
+      ],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch04_concept02_recall01",
+          "question": "১৬¹/² কত?",
+          "answer": "প্রধান বর্গমূল ৪।",
+          "source_pdf_page": 80,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0080.webp",
+      "source_pdf_pages": [
+        80,
+        81,
+        87,
+        92
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0081_01",
+        "ssc_math_bn_2026_eq_p0081_02",
+        "ssc_math_bn_2026_eq_p0082_01",
+        "ssc_math_bn_2026_eq_p0082_02",
+        "ssc_math_bn_2026_eq_p0082_03",
+        "ssc_math_bn_2026_eq_p0083_01",
+        "ssc_math_bn_2026_eq_p0083_02",
+        "ssc_math_bn_2026_eq_p0083_03",
+        "ssc_math_bn_2026_eq_p0084_01",
+        "ssc_math_bn_2026_eq_p0084_02",
+        "ssc_math_bn_2026_eq_p0084_03",
+        "ssc_math_bn_2026_eq_p0084_04",
+        "ssc_math_bn_2026_eq_p0085_01",
+        "ssc_math_bn_2026_eq_p0085_02",
+        "ssc_math_bn_2026_eq_p0086_01",
+        "ssc_math_bn_2026_eq_p0086_02",
+        "ssc_math_bn_2026_eq_p0087_01",
+        "ssc_math_bn_2026_eq_p0087_02",
+        "ssc_math_bn_2026_eq_p0088_01",
+        "ssc_math_bn_2026_eq_p0089_01",
+        "ssc_math_bn_2026_eq_p0090_01",
+        "ssc_math_bn_2026_eq_p0090_02",
+        "ssc_math_bn_2026_eq_p0090_03",
+        "ssc_math_bn_2026_eq_p0091_01",
+        "ssc_math_bn_2026_eq_p0091_02",
+        "ssc_math_bn_2026_eq_p0092_01",
+        "ssc_math_bn_2026_eq_p0093_01",
+        "ssc_math_bn_2026_eq_p0093_02",
+        "ssc_math_bn_2026_eq_p0094_01",
+        "ssc_math_bn_2026_eq_p0094_02",
+        "ssc_math_bn_2026_eq_p0095_01",
+        "ssc_math_bn_2026_eq_p0095_02",
+        "ssc_math_bn_2026_eq_p0095_03",
+        "ssc_math_bn_2026_eq_p0096_01",
+        "ssc_math_bn_2026_eq_p0096_02",
+        "ssc_math_bn_2026_eq_p0097_01",
+        "ssc_math_bn_2026_eq_p0097_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তাছাড়া সূচকের মাধ্যমেই সংখ্যার বৈজ্ঞানিক বা আদর্শ রূপ প্রকাশ করা হয়।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.1,
+              0.34158,
+              0.9,
+              0.43579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে সেটা মাধ্যমিক স্তরের পাঠ্যসূচি বহির্ভূত বলে এখানে আর আলোচনা করা হয়নি।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.09931,
+              0.51632,
+              0.89931,
+              0.61263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুচকীয় রাশির মান বের করতে লগারিদম (Logarithms) ব্যবহার করা হয়।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.09931,
+              0.14421,
+              0.89793,
+              0.21263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাঁর এই লগারিদমকে নেপিরিয়ান লগারিদম বা ০ ভিত্তিক লগারিদম বা ogy লগারিদমও বলা হয়।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.11655,
+              0.70579,
+              0.90069,
+              0.79947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাঁর এই লগারিদমকে ব্রিগস লগারিদম বা 10 ভিত্তিক লগারিদম বা ব্যাবহারিক লগারিদমও বলা হয়।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.12069,
+              0.80737,
+              0.89724,
+              0.90105
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রষ্টব্য: লগারিদমের ভিত্তির উল্লেখ না থাকলে রাশির (বীজগণিতীয়) ক্ষেত্রে ৫ কে এবং সংখ্যার ক্ষেত্রে 10 কে ভিত্তি হিসেবে ধরা হয়।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.10276,
+              0.90579,
+              0.89862,
+              0.95263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তাছাড়া সূচকের মাধ্যমেই সংখ্যার বৈজ্ঞানিক বা আদর্শ রূপ প্রকাশ করা হয়।",
+            "pdf_page": 80,
+            "bbox_normalized": [
+              0.1,
+              0.34158,
+              0.9,
+              0.43579
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে সেটা মাধ্যমিক স্তরের পাঠ্যসূচি বহির্ভূত বলে এখানে আর আলোচনা করা হয়নি।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.09931,
+              0.51632,
+              0.89931,
+              0.61263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুচকীয় রাশির মান বের করতে লগারিদম (Logarithms) ব্যবহার করা হয়।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.09931,
+              0.14421,
+              0.89793,
+              0.21263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাঁর এই লগারিদমকে নেপিরিয়ান লগারিদম বা ০ ভিত্তিক লগারিদম বা ogy লগারিদমও বলা হয়।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.11655,
+              0.70579,
+              0.90069,
+              0.79947
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "তবে সেটা মাধ্যমিক স্তরের পাঠ্যসূচি বহির্ভূত বলে এখানে আর আলোচনা করা হয়নি।",
+            "pdf_page": 81,
+            "bbox_normalized": [
+              0.09931,
+              0.51632,
+              0.89931,
+              0.61263
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "মূল নেওয়ার বাস্তব ডোমেন আগে।"
+      ],
+      "memory_cue": "মূল নেওয়ার বাস্তব ডোমেন আগে।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "rational index",
+      "overview_en": "মূলদ সূচক মূল ও ঘাতকে এক প্রকাশে যুক্ত করে।",
+      "memory_cue_en": "মূল নেওয়ার বাস্তব ডোমেন আগে।",
+      "description_blocks_en": [
+        {
+          "text": "a¹/ⁿ n-তম মূল নির্দেশ করে। বাস্তব সংখ্যায় জোড় মূলের নিচে ঋণাত্মক মান গ্রহণযোগ্য নয়; সাধারণ ঘাতের নিয়মের ডোমেন দেখো।",
+          "pdf_page": 80,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch04_concept02_recall01",
+          "question": "১৬¹/² কত?",
+          "answer": "Principal square root 4."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Laws of Logarithms",
+            "bn": "লগারিদমের নিয়মাবলি"
+          },
+          "expression": "\\log_a(MN) = \\log_a M + \\log_a N,\\; \\log_a\\left(\\frac{M}{N}\\right) = \\log_a M - \\log_a N,\\; \\log_a(M^r) = r\\log_a M",
+          "breakdown": [
+            {
+              "symbol": "a > 0, a \\neq 1",
+              "meaning": {
+                "en": "Logarithm base",
+                "bn": "লগারিদমের ভিত্তি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Laws of Indices",
+            "bn": "সূচকের নিয়মাবলি"
+          },
+          "expression": "a^m \\cdot a^n = a^{m+n},\\; \\frac{a^m}{a^n} = a^{m-n},\\; (a^m)^n = a^{mn},\\; a^0 = 1",
+          "breakdown": [
+            {
+              "symbol": "a \\neq 0",
+              "meaning": {
+                "en": "Base",
+                "bn": "ভিত্তি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch04_concept02_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-4.2",
+          "statement": {
+            "bn": "মান নির্ণয় করো: log₂(32) + log₃(81) - log₁₀(100)।",
+            "en": "Evaluate log₂(32) + log₃(81) - log₁₀(100)."
+          },
+          "hint": {
+            "bn": "log_a(aⁿ) = n সূত্র প্রয়োগ করো।",
+            "en": "Apply log_a(aⁿ) = n."
+          },
+          "solution_steps": {
+            "bn": [
+              "log₂(2⁵) + log₃(3⁴) - log₁₀(10²) = 5 + 4 - 2 = 7"
+            ],
+            "en": [
+              "log₂(2⁵) + log₃(3⁴) - log₁₀(10²) = 5 + 4 - 2 = 7"
+            ]
+          },
+          "answer": {
+            "bn": "7",
+            "en": "7"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch04_concept03",
+      "chapter_id": "ssc_math_bn_2026_ch04",
+      "number": "4.3",
+      "title": "লগারিদম ও তার নিয়ম",
+      "pdf_page_start": 92,
+      "heading_line": 16,
+      "heading_bbox": [
+        0.1,
+        0.61368,
+        0.60414,
+        0.64368
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 97,
+      "overview": "লগারিদম কোনো ভিত্তির প্রয়োজনীয় ঘাত জানায়।",
+      "description_blocks": [
+        {
+          "text": "logₐx=y মানে aʸ=x। বাস্তব লগে a>০, a≠১ ও x>০; যোগের ভেতরকে দুই লগে ভাঙার নিয়ম নেই।",
+          "pdf_page": 92,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "গুণফল → লগের যোগ; যোগফল নয়।",
+          "pdf_page": 92,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch04_concept03_recall01",
+          "question": "log₂৮ কত?",
+          "answer": "৩।",
+          "source_pdf_page": 92,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0092.webp",
+      "source_pdf_pages": [
+        92,
+        93,
+        95
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0092_01",
+        "ssc_math_bn_2026_eq_p0093_01",
+        "ssc_math_bn_2026_eq_p0093_02",
+        "ssc_math_bn_2026_eq_p0094_01",
+        "ssc_math_bn_2026_eq_p0094_02",
+        "ssc_math_bn_2026_eq_p0095_01",
+        "ssc_math_bn_2026_eq_p0095_02",
+        "ssc_math_bn_2026_eq_p0095_03",
+        "ssc_math_bn_2026_eq_p0096_01",
+        "ssc_math_bn_2026_eq_p0096_02",
+        "ssc_math_bn_2026_eq_p0097_01",
+        "ssc_math_bn_2026_eq_p0097_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "তাঁর এই লগারিদমকে নেপিরিয়ান লগারিদম বা ০ ভিত্তিক লগারিদম বা ogy লগারিদমও বলা হয়।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.11655,
+              0.70579,
+              0.90069,
+              0.79947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাঁর এই লগারিদমকে ব্রিগস লগারিদম বা 10 ভিত্তিক লগারিদম বা ব্যাবহারিক লগারিদমও বলা হয়।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.12069,
+              0.80737,
+              0.89724,
+              0.90105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রষ্টব্য: লগারিদমের ভিত্তির উল্লেখ না থাকলে রাশির (বীজগণিতীয়) ক্ষেত্রে ৫ কে এবং সংখ্যার ক্ষেত্রে 10 কে ভিত্তি হিসেবে ধরা হয়।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.10276,
+              0.90579,
+              0.89862,
+              0.95263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রষ্টব্য: নিচের ছক থেকে লক্ষ করি, প্রদত্ত সংখ্যার পূর্ণ অংশে যতগুলো অঙ্ক থাকবে, সংখ্যাটির লগারিদমের AS হবে সেই সংখ্যার চেয়ে 1 কম এবং তা হবে ধনাত্মক।",
+            "pdf_page": 93,
+            "bbox_normalized": [
+              0.10276,
+              0.47158,
+              0.89724,
+              0.54316
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "BS: এবার নিচের ছক থেকে লক্ষ করি, প্রদত্ত সংখ্যার পূর্ণ অংশ না থাকলে দশমিক বিন্দু ও এর পরের প্রথম সার্থক অঙ্কের মাঝে যতগুলো O HT) থাকবে, সংখ্যাটির লগারিদমের প্ণক হবে শূন্যের সংখ্যার চেয়ে 1 বেশি এবং তা হবে খণাত্মক।",
+            "pdf_page": 93,
+            "bbox_normalized": [
+              0.10069,
+              0.77053,
+              0.90069,
+              0.86632
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তবে একটি নির্দিষ্ট দশমিক স্থান পর্যন্ত অংশকের মান বের করা হয়।",
+            "pdf_page": 95,
+            "bbox_normalized": [
+              0.10069,
+              0.16474,
+              0.89862,
+              0.25842
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "তাঁর এই লগারিদমকে নেপিরিয়ান লগারিদম বা ০ ভিত্তিক লগারিদম বা ogy লগারিদমও বলা হয়।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.11655,
+              0.70579,
+              0.90069,
+              0.79947
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "তাঁর এই লগারিদমকে ব্রিগস লগারিদম বা 10 ভিত্তিক লগারিদম বা ব্যাবহারিক লগারিদমও বলা হয়।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.12069,
+              0.80737,
+              0.89724,
+              0.90105
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রষ্টব্য: লগারিদমের ভিত্তির উল্লেখ না থাকলে রাশির (বীজগণিতীয়) ক্ষেত্রে ৫ কে এবং সংখ্যার ক্ষেত্রে 10 কে ভিত্তি হিসেবে ধরা হয়।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.10276,
+              0.90579,
+              0.89862,
+              0.95263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দ্রষ্টব্য: নিচের ছক থেকে লক্ষ করি, প্রদত্ত সংখ্যার পূর্ণ অংশে যতগুলো অঙ্ক থাকবে, সংখ্যাটির লগারিদমের AS হবে সেই সংখ্যার চেয়ে 1 কম এবং তা হবে ধনাত্মক।",
+            "pdf_page": 93,
+            "bbox_normalized": [
+              0.10276,
+              0.47158,
+              0.89724,
+              0.54316
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "গুণফল → লগের যোগ; যোগফল নয়।"
+      ],
+      "memory_cue": "গুণফল → লগের যোগ; যোগফল নয়।",
+      "formula_ids": [
+        "log_product",
+        "log_change"
+      ],
+      "external_reference_ids": [],
+      "title_en": "লগারিদম ও তার নিয়ম",
+      "overview_en": "লগারিদম কোনো ভিত্তির প্রয়োজনীয় ঘাত জানায়।",
+      "memory_cue_en": "গুণফল → লগের যোগ; যোগফল নয়।",
+      "description_blocks_en": [
+        {
+          "text": "logₐx=y মানে aʸ=x। বাস্তব লগে a>০, a≠১ ও x>০; যোগের ভেতরকে দুই লগে ভাঙার নিয়ম নেই।",
+          "pdf_page": 92,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch04_concept03_recall01",
+          "question": "log₂৮ কত?",
+          "answer": "3."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Laws of Indices",
+            "bn": "সূচকের নিয়মাবলি"
+          },
+          "expression": "a^m \\cdot a^n = a^{m+n},\\; \\frac{a^m}{a^n} = a^{m-n},\\; (a^m)^n = a^{mn},\\; a^0 = 1",
+          "breakdown": [
+            {
+              "symbol": "a \\neq 0",
+              "meaning": {
+                "en": "Base",
+                "bn": "ভিত্তি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Laws of Logarithms",
+            "bn": "লগারিদমের নিয়মাবলি"
+          },
+          "expression": "\\log_a(MN) = \\log_a M + \\log_a N,\\; \\log_a\\left(\\frac{M}{N}\\right) = \\log_a M - \\log_a N,\\; \\log_a(M^r) = r\\log_a M",
+          "breakdown": [
+            {
+              "symbol": "a > 0, a \\neq 1",
+              "meaning": {
+                "en": "Logarithm base",
+                "bn": "লগারিদমের ভিত্তি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch04_concept03_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-4.2",
+          "statement": {
+            "bn": "মান নির্ণয় করো: log₂(32) + log₃(81) - log₁₀(100)।",
+            "en": "Evaluate log₂(32) + log₃(81) - log₁₀(100)."
+          },
+          "hint": {
+            "bn": "log_a(aⁿ) = n সূত্র প্রয়োগ করো।",
+            "en": "Apply log_a(aⁿ) = n."
+          },
+          "solution_steps": {
+            "bn": [
+              "log₂(2⁵) + log₃(3⁴) - log₁₀(10²) = 5 + 4 - 2 = 7"
+            ],
+            "en": [
+              "log₂(2⁵) + log₃(3⁴) - log₁₀(10²) = 5 + 4 - 2 = 7"
+            ]
+          },
+          "answer": {
+            "bn": "7",
+            "en": "7"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch04_concept04",
+      "chapter_id": "ssc_math_bn_2026_ch04",
+      "number": "4.4",
+      "title": "সাধারণ লগারিদম",
+      "pdf_page_start": 87,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.10069,
+        0.09684,
+        0.39034,
+        0.12632
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 97,
+      "overview": "সাধারণ লগারিদমের ভিত্তি ১০।",
+      "description_blocks": [
+        {
+          "text": "পূর্ণাংশ ও ভগ্নাংশের অর্থ বুঝে দশমিক স্থান বদলের প্রভাব দেখা যায়। ক্যালকুলেটর ব্যবহারেও আর্গুমেন্ট ধনাত্মক হতে হবে।",
+          "pdf_page": 87,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "১০-এর ঘাত দশমিক অবস্থান জানায়।",
+          "pdf_page": 87,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch04_concept04_recall01",
+          "question": "log₁₀১০০০ কত?",
+          "answer": "৩।",
+          "source_pdf_page": 87,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch04_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0087.webp",
+      "source_pdf_pages": [
+        87,
+        92
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0087_01",
+        "ssc_math_bn_2026_eq_p0087_02",
+        "ssc_math_bn_2026_eq_p0088_01",
+        "ssc_math_bn_2026_eq_p0089_01",
+        "ssc_math_bn_2026_eq_p0090_01",
+        "ssc_math_bn_2026_eq_p0090_02",
+        "ssc_math_bn_2026_eq_p0090_03",
+        "ssc_math_bn_2026_eq_p0091_01",
+        "ssc_math_bn_2026_eq_p0091_02",
+        "ssc_math_bn_2026_eq_p0092_01",
+        "ssc_math_bn_2026_eq_p0093_01",
+        "ssc_math_bn_2026_eq_p0093_02",
+        "ssc_math_bn_2026_eq_p0094_01",
+        "ssc_math_bn_2026_eq_p0094_02",
+        "ssc_math_bn_2026_eq_p0095_01",
+        "ssc_math_bn_2026_eq_p0095_02",
+        "ssc_math_bn_2026_eq_p0095_03",
+        "ssc_math_bn_2026_eq_p0096_01",
+        "ssc_math_bn_2026_eq_p0096_02",
+        "ssc_math_bn_2026_eq_p0097_01",
+        "ssc_math_bn_2026_eq_p0097_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "সুচকীয় রাশির মান বের করতে লগারিদম (Logarithms) ব্যবহার করা হয়।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.09931,
+              0.14421,
+              0.89793,
+              0.21263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজ: নিচের সারণিগুলোতে সূচক হতে লগের মাধ্যমে প্রকাশ করো: সূচকের মাধ্যমে | লগের মাধ্যমে সূচকের মাধ্যমে | লগের মাধ্যমে 10?",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.12207,
+              0.46368,
+              0.81379,
+              0.66368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সূচকের সাহায্যে আমরা অনেক বড় বা অনেক ছোট সংখ্যাকে সহজ আকারে প্রকাশ করতে পারি।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.10069,
+              0.19105,
+              0.86483,
+              0.24316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "সুচকীয় রাশির মান বের করতে লগারিদম (Logarithms) ব্যবহার করা হয়।",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.09931,
+              0.14421,
+              0.89793,
+              0.21263
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "কাজ: নিচের সারণিগুলোতে সূচক হতে লগের মাধ্যমে প্রকাশ করো: সূচকের মাধ্যমে | লগের মাধ্যমে সূচকের মাধ্যমে | লগের মাধ্যমে 10?",
+            "pdf_page": 87,
+            "bbox_normalized": [
+              0.12207,
+              0.46368,
+              0.81379,
+              0.66368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সূচকের সাহায্যে আমরা অনেক বড় বা অনেক ছোট সংখ্যাকে সহজ আকারে প্রকাশ করতে পারি।",
+            "pdf_page": 92,
+            "bbox_normalized": [
+              0.10069,
+              0.19105,
+              0.86483,
+              0.24316
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "১০-এর ঘাত দশমিক অবস্থান জানায়।"
+      ],
+      "memory_cue": "১০-এর ঘাত দশমিক অবস্থান জানায়।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "সাধারণ লগারিদম",
+      "overview_en": "Base 10 of common logarithms.",
+      "memory_cue_en": "A power of 10 indicates the decimal position.",
+      "description_blocks_en": [
+        {
+          "text": "পূর্ণাংশ ও ভগ্নাংশের অর্থ বুঝে দশমিক স্থান বদলের প্রভাব দেখা যায়। ক্যালকুলেটর ব্যবহারেও আর্গুমেন্ট ধনাত্মক হতে হবে।",
+          "pdf_page": 87,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch04_concept04_recall01",
+          "question": "What is log₁₀1000?",
+          "answer": "3."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Laws of Logarithms",
+            "bn": "লগারিদমের নিয়মাবলি"
+          },
+          "expression": "\\log_a(MN) = \\log_a M + \\log_a N,\\; \\log_a\\left(\\frac{M}{N}\\right) = \\log_a M - \\log_a N,\\; \\log_a(M^r) = r\\log_a M",
+          "breakdown": [
+            {
+              "symbol": "a > 0, a \\neq 1",
+              "meaning": {
+                "en": "Logarithm base",
+                "bn": "লগারিদমের ভিত্তি"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Laws of Indices",
+            "bn": "সূচকের নিয়মাবলি"
+          },
+          "expression": "a^m \\cdot a^n = a^{m+n},\\; \\frac{a^m}{a^n} = a^{m-n},\\; (a^m)^n = a^{mn},\\; a^0 = 1",
+          "breakdown": [
+            {
+              "symbol": "a \\neq 0",
+              "meaning": {
+                "en": "Base",
+                "bn": "ভিত্তি"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch04_concept04_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "SSC Math Ex-4.2",
+          "statement": {
+            "bn": "মান নির্ণয় করো: log₂(32) + log₃(81) - log₁₀(100)।",
+            "en": "Evaluate log₂(32) + log₃(81) - log₁₀(100)."
+          },
+          "hint": {
+            "bn": "log_a(aⁿ) = n সূত্র প্রয়োগ করো।",
+            "en": "Apply log_a(aⁿ) = n."
+          },
+          "solution_steps": {
+            "bn": [
+              "log₂(2⁵) + log₃(3⁴) - log₁₀(10²) = 5 + 4 - 2 = 7"
+            ],
+            "en": [
+              "log₂(2⁵) + log₃(3⁴) - log₁₀(10²) = 5 + 4 - 2 = 7"
+            ]
+          },
+          "answer": {
+            "bn": "7",
+            "en": "7"
+          }
+        }
+      ]
+    }
+  ]
+}

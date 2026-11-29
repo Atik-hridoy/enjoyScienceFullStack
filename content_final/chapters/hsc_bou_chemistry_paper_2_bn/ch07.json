@@ -6,6 +6,7 @@
   "pdf_page_end": 332,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "অর্থনৈতিক রসায়ন",
   "book_id": "hsc_bou_chemistry_paper_2_bn",
   "lessons": [
     {
@@ -271,7 +272,25 @@
       ],
       "memory_cue": "গ্যাসমিশ্রণ ও বিশুদ্ধ methane এক নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Natural gas fields of Bangladesh, gas composition and utilization",
+      "overview_en": "বাংলাদেশের পাঠ্যবইয়ে প্রাকৃতিক গ্যাসকে জ্বালানি ও শিল্পকাঁচামাল হিসেবে আলোচনা করা হয়।",
+      "memory_cue_en": "গ্যাসমিশ্রণ ও বিশুদ্ধ methane এক নয়।",
+      "description_blocks_en": [
+        {
+          "text": "The major component of natural gas is methane; Other ingredients and ingredients vary from region to region. May require processing to be usable.",
+          "pdf_page": 306,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_7_1_recall01",
+          "question": "methane-এর সংকেত কী?",
+          "answer": "CH₄।"
+        }
+      ]
     },
     {
       "number": "7.2",
@@ -518,7 +537,25 @@
       ],
       "memory_cue": "ক্যালরিফিক মান ও অমিশ্রণ আলাদা দেখো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Coal fields of Bangladesh, coal quality and utilization",
+      "overview_en": "The quality of coal depends on carbon content, moisture, ash and other properties.",
+      "memory_cue_en": "ক্যালরিফিক মান ও অমিশ্রণ আলাদা দেখো।",
+      "description_blocks_en": [
+        {
+          "text": "Not all the same amount of coal gives the same amount of heat. It is important to consider the effect of pollutants and ash on combustion.",
+          "pdf_page": 310,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_7_2_recall01",
+          "question": "How can effective strength be affected if ash is high?",
+          "answer": "Combustible fraction per total mass decreases."
+        }
+      ]
     },
     {
       "number": "7.3",
@@ -727,7 +764,25 @@
       ],
       "memory_cue": "সম্পদ থাকা একমাত্র শর্ত নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "জ্বালানি সম্পদের প্রেক্ষিতে বাংলাদেশে শিল্পায়নের সম্ভাবনা",
+      "overview_en": "Energy supply is related to the raw material, heat and electricity requirements of the industry.",
+      "memory_cue_en": "Having wealth is not the only condition.",
+      "description_blocks_en": [
+        {
+          "text": "একটি শিল্পের সম্ভাবনায় সম্পদ ছাড়াও পরিবহন, প্রযুক্তি, বাজার ও পরিবেশগত খরচ লাগে। reserve-এর পুরোনো সংখ্যা দিয়ে বর্তমান নিশ্চয়তা দেওয়া যায় না।",
+          "pdf_page": 313,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_7_3_recall01",
+          "question": "সারের শিল্পে gas শুধু জ্বালানি?",
+          "answer": "No; Can also be a source of hydrogen-based raw materials."
+        }
+      ]
     },
     {
       "number": "7.4",
@@ -966,7 +1021,25 @@
       ],
       "memory_cue": "কাঁচামাল → প্রক্রিয়া → পণ্য + বর্জ্য।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "বাংলাদেশের উল্লেখযোগ্য রসায়ন শিল্পের পরিচিতি",
+      "overview_en": "In the chemical industry, raw materials are converted into products in a series of steps.",
+      "memory_cue_en": "Raw material → process → product + waste.",
+      "description_blocks_en": [
+        {
+          "text": "Processes are different in the fertilizer, glass, cement, paper and leather industries. Understand the purpose of each step in the flow diagram.",
+          "pdf_page": 316,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_7_4_recall01",
+          "question": "What is the benefit of catalyst in an industrial process?",
+          "answer": "প্রয়োজনীয় বিক্রিয়ার হার উপযোগী করা।"
+        }
+      ]
     },
     {
       "number": "7.5",
@@ -1241,7 +1314,25 @@
       ],
       "memory_cue": "পণ্যের গঠন দিয়ে কাঁচামাল চেনো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Manufacture of Urea, Glass, Ceramics",
+      "overview_en": "Production of urea, glass and ceramics requires different raw materials and advanced processes.",
+      "memory_cue_en": "পণ্যের গঠন দিয়ে কাঁচামাল চেনো।",
+      "description_blocks_en": [
+        {
+          "text": "Ammonia and CO₂ are used in urea, silica and other oxides in ordinary glass, and appropriate minerals in ceramics.",
+          "pdf_page": 319,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_7_5_recall01",
+          "question": "What is urea signal?",
+          "answer": "CO(NH₂)₂।"
+        }
+      ]
     },
     {
       "number": "7.6",
@@ -1482,7 +1573,25 @@
       ],
       "memory_cue": "কাগজের fibre ও cement-এর clinker ভিন্ন পণ্য।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "পাল্প-পেপার ও সিমেন্ট উৎপাদন",
+      "overview_en": "pulp-paper ও cement শিল্পে গঠন বদল ও উপাদান পৃথকীকরণের কাজ ভিন্ন।",
+      "memory_cue_en": "কাগজের fibre ও cement-এর clinker ভিন্ন পণ্য।",
+      "description_blocks_en": [
+        {
+          "text": "pulp-এ cellulose fibre প্রস্তুত হয়; cement-এ clinker তৈরিতে mineral reaction হয়। জ্বালানি ও effluent-এর হিসাবও জরুরি।",
+          "pdf_page": 323,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_7_6_recall01",
+          "question": "cement-এ limestone কোন প্রধান উপাদানের উৎস?",
+          "answer": "calcium"
+        }
+      ]
     },
     {
       "number": "7.7",
@@ -1752,7 +1861,25 @@
       ],
       "memory_cue": "tanning ও saponification আলাদা chemistry।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Leather industry and soap industry",
+      "overview_en": "চামড়া tanning-এ collagen স্থিতিশীল করা হয়; সাবানে fatty acid-এর লবণ তৈরি হয়।",
+      "memory_cue_en": "Tanning and saponification are different chemistry.",
+      "description_blocks_en": [
+        {
+          "text": "Tanning reagent and effluent control is important. Alkaline hydrolysis of fat can yield soap and glycerol.",
+          "pdf_page": 327,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_7_7_recall01",
+          "question": "সাবানের দীর্ঘ শৃঙ্খলের লবণে কোন group থাকে?",
+          "answer": "Carboxylate, RCOO⁻।"
+        }
+      ]
     }
   ]
 }

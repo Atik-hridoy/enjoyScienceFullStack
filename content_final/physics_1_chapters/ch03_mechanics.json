@@ -132,6 +132,22 @@
           "value": "F = ma",
           "unit": "N (kg·m/s²)"
         }
+      ],
+      "memory_cue_en": "Force changes momentum; Inertia depends on mass.\nForce: F = ma [N (kg·m/s²)]",
+      "description_blocks_en": [
+        {
+          "text": "Inertia Tendency to maintain a state of motion or status; Mass is its measure. Force can change momentum, not necessarily inertia.",
+          "pdf_page": 84,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_1_recall01",
+          "question": "বাহ্যিক লব্ধি বল শূন্য হলে কী হয়?",
+          "answer": "ভরবেগ অপরিবর্তিত থাকে।"
+        }
       ]
     },
     {
@@ -486,6 +502,22 @@
           "value": "F = dp/dt = ma",
           "unit": "1 N = 10⁵ dyne"
         }
+      ],
+      "memory_cue_en": "Achievement, not just wishful thinking.\nNewton's 2nd law: F = dp/dt = ma [1 N = 10⁵ dyne]",
+      "description_blocks_en": [
+        {
+          "text": "At constant mass Fnet=ma. Find the gain by adding all the external forces on the same object.",
+          "pdf_page": 88,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_2_recall01",
+          "question": "১ N কী?",
+          "answer": "The resultant force causing an acceleration of 1 m s⁻² in a mass of 1 kg."
+        }
       ]
     },
     {
@@ -775,6 +807,22 @@
           "value": "F₁₂ = -F₂₁",
           "unit": "N"
         }
+      ],
+      "memory_cue_en": "দুই বল, দুই বস্তু।\n৩য় সূত্র (Newton's 3rd): F₁₂ = -F₂₁ [N]",
+      "description_blocks_en": [
+        {
+          "text": "তারা একই মিথস্ক্রিয়ার দুটি দিক এবং একই সময়ে থাকে। একটি বস্তুর সাম্য হিসাব করতে ভিন্ন বস্তুর বল একত্রে বাতিল করা যায় না।",
+          "pdf_page": 92,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_3_recall01",
+          "question": "তৃতীয় সূত্রের বলজোড়া কি একই বস্তুর সাম্য ঘটায়?",
+          "answer": "সরাসরি নয়।"
+        }
       ]
     },
     {
@@ -1063,6 +1111,22 @@
           "label_en": "p & J",
           "value": "p = mv; J = FΔt = m(v-u)",
           "unit": "kg·m/s (N·s)"
+        }
+      ],
+      "memory_cue_en": "ব্যবস্থা নির্বাচন ও বাহ্যিক ঘাতের শর্ত।\nভরবেগ ও ঘাত (p & J): p = mv; J = FΔt = m(v-u) [kg·m/s (N·s)]",
+      "description_blocks_en": [
+        {
+          "text": "The internal reciprocating force does not change the momentum of the total system. Equalize the sum of the beginning and the end over the vectors or fractions.",
+          "pdf_page": 96,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_4_recall01",
+          "question": "বন্দুকের পশ্চাদপসরণে কোন নীতি কাজ করে?",
+          "answer": "Conservation of total momentum."
         }
       ]
     },
@@ -1391,6 +1455,22 @@
           "value": "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂",
           "unit": "e = (v₂-v₁)/(u₁-u₂)"
         }
+      ],
+      "memory_cue_en": "ভরবেগ ও গতিশক্তির শর্ত আলাদা।\nসংঘর্ষ (Collision): m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ [e = (v₂-v₁)/(u₁-u₂)]",
+      "description_blocks_en": [
+        {
+          "text": "In the discrete model the total momentum is conserved in all collisions; Total kinetic energy is also conserved only in elasticity. Determine the direction of the relative velocity with the coefficient of restitution.",
+          "pdf_page": 100,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_5_recall01",
+          "question": "How is the collision of two objects?",
+          "answer": "সম্পূর্ণ অস্থিতিস্থাপক।"
+        }
       ]
     },
     {
@@ -1666,6 +1746,22 @@
           "value": "I = Σmr² = MK²",
           "unit": "kg·m²"
         }
+      ],
+      "memory_cue_en": "Both distribution and axis are important.\nMoment of Inertia: I = Σmr² = MK² [kg·m²]",
+      "description_blocks_en": [
+        {
+          "text": "বিন্দুসমষ্টিতে I=Σmr²। একই ভর অক্ষ থেকে দূরে সরালে I বাড়ে; তাই অক্ষ না বলে I সম্পূর্ণ নির্দিষ্ট নয়।",
+          "pdf_page": 105,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_6_recall01",
+          "question": "I-এর SI একক কী?",
+          "answer": "kg m²।"
+        }
       ]
     },
     {
@@ -1939,6 +2035,22 @@
           "label_en": "Angular Momentum",
           "value": "L = r×p = Iω",
           "unit": "kg·m²/s"
+        }
+      ],
+      "memory_cue_en": "Specify the axes and vertices.\nAngular Momentum: L = r×p = Iω [kg·m²/s]",
+      "description_blocks_en": [
+        {
+          "text": "L=r×p; L=Iω in suitable rigid rotation about specified axis. Angular momentum is conserved if the applied external torque is zero.",
+          "pdf_page": 109,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_7_recall01",
+          "question": "একই L-এ I কমলে ω কী হয়?",
+          "answer": "increases"
         }
       ]
     },
@@ -2268,6 +2380,22 @@
           "value": "τ = rF sin θ = Iα",
           "unit": "N·m"
         }
+      ],
+      "memory_cue_en": "Perpendicular arm × force.\nTorque: τ = rF sin θ = Iα [N·m]",
+      "description_blocks_en": [
+        {
+          "text": "τ=r×F and value rF sinθ. Arm is the distance perpendicular to the axis from the line of action of the ball; Not direct radial distance.",
+          "pdf_page": 113,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_8_recall01",
+          "question": "ক্রিয়ারেখা অক্ষ দিয়ে গেলে টর্ক কত?",
+          "answer": "zero"
+        }
       ]
     },
     {
@@ -2566,6 +2694,22 @@
           "value": "Fc = mv²/r = mω²r; tan θ = v²/(rg)",
           "unit": "N"
         }
+      ],
+      "memory_cue_en": "The name centripetal force refers to the role of work.\nCentripetal Force: Fc = mv²/r = mω²r; tan θ = v²/(rg) [N]",
+      "description_blocks_en": [
+        {
+          "text": "Value mv²/r. Tension, friction or gravity can provide this benefit depending on the situation.",
+          "pdf_page": 117,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_9_recall01",
+          "question": "Who gives the centripetal force of the satellite?",
+          "answer": "মহাকর্ষ।"
+        }
       ]
     },
     {
@@ -2843,6 +2987,22 @@
           "label_en": "Rotational KE",
           "value": "Ek = ½Iω²",
           "unit": "J"
+        }
+      ],
+      "memory_cue_en": "mgh-এর সবটুকু শুধু চাকার গতিশক্তি নয়।\nঘূর্ণন শক্তি (Rotational KE): Ek = ½Iω² [J]",
+      "description_blocks_en": [
+        {
+          "text": "The force of the falling mass is divided into the wheel, mass and friction. The effect of friction is evaluated in the rotation calculation after mass separation.",
+          "pdf_page": 122,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_physics_paper_1_bn_lesson_3_10_recall01",
+          "question": "Why can the test be wrong if the friction is excluded?",
+          "answer": "A part of the energy goes into friction."
         }
       ]
     }

@@ -6,6 +6,7 @@
   "pdf_page_end": 237,
   "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
   "needs_review": false,
+  "title_en": "এসিড-ক্ষারক সমতা",
   "book_id": "ssc_chemistry_bn_2026",
   "lessons": [
     {
@@ -252,7 +253,25 @@
       ],
       "memory_cue": "শক্তিশালী ও গাঢ় এক নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "acid",
+      "overview_en": "Aqueous acids can form H₃O⁺ or donate protons in solution.",
+      "memory_cue_en": "Strong and dark are not the same.",
+      "description_blocks_en": [
+        {
+          "text": "The degree of ionization strength of an acid, the concept of concentration in solution. Weak acids can also darken.",
+          "pdf_page": 213,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_1_recall01",
+          "question": "পাতলা HCl কি দুর্বল এসিড?",
+          "answer": "No; Although dilute, HCl is a strong acid."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_9_2",
@@ -487,7 +506,25 @@
       ],
       "memory_cue": "সব ক্ষার ক্ষারক, সব ক্ষারক ক্ষার নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "ক্ষারক এবং ক্ষার",
+      "overview_en": "Alkalies can accept protons; Alkalis that are soluble in water are called alkalis.",
+      "memory_cue_en": "সব ক্ষার ক্ষারক, সব ক্ষারক ক্ষার নয়।",
+      "description_blocks_en": [
+        {
+          "text": "পাঠ্যবইয়ের সাধারণ ক্ষার দ্রবণে OH⁻ বাড়ায়। সব ক্ষারক পানিতে দ্রবণীয় নয়।",
+          "pdf_page": 218,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_2_recall01",
+          "question": "CuO ক্ষারক হলেও ক্ষার নয় কেন?",
+          "answer": "Not soluble in water."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_9_3",
@@ -686,7 +723,25 @@
       ],
       "memory_cue": "লেবেল ও নির্দেশনা দেখে ব্যবহার।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "গাঢ় এসিড ও গাঢ় ক্ষারের ক্ষয়কারী ধর্ম",
+      "overview_en": "Corrosive acids and alkalis can be dangerous.",
+      "memory_cue_en": "Use according to label and directions.",
+      "description_blocks_en": [
+        {
+          "text": "পাতলা করার সময় তাপ উৎপন্ন হতে পারে; নির্ধারিত নিরাপদ পদ্ধতি জরুরি। শক্তি, ঘনমাত্রা ও ক্ষয়ক্ষমতা সম্পর্কিত হলেও এক রাশি নয়।",
+          "pdf_page": 223,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_3_recall01",
+          "question": "গাঢ় এসিড পাতলা করলে তাপের হিসাব কেন জরুরি?",
+          "answer": "The solution may generate excessive heat."
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_9_4",
@@ -927,7 +982,25 @@
         "ph",
         "kw"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "pH-এর ধারণা",
+      "overview_en": "pH জলীয় দ্রবণের অম্লতার লগারিদমিক পরিমাপ।",
+      "memory_cue_en": "pH কম → H⁺ বেশি।",
+      "description_blocks_en": [
+        {
+          "text": "Ten times the concentration of H⁺ in a dilute solution decreases the pH by about one. pH of neutrality is temperature dependent; About 7 at 25°C.",
+          "pdf_page": 224,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_4_recall01",
+          "question": "What is the concentration ratio of H⁺ at pH 3 and 4?",
+          "answer": "প্রায় ১০:১।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_9_5",
@@ -1137,7 +1210,25 @@
       ],
       "memory_cue": "প্রশমন মানেই সব ক্ষেত্রে শেষ pH ৭ নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "mitigation reaction",
+      "overview_en": "প্রশমন এসিড ও ক্ষারকের পারস্পরিক বিক্রিয়া।",
+      "memory_cue_en": "Mitigation does not mean a final pH of 7 in all cases.",
+      "description_blocks_en": [
+        {
+          "text": "শক্তিশালী এসিড-ক্ষারের সরল জলীয় বিক্রিয়ায় H⁺ ও OH⁻ থেকে পানি হয়। সব লবণের দ্রবণ নিরপেক্ষ হয় না; মূল এসিড-ক্ষারের প্রকৃতি গুরুত্বপূর্ণ।",
+          "pdf_page": 227,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_5_recall01",
+          "question": "What is the net reaction of strong acid-base?",
+          "answer": "H⁺+OH⁻→H₂O।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_9_6",
@@ -1346,7 +1437,25 @@
       ],
       "memory_cue": "স্বাভাবিক সামান্য অম্লতা ও দূষণজনিত এসিডবৃষ্টি আলাদা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "acid rain",
+      "overview_en": "The conversion of air pollutants into acid rain increases the acidity of rain abnormally.",
+      "memory_cue_en": "স্বাভাবিক সামান্য অম্লতা ও দূষণজনিত এসিডবৃষ্টি আলাদা।",
+      "description_blocks_en": [
+        {
+          "text": "SO₂ ও নাইট্রোজেনের অক্সাইড থেকে অম্লীয় পদার্থ তৈরি হতে পারে। স্বাভাবিক বৃষ্টিও CO₂-এর জন্য সামান্য অম্লীয় হতে পারে।",
+          "pdf_page": 229,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_6_recall01",
+          "question": "এসিডবৃষ্টির দুটি গুরুত্বপূর্ণ পূর্বসূরি কী?",
+          "answer": "SO₂ ও NOₓ।"
+        }
+      ]
     },
     {
       "lesson_id": "ssc_chemistry_bn_2026_lesson_9_7",
@@ -1579,7 +1688,25 @@
       ],
       "memory_cue": "স্বচ্ছতা বিশুদ্ধতার পূর্ণ পরীক্ষা নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "the water",
+      "overview_en": "The use depends on the solvent religion and purity of the water.",
+      "memory_cue_en": "স্বচ্ছতা বিশুদ্ধতার পূর্ণ পরীক্ষা নয়।",
+      "description_blocks_en": [
+        {
+          "text": "Ca²⁺ ও Mg²⁺ খরতার প্রধান কারণ; কিছু খরতা ফুটিয়ে কমে, কিছু কমে না। স্বচ্ছ দেখালেই পানি জীবাণু বা দ্রবীভূত দূষকমুক্ত নিশ্চিত নয়।",
+          "pdf_page": 230,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_chemistry_bn_2026_lesson_9_7_recall01",
+          "question": "খর পানিতে সাবান কম ফেনা দেয় কেন?",
+          "answer": "Calcium-magnesium insoluble soaps are formed."
+        }
+      ]
     }
   ]
 }

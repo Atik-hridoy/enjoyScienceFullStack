@@ -1,0 +1,1294 @@
+{
+  "chapter_id": "ssc_math_bn_2026_ch01",
+  "number": "1",
+  "title": "বাস্তব সংখ্যা",
+  "pdf_page_start": 6,
+  "pdf_page_end": 25,
+  "boundary_method": "contents_page_5_visually_checked; printed_to_pdf_offset_5",
+  "needs_review": false,
+  "title_en": "real numbers",
+  "key_formulas": [
+    "|x - a| < \\delta \\iff a - \\delta < x < a + \\delta",
+    "|a + b| \\le |a| + |b|,\\quad \\frac{a+b}{2} \\ge \\sqrt{ab}"
+  ],
+  "book_id": "ssc_math_bn_2026",
+  "lessons": [
+    {
+      "lesson_id": "ssc_math_bn_2026_ch01_concept01",
+      "chapter_id": "ssc_math_bn_2026_ch01",
+      "number": "1.1",
+      "title": "বাস্তব সংখ্যার শ্রেণিবিন্যাস",
+      "pdf_page_start": 7,
+      "heading_line": 1,
+      "heading_bbox": [
+        0.09724,
+        0.09316,
+        0.83724,
+        0.12526
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 9,
+      "overview": "বাস্তব সংখ্যায় মূলদ ও অমূলদ—দুই ধরনের সংখ্যাই থাকে।",
+      "description_blocks": [
+        {
+          "text": "স্বাভাবিক সংখ্যা পূর্ণসংখ্যার এবং পূর্ণসংখ্যা মূলদ সংখ্যার অংশ। শূন্য পূর্ণসংখ্যা; ১ মৌলিক নয়।",
+          "pdf_page": 7,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "N ⊂ Z ⊂ Q ⊂ R।",
+          "pdf_page": 7,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch01_concept01_recall01",
+          "question": "−৩ কি মূলদ সংখ্যা?",
+          "answer": "হ্যাঁ; −৩/১ আকারে লেখা যায়।",
+          "source_pdf_page": 7,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0007.webp",
+      "source_pdf_pages": [
+        7
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0007_01",
+        "ssc_math_bn_2026_eq_p0007_02",
+        "ssc_math_bn_2026_eq_p0009_01",
+        "ssc_math_bn_2026_eq_p0009_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "দুইটি স্বাভাবিক সংখ্যার গ.সা.গু. 1 হলে এদেরকে পরস্পরের সহমৌলিক সংখ্যা বলা হয়।",
+            "pdf_page": 7,
+            "bbox_normalized": [
+              0.1,
+              0.15789,
+              0.89586,
+              0.22684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পূর্ণসংখ্যা (Integer): শুন্যসহ সকল ধনাত্মক ও খণাত্মক অখণ্ড সংখ্যাকে পূর্ণসংখ্যা বলা হয়।",
+            "pdf_page": 7,
+            "bbox_normalized": [
+              0.10345,
+              0.26053,
+              0.89517,
+              0.30737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আকারের কোনো সংখ্যাকে (সাধারণ) ভগ্নাংশ সংখ্যা বা সংক্ষেপে ভগ্নাংশ বলা হয়, যেখানে ৫ 7₹ 0,৫+% 1 এবং ৫ দ্বারা p নিঃশেষে বিভাজ্য নয়।",
+            "pdf_page": 7,
+            "bbox_normalized": [
+              0.10138,
+              0.31579,
+              0.89586,
+              0.37368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আকারের কোনো সংখ্যাকে মুলদ সংখ্যা বলা হয়, যখন?) ও q ]1 5 ণসংখ্যা এবং এ £01 যেমন ?",
+            "pdf_page": 7,
+            "bbox_normalized": [
+              0.09862,
+              0.37368,
+              0.89793,
+              0.57789
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "দুইটি স্বাভাবিক সংখ্যার গ.সা.গু. 1 হলে এদেরকে পরস্পরের সহমৌলিক সংখ্যা বলা হয়।",
+            "pdf_page": 7,
+            "bbox_normalized": [
+              0.1,
+              0.15789,
+              0.89586,
+              0.22684
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "পূর্ণসংখ্যা (Integer): শুন্যসহ সকল ধনাত্মক ও খণাত্মক অখণ্ড সংখ্যাকে পূর্ণসংখ্যা বলা হয়।",
+            "pdf_page": 7,
+            "bbox_normalized": [
+              0.10345,
+              0.26053,
+              0.89517,
+              0.30737
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আকারের কোনো সংখ্যাকে (সাধারণ) ভগ্নাংশ সংখ্যা বা সংক্ষেপে ভগ্নাংশ বলা হয়, যেখানে ৫ 7₹ 0,৫+% 1 এবং ৫ দ্বারা p নিঃশেষে বিভাজ্য নয়।",
+            "pdf_page": 7,
+            "bbox_normalized": [
+              0.10138,
+              0.31579,
+              0.89586,
+              0.37368
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আকারের কোনো সংখ্যাকে মুলদ সংখ্যা বলা হয়, যখন?) ও q ]1 5 ণসংখ্যা এবং এ £01 যেমন ?",
+            "pdf_page": 7,
+            "bbox_normalized": [
+              0.09862,
+              0.37368,
+              0.89793,
+              0.57789
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "N ⊂ Z ⊂ Q ⊂ R।"
+      ],
+      "memory_cue": "N ⊂ Z ⊂ Q ⊂ R।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "বাস্তব সংখ্যার শ্রেণিবিন্যাস",
+      "overview_en": "Real numbers are of two types—rational and irrational.",
+      "memory_cue_en": "N ⊂ Z ⊂ Q ⊂ R।",
+      "description_blocks_en": [
+        {
+          "text": "Natural numbers are integers and integers are fractions of rational numbers. zero integer; 1 is not fundamental.",
+          "pdf_page": 7,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch01_concept01_recall01",
+          "question": "Is −3 a rational number?",
+          "answer": "Yes; can be written in the form −3/1."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Permutation (Distinct)",
+            "bn": "ভিন্ন বস্তুর বিন্যাস"
+          },
+          "expression": "{}^nP_r = \\frac{n!}{(n-r)!}",
+          "breakdown": [
+            {
+              "symbol": "n, r",
+              "meaning": {
+                "en": "Total and chosen objects",
+                "bn": "মোট ও গৃহীত বস্তু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Permutation with Repetition",
+            "bn": "পুনরাবৃত্তিসহ বিন্যাস"
+          },
+          "expression": "P = \\frac{n!}{p! \\, q! \\, r!}",
+          "breakdown": [
+            {
+              "symbol": "p, q, r",
+              "meaning": {
+                "en": "Counts of identical items",
+                "bn": "অভিন্ন বস্তুর সংখ্যা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Circular Permutation",
+            "bn": "বৃত্তাকার বিন্যাস"
+          },
+          "expression": "P_{\\text{circle}} = (n-1)!,\\; \\text{Necklace: } \\frac{(n-1)!}{2}",
+          "breakdown": [
+            {
+              "symbol": "n",
+              "meaning": {
+                "en": "Objects around a circle",
+                "bn": "বৃত্তাকার বস্তু সংখ্যা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Combination Formula",
+            "bn": "সমাবেশ সূত্র"
+          },
+          "expression": "{}^nC_r = \\frac{n!}{r!(n-r)!},\\; {}^nC_r = {}^nC_{n-r}",
+          "breakdown": [
+            {
+              "symbol": "{}^nC_r",
+              "meaning": {
+                "en": "Ways to choose r from n",
+                "bn": "n থেকে rটি বাছাই"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Pascal's Identity",
+            "bn": "প্যাসকেলের অভেদ"
+          },
+          "expression": "{}^nC_r + {}^nC_{r-1} = {}^{n+1}C_r",
+          "breakdown": [
+            {
+              "symbol": "n, r",
+              "meaning": {
+                "en": "Non-negative integers (r ≤ n)",
+                "bn": "অঋণাত্মক পূর্ণসংখ্যা"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch01_concept01_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-3.1",
+          "statement": {
+            "bn": "'MATHEMATICS' শব্দটির অক্ষরগুলোকে কত প্রকারে সাজানো যায়?",
+            "en": "In how many ways can the letters of 'MATHEMATICS' be arranged?"
+          },
+          "hint": {
+            "bn": "মোট ১১টি অক্ষর; M=2, A=2, T=2 বার আছে।",
+            "en": "Total 11 letters; M=2, A=2, T=2."
+          },
+          "solution_steps": {
+            "bn": [
+              "মোট বিন্যাস = 11! / (2! × 2! × 2!)",
+              "= 39916800 / 8 = 4989600"
+            ],
+            "en": [
+              "Total permutations = 11! / (2! × 2! × 2!)",
+              "= 39916800 / 8 = 4989600"
+            ]
+          },
+          "answer": {
+            "bn": "49,89,600 উপায়ে",
+            "en": "4,989,600 ways"
+          }
+        },
+        {
+          "problem_id": "ssc_math_bn_2026_ch01_concept01_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-3(b)",
+          "statement": {
+            "bn": "৮ জন পুরুষ ও ৫ জন মহিলা থেকে ৬ জনের একটি কমিটি কত প্রকারে গঠন করা যায় যাতে অন্তত ২ জন মহিলা থাকে?",
+            "en": "In how many ways can a committee of 6 be formed from 8 men and 5 women with at least 2 women?"
+          },
+          "hint": {
+            "bn": "মহিলা ২, ৩, ৪ বা ৫ জন নিয়ে সম্ভাব্য কেসগুলো যোগ করো।",
+            "en": "Sum cases with 2, 3, 4, or 5 women."
+          },
+          "solution_steps": {
+            "bn": [
+              "⁵C₂·⁸C₄ + ⁵C₃·⁸C₃ + ⁵C₄·⁸C₂ + ⁵C₅·⁸C₁",
+              "= 10(70) + 10(56) + 5(28) + 1(8) = 700 + 560 + 140 + 8 = 1408"
+            ],
+            "en": [
+              "⁵C₂·⁸C₄ + ⁵C₃·⁸C₃ + ⁵C₄·⁸C₂ + ⁵C₅·⁸C₁",
+              "= 10(70) + 10(56) + 5(28) + 1(8) = 700 + 560 + 140 + 8 = 1408"
+            ]
+          },
+          "answer": {
+            "bn": "1408 উপায়ে",
+            "en": "1408 ways"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch01_concept02",
+      "chapter_id": "ssc_math_bn_2026_ch01",
+      "number": "1.2",
+      "title": "মূলদ ও অমূলদ সংখ্যা",
+      "pdf_page_start": 7,
+      "heading_line": 19,
+      "heading_bbox": [
+        0.10138,
+        0.60368,
+        0.19172,
+        0.62105
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 9,
+      "overview": "মূলদ সংখ্যা p/q আকারে লেখা যায়, যেখানে p,q পূর্ণসংখ্যা ও q≠০।",
+      "description_blocks": [
+        {
+          "text": "অমূলদ সংখ্যা এভাবে লেখা যায় না। মূলদের দশমিক সসীম বা আবৃত্ত; অমূলদের অসীম অনাবৃত্ত।",
+          "pdf_page": 7,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "অসীম দশমিক হলেই অমূলদ নয়।",
+          "pdf_page": 7,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch01_concept02_recall01",
+          "question": "০.৩৩৩… কি মূলদ?",
+          "answer": "হ্যাঁ; ১/৩।",
+          "source_pdf_page": 7,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0007.webp",
+      "source_pdf_pages": [
+        7,
+        8,
+        9
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0007_01",
+        "ssc_math_bn_2026_eq_p0007_02",
+        "ssc_math_bn_2026_eq_p0009_01",
+        "ssc_math_bn_2026_eq_p0009_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "পূর্ণবর্গ নয় এরূপ যে কোনো স্বাভাবিক সংখ্যার বর্গমূল কিংবা তার ভগ্নাংশ একটি অমূলদ সংখ্যা।",
+            "pdf_page": 7,
+            "bbox_normalized": [
+              0.10276,
+              0.66947,
+              0.89586,
+              0.71526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "খণাত্মক সংখ্যা (Negative Number): শুন্য থেকে ছোট সকল বাস্তব সংখ্যাকে খণাত্মক সংখ্যা বলা হয়।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09931,
+              0.30579,
+              0.89655,
+              0.54632
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাস্তব সংখ্যা (Real Number): সকল মূলদ সংখ্যা এবং অমূলদ সংখ্যাকে বাস্তব সংখ্যা বলা হয়, যেমন নিচের সংখ্যাগুলো বাস্তব সংখ্যা ।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.10207,
+              0.21211,
+              0.89517,
+              0.25211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচের চিত্রে আমরা বাস্তব সংখ্যার শ্রেণিবিন্যাস দেখতে পাই।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09931,
+              0.55263,
+              0.57793,
+              0.57632
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "মনে করি, Ji এবং ॥ এর মধ্যে যেকোনো দুইটি অমূলদ সংখ্যা ৫ ও যেখানে ৫ ₹ ৮3 + 1 এবং?",
+            "pdf_page": 9,
+            "bbox_normalized": [
+              0.10069,
+              0.14474,
+              0.65379,
+              0.22316
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "স্পষ্টত:৫ ও b উভয়ই অমুলদ সংখ্যা এবং উভয়ই V3 এবং 4 এর মধ্যে অবস্থিত ।",
+            "pdf_page": 9,
+            "bbox_normalized": [
+              0.10069,
+              0.23158,
+              0.76069,
+              0.28947
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "পূর্ণবর্গ নয় এরূপ যে কোনো স্বাভাবিক সংখ্যার বর্গমূল কিংবা তার ভগ্নাংশ একটি অমূলদ সংখ্যা।",
+            "pdf_page": 7,
+            "bbox_normalized": [
+              0.10276,
+              0.66947,
+              0.89586,
+              0.71526
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "খণাত্মক সংখ্যা (Negative Number): শুন্য থেকে ছোট সকল বাস্তব সংখ্যাকে খণাত্মক সংখ্যা বলা হয়।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09931,
+              0.30579,
+              0.89655,
+              0.54632
+            ],
+            "score": 7,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "বাস্তব সংখ্যা (Real Number): সকল মূলদ সংখ্যা এবং অমূলদ সংখ্যাকে বাস্তব সংখ্যা বলা হয়, যেমন নিচের সংখ্যাগুলো বাস্তব সংখ্যা ।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.10207,
+              0.21211,
+              0.89517,
+              0.25211
+            ],
+            "score": 6,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচের চিত্রে আমরা বাস্তব সংখ্যার শ্রেণিবিন্যাস দেখতে পাই।",
+            "pdf_page": 8,
+            "bbox_normalized": [
+              0.09931,
+              0.55263,
+              0.57793,
+              0.57632
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "অসীম দশমিক হলেই অমূলদ নয়।"
+      ],
+      "memory_cue": "অসীম দশমিক হলেই অমূলদ নয়।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "মূলদ ও অমূলদ সংখ্যা",
+      "overview_en": "মূলদ সংখ্যা p/q আকারে লেখা যায়, যেখানে p,q পূর্ণসংখ্যা ও q≠০।",
+      "memory_cue_en": "Infinity is not irrational if it is decimal.",
+      "description_blocks_en": [
+        {
+          "text": "অমূলদ সংখ্যা এভাবে লেখা যায় না। মূলদের দশমিক সসীম বা আবৃত্ত; অমূলদের অসীম অনাবৃত্ত।",
+          "pdf_page": 7,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch01_concept02_recall01",
+          "question": "০.৩৩৩… কি মূলদ?",
+          "answer": "Yes; 1/3."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Triangle & AM-GM Inequality",
+            "bn": "ত্রিভুজ ও গড় অসমতা"
+          },
+          "expression": "|a + b| \\le |a| + |b|,\\quad \\frac{a+b}{2} \\ge \\sqrt{ab}",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Real numbers",
+                "bn": "বাস্তব সংখ্যা"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Modulus Inequality",
+            "bn": "পরমমান অসমতা"
+          },
+          "expression": "|x - a| < \\delta \\iff a - \\delta < x < a + \\delta",
+          "breakdown": [
+            {
+              "symbol": "\\delta > 0",
+              "meaning": {
+                "en": "Radius around a",
+                "bn": "a-এর চারপাশে ব্যাসার্ধ"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch01_concept02_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-1.1 (2nd)",
+          "statement": {
+            "bn": "অসমতাটি সমাধান করো ও সংখ্যারেখায় দেখাও: |2x - 3| < 5।",
+            "en": "Solve and graph on a number line: |2x - 3| < 5."
+          },
+          "hint": {
+            "bn": "-5 < 2x - 3 < 5 লেখো।",
+            "en": "Rewrite as -5 < 2x - 3 < 5."
+          },
+          "solution_steps": {
+            "bn": [
+              "-5 + 3 < 2x < 5 + 3 ⇒ -2 < 2x < 8",
+              "-1 < x < 4 ⇒ সমাধান সেট (-1, 4)"
+            ],
+            "en": [
+              "-5 + 3 < 2x < 5 + 3 ⇒ -2 < 2x < 8",
+              "-1 < x < 4 ⇒ Solution set (-1, 4)"
+            ]
+          },
+          "answer": {
+            "bn": "(-1, 4)",
+            "en": "(-1, 4)"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch01_concept03",
+      "chapter_id": "ssc_math_bn_2026_ch01",
+      "number": "1.3",
+      "title": "বাস্তব সংখ্যার মৌলিক বিধি",
+      "pdf_page_start": 9,
+      "heading_line": 17,
+      "heading_bbox": [
+        0.10207,
+        0.63526,
+        0.38069,
+        0.66
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 11,
+      "overview": "বাস্তব সংখ্যার যোগ-গুণে বিনিময়, সংযোগ ও বণ্টনবিধি কাজ করে।",
+      "description_blocks": [
+        {
+          "text": "শূন্য যোগের ও এক গুণের নিরপেক্ষ উপাদান। অশূন্য সংখ্যার গুণাত্মক বিপরীত আছে; শূন্যের নেই।",
+          "pdf_page": 9,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "শূন্য দিয়ে ভাগ সংজ্ঞায়িত নয়।",
+          "pdf_page": 9,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch01_concept03_recall01",
+          "question": "a(b+c) কীভাবে বিস্তৃত হয়?",
+          "answer": "ab+ac।",
+          "source_pdf_page": 9,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0009.webp",
+      "source_pdf_pages": [
+        9,
+        10
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0009_01",
+        "ssc_math_bn_2026_eq_p0009_02",
+        "ssc_math_bn_2026_eq_p0010_01",
+        "ssc_math_bn_2026_eq_p0011_01",
+        "ssc_math_bn_2026_eq_p0011_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "উদাহরণ ২. প্রমাণ কর যে, কোনো চারটি ক্রমিক স্বাভাবিক সংখ্যার গুণফলের সাথে 1 যোগ করলে যোগফল একটি পূর্ণবর্গ সংখ্যা হবে।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.09862,
+              0.33368,
+              0.89793,
+              0.63316
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং যে কোনো চারটি ক্রমিক স্বাভাবিক সংখ্যার গুণফলের সাথে 1 যোগ করলে যোগফল একটি পূর্ণবর্গ সংখ্যা হবে।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.10207,
+              0.64158,
+              0.89655,
+              0.69
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা জানি, প্রত্যেক বাস্তব সংখ্যাকে দশমিক ভগ্নাংশে প্রকাশ করা যায়।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.09862,
+              0.76895,
+              0.89724,
+              0.79211
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সসীম দশমিক ভগ্নাংশ: কোনো সসীম দশমিক ভগ্নাংশে দশমিক বিন্দুর ডানদিকে সসীম সংখ্যক অঙ্ক থাকে।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.09931,
+              0.82895,
+              0.89586,
+              0.87684
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবৃত্ত দশমিক ভগ্নাংশ: কোনো আবৃত্ত দশমিক ভগ্নাংশে দশমিক বিন্দুর ডানদিকের অঙ্কগুলোর সব অথবা পরপর থাকা কিছু অংশ বারবার আসতে থাকে ।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.10207,
+              0.88526,
+              0.89724,
+              0.95526
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "উদাহরণ ২. প্রমাণ কর যে, কোনো চারটি ক্রমিক স্বাভাবিক সংখ্যার গুণফলের সাথে 1 যোগ করলে যোগফল একটি পূর্ণবর্গ সংখ্যা হবে।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.09862,
+              0.33368,
+              0.89793,
+              0.63316
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সুতরাং যে কোনো চারটি ক্রমিক স্বাভাবিক সংখ্যার গুণফলের সাথে 1 যোগ করলে যোগফল একটি পূর্ণবর্গ সংখ্যা হবে।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.10207,
+              0.64158,
+              0.89655,
+              0.69
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আমরা জানি, প্রত্যেক বাস্তব সংখ্যাকে দশমিক ভগ্নাংশে প্রকাশ করা যায়।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.09862,
+              0.76895,
+              0.89724,
+              0.79211
+            ],
+            "score": 4,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "সসীম দশমিক ভগ্নাংশ: কোনো সসীম দশমিক ভগ্নাংশে দশমিক বিন্দুর ডানদিকে সসীম সংখ্যক অঙ্ক থাকে।",
+            "pdf_page": 10,
+            "bbox_normalized": [
+              0.09931,
+              0.82895,
+              0.89586,
+              0.87684
+            ],
+            "score": 3,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "শূন্য দিয়ে ভাগ সংজ্ঞায়িত নয়।"
+      ],
+      "memory_cue": "শূন্য দিয়ে ভাগ সংজ্ঞায়িত নয়।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "Basic rules of real numbers",
+      "overview_en": "বাস্তব সংখ্যার যোগ-গুণে বিনিময়, সংযোগ ও বণ্টনবিধি কাজ করে।",
+      "memory_cue_en": "শূন্য দিয়ে ভাগ সংজ্ঞায়িত নয়।",
+      "description_blocks_en": [
+        {
+          "text": "শূন্য যোগের ও এক গুণের নিরপেক্ষ উপাদান। অশূন্য সংখ্যার গুণাত্মক বিপরীত আছে; শূন্যের নেই।",
+          "pdf_page": 9,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch01_concept03_recall01",
+          "question": "How does a(b+c) expand?",
+          "answer": "ab+ac।"
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Modulus Inequality",
+            "bn": "পরমমান অসমতা"
+          },
+          "expression": "|x - a| < \\delta \\iff a - \\delta < x < a + \\delta",
+          "breakdown": [
+            {
+              "symbol": "\\delta > 0",
+              "meaning": {
+                "en": "Radius around a",
+                "bn": "a-এর চারপাশে ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Triangle & AM-GM Inequality",
+            "bn": "ত্রিভুজ ও গড় অসমতা"
+          },
+          "expression": "|a + b| \\le |a| + |b|,\\quad \\frac{a+b}{2} \\ge \\sqrt{ab}",
+          "breakdown": [
+            {
+              "symbol": "a, b",
+              "meaning": {
+                "en": "Real numbers",
+                "bn": "বাস্তব সংখ্যা"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch01_concept03_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-1.1 (2nd)",
+          "statement": {
+            "bn": "অসমতাটি সমাধান করো ও সংখ্যারেখায় দেখাও: |2x - 3| < 5।",
+            "en": "Solve and graph on a number line: |2x - 3| < 5."
+          },
+          "hint": {
+            "bn": "-5 < 2x - 3 < 5 লেখো।",
+            "en": "Rewrite as -5 < 2x - 3 < 5."
+          },
+          "solution_steps": {
+            "bn": [
+              "-5 + 3 < 2x < 5 + 3 ⇒ -2 < 2x < 8",
+              "-1 < x < 4 ⇒ সমাধান সেট (-1, 4)"
+            ],
+            "en": [
+              "-5 + 3 < 2x < 5 + 3 ⇒ -2 < 2x < 8",
+              "-1 < x < 4 ⇒ Solution set (-1, 4)"
+            ]
+          },
+          "answer": {
+            "bn": "(-1, 4)",
+            "en": "(-1, 4)"
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "ssc_math_bn_2026_ch01_concept04",
+      "chapter_id": "ssc_math_bn_2026_ch01",
+      "number": "1.4",
+      "title": "আবৃত্ত দশমিক ভগ্নাংশ",
+      "pdf_page_start": 11,
+      "heading_line": 10,
+      "heading_bbox": [
+        0.10207,
+        0.38421,
+        0.28621,
+        0.40632
+      ],
+      "boundary_status": "heading_text_match",
+      "pdf_page_end": 25,
+      "overview": "আবৃত্ত দশমিকে অঙ্কের একটি অংশ নিয়মিত পুনরাবৃত্ত হয়।",
+      "description_blocks": [
+        {
+          "text": "পুনরাবৃত্ত অংশ সরাতে দশের উপযুক্ত ঘাত দিয়ে গুণ করে বিয়োগ করো। শুধু সংখ্যাগুলোর ওপর দাগ নয়, কোন অংশ আবৃত্ত তা স্পষ্ট করো।",
+          "pdf_page": 11,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "source_key_points": [],
+      "definitions": [],
+      "principles": [
+        {
+          "text": "একই আবৃত্ত অংশ সারিবদ্ধ করে বিয়োগ।",
+          "pdf_page": 11,
+          "origin": "editorial_learning_point",
+          "kind": "principle_or_memory_cue"
+        }
+      ],
+      "lesson_goals": [],
+      "recall_questions": [
+        {
+          "question_id": "ssc_math_bn_2026_ch01_concept04_recall01",
+          "question": "x=০.১২১২… হলে x কত?",
+          "answer": "১২/৯৯ বা ৪/৩৩।",
+          "source_pdf_page": 11,
+          "origin": "editorial_lesson_recall",
+          "answer_is_verbatim_source": false
+        }
+      ],
+      "chapter_guide_id": "ssc_math_bn_2026_ch01_guide",
+      "source_pdf": "source.pdf",
+      "source_preview": "previews/p0011.webp",
+      "source_pdf_pages": [
+        11,
+        14
+      ],
+      "visuals": [],
+      "text_origin": "editorial_lesson_revision",
+      "semantic_review": "assistant_authored_revision_with_source_range; not_independent_teacher_certification",
+      "overview_display": "editorial_overview",
+      "teacher_reviewed": false,
+      "formula_region_ids": [
+        "ssc_math_bn_2026_eq_p0011_01",
+        "ssc_math_bn_2026_eq_p0011_02",
+        "ssc_math_bn_2026_eq_p0012_01",
+        "ssc_math_bn_2026_eq_p0013_01",
+        "ssc_math_bn_2026_eq_p0014_01",
+        "ssc_math_bn_2026_eq_p0015_01",
+        "ssc_math_bn_2026_eq_p0015_02",
+        "ssc_math_bn_2026_eq_p0016_01",
+        "ssc_math_bn_2026_eq_p0016_02",
+        "ssc_math_bn_2026_eq_p0017_01",
+        "ssc_math_bn_2026_eq_p0018_01",
+        "ssc_math_bn_2026_eq_p0018_02",
+        "ssc_math_bn_2026_eq_p0018_03",
+        "ssc_math_bn_2026_eq_p0019_01",
+        "ssc_math_bn_2026_eq_p0019_02",
+        "ssc_math_bn_2026_eq_p0019_03",
+        "ssc_math_bn_2026_eq_p0020_01",
+        "ssc_math_bn_2026_eq_p0020_02",
+        "ssc_math_bn_2026_eq_p0021_01",
+        "ssc_math_bn_2026_eq_p0021_02",
+        "ssc_math_bn_2026_eq_p0021_03",
+        "ssc_math_bn_2026_eq_p0025_01",
+        "ssc_math_bn_2026_eq_p0025_02"
+      ],
+      "source_evidence": {
+        "description_blocks": [
+          {
+            "text": "যে সকল দশমিক ভগ্নাংশে দশমিক বিন্দুর ডানে একটি অঙ্ক বারবার আসে বা একাধিক অঙ্ক পর্যায়ক্রমে বারবার আসে, এদের আবৃত্ত দশমিক ভগ্নাংশ বলা হয়।",
+            "pdf_page": 11,
+            "bbox_normalized": [
+              0.1,
+              0.70105,
+              0.89586,
+              0.77368
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবৃত্ত দশমিক ভগ্নাংশে একটি অঙ্ক আবৃত্ত হলে, সে অস্কের উপর পৌনঃপুনিক বিন্দু এবং একাধিক অঙ্ক আবৃত্ত হলে, কেবল প্রথম ও শেষ অঙ্কের উপর পৌনঃপুনিক বিন্দু দেওয়া হয়।",
+            "pdf_page": 11,
+            "bbox_normalized": [
+              0.1,
+              0.78053,
+              0.89655,
+              0.85053
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দশমিক ভগ্নাংশে দশমিক বিন্দুর পর আবৃত্তাংশ ছাড়া অন্য কোনো অঙ্ক না থাকলে, একে বিশুদ্ধ পৌনঃপুনিক ভগ্মীংশ বলা হয় এবং পৌনঃপুনিক দশমিক ভগ্নাংশে দশমিক বিন্দুর পর আবৃত্তাংশ ছাড়া এক বা একাধিক অঙ্ক থাকলে, একে মিশ্র পৌনঃপুনিক ভগ্নাংশ বলা হয়।",
+            "pdf_page": 11,
+            "bbox_normalized": [
+              0.1,
+              0.86,
+              0.89724,
+              0.95316
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবৃত্ত দশমিক ভগ্নাংশকে সাধারণ ভগ্নাংশে পরিণত করায় সাধারণ ভগ্নাংশটির হর হলো যতগুলো আবৃত্ত অঙ্ক ততগুলো 9 এবং 9 গুলোর ডানে দশমিক বিন্দুর পর যতগুলো অনাবৃত্ত অঙ্ক ততগুলো শৃন্য।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.13793,
+              0.12421,
+              0.9,
+              0.23579
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবৃত্ত অংশের বামে দশমিক অংশে দুইটি অঙ্ক রয়েছে বলে আবৃত্ত দশমিক ভগ্নাংশকে 100 (এক এর ডানে দুইটি শুন্য) দ্বারা গুণ করা হয়েছে।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.09931,
+              0.57316,
+              0.89655,
+              0.70579
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচের উদাহরণগুলোতে এ নিয়ম সরাসরি প্রয়োগ করে কয়েকটি আবৃত্ত দশমিককে সাধারণ ভগ্নাংশে পরিণত করা হলো।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.09931,
+              0.85579,
+              0.89931,
+              0.90316
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "source_key_points": [
+          {
+            "text": "যে সকল দশমিক ভগ্নাংশে দশমিক বিন্দুর ডানে একটি অঙ্ক বারবার আসে বা একাধিক অঙ্ক পর্যায়ক্রমে বারবার আসে, এদের আবৃত্ত দশমিক ভগ্নাংশ বলা হয়।",
+            "pdf_page": 11,
+            "bbox_normalized": [
+              0.1,
+              0.70105,
+              0.89586,
+              0.77368
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবৃত্ত দশমিক ভগ্নাংশে একটি অঙ্ক আবৃত্ত হলে, সে অস্কের উপর পৌনঃপুনিক বিন্দু এবং একাধিক অঙ্ক আবৃত্ত হলে, কেবল প্রথম ও শেষ অঙ্কের উপর পৌনঃপুনিক বিন্দু দেওয়া হয়।",
+            "pdf_page": 11,
+            "bbox_normalized": [
+              0.1,
+              0.78053,
+              0.89655,
+              0.85053
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "দশমিক ভগ্নাংশে দশমিক বিন্দুর পর আবৃত্তাংশ ছাড়া অন্য কোনো অঙ্ক না থাকলে, একে বিশুদ্ধ পৌনঃপুনিক ভগ্মীংশ বলা হয় এবং পৌনঃপুনিক দশমিক ভগ্নাংশে দশমিক বিন্দুর পর আবৃত্তাংশ ছাড়া এক বা একাধিক অঙ্ক থাকলে, একে মিশ্র পৌনঃপুনিক ভগ্নাংশ বলা হয়।",
+            "pdf_page": 11,
+            "bbox_normalized": [
+              0.1,
+              0.86,
+              0.89724,
+              0.95316
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবৃত্ত দশমিক ভগ্নাংশকে সাধারণ ভগ্নাংশে পরিণত করায় সাধারণ ভগ্নাংশটির হর হলো যতগুলো আবৃত্ত অঙ্ক ততগুলো 9 এবং 9 গুলোর ডানে দশমিক বিন্দুর পর যতগুলো অনাবৃত্ত অঙ্ক ততগুলো শৃন্য।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.13793,
+              0.12421,
+              0.9,
+              0.23579
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "definitions": [
+          {
+            "text": "আবৃত্ত দশমিক ভগ্নাংশকে সাধারণ ভগ্নাংশে পরিণত করায় সাধারণ ভগ্নাংশটির হর হলো যতগুলো আবৃত্ত অঙ্ক ততগুলো 9 এবং 9 গুলোর ডানে দশমিক বিন্দুর পর যতগুলো অনাবৃত্ত অঙ্ক ততগুলো শৃন্য।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.13793,
+              0.12421,
+              0.9,
+              0.23579
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "আবৃত্ত অংশের বামে দশমিক অংশে দুইটি অঙ্ক রয়েছে বলে আবৃত্ত দশমিক ভগ্নাংশকে 100 (এক এর ডানে দুইটি শুন্য) দ্বারা গুণ করা হয়েছে।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.09931,
+              0.57316,
+              0.89655,
+              0.70579
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          },
+          {
+            "text": "নিচের উদাহরণগুলোতে এ নিয়ম সরাসরি প্রয়োগ করে কয়েকটি আবৃত্ত দশমিককে সাধারণ ভগ্নাংশে পরিণত করা হলো।",
+            "pdf_page": 14,
+            "bbox_normalized": [
+              0.09931,
+              0.85579,
+              0.89931,
+              0.90316
+            ],
+            "score": 9,
+            "origin": "verbatim_source_excerpt"
+          }
+        ],
+        "principles": []
+      },
+      "editorial_key_points": [
+        "একই আবৃত্ত অংশ সারিবদ্ধ করে বিয়োগ।"
+      ],
+      "memory_cue": "একই আবৃত্ত অংশ সারিবদ্ধ করে বিয়োগ।",
+      "formula_ids": [],
+      "external_reference_ids": [],
+      "title_en": "আবৃত্ত দশমিক ভগ্নাংশ",
+      "overview_en": "In a repeating decimal, a part of the digit repeats regularly.",
+      "memory_cue_en": "Subtraction by aligning the same circular segments.",
+      "description_blocks_en": [
+        {
+          "text": "Multiply and subtract by appropriate powers of ten to remove repeating parts. Don't just mark the numbers, make it clear which part is drawn.",
+          "pdf_page": 11,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "ssc_math_bn_2026_ch01_concept04_recall01",
+          "question": "x=০.১২১২… হলে x কত?",
+          "answer": "12/99 or 4/33."
+        }
+      ],
+      "formulas": [
+        {
+          "name": {
+            "en": "Tangent & Length of Tangent",
+            "bn": "স্পর্শক ও স্পর্শকের দৈর্ঘ্য"
+          },
+          "expression": "t = \\sqrt{x_1^2 + y_1^2 + 2gx_1 + 2fy_1 + c},\\; xx_1 + yy_1 = r^2",
+          "breakdown": [
+            {
+              "symbol": "(x_1, y_1)",
+              "meaning": {
+                "en": "External or contact point",
+                "bn": "বহিঃস্থ বা স্পর্শ বিন্দু"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Standard Circle Equation",
+            "bn": "বৃত্তের প্রমিত সমীকরণ"
+          },
+          "expression": "(x - h)^2 + (y - k)^2 = r^2",
+          "breakdown": [
+            {
+              "symbol": "(h, k), r",
+              "meaning": {
+                "en": "Center and radius",
+                "bn": "কেন্দ্র ও ব্যাসার্ধ"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "General Circle Equation",
+            "bn": "বৃত্তের সাধারণ সমীকরণ"
+          },
+          "expression": "x^2 + y^2 + 2gx + 2fy + c = 0,\\; C(-g,-f),\\; r = \\sqrt{g^2+f^2-c}",
+          "breakdown": [
+            {
+              "symbol": "g, f, c",
+              "meaning": {
+                "en": "Circle constants",
+                "bn": "বৃত্তের ধ্রুবক"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Diameter Form of Circle",
+            "bn": "ব্যাসের প্রান্তবিন্দু দ্বারা বৃত্ত"
+          },
+          "expression": "(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0",
+          "breakdown": [
+            {
+              "symbol": "(x_1,y_1), (x_2,y_2)",
+              "meaning": {
+                "en": "Endpoints of diameter",
+                "bn": "ব্যাসের প্রান্তবিন্দু"
+              }
+            }
+          ]
+        }
+      ],
+      "problems": [
+        {
+          "problem_id": "ssc_math_bn_2026_ch01_concept04_p1",
+          "type": "example",
+          "difficulty": "Easy",
+          "book_reference": "NCTB Ex-5.1",
+          "statement": {
+            "bn": "x² + y² - 6x + 8y - 11 = 0 বৃত্তের কেন্দ্র ও ব্যাসার্ধ নির্ণয় করো।",
+            "en": "Find the center and radius of the circle x² + y² - 6x + 8y - 11 = 0."
+          },
+          "hint": {
+            "bn": "2g = -6, 2f = 8, c = -11 তুলনা করো।",
+            "en": "Compare with 2g = -6, 2f = 8, c = -11."
+          },
+          "solution_steps": {
+            "bn": [
+              "g = -3, f = 4 ⇒ কেন্দ্র (-g, -f) = (3, -4)",
+              "r = √(g² + f² - c) = √(9 + 16 + 11) = √36 = 6"
+            ],
+            "en": [
+              "g = -3, f = 4 ⇒ Center (-g, -f) = (3, -4)",
+              "r = √(g² + f² - c) = √(9 + 16 + 11) = √36 = 6"
+            ]
+          },
+          "answer": {
+            "bn": "কেন্দ্র (3, -4), ব্যাসার্ধ 6",
+            "en": "Center (3, -4), Radius 6"
+          }
+        },
+        {
+          "problem_id": "ssc_math_bn_2026_ch01_concept04_p2",
+          "type": "exercise",
+          "difficulty": "Medium",
+          "book_reference": "Board CQ-5(b)",
+          "statement": {
+            "bn": "(2, 3) ও (-4, 5) বিন্দুদ্বয়ের সংযোগ রেখাকে ব্যাস ধরে অঙ্কিত বৃত্তের সমীকরণ নির্ণয় করো।",
+            "en": "Find the equation of the circle with diameter endpoints (2, 3) and (-4, 5)."
+          },
+          "hint": {
+            "bn": "(x - x₁)(x - x₂) + (y - y₁)(y - y₂) = 0",
+            "en": "Use (x - x₁)(x - x₂) + (y - y₁)(y - y₂) = 0"
+          },
+          "solution_steps": {
+            "bn": [
+              "(x - 2)(x + 4) + (y - 3)(y - 5) = 0",
+              "x² + 2x - 8 + y² - 8y + 15 = 0 ⇒ x² + y² + 2x - 8y + 7 = 0"
+            ],
+            "en": [
+              "(x - 2)(x + 4) + (y - 3)(y - 5) = 0",
+              "x² + 2x - 8 + y² - 8y + 15 = 0 ⇒ x² + y² + 2x - 8y + 7 = 0"
+            ]
+          },
+          "answer": {
+            "bn": "x² + y² + 2x - 8y + 7 = 0",
+            "en": "x² + y² + 2x - 8y + 7 = 0"
+          }
+        }
+      ]
+    }
+  ]
+}

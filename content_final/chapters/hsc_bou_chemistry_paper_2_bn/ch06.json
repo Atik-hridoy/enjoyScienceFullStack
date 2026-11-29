@@ -6,6 +6,7 @@
   "pdf_page_end": 304,
   "boundary_method": "official_BOU_module_order_and_verified_page_counts",
   "needs_review": false,
+  "title_en": "পরিবেশ রসায়ন",
   "book_id": "hsc_bou_chemistry_paper_2_bn",
   "lessons": [
     {
@@ -282,7 +283,25 @@
       ],
       "memory_cue": "লবণমুক্ত, soft ও potable এক অর্থ নয়।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Fresh water and water scarcity",
+      "overview_en": "মিঠা পানির দ্রবীভূত লবণ ও খরতা ভিন্ন পরিমাপ।",
+      "memory_cue_en": "Salt-free, soft and potable are not synonymous.",
+      "description_blocks_en": [
+        {
+          "text": "Ca²⁺,Mg²⁺ খরতার প্রধান কারণ। temporary ও permanent hardness-এর অপসারণপদ্ধতি আলাদা।",
+          "pdf_page": 248,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_1_recall01",
+          "question": "ফুটিয়ে সব খরতা দূর হয়?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "6.2",
@@ -558,7 +577,25 @@
       "formula_ids": [
         "ph"
       ],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Standards of water purity",
+      "overview_en": "পানির মান বিভিন্ন ভৌত, রাসায়নিক ও জীবাণুগত সূচক দিয়ে বিচার করা হয়।",
+      "memory_cue_en": "Not all values ​​are guaranteed with an index.",
+      "description_blocks_en": [
+        {
+          "text": "pH, dissolved oxygen and pollutant levels give different information. Specific usage criteria must be followed.",
+          "pdf_page": 256,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_2_recall01",
+          "question": "Is transparency full proof of drinkability?",
+          "answer": "no"
+        }
+      ]
     },
     {
       "number": "6.3",
@@ -795,7 +832,25 @@
       ],
       "memory_cue": "দূষকের ধরন অনুযায়ী নিয়ন্ত্রণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "Water pollution",
+      "overview_en": "In water pollution, unwanted substances or organisms change the function and environment of water.",
+      "memory_cue_en": "Control by type of pollutant.",
+      "description_blocks_en": [
+        {
+          "text": "Organic waste can increase oxygen demand; Some metals or toxins have other effects. Treatment methods differ depending on the source and pollutant.",
+          "pdf_page": 265,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_3_recall01",
+          "question": "What does an increase in BOD usually indicate?",
+          "answer": "জৈব অবক্ষয়ে অক্সিজেনের চাহিদা বেশি।"
+        }
+      ]
     },
     {
       "number": "6.4",
@@ -1098,7 +1153,25 @@
       ],
       "memory_cue": "Lewis acid জোড় গ্রহণ করে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যাসিড ও ক্ষার",
+      "overview_en": "The Arrhenius, Brønsted and Lewis models express the acid-base concept in different ways.",
+      "memory_cue_en": "Lewis acid accepts pairs.",
+      "description_blocks_en": [
+        {
+          "text": "Proton donor-acceptor model and electron-pair acceptor-donor model are different. If you use the definition, say which model.",
+          "pdf_page": 272,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_4_recall01",
+          "question": "NH₃ Lewis base কেন?",
+          "answer": "lone pair দান করতে পারে।"
+        }
+      ]
     },
     {
       "number": "6.5",
@@ -1351,7 +1424,25 @@
       ],
       "memory_cue": "উৎস → পরিবহন → রূপান্তর → প্রভাব।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "air pollution",
+      "overview_en": "Both gases and particles can be important in air pollution.",
+      "memory_cue_en": "Source → Transport → Transformation → Impact.",
+      "description_blocks_en": [
+        {
+          "text": "উৎস থেকে সরাসরি primary pollutant এবং পরিবেশে বিক্রিয়ায় secondary pollutant তৈরি হয়। গন্ধ বা দৃশ্যমানতা ক্ষতির পূর্ণ মাপকাঠি নয়।",
+          "pdf_page": 279,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_5_recall01",
+          "question": "Does ozone play the same role at all levels?",
+          "answer": "No; The role is different in the stratosphere and landmass."
+        }
+      ]
     },
     {
       "number": "6.6",
@@ -1564,7 +1655,25 @@
       ],
       "memory_cue": "প্রধান precursor শনাক্ত করো।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "অ্যাসিড বৃষ্টি",
+      "overview_en": "Conversion of SO₂ and NOₓ can lead to acidic deposition.",
+      "memory_cue_en": "Identify the main precursor.",
+      "description_blocks_en": [
+        {
+          "text": "The slight acidity of normal rain and pollution-induced acid rain are different. Buildings, water bodies and soil can be affected.",
+          "pdf_page": 287,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_6_recall01",
+          "question": "acid rain-এ কোন দুটি acid গুরুত্বপূর্ণ?",
+          "answer": "sulfuric ও nitric acid।"
+        }
+      ]
     },
     {
       "number": "6.7",
@@ -1831,7 +1940,25 @@
       ],
       "memory_cue": "শক্তির ক্ষয় ও দূষকের ঘনীভবন আলাদা প্রবণতা।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "food chain",
+      "overview_en": "খাদ্যশৃঙ্খলে শক্তি ও পদার্থ জীব থেকে জীবে যায়।",
+      "memory_cue_en": "শক্তির ক্ষয় ও দূষকের ঘনীভবন আলাদা প্রবণতা।",
+      "description_blocks_en": [
+        {
+          "text": "কিছু স্থায়ী ও bioaccumulative দূষকের concentration উচ্চ পুষ্টিস্তরে বাড়তে পারে। সব দূষক একইভাবে biomagnify করে না।",
+          "pdf_page": 291,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_7_recall01",
+          "question": "Where is biomagnification seen?",
+          "answer": "উপযুক্ত স্থায়ী দূষকে উচ্চ পুষ্টিস্তরে concentration বৃদ্ধিতে।"
+        }
+      ]
     },
     {
       "number": "6.8",
@@ -2050,7 +2177,25 @@
       ],
       "memory_cue": "পদার্থের ধরন ও সংস্পর্শ দুই গুরুত্বপূর্ণ।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "pollutants",
+      "overview_en": "দূষককে প্রকৃতি, স্থায়িত্ব ও উৎস অনুযায়ী শ্রেণিবদ্ধ করা যায়।",
+      "memory_cue_en": "পদার্থের ধরন ও সংস্পর্শ দুই গুরুত্বপূর্ণ।",
+      "description_blocks_en": [
+        {
+          "text": "The behavior of heavy metals, particulate matter and organic toxins is not the same. Total amount, concentration and exposure are different amounts.",
+          "pdf_page": 297,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_8_recall01",
+          "question": "dilution-এ মোট দূষকের mass কমে?",
+          "answer": "Just don't mix the water."
+        }
+      ]
     },
     {
       "number": "6.9",
@@ -2317,7 +2462,25 @@
       ],
       "memory_cue": "প্রতিরোধ আগে, শোধন পরে।",
       "formula_ids": [],
-      "external_reference_ids": []
+      "external_reference_ids": [],
+      "title_en": "দূষণের প্রতিকার",
+      "overview_en": "Pollution control involves reduction at source, collection and appropriate treatment.",
+      "memory_cue_en": "প্রতিরোধ আগে, শোধন পরে।",
+      "description_blocks_en": [
+        {
+          "text": "সব দূষণ end-of-pipe পদ্ধতিতে সমানভাবে দূর হয় না। monitoring দিয়ে কার্যকারিতা যাচাই করতে হয়।",
+          "pdf_page": 300,
+          "origin": "editorial_lesson_revision",
+          "source_scope": "lesson_source_range"
+        }
+      ],
+      "recall_questions_en": [
+        {
+          "question_id": "hsc_bou_chemistry_paper_2_bn_lesson_6_9_recall01",
+          "question": "দূষণ কমেছে কীভাবে বুঝবে?",
+          "answer": "Compares before-after measurements and relevant values ​​of specific indicators."
+        }
+      ]
     }
   ]
 }
